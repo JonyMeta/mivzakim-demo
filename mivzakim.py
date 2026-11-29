@@ -1,6 +1,7 @@
 """
-Demo: mivzakim traducidos al español -> Telegram.
-Fuentes de la demo: Ynet (RSS de mivzakim, hebreo) y Times of Israel (liveblog, inglés).
+Mivzakim traducidos al español -> Telegram.
+Lee varios medios israelíes (RSS / sitemap), traduce lo nuevo con Gemini en UNA sola
+llamada por corrida y lo manda a Telegram listo para pegar en WhatsApp.
 Corre en GitHub Actions cada ~10 minutos. Ver README.md.
 """
 
@@ -21,29 +22,36 @@ import feedparser
 import requests
 
 # ---------------------------------------------------------------- configuración
+# kind = "mivzak": se manda todo (salvo duplicados).
+# kind = "nota":   feed de artículos; solo pasan noticias duras (ver FILTRAR_NOTAS).
+# Para apagar una fuente, poné "on": False.
 SOURCES = [
-    {
-        "id": "ynet",
-        "name": "Ynet",
-        "type": "rss",
-        "url": "https://www.ynet.co.il/Integration/StoryRss1854.xml",
-        "lang": "hebreo",
-    },
-    {
-        "id": "toi",
-        "name": "Times of Israel",
-        "type": "sitemap",  # liveblog_entry del sitemap de noticias (solo títulos)
-        "url": "https://www.timesofisrael.com/news-sitemap.xml",
-        "filter": "/liveblog_entry/",
-        "lang": "inglés",
-    },
+    {"id": "ynet", "name": "Ynet", "on": True, "kind": "mivzak", "type": "rss", "lang": "hebreo",
+     "url": "https://www.ynet.co.il/Integration/StoryRss1854.xml"},
+    {"id": "maariv", "name": "Maariv", "on": True, "kind": "mivzak", "type": "rss", "lang": "hebreo",
+     "url": "https://www.maariv.co.il/Rss/RssFeedsMivzakiChadashot"},
+    {"id": "toi", "name": "Times of Israel", "on": True, "kind": "mivzak", "type": "sitemap", "lang": "inglés",
+     "url": "https://www.timesofisrael.com/news-sitemap.xml", "filter": "/liveblog_entry/"},
+    {"id": "n12", "name": "N12", "on": True, "kind": "nota", "type": "rss", "lang": "hebreo",
+     "url": "https://rcs.mako.co.il/rss/31750a2610f26110VgnVCM1000005201000aRCRD.xml"},
+    {"id": "haaretz", "name": "Haaretz", "on": True, "kind": "nota", "type": "rss", "lang": "hebreo",
+     "url": "https://www.haaretz.co.il/srv/htz---all-articles"},
+    {"id": "israelhayom", "name": "Israel Hayom", "on": True, "kind": "nota", "type": "rss", "lang": "hebreo",
+     "url": "https://www.israelhayom.co.il/rss.xml"},
+    {"id": "jpost", "name": "Jerusalem Post", "on": True, "kind": "nota", "type": "rss", "lang": "inglés",
+     "url": "https://www.jpost.com/rss/rssfeedsisraelnews.aspx"},
+    {"id": "globes", "name": "Globes", "on": True, "kind": "nota", "type": "rss", "lang": "hebreo",
+     "url": "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2"},
+    {"id": "calcalist", "name": "Calcalist", "on": True, "kind": "nota", "type": "rss", "lang": "hebreo",
+     "url": "https://www.calcalist.co.il/Integration/StoryRss3674.xml"},
 ]
 
+FILTRAR_NOTAS = True      # en fuentes "nota", descartar deportes, farándula, estilo de vida, opinión, etc.
 STATE_FILE = Path(__file__).with_name("state.json")
 GLOSSARY_FILE = Path(__file__).with_name("glosario.txt")
-FIRST_RUN_SEND = 3        # en la primera corrida, mandar solo los últimos N por fuente
-MAX_PER_RUN = 15          # tope de mensajes por corrida (para no inundar)
-SEEN_KEEP = 1500          # cuántos IDs ya vistos recordar
+FIRST_RUN_SEND = 2        # cuando se agrega una fuente nueva, mandar solo sus últimos N
+MAX_PER_RUN = 40          # tope de ítems que se traducen por corrida (el resto se saltea)
+SEEN_KEEP = 3000          # cuántos IDs ya vistos recordar por fuente
 TZ = ZoneInfo("Asia/Jerusalem")
 UA = "Mozilla/5.0 (compatible; KanEspanolDemo/1.0; +https://www.kan.org.il)"
 
@@ -187,30 +195,43 @@ def candidate_models():
     return _model_cache
 
 
-def translate(items, lang):
+def translate(items):
+    """items: lista de dicts con src, title, body. Devuelve una lista paralela de dicts."""
     global _preferred
     glossary = GLOSSARY_FILE.read_text(encoding="utf-8") if GLOSSARY_FILE.exists() else ""
-    payload = [{"i": n, "titulo": it["title"], "texto": it["body"]} for n, it in enumerate(items)]
+    payload = [{"i": n, "medio": it["src"]["name"], "idioma": it["src"]["lang"], "tipo": it["src"]["kind"],
+                "titulo": it["title"], "texto": it["body"][:1200]} for n, it in enumerate(items)]
+    filtro = (
+        "- Para los de tipo \"nota\": \"publicar\" es true SOLO si es noticia dura de actualidad "
+        "(política, seguridad, diplomacia, justicia y policía, economía relevante, emergencias, sociedad con "
+        "impacto nacional). Es false para deportes, farándula, celebridades, televisión, gastronomía, turismo, "
+        "consumo, estilo de vida, salud de divulgación, columnas de opinión, análisis y notas promocionales.\n"
+        if FILTRAR_NOTAS else "- Para los de tipo \"nota\": \"publicar\" es true.\n")
     prompt = f"""Sos el editor de Kan en Español, el servicio en español de la radiodifusión pública de Israel.
-Convertí estos mivzakim (flashes de noticias, en {lang}) en noticias breves en español neutro de agencia.
-Para cada uno devolvé:
+Convertí estos ítems de medios israelíes (mivzakim y notas, en hebreo o inglés) en noticias breves en
+español neutro de agencia. Para cada uno devolvé:
 - "titulo": titular informativo, una sola frase, sin punto final.
 - "cuerpo": 1 a 3 oraciones en formato de noticia (qué, quién, dónde, cuándo), sin repetir el titular
   palabra por palabra. Usá SOLO la información del original. Si el original no tiene más datos que
   el título, devolvé "cuerpo" vacío.
 - "tweet": versión para X de hasta 250 caracteres (sin link, sin hashtags), autosuficiente.
-Reglas:
+- "publicar": true o false, según estas reglas:
+- Para los de tipo "mivzak": "publicar" es true.
+{filtro}- Si dos o más ítems cuentan el MISMO hecho, "publicar" es true solo en uno (preferí el de tipo
+  "mivzak" o el más completo) y false en los demás.
+Reglas de estilo:
 - Estilo de cable: frases cortas, claras, sin adjetivos agregados, sin opinión.
 - No inventes nada que no esté en el original. Si algo es ambiguo, traducilo literal.
 - Atribuí las afirmaciones como en el original ("según la policía", "informó el Ejército").
 - Respetá SIEMPRE el glosario.
-- Devolvé SOLO JSON: una lista de objetos {{"i": n, "titulo": "...", "cuerpo": "...", "tweet": "..."}}
-  con el mismo "i" que recibiste.
+- Devolvé SOLO JSON: una lista de objetos
+  {{"i": n, "titulo": "...", "cuerpo": "...", "tweet": "...", "publicar": true}}
+  con el mismo "i" que recibiste, uno por cada ítem.
 
 GLOSARIO:
 {glossary}
 
-MIVZAKIM:
+ÍTEMS:
 {json.dumps(payload, ensure_ascii=False)}"""
 
     body = {
@@ -250,7 +271,7 @@ MIVZAKIM:
                     last_err = f"{model}: respuesta inválida ({ex})"
                     log("  Gemini", last_err)
                     break
-                log(f"  Traducido con {model} en {time.time() - t0:.0f}s")
+                log(f"  Traducido con {model} en {time.time() - t0:.0f}s ({len(items)} ítems)")
                 _preferred = model
                 if isinstance(out, dict):  # a veces lo envuelve: {"mivzakim": [...]}
                     out = next((v for v in out.values() if isinstance(v, list)), [])
@@ -295,7 +316,8 @@ def show_chat_ids():
 
 def fallback(it):
     """Si no hay traducción, al menos el original (para no perder el mivzak)."""
-    return {"titulo": it["title"], "cuerpo": it["body"], "tweet": it["title"][:250]}
+    return {"titulo": it["title"], "cuerpo": it["body"], "tweet": it["title"][:250],
+            "publicar": it["src"]["kind"] == "mivzak"}
 
 
 def format_message(src, it, tr):
@@ -343,36 +365,55 @@ def main():
     global _preferred
     state = load_state()
     _preferred = state.get("_model")
-    budget = MAX_PER_RUN
     errors = []
-
+    candidates = []   # ítems nuevos de todas las fuentes
+    mark_seen = {}    # src_id -> uids a marcar como vistos si todo sale bien
     for src in SOURCES:
+        if not src.get("on", True):
+            continue
         try:
             items = read_source(src)
-        except Exception as ex:  # una fuente caída no frena a la otra
+        except Exception as ex:  # una fuente caída no frena a las demás
             errors.append(f"{src['name']}: no pude leer la fuente ({ex})")
             continue
-
         seen = state.get(src["id"])
         first_run = seen is None
         seen = set(seen or [])
         new = [i for i in items if i["uid"] not in seen]
         log(f"{src['name']}: {len(items)} en la fuente, {len(new)} nuevos")
+        picked = new[-FIRST_RUN_SEND:] if first_run else new
+        for it in picked:
+            it["src"] = src
+        candidates += picked
+        mark_seen[src["id"]] = [i["uid"] for i in new]
 
-        to_send = new[-FIRST_RUN_SEND:] if first_run else new[-budget:]
-        skipped = [i for i in new if i not in to_send]
+    epoch = datetime.min.replace(tzinfo=timezone.utc)
+    candidates.sort(key=lambda i: i["dt"] or epoch)
+    if len(candidates) > MAX_PER_RUN:
+        log(f"Hay {len(candidates)} ítems nuevos; se traducen los {MAX_PER_RUN} más recientes.")
+        candidates = candidates[-MAX_PER_RUN:]
 
-        if to_send and budget > 0:
-            try:
-                translations = [] if DRY_RUN and not GEMINI_KEY else translate(to_send, src["lang"])
-            except Exception as ex:
-                errors.append(f"{src['name']}: falló la traducción ({ex})")
-                continue  # no marcar como vistos: se reintenta en la próxima corrida
-            for it, tr in zip(to_send, translations or [fallback(i) for i in to_send]):
-                send(format_message(src, it, tr))
-                budget -= 1
+    translated_ok = True
+    if candidates:
+        try:
+            translations = [fallback(i) for i in candidates] if DRY_RUN and not GEMINI_KEY else translate(candidates)
+        except Exception as ex:
+            errors.append(f"Traducción: falló ({ex})")
+            translated_ok = False
+        if translated_ok:
+            sent = skipped = 0
+            for it, tr in zip(candidates, translations):
+                pub = tr.get("publicar", True)
+                if pub is False or str(pub).strip().lower() in ("false", "no", "0"):
+                    skipped += 1
+                    continue
+                send(format_message(it["src"], it, tr))
+                sent += 1
+            log(f"Enviados: {sent} · Descartados por el filtro o duplicados: {skipped}")
 
-        state[src["id"]] = list(state.get(src["id"], [])) + [i["uid"] for i in to_send + skipped]
+    if translated_ok:  # si falló la traducción, no marcar nada: se reintenta en la próxima corrida
+        for sid, uids in mark_seen.items():
+            state[sid] = list(state.get(sid, [])) + uids
 
     # avisar por Telegram solo cuando cambia el tipo de error (no cada 10 minutos)
     error_kinds = sorted(e.split(" (")[0] for e in errors)
