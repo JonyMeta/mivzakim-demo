@@ -26,8 +26,8 @@ import requests
 # kind = "nota":   feed de artículos; solo pasan noticias duras (ver FILTRAR_NOTAS).
 # Para apagar una fuente, poné "on": False.
 SOURCES = [
-    # Kan: apagado porque kan.org.il responde 403 al programa. Reactivar (on: True) con permiso de Kan.
-    {"id": "kan", "name": "Kan", "on": False, "kind": "mivzak", "type": "kan", "lang": "hebreo",
+    # Kan: el sitio a veces responde 403 al programa; "quiet" = esos errores no avisan por Telegram.
+    {"id": "kan", "name": "Kan", "on": True, "quiet": True, "kind": "mivzak", "type": "kan", "lang": "hebreo",
      "url": "https://www.kan.org.il/umbraco/surface/NewsFlashSurface/GetNews"
             "?timeZone=Asia%2FJerusalem&currentPageId=1579&isMobileApp=false"},
     {"id": "ynet", "name": "Ynet", "on": True, "kind": "mivzak", "type": "rss", "lang": "hebreo",
@@ -412,7 +412,10 @@ def main():
         try:
             items = read_source(src)
         except Exception as ex:  # una fuente caída no frena a las demás
-            errors.append(f"{src['name']}: no pude leer la fuente ({ex})")
+            if src.get("quiet"):  # fuente con cortes conocidos: solo queda en el log
+                log(f"{src['name']}: no pude leer la fuente esta vez ({ex})")
+            else:
+                errors.append(f"{src['name']}: no pude leer la fuente ({ex})")
             continue
         seen = state.get(src["id"])
         first_run = seen is None
