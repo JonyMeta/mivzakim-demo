@@ -1,0 +1,37 @@
+name: Mivzakim demo
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"   # cada 10 minutos (GitHub a veces lo atrasa)
+  workflow_dispatch: {}       # botón "Run workflow" para correrlo a mano
+
+permissions:
+  contents: write             # para guardar state.json (qué mivzakim ya se mandaron)
+
+concurrency:
+  group: mivzakim
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Leer, traducir y mandar
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python mivzakim.py
+      - name: Guardar estado
+        run: |
+          git config user.name "mivzakim-bot"
+          git config user.email "mivzakim-bot@users.noreply.github.com"
+          git add state.json
+          git diff --cached --quiet || (git commit -m "estado" && git push)
