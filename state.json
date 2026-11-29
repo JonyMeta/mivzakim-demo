@@ -155,9 +155,7 @@
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-proposed-alternating-year-by-year-rotation-with-eisenkot-who-rejected-offer-likud-denies-it-report/",
   "https://www.timesofisrael.com/liveblog_entry/violence-erupts-in-albania-on-second-day-of-anti-government-protests/"
  ],
- "_errors": [
-  "Traducción: falló"
- ],
+ "_errors": [],
  "maariv": [
   "1393456",
   "1393460",
@@ -176,7 +174,9 @@
   "1393531",
   "1393536",
   "1393543",
-  "1393552"
+  "1393552",
+  "1393555",
+  "1393564"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -196,7 +196,9 @@
   "c05bf36286822a10VgnVCM100000700a10acRCRD",
   "ae8abb3bc8522a10VgnVCM200000650a10acRCRD",
   "8123e31612822a10VgnVCM100000700a10acRCRD",
-  "8f744ab283822a10VgnVCM100000700a10acRCRD"
+  "8f744ab283822a10VgnVCM100000700a10acRCRD",
+  "f10204e035822a10VgnVCM100000700a10acRCRD",
+  "da029bc6d7822a10VgnVCM100000700a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -296,7 +298,9 @@
   "https://www.haaretz.co.il/opinions/2026-11-29/ty-article-opinion/.premium/000001a2-27ef-d445-a3ab-e7ff0c180000",
   "https://www.haaretz.co.il/opinions/2026-11-29/ty-article-opinion/.premium/000001a2-282b-dd41-a1fa-797bbfa80000",
   "https://www.haaretz.co.il/opinions/2026-11-29/ty-article-opinion/.premium/000001a2-283d-d445-a3ab-eebfdea90000",
-  "https://www.haaretz.co.il/opinions/letters/2026-11-29/ty-article-opinion/.premium/000001a2-26d8-d445-a3ab-e6fb7dfd0000"
+  "https://www.haaretz.co.il/opinions/letters/2026-11-29/ty-article-opinion/.premium/000001a2-26d8-d445-a3ab-e6fb7dfd0000",
+  "https://www.haaretz.co.il/gallery/media/2026-11-29/ty-article/.premium/000001a2-2862-d662-a5ab-3dfe73ed0000",
+  "https://www.haaretz.co.il/sport/other/2026-11-29/ty-article-magazine/.premium/000001a2-27e1-d4e3-a3a6-f7eb00470000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -396,7 +400,9 @@
   "https://www.israelhayom.co.il/sport/offside/article/21954176",
   "https://www.israelhayom.co.il/news/politics/article/21959587",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/21957492",
-  "https://www.israelhayom.co.il/news/politics/article/21959875"
+  "https://www.israelhayom.co.il/news/politics/article/21959875",
+  "https://www.israelhayom.co.il/sport/article/21959820",
+  "https://www.israelhayom.co.il/forreal/localy/article/21959897"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -443,7 +449,9 @@
   "1001565417",
   "1001565415",
   "1001565401",
-  "1001565443"
+  "1001565443",
+  "1001565478",
+  "1001565479"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -473,7 +481,10 @@
   "https://www.calcalist.co.il/market/article/ls9xkw5o7",
   "https://www.calcalistech.com/ctechnews/article/qs6fjkmge",
   "https://www.calcalistech.com/ctechnews/article/qq9drtfgv",
-  "https://www.calcalist.co.il/local_news/article/bydxsrkyqg"
+  "https://www.calcalist.co.il/local_news/article/bydxsrkyqg",
+  "https://www.calcalist.co.il/local_news/article/byili6kyme",
+  "https://www.calcalist.co.il/local_news/article/byqzwcfjxg",
+  "https://www.calcalist.co.il/market/article/hjbnt1qkmx"
  ],
  "_model": "gemini-3.5-flash-lite"
 }
