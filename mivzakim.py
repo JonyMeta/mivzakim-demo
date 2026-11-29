@@ -154,7 +154,7 @@ def read_source(src):
 # ---------------------------------------------------------------- traducción (Gemini)
 _model_cache = None
 _bad_models = set()   # modelos que fallaron en esta corrida (sin cupo, no existen, etc.)
-_no_thinking_cfg = set()  # modelos que rechazan el ajuste de "pensamiento"
+_no_thinking_cfg = {}     # modelo -> niveles de "pensamiento" que rechazó
 _preferred = None     # el último modelo que funcionó (se guarda en state.json)
 
 
@@ -245,12 +245,16 @@ GLOSARIO:
             continue
         tried += 1
         # Traducir no necesita "pensar": apagarlo hace la respuesta mucho más rápida.
-        thinking = {"thinkingBudget": 0} if model.startswith("gemini-2") else {"thinkingLevel": "minimal"}
-        use_thinking_cfg = model not in _no_thinking_cfg
-        for attempt in range(3):
+        if model.startswith("gemini-2"):
+            levels = [{"thinkingBudget": 0}]
+        else:
+            levels = [{"thinkingLevel": "minimal"}, {"thinkingLevel": "low"}]
+        levels = [lv for lv in levels if json.dumps(lv) not in _no_thinking_cfg.get(model, set())] + [None]
+        for attempt in range(5):
             t0 = time.time()
             req = json.loads(json.dumps(body))
-            if use_thinking_cfg:
+            thinking = levels[0]
+            if thinking:
                 req["generationConfig"]["thinkingConfig"] = thinking
             try:
                 r = requests.post(
@@ -279,11 +283,11 @@ GLOSARIO:
                 return [by_i.get(n, fallback(it)) for n, it in enumerate(items)]
             last_err = f"{model}: {r.status_code} {r.text[:300]}"
             log("  Gemini", last_err)
-            if r.status_code == 400 and use_thinking_cfg:  # el modelo no acepta ese ajuste
-                _no_thinking_cfg.add(model)
-                use_thinking_cfg = False
+            if r.status_code == 400 and thinking:  # el modelo no acepta ese nivel: probar el siguiente
+                _no_thinking_cfg.setdefault(model, set()).add(json.dumps(thinking))
+                levels.pop(0)
                 continue
-            if r.status_code in (500, 503) and attempt == 0:
+            if r.status_code in (500, 503) and attempt < 2:
                 time.sleep(5)
                 continue
             _bad_models.add(model)  # 429 sin cupo, 404 no existe, 400/403: probar el siguiente
