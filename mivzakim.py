@@ -26,6 +26,9 @@ import requests
 # kind = "nota":   feed de artículos; solo pasan noticias duras (ver FILTRAR_NOTAS).
 # Para apagar una fuente, poné "on": False.
 SOURCES = [
+    {"id": "kan", "name": "Kan", "on": True, "kind": "mivzak", "type": "kan", "lang": "hebreo",
+     "url": "https://www.kan.org.il/umbraco/surface/NewsFlashSurface/GetNews"
+            "?timeZone=Asia%2FJerusalem&currentPageId=1579&isMobileApp=false"},
     {"id": "ynet", "name": "Ynet", "on": True, "kind": "mivzak", "type": "rss", "lang": "hebreo",
      "url": "https://www.ynet.co.il/Integration/StoryRss1854.xml"},
     {"id": "maariv", "name": "Maariv", "on": True, "kind": "mivzak", "type": "rss", "lang": "hebreo",
@@ -145,9 +148,35 @@ def read_sitemap(src, raw):
     return items
 
 
+def read_kan(src, raw):
+    """Mivzakim de kan.org.il/newsflash: HTML con un bloque por día (hoy / ayer)."""
+    text = raw.decode("utf-8", errors="replace")
+    items = []
+    for block in text.split('class="flashes-item"')[1:]:
+        m = re.search(r"(\d{2})\.(\d{2})\.(\d{4})", block)
+        if not m:
+            continue
+        day, month, year = (int(x) for x in m.groups())
+        for chunk in block.split("f-news__item")[1:]:
+            tm = re.search(r'class="time">\s*(\d{1,2}):(\d{2})', chunk)
+            ttl = re.search(r'<div class="d-flex[^"]*">\s*<span>(.*?)</span>', chunk, re.S)
+            if not tm or not ttl:
+                continue
+            title = clean(ttl.group(1))
+            body_m = re.search(r'<div class="content">(.*?)(?:<a |</div>)', chunk, re.S)
+            body = clean(body_m.group(1)) if body_m else ""
+            link_m = re.search(r'<div class="content">.*?href="([^"]+)"', chunk, re.S)
+            link = html.unescape(link_m.group(1)) if link_m else "https://www.kan.org.il/newsflash/"
+            dt = datetime(year, month, day, int(tm.group(1)), int(tm.group(2)), tzinfo=TZ)
+            items.append({"uid": f"{dt:%Y-%m-%d %H:%M} {title}", "title": title,
+                          "body": body, "link": link, "dt": dt})
+    return items
+
+
 def read_source(src):
     raw = fetch(src["url"])
-    items = read_rss(src, raw) if src["type"] == "rss" else read_sitemap(src, raw)
+    readers = {"rss": read_rss, "sitemap": read_sitemap, "kan": read_kan}
+    items = readers[src["type"]](src, raw)
     # más viejos primero, para mandarlos en orden
     items.sort(key=lambda i: i["dt"] or datetime.min.replace(tzinfo=timezone.utc))
     return items
