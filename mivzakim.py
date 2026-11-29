@@ -26,7 +26,8 @@ import requests
 # kind = "nota":   feed de artículos; solo pasan noticias duras (ver FILTRAR_NOTAS).
 # Para apagar una fuente, poné "on": False.
 SOURCES = [
-    {"id": "kan", "name": "Kan", "on": True, "kind": "mivzak", "type": "kan", "lang": "hebreo",
+    # Kan: apagado porque kan.org.il responde 403 al programa. Reactivar (on: True) con permiso de Kan.
+    {"id": "kan", "name": "Kan", "on": False, "kind": "mivzak", "type": "kan", "lang": "hebreo",
      "url": "https://www.kan.org.il/umbraco/surface/NewsFlashSurface/GetNews"
             "?timeZone=Asia%2FJerusalem&currentPageId=1579&isMobileApp=false"},
     {"id": "ynet", "name": "Ynet", "on": True, "kind": "mivzak", "type": "rss", "lang": "hebreo",
