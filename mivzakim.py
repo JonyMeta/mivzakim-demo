@@ -52,6 +52,7 @@ GLOSSARY_FILE = Path(__file__).with_name("glosario.txt")
 FIRST_RUN_SEND = 2        # cuando se agrega una fuente nueva, mandar solo sus últimos N
 MAX_PER_RUN = 40          # tope de ítems que se traducen por corrida (el resto se saltea)
 SEEN_KEEP = 3000          # cuántos IDs ya vistos recordar por fuente
+STABLE_MODELS = ["gemini-2.5-flash", "gemini-3.5-flash", "gemini-flash-latest"]  # orden de preferencia
 TZ = ZoneInfo("Asia/Jerusalem")
 UA = "Mozilla/5.0 (compatible; KanEspanolDemo/1.0; +https://www.kan.org.il)"
 
@@ -185,6 +186,11 @@ def candidate_models():
         return (("preview" not in n), ("lite" not in n), v, -len(n))
 
     names.sort(key=score, reverse=True)
+    # Los Flash más nuevos suelen estar saturados en el plan gratuito: primero los estables.
+    for stable in reversed(STABLE_MODELS):
+        if stable in names:
+            names.remove(stable)
+            names.insert(0, stable)
     if _preferred in names:  # primero el que ya funcionó la vez anterior
         names.remove(_preferred)
         names.insert(0, _preferred)
@@ -241,7 +247,7 @@ GLOSARIO:
     last_err = None
     tried = 0
     for model in candidate_models():
-        if model in _bad_models or tried >= 4:
+        if model in _bad_models or tried >= 5:
             continue
         tried += 1
         # Traducir no necesita "pensar": apagarlo hace la respuesta mucho más rápida.
@@ -260,7 +266,7 @@ GLOSARIO:
                 r = requests.post(
                     f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                     headers={"x-goog-api-key": GEMINI_KEY, "Content-Type": "application/json"},
-                    json=req, timeout=90,
+                    json=req, timeout=75,
                 )
             except requests.RequestException as ex:
                 last_err = f"{model}: {ex}"
@@ -287,10 +293,11 @@ GLOSARIO:
                 _no_thinking_cfg.setdefault(model, set()).add(json.dumps(thinking))
                 levels.pop(0)
                 continue
-            if r.status_code in (500, 503) and attempt < 2:
+            if r.status_code == 500 and attempt < 2:  # error pasajero: un reintento
                 time.sleep(5)
                 continue
-            _bad_models.add(model)  # 429 sin cupo, 404 no existe, 400/403: probar el siguiente
+            # 503 saturado, 429 sin cupo, 404 no existe, 403: pasar al modelo siguiente
+            _bad_models.add(model)
             break
     raise RuntimeError(f"Gemini no respondió: {last_err}")
 
