@@ -51,6 +51,7 @@ STATE_FILE = Path(__file__).with_name("state.json")
 GLOSSARY_FILE = Path(__file__).with_name("glosario.txt")
 FIRST_RUN_SEND = 2        # cuando se agrega una fuente nueva, mandar solo sus últimos N
 MAX_PER_RUN = 40          # tope de ítems que se traducen por corrida (el resto se saltea)
+BATCH = 12                # ítems por llamada a Gemini (tandas chicas = respuestas más rápidas)
 SEEN_KEEP = 3000          # cuántos IDs ya vistos recordar por fuente
 STABLE_MODELS = ["gemini-2.5-flash", "gemini-3.5-flash", "gemini-flash-latest"]  # orden de preferencia
 TZ = ZoneInfo("Asia/Jerusalem")
@@ -266,7 +267,7 @@ GLOSARIO:
                 r = requests.post(
                     f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                     headers={"x-goog-api-key": GEMINI_KEY, "Content-Type": "application/json"},
-                    json=req, timeout=75,
+                    json=req, timeout=120,
                 )
             except requests.RequestException as ex:
                 last_err = f"{model}: {ex}"
@@ -404,27 +405,33 @@ def main():
         log(f"Hay {len(candidates)} ítems nuevos; se traducen los {MAX_PER_RUN} más recientes.")
         candidates = candidates[-MAX_PER_RUN:]
 
-    translated_ok = True
-    if candidates:
+    failed_uids = set()
+    sent = skipped = 0
+    t_start = time.time()
+    for start in range(0, len(candidates), BATCH):
+        chunk = candidates[start:start + BATCH]
+        if time.time() - t_start > 9 * 60:  # no pasarse del tiempo máximo de la corrida
+            failed_uids |= {i["uid"] for i in chunk}
+            continue
         try:
-            translations = [fallback(i) for i in candidates] if DRY_RUN and not GEMINI_KEY else translate(candidates)
+            translations = [fallback(i) for i in chunk] if DRY_RUN and not GEMINI_KEY else translate(chunk)
         except Exception as ex:
             errors.append(f"Traducción: falló ({ex})")
-            translated_ok = False
-        if translated_ok:
-            sent = skipped = 0
-            for it, tr in zip(candidates, translations):
-                pub = tr.get("publicar", True)
-                if pub is False or str(pub).strip().lower() in ("false", "no", "0"):
-                    skipped += 1
-                    continue
-                send(format_message(it["src"], it, tr))
-                sent += 1
-            log(f"Enviados: {sent} · Descartados por el filtro o duplicados: {skipped}")
+            failed_uids |= {i["uid"] for i in chunk}  # no se marcan como vistos: se reintentan
+            continue
+        for it, tr in zip(chunk, translations):
+            pub = tr.get("publicar", True)
+            if pub is False or str(pub).strip().lower() in ("false", "no", "0"):
+                skipped += 1
+                continue
+            send(format_message(it["src"], it, tr))
+            sent += 1
+    if candidates:
+        log(f"Enviados: {sent} · Descartados por el filtro o duplicados: {skipped}"
+            + (f" · Pendientes por error: {len(failed_uids)}" if failed_uids else ""))
 
-    if translated_ok:  # si falló la traducción, no marcar nada: se reintenta en la próxima corrida
-        for sid, uids in mark_seen.items():
-            state[sid] = list(state.get(sid, [])) + uids
+    for sid, uids in mark_seen.items():
+        state[sid] = list(state.get(sid, [])) + [u for u in uids if u not in failed_uids]
 
     # avisar por Telegram solo cuando cambia el tipo de error (no cada 10 minutos)
     error_kinds = sorted(e.split(" (")[0] for e in errors)
