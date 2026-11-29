@@ -1,9 +1,8 @@
 name: Mivzakim demo
 
 on:
-  schedule:
-    - cron: "*/10 * * * *"   # cada 10 minutos (GitHub a veces lo atrasa)
-  workflow_dispatch: {}       # botón "Run workflow" para correrlo a mano
+  # El reloj lo maneja cron-job.org (cada 10 min, llama a la API de GitHub).
+  workflow_dispatch: {}       # botón "Run workflow" y llamadas de cron-job.org
 
 permissions:
   contents: write             # para guardar state.json (qué mivzakim ya se mandaron)
