@@ -53,7 +53,7 @@ FIRST_RUN_SEND = 2        # cuando se agrega una fuente nueva, mandar solo sus �
 MAX_PER_RUN = 40          # tope de ítems que se traducen por corrida (el resto se saltea)
 BATCH = 12                # ítems por llamada a Gemini (tandas chicas = respuestas más rápidas)
 SEEN_KEEP = 3000          # cuántos IDs ya vistos recordar por fuente
-STABLE_MODELS = ["gemini-2.5-flash", "gemini-3.5-flash", "gemini-flash-latest"]  # orden de preferencia
+PREFER_LITE = True        # Flash-Lite: 500 pedidos/día gratis (Flash común: solo 20)
 TZ = ZoneInfo("Asia/Jerusalem")
 UA = "Mozilla/5.0 (compatible; KanEspanolDemo/1.0; +https://www.kan.org.il)"
 
@@ -184,14 +184,10 @@ def candidate_models():
     def score(n):
         ver = re.findall(r"gemini-(\d+(?:\.\d+)?)", n)
         v = float(ver[0]) if ver else 0
-        return (("preview" not in n), ("lite" not in n), v, -len(n))
+        lite = "lite" in n
+        return ((lite if PREFER_LITE else not lite), ("preview" not in n), v, -len(n))
 
     names.sort(key=score, reverse=True)
-    # Los Flash más nuevos suelen estar saturados en el plan gratuito: primero los estables.
-    for stable in reversed(STABLE_MODELS):
-        if stable in names:
-            names.remove(stable)
-            names.insert(0, stable)
     if _preferred in names:  # primero el que ya funcionó la vez anterior
         names.remove(_preferred)
         names.insert(0, _preferred)
