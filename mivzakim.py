@@ -146,6 +146,8 @@ def read_source(src):
 # ---------------------------------------------------------------- traducción (Gemini)
 _model_cache = None
 _bad_models = set()   # modelos que fallaron en esta corrida (sin cupo, no existen, etc.)
+_no_thinking_cfg = set()  # modelos que rechazan el ajuste de "pensamiento"
+_preferred = None     # el último modelo que funcionó (se guarda en state.json)
 
 
 def candidate_models():
@@ -175,6 +177,9 @@ def candidate_models():
         return (("preview" not in n), ("lite" not in n), v, -len(n))
 
     names.sort(key=score, reverse=True)
+    if _preferred in names:  # primero el que ya funcionó la vez anterior
+        names.remove(_preferred)
+        names.insert(0, _preferred)
     if not names:
         raise RuntimeError("No encontré un modelo Gemini Flash disponible.")
     _model_cache = names
@@ -183,6 +188,7 @@ def candidate_models():
 
 
 def translate(items, lang):
+    global _preferred
     glossary = GLOSSARY_FILE.read_text(encoding="utf-8") if GLOSSARY_FILE.exists() else ""
     payload = [{"i": n, "titulo": it["title"], "texto": it["body"]} for n, it in enumerate(items)]
     prompt = f"""Sos el editor de Kan en Español, el servicio en español de la radiodifusión pública de Israel.
@@ -214,16 +220,22 @@ MIVZAKIM:
     last_err = None
     tried = 0
     for model in candidate_models():
-        if model in _bad_models or tried >= 5:
+        if model in _bad_models or tried >= 4:
             continue
         tried += 1
-        for attempt in range(2):  # un reintento solo si el servidor está saturado
+        # Traducir no necesita "pensar": apagarlo hace la respuesta mucho más rápida.
+        thinking = {"thinkingBudget": 0} if model.startswith("gemini-2") else {"thinkingLevel": "minimal"}
+        use_thinking_cfg = model not in _no_thinking_cfg
+        for attempt in range(3):
             t0 = time.time()
+            req = json.loads(json.dumps(body))
+            if use_thinking_cfg:
+                req["generationConfig"]["thinkingConfig"] = thinking
             try:
                 r = requests.post(
                     f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                     headers={"x-goog-api-key": GEMINI_KEY, "Content-Type": "application/json"},
-                    json=body, timeout=60,
+                    json=req, timeout=90,
                 )
             except requests.RequestException as ex:
                 last_err = f"{model}: {ex}"
@@ -239,12 +251,17 @@ MIVZAKIM:
                     log("  Gemini", last_err)
                     break
                 log(f"  Traducido con {model} en {time.time() - t0:.0f}s")
+                _preferred = model
                 if isinstance(out, dict):  # a veces lo envuelve: {"mivzakim": [...]}
                     out = next((v for v in out.values() if isinstance(v, list)), [])
                 by_i = {o["i"]: o for o in out if isinstance(o, dict) and "i" in o}
                 return [by_i.get(n, fallback(it)) for n, it in enumerate(items)]
             last_err = f"{model}: {r.status_code} {r.text[:300]}"
             log("  Gemini", last_err)
+            if r.status_code == 400 and use_thinking_cfg:  # el modelo no acepta ese ajuste
+                _no_thinking_cfg.add(model)
+                use_thinking_cfg = False
+                continue
             if r.status_code in (500, 503) and attempt == 0:
                 time.sleep(5)
                 continue
@@ -323,7 +340,9 @@ def main():
             show_chat_ids()
             return
 
+    global _preferred
     state = load_state()
+    _preferred = state.get("_model")
     budget = MAX_PER_RUN
     errors = []
 
@@ -359,6 +378,8 @@ def main():
     error_kinds = sorted(e.split(" (")[0] for e in errors)
     notify = error_kinds and error_kinds != state.get("_errors", [])
     state["_errors"] = error_kinds
+    if _preferred:
+        state["_model"] = _preferred
     save_state(state)
     for err in errors:
         log("ERROR:", err)
