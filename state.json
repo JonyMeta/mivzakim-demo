@@ -33,7 +33,8 @@
   "https://www.ynet.co.il/news/article/hjck3jq1me",
   "https://www.ynet.co.il/news/article/rkakwxqjxl",
   "https://www.ynet.co.il/news/article/sk4islcjqe",
-  "https://www.ynet.co.il/news/article/hk8wdx9kxl"
+  "https://www.ynet.co.il/news/article/hk8wdx9kxl",
+  "https://www.ynet.co.il/news/article/hjhmcg9yqx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -161,7 +162,9 @@
   "https://www.timesofisrael.com/liveblog_entry/asher-joins-yashar-utj-talks-signaling-progress-as-eisenkot-seeks-to-seal-deal-with-haredi-party/",
   "https://www.timesofisrael.com/liveblog_entry/report-some-white-house-officials-feel-netanyahu-trying-to-manipulate-trump-into-oking-iran-strike/",
   "https://www.timesofisrael.com/liveblog_entry/azerbaijan-airlines-flight-to-israel-forced-to-turn-back-after-tunisian-crew-detected-reports/",
-  "https://www.timesofisrael.com/liveblog_entry/report-abbas-doesnt-regret-affirmation-that-hamas-is-terror-org-but-his-circle-calls-for-state-protection/"
+  "https://www.timesofisrael.com/liveblog_entry/report-abbas-doesnt-regret-affirmation-that-hamas-is-terror-org-but-his-circle-calls-for-state-protection/",
+  "https://www.timesofisrael.com/liveblog_entry/bosnia-expels-four-iranians-over-security-concerns-local-media-reports-iran-blames-us/",
+  "https://www.timesofisrael.com/liveblog_entry/yemens-houthis-say-they-attacked-saudi-arabias-jeddah-port/"
  ],
  "_errors": [],
  "maariv": [
@@ -520,7 +523,8 @@
   "https://www.calcalist.co.il/market/article/hjbnt1qkmx",
   "https://www.calcalist.co.il/market/article/skkzocgxqjqg",
   "https://www.calcalist.co.il/local_news/article/rysnfxcy7x",
-  "https://www.calcalistech.com/ctechnews/article/qjc9300o0"
+  "https://www.calcalistech.com/ctechnews/article/qjc9300o0",
+  "https://www.calcalistech.com/ctechnews/article/fu48fn2nd"
  ],
  "_model": "gemini-3.5-flash-lite"
 }
