@@ -145,13 +145,14 @@ def read_source(src):
 
 # ---------------------------------------------------------------- traducción (Gemini)
 _model_cache = None
+_bad_models = set()   # modelos que fallaron en esta corrida (sin cupo, no existen, etc.)
 
 
-def pick_model():
-    """Elige un modelo Flash disponible en la cuenta (los nombres cambian seguido)."""
+def candidate_models():
+    """Lista de modelos Flash disponibles en la cuenta, del preferido al último recurso."""
     global _model_cache
     if GEMINI_MODEL:
-        return GEMINI_MODEL
+        return [GEMINI_MODEL]
     if _model_cache:
         return _model_cache
     r = requests.get(
@@ -176,8 +177,8 @@ def pick_model():
     names.sort(key=score, reverse=True)
     if not names:
         raise RuntimeError("No encontré un modelo Gemini Flash disponible.")
-    _model_cache = names[0]
-    log("Modelo de traducción:", _model_cache)
+    _model_cache = names
+    log("Modelos disponibles, en orden:", ", ".join(names[:6]))
     return _model_cache
 
 
@@ -211,23 +212,44 @@ MIVZAKIM:
         "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"},
     }
     last_err = None
-    for attempt in range(4):
-        r = requests.post(
-            f"https://generativelanguage.googleapis.com/v1beta/models/{pick_model()}:generateContent",
-            headers={"x-goog-api-key": GEMINI_KEY, "Content-Type": "application/json"},
-            json=body, timeout=90,
-        )
-        if r.status_code in (429, 500, 503):
-            last_err = f"{r.status_code}: {r.text[:200]}"
-            time.sleep(10 * (attempt + 1))
+    tried = 0
+    for model in candidate_models():
+        if model in _bad_models or tried >= 5:
             continue
-        r.raise_for_status()
-        text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
-        out = json.loads(text)
-        if isinstance(out, dict):  # a veces lo envuelve: {"mivzakim": [...]}
-            out = next((v for v in out.values() if isinstance(v, list)), [])
-        by_i = {o["i"]: o for o in out if isinstance(o, dict) and "i" in o}
-        return [by_i.get(n, fallback(it)) for n, it in enumerate(items)]
+        tried += 1
+        for attempt in range(2):  # un reintento solo si el servidor está saturado
+            t0 = time.time()
+            try:
+                r = requests.post(
+                    f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                    headers={"x-goog-api-key": GEMINI_KEY, "Content-Type": "application/json"},
+                    json=body, timeout=60,
+                )
+            except requests.RequestException as ex:
+                last_err = f"{model}: {ex}"
+                log("  Gemini", last_err)
+                _bad_models.add(model)
+                break
+            if r.status_code == 200:
+                try:
+                    text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+                    out = json.loads(text)
+                except (KeyError, IndexError, ValueError) as ex:
+                    last_err = f"{model}: respuesta inválida ({ex})"
+                    log("  Gemini", last_err)
+                    break
+                log(f"  Traducido con {model} en {time.time() - t0:.0f}s")
+                if isinstance(out, dict):  # a veces lo envuelve: {"mivzakim": [...]}
+                    out = next((v for v in out.values() if isinstance(v, list)), [])
+                by_i = {o["i"]: o for o in out if isinstance(o, dict) and "i" in o}
+                return [by_i.get(n, fallback(it)) for n, it in enumerate(items)]
+            last_err = f"{model}: {r.status_code} {r.text[:300]}"
+            log("  Gemini", last_err)
+            if r.status_code in (500, 503) and attempt == 0:
+                time.sleep(5)
+                continue
+            _bad_models.add(model)  # 429 sin cupo, 404 no existe, 400/403: probar el siguiente
+            break
     raise RuntimeError(f"Gemini no respondió: {last_err}")
 
 
