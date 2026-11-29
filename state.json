@@ -31,7 +31,8 @@
   "https://www.ynet.co.il/news/article/bkdd9akyml",
   "https://www.ynet.co.il/news/article/rjhz000ykql",
   "https://www.ynet.co.il/news/article/hjck3jq1me",
-  "https://www.ynet.co.il/news/article/rkakwxqjxl"
+  "https://www.ynet.co.il/news/article/rkakwxqjxl",
+  "https://www.ynet.co.il/news/article/sk4islcjqe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -155,7 +156,11 @@
   "https://www.timesofisrael.com/liveblog_entry/court-orders-10-suspects-kept-in-custody-over-settler-attack-on-electric-company-workers-police/",
   "https://www.timesofisrael.com/liveblog_entry/idf-chief-settler-attacks-point-to-breakdown-in-state-governance-involved-soldiers-to-be-discharged/",
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-proposed-alternating-year-by-year-rotation-with-eisenkot-who-rejected-offer-likud-denies-it-report/",
-  "https://www.timesofisrael.com/liveblog_entry/violence-erupts-in-albania-on-second-day-of-anti-government-protests/"
+  "https://www.timesofisrael.com/liveblog_entry/violence-erupts-in-albania-on-second-day-of-anti-government-protests/",
+  "https://www.timesofisrael.com/liveblog_entry/asher-joins-yashar-utj-talks-signaling-progress-as-eisenkot-seeks-to-seal-deal-with-haredi-party/",
+  "https://www.timesofisrael.com/liveblog_entry/report-some-white-house-officials-feel-netanyahu-trying-to-manipulate-trump-into-oking-iran-strike/",
+  "https://www.timesofisrael.com/liveblog_entry/azerbaijan-airlines-flight-to-israel-forced-to-turn-back-after-tunisian-crew-detected-reports/",
+  "https://www.timesofisrael.com/liveblog_entry/report-abbas-doesnt-regret-affirmation-that-hamas-is-terror-org-but-his-circle-calls-for-state-protection/"
  ],
  "_errors": [],
  "maariv": [
@@ -179,7 +184,9 @@
   "1393552",
   "1393555",
   "1393564",
-  "1393573"
+  "1393573",
+  "1393580",
+  "1393581"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -203,7 +210,10 @@
   "f10204e035822a10VgnVCM100000700a10acRCRD",
   "da029bc6d7822a10VgnVCM100000700a10acRCRD",
   "9725b75368822a10VgnVCM200000650a10acRCRD",
-  "939d706fc9822a10VgnVCM200000650a10acRCRD"
+  "939d706fc9822a10VgnVCM200000650a10acRCRD",
+  "bd132f3c7b622a10VgnVCM100000700a10acRCRD",
+  "f1e5706fc9822a10VgnVCM200000650a10acRCRD",
+  "c413c71ae9822a10VgnVCM100000700a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -412,7 +422,17 @@
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/21957492",
   "https://www.israelhayom.co.il/news/politics/article/21959875",
   "https://www.israelhayom.co.il/sport/article/21959820",
-  "https://www.israelhayom.co.il/forreal/localy/article/21959897"
+  "https://www.israelhayom.co.il/forreal/localy/article/21959897",
+  "https://www.israelhayom.co.il/mumlazim/article/21960015",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/21960008",
+  "https://www.israelhayom.co.il/news/politics/article/21960034",
+  "https://www.israelhayom.co.il/news/politics/article/21960053",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/21959622",
+  "https://www.israelhayom.co.il/news/politics/article/21960032",
+  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/21960011",
+  "https://www.israelhayom.co.il/sport/opinions-sport/article/21959763",
+  "https://www.israelhayom.co.il/travel/aviation/article/21960158",
+  "https://www.israelhayom.co.il/news/geopolitics/article/21960135"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -444,7 +464,8 @@
   "https://www.jpost.com/israel-news/defense-news/article-916511",
   "https://www.jpost.com/israel-news/defense-news/article-916514",
   "https://www.jpost.com/israel-news/article-916515",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916517"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916517",
+  "https://www.jpost.com/israel-news/article-916520"
  ],
  "globes": [
   "1001565252",
@@ -494,7 +515,10 @@
   "https://www.calcalist.co.il/local_news/article/bydxsrkyqg",
   "https://www.calcalist.co.il/local_news/article/byili6kyme",
   "https://www.calcalist.co.il/local_news/article/byqzwcfjxg",
-  "https://www.calcalist.co.il/market/article/hjbnt1qkmx"
+  "https://www.calcalist.co.il/market/article/hjbnt1qkmx",
+  "https://www.calcalist.co.il/market/article/skkzocgxqjqg",
+  "https://www.calcalist.co.il/local_news/article/rysnfxcy7x",
+  "https://www.calcalistech.com/ctechnews/article/qjc9300o0"
  ],
  "_model": "gemini-3.5-flash-lite"
 }
