@@ -345,7 +345,9 @@
   "https://www.timesofisrael.com/liveblog_entry/police-parents-arrested-in-probe-of-baby-boys-death-overnight-case-under-gag-order/",
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-calls-on-supporters-to-protest-at-knesset-tomorrow-against-coalition-with-arab-parties/"
  ],
- "_errors": [],
+ "_errors": [
+  "Israel Hayom: no pude leer la fuente"
+ ],
  "maariv": [
   "1393456",
   "1393460",
@@ -454,7 +456,8 @@
   "1393949",
   "1393955",
   "1393965",
-  "1393978"
+  "1393978",
+  "1393992"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -857,7 +860,8 @@
   "https://www.haaretz.co.il/sport/basketball/2026-11-30/ty-article/000001a2-2df3-d839-a9bf-2ffb85620000",
   "https://www.haaretz.co.il/sport/israel-soccer/2026-11-30/ty-article/000001a2-2dfb-d4e3-a3a6-fffb60240000",
   "https://www.haaretz.co.il/news/politi/2026-11-30/ty-article/.premium/000001a2-2e19-d445-a3ab-eebbd04a0000",
-  "https://www.haaretz.co.il/news/law/2026-11-30/ty-article/.premium/000001a2-2ddd-d445-a3ab-efff30720000"
+  "https://www.haaretz.co.il/news/law/2026-11-30/ty-article/.premium/000001a2-2ddd-d445-a3ab-efff30720000",
+  "https://www.haaretz.co.il/news/politi/2026-11-30/ty-article/.premium/000001a2-2dfb-d4e3-a3a6-fffb49f10000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -1297,7 +1301,8 @@
   "https://www.jpost.com/israel-news/culture/article-916660",
   "https://www.jpost.com/israel-news/article-916662",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916663",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916665"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916665",
+  "https://www.jpost.com/israel-news/defense-news/article-916666"
  ],
  "globes": [
   "1001565252",
