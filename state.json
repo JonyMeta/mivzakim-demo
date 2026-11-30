@@ -220,7 +220,8 @@
   "https://www.timesofisrael.com/liveblog_entry/us-forces-strike-iranian-drone-attempting-to-drop-sea-mines-in-strait-of-hormuz/",
   "https://www.timesofisrael.com/liveblog_entry/fort-hood-gunman-due-in-court-for-last-minute-bid-to-stop-us-militarys-first-execution-in-decades/",
   "https://www.timesofisrael.com/liveblog_entry/new-anti-hamas-militia-apparently-established-in-central-gaza/",
-  "https://www.timesofisrael.com/liveblog_entry/teens-aged-14-17-arrested-over-alleged-sexual-assault-of-minor-in-holon/"
+  "https://www.timesofisrael.com/liveblog_entry/teens-aged-14-17-arrested-over-alleged-sexual-assault-of-minor-in-holon/",
+  "https://www.timesofisrael.com/liveblog_entry/iraq-hands-life-terms-to-7-french-nationals-over-isis-membership/"
  ],
  "_errors": [],
  "maariv": [
@@ -479,7 +480,9 @@
   "https://www.haaretz.co.il/blogs/itamarzohar/2026-11-30/ty-article/000001a2-22a7-d0a2-afb7-72bfc4c40000",
   "https://www.haaretz.co.il/news/politics/2026-11-30/ty-article/000001a2-2a77-df92-a1ff-7bffc8a10000",
   "https://www.haaretz.co.il/news/law/2026-11-30/ty-article/000001a2-2b26-d839-a9bf-2f2ed3780000",
-  "https://www.haaretz.co.il/sport/other/2026-11-30/ty-article/000001a2-2b17-d4e3-a3a6-fb3f7c0f0000"
+  "https://www.haaretz.co.il/sport/other/2026-11-30/ty-article/000001a2-2b17-d4e3-a3a6-fb3f7c0f0000",
+  "https://www.haaretz.co.il/gallery/theater/2026-11-30/ty-article/000001a2-2b37-de44-abbe-fb3fb3b30000",
+  "https://www.haaretz.co.il/news/law/2026-11-30/ty-article/000001a2-2b31-d445-a3ab-efbb60280000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -644,7 +647,12 @@
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/21961179",
   "https://www.israelhayom.co.il/sport/world-basketball/article/21961197",
   "https://www.israelhayom.co.il/news/crime/article/21961257",
-  "https://www.israelhayom.co.il/culture/tv/article/21961207"
+  "https://www.israelhayom.co.il/culture/tv/article/21961207",
+  "https://www.israelhayom.co.il/news/politics/article/21961324",
+  "https://www.israelhayom.co.il/culture/tv/article/21961322",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/21961259",
+  "https://www.israelhayom.co.il/news/local/article/21961383",
+  "https://www.israelhayom.co.il/news/local/article/21961299"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -776,9 +784,11 @@
   "https://www.calcalist.co.il/shopping/article/hjj79kcyxe",
   "https://www.calcalist.co.il/local_news/car/article/hyxm11qc17g",
   "https://www.calcalist.co.il/calcalistech/article/sy00u55jme",
-  "https://www.calcalist.co.il/style/article/bjwguqqj7e"
+  "https://www.calcalist.co.il/style/article/bjwguqqj7e",
+  "https://www.calcalist.co.il/local_news/article/hkyorcqkxl",
+  "https://www.calcalist.co.il/market/article/p6gywfmr4"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
