@@ -103,7 +103,8 @@
   "https://www.ynet.co.il/news/article/byorqjiyqx",
   "https://www.ynet.co.il/news/article/bjs901jjqe",
   "https://www.ynet.co.il/news/article/rjbabgojxg",
-  "https://www.ynet.co.il/news/article/rk9o7gsyme"
+  "https://www.ynet.co.il/news/article/rk9o7gsyme",
+  "https://www.ynet.co.il/news/article/s1t7hxskme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -280,7 +281,8 @@
   "https://www.timesofisrael.com/liveblog_entry/golan-gadi-you-have-my-full-backing-its-time-to-declare-a-government-of-change-and-repair/",
   "https://www.timesofisrael.com/liveblog_entry/man-charged-with-murdering-wife-after-abusing-her-for-22-years-of-marriage/",
   "https://www.timesofisrael.com/liveblog_entry/liberman-ball-is-in-washingtons-court-on-potential-iran-strikes/",
-  "https://www.timesofisrael.com/liveblog_entry/joint-lists-jabareen-pushes-to-end-netanyahu-government-this-week-calls-for-equality-and-peace/"
+  "https://www.timesofisrael.com/liveblog_entry/joint-lists-jabareen-pushes-to-end-netanyahu-government-this-week-calls-for-equality-and-peace/",
+  "https://www.timesofisrael.com/liveblog_entry/france-appeals-court-confirms-sarkozy-guilty-in-libya-financing-case/"
  ],
  "_errors": [],
  "maariv": [
@@ -675,7 +677,8 @@
   "https://www.haaretz.co.il/news/world/europe/2026-11-30/ty-article/.premium/000001a2-2c3f-df92-a1ff-7dff9da40000",
   "https://www.haaretz.co.il/gallery/music/2026-11-30/ty-article/000001a2-2c5b-d533-a5fa-eedbdbda0000",
   "https://www.haaretz.co.il/news/politi/2026-11-30/ty-article/000001a2-2c5f-d4e3-a3a6-ff7fb1ac0000",
-  "https://www.haaretz.co.il/travel/2026-11-30/ty-article-magazine/.premium/000001a2-0df3-d3f7-a5ef-3df785d10000"
+  "https://www.haaretz.co.il/travel/2026-11-30/ty-article-magazine/.premium/000001a2-0df3-d3f7-a5ef-3df785d10000",
+  "https://www.haaretz.co.il/news/world/europe/2026-11-30/ty-article/.premium/000001a2-2c87-df92-a1ff-7def88be0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -957,7 +960,9 @@
   "https://www.israelhayom.co.il/travel/tourism-news/article/21964490",
   "https://www.israelhayom.co.il/food/article/21964807",
   "https://www.israelhayom.co.il/sport/world-soccer/article/21964399",
-  "https://www.israelhayom.co.il/culture/tv/article/21964504"
+  "https://www.israelhayom.co.il/culture/tv/article/21964504",
+  "https://www.israelhayom.co.il/news/local/article/21964058",
+  "https://www.israelhayom.co.il/news/politics/article/21964960"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -1168,7 +1173,7 @@
   "https://www.calcalist.co.il/calcalistech/article/r1ks1gs1xl",
   "https://www.calcalist.co.il/calcalistech/article/by3jfyokqx"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
