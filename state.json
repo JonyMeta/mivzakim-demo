@@ -67,7 +67,8 @@
   "https://www.ynet.co.il/news/article/synrmc517l",
   "https://www.ynet.co.il/news/article/by9h0055k7x",
   "https://www.ynet.co.il/news/article/bjqsyqq1ml",
-  "https://www.ynet.co.il/news/article/rjqts59jqe"
+  "https://www.ynet.co.il/news/article/rjqts59jqe",
+  "https://www.ynet.co.il/news/article/sj2nj59j7e"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -274,7 +275,8 @@
   "1393662",
   "1393663",
   "1393664",
-  "1393665"
+  "1393665",
+  "1393666"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -476,7 +478,8 @@
   "https://www.haaretz.co.il/sport/nba/2026-11-30/ty-article/000001a2-2a86-d445-a3ab-eebfd14e0000",
   "https://www.haaretz.co.il/blogs/itamarzohar/2026-11-30/ty-article/000001a2-22a7-d0a2-afb7-72bfc4c40000",
   "https://www.haaretz.co.il/news/politics/2026-11-30/ty-article/000001a2-2a77-df92-a1ff-7bffc8a10000",
-  "https://www.haaretz.co.il/news/law/2026-11-30/ty-article/000001a2-2b26-d839-a9bf-2f2ed3780000"
+  "https://www.haaretz.co.il/news/law/2026-11-30/ty-article/000001a2-2b26-d839-a9bf-2f2ed3780000",
+  "https://www.haaretz.co.il/sport/other/2026-11-30/ty-article/000001a2-2b17-d4e3-a3a6-fb3f7c0f0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -775,7 +778,7 @@
   "https://www.calcalist.co.il/calcalistech/article/sy00u55jme",
   "https://www.calcalist.co.il/style/article/bjwguqqj7e"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
