@@ -771,7 +771,8 @@
   "https://www.haaretz.co.il/news/weather/2026-11-30/ty-article/.premium/000001a2-2ccc-d4e3-a3a6-ffeff85c0000",
   "https://www.haaretz.co.il/news/world/europe/2026-11-30/ty-article-magazine/.premium/000001a2-2cd4-d763-a5aa-6cfce8430000",
   "https://www.haaretz.co.il/debate/2026-11-30/ty-article-magazine/000001a2-2806-dd41-a1fa-797f1d030000",
-  "https://www.haaretz.co.il/opinions/2026-11-30/ty-article-opinion/.premium/000001a2-2cca-df92-a1ff-7def59580000"
+  "https://www.haaretz.co.il/opinions/2026-11-30/ty-article-opinion/.premium/000001a2-2cca-df92-a1ff-7def59580000",
+  "https://www.haaretz.co.il/news/politics/2026-11-30/ty-article/.premium/000001a2-2ce3-d445-a3ab-eefb4c020000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -1167,7 +1168,9 @@
   "https://www.jpost.com/israel-news/article-916597",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916627",
   "https://www.jpost.com/israel-news/culture/article-916628",
-  "https://www.jpost.com/israel-news/culture/article-916630"
+  "https://www.jpost.com/israel-news/culture/article-916630",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916637",
+  "https://www.jpost.com/israel-news/article-916638"
  ],
  "globes": [
   "1001565252",
@@ -1233,7 +1236,8 @@
   "1001565623",
   "1001565593",
   "1001565652",
-  "1001565591"
+  "1001565591",
+  "1001565649"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -1345,7 +1349,8 @@
   "https://www.calcalist.co.il/local_news/article/s1jh11gojxg",
   "https://www.calcalist.co.il/market/article/sjwcxqjj7x",
   "https://www.calcalist.co.il/local_news/article/bju7gmj1xe",
-  "https://www.calcalist.co.il/local_news/article/syfzv7sk7l"
+  "https://www.calcalist.co.il/local_news/article/syfzv7sk7l",
+  "https://www.calcalist.co.il/calcalistech/article/b1yoj7jj7x"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
