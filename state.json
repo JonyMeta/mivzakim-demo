@@ -275,7 +275,8 @@
   "https://www.timesofisrael.com/liveblog_entry/man-indicted-after-allegedly-telling-ai-chatbot-he-wants-to-kill-his-wife/",
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-reportedly-tried-to-convince-eisenkot-yesterday-to-agree-to-an-immediate-iran-strike-pms-office-issues-denial/",
   "https://www.timesofisrael.com/liveblog_entry/liberman-rules-out-unity-government-our-main-goal-is-to-end-the-netanyahu-era/",
-  "https://www.timesofisrael.com/liveblog_entry/golan-gadi-you-have-my-full-backing-its-time-to-declare-a-government-of-change-and-repair/"
+  "https://www.timesofisrael.com/liveblog_entry/golan-gadi-you-have-my-full-backing-its-time-to-declare-a-government-of-change-and-repair/",
+  "https://www.timesofisrael.com/liveblog_entry/man-charged-with-murdering-wife-after-abusing-her-for-22-years-of-marriage/"
  ],
  "_errors": [],
  "maariv": [
@@ -361,7 +362,8 @@
   "1393832",
   "1393833",
   "1393834",
-  "1393836"
+  "1393836",
+  "1393838"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -1043,7 +1045,8 @@
   "1001565503",
   "1001565539",
   "1001565541",
-  "1001565537"
+  "1001565537",
+  "1001565550"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -1140,9 +1143,10 @@
   "https://www.calcalist.co.il/local_news/article/bkbikls1qg",
   "https://www.calcalist.co.il/local_news/article/bk1100akjkxg",
   "https://www.calcalist.co.il/local_news/article/rjubxc9y7x",
-  "https://www.calcalist.co.il/calcalistech/article/r1ks1gs1xl"
+  "https://www.calcalist.co.il/calcalistech/article/r1ks1gs1xl",
+  "https://www.calcalist.co.il/calcalistech/article/by3jfyokqx"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
