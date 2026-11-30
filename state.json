@@ -130,7 +130,8 @@
   "https://www.ynet.co.il/news/article/rktnwmsjqg",
   "https://www.ynet.co.il/news/article/hy4837ijxx",
   "https://www.ynet.co.il/news/article/h1ou74iymx",
-  "https://www.ynet.co.il/news/article/hjsx4nsj7g"
+  "https://www.ynet.co.il/news/article/hjsx4nsj7g",
+  "https://www.ynet.co.il/news/article/b1rarnskml"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -326,7 +327,8 @@
   "https://www.timesofisrael.com/liveblog_entry/bennett-says-byachad-agrees-with-yashar-on-90-of-issues-awaits-haredi-draft-plan/",
   "https://www.timesofisrael.com/liveblog_entry/mladenov-israel-must-stop-airstrikes-hamas-must-stop-digging-tunnels-using-hospitals-for-cover/",
   "https://www.timesofisrael.com/liveblog_entry/reports-girl-and-woman-killed-17-wounded-in-strike-in-southern-gaza/",
-  "https://www.timesofisrael.com/liveblog_entry/ex-pm-olmert-assists-palestinians-in-harvesting-olives-in-the-west-bank/"
+  "https://www.timesofisrael.com/liveblog_entry/ex-pm-olmert-assists-palestinians-in-harvesting-olives-in-the-west-bank/",
+  "https://www.timesofisrael.com/liveblog_entry/lawyer-for-palestinian-terror-suspect-arrested-after-shouting-match-with-ben-gvir/"
  ],
  "_errors": [],
  "maariv": [
@@ -1270,7 +1272,8 @@
   "1001565591",
   "1001565649",
   "1001565615",
-  "1001565653"
+  "1001565653",
+  "1001565658"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -1384,7 +1387,9 @@
   "https://www.calcalist.co.il/local_news/article/bju7gmj1xe",
   "https://www.calcalist.co.il/local_news/article/syfzv7sk7l",
   "https://www.calcalist.co.il/calcalistech/article/b1yoj7jj7x",
-  "https://www.calcalist.co.il/local_news/article/b1odsfij7g"
+  "https://www.calcalist.co.il/local_news/article/b1odsfij7g",
+  "https://www.calcalistech.com/ctechnews/article/qudsw9uqz",
+  "https://www.calcalist.co.il/calcalistech/article/rkgqleiymg"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
@@ -1483,6 +1488,7 @@
   "2026-11-30 17:39 הוסר החשד לחדירת מחבלים בתקוע שבגוש עציון",
   "2026-11-30 18:00 דיווח: נתניהו ניסה להשיג מאיזנקוט תמיכה לתקיפה באיראן כבר השבוע",
   "2026-11-30 18:12 בנט: סיכמנו מ-90% מהנושאים עם ישר, מחכים למתווה הגיוס",
-  "2026-11-30 18:17 מלאדנוב: התשובה לחששות הביטחוניים של ישראל - העברת השלטון בסמכות מועצת השלום"
+  "2026-11-30 18:17 מלאדנוב: התשובה לחששות הביטחוניים של ישראל - העברת השלטון בסמכות מועצת השלום",
+  "2026-11-30 19:35 מעצרם של 9 הנערים החשודים באונס קטינה הוארך עד ליום רביעי , חשוד נוסף שוחרר למעצר בית"
  ]
 }
