@@ -134,7 +134,8 @@
   "https://www.ynet.co.il/news/article/b1rarnskml",
   "https://www.ynet.co.il/news/article/b1qetnsyqg",
   "https://www.ynet.co.il/news/article/r1gkghokme",
-  "https://www.ynet.co.il/news/article/hjhfbbi1mx"
+  "https://www.ynet.co.il/news/article/hjhfbbi1mx",
+  "https://www.ynet.co.il/news/article/hk4pfbi1xx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -334,7 +335,8 @@
   "https://www.timesofisrael.com/liveblog_entry/lawyer-for-palestinian-terror-suspect-arrested-after-shouting-match-with-ben-gvir/",
   "https://www.timesofisrael.com/liveblog_entry/german-police-arrest-jordanian-student-for-threatening-christmas-market/",
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-pushes-back-on-mladenovs-call-for-israel-to-stop-assassinating-hamas-operatives/",
-  "https://www.timesofisrael.com/liveblog_entry/court-rejects-police-bid-to-keep-hilltop-news-terror-incitement-suspects-in-custody/"
+  "https://www.timesofisrael.com/liveblog_entry/court-rejects-police-bid-to-keep-hilltop-news-terror-incitement-suspects-in-custody/",
+  "https://www.timesofisrael.com/liveblog_entry/utj-figure-said-to-tell-eisenkot-party-will-not-abstain-in-vote-on-coalition-government/"
  ],
  "_errors": [],
  "maariv": [
@@ -443,7 +445,8 @@
   "1393943",
   "1393945",
   "1393949",
-  "1393955"
+  "1393955",
+  "1393965"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -638,7 +641,8 @@
   "d0075b839ac22a10VgnVCM200000650a10acRCRD",
   "52e06f3f6cd22a10VgnVCM100000700a10acRCRD",
   "19716f3f6cd22a10VgnVCM100000700a10acRCRD",
-  "25186f3f6cd22a10VgnVCM100000700a10acRCRD"
+  "25186f3f6cd22a10VgnVCM100000700a10acRCRD",
+  "f2c76f3f6cd22a10VgnVCM100000700a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -1438,7 +1442,9 @@
   "https://www.calcalistech.com/ctechnews/article/qudsw9uqz",
   "https://www.calcalist.co.il/calcalistech/article/rkgqleiymg",
   "https://www.calcalist.co.il/real-estate/article/s1x11l7sk7x",
-  "https://www.calcalist.co.il/real-estate/article/hywqsbjkqe"
+  "https://www.calcalist.co.il/real-estate/article/hywqsbjkqe",
+  "https://www.calcalistech.com/ctechnews/article/38rhla9bb",
+  "https://www.calcalist.co.il/world_news/article/h1lkjxj1ql"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
