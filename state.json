@@ -95,7 +95,8 @@
   "https://www.ynet.co.il/news/article/r1ea3a9yme",
   "https://www.ynet.co.il/news/article/rk6t60qkxe",
   "https://www.ynet.co.il/news/article/skurxkokql",
-  "https://www.ynet.co.il/news/article/b1oefkiyqe"
+  "https://www.ynet.co.il/news/article/b1oefkiyqe",
+  "https://www.ynet.co.il/news/article/ry00eq1jjxe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -266,7 +267,8 @@
   "https://www.timesofisrael.com/liveblog_entry/knesset-panel-advances-repeal-of-law-that-politicized-judicial-appointments/",
   "https://www.timesofisrael.com/liveblog_entry/french-court-finds-eu-lawmaker-guilty-of-promoting-terrorism-for-quoting-perpetrator-of-1972-lod-airport-attack/",
   "https://www.timesofisrael.com/liveblog_entry/backing-trump-eisenkots-party-says-iran-strike-shouldnt-happen-before-government-in-place/",
-  "https://www.timesofisrael.com/liveblog_entry/man-indicted-after-allegedly-telling-ai-chatbot-he-wants-to-kill-his-wife/"
+  "https://www.timesofisrael.com/liveblog_entry/man-indicted-after-allegedly-telling-ai-chatbot-he-wants-to-kill-his-wife/",
+  "https://www.timesofisrael.com/liveblog_entry/netanyahu-reportedly-tried-to-convince-eisenkot-yesterday-to-agree-to-an-immediate-iran-strike-pms-office-issues-denial/"
  ],
  "_errors": [],
  "maariv": [
@@ -635,7 +637,8 @@
   "https://www.haaretz.co.il/news/world/asia/2026-11-30/ty-article/.premium/000001a2-2c1e-d763-a5aa-6cbe4ba00000",
   "https://www.haaretz.co.il/news/politics/2026-11-30/ty-article/.premium/000001a2-2baa-d445-a3ab-efbb80d30000",
   "https://www.haaretz.co.il/food/nuritpeled/2026-11-30/ty-article-recipe/000001a2-2761-d62c-adb7-2f6f55f30000",
-  "https://www.haaretz.co.il/news/law/netanyahutrial/2026-11-30/ty-article/.premium/000001a2-2bfe-d4e3-a3a6-fbff7b400000"
+  "https://www.haaretz.co.il/news/law/netanyahutrial/2026-11-30/ty-article/.premium/000001a2-2bfe-d4e3-a3a6-fbff7b400000",
+  "https://www.haaretz.co.il/sport/other/2026-11-30/ty-article-magazine/.premium/000001a2-28f6-d445-a3ab-eeff27910000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -882,7 +885,24 @@
   "https://www.israelhayom.co.il/culture/tv/article/21963365",
   "https://www.israelhayom.co.il/lifestyle/article/21963610",
   "https://www.israelhayom.co.il/news/local/article/21963799",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/21963337"
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/21963337",
+  "https://www.israelhayom.co.il/forreal/localy/article/21963727",
+  "https://www.israelhayom.co.il/travel/aviation/article/21963918",
+  "https://www.israelhayom.co.il/business/consumers/article/21963822",
+  "https://www.israelhayom.co.il/lifestyle/design/article/21963836",
+  "https://www.israelhayom.co.il/news/politics/article/21963939",
+  "https://www.israelhayom.co.il/lifestyle/article/21962531",
+  "https://www.israelhayom.co.il/desk-news/article/21963814",
+  "https://www.israelhayom.co.il/culture/films/article/21963359",
+  "https://www.israelhayom.co.il/culture/music/article/21963962",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/21964067",
+  "https://www.israelhayom.co.il/business/real-estate/article/21964126",
+  "https://www.israelhayom.co.il/news/welfare/article/21963744",
+  "https://www.israelhayom.co.il/news/crime/article/21963569",
+  "https://www.israelhayom.co.il/business/consumers/article/21963886",
+  "https://www.israelhayom.co.il/culture/article/21963860",
+  "https://www.israelhayom.co.il/tech/archaeology/article/21964095",
+  "https://www.israelhayom.co.il/food/recommendations/article/21963972"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -1071,9 +1091,12 @@
   "https://www.calcalist.co.il/market/article/dyheb0crs",
   "https://www.calcalist.co.il/world_news/article/r10zwrc1qe",
   "https://www.calcalist.co.il/style/article/by00vwyj17l",
-  "https://www.calcalist.co.il/local_news/article/bjigykok7l"
+  "https://www.calcalist.co.il/local_news/article/bjigykok7l",
+  "https://www.calcalist.co.il/calcalistech/article/byw25tfjql",
+  "https://www.calcalist.co.il/world_news/article/bk00omys1qe",
+  "https://www.calcalist.co.il/local_news/article/hjr54ks1xl"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
