@@ -394,7 +394,8 @@
   "1393861",
   "1393862",
   "1393875",
-  "1393881"
+  "1393881",
+  "1393887"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -554,7 +555,8 @@
   "cfbc1fc25dc22a10VgnVCM100000700a10acRCRD",
   "e2bc1fc25dc22a10VgnVCM100000700a10acRCRD",
   "005c22e1adc22a10VgnVCM200000650a10acRCRD",
-  "6be035f699c22a10VgnVCM200000650a10acRCRD"
+  "6be035f699c22a10VgnVCM200000650a10acRCRD",
+  "23d822e1adc22a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -1028,7 +1030,17 @@
   "https://www.israelhayom.co.il/culture/tv/article/21964983",
   "https://www.israelhayom.co.il/lifestyle/wellness/article/21962890",
   "https://www.israelhayom.co.il/travel/tourism-news/article/21965572",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/21965868"
+  "https://www.israelhayom.co.il/sport/world-soccer/article/21965868",
+  "https://www.israelhayom.co.il/news/crime/article/21966008",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/21965947",
+  "https://www.israelhayom.co.il/sport/other-sports/article/21964915",
+  "https://www.israelhayom.co.il/food/food-news/article/21733543",
+  "https://www.israelhayom.co.il/culture/tv/article/21966010",
+  "https://www.israelhayom.co.il/tech/animals/article/21965718",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/21966101",
+  "https://www.israelhayom.co.il/forreal/localy/article/21965891",
+  "https://www.israelhayom.co.il/tech/research/article/21965960",
+  "https://www.israelhayom.co.il/news/defense/article/21965715"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -1146,7 +1158,10 @@
   "1001565561",
   "1001565563",
   "1001565540",
-  "1001565568"
+  "1001565568",
+  "1001565581",
+  "1001565571",
+  "1001565588"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -1252,7 +1267,8 @@
   "https://www.calcalist.co.il/market/article/hksiolskqe",
   "https://www.calcalist.co.il/shopping/article/hksiolskqe",
   "https://www.calcalist.co.il/real-estate/article/h1pnnbokmx",
-  "https://www.calcalist.co.il/market/article/r1zt5wiy7g"
+  "https://www.calcalist.co.il/market/article/r1zt5wiy7g",
+  "https://www.calcalist.co.il/local_news/article/hkoxq11iy7e"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
