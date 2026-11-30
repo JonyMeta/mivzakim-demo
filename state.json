@@ -564,7 +564,9 @@
   "6be035f699c22a10VgnVCM200000650a10acRCRD",
   "23d822e1adc22a10VgnVCM200000650a10acRCRD",
   "2984b22dcec22a10VgnVCM100000700a10acRCRD",
-  "50bc8b6dbfc22a10VgnVCM100000700a10acRCRD"
+  "50bc8b6dbfc22a10VgnVCM100000700a10acRCRD",
+  "f7917d60cfc22a10VgnVCM200000650a10acRCRD",
+  "1f817d60cfc22a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -732,7 +734,9 @@
   "https://www.haaretz.co.il/news/2026-11-30/ty-article/000001a2-2cba-d4e3-a3a6-ffbbe62f0000",
   "https://www.haaretz.co.il/digital/podcast/2026-11-30/ty-article-podcast/000001a2-2be2-d445-a3ab-effbd2760000",
   "https://www.haaretz.co.il/news/politi/2026-11-30/ty-article/000001a2-2cba-d4e3-a3a6-ffbbe62f0000",
-  "https://www.haaretz.co.il/news/weather/2026-11-30/ty-article/.premium/000001a2-2ccc-d4e3-a3a6-ffeff85c0000"
+  "https://www.haaretz.co.il/news/weather/2026-11-30/ty-article/.premium/000001a2-2ccc-d4e3-a3a6-ffeff85c0000",
+  "https://www.haaretz.co.il/news/world/europe/2026-11-30/ty-article-magazine/.premium/000001a2-2cd4-d763-a5aa-6cfce8430000",
+  "https://www.haaretz.co.il/debate/2026-11-30/ty-article-magazine/000001a2-2806-dd41-a1fa-797f1d030000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -1111,7 +1115,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916604",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916609",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916614",
-  "https://www.jpost.com/israel-news/article-916597"
+  "https://www.jpost.com/israel-news/article-916597",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916627"
  ],
  "globes": [
   "1001565252",
@@ -1281,7 +1286,8 @@
   "https://www.calcalist.co.il/real-estate/article/h1pnnbokmx",
   "https://www.calcalist.co.il/market/article/r1zt5wiy7g",
   "https://www.calcalist.co.il/local_news/article/hkoxq11iy7e",
-  "https://www.calcalist.co.il/local_news/article/r1yqkwsj7g"
+  "https://www.calcalist.co.il/local_news/article/r1yqkwsj7g",
+  "https://www.calcalist.co.il/local_news/article/s1jh11gojxg"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
