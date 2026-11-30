@@ -119,7 +119,9 @@
   "https://www.ynet.co.il/news/article/byud6wikml",
   "https://www.ynet.co.il/news/article/byim011j1xl",
   "https://www.ynet.co.il/news/article/skvuezjkqe",
-  "https://www.ynet.co.il/news/article/skj6lzoyqx"
+  "https://www.ynet.co.il/news/article/skj6lzoyqx",
+  "https://www.ynet.co.il/news/article/r1kwzfsyme",
+  "https://www.ynet.co.il/news/article/ryd8xmsjxl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1048,7 +1050,9 @@
   "https://www.israelhayom.co.il/lifestyle/relationship/article/21966101",
   "https://www.israelhayom.co.il/forreal/localy/article/21965891",
   "https://www.israelhayom.co.il/tech/research/article/21965960",
-  "https://www.israelhayom.co.il/news/defense/article/21965715"
+  "https://www.israelhayom.co.il/news/defense/article/21965715",
+  "https://www.israelhayom.co.il/news/law/article/21965993",
+  "https://www.israelhayom.co.il/news/crime/article/21966206"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -1276,7 +1280,8 @@
   "https://www.calcalist.co.il/shopping/article/hksiolskqe",
   "https://www.calcalist.co.il/real-estate/article/h1pnnbokmx",
   "https://www.calcalist.co.il/market/article/r1zt5wiy7g",
-  "https://www.calcalist.co.il/local_news/article/hkoxq11iy7e"
+  "https://www.calcalist.co.il/local_news/article/hkoxq11iy7e",
+  "https://www.calcalist.co.il/local_news/article/r1yqkwsj7g"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
@@ -1369,6 +1374,7 @@
   "2026-11-30 16:07 איזנקוט: \"הצעת הליכוד אינה אחדות. מצפה ממי שרואה עצמו חלק ממפלגות השינוי לגלות אחריות\"",
   "2026-11-30 16:09 צרפת: 5 שנות מאסר נגזרו על הנשיא לשעבר סרקוזי בשל פרשת מימון הבחירות בלוב שרקם עם קדאפי",
   "2026-11-30 16:09 5 שנות מאסר לנשיא צרפת לשעבר סרקוזי, שהורשע בניסיון גיוס מימון לקמפיין הבחירות שלו מלוב",
-  "2026-11-30 17:11 בליכוד עונים לאינזקוט: \"הוא משקר, הוא הציג עמדות בלי פתח למו\"מ ובלי רצון להגיע לפשרות\""
+  "2026-11-30 17:11 בליכוד עונים לאינזקוט: \"הוא משקר, הוא הציג עמדות בלי פתח למו\"מ ובלי רצון להגיע לפשרות\"",
+  "2026-11-30 16:18 המשימות הראשונות של הכוח הרב-לאומי בעזה: תשתיות לפירוק חמאס מנשק ואבטחת מתקנים וצירים"
  ]
 }
