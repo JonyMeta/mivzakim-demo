@@ -297,11 +297,10 @@
   "https://www.timesofisrael.com/liveblog_entry/smotrich-blasts-ag-over-e1-intervention-urges-eisenkot-bloc-mks-to-block-minority-government/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-says-talks-with-likud-at-an-impasse-calls-on-bennett-to-rise-to-the-occasion/",
   "https://www.timesofisrael.com/liveblog_entry/isf-forces-to-be-based-in-rafah-will-focus-initially-on-prep-for-demilitarization-says-official/",
-  "https://www.timesofisrael.com/liveblog_entry/huckabee-meets-new-knesset-speaker-kahana-who-vows-to-strengthen-israel-support-in-congress/"
+  "https://www.timesofisrael.com/liveblog_entry/huckabee-meets-new-knesset-speaker-kahana-who-vows-to-strengthen-israel-support-in-congress/",
+  "https://www.timesofisrael.com/liveblog_entry/lebanon-arrests-syrian-ex-general-wanted-by-france-says-security-official/"
  ],
- "_errors": [
-  "Globes: no pude leer la fuente"
- ],
+ "_errors": [],
  "maariv": [
   "1393456",
   "1393460",
@@ -390,7 +389,8 @@
   "1393840",
   "1393861",
   "1393862",
-  "1393875"
+  "1393875",
+  "1393881"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -549,7 +549,8 @@
   "77d43dca2ac22a10VgnVCM100000700a10acRCRD",
   "cfbc1fc25dc22a10VgnVCM100000700a10acRCRD",
   "e2bc1fc25dc22a10VgnVCM100000700a10acRCRD",
-  "005c22e1adc22a10VgnVCM200000650a10acRCRD"
+  "005c22e1adc22a10VgnVCM200000650a10acRCRD",
+  "6be035f699c22a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -1246,7 +1247,8 @@
   "https://www.calcalist.co.il/local_news/article/rjbabcqjme",
   "https://www.calcalist.co.il/market/article/hksiolskqe",
   "https://www.calcalist.co.il/shopping/article/hksiolskqe",
-  "https://www.calcalist.co.il/real-estate/article/h1pnnbokmx"
+  "https://www.calcalist.co.il/real-estate/article/h1pnnbokmx",
+  "https://www.calcalist.co.il/market/article/r1zt5wiy7g"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
