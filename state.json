@@ -317,7 +317,8 @@
   "https://www.timesofisrael.com/liveblog_entry/residents-of-tekoa-settlement-warned-to-seek-safety-amid-infiltration-warning/",
   "https://www.timesofisrael.com/liveblog_entry/residents-of-tekoa-given-all-clear-following-suspected-infiltration-alert/",
   "https://www.timesofisrael.com/liveblog_entry/hundreds-of-holocaust-historians-back-scholar-who-took-fire-for-penn-state-decolonizing-lecture/",
-  "https://www.timesofisrael.com/liveblog_entry/top-board-of-peace-official-israeli-decision-brings-us-closer-to-demilitarizing-gaza/"
+  "https://www.timesofisrael.com/liveblog_entry/top-board-of-peace-official-israeli-decision-brings-us-closer-to-demilitarizing-gaza/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-confirms-doubling-border-police-forces-tasked-with-combating-settler-violence-in-west-bank/"
  ],
  "_errors": [],
  "maariv": [
@@ -1094,7 +1095,9 @@
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/21966552",
   "https://www.israelhayom.co.il/travel/aviation/article/21966739",
   "https://www.israelhayom.co.il/news/world-news/europe/article/21966774",
-  "https://www.israelhayom.co.il/news/crime/article/21966665"
+  "https://www.israelhayom.co.il/news/crime/article/21966665",
+  "https://www.israelhayom.co.il/travel/aviation/article/21966186",
+  "https://www.israelhayom.co.il/news/trending-online/article/21966667"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -1330,7 +1333,8 @@
   "https://www.calcalist.co.il/local_news/article/hkoxq11iy7e",
   "https://www.calcalist.co.il/local_news/article/r1yqkwsj7g",
   "https://www.calcalist.co.il/local_news/article/s1jh11gojxg",
-  "https://www.calcalist.co.il/market/article/sjwcxqjj7x"
+  "https://www.calcalist.co.il/market/article/sjwcxqjj7x",
+  "https://www.calcalist.co.il/local_news/article/bju7gmj1xe"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
