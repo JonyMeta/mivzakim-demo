@@ -293,7 +293,8 @@
   "https://www.timesofisrael.com/liveblog_entry/france-appeals-court-confirms-sarkozy-guilty-in-libya-financing-case/",
   "https://www.timesofisrael.com/liveblog_entry/hamas-chief-says-group-will-continue-project-of-jihad-after-israel-approves-isf-entry-to-gaza/",
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-congratulates-feijoo-on-winning-spanish-elections/",
-  "https://www.timesofisrael.com/liveblog_entry/smotrich-blasts-ag-over-e1-intervention-urges-eisenkot-bloc-mks-to-block-minority-government/"
+  "https://www.timesofisrael.com/liveblog_entry/smotrich-blasts-ag-over-e1-intervention-urges-eisenkot-bloc-mks-to-block-minority-government/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-says-talks-with-likud-at-an-impasse-calls-on-bennett-to-rise-to-the-occasion/"
  ],
  "_errors": [],
  "maariv": [
@@ -539,7 +540,9 @@
   "fddc8beafac22a10VgnVCM200000650a10acRCRD",
   "f8428beafac22a10VgnVCM200000650a10acRCRD",
   "5c3d3b3d0cc22a10VgnVCM200000650a10acRCRD",
-  "77d43dca2ac22a10VgnVCM100000700a10acRCRD"
+  "77d43dca2ac22a10VgnVCM100000700a10acRCRD",
+  "cfbc1fc25dc22a10VgnVCM100000700a10acRCRD",
+  "e2bc1fc25dc22a10VgnVCM100000700a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -1012,7 +1015,8 @@
   "https://www.israelhayom.co.il/sport/offside/article/21963427",
   "https://www.israelhayom.co.il/culture/tv/article/21964983",
   "https://www.israelhayom.co.il/lifestyle/wellness/article/21962890",
-  "https://www.israelhayom.co.il/travel/tourism-news/article/21965572"
+  "https://www.israelhayom.co.il/travel/tourism-news/article/21965572",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/21965868"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -1235,7 +1239,7 @@
   "https://www.calcalist.co.il/market/article/hksiolskqe",
   "https://www.calcalist.co.il/shopping/article/hksiolskqe"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
