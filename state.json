@@ -659,7 +659,10 @@
   "https://www.israelhayom.co.il/culture/tv/article/21961322",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/21961259",
   "https://www.israelhayom.co.il/news/local/article/21961383",
-  "https://www.israelhayom.co.il/news/local/article/21961299"
+  "https://www.israelhayom.co.il/news/local/article/21961299",
+  "https://www.israelhayom.co.il/culture/stage/article/21961345",
+  "https://www.israelhayom.co.il/news/local/article/21961508",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/21961390"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -794,7 +797,9 @@
   "https://www.calcalist.co.il/style/article/bjwguqqj7e",
   "https://www.calcalist.co.il/local_news/article/hkyorcqkxl",
   "https://www.calcalist.co.il/market/article/p6gywfmr4",
-  "https://www.calcalist.co.il/local_news/article/sjzoysqymg"
+  "https://www.calcalist.co.il/local_news/article/sjzoysqymg",
+  "https://www.calcalist.co.il/local_news/article/rkasloq17g",
+  "https://www.calcalist.co.il/world_news/article/rkjglickql"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
