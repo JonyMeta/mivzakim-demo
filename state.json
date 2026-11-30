@@ -345,9 +345,7 @@
   "https://www.timesofisrael.com/liveblog_entry/police-parents-arrested-in-probe-of-baby-boys-death-overnight-case-under-gag-order/",
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-calls-on-supporters-to-protest-at-knesset-tomorrow-against-coalition-with-arab-parties/"
  ],
- "_errors": [
-  "Israel Hayom: no pude leer la fuente"
- ],
+ "_errors": [],
  "maariv": [
   "1393456",
   "1393460",
@@ -1225,7 +1223,11 @@
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/21968147",
   "https://www.israelhayom.co.il/culture/films/article/21968113",
   "https://www.israelhayom.co.il/sport/opinions-sport/article/21968280",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/21968215"
+  "https://www.israelhayom.co.il/news/world-news/europe/article/21968215",
+  "https://www.israelhayom.co.il/news/politics/article/21968347",
+  "https://www.israelhayom.co.il/news/local/article/21968442",
+  "https://www.israelhayom.co.il/news/politics/article/21968494",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/21968481"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -1499,7 +1501,7 @@
   "https://www.calcalist.co.il/world_news/article/h1lkjxj1ql",
   "https://www.calcalist.co.il/calcalistech/article/syfzv7sk7l"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
