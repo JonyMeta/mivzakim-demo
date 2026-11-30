@@ -416,7 +416,10 @@
   "1393906",
   "1393908",
   "1393910",
-  "1393915"
+  "1393915",
+  "1393918",
+  "1393919",
+  "1393920"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -1326,7 +1329,8 @@
   "https://www.calcalist.co.il/market/article/r1zt5wiy7g",
   "https://www.calcalist.co.il/local_news/article/hkoxq11iy7e",
   "https://www.calcalist.co.il/local_news/article/r1yqkwsj7g",
-  "https://www.calcalist.co.il/local_news/article/s1jh11gojxg"
+  "https://www.calcalist.co.il/local_news/article/s1jh11gojxg",
+  "https://www.calcalist.co.il/market/article/sjwcxqjj7x"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
