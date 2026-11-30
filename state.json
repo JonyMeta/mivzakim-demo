@@ -222,7 +222,8 @@
   "https://www.timesofisrael.com/liveblog_entry/fort-hood-gunman-due-in-court-for-last-minute-bid-to-stop-us-militarys-first-execution-in-decades/",
   "https://www.timesofisrael.com/liveblog_entry/new-anti-hamas-militia-apparently-established-in-central-gaza/",
   "https://www.timesofisrael.com/liveblog_entry/teens-aged-14-17-arrested-over-alleged-sexual-assault-of-minor-in-holon/",
-  "https://www.timesofisrael.com/liveblog_entry/iraq-hands-life-terms-to-7-french-nationals-over-isis-membership/"
+  "https://www.timesofisrael.com/liveblog_entry/iraq-hands-life-terms-to-7-french-nationals-over-isis-membership/",
+  "https://www.timesofisrael.com/liveblog_entry/weapons-shipment-carried-by-balloons-from-egypt-found-by-idf-near-dead-sea-after-crossing-100km/"
  ],
  "_errors": [],
  "maariv": [
@@ -279,7 +280,8 @@
   "1393664",
   "1393665",
   "1393666",
-  "1393670"
+  "1393670",
+  "1393674"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -350,7 +352,9 @@
   "6dfe96a6f0b22a10VgnVCM200000650a10acRCRD",
   "63acbd13e3922a10VgnVCM200000650a10acRCRD",
   "6dec1c51e2b22a10VgnVCM200000650a10acRCRD",
-  "be87f16efea22a10VgnVCM200000650a10acRCRD"
+  "be87f16efea22a10VgnVCM200000650a10acRCRD",
+  "7285e6dc43b22a10VgnVCM100000700a10acRCRD",
+  "d7661c51e2b22a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -789,7 +793,8 @@
   "https://www.calcalist.co.il/calcalistech/article/sy00u55jme",
   "https://www.calcalist.co.il/style/article/bjwguqqj7e",
   "https://www.calcalist.co.il/local_news/article/hkyorcqkxl",
-  "https://www.calcalist.co.il/market/article/p6gywfmr4"
+  "https://www.calcalist.co.il/market/article/p6gywfmr4",
+  "https://www.calcalist.co.il/local_news/article/sjzoysqymg"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -855,6 +860,7 @@
   "2026-11-30 08:15 שיא גינס חדש: בגיל 97, ליא קניג היא השחקנית הפעילה המבוגרת בעולם",
   "2026-11-30 08:30 הולך רגל כבן 80 נפגע מרכב בפתח תקווה, מצבו קשה",
   "2026-11-30 08:37 צה\"ל: סוכלה הברחת כלי נשק סמוך לים המלח",
-  "2026-11-30 08:37 צה\"ל: סוכלה הברחת כלי נשק ממצרים סמוך לים המלח"
+  "2026-11-30 08:37 צה\"ל: סוכלה הברחת כלי נשק ממצרים סמוך לים המלח",
+  "2026-11-30 09:00 שמונה יהודים נעצרו בחשד להסתה לאלימות נגד פלסטינים בקבוצת וואטסאפ"
  ]
 }
