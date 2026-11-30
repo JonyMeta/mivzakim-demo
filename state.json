@@ -55,7 +55,8 @@
   "https://www.ynet.co.il/news/article/hy11y2rqymg",
   "https://www.ynet.co.il/news/article/r1jxan5k7g",
   "https://www.ynet.co.il/news/article/rjuyp891ql",
-  "https://www.ynet.co.il/news/article/hyozswqyxg"
+  "https://www.ynet.co.il/news/article/hyozswqyxg",
+  "https://www.ynet.co.il/news/article/hjwxavqjql"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -548,7 +549,8 @@
   "https://www.israelhayom.co.il/culture/tv/article/21957799",
   "https://www.israelhayom.co.il/news/world-news/europe/article/21960911",
   "https://www.israelhayom.co.il/news/local/article/21960939",
-  "https://www.israelhayom.co.il/sport/article/21960947"
+  "https://www.israelhayom.co.il/sport/article/21960947",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/21960966"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -609,7 +611,8 @@
   "1001565443",
   "1001565478",
   "1001565479",
-  "1001565480"
+  "1001565480",
+  "1001565484"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -652,7 +655,7 @@
   "https://www.calcalist.co.il/world_news/article/ski3o8y1mx",
   "https://www.calcalist.co.il/world_news/article/b1vcmy9jxg"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -706,6 +709,7 @@
   "2026-11-30 04:54 פיקוד מרכז האמריקני: תקפנו כלי שיט איראני שניסה להניח מוקשים ימיים במצר הורמוז",
   "2026-11-30 04:59 דיווח: רעידת אדמה בעוצמה של 5.25 הורגשה במזרח קשמיר",
   "2026-11-30 05:16 דני אבדיה נפצע בשריר הארבע-ראשי במשחק מול ניו אורלינס, פורטלנד ניצחה 109:112",
-  "2026-11-30 05:22 גבר כבן 30 נמצא ללא רוח חיים בחוף ירושלים בתל אביב"
+  "2026-11-30 05:22 גבר כבן 30 נמצא ללא רוח חיים בחוף ירושלים בתל אביב",
+  "2026-11-30 05:26 המכון הגיאולוגי האמריקני: רעידת אדמה בעוצמה 7.5 סמוך לאלסקה, פורסמה התרעת צונאמי באזור"
  ]
 }
