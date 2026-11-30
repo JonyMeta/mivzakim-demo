@@ -97,7 +97,8 @@
   "https://www.ynet.co.il/news/article/skurxkokql",
   "https://www.ynet.co.il/news/article/b1oefkiyqe",
   "https://www.ynet.co.il/news/article/ry00eq1jjxe",
-  "https://www.ynet.co.il/news/article/bypvs1jk7x"
+  "https://www.ynet.co.il/news/article/bypvs1jk7x",
+  "https://www.ynet.co.il/news/article/skrovjsyqg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -907,7 +908,12 @@
   "https://www.israelhayom.co.il/business/consumers/article/21963886",
   "https://www.israelhayom.co.il/culture/article/21963860",
   "https://www.israelhayom.co.il/tech/archaeology/article/21964095",
-  "https://www.israelhayom.co.il/food/recommendations/article/21963972"
+  "https://www.israelhayom.co.il/food/recommendations/article/21963972",
+  "https://www.israelhayom.co.il/news/politics/article/21961467",
+  "https://www.israelhayom.co.il/culture/art/article/21964230",
+  "https://www.israelhayom.co.il/news/local/article/21964161",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/21964327",
+  "https://www.israelhayom.co.il/business/real-estate/article/21964390"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -1012,7 +1018,9 @@
   "1001565534",
   "1001565380",
   "1001565503",
-  "1001565539"
+  "1001565539",
+  "1001565541",
+  "1001565537"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -1101,7 +1109,8 @@
   "https://www.calcalist.co.il/calcalistech/article/byw25tfjql",
   "https://www.calcalist.co.il/world_news/article/bk00omys1qe",
   "https://www.calcalist.co.il/local_news/article/hjr54ks1xl",
-  "https://www.calcalist.co.il/local_news/article/ryhw7ysyqg"
+  "https://www.calcalist.co.il/local_news/article/ryhw7ysyqg",
+  "https://www.calcalist.co.il/article/rkm5xaq1mg"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -1187,6 +1196,7 @@
   "2026-11-30 13:00 בעקבות ההפסד בבחירות: ראש ממשלת ספרד התפטר מראשות המפלגה הסוציאליסטית",
   "2026-11-30 13:50 שריפה פרצה בחניון בבית המשפט המחוזי בת\"א, שב\"ס פינה יותר מ-60 עצורים",
   "2026-11-30 14:00 מקורות לרויטרס: כוח בינלאומי ראשון צפוי להתפרס ברצועת עזה החל מינואר",
-  "2026-11-30 14:00 מקורות לרויטרס: כוח בין-לאומי ראשון צפוי להתפרס ברצועת עזה החל מינואר"
+  "2026-11-30 14:00 מקורות לרויטרס: כוח בין-לאומי ראשון צפוי להתפרס ברצועת עזה החל מינואר",
+  "2026-11-30 14:18 ליברמן: ממשלת אחדות לא אפשרית כל עוד נתניהו מתנגד לוועדת חקירה ממלכתית"
  ]
 }
