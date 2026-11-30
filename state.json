@@ -264,7 +264,8 @@
   "1393646",
   "1393647",
   "1393651",
-  "1393652"
+  "1393652",
+  "1393656"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -622,7 +623,11 @@
   "https://www.israelhayom.co.il/news/law/article/21961092",
   "https://www.israelhayom.co.il/sport/article/21961118",
   "https://www.israelhayom.co.il/news/crime/article/21961167",
-  "https://www.israelhayom.co.il/maariv-lanoar/teen-magazine/article/21961195"
+  "https://www.israelhayom.co.il/maariv-lanoar/teen-magazine/article/21961195",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/21961179",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/21961197",
+  "https://www.israelhayom.co.il/news/crime/article/21961257",
+  "https://www.israelhayom.co.il/culture/tv/article/21961207"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -696,7 +701,8 @@
   "1001565486",
   "1001565489",
   "1001565365",
-  "1001565377"
+  "1001565377",
+  "1001565493"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -749,7 +755,8 @@
   "https://www.calcalist.co.il/market/article/sclwffk4q",
   "https://www.calcalist.co.il/market/article/kqxlwtma4",
   "https://www.calcalist.co.il/shopping/article/hjj79kcyxe",
-  "https://www.calcalist.co.il/local_news/car/article/hyxm11qc17g"
+  "https://www.calcalist.co.il/local_news/car/article/hyxm11qc17g",
+  "https://www.calcalist.co.il/calcalistech/article/sy00u55jme"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
