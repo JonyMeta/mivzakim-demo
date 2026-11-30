@@ -108,7 +108,9 @@
   "https://www.ynet.co.il/news/article/rjb3ugsk7e",
   "https://www.ynet.co.il/news/article/rjwbjgsyqe",
   "https://www.ynet.co.il/news/article/r1pt2gjyme",
-  "https://www.ynet.co.il/news/article/hyv0cxjjql"
+  "https://www.ynet.co.il/news/article/hyv0cxjjql",
+  "https://www.ynet.co.il/news/article/rjgy0xsj7x",
+  "https://www.ynet.co.il/news/article/BJJre11okmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -287,7 +289,8 @@
   "https://www.timesofisrael.com/liveblog_entry/liberman-ball-is-in-washingtons-court-on-potential-iran-strikes/",
   "https://www.timesofisrael.com/liveblog_entry/joint-lists-jabareen-pushes-to-end-netanyahu-government-this-week-calls-for-equality-and-peace/",
   "https://www.timesofisrael.com/liveblog_entry/france-appeals-court-confirms-sarkozy-guilty-in-libya-financing-case/",
-  "https://www.timesofisrael.com/liveblog_entry/hamas-chief-says-group-will-continue-project-of-jihad-after-israel-approves-isf-entry-to-gaza/"
+  "https://www.timesofisrael.com/liveblog_entry/hamas-chief-says-group-will-continue-project-of-jihad-after-israel-approves-isf-entry-to-gaza/",
+  "https://www.timesofisrael.com/liveblog_entry/netanyahu-congratulates-feijoo-on-winning-spanish-elections/"
  ],
  "_errors": [],
  "maariv": [
@@ -375,7 +378,9 @@
   "1393834",
   "1393836",
   "1393838",
-  "1393840"
+  "1393840",
+  "1393861",
+  "1393862"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -528,7 +533,8 @@
   "5b1d5b839ac22a10VgnVCM200000650a10acRCRD",
   "18ca8beafac22a10VgnVCM200000650a10acRCRD",
   "4bd98beafac22a10VgnVCM200000650a10acRCRD",
-  "fddc8beafac22a10VgnVCM200000650a10acRCRD"
+  "fddc8beafac22a10VgnVCM200000650a10acRCRD",
+  "f8428beafac22a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -692,7 +698,8 @@
   "https://www.haaretz.co.il/news/politi/2026-11-30/ty-article/000001a2-2c5f-d4e3-a3a6-ff7fb1ac0000",
   "https://www.haaretz.co.il/travel/2026-11-30/ty-article-magazine/.premium/000001a2-0df3-d3f7-a5ef-3df785d10000",
   "https://www.haaretz.co.il/news/world/europe/2026-11-30/ty-article/.premium/000001a2-2c87-df92-a1ff-7def88be0000",
-  "https://www.haaretz.co.il/news/politics/2026-11-30/ty-article/.premium/000001a2-2b56-d4e3-a3a6-fb7ff6e40000"
+  "https://www.haaretz.co.il/news/politics/2026-11-30/ty-article/.premium/000001a2-2b56-d4e3-a3a6-fb7ff6e40000",
+  "https://www.haaretz.co.il/news/2026-11-30/ty-article/000001a2-2cba-d4e3-a3a6-ffbbe62f0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -1202,9 +1209,10 @@
   "https://www.calcalist.co.il/calcalistech/article/b1epixjk7e",
   "https://www.calcalist.co.il/market/article/byix8ljkql",
   "https://www.calcalist.co.il/local_news/article/rjbabcqjme",
-  "https://www.calcalist.co.il/market/article/hksiolskqe"
+  "https://www.calcalist.co.il/market/article/hksiolskqe",
+  "https://www.calcalist.co.il/shopping/article/hksiolskqe"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
