@@ -513,7 +513,8 @@
   "1394033",
   "1394036",
   "1394037",
-  "1394040"
+  "1394040",
+  "1394044"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -1381,7 +1382,10 @@
   "https://www.israelhayom.co.il/sport/article/21969266",
   "https://www.israelhayom.co.il/news/local/article/21969287",
   "https://www.israelhayom.co.il/news/crime/article/21967707",
-  "https://www.israelhayom.co.il/news/politics/article/21934594"
+  "https://www.israelhayom.co.il/news/politics/article/21934594",
+  "https://www.israelhayom.co.il/travel/aviation/article/21969375",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/21969264",
+  "https://www.israelhayom.co.il/travel/aviation/article/21964903"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -1681,9 +1685,11 @@
   "https://www.calcalist.co.il/local_news/article/s15vbms1qe",
   "https://www.calcalist.co.il/local_news/article/sy7f1wskmx",
   "https://www.calcalist.co.il/style/article/sjhg8msyxx",
-  "https://www.calcalist.co.il/market/article/hj9twajymx"
+  "https://www.calcalist.co.il/market/article/hj9twajymx",
+  "https://www.calcalist.co.il/market/article/hjdhrai1ml",
+  "https://www.calcalist.co.il/calcalistech/article/hkh8arskql"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -1801,6 +1807,7 @@
   "2026-12-01 04:10 קושנר אחרי פגישת טראמפ ובכירי מועצת השלום: \"שני הצדדים חייבים לעמוד בהתחייבויותיהם\"",
   "2026-12-01 04:55 הקואליציה בהובלת סעודיה: שישה רחפנים ששוגרו לעבר המחוז המזרחי יורטו והושמדו",
   "2026-12-01 06:20 דיווחים פלסטיניים: מסגד ורכבים הוצתו באזור רמאללה",
-  "2026-12-01 06:20 דיווחים פלסטיניים: כנסייה ורכבים הוצתו באזור רמאללה"
+  "2026-12-01 06:20 דיווחים פלסטיניים: כנסייה ורכבים הוצתו באזור רמאללה",
+  "2026-12-01 07:59 איזנקוט שוחח לראשונה עם טראמפ: \"מצפה לעבוד בשיתוף פעולה הדוק\""
  ]
 }
