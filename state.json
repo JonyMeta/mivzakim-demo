@@ -544,7 +544,8 @@
   "1394077",
   "1394078",
   "1394086",
-  "1394096"
+  "1394096",
+  "1394097"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -1447,7 +1448,21 @@
   "https://www.israelhayom.co.il/news/politics/article/21969719",
   "https://www.israelhayom.co.il/sport/other-sports/article/21969648",
   "https://www.israelhayom.co.il/news/world-news/other/article/21969558",
-  "https://www.israelhayom.co.il/news/politics/article/21969744"
+  "https://www.israelhayom.co.il/news/politics/article/21969744",
+  "https://www.israelhayom.co.il/news/law/article/21969889",
+  "https://www.israelhayom.co.il/news/local/article/21969702",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/21969994",
+  "https://www.israelhayom.co.il/culture/tv/article/21969913",
+  "https://www.israelhayom.co.il/news/local/article/21969933",
+  "https://www.israelhayom.co.il/news/defense/article/21969792",
+  "https://www.israelhayom.co.il/forreal/paparazzi/article/21969987",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/21962990",
+  "https://www.israelhayom.co.il/news/politics/article/21969922",
+  "https://www.israelhayom.co.il/weather/article/21969916",
+  "https://www.israelhayom.co.il/business/article/21970138",
+  "https://www.israelhayom.co.il/tech/animals/article/21970136",
+  "https://www.israelhayom.co.il/culture/music/article/21969786",
+  "https://www.israelhayom.co.il/sport/offside/article/21970003"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -1760,7 +1775,10 @@
   "https://www.calcalist.co.il/market/article/r1u1ex2kqx",
   "https://www.calcalist.co.il/local_news/article/bkk11dwtl2kql",
   "https://www.calcalist.co.il/local_news/article/hjugtx2y7l",
-  "https://www.calcalist.co.il/real-estate/article/bklo00enj7l"
+  "https://www.calcalist.co.il/real-estate/article/bklo00enj7l",
+  "https://www.calcalist.co.il/tv/article/sjxl3xhkxg",
+  "https://www.calcalist.co.il/world_news/article/hjscbe2jqg",
+  "https://www.calcalist.co.il/article/rjelae31xe"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -1886,6 +1904,8 @@
   "2026-12-01 08:33 פורעים יהודים השחיתו את המנזר בעין פרת; שתי כנסיות הוצתו ליד רמאללה",
   "2026-12-01 06:20 דיווחים פלסטיניים: כנסייה וכלי רכב הוצתו באזור רמאללה",
   "2026-12-01 09:00 צה\"ל: הושלמה הקמת מכשול הקו הצהוב בדרום רצועת עזה",
-  "2026-12-01 09:00 צה\"ל: הושלמה הקמת המכשול בקו הצהוב בדרום רצועת עזה"
+  "2026-12-01 09:00 צה\"ל: הושלמה הקמת המכשול בקו הצהוב בדרום רצועת עזה",
+  "2026-12-01 09:41 בעקבות הרס הבית בג'אלוד בידי פורעים יהודים: הרמטכ\"ל הורה להציב כוח קבוע במקום",
+  "2026-12-01 09:55 השגריר האקבי גינה את הצתת הכנסיות: \"מעשים מתועבים ומבישים\""
  ]
 }
