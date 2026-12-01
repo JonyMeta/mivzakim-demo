@@ -173,7 +173,8 @@
   "https://www.ynet.co.il/news/article/byq3bb3yqx",
   "https://www.ynet.co.il/news/article/b1aux112jqg",
   "https://www.ynet.co.il/news/article/hk0nvwnjmx",
-  "https://www.ynet.co.il/news/article/bj5vhzn1me"
+  "https://www.ynet.co.il/news/article/bj5vhzn1me",
+  "https://www.ynet.co.il/news/article/H1kfFW2k7e"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -406,9 +407,7 @@
   "https://www.timesofisrael.com/liveblog_entry/herzog-settler-attacks-on-churches-in-west-bank-are-deep-moral-stain/",
   "https://www.timesofisrael.com/liveblog_entry/settler-leader-condemns-attack-against-taybe-church/"
  ],
- "_errors": [
-  "Calcalist: no pude leer la fuente"
- ],
+ "_errors": [],
  "maariv": [
   "1393456",
   "1393460",
@@ -561,7 +560,8 @@
   "1394108",
   "1394110",
   "1394112",
-  "1394121"
+  "1394121",
+  "1394125"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -1827,7 +1827,11 @@
   "https://www.calcalist.co.il/world_news/article/hjscbe2jqg",
   "https://www.calcalist.co.il/article/rjelae31xe",
   "https://www.calcalist.co.il/market/article/skxzlenk7g",
-  "https://www.calcalist.co.il/calcalistech/article/rksevb3jqg"
+  "https://www.calcalist.co.il/calcalistech/article/rksevb3jqg",
+  "https://www.calcalist.co.il/local_news/article/rkx007w2kmx",
+  "https://www.calcalist.co.il/market/article/s0p7a1vqj",
+  "https://www.calcalist.co.il/real-estate/article/h10odbn17g",
+  "https://www.calcalist.co.il/calcalistech/article/sjkn05bjxe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
