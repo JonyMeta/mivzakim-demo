@@ -192,7 +192,8 @@
   "https://www.ynet.co.il/news/article/rkdfdxnk7l",
   "https://www.ynet.co.il/news/article/r1q1d72k7l",
   "https://www.ynet.co.il/news/article/hkx6xeh1me",
-  "https://www.ynet.co.il/news/article/sjssdxnyxx"
+  "https://www.ynet.co.il/news/article/sjssdxnyxx",
+  "https://www.ynet.co.il/news/article/hyve9xh1qe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -881,7 +882,10 @@
   "b3638a8101132a10VgnVCM200000650a10acRCRD",
   "d8eb239d32132a10VgnVCM200000650a10acRCRD",
   "2bdad694af032a10VgnVCM100000700a10acRCRD",
-  "4972cf6d8e032a10VgnVCM100000700a10acRCRD"
+  "4972cf6d8e032a10VgnVCM100000700a10acRCRD",
+  "809ef52ce4132a10VgnVCM200000650a10acRCRD",
+  "235f942ed4132a10VgnVCM100000700a10acRCRD",
+  "bfb54a7924132a10VgnVCM100000700a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -1638,7 +1642,14 @@
   "https://www.israelhayom.co.il/forreal/localy/article/21972141",
   "https://www.israelhayom.co.il/business/real-estate/article/21967123",
   "https://www.israelhayom.co.il/news/world-news/article/21971833",
-  "https://www.israelhayom.co.il/culture/art/article/21971336"
+  "https://www.israelhayom.co.il/culture/art/article/21971336",
+  "https://www.israelhayom.co.il/food/food-news/article/21972005",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/21970776",
+  "https://www.israelhayom.co.il/food/recommendations/article/21938353",
+  "https://www.israelhayom.co.il/news/local/article/21972265",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/21971941",
+  "https://www.israelhayom.co.il/business/article/21971999",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/21972401"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -1736,7 +1747,9 @@
   "https://www.jpost.com/israel-news/defense-news/article-916718",
   "https://www.jpost.com/israel-news/defense-news/article-916717",
   "https://www.jpost.com/israel-news/article-916721",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916723"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916723",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916727",
+  "https://www.jpost.com/israel-news/article-916728"
  ],
  "globes": [
   "1001565252",
@@ -1836,7 +1849,8 @@
   "1001565714",
   "1001565566",
   "1001565720",
-  "1001565721"
+  "1001565721",
+  "1001565698"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -1997,7 +2011,8 @@
   "https://www.calcalist.co.il/article/b1tnkm21me",
   "https://www.calcalist.co.il/market/article/b1bu1mhyqe",
   "https://www.calcalistech.com/ctechnews/article/zetsw2yn3",
-  "https://www.calcalist.co.il/market/article/ry7jsmnkmx"
+  "https://www.calcalist.co.il/market/article/ry7jsmnkmx",
+  "https://www.calcalist.co.il/market/article/o0v0yl5x2"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
