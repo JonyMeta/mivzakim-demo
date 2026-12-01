@@ -198,7 +198,8 @@
   "https://www.ynet.co.il/news/article/hy00tln3jxg",
   "https://www.ynet.co.il/news/article/skpkrmny7l",
   "https://www.ynet.co.il/news/article/hkh0benyxx",
-  "https://www.ynet.co.il/news/article/rkp98nhkqg"
+  "https://www.ynet.co.il/news/article/rkp98nhkqg",
+  "https://www.ynet.co.il/news/article/bjdbyen1mx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1690,7 +1691,10 @@
   "https://www.israelhayom.co.il/news/politics/article/21972583",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/21972629",
   "https://www.israelhayom.co.il/culture/films/article/21972234",
-  "https://www.israelhayom.co.il/food/food-news/article/21971779"
+  "https://www.israelhayom.co.il/food/food-news/article/21971779",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/21972609",
+  "https://www.israelhayom.co.il/culture/music/article/21972767",
+  "https://www.israelhayom.co.il/news/politics/article/21972516"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -2063,7 +2067,8 @@
   "https://www.calcalist.co.il/market/article/o0v0yl5x2",
   "https://www.calcalist.co.il/shopping/article/h1pihm2yqx",
   "https://www.calcalist.co.il/market/article/r16rz431mg",
-  "https://www.calcalistech.com/ctechnews/article/hyykd43kxl"
+  "https://www.calcalistech.com/ctechnews/article/hyykd43kxl",
+  "https://www.calcalist.co.il/local_news/article/rj4kc4njqe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -2200,6 +2205,7 @@
   "2026-12-01 12:35 מעצרה של הסייעת ממעון בחריש החשודה בתקיפת פעוטות הוארך בשישה ימים",
   "2026-12-01 12:56 שר החוץ סער: \"נקצה עם משרד הפנים מיליון שקלים לשיקום הכנסייה שהוצתה בא-טייבה\"",
   "2026-12-01 13:08 איזנקוט ובנט מתקרבים להסכם: \"ביחד\" תקבל את תיקי האוצר והחוץ, אך לא את ועדת הכספים",
-  "2026-12-01 13:52 דיווח בעזה: ישראל תקפה במחנה פליטים בצפון הרצועה"
+  "2026-12-01 13:52 דיווח בעזה: ישראל תקפה במחנה פליטים בצפון הרצועה",
+  "2026-12-01 14:17 ישר וביחד חתמו על הסכם קואליציוני"
  ]
 }
