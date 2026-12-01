@@ -2021,7 +2021,8 @@
   "https://www.jpost.com/israel-news/culture/article-916760",
   "https://www.jpost.com/israel-news/article-916761",
   "https://www.jpost.com/israel-news/culture/article-916767",
-  "https://www.jpost.com/israel-news/article-916764"
+  "https://www.jpost.com/israel-news/article-916764",
+  "https://www.jpost.com/israel-news/article-916772"
  ],
  "globes": [
   "1001565252",
@@ -2157,7 +2158,8 @@
   "1001565889",
   "1001565896",
   "1001565898",
-  "1001565897"
+  "1001565897",
+  "1001565887"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -2361,7 +2363,7 @@
   "https://www.calcalist.co.il/local_news/car/article/rkrihuh1ml",
   "https://www.calcalist.co.il/conferences/article/r1xxad2kxe"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
