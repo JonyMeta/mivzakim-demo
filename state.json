@@ -389,9 +389,7 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-settler-arson-attacks-on-2-churches-monastery-in-west-bank-are-a-national-problem-for-israel-no-arrests/",
   "https://www.timesofisrael.com/liveblog_entry/three-west-bank-churches-including-ancient-monastery-attacked-by-settlers-overnight/"
  ],
- "_errors": [
-  "Globes: no pude leer la fuente"
- ],
+ "_errors": [],
  "maariv": [
   "1393456",
   "1393460",
@@ -532,7 +530,8 @@
   "1394052",
   "1394054",
   "1394059",
-  "1394062"
+  "1394062",
+  "1394069"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -993,7 +992,10 @@
   "https://www.haaretz.co.il/news/politics/2026-12-01/ty-article/000001a2-3030-d445-a3ab-f6bb74760000",
   "https://www.haaretz.co.il/gallery/television/2026-12-01/ty-article-timeline/.highlight/000001a2-2f0f-dd69-a7fb-afdffbc40000",
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-01/ty-article/000001a2-303b-d839-a9bf-363b8d900000",
-  "https://www.haaretz.co.il/sport/world-soccer/2026-12-01/ty-article-magazine/.premium/000001a2-2e30-d4e3-a3a6-ff3b38b00000"
+  "https://www.haaretz.co.il/sport/world-soccer/2026-12-01/ty-article-magazine/.premium/000001a2-2e30-d4e3-a3a6-ff3b38b00000",
+  "https://www.haaretz.co.il/news/politics/2026-12-01/ty-article/.premium/000001a2-3030-d445-a3ab-f6bb74760000",
+  "https://www.haaretz.co.il/science/archeology/2026-12-01/ty-article-magazine/.premium/000001a2-2bae-df92-a1ff-7befbc330000",
+  "https://www.haaretz.co.il/science/evolution/2026-12-01/ty-article/.premium/000001a2-2b5f-d35c-a7f3-fb5fa0380000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
