@@ -467,7 +467,9 @@
   "https://www.timesofisrael.com/liveblog_entry/knesset-committee-refuses-to-okay-budget-cuts-to-rehabilitation-fund-for-war-ravaged-communities/",
   "https://www.timesofisrael.com/liveblog_entry/nvidia-chief-jensen-huang-arrives-at-us-congress-for-questioning-over-china-spy-scandal/",
   "https://www.timesofisrael.com/liveblog_entry/shares-surge-shekel-strengthens-as-eisenkot-closes-in-on-forming-government/",
-  "https://www.timesofisrael.com/liveblog_entry/utj-reviewing-proposed-military-draft-framework-submitted-by-yashar-reports/"
+  "https://www.timesofisrael.com/liveblog_entry/utj-reviewing-proposed-military-draft-framework-submitted-by-yashar-reports/",
+  "https://www.timesofisrael.com/liveblog_entry/heads-of-major-churches-call-for-international-intervention-after-west-bank-attacks/",
+  "https://www.timesofisrael.com/liveblog_entry/trump-on-eisenkot-call-very-respectful-we-had-a-very-good-conversation/"
  ],
  "_errors": [],
  "maariv": [
@@ -965,7 +967,8 @@
   "3ffa90590e132a10VgnVCM100000830b320aRCRD",
   "b3ce1d578e132a10VgnVCM100000830b320aRCRD",
   "6ff71d578e132a10VgnVCM100000830b320aRCRD",
-  "cf4bcecf0f132a10VgnVCM100000830b320aRCRD"
+  "cf4bcecf0f132a10VgnVCM100000830b320aRCRD",
+  "4567061f4a132a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -1790,7 +1793,13 @@
   "https://www.israelhayom.co.il/news/world-news/article/21973796",
   "https://www.israelhayom.co.il/food/food-news/article/21973665",
   "https://www.israelhayom.co.il/forreal/localy/article/21973743",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/21974092"
+  "https://www.israelhayom.co.il/sport/world-soccer/article/21974092",
+  "https://www.israelhayom.co.il/mumlazim/article/21974482",
+  "https://www.israelhayom.co.il/mumlazim/article/21974478",
+  "https://www.israelhayom.co.il/mumlazim/article/21974471",
+  "https://www.israelhayom.co.il/news/education/article/21974114",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/21974327",
+  "https://www.israelhayom.co.il/news/crime/article/21974238"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -2018,7 +2027,9 @@
   "1001565776",
   "1001565770",
   "1001565771",
-  "1001565790"
+  "1001565790",
+  "1001565780",
+  "1001565778"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -2209,7 +2220,8 @@
   "https://www.calcalist.co.il/conferences/article/bkobvsh1mg",
   "https://www.calcalist.co.il/calcalistech/article/h1emg82yqe",
   "https://www.calcalist.co.il/market/article/rksewi217l",
-  "https://www.calcalist.co.il/local_news/article/ryyv88hkqg"
+  "https://www.calcalist.co.il/local_news/article/ryyv88hkqg",
+  "https://www.calcalist.co.il/local_news/article/hywuwihkqe"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
