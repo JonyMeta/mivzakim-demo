@@ -183,7 +183,8 @@
   "https://www.ynet.co.il/news/article/h1o6uf3k7x",
   "https://www.ynet.co.il/news/article/hy7hum3kme",
   "https://www.ynet.co.il/news/article/b1ljhm3jmx",
-  "https://www.ynet.co.il/news/article/sywjog2yme"
+  "https://www.ynet.co.il/news/article/sywjog2yme",
+  "https://www.ynet.co.il/news/article/hkrwhznj7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -858,7 +859,8 @@
   "d053dd3830132a10VgnVCM100000700a10acRCRD",
   "6c271ec86b222a10VgnVCM100000700a10acRCRD",
   "7029ad36f0132a10VgnVCM100000700a10acRCRD",
-  "6d4ad694af032a10VgnVCM100000700a10acRCRD"
+  "6d4ad694af032a10VgnVCM100000700a10acRCRD",
+  "b3638a8101132a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -1585,7 +1587,13 @@
   "https://www.israelhayom.co.il/news/politics/article/21971252",
   "https://www.israelhayom.co.il/news/world-news/europe/article/21971505",
   "https://www.israelhayom.co.il/news/politics/article/21971429",
-  "https://www.israelhayom.co.il/culture/tv/article/21971447"
+  "https://www.israelhayom.co.il/culture/tv/article/21971447",
+  "https://www.israelhayom.co.il/forreal/localy/article/21971520",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/21970944",
+  "https://www.israelhayom.co.il/food/recipes/article/21966314",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/21971703",
+  "https://www.israelhayom.co.il/culture/music/article/21971708",
+  "https://www.israelhayom.co.il/news/transportation/article/21971645"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -1679,7 +1687,8 @@
   "https://www.jpost.com/israel-news/crime-in-israel/article-916707",
   "https://www.jpost.com/israel-news/crime-in-israel/article-916708",
   "https://www.jpost.com/israel-news/defense-news/article-916704",
-  "https://www.jpost.com/israel-news/defense-news/article-916715"
+  "https://www.jpost.com/israel-news/defense-news/article-916715",
+  "https://www.jpost.com/israel-news/defense-news/article-916718"
  ],
  "globes": [
   "1001565252",
@@ -1933,7 +1942,7 @@
   "https://www.calcalist.co.il/style/article/rkmnmf2j7e",
   "https://www.calcalist.co.il/market/article/b1xjkzh17g"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
