@@ -417,9 +417,7 @@
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-i-am-appalled-by-despicable-west-bank-church-attacks/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-meets-arab-mk-whose-relative-was-murdered-on-oct-7-offers-condolences-report/"
  ],
- "_errors": [
-  "Israel Hayom: no pude leer la fuente"
- ],
+ "_errors": [],
  "maariv": [
   "1393456",
   "1393460",
@@ -582,7 +580,8 @@
   "1394151",
   "1394155",
   "1394156",
-  "1394160"
+  "1394160",
+  "1394164"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -853,7 +852,8 @@
   "68c933c95e032a10VgnVCM200000650a10acRCRD",
   "2f7ecf6d8e032a10VgnVCM100000700a10acRCRD",
   "ac3f5402ad032a10VgnVCM200000650a10acRCRD",
-  "3957cc90fe032a10VgnVCM200000650a10acRCRD"
+  "3957cc90fe032a10VgnVCM200000650a10acRCRD",
+  "d053dd3830132a10VgnVCM100000700a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -1569,7 +1569,18 @@
   "https://www.israelhayom.co.il/news/crime/article/21971105",
   "https://www.israelhayom.co.il/news/local/article/21971182",
   "https://www.israelhayom.co.il/culture/tv/article/21970915",
-  "https://www.israelhayom.co.il/forreal/localy/article/21971258"
+  "https://www.israelhayom.co.il/forreal/localy/article/21971258",
+  "https://www.israelhayom.co.il/forreal/global/article/21971242",
+  "https://www.israelhayom.co.il/business/real-estate/article/21967120",
+  "https://www.israelhayom.co.il/culture/tv/article/21971328",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/21971393",
+  "https://www.israelhayom.co.il/tech/tech-news/article/21969974",
+  "https://www.israelhayom.co.il/forreal/localy/article/21971074",
+  "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/21971420",
+  "https://www.israelhayom.co.il/news/politics/article/21971252",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/21971505",
+  "https://www.israelhayom.co.il/news/politics/article/21971429",
+  "https://www.israelhayom.co.il/culture/tv/article/21971447"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -1757,7 +1768,8 @@
   "1001565702",
   "1001565705",
   "1001565706",
-  "1001565703"
+  "1001565703",
+  "1001565693"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
