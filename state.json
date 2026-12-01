@@ -174,7 +174,8 @@
   "https://www.ynet.co.il/news/article/b1aux112jqg",
   "https://www.ynet.co.il/news/article/hk0nvwnjmx",
   "https://www.ynet.co.il/news/article/bj5vhzn1me",
-  "https://www.ynet.co.il/news/article/H1kfFW2k7e"
+  "https://www.ynet.co.il/news/article/H1kfFW2k7e",
+  "https://www.ynet.co.il/news/article/hk2oobhj7g"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -405,7 +406,8 @@
   "https://www.timesofisrael.com/liveblog_entry/huckabee-says-israeli-terrorists-who-carried-out-despicable-attacks-on-west-bank-churches-must-face-consequences/",
   "https://www.timesofisrael.com/liveblog_entry/hamas-naval-force-oct-7-terrorist-killed-in-israeli-strike-this-week-idf-says/",
   "https://www.timesofisrael.com/liveblog_entry/herzog-settler-attacks-on-churches-in-west-bank-are-deep-moral-stain/",
-  "https://www.timesofisrael.com/liveblog_entry/settler-leader-condemns-attack-against-taybe-church/"
+  "https://www.timesofisrael.com/liveblog_entry/settler-leader-condemns-attack-against-taybe-church/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-condemns-west-bank-church-attacks-by-settlers-as-acts-of-terrorism/"
  ],
  "_errors": [],
  "maariv": [
@@ -561,7 +563,9 @@
   "1394110",
   "1394112",
   "1394121",
-  "1394125"
+  "1394125",
+  "1394132",
+  "1394133"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -820,7 +824,10 @@
   "3f5a12634b032a10VgnVCM100000700a10acRCRD",
   "8b4861c69b032a10VgnVCM200000650a10acRCRD",
   "8660a4ddbb032a10VgnVCM100000700a10acRCRD",
-  "fbc5a4ddbb032a10VgnVCM100000700a10acRCRD"
+  "fbc5a4ddbb032a10VgnVCM100000700a10acRCRD",
+  "54e504816c032a10VgnVCM100000700a10acRCRD",
+  "079904816c032a10VgnVCM100000700a10acRCRD",
+  "e30cba6bdc032a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -1504,7 +1511,20 @@
   "https://www.israelhayom.co.il/news/defense/article/21970333",
   "https://www.israelhayom.co.il/culture/music/article/21970406",
   "https://www.israelhayom.co.il/sport/world-soccer/article/21969803",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/21969848"
+  "https://www.israelhayom.co.il/news/world-news/usa/article/21969848",
+  "https://www.israelhayom.co.il/culture/films/article/21970086",
+  "https://www.israelhayom.co.il/sport/offside/article/21970243",
+  "https://www.israelhayom.co.il/sport/offside/article/21970608",
+  "https://www.israelhayom.co.il/health/article/21970190",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/21970600",
+  "https://www.israelhayom.co.il/news/defense/article/21970555",
+  "https://www.israelhayom.co.il/tech/apps/article/21969976",
+  "https://www.israelhayom.co.il/forreal/localy/article/21970392",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/21970586",
+  "https://www.israelhayom.co.il/news/crime/article/21970804",
+  "https://www.israelhayom.co.il/news/local/article/21970876",
+  "https://www.israelhayom.co.il/forreal/localy/article/21970628",
+  "https://www.israelhayom.co.il/maariv-lanoar/interviews/article/21970711"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -1683,7 +1703,8 @@
   "1001565679",
   "1001565680",
   "1001565682",
-  "1001565691"
+  "1001565691",
+  "1001565688"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
