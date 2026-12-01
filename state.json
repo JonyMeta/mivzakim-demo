@@ -151,7 +151,8 @@
   "https://www.ynet.co.il/news/article/rjdz7nj1qg",
   "https://www.ynet.co.il/news/article/b1cnq3s1qe",
   "https://www.ynet.co.il/news/article/rykrp2jkmx",
-  "https://www.ynet.co.il/news/article/rkbx02jymx"
+  "https://www.ynet.co.il/news/article/rkbx02jymx",
+  "https://www.ynet.co.il/news/article/hyrmpajj7l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -365,7 +366,8 @@
   "https://www.timesofisrael.com/liveblog_entry/board-of-peace-reps-meet-trump-at-white-house-which-praises-bodys-great-strides/",
   "https://www.timesofisrael.com/liveblog_entry/knesset-advances-bill-repealing-legislation-that-weakened-the-attorney-general/",
   "https://www.timesofisrael.com/liveblog_entry/us-strikes-vessel-in-caribbean-killing-six/",
-  "https://www.timesofisrael.com/liveblog_entry/board-of-peace-envoy-to-brief-congressional-leaders-on-gaza-progress-as-democrats-set-to-probe-kushner/"
+  "https://www.timesofisrael.com/liveblog_entry/board-of-peace-envoy-to-brief-congressional-leaders-on-gaza-progress-as-democrats-set-to-probe-kushner/",
+  "https://www.timesofisrael.com/liveblog_entry/canadian-government-says-it-was-targeted-by-ai-enabled-cyberattack/"
  ],
  "_errors": [],
  "maariv": [
@@ -1478,7 +1480,8 @@
   "1001565606",
   "1001565604",
   "1001565600",
-  "1001565575"
+  "1001565575",
+  "1001565638"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -1605,7 +1608,10 @@
   "https://www.calcalist.co.il/local_news/article/hjjohdoy7x",
   "https://www.calcalist.co.il/local_news/article/rkplar5y7e",
   "https://www.calcalist.co.il/market/article/rjwghqo1ml",
-  "https://www.calcalist.co.il/market/article/hyqg8qsyqe"
+  "https://www.calcalist.co.il/market/article/hyqg8qsyqe",
+  "https://www.calcalist.co.il/market/article/h1ghumo1qe",
+  "https://www.calcalist.co.il/shopping/article/skzwf4jkxx",
+  "https://www.calcalist.co.il/shopping/article/r15w7eiy7g"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
