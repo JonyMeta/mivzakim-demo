@@ -189,7 +189,9 @@
   "https://www.ynet.co.il/news/article/b1r0gm31xe",
   "https://www.ynet.co.il/news/article/b1pz7m3ymx",
   "https://www.ynet.co.il/news/article/s1a9r7njqg",
-  "https://www.ynet.co.il/news/article/rkdfdxnk7l"
+  "https://www.ynet.co.il/news/article/rkdfdxnk7l",
+  "https://www.ynet.co.il/news/article/r1q1d72k7l",
+  "https://www.ynet.co.il/news/article/hkx6xeh1me"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1118,7 +1120,10 @@
   "https://www.haaretz.co.il/gallery/television/2026-12-01/ty-article-magazine/.premium/000001a2-2b90-d3e0-afbe-fb9c06930000",
   "https://www.haaretz.co.il/news/politics/2026-12-01/ty-article/.premium/000001a2-30df-d4e3-a3a6-f3ff786f0000",
   "https://www.haaretz.co.il/blogs/fromthearchives/2026-12-01/ty-article/000001a2-30d7-d839-a9bf-36ffdf3b0000",
-  "https://www.haaretz.co.il/news/world/europe/2026-12-01/ty-article-magazine/.premium/000001a2-30d5-d839-a9bf-36fdb5810000"
+  "https://www.haaretz.co.il/news/world/europe/2026-12-01/ty-article-magazine/.premium/000001a2-30d5-d839-a9bf-36fdb5810000",
+  "https://www.haaretz.co.il/sport/other/2026-12-01/ty-article-magazine/.premium/000001a2-30df-d445-a3ab-f6fff2d30000",
+  "https://www.haaretz.co.il/opinions/2026-12-01/ty-article-opinion/.premium/000001a2-30ef-df92-a1ff-71ef0ee00000",
+  "https://www.haaretz.co.il/news/world/middle-east/2026-12-01/ty-article-magazine/.premium/000001a2-275e-d662-a5ab-3ffe518d0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -1622,7 +1627,16 @@
   "https://www.israelhayom.co.il/culture/films/article/21971382",
   "https://www.israelhayom.co.il/tech/tech-news/article/21971585",
   "https://www.israelhayom.co.il/health/article/21971899",
-  "https://www.israelhayom.co.il/lifestyle/relationship/article/21972001"
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/21972001",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/21971786",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/21972045",
+  "https://www.israelhayom.co.il/tech/tech-news/article/21970553",
+  "https://www.israelhayom.co.il/culture/films/article/21971372",
+  "https://www.israelhayom.co.il/news/politics/article/21972090",
+  "https://www.israelhayom.co.il/forreal/localy/article/21972141",
+  "https://www.israelhayom.co.il/business/real-estate/article/21967123",
+  "https://www.israelhayom.co.il/news/world-news/article/21971833",
+  "https://www.israelhayom.co.il/culture/art/article/21971336"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -1818,7 +1832,9 @@
   "1001565703",
   "1001565693",
   "1001565714",
-  "1001565566"
+  "1001565566",
+  "1001565720",
+  "1001565721"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
