@@ -522,9 +522,7 @@
   "https://www.timesofisrael.com/liveblog_entry/trump-to-eisenkot-i-dont-think-iran-chemical-weapons-threat-is-immediate-i-look-forward-to-meeting-you-soon/",
   "https://www.timesofisrael.com/liveblog_entry/bardugo-at-right-wing-rally-slams-potential-coalition-reliant-on-terror-supporters-but-quiets-those-who-shout-eisenkot-is-a-traitor/"
  ],
- "_errors": [
-  "Globes: no pude leer la fuente"
- ],
+ "_errors": [],
  "maariv": [
   "1393456",
   "1393460",
@@ -1090,7 +1088,8 @@
   "d27030bdec232a10VgnVCM200000650a10acRCRD",
   "e29630bdec232a10VgnVCM200000650a10acRCRD",
   "8c0730bdec232a10VgnVCM200000650a10acRCRD",
-  "4d9aa31530332a10VgnVCM200000650a10acRCRD"
+  "4d9aa31530332a10VgnVCM200000650a10acRCRD",
+  "d392a31530332a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -2472,7 +2471,8 @@
   "https://www.calcalist.co.il/conferences/article/bkkmyknkme",
   "https://www.calcalist.co.il/conferences/article/hju3hynjxe",
   "https://www.calcalist.co.il/world_news/article/hko47003y7x",
-  "https://www.calcalist.co.il/local_news/article/hjoz00dhkxl"
+  "https://www.calcalist.co.il/local_news/article/hjoz00dhkxl",
+  "https://www.calcalist.co.il/local_news/article/s1vk11i317l"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
