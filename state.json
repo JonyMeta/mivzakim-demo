@@ -640,7 +640,8 @@
   "1394237",
   "1394241",
   "1394242",
-  "1394249"
+  "1394249",
+  "1394261"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -1196,7 +1197,8 @@
   "https://www.haaretz.co.il/food/service/2026-12-01/ty-article-recipe/000001a2-278d-df92-a1ff-77efe64c0000",
   "https://www.haaretz.co.il/food/hanukkah-recipes/2026-12-01/ty-article-recipe/000001a2-2c80-d445-a3ab-eebb37ff0000",
   "https://www.haaretz.co.il/travel/2026-12-01/ty-article-magazine/.premium/000001a2-0d81-dba8-adea-3d8f33180000",
-  "https://www.haaretz.co.il/news/world/america/2026-12-01/ty-article/.premium/000001a2-31a3-d839-a9bf-37abe26d0000"
+  "https://www.haaretz.co.il/news/world/america/2026-12-01/ty-article/.premium/000001a2-31a3-d839-a9bf-37abe26d0000",
+  "https://www.haaretz.co.il/news/weather/2026-12-01/ty-article/000001a2-3158-d445-a3ab-f7fb5df70000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -2147,7 +2149,8 @@
   "https://www.calcalist.co.il/calcalistech/article/h16tcbnjql",
   "https://www.calcalist.co.il/calcalistech/article/ry6sfr2kme",
   "https://www.calcalist.co.il/local_news/article/bjgzdhnjml",
-  "https://www.calcalist.co.il/local_news/article/bjfyos3jmx"
+  "https://www.calcalist.co.il/local_news/article/bjfyos3jmx",
+  "https://www.calcalist.co.il/conferences/article/b182uhhyme"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
@@ -2286,6 +2289,8 @@
   "2026-12-01 13:08 איזנקוט ובנט מתקרבים להסכם: \"ביחד\" תקבל את תיקי האוצר והחוץ, אך לא את ועדת הכספים",
   "2026-12-01 13:52 דיווח בעזה: ישראל תקפה במחנה פליטים בצפון הרצועה",
   "2026-12-01 14:17 ישר וביחד חתמו על הסכם קואליציוני",
-  "2026-12-01 14:31 איזנקוט: הגענו להסכמים עם כל מפלגות גוש השינוי, נערכים להקמת ממשלה"
+  "2026-12-01 14:31 איזנקוט: הגענו להסכמים עם כל מפלגות גוש השינוי, נערכים להקמת ממשלה",
+  "2026-12-01 15:35 ר\"מ איטליה על הצתת הכנסיה בטייבה: זה מעשה טרור. ישראל צריכה להילחם באלימות המתנחלים",
+  "2026-12-01 15:38 סעודיה: יירטנו 5 כטב\"מים שהחות'ים שיגרו למזרח המדינה"
  ]
 }
