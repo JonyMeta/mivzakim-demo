@@ -997,7 +997,9 @@
   "533d735d12232a10VgnVCM100000830b320aRCRD",
   "655b735d12232a10VgnVCM100000830b320aRCRD",
   "3308067392232a10VgnVCM100000830b320aRCRD",
-  "775b466b13322a10VgnVCM100000700a10acRCRD"
+  "775b466b13322a10VgnVCM100000700a10acRCRD",
+  "9505548393232a10VgnVCM100000830b320aRCRD",
+  "bae4548393232a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -2085,7 +2087,8 @@
   "1001565787",
   "1001565794",
   "1001565772",
-  "1001565793"
+  "1001565793",
+  "1001565844"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -2280,7 +2283,8 @@
   "https://www.calcalist.co.il/local_news/article/hywuwihkqe",
   "https://www.calcalist.co.il/local_news/article/s1115ki2kqx",
   "https://www.calcalistech.com/ctechnews/article/sjp11lwnjmx",
-  "https://www.calcalist.co.il/conferences/article/bjj2gwnkxl"
+  "https://www.calcalist.co.il/conferences/article/bjj2gwnkxl",
+  "https://www.calcalist.co.il/conferences/article/rk4jpp3kxx"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
