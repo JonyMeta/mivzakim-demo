@@ -695,7 +695,8 @@
   "1394315",
   "1394318",
   "1394320",
-  "1394322"
+  "1394322",
+  "1394324"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -1885,7 +1886,13 @@
   "https://www.israelhayom.co.il/culture/radio/article/21975035",
   "https://www.israelhayom.co.il/forreal/localy/article/21974858",
   "https://www.israelhayom.co.il/tech/tech-news/article/21970272",
-  "https://www.israelhayom.co.il/forreal/localy/article/21973434"
+  "https://www.israelhayom.co.il/forreal/localy/article/21973434",
+  "https://www.israelhayom.co.il/news/crime/article/21975292",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/21975380",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/21975186",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/21975193",
+  "https://www.israelhayom.co.il/news/local/article/21974804",
+  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/21975350"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -2328,7 +2335,7 @@
   "https://www.calcalist.co.il/conferences/article/r1sbhwnjxe",
   "https://www.calcalist.co.il/calcalistech/article/symrnp2j7e"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
