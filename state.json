@@ -505,7 +505,9 @@
   "1394028",
   "1394029",
   "1394032",
-  "1394033"
+  "1394033",
+  "1394036",
+  "1394037"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -737,7 +739,10 @@
   "bcea651419e22a10VgnVCM100000700a10acRCRD",
   "76367df47df22a10VgnVCM100000700a10acRCRD",
   "05077df47df22a10VgnVCM100000700a10acRCRD",
-  "9da67df47df22a10VgnVCM100000700a10acRCRD"
+  "9da67df47df22a10VgnVCM100000700a10acRCRD",
+  "e2f2651419e22a10VgnVCM100000700a10acRCRD",
+  "2ab5501617e22a10VgnVCM100000700a10acRCRD",
+  "08d29046cd33c810VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -1365,7 +1370,10 @@
   "https://www.israelhayom.co.il/food/restaurant-reviews/article/21964349",
   "https://www.israelhayom.co.il/news/world-news/usa/article/21969256",
   "https://www.israelhayom.co.il/food/recipes/article/21963073",
-  "https://www.israelhayom.co.il/sport/article/21969266"
+  "https://www.israelhayom.co.il/sport/article/21969266",
+  "https://www.israelhayom.co.il/news/local/article/21969287",
+  "https://www.israelhayom.co.il/news/crime/article/21967707",
+  "https://www.israelhayom.co.il/news/politics/article/21934594"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -1664,9 +1672,10 @@
   "https://www.calcalist.co.il/shopping/article/r15w7eiy7g",
   "https://www.calcalist.co.il/local_news/article/s15vbms1qe",
   "https://www.calcalist.co.il/local_news/article/sy7f1wskmx",
-  "https://www.calcalist.co.il/style/article/sjhg8msyxx"
+  "https://www.calcalist.co.il/style/article/sjhg8msyxx",
+  "https://www.calcalist.co.il/market/article/hj9twajymx"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
