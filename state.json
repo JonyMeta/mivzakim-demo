@@ -244,7 +244,8 @@
   "https://www.ynet.co.il/news/article/hyw21jn17e",
   "https://www.ynet.co.il/news/article/sjsd8i2yql",
   "https://www.ynet.co.il/news/article/hko4pjnyxg",
-  "https://www.ynet.co.il/news/article/bkhy6onkmx"
+  "https://www.ynet.co.il/news/article/bkhy6onkmx",
+  "https://www.ynet.co.il/news/article/h1a8as317g"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -531,7 +532,9 @@
   "https://www.timesofisrael.com/liveblog_entry/lebanon-pm-condemns-criminal-act-after-soldier-killed-during-hezbollah-protests/",
   "https://www.timesofisrael.com/liveblog_entry/idf-says-gaza-strike-kills-deputy-commander-of-hamass-aerial-force/"
  ],
- "_errors": [],
+ "_errors": [
+  "Israel Hayom: no pude leer la fuente"
+ ],
  "maariv": [
   "1393456",
   "1393460",
@@ -1109,7 +1112,9 @@
   "0765d5aac2332a10VgnVCM200000650a10acRCRD",
   "a8ebe97a84332a10VgnVCM100000830b320aRCRD",
   "167be97a84332a10VgnVCM100000830b320aRCRD",
-  "a970e97a84332a10VgnVCM100000830b320aRCRD"
+  "a970e97a84332a10VgnVCM100000830b320aRCRD",
+  "062b97a285332a10VgnVCM100000830b320aRCRD",
+  "3d1b97a285332a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
