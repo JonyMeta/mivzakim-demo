@@ -423,7 +423,8 @@
   "https://www.timesofisrael.com/liveblog_entry/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-and-hezbollah-may-have-too/",
   "https://www.timesofisrael.com/liveblog_entry/liberman-passes-over-malinovsky-for-immigration-portfolio-amid-growing-party-tension-reports/",
   "https://www.timesofisrael.com/liveblog_entry/israel-rejects-report-on-possible-war-crimes-in-lebanon-as-un-slop-that-encourages-terror/",
-  "https://www.timesofisrael.com/liveblog_entry/italy-fm-says-israel-could-face-further-sanctions-over-settler-violence/"
+  "https://www.timesofisrael.com/liveblog_entry/italy-fm-says-israel-could-face-further-sanctions-over-settler-violence/",
+  "https://www.timesofisrael.com/liveblog_entry/israeli-teams-headed-to-2-west-bank-churches-to-repair-damage-caused-in-settler-attacks/"
  ],
  "_errors": [],
  "maariv": [
@@ -590,7 +591,8 @@
   "1394156",
   "1394160",
   "1394164",
-  "1394171"
+  "1394171",
+  "1394178"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -866,7 +868,8 @@
   "6c271ec86b222a10VgnVCM100000700a10acRCRD",
   "7029ad36f0132a10VgnVCM100000700a10acRCRD",
   "6d4ad694af032a10VgnVCM100000700a10acRCRD",
-  "b3638a8101132a10VgnVCM200000650a10acRCRD"
+  "b3638a8101132a10VgnVCM200000650a10acRCRD",
+  "d8eb239d32132a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -1958,7 +1961,10 @@
   "https://www.calcalist.co.il/world_news/article/hjj11ez31ml",
   "https://www.calcalist.co.il/style/article/rkmnmf2j7e",
   "https://www.calcalist.co.il/market/article/b1xjkzh17g",
-  "https://www.calcalistech.com/ctechnews/article/7avv0zry4"
+  "https://www.calcalistech.com/ctechnews/article/7avv0zry4",
+  "https://www.calcalist.co.il/article/b1tnkm21me",
+  "https://www.calcalist.co.il/market/article/b1bu1mhyqe",
+  "https://www.calcalistech.com/ctechnews/article/zetsw2yn3"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
