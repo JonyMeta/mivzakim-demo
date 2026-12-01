@@ -1095,7 +1095,8 @@
   "d392a31530332a10VgnVCM200000650a10acRCRD",
   "cb38d5aac2332a10VgnVCM200000650a10acRCRD",
   "22ec9078b2332a10VgnVCM100000830b320aRCRD",
-  "84fe9078b2332a10VgnVCM100000830b320aRCRD"
+  "84fe9078b2332a10VgnVCM100000830b320aRCRD",
+  "15929078b2332a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -2135,7 +2136,9 @@
   "https://www.jpost.com/israel-news/article-916776",
   "https://www.jpost.com/israel-news/article-916786",
   "https://www.jpost.com/israel-news/defense-news/article-916787",
-  "https://www.jpost.com/israel-news/culture/article-916790"
+  "https://www.jpost.com/israel-news/culture/article-916790",
+  "https://www.jpost.com/israel-news/sports/article-916793",
+  "https://www.jpost.com/israel-news/culture/article-916794"
  ],
  "globes": [
   "1001565252",
@@ -2487,7 +2490,7 @@
   "https://www.calcalist.co.il/local_news/article/s1vk11i317l",
   "https://www.calcalist.co.il/calcalistech/article/rklljinkmx"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
