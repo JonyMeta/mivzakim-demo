@@ -2123,7 +2123,9 @@
   "https://www.jpost.com/israel-news/defense-news/article-916781",
   "https://www.jpost.com/israel-news/defense-news/article-916783",
   "https://www.jpost.com/israel-news/article-916776",
-  "https://www.jpost.com/israel-news/article-916786"
+  "https://www.jpost.com/israel-news/article-916786",
+  "https://www.jpost.com/israel-news/defense-news/article-916787",
+  "https://www.jpost.com/israel-news/culture/article-916790"
  ],
  "globes": [
   "1001565252",
@@ -2472,7 +2474,8 @@
   "https://www.calcalist.co.il/conferences/article/hju3hynjxe",
   "https://www.calcalist.co.il/world_news/article/hko47003y7x",
   "https://www.calcalist.co.il/local_news/article/hjoz00dhkxl",
-  "https://www.calcalist.co.il/local_news/article/s1vk11i317l"
+  "https://www.calcalist.co.il/local_news/article/s1vk11i317l",
+  "https://www.calcalist.co.il/calcalistech/article/rklljinkmx"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
