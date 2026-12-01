@@ -575,7 +575,8 @@
   "1394138",
   "1394143",
   "1394145",
-  "1394151"
+  "1394151",
+  "1394155"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -1081,7 +1082,8 @@
   "https://www.haaretz.co.il/food/2026-12-01/ty-article-magazine/.premium/000001a2-262a-d62f-a5ff-ef6b06c20000",
   "https://www.haaretz.co.il/food/hanukkah-recipes/2026-12-01/ty-article-magazine/0000017f-f463-d497-a1ff-f6e39ea60000",
   "https://www.haaretz.co.il/news/politics/2026-12-01/ty-article/000001a2-30df-d4e3-a3a6-f3ff786f0000",
-  "https://www.haaretz.co.il/news/politics/2026-12-01/ty-article/000001a2-30da-df92-a1ff-71ff37e80000"
+  "https://www.haaretz.co.il/news/politics/2026-12-01/ty-article/000001a2-30da-df92-a1ff-71ff37e80000",
+  "https://www.haaretz.co.il/food/2026-12-01/ty-article/.premium/000001a2-3019-dd49-a1b3-72fd39480000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -1653,7 +1655,8 @@
   "https://www.jpost.com/israel-news/defense-news/article-916700",
   "https://www.jpost.com/israel-news/defense-news/article-916699",
   "https://www.jpost.com/israel-news/crime-in-israel/article-916707",
-  "https://www.jpost.com/israel-news/crime-in-israel/article-916708"
+  "https://www.jpost.com/israel-news/crime-in-israel/article-916708",
+  "https://www.jpost.com/israel-news/defense-news/article-916704"
  ],
  "globes": [
   "1001565252",
@@ -1743,7 +1746,9 @@
   "1001565680",
   "1001565682",
   "1001565691",
-  "1001565688"
+  "1001565688",
+  "1001565701",
+  "1001565702"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -1899,7 +1904,7 @@
   "https://www.calcalist.co.il/local_news/article/rj111pznk7g",
   "https://www.calcalist.co.il/world_news/article/hjj11ez31ml"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
