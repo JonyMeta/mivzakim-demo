@@ -496,7 +496,8 @@
   "https://www.timesofisrael.com/liveblog_entry/if-we-cant-export-oil-no-one-else-can-irans-chief-negotiator-qalibaf-threatens/",
   "https://www.timesofisrael.com/liveblog_entry/schumer-handily-defeats-israel-critic-chris-van-hollen-in-vote-to-lead-democrats-in-senate/",
   "https://www.timesofisrael.com/liveblog_entry/israel-aerospace-industries-to-establish-first-defense-joint-venture-in-morocco/",
-  "https://www.timesofisrael.com/liveblog_entry/shas-spiritual-leader-issues-harsh-condemnation-of-church-arsonists-issues-religious-ruling-to-hunt-them/"
+  "https://www.timesofisrael.com/liveblog_entry/shas-spiritual-leader-issues-harsh-condemnation-of-church-arsonists-issues-religious-ruling-to-hunt-them/",
+  "https://www.timesofisrael.com/liveblog_entry/trump-says-he-can-end-iran-war-whenever-he-wants-but-looking-for-long-term-solution/"
  ],
  "_errors": [],
  "maariv": [
@@ -1035,7 +1036,8 @@
   "91627eeb07232a10VgnVCM100000830b320aRCRD",
   "da7f548393232a10VgnVCM100000830b320aRCRD",
   "fb527eeb07232a10VgnVCM100000830b320aRCRD",
-  "e0ece290ab132a10VgnVCM100000830b320aRCRD"
+  "e0ece290ab132a10VgnVCM100000830b320aRCRD",
+  "d3b2660f28232a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -1910,7 +1912,14 @@
   "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/21975350",
   "https://www.israelhayom.co.il/sport/offside/article/21969689",
   "https://www.israelhayom.co.il/news/law/article/21975415",
-  "https://www.israelhayom.co.il/forreal/localy/article/21975557"
+  "https://www.israelhayom.co.il/forreal/localy/article/21975557",
+  "https://www.israelhayom.co.il/forreal/localy/article/21975590",
+  "https://www.israelhayom.co.il/travel/bizarre/article/21975639",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/21975573",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/21975809",
+  "https://www.israelhayom.co.il/news/geopolitics/article/21975772",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/21975657",
+  "https://www.israelhayom.co.il/news/defense/article/21975812"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -2159,7 +2168,8 @@
   "1001565896",
   "1001565898",
   "1001565897",
-  "1001565887"
+  "1001565887",
+  "1001565846"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -2363,7 +2373,7 @@
   "https://www.calcalist.co.il/local_news/car/article/rkrihuh1ml",
   "https://www.calcalist.co.il/conferences/article/r1xxad2kxe"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -2520,6 +2530,7 @@
   "2026-12-01 18:37 נתניהו נפגש עם יו\"ר יהדות התורה יעקב אשר",
   "2026-12-01 18:43 טראמפ: השיחה עם איזנקוט הייתה טובה, הגישה שלו לסוגייה האיראנית דומה לזו של נתניהו",
   "2026-12-01 18:43 טראמפ: השיחה עם איזנקוט הייתה טובה, הגישה שלו לסוגיה האיראנית דומה לזו של נתניהו",
-  "2026-12-01 18:46 דיווח: סין ביצעה באוקטובר ניסוי בנשק חלל במסלול סביב כדור הארץ - מהלך שעורר דאגה בארה\"ב"
+  "2026-12-01 18:46 דיווח: סין ביצעה באוקטובר ניסוי בנשק חלל במסלול סביב כדור הארץ - מהלך שעורר דאגה בארה\"ב",
+  "2026-12-01 19:00 כוכב הקולנוע הבריטי מייקל קיין הלך לעולמו בגיל 93"
  ]
 }
