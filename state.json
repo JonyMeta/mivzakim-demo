@@ -487,12 +487,11 @@
   "https://www.timesofisrael.com/liveblog_entry/likuds-ex-knesset-speaker-its-good-trump-spoke-to-eisenkot-israels-likely-next-pm/",
   "https://www.timesofisrael.com/liveblog_entry/nyt-netanyahu-prepared-air-force-for-iran-strike-urged-eisenkot-to-join-him-in-telling-trump-of-urgent-need/",
   "https://www.timesofisrael.com/liveblog_entry/defense-ministry-team-begins-reparing-damage-to-vandalized-west-bank-churches/",
-  "https://www.timesofisrael.com/liveblog_entry/us-democratic-senators-gather-for-secret-vote-on-replacing-schumer/"
+  "https://www.timesofisrael.com/liveblog_entry/us-democratic-senators-gather-for-secret-vote-on-replacing-schumer/",
+  "https://www.timesofisrael.com/liveblog_entry/if-we-cant-export-oil-no-one-else-can-irans-chief-negotiator-qalibaf-threatens/",
+  "https://www.timesofisrael.com/liveblog_entry/schumer-handily-defeats-israel-critic-chris-van-hollen-in-vote-to-lead-democrats-in-senate/"
  ],
- "_errors": [
-  "Traducción: falló",
-  "Traducción: falló"
- ],
+ "_errors": [],
  "maariv": [
   "1393456",
   "1393460",
@@ -691,7 +690,12 @@
   "1394301",
   "1394304",
   "1394310",
-  "1394313"
+  "1394313",
+  "1394314",
+  "1394315",
+  "1394318",
+  "1394320",
+  "1394322"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -1015,7 +1019,9 @@
   "c2ffa48504232a10VgnVCM100000830b320aRCRD",
   "a1d0a48504232a10VgnVCM100000830b320aRCRD",
   "f651a48504232a10VgnVCM100000830b320aRCRD",
-  "b7a9ed86d4232a10VgnVCM100000830b320aRCRD"
+  "b7a9ed86d4232a10VgnVCM100000830b320aRCRD",
+  "b2e2ed86d4232a10VgnVCM100000830b320aRCRD",
+  "55eaed86d4232a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -1278,7 +1284,9 @@
   "https://www.haaretz.co.il/news/elections/2026-12-01/ty-article/.premium/000001a2-31c8-d4e3-a3a6-f3eb67450000",
   "https://www.haaretz.co.il/digital/daily/2026-12-01/ty-article/.premium/000001a2-31b6-d763-a5aa-79be02d60000",
   "https://www.haaretz.co.il/news/world/europe/2026-12-01/ty-article/.premium/000001a2-31ec-de44-abbe-f1fe61d90000",
-  "https://www.haaretz.co.il/news/politi/2026-12-01/ty-article/.premium/000001a2-31fd-df92-a1ff-71ff52fd0000"
+  "https://www.haaretz.co.il/news/politi/2026-12-01/ty-article/.premium/000001a2-31fd-df92-a1ff-71ff52fd0000",
+  "https://www.haaretz.co.il/opinions/2026-12-01/ty-article-opinion/.premium/000001a2-3174-d4e3-a3a6-f37f3bc50000",
+  "https://www.haaretz.co.il/news/world/america/2026-12-01/ty-article/.premium/000001a2-3208-d82c-a7ab-feec67240000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -1869,7 +1877,15 @@
   "https://www.israelhayom.co.il/lifestyle/faith-and-tradition/article/21974837",
   "https://www.israelhayom.co.il/business/consumers/article/21974946",
   "https://www.israelhayom.co.il/culture/tv/article/21974644",
-  "https://www.israelhayom.co.il/food/recipes/article/21974816"
+  "https://www.israelhayom.co.il/food/recipes/article/21974816",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/21974295",
+  "https://www.israelhayom.co.il/travel/aviation/article/21974978",
+  "https://www.israelhayom.co.il/news/local/article/21974906",
+  "https://www.israelhayom.co.il/news/local/article/21975018",
+  "https://www.israelhayom.co.il/culture/radio/article/21975035",
+  "https://www.israelhayom.co.il/forreal/localy/article/21974858",
+  "https://www.israelhayom.co.il/tech/tech-news/article/21970272",
+  "https://www.israelhayom.co.il/forreal/localy/article/21973434"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -1978,7 +1994,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916751",
   "https://www.jpost.com/israel-news/article-916758",
   "https://www.jpost.com/israel-news/culture/article-916760",
-  "https://www.jpost.com/israel-news/article-916761"
+  "https://www.jpost.com/israel-news/article-916761",
+  "https://www.jpost.com/israel-news/culture/article-916767"
  ],
  "globes": [
   "1001565252",
@@ -2307,9 +2324,11 @@
   "https://www.calcalistech.com/ctechnews/article/sjp11lwnjmx",
   "https://www.calcalist.co.il/conferences/article/bjj2gwnkxl",
   "https://www.calcalist.co.il/conferences/article/rk4jpp3kxx",
-  "https://www.calcalist.co.il/local_news/article/by11qjw2kmg"
+  "https://www.calcalist.co.il/local_news/article/by11qjw2kmg",
+  "https://www.calcalist.co.il/conferences/article/r1sbhwnjxe",
+  "https://www.calcalist.co.il/calcalistech/article/symrnp2j7e"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -2460,6 +2479,7 @@
   "2026-12-01 17:14 פרסום ראשון: מועצת השלום ביקשה מישראל את כספי המסים המוקפאים של הרש\"פ למען שיקום הרצועה",
   "2026-12-01 17:22 צה\"ל: החלנו בתיקון הנזקים שנגרמו לכנסיות הלילה ביהודה ושומרון",
   "2026-12-01 17:48 טראמפ לאיזנקוט: \"נתניהו היה קשוח מול איראן. שמעתי שאולי אתה תהיה יותר\"",
-  "2026-12-01 17:53 הרב יצחק יוסף החיל \"דין רודף\" על פורעים שהציתו כנסיות: \"הדת היהודית סולדת ממעשים אלה\""
+  "2026-12-01 17:53 הרב יצחק יוסף החיל \"דין רודף\" על פורעים שהציתו כנסיות: \"הדת היהודית סולדת ממעשים אלה\"",
+  "2026-12-01 18:01 האלימות במערכת החינוך: תלמיד יסודי בבנימין בעט, הכה, קילל ואיים על מורים ולתמידים"
  ]
 }
