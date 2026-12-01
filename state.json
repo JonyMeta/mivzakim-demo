@@ -208,7 +208,8 @@
   "https://www.ynet.co.il/news/article/sjnl7s2yml",
   "https://www.ynet.co.il/news/article/bkm6lr3yxg",
   "https://www.ynet.co.il/news/article/rk5twrhkmg",
-  "https://www.ynet.co.il/news/article/b1mnginkxe"
+  "https://www.ynet.co.il/news/article/b1mnginkxe",
+  "https://www.ynet.co.il/news/article/sydkpr2jxx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -458,7 +459,9 @@
   "https://www.timesofisrael.com/liveblog_entry/israel-chief-rabbis-condemn-mindless-rioters-say-attacks-on-churches-must-be-eradicated/",
   "https://www.timesofisrael.com/liveblog_entry/yashar-and-byachad-reach-coalition-agreement-in-significant-step-toward-formation-of-a-government/",
   "https://www.timesofisrael.com/liveblog_entry/prison-service-inaugurates-death-row-facility-after-indictment-of-palestinian-terror-shooting-suspect/",
-  "https://www.timesofisrael.com/liveblog_entry/italys-meloni-calls-attacks-on-churches-in-west-bank-acts-of-terrorism/"
+  "https://www.timesofisrael.com/liveblog_entry/italys-meloni-calls-attacks-on-churches-in-west-bank-acts-of-terrorism/",
+  "https://www.timesofisrael.com/liveblog_entry/knesset-committee-refuses-to-okay-budget-cuts-to-rehabilitation-fund-for-war-ravaged-communities/",
+  "https://www.timesofisrael.com/liveblog_entry/nvidia-chief-jensen-huang-arrives-at-us-congress-for-questioning-over-china-spy-scandal/"
  ],
  "_errors": [],
  "maariv": [
@@ -945,7 +948,8 @@
   "07d02d2bc7132a10VgnVCM100000830b320aRCRD",
   "e922e290ab132a10VgnVCM100000830b320aRCRD",
   "cadf7fb1fa132a10VgnVCM100000830b320aRCRD",
-  "a1bc9366bc132a10VgnVCM100000830b320aRCRD"
+  "a1bc9366bc132a10VgnVCM100000830b320aRCRD",
+  "de320581fc132a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -1857,7 +1861,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916727",
   "https://www.jpost.com/israel-news/article-916728",
   "https://www.jpost.com/israel-news/article-916729",
-  "https://www.jpost.com/israel-news/crime-in-israel/article-916738"
+  "https://www.jpost.com/israel-news/crime-in-israel/article-916738",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916747"
  ],
  "globes": [
   "1001565252",
@@ -2162,9 +2167,11 @@
   "https://www.calcalist.co.il/conferences/article/sjaljsny7l",
   "https://www.calcalist.co.il/hjn1jihkqe",
   "https://www.calcalist.co.il/world_news/article/b1bnhhhj7e",
-  "https://www.calcalist.co.il/calcalistech/article/rknqch2kqe"
+  "https://www.calcalist.co.il/calcalistech/article/rknqch2kqe",
+  "https://www.calcalist.co.il/conferences/article/bkobvsh1mg",
+  "https://www.calcalist.co.il/calcalistech/article/h1emg82yqe"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
