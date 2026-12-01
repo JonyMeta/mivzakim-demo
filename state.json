@@ -367,7 +367,8 @@
   "https://www.timesofisrael.com/liveblog_entry/knesset-advances-bill-repealing-legislation-that-weakened-the-attorney-general/",
   "https://www.timesofisrael.com/liveblog_entry/us-strikes-vessel-in-caribbean-killing-six/",
   "https://www.timesofisrael.com/liveblog_entry/board-of-peace-envoy-to-brief-congressional-leaders-on-gaza-progress-as-democrats-set-to-probe-kushner/",
-  "https://www.timesofisrael.com/liveblog_entry/canadian-government-says-it-was-targeted-by-ai-enabled-cyberattack/"
+  "https://www.timesofisrael.com/liveblog_entry/canadian-government-says-it-was-targeted-by-ai-enabled-cyberattack/",
+  "https://www.timesofisrael.com/liveblog_entry/germany-to-fund-treatment-of-sick-and-injured-gaza-children-source-says/"
  ],
  "_errors": [],
  "maariv": [
@@ -492,7 +493,8 @@
   "1394012",
   "1394013",
   "1394014",
-  "1394015"
+  "1394015",
+  "1394016"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -1496,7 +1498,8 @@
   "1001565604",
   "1001565600",
   "1001565575",
-  "1001565638"
+  "1001565638",
+  "1001565671"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -1626,7 +1629,8 @@
   "https://www.calcalist.co.il/market/article/hyqg8qsyqe",
   "https://www.calcalist.co.il/market/article/h1ghumo1qe",
   "https://www.calcalist.co.il/shopping/article/skzwf4jkxx",
-  "https://www.calcalist.co.il/shopping/article/r15w7eiy7g"
+  "https://www.calcalist.co.il/shopping/article/r15w7eiy7g",
+  "https://www.calcalist.co.il/local_news/article/s15vbms1qe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
