@@ -218,7 +218,8 @@
   "https://www.ynet.co.il/news/article/bjnvoi2kxg",
   "https://www.ynet.co.il/news/article/BycXmw21Xg",
   "https://www.ynet.co.il/news/article/rjtnxw2kml",
-  "https://www.ynet.co.il/news/article/sjes4d31qe"
+  "https://www.ynet.co.il/news/article/sjes4d31qe",
+  "https://www.ynet.co.il/news/article/b1ie8pnjqg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -479,7 +480,8 @@
   "https://www.timesofisrael.com/liveblog_entry/high-court-rules-government-ban-on-haaretz-subscriptions-and-advertising-unlawful/",
   "https://www.timesofisrael.com/liveblog_entry/hezbollah-supporters-rally-against-lebanese-government-discussion-on-seized-explosives/",
   "https://www.timesofisrael.com/liveblog_entry/idf-says-troops-found-cache-of-weapons-inside-tunnel-in-lebanese-home/",
-  "https://www.timesofisrael.com/liveblog_entry/likuds-ex-knesset-speaker-its-good-trump-spoke-to-eisenkot-israels-likely-next-pm/"
+  "https://www.timesofisrael.com/liveblog_entry/likuds-ex-knesset-speaker-its-good-trump-spoke-to-eisenkot-israels-likely-next-pm/",
+  "https://www.timesofisrael.com/liveblog_entry/nyt-netanyahu-prepared-air-force-for-iran-strike-urged-eisenkot-to-join-him-in-telling-trump-of-urgent-need/"
  ],
  "_errors": [],
  "maariv": [
@@ -1843,7 +1845,11 @@
   "https://www.israelhayom.co.il/news/local/article/21974583",
   "https://www.israelhayom.co.il/news/geopolitics/article/21973478",
   "https://www.israelhayom.co.il/business/article/21974847",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/21974751"
+  "https://www.israelhayom.co.il/sport/world-soccer/article/21974751",
+  "https://www.israelhayom.co.il/lifestyle/faith-and-tradition/article/21974837",
+  "https://www.israelhayom.co.il/business/consumers/article/21974946",
+  "https://www.israelhayom.co.il/culture/tv/article/21974644",
+  "https://www.israelhayom.co.il/food/recipes/article/21974816"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -1950,7 +1956,8 @@
   "https://www.jpost.com/israel-news/culture/article-916750",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916752",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916751",
-  "https://www.jpost.com/israel-news/article-916758"
+  "https://www.jpost.com/israel-news/article-916758",
+  "https://www.jpost.com/israel-news/culture/article-916760"
  ],
  "globes": [
   "1001565252",
@@ -2272,7 +2279,8 @@
   "https://www.calcalist.co.il/local_news/article/ryyv88hkqg",
   "https://www.calcalist.co.il/local_news/article/hywuwihkqe",
   "https://www.calcalist.co.il/local_news/article/s1115ki2kqx",
-  "https://www.calcalistech.com/ctechnews/article/sjp11lwnjmx"
+  "https://www.calcalistech.com/ctechnews/article/sjp11lwnjmx",
+  "https://www.calcalist.co.il/conferences/article/bjj2gwnkxl"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
