@@ -181,7 +181,9 @@
   "https://www.ynet.co.il/news/article/rjwp11g2kml",
   "https://www.ynet.co.il/news/article/ry6uqghjxx",
   "https://www.ynet.co.il/news/article/h1o6uf3k7x",
-  "https://www.ynet.co.il/news/article/hy7hum3kme"
+  "https://www.ynet.co.il/news/article/hy7hum3kme",
+  "https://www.ynet.co.il/news/article/b1ljhm3jmx",
+  "https://www.ynet.co.il/news/article/sywjog2yme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -853,7 +855,10 @@
   "2f7ecf6d8e032a10VgnVCM100000700a10acRCRD",
   "ac3f5402ad032a10VgnVCM200000650a10acRCRD",
   "3957cc90fe032a10VgnVCM200000650a10acRCRD",
-  "d053dd3830132a10VgnVCM100000700a10acRCRD"
+  "d053dd3830132a10VgnVCM100000700a10acRCRD",
+  "6c271ec86b222a10VgnVCM100000700a10acRCRD",
+  "7029ad36f0132a10VgnVCM100000700a10acRCRD",
+  "6d4ad694af032a10VgnVCM100000700a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -1923,7 +1928,9 @@
   "https://www.calcalist.co.il/calcalistech/article/rk2wysgkqe",
   "https://www.calcalist.co.il/style/article/hydti113jqe",
   "https://www.calcalist.co.il/local_news/article/rj111pznk7g",
-  "https://www.calcalist.co.il/world_news/article/hjj11ez31ml"
+  "https://www.calcalist.co.il/world_news/article/hjj11ez31ml",
+  "https://www.calcalist.co.il/style/article/rkmnmf2j7e",
+  "https://www.calcalist.co.il/market/article/b1xjkzh17g"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
@@ -2055,6 +2062,7 @@
   "2026-12-01 10:15 איזנקוט על הצתת הכנסיות: \"התנהגות פושעת ואנטי-יהודית\"; הרצוג: \"כתם מוסרי עמוק\"",
   "2026-12-01 10:45 נתניהו על הצתת הכנסיות: מעשים מבישים שאינם מייצגים את ערכי ישראל",
   "2026-12-01 11:12 דו\"ח של האו\"ם: ישראל ביצעה פשעי מלחמה בדרום לבנון, כולל מאז מרץ 2026",
-  "2026-12-01 11:12 דו\"ח של האו\"ם: ישראל ביצעה פשעי מלחמה בדרום לבנון, יש לחקור גורמים בצה\"ל"
+  "2026-12-01 11:12 דו\"ח של האו\"ם: ישראל ביצעה פשעי מלחמה בדרום לבנון, יש לחקור גורמים בצה\"ל",
+  "2026-12-01 12:07 ההתרעה על חדירת מחבלים בתקוע אמש: פורעים יהודים פתחו באש לעבר מטיילים כי חשבו שהם ערבים"
  ]
 }
