@@ -163,7 +163,8 @@
   "https://www.ynet.co.il/news/article/hy904y3jmx",
   "https://www.ynet.co.il/news/article/hyhxdkhkme",
   "https://www.ynet.co.il/news/article/by6800j21mx",
-  "https://www.ynet.co.il/news/article/skblij3jml"
+  "https://www.ynet.co.il/news/article/skblij3jml",
+  "https://www.ynet.co.il/news/article/bkvl2j2jmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -384,9 +385,13 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-says-troops-came-under-fire-in-gaza-yesterday-violation-of-the-ceasefire/",
   "https://www.timesofisrael.com/liveblog_entry/security-forces-evacuated-4-illegal-west-bank-outposts-idf-says-troops-were-attacked-by-settlers/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-speaks-with-trump-for-1st-time-tells-us-president-he-looks-forward-to-working-closely-together/",
-  "https://www.timesofisrael.com/liveblog_entry/reports-eisenkot-trump-call-was-white-house-initiative-lasted-around-half-an-hour/"
+  "https://www.timesofisrael.com/liveblog_entry/reports-eisenkot-trump-call-was-white-house-initiative-lasted-around-half-an-hour/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-settler-arson-attacks-on-2-churches-monastery-in-west-bank-are-a-national-problem-for-israel-no-arrests/",
+  "https://www.timesofisrael.com/liveblog_entry/three-west-bank-churches-including-ancient-monastery-attacked-by-settlers-overnight/"
  ],
- "_errors": [],
+ "_errors": [
+  "Globes: no pude leer la fuente"
+ ],
  "maariv": [
   "1393456",
   "1393460",
@@ -766,7 +771,9 @@
   "5f72fe0d94c22a10VgnVCM100000700a10acRCRD",
   "47226266d1032a10VgnVCM100000700a10acRCRD",
   "acb7816c90032a10VgnVCM200000650a10acRCRD",
-  "5e2098a844032a10VgnVCM200000650a10acRCRD"
+  "5e2098a844032a10VgnVCM200000650a10acRCRD",
+  "f52728e215032a10VgnVCM100000700a10acRCRD",
+  "70933c0a35032a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -1835,6 +1842,7 @@
   "2026-12-01 06:20 דיווחים פלסטיניים: מסגד ורכבים הוצתו באזור רמאללה",
   "2026-12-01 06:20 דיווחים פלסטיניים: כנסייה ורכבים הוצתו באזור רמאללה",
   "2026-12-01 07:59 איזנקוט שוחח לראשונה עם טראמפ: \"מצפה לעבוד בשיתוף פעולה הדוק\"",
-  "2026-12-01 07:42 מת הצעיר מאום אל-פחם שנלקח לתחנת משטרה בעודו מאושפז במצב קשה"
+  "2026-12-01 07:42 מת הצעיר מאום אל-פחם שנלקח לתחנת משטרה בעודו מאושפז במצב קשה",
+  "2026-12-01 08:33 פורעים יהודים השחיתו את המנזר בעין פרת; שתי כנסיות הוצתו ליד רמאללה"
  ]
 }
