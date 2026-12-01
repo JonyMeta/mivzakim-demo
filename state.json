@@ -497,7 +497,8 @@
   "1394013",
   "1394014",
   "1394015",
-  "1394016"
+  "1394016",
+  "1394023"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -1349,7 +1350,8 @@
   "https://www.israelhayom.co.il/business/article/21967952",
   "https://www.israelhayom.co.il/tech/tech-news/article/21967925",
   "https://www.israelhayom.co.il/travel/aviation/article/21956977",
-  "https://www.israelhayom.co.il/forreal/global/article/21969199"
+  "https://www.israelhayom.co.il/forreal/global/article/21969199",
+  "https://www.israelhayom.co.il/news/politics/article/21969203"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -1646,7 +1648,8 @@
   "https://www.calcalist.co.il/shopping/article/skzwf4jkxx",
   "https://www.calcalist.co.il/shopping/article/r15w7eiy7g",
   "https://www.calcalist.co.il/local_news/article/s15vbms1qe",
-  "https://www.calcalist.co.il/local_news/article/sy7f1wskmx"
+  "https://www.calcalist.co.il/local_news/article/sy7f1wskmx",
+  "https://www.calcalist.co.il/style/article/sjhg8msyxx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
