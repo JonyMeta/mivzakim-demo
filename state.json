@@ -2126,7 +2126,8 @@
   "https://www.israelhayom.co.il/news/world-news/usa/article/21977889",
   "https://www.israelhayom.co.il/news/crime/article/21977910",
   "https://www.israelhayom.co.il/news/politics/article/21977540",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/21977932"
+  "https://www.israelhayom.co.il/news/world-news/usa/article/21977932",
+  "https://www.israelhayom.co.il/news/politics/article/21977942"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -2396,7 +2397,8 @@
   "1001565910",
   "1001565916",
   "1001565918",
-  "1001565905"
+  "1001565905",
+  "1001565919"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -2615,7 +2617,9 @@
   "https://www.calcalist.co.il/local_news/article/sywb8002yxx",
   "https://www.calcalist.co.il/market/article/sk8zwtnkxl",
   "https://www.calcalist.co.il/real-estate/article/bywjbo2k7l",
-  "https://www.calcalist.co.il/calcalistech/article/s1c3id2ymx"
+  "https://www.calcalist.co.il/calcalistech/article/s1c3id2ymx",
+  "https://www.calcalist.co.il/calcalistech/article/b100upf31mg",
+  "https://www.calcalist.co.il/local_news/article/hyeoko2y7x"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
