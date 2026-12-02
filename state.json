@@ -561,7 +561,9 @@
   "https://www.timesofisrael.com/liveblog_entry/security-forces-announce-crackdown-on-extremist-settler-violence-raid-6-illegal-outposts-make-arrests/",
   "https://www.timesofisrael.com/liveblog_entry/minister-breaks-knesset-record-for-longest-ever-speech-talking-for-over-12-hours-during-filibuster/"
  ],
- "_errors": [],
+ "_errors": [
+  "Israel Hayom: no pude leer la fuente"
+ ],
  "maariv": [
   "1393456",
   "1393460",
@@ -2674,7 +2676,8 @@
   "https://www.calcalist.co.il/style/article/by00qjvnk7l",
   "https://www.calcalist.co.il/style/article/bkxta8hkxe",
   "https://www.calcalist.co.il/market/article/m26nbrxpv",
-  "https://www.calcalist.co.il/calcalistech/article/hk008l4pyqe"
+  "https://www.calcalist.co.il/calcalistech/article/hk008l4pyqe",
+  "https://www.calcalist.co.il/local_news/article/b1tjnmn1ml"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -2965,7 +2968,8 @@
   "https://alquds.com/ar/posts/281240",
   "https://alquds.com/ar/posts/281243",
   "https://alquds.com/ar/posts/281246",
-  "https://alquds.com/ar/posts/281251"
+  "https://alquds.com/ar/posts/281251",
+  "https://alquds.com/ar/posts/281253"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -2992,7 +2996,8 @@
   "https://www.aljazeera.net/?t=1796127642",
   "https://www.aljazeera.net/?t=1796187625",
   "https://www.aljazeera.net/?t=1796185346",
-  "https://www.aljazeera.net/?t=1796188562"
+  "https://www.aljazeera.net/?t=1796188562",
+  "https://www.aljazeera.net/?t=1794918255"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
