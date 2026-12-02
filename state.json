@@ -3012,7 +3012,10 @@
   "https://www.calcalist.co.il/local_news/article/ry5v8upk7l",
   "https://www.calcalist.co.il/local_news/article/h1qchu6yxx",
   "https://www.calcalist.co.il/conferences/article/ryv4tutyxg",
-  "https://www.calcalist.co.il/conferences/article/sjeh11ktkxl"
+  "https://www.calcalist.co.il/conferences/article/sjeh11ktkxl",
+  "https://www.calcalist.co.il/article/hks3wy61mx",
+  "https://www.calcalist.co.il/conferences/article/h111dwfpjme",
+  "https://www.calcalist.co.il/conferences/article/bjfqmtt1ml"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -3196,7 +3199,8 @@
   "2026-12-02 12:36 שר החוץ של ארה\"ב מרקו רוביו: המלחמה של רוסיה באוקראינה עלולה להתפשט לעוד מדינות",
   "2026-12-02 12:55 ‏שופט העליון בדימוס יוסף אלרון נבחר לתפקיד מבקר המדינה",
   "2026-12-02 12:58 השתמשו במצית כדי לגרום לכוויות בגופו: 3 נעצרו בחשד להתעללות בבן 13 עם מוגבלות בי-ם",
-  "2026-12-02 13:26 טבק במעילי ילדים, יותר ממיליון מכלי משקה: 3 תושבי רהט נעצרו בחשד להברחות לעזה במיליונים"
+  "2026-12-02 13:26 טבק במעילי ילדים, יותר ממיליון מכלי משקה: 3 תושבי רהט נעצרו בחשד להברחות לעזה במיליונים",
+  "2026-12-02 13:38 בשל חשד להתעללות בפעוטות: משרד החינוך הוציא צו סגירה למעון בחיפה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -3460,7 +3464,11 @@
   "https://alquds.com/ar/posts/281381",
   "https://alquds.com/ar/posts/281380",
   "https://alquds.com/ar/posts/281383",
-  "https://alquds.com/ar/posts/281384"
+  "https://alquds.com/ar/posts/281384",
+  "https://alquds.com/ar/posts/281385",
+  "https://alquds.com/ar/posts/281386",
+  "https://alquds.com/ar/posts/281387",
+  "https://alquds.com/ar/posts/281388"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
