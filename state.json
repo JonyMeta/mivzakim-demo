@@ -908,7 +908,8 @@
   "1394659",
   "1394663",
   "1394665",
-  "1394670"
+  "1394670",
+  "1394678"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -1383,7 +1384,8 @@
   "3f93bd2801732a10VgnVCM200000650a10acRCRD",
   "2d4ef4f3f1732a10VgnVCM100000830b320aRCRD",
   "154bf4f3f1732a10VgnVCM100000830b320aRCRD",
-  "fd102ab34f632a10VgnVCM200000650a10acRCRD"
+  "fd102ab34f632a10VgnVCM200000650a10acRCRD",
+  "091c28ab1d632a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -3195,7 +3197,8 @@
   "https://www.calcalist.co.il/local_news/article/bjumo5ay7g",
   "https://www.calcalist.co.il/calcalistech/article/bkvspq6jql",
   "https://www.calcalist.co.il/market/article/hj6unia1ml",
-  "https://www.calcalist.co.il/market/article/bjhzds61xe"
+  "https://www.calcalist.co.il/market/article/bjhzds61xe",
+  "https://www.calcalist.co.il/style/article/by9omjpk7g"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -3560,7 +3563,8 @@
   "https://www.wattan.net/ar/news/503187.html",
   "https://www.wattan.net/ar/news/503188.html",
   "https://www.wattan.net/ar/news/503189.html",
-  "https://www.wattan.net/ar/news/503190.html"
+  "https://www.wattan.net/ar/news/503190.html",
+  "https://www.wattan.net/ar/news/503191.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -3741,7 +3745,14 @@
   "https://alquds.com/ar/posts/281471",
   "https://alquds.com/ar/posts/281472",
   "https://alquds.com/ar/posts/281474",
-  "https://alquds.com/ar/posts/281478"
+  "https://alquds.com/ar/posts/281478",
+  "https://alquds.com/ar/posts/281480",
+  "https://alquds.com/ar/posts/281482",
+  "https://alquds.com/ar/posts/281481",
+  "https://alquds.com/ar/posts/281484",
+  "https://alquds.com/ar/posts/281483",
+  "https://alquds.com/ar/posts/281485",
+  "https://alquds.com/ar/posts/281487"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -3859,7 +3870,16 @@
   "https://www.aljazeera.net/?t=1795849500",
   "https://www.aljazeera.net/?t=1796215686",
   "https://www.aljazeera.net/?p=10189243",
-  "https://www.aljazeera.net/?t=1795979771"
+  "https://www.aljazeera.net/?t=1795979771",
+  "https://www.aljazeera.net/?t=1796148032",
+  "https://www.aljazeera.net/?t=1796214274",
+  "https://www.aljazeera.net/?t=1796150741",
+  "https://www.aljazeera.net/?t=1796155518",
+  "https://www.aljazeera.net/?t=1796217285",
+  "https://www.aljazeera.net/?t=1796219854",
+  "https://www.aljazeera.net/?t=1796213891",
+  "https://www.aljazeera.net/?t=1796216840",
+  "https://www.aljazeera.net/?t=1796215048"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
