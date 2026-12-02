@@ -2376,7 +2376,13 @@
   "https://www.israelhayom.co.il/business/article/21980403",
   "https://www.israelhayom.co.il/lifestyle/design/article/21980181",
   "https://www.israelhayom.co.il/news/world-news/usa/article/21979975",
-  "https://www.israelhayom.co.il/culture/films/article/21980479"
+  "https://www.israelhayom.co.il/culture/films/article/21980479",
+  "https://www.israelhayom.co.il/tech/tech-news/article/21980406",
+  "https://www.israelhayom.co.il/forreal/localy/article/21980271",
+  "https://www.israelhayom.co.il/news/local/article/21980293",
+  "https://www.israelhayom.co.il/news/crime/article/21980665",
+  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/21980422",
+  "https://www.israelhayom.co.il/news/politics/article/21980723"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -2935,9 +2941,11 @@
   "https://www.calcalist.co.il/calcalistech/article/s100mkptymg",
   "https://www.calcalist.co.il/article/h1ge5wtk7x",
   "https://www.calcalist.co.il/article/b1ubtpajml",
-  "https://www.calcalist.co.il/world_news/article/r1tcnwt17x"
+  "https://www.calcalist.co.il/world_news/article/r1tcnwt17x",
+  "https://www.calcalistech.com/ctechnews/article/skbcg00akxe",
+  "https://www.calcalist.co.il/article/h1oygdakqg"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -3349,7 +3357,12 @@
   "https://alquds.com/ar/posts/281339",
   "https://alquds.com/ar/community/4958",
   "https://alquds.com/ar/posts/281342",
-  "https://alquds.com/ar/posts/281343"
+  "https://alquds.com/ar/posts/281343",
+  "https://alquds.com/ar/posts/281345",
+  "https://alquds.com/ar/posts/281346",
+  "https://alquds.com/ar/posts/281349",
+  "https://alquds.com/ar/posts/281348",
+  "https://alquds.com/ar/posts/281350"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -3419,7 +3432,10 @@
   "https://www.aljazeera.net/?t=1796123802",
   "https://www.aljazeera.net/?t=1796202311",
   "https://www.aljazeera.net/?t=1796195802",
-  "https://www.aljazeera.net/?t=1796194345"
+  "https://www.aljazeera.net/?t=1796194345",
+  "https://www.aljazeera.net/?t=1796202907",
+  "https://www.aljazeera.net/?t=1796204911",
+  "https://www.aljazeera.net/?t=1796199273"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
