@@ -621,9 +621,7 @@
   "https://www.timesofisrael.com/liveblog_entry/senior-defense-ministry-official-israel-on-track-to-reach-100-billion-in-defense-exports-over-the-next-5-years/",
   "https://www.timesofisrael.com/liveblog_entry/zamir-says-idf-advancing-new-space-command-robotics-and-ai-branch/"
  ],
- "_errors": [
-  "Calcalist: no pude leer la fuente"
- ],
+ "_errors": [],
  "maariv": [
   "1393456",
   "1393460",
@@ -1344,7 +1342,8 @@
   "1fcd89219b632a10VgnVCM200000650a10acRCRD",
   "bd0389219b632a10VgnVCM200000650a10acRCRD",
   "b0c22180fc632a10VgnVCM100000830b320aRCRD",
-  "16b828ab1d632a10VgnVCM200000650a10acRCRD"
+  "16b828ab1d632a10VgnVCM200000650a10acRCRD",
+  "c6617b37dd632a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -2510,7 +2509,10 @@
   "https://www.israelhayom.co.il/lifestyle/relationship/article/21981700",
   "https://www.israelhayom.co.il/news/politics/article/21982510",
   "https://www.israelhayom.co.il/news/local/article/21982513",
-  "https://www.israelhayom.co.il/food/recommendations/article/21982284"
+  "https://www.israelhayom.co.il/food/recommendations/article/21982284",
+  "https://www.israelhayom.co.il/forreal/localy/article/21982259",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/21982003",
+  "https://www.israelhayom.co.il/news/local/article/21982564"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -3110,7 +3112,8 @@
   "https://www.calcalist.co.il/world_news/article/skcq0f6yxe",
   "https://www.calcalist.co.il/local_news/article/rj28oypy7l",
   "https://www.calcalist.co.il/conferences/article/rkwogcakqe",
-  "https://www.calcalist.co.il/local_news/article/sj2qy9p1xx"
+  "https://www.calcalist.co.il/local_news/article/sj2qy9p1xx",
+  "https://www.calcalist.co.il/local_news/article/rkawy961xl"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -3455,7 +3458,9 @@
   "https://www.wattan.net/ar/news/503170.html",
   "https://www.wattan.net/ar/news/503171.html",
   "https://www.wattan.net/ar/news/503173.html",
-  "https://www.wattan.net/ar/news/503174.html"
+  "https://www.wattan.net/ar/news/503174.html",
+  "https://www.wattan.net/ar/news/503175.html",
+  "https://www.wattan.net/ar/news/503176.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -3608,7 +3613,13 @@
   "https://alquds.com/ar/posts/281425",
   "https://alquds.com/ar/posts/281426",
   "https://alquds.com/ar/posts/281427",
-  "https://alquds.com/ar/posts/281428"
+  "https://alquds.com/ar/posts/281428",
+  "https://alquds.com/ar/posts/281429",
+  "https://alquds.com/ar/posts/281431",
+  "https://alquds.com/ar/posts/281432",
+  "https://alquds.com/ar/posts/281433",
+  "https://alquds.com/ar/posts/281434",
+  "https://alquds.com/ar/posts/281435"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
