@@ -292,7 +292,8 @@
   "https://www.ynet.co.il/news/article/rj0kpvp1qg",
   "https://www.ynet.co.il/news/article/rkxbuvayxx",
   "https://www.ynet.co.il/news/article/rkna2vayxl",
-  "https://www.ynet.co.il/news/article/bjcbkda1mx"
+  "https://www.ynet.co.il/news/article/bjcbkda1mx",
+  "https://www.ynet.co.il/news/article/h1j6xla1qg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1292,7 +1293,8 @@
   "2cb59078b2332a10VgnVCM100000830b320aRCRD",
   "f2f18d6af3632a10VgnVCM100000830b320aRCRD",
   "dde38b1291632a10VgnVCM200000650a10acRCRD",
-  "58e6474864632a10VgnVCM200000650a10acRCRD"
+  "58e6474864632a10VgnVCM200000650a10acRCRD",
+  "855a7e1973632a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -2958,7 +2960,9 @@
   "https://www.calcalist.co.il/world_news/article/r1tcnwt17x",
   "https://www.calcalistech.com/ctechnews/article/skbcg00akxe",
   "https://www.calcalist.co.il/article/h1oygdakqg",
-  "https://www.calcalist.co.il/article/b1acm006yqx"
+  "https://www.calcalist.co.il/article/b1acm006yqx",
+  "https://www.calcalist.co.il/article/b1nuioayxx",
+  "https://www.calcalist.co.il/local_news/article/bk2qolajxe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -3273,7 +3277,8 @@
   "https://www.wattan.net/ar/news/503149.html",
   "https://www.wattan.net/ar/news/503150.html",
   "https://www.wattan.net/ar/news/503151.html",
-  "https://www.wattan.net/ar/news/503152.html"
+  "https://www.wattan.net/ar/news/503152.html",
+  "https://www.wattan.net/ar/news/503153.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -3462,7 +3467,9 @@
   "https://www.aljazeera.net/?t=1796202907",
   "https://www.aljazeera.net/?t=1796204911",
   "https://www.aljazeera.net/?t=1796199273",
-  "https://www.aljazeera.net/?t=1796206900"
+  "https://www.aljazeera.net/?t=1796206900",
+  "https://www.aljazeera.net/?t=1796203604",
+  "https://www.aljazeera.net/?t=1796198281"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -3517,7 +3524,8 @@
   "https://www.iranintl.com/en/202612029068",
   "https://www.iranintl.com/en/202612022662",
   "https://www.iranintl.com/en/202612024006",
-  "https://www.iranintl.com/en/202612027002"
+  "https://www.iranintl.com/en/202612027002",
+  "https://www.iranintl.com/en/202612026707"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
