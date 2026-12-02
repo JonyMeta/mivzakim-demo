@@ -298,7 +298,8 @@
   "https://www.ynet.co.il/news/article/b1esxopjxx",
   "https://www.ynet.co.il/news/article/h10akoakxe",
   "https://www.ynet.co.il/news/article/byrrt00pjqx",
-  "https://www.ynet.co.il/news/article/hyamjftk7g"
+  "https://www.ynet.co.il/news/article/hyamjftk7g",
+  "https://www.ynet.co.il/news/article/byzc8t61ql"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1312,7 +1313,8 @@
   "4b034ddf68632a10VgnVCM100000830b320aRCRD",
   "cf8c51d4cf532a10VgnVCM100000830b320aRCRD",
   "b65a7f6789632a10VgnVCM100000830b320aRCRD",
-  "cc763c0e68632a10VgnVCM200000650a10acRCRD"
+  "cc763c0e68632a10VgnVCM200000650a10acRCRD",
+  "16cdfa35f9632a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -2442,7 +2444,17 @@
   "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/21981132",
   "https://www.israelhayom.co.il/news/local/article/21980306",
   "https://www.israelhayom.co.il/sport/other-sports/article/21981041",
-  "https://www.israelhayom.co.il/food/food-news/article/21980385"
+  "https://www.israelhayom.co.il/food/food-news/article/21980385",
+  "https://www.israelhayom.co.il/food/food-news/article/21981450",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/21981096",
+  "https://www.israelhayom.co.il/news/politics/article/21981562",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/21981344",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/21981665",
+  "https://www.israelhayom.co.il/business/real-estate/article/21979054",
+  "https://www.israelhayom.co.il/news/local/article/21981357",
+  "https://www.israelhayom.co.il/lifestyle/beauty/article/21981120",
+  "https://www.israelhayom.co.il/news/law/article/21981851",
+  "https://www.israelhayom.co.il/lifestyle/beauty/article/21980609"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -3025,7 +3037,8 @@
   "https://www.calcalist.co.il/article/hks3wy61mx",
   "https://www.calcalist.co.il/conferences/article/h111dwfpjme",
   "https://www.calcalist.co.il/conferences/article/bjfqmtt1ml",
-  "https://www.calcalist.co.il/world_news/article/byogbfty7e"
+  "https://www.calcalist.co.il/world_news/article/byogbfty7e",
+  "https://www.calcalist.co.il/market/article/v3floj0gu"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -3211,7 +3224,8 @@
   "2026-12-02 12:58 השתמשו במצית כדי לגרום לכוויות בגופו: 3 נעצרו בחשד להתעללות בבן 13 עם מוגבלות בי-ם",
   "2026-12-02 13:26 טבק במעילי ילדים, יותר ממיליון מכלי משקה: 3 תושבי רהט נעצרו בחשד להברחות לעזה במיליונים",
   "2026-12-02 13:38 בשל חשד להתעללות בפעוטות: משרד החינוך הוציא צו סגירה למעון בחיפה",
-  "2026-12-02 13:52 צבא סעודיה: יירטנו כטב\"ם ששיגרו החות'ים לעבר הבירה ריאד"
+  "2026-12-02 13:52 צבא סעודיה: יירטנו כטב\"ם ששיגרו החות'ים לעבר הבירה ריאד",
+  "2026-12-02 13:58 \"עיריית ת\"א תפנה מכיכר דיזנגוף את פריטי ההנצחה לקורבנות 7.10: \"בשל מזג האוויר הסוער"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -3347,7 +3361,8 @@
   "https://www.wattan.net/ar/news/503151.html",
   "https://www.wattan.net/ar/news/503152.html",
   "https://www.wattan.net/ar/news/503153.html",
-  "https://www.wattan.net/ar/news/503154.html"
+  "https://www.wattan.net/ar/news/503154.html",
+  "https://www.wattan.net/ar/news/503156.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -3480,7 +3495,12 @@
   "https://alquds.com/ar/posts/281386",
   "https://alquds.com/ar/posts/281387",
   "https://alquds.com/ar/posts/281388",
-  "https://alquds.com/ar/posts/281391"
+  "https://alquds.com/ar/posts/281391",
+  "https://alquds.com/ar/posts/281392",
+  "https://alquds.com/ar/posts/281393",
+  "https://alquds.com/ar/posts/281395",
+  "https://alquds.com/ar/posts/281394",
+  "https://alquds.com/ar/posts/281398"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -3563,7 +3583,13 @@
   "https://www.aljazeera.net/?t=1796208361",
   "https://www.aljazeera.net/?t=1796204860",
   "https://www.aljazeera.net/?t=1796206481",
-  "https://www.aljazeera.net/?t=1796210401"
+  "https://www.aljazeera.net/?t=1796210401",
+  "https://www.aljazeera.net/?t=1796204534",
+  "https://www.aljazeera.net/?t=1796109602",
+  "https://www.aljazeera.net/?t=1796203251",
+  "https://www.aljazeera.net/?t=1796208662",
+  "https://www.aljazeera.net/?t=1796209620",
+  "https://www.aljazeera.net/?t=1796202937"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -3694,6 +3720,7 @@
   "https://www.washingtonpost.com/world/2026/11/30/iran-calls-seized-starlink-gear-lawful-spoils-war/",
   "https://www.washingtonpost.com/world/2026/12/01/un-cites-reasonable-grounds-believe-israel-committed-war-crimes-lebanon/",
   "https://www.washingtonpost.com/world/2026/12/01/israeli-opposition-parties-near-final-agreement-coalition-oust-netanyahu/",
-  "https://www.washingtonpost.com/national-security/2026/12/01/us-defenses-failed-detect-iranian-drone-that-killed-6-troops-military-finds/"
+  "https://www.washingtonpost.com/national-security/2026/12/01/us-defenses-failed-detect-iranian-drone-that-killed-6-troops-military-finds/",
+  "https://www.washingtonpost.com/world/2026/12/02/100-days-into-us-pressure-campaign-iran-is-showing-signs-desperation-treasury-says/"
  ]
 }
