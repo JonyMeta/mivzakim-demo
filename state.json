@@ -647,9 +647,7 @@
   "https://www.timesofisrael.com/liveblog_entry/police-bar-loud-protests-in-community-where-knesset-speaker-lives/",
   "https://www.timesofisrael.com/liveblog_entry/lebanon-extradites-former-assad-adviser-to-france-over-2013-sarin-attacks-sources-say/"
  ],
- "_errors": [
-  "Wattan: no pude leer la fuente"
- ],
+ "_errors": [],
  "maariv": [
   "1393456",
   "1393460",
@@ -1420,7 +1418,9 @@
   "b288af7265732a10VgnVCM100000830b320aRCRD",
   "e1a8af7265732a10VgnVCM100000830b320aRCRD",
   "b290871fb2732a10VgnVCM100000830b320aRCRD",
-  "fb87c121b4732a10VgnVCM200000650a10acRCRD"
+  "fb87c121b4732a10VgnVCM200000650a10acRCRD",
+  "6166436f37732a10VgnVCM100000830b320aRCRD",
+  "f4f6436f37732a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -1793,7 +1793,8 @@
   "https://www.haaretz.co.il/news/world/europe/2026-12-02/ty-article-magazine/.premium/000001a2-36f2-d1b9-a9a6-b7fa5bee0000",
   "https://www.haaretz.co.il/magazine/2026-12-02/ty-article/.highlight/000001a2-36e6-d839-a9bf-36eef1ff0000",
   "https://www.haaretz.co.il/magazine/letters/2026-12-02/ty-article/000001a2-3764-df92-a1ff-77efec130000",
-  "https://www.haaretz.co.il/digital/daily/2026-12-02/ty-article/.premium/000001a2-3739-d445-a3ab-f7bbbbc70000"
+  "https://www.haaretz.co.il/digital/daily/2026-12-02/ty-article/.premium/000001a2-3739-d445-a3ab-f7bbbbc70000",
+  "https://www.haaretz.co.il/opinions/2026-12-02/ty-article-opinion/.highlight/000001a2-370e-d763-a5aa-7fbea17f0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -2791,7 +2792,8 @@
   "https://www.jpost.com/israel-news/sports/article-916870",
   "https://www.jpost.com/israel-news/crime-in-israel/article-916861",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916882",
-  "https://www.jpost.com/israel-news/article-916878"
+  "https://www.jpost.com/israel-news/article-916878",
+  "https://www.jpost.com/israel-news/article-916888"
  ],
  "globes": [
   "1001565252",
@@ -3276,7 +3278,8 @@
   "https://www.calcalist.co.il/conferences/article/rklrs2pjmg",
   "https://www.calcalist.co.il/shopping/article/bkix5npjqe",
   "https://www.calcalistech.com/ctechnews/article/ef9ck4c78",
-  "https://www.calcalist.co.il/conferences/article/skzwx3pkqx"
+  "https://www.calcalist.co.il/conferences/article/skzwx3pkqx",
+  "https://www.calcalist.co.il/local_news/article/bjtdfnpjql"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -3658,7 +3661,10 @@
   "https://www.wattan.net/ar/news/503200.html",
   "https://www.wattan.net/ar/news/503201.html",
   "https://www.wattan.net/ar/news/503202.html",
-  "https://www.wattan.net/ar/news/503203.html"
+  "https://www.wattan.net/ar/news/503203.html",
+  "https://www.wattan.net/ar/news/503204.html",
+  "https://www.wattan.net/ar/news/503205.html",
+  "https://www.wattan.net/ar/news/503206.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -3863,7 +3869,8 @@
   "https://alquds.com/ar/posts/281510",
   "https://alquds.com/ar/posts/281513",
   "https://alquds.com/ar/posts/281516",
-  "https://alquds.com/ar/posts/281517"
+  "https://alquds.com/ar/posts/281517",
+  "https://alquds.com/ar/posts/281520"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
