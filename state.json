@@ -930,7 +930,8 @@
   "1394700",
   "1394702",
   "1394703",
-  "1394704"
+  "1394704",
+  "1394712"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -1421,7 +1422,9 @@
   "b290871fb2732a10VgnVCM100000830b320aRCRD",
   "fb87c121b4732a10VgnVCM200000650a10acRCRD",
   "6166436f37732a10VgnVCM100000830b320aRCRD",
-  "f4f6436f37732a10VgnVCM100000830b320aRCRD"
+  "f4f6436f37732a10VgnVCM100000830b320aRCRD",
+  "91f92f9b98732a10VgnVCM200000650a10acRCRD",
+  "bc782f9b98732a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -2646,7 +2649,13 @@
   "https://www.israelhayom.co.il/sport/world-soccer/article/21983872",
   "https://www.israelhayom.co.il/magazine/shishabat/article/21974570",
   "https://www.israelhayom.co.il/business/article/21983857",
-  "https://www.israelhayom.co.il/forreal/localy/article/21984034"
+  "https://www.israelhayom.co.il/forreal/localy/article/21984034",
+  "https://www.israelhayom.co.il/culture/tv/article/21984123",
+  "https://www.israelhayom.co.il/forreal/localy/article/21984126",
+  "https://www.israelhayom.co.il/news/local/article/21984046",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/21984017",
+  "https://www.israelhayom.co.il/culture/tv/article/21983243",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/21984050"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -2979,7 +2988,8 @@
   "1001566005",
   "1001565621",
   "1001566003",
-  "1001565998"
+  "1001565998",
+  "1001566091"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -3280,7 +3290,8 @@
   "https://www.calcalist.co.il/shopping/article/bkix5npjqe",
   "https://www.calcalistech.com/ctechnews/article/ef9ck4c78",
   "https://www.calcalist.co.il/conferences/article/skzwx3pkqx",
-  "https://www.calcalist.co.il/local_news/article/bjtdfnpjql"
+  "https://www.calcalist.co.il/local_news/article/bjtdfnpjql",
+  "https://www.calcalist.co.il/market/article/bjfa11ptjme"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -4017,7 +4028,13 @@
   "https://www.aljazeera.net/?t=1796222073",
   "https://www.aljazeera.net/?t=1796222355",
   "https://www.aljazeera.net/?t=1796203160",
-  "https://www.aljazeera.net/?t=1796222335"
+  "https://www.aljazeera.net/?t=1796222335",
+  "https://www.aljazeera.net/?t=1796220371",
+  "https://www.aljazeera.net/?t=1796220807",
+  "https://www.aljazeera.net/?t=1796195249",
+  "https://www.aljazeera.net/?t=1796220373",
+  "https://www.aljazeera.net/?t=1796223575",
+  "https://www.aljazeera.net/?t=1796225943"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
