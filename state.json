@@ -316,7 +316,8 @@
   "https://www.ynet.co.il/news/article/hj4zaitkmx",
   "https://www.ynet.co.il/news/article/rk1pznakxe",
   "https://www.ynet.co.il/news/article/s1ppvhpjxg",
-  "https://www.ynet.co.il/news/article/s1xwan617x"
+  "https://www.ynet.co.il/news/article/s1xwan617x",
+  "https://www.ynet.co.il/news/article/bkb9c2p1qg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -646,7 +647,9 @@
   "https://www.timesofisrael.com/liveblog_entry/police-bar-loud-protests-in-community-where-knesset-speaker-lives/",
   "https://www.timesofisrael.com/liveblog_entry/lebanon-extradites-former-assad-adviser-to-france-over-2013-sarin-attacks-sources-say/"
  ],
- "_errors": [],
+ "_errors": [
+  "Wattan: no pude leer la fuente"
+ ],
  "maariv": [
   "1393456",
   "1393460",
@@ -2632,7 +2635,16 @@
   "https://www.israelhayom.co.il/tech/animals/article/21983463",
   "https://www.israelhayom.co.il/news/politics/article/21983676",
   "https://www.israelhayom.co.il/news/education/article/21983566",
-  "https://www.israelhayom.co.il/tech/article/21983612"
+  "https://www.israelhayom.co.il/tech/article/21983612",
+  "https://www.israelhayom.co.il/news/world-news/other/article/21983603",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/21983803",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/21983596",
+  "https://www.israelhayom.co.il/food/food-news/article/21983605",
+  "https://www.israelhayom.co.il/forreal/localy/article/21983893",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/21983872",
+  "https://www.israelhayom.co.il/magazine/shishabat/article/21974570",
+  "https://www.israelhayom.co.il/business/article/21983857",
+  "https://www.israelhayom.co.il/forreal/localy/article/21984034"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -3266,7 +3278,7 @@
   "https://www.calcalistech.com/ctechnews/article/ef9ck4c78",
   "https://www.calcalist.co.il/conferences/article/skzwx3pkqx"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -3538,7 +3550,8 @@
   "https://www.sadanews.ps/news/358562.html",
   "https://www.sadanews.ps/news/358566.html",
   "https://www.sadanews.ps/news/358570.html",
-  "https://www.sadanews.ps/news/358574.html"
+  "https://www.sadanews.ps/news/358574.html",
+  "https://www.sadanews.ps/news/358578.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -3991,7 +4004,8 @@
   "https://www.aljazeera.net/?t=1796211880",
   "https://www.aljazeera.net/?t=1796222332",
   "https://www.aljazeera.net/?t=1796202817",
-  "https://www.aljazeera.net/?t=1796219134"
+  "https://www.aljazeera.net/?t=1796219134",
+  "https://www.aljazeera.net/?t=1796222073"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
