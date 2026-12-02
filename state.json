@@ -593,7 +593,10 @@
   "https://www.timesofisrael.com/liveblog_entry/iran-reports-multiple-tankers-catching-fire-since-yesterday-after-hitting-mines-in-strait-of-hormuz/",
   "https://www.timesofisrael.com/liveblog_entry/russia-said-assisting-iran-with-technologies-for-intercontinental-ballistic-missiles/",
   "https://www.timesofisrael.com/liveblog_entry/in-major-technological-leap-israel-completes-successful-flight-test-for-arrow-4-air-defense-system/",
-  "https://www.timesofisrael.com/liveblog_entry/israel-warns-that-hanukkah-events-abroad-may-be-terror-targets-a-year-after-bondi-massacre/"
+  "https://www.timesofisrael.com/liveblog_entry/israel-warns-that-hanukkah-events-abroad-may-be-terror-targets-a-year-after-bondi-massacre/",
+  "https://www.timesofisrael.com/liveblog_entry/eus-kallas-boycotted-by-netanyahu-government-hopes-for-better-ties-with-potential-new-israeli-leadership/",
+  "https://www.timesofisrael.com/liveblog_entry/israels-rafael-defense-firm-to-establish-joint-venture-in-morocco/",
+  "https://www.timesofisrael.com/liveblog_entry/palestinian-technocratic-body-we-hope-recent-developments-on-trump-plan-pave-way-for-us-to-enter-gaza/"
  ],
  "_errors": [],
  "maariv": [
@@ -2345,7 +2348,14 @@
   "https://www.israelhayom.co.il/lifestyle/fashion/article/21979861",
   "https://www.israelhayom.co.il/culture/films/article/21979700",
   "https://www.israelhayom.co.il/news/crime/article/21979899",
-  "https://www.israelhayom.co.il/news/politics/article/21979656"
+  "https://www.israelhayom.co.il/news/politics/article/21979656",
+  "https://www.israelhayom.co.il/news/world-news/article/21979851",
+  "https://www.israelhayom.co.il/culture/films/article/21980060",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/21980140",
+  "https://www.israelhayom.co.il/news/education/article/21980023",
+  "https://www.israelhayom.co.il/magazine/shishabat/article/21977578",
+  "https://www.israelhayom.co.il/news/law/article/21980162",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/21979971"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -2899,7 +2909,8 @@
   "https://www.calcalist.co.il/article/sjol4wp1xe",
   "https://www.calcalistech.com/ctechnews/article/bykuowt1xx",
   "https://www.calcalist.co.il/conferences/article/sknyhdpkxl",
-  "https://www.calcalist.co.il/calcalistech/article/s100mkptymg"
+  "https://www.calcalist.co.il/calcalistech/article/s100mkptymg",
+  "https://www.calcalist.co.il/article/h1ge5wtk7x"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -3144,7 +3155,8 @@
   "https://www.sadanews.ps/business/358522.html",
   "https://www.sadanews.ps/news/358526.html",
   "https://www.sadanews.ps/news/358530.html",
-  "https://www.sadanews.ps/news/358534.html"
+  "https://www.sadanews.ps/news/358534.html",
+  "https://www.sadanews.ps/business/358538.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -3298,7 +3310,15 @@
   "https://alquds.com/ar/posts/281328",
   "https://alquds.com/ar/posts/281329",
   "https://alquds.com/ar/posts/281330",
-  "https://alquds.com/ar/posts/281331"
+  "https://alquds.com/ar/posts/281331",
+  "https://alquds.com/ar/posts/281333",
+  "https://alquds.com/ar/posts/281332",
+  "https://alquds.com/ar/posts/281335",
+  "https://alquds.com/ar/posts/281338",
+  "https://alquds.com/ar/posts/281337",
+  "https://alquds.com/ar/posts/281339",
+  "https://alquds.com/ar/community/4958",
+  "https://alquds.com/ar/posts/281342"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
