@@ -270,7 +270,8 @@
   "https://www.ynet.co.il/news/article/rkjju4aymx",
   "https://www.ynet.co.il/news/article/sycbyn61qx",
   "https://www.ynet.co.il/news/article/skq29e6jxe",
-  "https://www.ynet.co.il/news/article/h12x0n6kmx"
+  "https://www.ynet.co.il/news/article/h12x0n6kmx",
+  "https://www.ynet.co.il/news/article/byh31sa1xe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -568,9 +569,7 @@
   "https://www.timesofisrael.com/liveblog_entry/chinas-xi-says-important-agreements-reached-during-historic-visit-by-north-koreas-kim/",
   "https://www.timesofisrael.com/liveblog_entry/yesh-atids-noam-tibon-said-set-to-be-environment-minister-ram-ben-barak-deputy-foreign-minister/"
  ],
- "_errors": [
-  "Israel Hayom: no pude leer la fuente"
- ],
+ "_errors": [],
  "maariv": [
   "1393456",
   "1393460",
@@ -1205,7 +1204,8 @@
   "32bb16ddd2b8b810VgnVCM200000650a10acRCRD",
   "4f0fd4a427532a10VgnVCM200000650a10acRCRD",
   "be44d4a427532a10VgnVCM200000650a10acRCRD",
-  "5e47679507532a10VgnVCM100000830b320aRCRD"
+  "5e47679507532a10VgnVCM100000830b320aRCRD",
+  "7a1582cf08532a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -2198,7 +2198,15 @@
   "https://www.israelhayom.co.il/news/law/article/21977615",
   "https://www.israelhayom.co.il/sport/article/21978042",
   "https://www.israelhayom.co.il/news/local/article/21978208",
-  "https://www.israelhayom.co.il/news/politics/article/21978224"
+  "https://www.israelhayom.co.il/news/politics/article/21978224",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/21978315",
+  "https://www.israelhayom.co.il/culture/tv/article/21978270",
+  "https://www.israelhayom.co.il/culture/tv/article/21978301",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/21978033",
+  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/21978254",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/21978432",
+  "https://www.israelhayom.co.il/weather/article/21978418",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/21978296"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -2885,7 +2893,8 @@
   "2026-12-02 03:30 ארה\"ב: הקונגרס אישר הצעת חוק המחייבת את משרד המשפטים לחשוף מסמכים נוספים בפרשת אפשטיין",
   "2026-12-02 05:17 חשד לרצח: גבר כבן 50 נורה למוות בנצרת",
   "2026-12-02 06:53 צה\"ל ושב\"כ: פתחנו במבצע אכיפה למאבק בפשיעה הלאומנית",
-  "2026-12-02 07:41 המשטרה עצרה שלושה חשודים במעורבות באירוע ירי וקטטה בת\"א, בו נפצעו 3 אנשים קשה ובינוני"
+  "2026-12-02 07:41 המשטרה עצרה שלושה חשודים במעורבות באירוע ירי וקטטה בת\"א, בו נפצעו 3 אנשים קשה ובינוני",
+  "2026-12-02 08:32 חלוקת התיקים ביש עתיד: נעם תיבון יהיה השר להגנת הסביבה, רם בן ברק יקבל תפקיד סגן שר"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -2982,7 +2991,8 @@
   "https://www.wattan.net/ar/news/503116.html",
   "https://www.wattan.net/ar/news/503117.html",
   "https://www.wattan.net/ar/news/503118.html",
-  "https://www.wattan.net/ar/news/503119.html"
+  "https://www.wattan.net/ar/news/503119.html",
+  "https://www.wattan.net/ar/news/503120.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -3018,7 +3028,10 @@
   "https://alquds.com/ar/posts/281253",
   "https://alquds.com/ar/community/4948",
   "https://alquds.com/ar/posts/281256",
-  "https://alquds.com/ar/community/4766"
+  "https://alquds.com/ar/community/4766",
+  "https://alquds.com/ar/posts/281260",
+  "https://alquds.com/ar/posts/281259",
+  "https://alquds.com/ar/posts/281261"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
