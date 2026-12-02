@@ -1655,7 +1655,8 @@
   "https://www.haaretz.co.il/literature/tarbut-sifrot/2026-12-02/ty-article-magazine/.premium/000001a2-3561-d839-a9bf-3769d1880000",
   "https://www.haaretz.co.il/literature/tarbut-sifrot/2026-12-02/ty-article-magazine/.highlight/000001a2-3575-df92-a1ff-75ffc3b20000",
   "https://www.haaretz.co.il/gallery/cinema/2026-12-02/ty-article/000001a2-3612-df92-a1ff-77fffc780000",
-  "https://www.haaretz.co.il/news/law/netanyahutrial/2026-12-02/ty-article/.premium/000001a2-363b-d839-a9bf-363bfd340000"
+  "https://www.haaretz.co.il/news/law/netanyahutrial/2026-12-02/ty-article/.premium/000001a2-363b-d839-a9bf-363bfd340000",
+  "https://www.haaretz.co.il/gallery/galleryfriday/badculture/2026-12-02/ty-article-magazine/.highlight/000001a2-2ca2-d763-a5aa-6cbe1ceb0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -3010,7 +3011,8 @@
   "https://www.calcalist.co.il/conferences/article/bkp8v00ty7e",
   "https://www.calcalist.co.il/local_news/article/ry5v8upk7l",
   "https://www.calcalist.co.il/local_news/article/h1qchu6yxx",
-  "https://www.calcalist.co.il/conferences/article/ryv4tutyxg"
+  "https://www.calcalist.co.il/conferences/article/ryv4tutyxg",
+  "https://www.calcalist.co.il/conferences/article/sjeh11ktkxl"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -3193,7 +3195,8 @@
   "2026-12-02 12:09 שריפה ברפת במושב רגבה בגליל המערבי: כוחות כיבוי והצלה הוזנקו לזירה, וסורקים אחר לכודים",
   "2026-12-02 12:36 שר החוץ של ארה\"ב מרקו רוביו: המלחמה של רוסיה באוקראינה עלולה להתפשט לעוד מדינות",
   "2026-12-02 12:55 ‏שופט העליון בדימוס יוסף אלרון נבחר לתפקיד מבקר המדינה",
-  "2026-12-02 12:58 השתמשו במצית כדי לגרום לכוויות בגופו: 3 נעצרו בחשד להתעללות בבן 13 עם מוגבלות בי-ם"
+  "2026-12-02 12:58 השתמשו במצית כדי לגרום לכוויות בגופו: 3 נעצרו בחשד להתעללות בבן 13 עם מוגבלות בי-ם",
+  "2026-12-02 13:26 טבק במעילי ילדים, יותר ממיליון מכלי משקה: 3 תושבי רהט נעצרו בחשד להברחות לעזה במיליונים"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -3328,7 +3331,8 @@
   "https://www.wattan.net/ar/news/503150.html",
   "https://www.wattan.net/ar/news/503151.html",
   "https://www.wattan.net/ar/news/503152.html",
-  "https://www.wattan.net/ar/news/503153.html"
+  "https://www.wattan.net/ar/news/503153.html",
+  "https://www.wattan.net/ar/news/503154.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -3535,7 +3539,11 @@
   "https://www.aljazeera.net/?t=1796198281",
   "https://www.aljazeera.net/?t=1796200820",
   "https://www.aljazeera.net/?t=1796201484",
-  "https://www.aljazeera.net/?t=1796206037"
+  "https://www.aljazeera.net/?t=1796206037",
+  "https://www.aljazeera.net/?t=1796208361",
+  "https://www.aljazeera.net/?t=1796204860",
+  "https://www.aljazeera.net/?t=1796206481",
+  "https://www.aljazeera.net/?t=1796210401"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
