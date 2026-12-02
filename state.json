@@ -308,7 +308,9 @@
   "https://www.ynet.co.il/news/article/s1os656j7l",
   "https://www.ynet.co.il/news/article/s1ykzoty7g",
   "https://www.ynet.co.il/news/article/bydgqoa1mx",
-  "https://www.ynet.co.il/news/article/bkylsjtk7l"
+  "https://www.ynet.co.il/news/article/bkylsjtk7l",
+  "https://www.ynet.co.il/news/article/byqobiay7e",
+  "https://www.ynet.co.il/news/article/rj99iipjqx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -900,7 +902,8 @@
   "1394649",
   "1394652",
   "1394659",
-  "1394663"
+  "1394663",
+  "1394665"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -1368,7 +1371,8 @@
   "b9ac5b781f632a10VgnVCM100000830b320aRCRD",
   "257933fdcf632a10VgnVCM100000830b320aRCRD",
   "840533fdcf632a10VgnVCM100000830b320aRCRD",
-  "706efb47a0732a10VgnVCM100000830b320aRCRD"
+  "706efb47a0732a10VgnVCM100000830b320aRCRD",
+  "940ebd2801732a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -2690,7 +2694,8 @@
   "https://www.jpost.com/israel-news/article-916858",
   "https://www.jpost.com/israel-news/defense-news/article-916862",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916867",
-  "https://www.jpost.com/israel-news/article-916872"
+  "https://www.jpost.com/israel-news/article-916872",
+  "https://www.jpost.com/israel-news/article-916875"
  ],
  "globes": [
   "1001565252",
@@ -3160,7 +3165,8 @@
   "https://www.calcalist.co.il/market/article/h1uzh9pj7e",
   "https://www.calcalist.co.il/local_news/article/sjydr56jql",
   "https://www.calcalist.co.il/local_news/article/bjumo5ay7g",
-  "https://www.calcalist.co.il/calcalistech/article/bkvspq6jql"
+  "https://www.calcalist.co.il/calcalistech/article/bkvspq6jql",
+  "https://www.calcalist.co.il/market/article/hj6unia1ml"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -3353,7 +3359,8 @@
   "2026-12-02 14:29 לקראת כינוס איגוד השידור האירופי: אמנסטי קורא להשעות את ישראל מאירוויזיון 2027",
   "2026-12-02 14:43 כמויות הגשם עד 14:00: פלמחים עם 78 מ\"מ משקעים, אשדוד עם 55 מ\"מ, ת\"א וי-ם עם 42 ו-31 מ\"מ",
   "2026-12-02 14:51 כדי לסכל ממשלה של איזנקוט: נתניהו שוחח טלפונית במוצ\"ש עם המנהיג הליטאי הרב משה הלל הירש",
-  "2026-12-02 15:57 הטכנולוגיה שהוטמעה במערכת חץ 4 - לשם התמודדות עם טילי מצרר וראשי קרב מתמרנים"
+  "2026-12-02 15:57 הטכנולוגיה שהוטמעה במערכת חץ 4 - לשם התמודדות עם טילי מצרר וראשי קרב מתמרנים",
+  "2026-12-02 16:13 בעקבות מזג האוויר בדרום: הכבישים 25, 90 ו-234 באזור גזר צאלים נסגרו לתנועה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -3686,7 +3693,16 @@
   "https://alquds.com/ar/posts/281451",
   "https://alquds.com/ar/posts/281453",
   "https://alquds.com/ar/posts/281454",
-  "https://alquds.com/ar/community/4961"
+  "https://alquds.com/ar/community/4961",
+  "https://alquds.com/ar/posts/281460",
+  "https://alquds.com/ar/posts/281461",
+  "https://alquds.com/ar/posts/281462",
+  "https://alquds.com/ar/posts/281463",
+  "https://alquds.com/ar/posts/281464",
+  "https://alquds.com/ar/posts/281467",
+  "https://alquds.com/ar/posts/281468",
+  "https://alquds.com/ar/posts/281470",
+  "https://alquds.com/ar/posts/281471"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
