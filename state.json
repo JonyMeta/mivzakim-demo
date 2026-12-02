@@ -281,7 +281,8 @@
   "https://www.ynet.co.il/news/article/byc5m8pyxx",
   "https://www.ynet.co.il/news/article/h1z4v8a1qg",
   "https://www.ynet.co.il/news/article/bkirdup17e",
-  "https://www.ynet.co.il/news/article/s1souu6yxe"
+  "https://www.ynet.co.il/news/article/s1souu6yxe",
+  "https://www.ynet.co.il/news/article/sjmzhu6k7l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2291,7 +2292,17 @@
   "https://www.israelhayom.co.il/news/law/article/21979011",
   "https://www.israelhayom.co.il/news/crime/article/21979221",
   "https://www.israelhayom.co.il/sport/world-basketball/article/21979066",
-  "https://www.israelhayom.co.il/news/trending-online/article/21978966"
+  "https://www.israelhayom.co.il/news/trending-online/article/21978966",
+  "https://www.israelhayom.co.il/culture/music/article/21979047",
+  "https://www.israelhayom.co.il/forreal/localy/article/21979289",
+  "https://www.israelhayom.co.il/food/food-news/article/21979384",
+  "https://www.israelhayom.co.il/news/local/article/21979287",
+  "https://www.israelhayom.co.il/news/local/article/21979391",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/21979353",
+  "https://www.israelhayom.co.il/tech/tech-news/article/21979559",
+  "https://www.israelhayom.co.il/culture/music/article/21979510",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/21979368",
+  "https://www.israelhayom.co.il/tech/space/article/21973347"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -2422,7 +2433,8 @@
   "https://www.jpost.com/israel-news/defense-news/article-916811",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916812",
   "https://www.jpost.com/israel-news/article-916814",
-  "https://www.jpost.com/israel-news/article-916818"
+  "https://www.jpost.com/israel-news/article-916818",
+  "https://www.jpost.com/israel-news/article-916829"
  ],
  "globes": [
   "1001565252",
@@ -2583,7 +2595,8 @@
   "1001565927",
   "1001565945",
   "1001565948",
-  "1001565949"
+  "1001565949",
+  "1001565953"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -2825,7 +2838,8 @@
   "https://www.calcalist.co.il/world_news/article/rjqaasp17l",
   "https://www.calcalist.co.il/local_news/article/rjdd8iayxl",
   "https://www.calcalist.co.il/market/article/syazpu6kqx",
-  "https://www.calcalistech.com/ctechnews/article/r1ybs8tyqx"
+  "https://www.calcalistech.com/ctechnews/article/r1ybs8tyqx",
+  "https://www.calcalist.co.il/conferences/article/rkyivuty7x"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -3064,7 +3078,9 @@
   "https://www.sadanews.ps/news/358477.html",
   "https://www.sadanews.ps/news/358481.html",
   "https://www.sadanews.ps/business/358485.html",
-  "https://www.sadanews.ps/news/358496.html"
+  "https://www.sadanews.ps/news/358496.html",
+  "https://www.sadanews.ps/news/358514.html",
+  "https://www.sadanews.ps/news/358518.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -3184,7 +3200,11 @@
   "https://alquds.com/ar/posts/281294",
   "https://alquds.com/ar/posts/281296",
   "https://alquds.com/ar/posts/281297",
-  "https://alquds.com/ar/community/4957"
+  "https://alquds.com/ar/community/4957",
+  "https://alquds.com/ar/posts/281302",
+  "https://alquds.com/ar/posts/281303",
+  "https://alquds.com/ar/posts/281304",
+  "https://alquds.com/ar/posts/281305"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
