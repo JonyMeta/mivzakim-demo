@@ -289,7 +289,8 @@
   "https://www.ynet.co.il/news/article/hytyzpp17g",
   "https://www.ynet.co.il/news/article/r1vn7pay7e",
   "https://www.ynet.co.il/news/article/sjnvnvt1ml",
-  "https://www.ynet.co.il/news/article/rj0kpvp1qg"
+  "https://www.ynet.co.il/news/article/rj0kpvp1qg",
+  "https://www.ynet.co.il/news/article/rkxbuvayxx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2640,7 +2641,8 @@
   "1001565949",
   "1001565953",
   "1001565955",
-  "1001565954"
+  "1001565954",
+  "1001565644"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -2891,7 +2893,8 @@
   "https://www.calcalist.co.il/conferences/article/h1v11fpakmx",
   "https://www.calcalist.co.il/local_news/article/ryzexdpymx",
   "https://www.calcalist.co.il/article/bjwuyp6k7x",
-  "https://www.calcalist.co.il/article/sjol4wp1xe"
+  "https://www.calcalist.co.il/article/sjol4wp1xe",
+  "https://www.calcalistech.com/ctechnews/article/bykuowt1xx"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -3134,7 +3137,9 @@
   "https://www.sadanews.ps/news/358514.html",
   "https://www.sadanews.ps/news/358518.html",
   "https://www.sadanews.ps/business/358522.html",
-  "https://www.sadanews.ps/news/358526.html"
+  "https://www.sadanews.ps/news/358526.html",
+  "https://www.sadanews.ps/news/358530.html",
+  "https://www.sadanews.ps/news/358534.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
