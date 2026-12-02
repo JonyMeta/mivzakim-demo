@@ -559,11 +559,10 @@
   "https://www.timesofisrael.com/liveblog_entry/eisenkots-party-slams-right-wing-rally-netanyahu-ben-gvir-paving-the-way-to-the-worst-of-all/",
   "https://www.timesofisrael.com/liveblog_entry/legendary-investor-warren-buffett-has-died-at-96-berkshire-hathaway-announces/",
   "https://www.timesofisrael.com/liveblog_entry/security-forces-announce-crackdown-on-extremist-settler-violence-raid-6-illegal-outposts-make-arrests/",
-  "https://www.timesofisrael.com/liveblog_entry/minister-breaks-knesset-record-for-longest-ever-speech-talking-for-over-12-hours-during-filibuster/"
+  "https://www.timesofisrael.com/liveblog_entry/minister-breaks-knesset-record-for-longest-ever-speech-talking-for-over-12-hours-during-filibuster/",
+  "https://www.timesofisrael.com/liveblog_entry/after-5-months-without-a-state-comptroller-knesset-expected-to-tap-ex-justice-elron-to-the-role-today/"
  ],
- "_errors": [
-  "Israel Hayom: no pude leer la fuente"
- ],
+ "_errors": [],
  "maariv": [
   "1393456",
   "1393460",
@@ -798,7 +797,8 @@
   "1394441",
   "1394442",
   "1394445",
-  "1394449"
+  "1394449",
+  "1394460"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -1489,7 +1489,8 @@
   "https://www.haaretz.co.il/news/politi/2026-12-02/ty-article/.premium/000001a2-3358-d445-a3ab-f7fb52a00000",
   "https://www.haaretz.co.il/news/dailynews/2026-12-02/ty-article-live/000001a2-33af-d763-a5aa-7bbf3c420000",
   "https://www.haaretz.co.il/sport/nba/2026-12-02/ty-article/000001a2-34e3-d763-a5aa-7cff59e90000",
-  "https://www.haaretz.co.il/news/politics/2026-12-02/ty-article/000001a2-3527-d4e3-a3a6-f72faa830000"
+  "https://www.haaretz.co.il/news/politics/2026-12-02/ty-article/000001a2-3527-d4e3-a3a6-f72faa830000",
+  "https://www.haaretz.co.il/news/world/2026-12-02/ty-article/.premium/000001a2-3341-d357-a3a7-fbf99a0c0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -2170,7 +2171,9 @@
   "https://www.israelhayom.co.il/travel/tourism-news/article/21975864",
   "https://www.israelhayom.co.il/food/recommendations/article/21975189",
   "https://www.israelhayom.co.il/food/recipes/article/21972658",
-  "https://www.israelhayom.co.il/travel/travel-abroad/article/21892061"
+  "https://www.israelhayom.co.il/travel/travel-abroad/article/21892061",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/21978040",
+  "https://www.israelhayom.co.il/news/law/article/21977615"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -2936,7 +2939,9 @@
   "https://www.wattan.net/ar/news/503108.html",
   "https://www.wattan.net/ar/news/503109.html",
   "https://www.wattan.net/ar/news/503110.html",
-  "https://www.wattan.net/ar/news/503111.html"
+  "https://www.wattan.net/ar/news/503111.html",
+  "https://www.wattan.net/ar/news/503112.html",
+  "https://www.wattan.net/ar/news/503113.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -2997,7 +3002,8 @@
   "https://www.aljazeera.net/?t=1796187625",
   "https://www.aljazeera.net/?t=1796185346",
   "https://www.aljazeera.net/?t=1796188562",
-  "https://www.aljazeera.net/?t=1794918255"
+  "https://www.aljazeera.net/?t=1794918255",
+  "https://www.aljazeera.net/?t=1796187206"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
