@@ -780,7 +780,8 @@
   "1394422",
   "1394423",
   "1394425",
-  "1394426"
+  "1394426",
+  "1394432"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -2407,7 +2408,8 @@
   "1001565598",
   "1001565877",
   "1001565766",
-  "1001512512"
+  "1001512512",
+  "1001565911"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -2629,7 +2631,8 @@
   "https://www.calcalist.co.il/calcalistech/article/s1c3id2ymx",
   "https://www.calcalist.co.il/calcalistech/article/b100upf31mg",
   "https://www.calcalist.co.il/local_news/article/hyeoko2y7x",
-  "https://www.calcalist.co.il/style/article/by00qjvnk7l"
+  "https://www.calcalist.co.il/style/article/by00qjvnk7l",
+  "https://www.calcalist.co.il/style/article/bkxta8hkxe"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
