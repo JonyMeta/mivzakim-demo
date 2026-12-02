@@ -295,7 +295,8 @@
   "https://www.ynet.co.il/news/article/bjcbkda1mx",
   "https://www.ynet.co.il/news/article/h1j6xla1qg",
   "https://www.ynet.co.il/news/article/skak00u6yxg",
-  "https://www.ynet.co.il/news/article/b1esxopjxx"
+  "https://www.ynet.co.il/news/article/b1esxopjxx",
+  "https://www.ynet.co.il/news/article/h10akoakxe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1298,7 +1299,8 @@
   "dde38b1291632a10VgnVCM200000650a10acRCRD",
   "58e6474864632a10VgnVCM200000650a10acRCRD",
   "855a7e1973632a10VgnVCM200000650a10acRCRD",
-  "e01ecc8ec9532a10VgnVCM100000830b320aRCRD"
+  "e01ecc8ec9532a10VgnVCM100000830b320aRCRD",
+  "f0c1af51d5632a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -2551,7 +2553,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916837",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916830",
   "https://www.jpost.com/israel-news/article-916835",
-  "https://www.jpost.com/israel-news/defense-news/article-916845"
+  "https://www.jpost.com/israel-news/defense-news/article-916845",
+  "https://www.jpost.com/israel-news/article-916856"
  ],
  "globes": [
   "1001565252",
@@ -2719,7 +2722,8 @@
   "1001565644",
   "1001565963",
   "1001565967",
-  "1001565957"
+  "1001565957",
+  "1001565966"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -2981,7 +2985,10 @@
   "https://www.calcalist.co.il/article/h1oygdakqg",
   "https://www.calcalist.co.il/article/b1acm006yqx",
   "https://www.calcalist.co.il/article/b1nuioayxx",
-  "https://www.calcalist.co.il/local_news/article/bk2qolajxe"
+  "https://www.calcalist.co.il/local_news/article/bk2qolajxe",
+  "https://www.calcalist.co.il/calcalistech/article/skxjwo6k7g",
+  "https://www.calcalist.co.il/market/article/4qoygkydp",
+  "https://www.calcalist.co.il/local_news/article/hjelwotymg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
