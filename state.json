@@ -279,7 +279,9 @@
   "https://www.ynet.co.il/news/article/rjqyor617l",
   "https://www.ynet.co.il/news/article/s1e81ia17l",
   "https://www.ynet.co.il/news/article/byc5m8pyxx",
-  "https://www.ynet.co.il/news/article/h1z4v8a1qg"
+  "https://www.ynet.co.il/news/article/h1z4v8a1qg",
+  "https://www.ynet.co.il/news/article/bkirdup17e",
+  "https://www.ynet.co.il/news/article/s1souu6yxe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -579,7 +581,8 @@
   "https://www.timesofisrael.com/liveblog_entry/chief-rabbi-orders-measures-to-improve-kosher-supervision-overseas-for-imported-food/",
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-warren-buffett-was-true-friend-and-pioneer-of-investment-in-israel/",
   "https://www.timesofisrael.com/liveblog_entry/legal-aid-group-says-forces-demolished-5-illegal-settlement-outposts-in-overnight-op/",
-  "https://www.timesofisrael.com/liveblog_entry/iran-reports-multiple-tankers-catching-fire-since-yesterday-after-hitting-mines-in-strait-of-hormuz/"
+  "https://www.timesofisrael.com/liveblog_entry/iran-reports-multiple-tankers-catching-fire-since-yesterday-after-hitting-mines-in-strait-of-hormuz/",
+  "https://www.timesofisrael.com/liveblog_entry/russia-said-assisting-iran-with-technologies-for-intercontinental-ballistic-missiles/"
  ],
  "_errors": [],
  "maariv": [
@@ -1241,7 +1244,9 @@
   "44c340654c532a10VgnVCM100000830b320aRCRD",
   "80b482cf08532a10VgnVCM200000650a10acRCRD",
   "09e91db86d532a10VgnVCM200000650a10acRCRD",
-  "64e53c26dd532a10VgnVCM100000830b320aRCRD"
+  "64e53c26dd532a10VgnVCM100000830b320aRCRD",
+  "1d28864e8e532a10VgnVCM100000830b320aRCRD",
+  "a878864e8e532a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -1557,7 +1562,8 @@
   "https://www.haaretz.co.il/gallery/cinema/2026-12-02/ty-article/000001a2-35a9-de26-afe7-37ff5f820000",
   "https://www.haaretz.co.il/gallery/television/2026-12-02/ty-article/000001a2-35c0-d41a-abaf-37f5481f0000",
   "https://www.haaretz.co.il/news/weather/2026-12-02/ty-article/000001a2-35ba-df92-a1ff-75ff9ec50000",
-  "https://www.haaretz.co.il/food/2026-12-02/ty-article/.premium/000001a2-3560-d839-a9bf-3768d28a0000"
+  "https://www.haaretz.co.il/food/2026-12-02/ty-article/.premium/000001a2-3560-d839-a9bf-3768d28a0000",
+  "https://www.haaretz.co.il/news/elections/2026-12-02/ty-article/000001a2-35b1-df92-a1ff-75ff668e0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -2807,7 +2813,9 @@
   "https://www.calcalist.co.il/article/b1eb2jhjqg",
   "https://www.calcalist.co.il/article/byqx0o3kxe",
   "https://www.calcalist.co.il/real-estate/article/s1iouhpjqe",
-  "https://www.calcalist.co.il/world_news/article/rjqaasp17l"
+  "https://www.calcalist.co.il/world_news/article/rjqaasp17l",
+  "https://www.calcalist.co.il/local_news/article/rjdd8iayxl",
+  "https://www.calcalist.co.il/market/article/syazpu6kqx"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
@@ -2984,7 +2992,8 @@
   "2026-12-02 06:53 צה\"ל ושב\"כ: פתחנו במבצע אכיפה למאבק בפשיעה הלאומנית",
   "2026-12-02 07:41 המשטרה עצרה שלושה חשודים במעורבות באירוע ירי וקטטה בת\"א, בו נפצעו 3 אנשים קשה ובינוני",
   "2026-12-02 08:32 חלוקת התיקים ביש עתיד: נעם תיבון יהיה השר להגנת הסביבה, רם בן ברק יקבל תפקיד סגן שר",
-  "2026-12-02 10:03 המל\"ל באזהרה: קיים חשש שאירועי חנוכה בעולם עלולים להוות יעד לפיגועים"
+  "2026-12-02 10:03 המל\"ל באזהרה: קיים חשש שאירועי חנוכה בעולם עלולים להוות יעד לפיגועים",
+  "2026-12-02 10:40 משרד הביטחון והתעשייה האווירית: ערכנו ניסוי טיסה ראשון במערכת \"חץ 4\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -3155,7 +3164,9 @@
   "https://alquds.com/ar/posts/281286",
   "https://alquds.com/ar/posts/281289",
   "https://alquds.com/ar/posts/281290",
-  "https://alquds.com/ar/posts/281291"
+  "https://alquds.com/ar/posts/281291",
+  "https://alquds.com/ar/community/4955",
+  "https://alquds.com/ar/community/4956"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
