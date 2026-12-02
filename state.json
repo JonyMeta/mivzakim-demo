@@ -565,9 +565,12 @@
   "https://www.timesofisrael.com/liveblog_entry/security-forces-announce-crackdown-on-extremist-settler-violence-raid-6-illegal-outposts-make-arrests/",
   "https://www.timesofisrael.com/liveblog_entry/minister-breaks-knesset-record-for-longest-ever-speech-talking-for-over-12-hours-during-filibuster/",
   "https://www.timesofisrael.com/liveblog_entry/after-5-months-without-a-state-comptroller-knesset-expected-to-tap-ex-justice-elron-to-the-role-today/",
-  "https://www.timesofisrael.com/liveblog_entry/chinas-xi-says-important-agreements-reached-during-historic-visit-by-north-koreas-kim/"
+  "https://www.timesofisrael.com/liveblog_entry/chinas-xi-says-important-agreements-reached-during-historic-visit-by-north-koreas-kim/",
+  "https://www.timesofisrael.com/liveblog_entry/yesh-atids-noam-tibon-said-set-to-be-environment-minister-ram-ben-barak-deputy-foreign-minister/"
  ],
- "_errors": [],
+ "_errors": [
+  "Israel Hayom: no pude leer la fuente"
+ ],
  "maariv": [
   "1393456",
   "1393460",
@@ -1201,7 +1204,8 @@
   "f5e1bb19a5532a10VgnVCM100000830b320aRCRD",
   "32bb16ddd2b8b810VgnVCM200000650a10acRCRD",
   "4f0fd4a427532a10VgnVCM200000650a10acRCRD",
-  "be44d4a427532a10VgnVCM200000650a10acRCRD"
+  "be44d4a427532a10VgnVCM200000650a10acRCRD",
+  "5e47679507532a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -2705,7 +2709,8 @@
   "https://www.calcalist.co.il/market/article/m26nbrxpv",
   "https://www.calcalist.co.il/calcalistech/article/hk008l4pyqe",
   "https://www.calcalist.co.il/local_news/article/b1tjnmn1ml",
-  "https://www.calcalist.co.il/world_news/article/sjunt7ajxe"
+  "https://www.calcalist.co.il/world_news/article/sjunt7ajxe",
+  "https://www.calcalist.co.il/local_news/article/h1ckyh6y7e"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -2936,7 +2941,8 @@
   "https://www.sadanews.ps/news/358447.html",
   "https://www.sadanews.ps/news/358458.html",
   "https://www.sadanews.ps/news/358469.html",
-  "https://www.sadanews.ps/news/358473.html"
+  "https://www.sadanews.ps/news/358473.html",
+  "https://www.sadanews.ps/news/358477.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -2975,7 +2981,8 @@
   "https://www.wattan.net/ar/news/503115.html",
   "https://www.wattan.net/ar/news/503116.html",
   "https://www.wattan.net/ar/news/503117.html",
-  "https://www.wattan.net/ar/news/503118.html"
+  "https://www.wattan.net/ar/news/503118.html",
+  "https://www.wattan.net/ar/news/503119.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
