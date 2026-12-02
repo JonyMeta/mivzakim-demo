@@ -297,7 +297,8 @@
   "https://www.ynet.co.il/news/article/skak00u6yxg",
   "https://www.ynet.co.il/news/article/b1esxopjxx",
   "https://www.ynet.co.il/news/article/h10akoakxe",
-  "https://www.ynet.co.il/news/article/byrrt00pjqx"
+  "https://www.ynet.co.il/news/article/byrrt00pjqx",
+  "https://www.ynet.co.il/news/article/hyamjftk7g"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2430,7 +2431,10 @@
   "https://www.israelhayom.co.il/news/world-news/other/article/21981149",
   "https://www.israelhayom.co.il/culture/films/article/21981198",
   "https://www.israelhayom.co.il/forreal/localy/article/21981339",
-  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/21981132"
+  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/21981132",
+  "https://www.israelhayom.co.il/news/local/article/21980306",
+  "https://www.israelhayom.co.il/sport/other-sports/article/21981041",
+  "https://www.israelhayom.co.il/food/food-news/article/21980385"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -2736,7 +2740,8 @@
   "1001565963",
   "1001565967",
   "1001565957",
-  "1001565966"
+  "1001565966",
+  "1001565968"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -3004,7 +3009,8 @@
   "https://www.calcalist.co.il/local_news/article/hjelwotymg",
   "https://www.calcalist.co.il/conferences/article/bkp8v00ty7e",
   "https://www.calcalist.co.il/local_news/article/ry5v8upk7l",
-  "https://www.calcalist.co.il/local_news/article/h1qchu6yxx"
+  "https://www.calcalist.co.il/local_news/article/h1qchu6yxx",
+  "https://www.calcalist.co.il/conferences/article/ryv4tutyxg"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -3446,7 +3452,11 @@
   "https://alquds.com/ar/posts/281367",
   "https://alquds.com/ar/posts/281369",
   "https://alquds.com/ar/posts/281368",
-  "https://alquds.com/ar/posts/281370"
+  "https://alquds.com/ar/posts/281370",
+  "https://alquds.com/ar/posts/281381",
+  "https://alquds.com/ar/posts/281380",
+  "https://alquds.com/ar/posts/281383",
+  "https://alquds.com/ar/posts/281384"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
