@@ -359,7 +359,8 @@
   "https://www.ynet.co.il/news/article/bk7znbay7x",
   "https://www.ynet.co.il/news/article/hkuvhw0yxx",
   "https://www.ynet.co.il/news/article/sk83sfcyme",
-  "https://www.ynet.co.il/news/article/skqvxqc1me"
+  "https://www.ynet.co.il/news/article/skqvxqc1me",
+  "https://www.ynet.co.il/news/article/by7iqmc1ml"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -712,9 +713,7 @@
   "https://www.timesofisrael.com/liveblog_entry/us-appeals-court-allows-execution-of-fort-hood-terrorist-to-go-ahead/",
   "https://www.timesofisrael.com/liveblog_entry/smoke-seen-rising-in-center-of-riyadh-after-loud-boom-heard/"
  ],
- "_errors": [
-  "Calcalist: no pude leer la fuente"
- ],
+ "_errors": [],
  "maariv": [
   "1393456",
   "1393460",
@@ -1023,7 +1022,8 @@
   "1394812",
   "1394813",
   "1394815",
-  "1394822"
+  "1394822",
+  "1394823"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -2897,7 +2897,9 @@
   "https://www.israelhayom.co.il/magazine/hashavua/article/21986343",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/21986389",
   "https://www.israelhayom.co.il/news/world-news/europe/article/21986409",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/21986418"
+  "https://www.israelhayom.co.il/news/world-news/europe/article/21986418",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/21986433",
+  "https://www.israelhayom.co.il/news/world-news/article/21986444"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
