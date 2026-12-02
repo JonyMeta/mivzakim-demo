@@ -623,7 +623,8 @@
   "https://www.timesofisrael.com/liveblog_entry/roads-close-in-south-due-to-floods-as-heavy-rainfall-is-seen-nationwide/",
   "https://www.timesofisrael.com/liveblog_entry/senior-defense-ministry-official-israel-on-track-to-reach-100-billion-in-defense-exports-over-the-next-5-years/",
   "https://www.timesofisrael.com/liveblog_entry/zamir-says-idf-advancing-new-space-command-robotics-and-ai-branch/",
-  "https://www.timesofisrael.com/liveblog_entry/yashar-says-mks-unwilling-to-back-government-formed-by-eisenkot-must-resign-from-knesset-reports/"
+  "https://www.timesofisrael.com/liveblog_entry/yashar-says-mks-unwilling-to-back-government-formed-by-eisenkot-must-resign-from-knesset-reports/",
+  "https://www.timesofisrael.com/liveblog_entry/yisrael-beytenu-mk-vows-not-to-be-intimidated-by-signs-accusing-him-of-selling-out-israel/"
  ],
  "_errors": [],
  "maariv": [
@@ -891,7 +892,8 @@
   "1394638",
   "1394646",
   "1394649",
-  "1394652"
+  "1394652",
+  "1394659"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -3139,9 +3141,10 @@
   "https://www.calcalist.co.il/article/skddfut17l",
   "https://www.calcalist.co.il/market/article/h1uzh9pj7e",
   "https://www.calcalist.co.il/local_news/article/sjydr56jql",
-  "https://www.calcalist.co.il/local_news/article/bjumo5ay7g"
+  "https://www.calcalist.co.il/local_news/article/bjumo5ay7g",
+  "https://www.calcalist.co.il/calcalistech/article/bkvspq6jql"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -3331,7 +3334,8 @@
   "2026-12-02 14:21 בהסדר טיעון: הלן גלייזר, מנהלת גן בנתניה, הודתה בתקיפה של 8 פעוטות שבהם טיפלה ב-2024",
   "2026-12-02 14:29 לקראת כינוס איגוד השידור האירופי: אמנסטי קורא להשעות את ישראל מאירוויזיון 2027",
   "2026-12-02 14:43 כמויות הגשם עד 14:00: פלמחים עם 78 מ\"מ משקעים, אשדוד עם 55 מ\"מ, ת\"א וי-ם עם 42 ו-31 מ\"מ",
-  "2026-12-02 14:51 כדי לסכל ממשלה של איזנקוט: נתניהו שוחח טלפונית במוצ\"ש עם המנהיג הליטאי הרב משה הלל הירש"
+  "2026-12-02 14:51 כדי לסכל ממשלה של איזנקוט: נתניהו שוחח טלפונית במוצ\"ש עם המנהיג הליטאי הרב משה הלל הירש",
+  "2026-12-02 15:57 הטכנולוגיה שהוטמעה במערכת חץ 4 - לשם התמודדות עם טילי מצרר וראשי קרב מתמרנים"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -3405,7 +3409,8 @@
   "https://www.sadanews.ps/news/358558.html",
   "https://www.sadanews.ps/news/358562.html",
   "https://www.sadanews.ps/news/358566.html",
-  "https://www.sadanews.ps/news/358570.html"
+  "https://www.sadanews.ps/news/358570.html",
+  "https://www.sadanews.ps/news/358574.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -3492,7 +3497,8 @@
   "https://www.wattan.net/ar/news/503178.html",
   "https://www.wattan.net/ar/news/503180.html",
   "https://www.wattan.net/ar/news/503181.html",
-  "https://www.wattan.net/ar/news/503182.html"
+  "https://www.wattan.net/ar/news/503182.html",
+  "https://www.wattan.net/ar/news/503184.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -3768,7 +3774,8 @@
   "https://www.aljazeera.net/?t=1796209651",
   "https://www.aljazeera.net/?t=1796206286",
   "https://www.aljazeera.net/?t=1796211302",
-  "https://www.aljazeera.net/?t=1796212151"
+  "https://www.aljazeera.net/?t=1796212151",
+  "https://www.aljazeera.net/?t=1796150963"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
