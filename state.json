@@ -2953,7 +2953,8 @@
   "https://www.calcalist.co.il/article/b1ubtpajml",
   "https://www.calcalist.co.il/world_news/article/r1tcnwt17x",
   "https://www.calcalistech.com/ctechnews/article/skbcg00akxe",
-  "https://www.calcalist.co.il/article/h1oygdakqg"
+  "https://www.calcalist.co.il/article/h1oygdakqg",
+  "https://www.calcalist.co.il/article/b1acm006yqx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -3133,7 +3134,8 @@
   "2026-12-02 10:03 המל\"ל באזהרה: קיים חשש שאירועי חנוכה בעולם עלולים להוות יעד לפיגועים",
   "2026-12-02 10:40 משרד הביטחון והתעשייה האווירית: ערכנו ניסוי טיסה ראשון במערכת \"חץ 4\"",
   "2026-12-02 07:41 המשטרה עצרה שלושה חשודים במעורבות באירוע ירי וקטטה בת\"א, שבו נפצעו 3 אנשים קשה ובינוני",
-  "2026-12-02 12:09 שריפה ברפת במושב רגבה בגליל המערבי: כוחות כיבוי והצלה הוזנקו לזירה, וסורקים אחר לכודים"
+  "2026-12-02 12:09 שריפה ברפת במושב רגבה בגליל המערבי: כוחות כיבוי והצלה הוזנקו לזירה, וסורקים אחר לכודים",
+  "2026-12-02 12:36 שר החוץ של ארה\"ב מרקו רוביו: המלחמה של רוסיה באוקראינה עלולה להתפשט לעוד מדינות"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -3262,7 +3264,8 @@
   "https://www.wattan.net/ar/news/503146.html",
   "https://www.wattan.net/ar/news/503147.html",
   "https://www.wattan.net/ar/news/503148.html",
-  "https://www.wattan.net/ar/news/503149.html"
+  "https://www.wattan.net/ar/news/503149.html",
+  "https://www.wattan.net/ar/news/503150.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -3372,7 +3375,11 @@
   "https://alquds.com/ar/posts/281346",
   "https://alquds.com/ar/posts/281349",
   "https://alquds.com/ar/posts/281348",
-  "https://alquds.com/ar/posts/281350"
+  "https://alquds.com/ar/posts/281350",
+  "https://alquds.com/ar/posts/281351",
+  "https://alquds.com/ar/posts/281352",
+  "https://alquds.com/ar/posts/281354",
+  "https://alquds.com/ar/posts/281355"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -3445,7 +3452,8 @@
   "https://www.aljazeera.net/?t=1796194345",
   "https://www.aljazeera.net/?t=1796202907",
   "https://www.aljazeera.net/?t=1796204911",
-  "https://www.aljazeera.net/?t=1796199273"
+  "https://www.aljazeera.net/?t=1796199273",
+  "https://www.aljazeera.net/?t=1796206900"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
