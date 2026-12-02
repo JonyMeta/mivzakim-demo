@@ -3200,7 +3200,7 @@
   "https://www.calcalist.co.il/market/article/bjhzds61xe",
   "https://www.calcalist.co.il/style/article/by9omjpk7g"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -3394,7 +3394,8 @@
   "2026-12-02 15:57 הטכנולוגיה שהוטמעה במערכת חץ 4 - לשם התמודדות עם טילי מצרר וראשי קרב מתמרנים",
   "2026-12-02 16:13 בעקבות מזג האוויר בדרום: הכבישים 25, 90 ו-234 באזור גזר צאלים נסגרו לתנועה",
   "2026-12-02 16:13 בעקבות מזג האוויר בדרום: הכבישים 25, 90 ו-234 באזור גשר צאלים נסגרו לתנועה",
-  "2026-12-02 16:18 צעיר כבן 19 נורה באכסאל שבעמק יזרעאל, מצבו קשה"
+  "2026-12-02 16:18 צעיר כבן 19 נורה באכסאל שבעמק יזרעאל, מצבו קשה",
+  "2026-12-02 16:45 נתניהו שוחח עם בכירים ביהדות התורה - ומעריך שהצליח לעכב את ההסכמות עם איזנקוט"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -3564,7 +3565,8 @@
   "https://www.wattan.net/ar/news/503188.html",
   "https://www.wattan.net/ar/news/503189.html",
   "https://www.wattan.net/ar/news/503190.html",
-  "https://www.wattan.net/ar/news/503191.html"
+  "https://www.wattan.net/ar/news/503191.html",
+  "https://www.wattan.net/ar/news/503192.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -3938,7 +3940,8 @@
   "https://www.iranintl.com/en/202612026707",
   "https://www.iranintl.com/en/202612020147",
   "https://www.iranintl.com/en/202612024545",
-  "https://www.iranintl.com/en/202612027272"
+  "https://www.iranintl.com/en/202612027272",
+  "https://www.iranintl.com/en/202612020055"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
