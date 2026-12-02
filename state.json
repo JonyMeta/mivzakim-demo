@@ -712,7 +712,9 @@
   "https://www.timesofisrael.com/liveblog_entry/us-appeals-court-allows-execution-of-fort-hood-terrorist-to-go-ahead/",
   "https://www.timesofisrael.com/liveblog_entry/smoke-seen-rising-in-center-of-riyadh-after-loud-boom-heard/"
  ],
- "_errors": [],
+ "_errors": [
+  "Calcalist: no pude leer la fuente"
+ ],
  "maariv": [
   "1393456",
   "1393460",
@@ -1020,7 +1022,8 @@
   "1394807",
   "1394812",
   "1394813",
-  "1394815"
+  "1394815",
+  "1394822"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -4290,7 +4293,8 @@
   "https://alquds.com/ar/posts/281651",
   "https://alquds.com/ar/posts/281652",
   "https://alquds.com/ar/posts/281654",
-  "https://alquds.com/ar/posts/281656"
+  "https://alquds.com/ar/posts/281656",
+  "https://alquds.com/ar/posts/281659"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -4512,7 +4516,8 @@
   "https://www.aljazeera.net/?t=1796229643",
   "https://www.aljazeera.net/?t=1796129412",
   "https://www.aljazeera.net/?t=1796250534",
-  "https://www.aljazeera.net/?t=1796229647"
+  "https://www.aljazeera.net/?t=1796229647",
+  "https://www.aljazeera.net/?t=1796251980"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
