@@ -314,7 +314,8 @@
   "https://www.ynet.co.il/news/article/rk5jvjt1qe",
   "https://www.ynet.co.il/news/article/bkipjot17x",
   "https://www.ynet.co.il/news/article/hj4zaitkmx",
-  "https://www.ynet.co.il/news/article/rk1pznakxe"
+  "https://www.ynet.co.il/news/article/rk1pznakxe",
+  "https://www.ynet.co.il/news/article/s1ppvhpjxg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -639,7 +640,9 @@
   "https://www.timesofisrael.com/liveblog_entry/israel-to-begin-comprehensive-redesign-of-future-tanks-for-first-time-in-30-years-defense-ministry-official-says/",
   "https://www.timesofisrael.com/liveblog_entry/petitioners-demand-court-freeze-death-penalty-law-after-indictment-of-palestinian-terror-suspect/",
   "https://www.timesofisrael.com/liveblog_entry/idf-says-8-outposts-dismantled-so-far-in-west-bank-operation/",
-  "https://www.timesofisrael.com/liveblog_entry/ex-ag-mandelblit-hits-out-at-judges-in-netanyahu-trial-says-court-didnt-let-him-refute-conspiracy-theories/"
+  "https://www.timesofisrael.com/liveblog_entry/ex-ag-mandelblit-hits-out-at-judges-in-netanyahu-trial-says-court-didnt-let-him-refute-conspiracy-theories/",
+  "https://www.timesofisrael.com/liveblog_entry/us-treasury-moves-to-block-uae-branches-of-pakistans-united-bank-limited-over-iran-transactions/",
+  "https://www.timesofisrael.com/liveblog_entry/police-bar-loud-protests-in-community-where-knesset-speaker-lives/"
  ],
  "_errors": [],
  "maariv": [
@@ -918,7 +921,9 @@
   "1394690",
   "1394692",
   "1394694",
-  "1394695"
+  "1394695",
+  "1394699",
+  "1394700"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -1406,7 +1411,8 @@
   "7763aa5393632a10VgnVCM100000830b320aRCRD",
   "b288af7265732a10VgnVCM100000830b320aRCRD",
   "e1a8af7265732a10VgnVCM100000830b320aRCRD",
-  "b290871fb2732a10VgnVCM100000830b320aRCRD"
+  "b290871fb2732a10VgnVCM100000830b320aRCRD",
+  "fb87c121b4732a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -3247,7 +3253,8 @@
   "https://www.calcalist.co.il/style/article/by9omjpk7g",
   "https://www.calcalist.co.il/conferences/article/rx7ryobzw",
   "https://www.calcalist.co.il/calcalistech/article/b1bumn61xx",
-  "https://www.calcalist.co.il/conferences/article/rklrs2pjmg"
+  "https://www.calcalist.co.il/conferences/article/rklrs2pjmg",
+  "https://www.calcalist.co.il/shopping/article/bkix5npjqe"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -3825,7 +3832,8 @@
   "https://alquds.com/ar/posts/281507",
   "https://alquds.com/ar/posts/281506",
   "https://alquds.com/ar/posts/281508",
-  "https://alquds.com/ar/posts/281509"
+  "https://alquds.com/ar/posts/281509",
+  "https://alquds.com/ar/posts/281510"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
