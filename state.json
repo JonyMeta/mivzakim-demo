@@ -312,7 +312,9 @@
   "https://www.ynet.co.il/news/article/byqobiay7e",
   "https://www.ynet.co.il/news/article/rj99iipjqx",
   "https://www.ynet.co.il/news/article/rk5jvjt1qe",
-  "https://www.ynet.co.il/news/article/bkipjot17x"
+  "https://www.ynet.co.il/news/article/bkipjot17x",
+  "https://www.ynet.co.il/news/article/hj4zaitkmx",
+  "https://www.ynet.co.il/news/article/rk1pznakxe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -910,7 +912,8 @@
   "1394665",
   "1394670",
   "1394678",
-  "1394680"
+  "1394680",
+  "1394689"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -1389,7 +1392,11 @@
   "091c28ab1d632a10VgnVCM200000650a10acRCRD",
   "d359a3ef93732a10VgnVCM100000830b320aRCRD",
   "5705f4f3f1732a10VgnVCM100000830b320aRCRD",
-  "3eb1d62951732a10VgnVCM100000830b320aRCRD"
+  "3eb1d62951732a10VgnVCM100000830b320aRCRD",
+  "6ccc5a5702732a10VgnVCM200000650a10acRCRD",
+  "0acca3ef93732a10VgnVCM100000830b320aRCRD",
+  "684d3504df332a10VgnVCM100000830b320aRCRD",
+  "1864d44193732a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -2584,7 +2591,14 @@
   "https://www.israelhayom.co.il/news/law/article/21983026",
   "https://www.israelhayom.co.il/news/defense/article/21983136",
   "https://www.israelhayom.co.il/mumlazim/article/21983305",
-  "https://www.israelhayom.co.il/mumlazim/article/21983301"
+  "https://www.israelhayom.co.il/mumlazim/article/21983301",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/21983166",
+  "https://www.israelhayom.co.il/food/recipes/article/21981735",
+  "https://www.israelhayom.co.il/news/politics/article/21983364",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/21983440",
+  "https://www.israelhayom.co.il/news/defense/article/21983393",
+  "https://www.israelhayom.co.il/news/politics/article/21983527",
+  "https://www.israelhayom.co.il/sport/opinions-sport/article/21982964"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -3203,7 +3217,8 @@
   "https://www.calcalist.co.il/calcalistech/article/bkvspq6jql",
   "https://www.calcalist.co.il/market/article/hj6unia1ml",
   "https://www.calcalist.co.il/market/article/bjhzds61xe",
-  "https://www.calcalist.co.il/style/article/by9omjpk7g"
+  "https://www.calcalist.co.il/style/article/by9omjpk7g",
+  "https://www.calcalist.co.il/conferences/article/rx7ryobzw"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
@@ -3400,7 +3415,8 @@
   "2026-12-02 16:13 בעקבות מזג האוויר בדרום: הכבישים 25, 90 ו-234 באזור גזר צאלים נסגרו לתנועה",
   "2026-12-02 16:13 בעקבות מזג האוויר בדרום: הכבישים 25, 90 ו-234 באזור גשר צאלים נסגרו לתנועה",
   "2026-12-02 16:18 צעיר כבן 19 נורה באכסאל שבעמק יזרעאל, מצבו קשה",
-  "2026-12-02 16:45 נתניהו שוחח עם בכירים ביהדות התורה - ומעריך שהצליח לעכב את ההסכמות עם איזנקוט"
+  "2026-12-02 16:45 נתניהו שוחח עם בכירים ביהדות התורה - ומעריך שהצליח לעכב את ההסכמות עם איזנקוט",
+  "2026-12-02 17:07 איזנקוט: יש הזדמנות היסטורית לחזק את צה\"ל, אי אפשר לפתור את סוגיית חוק הגיוס בשבוע"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -3765,7 +3781,8 @@
   "https://alquds.com/ar/posts/281492",
   "https://alquds.com/ar/posts/281494",
   "https://alquds.com/ar/posts/281493",
-  "https://alquds.com/ar/posts/281495"
+  "https://alquds.com/ar/posts/281495",
+  "https://alquds.com/ar/community/4964"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -3893,7 +3910,15 @@
   "https://www.aljazeera.net/?t=1796213891",
   "https://www.aljazeera.net/?t=1796216840",
   "https://www.aljazeera.net/?t=1796215048",
-  "https://www.aljazeera.net/?t=1796214703"
+  "https://www.aljazeera.net/?t=1796214703",
+  "https://www.aljazeera.net/?t=1796213432",
+  "https://www.aljazeera.net/?t=1796215963",
+  "https://www.aljazeera.net/?t=1796220189",
+  "https://www.aljazeera.net/?t=1796205048",
+  "https://www.aljazeera.net/?t=1796219308",
+  "https://www.aljazeera.net/?t=1796215745",
+  "https://www.aljazeera.net/?t=1796221824",
+  "https://www.aljazeera.net/?t=1795713878"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
