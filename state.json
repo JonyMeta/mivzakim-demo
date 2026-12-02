@@ -1306,7 +1306,10 @@
   "e01ecc8ec9532a10VgnVCM100000830b320aRCRD",
   "f0c1af51d5632a10VgnVCM200000650a10acRCRD",
   "1bc3b02cca332a10VgnVCM100000830b320aRCRD",
-  "d940c72a57632a10VgnVCM200000650a10acRCRD"
+  "d940c72a57632a10VgnVCM200000650a10acRCRD",
+  "3fb13c0e68632a10VgnVCM200000650a10acRCRD",
+  "5dff3c0e68632a10VgnVCM200000650a10acRCRD",
+  "4b034ddf68632a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -2572,7 +2575,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916830",
   "https://www.jpost.com/israel-news/article-916835",
   "https://www.jpost.com/israel-news/defense-news/article-916845",
-  "https://www.jpost.com/israel-news/article-916856"
+  "https://www.jpost.com/israel-news/article-916856",
+  "https://www.jpost.com/israel-news/sports/article-916819"
  ],
  "globes": [
   "1001565252",
@@ -3015,7 +3019,8 @@
   "https://www.calcalist.co.il/conferences/article/sjeh11ktkxl",
   "https://www.calcalist.co.il/article/hks3wy61mx",
   "https://www.calcalist.co.il/conferences/article/h111dwfpjme",
-  "https://www.calcalist.co.il/conferences/article/bjfqmtt1ml"
+  "https://www.calcalist.co.il/conferences/article/bjfqmtt1ml",
+  "https://www.calcalist.co.il/world_news/article/byogbfty7e"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -3468,7 +3473,8 @@
   "https://alquds.com/ar/posts/281385",
   "https://alquds.com/ar/posts/281386",
   "https://alquds.com/ar/posts/281387",
-  "https://alquds.com/ar/posts/281388"
+  "https://alquds.com/ar/posts/281388",
+  "https://alquds.com/ar/posts/281391"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
