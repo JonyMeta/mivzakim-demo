@@ -1300,7 +1300,8 @@
   "58e6474864632a10VgnVCM200000650a10acRCRD",
   "855a7e1973632a10VgnVCM200000650a10acRCRD",
   "e01ecc8ec9532a10VgnVCM100000830b320aRCRD",
-  "f0c1af51d5632a10VgnVCM200000650a10acRCRD"
+  "f0c1af51d5632a10VgnVCM200000650a10acRCRD",
+  "1bc3b02cca332a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -2417,7 +2418,14 @@
   "https://www.israelhayom.co.il/culture/stage/article/21980518",
   "https://www.israelhayom.co.il/news/education/article/21980965",
   "https://www.israelhayom.co.il/tech/tech-news/article/21980876",
-  "https://www.israelhayom.co.il/sport/offside/article/21978704"
+  "https://www.israelhayom.co.il/sport/offside/article/21978704",
+  "https://www.israelhayom.co.il/magazine/hashavua/article/21980539",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/21981098",
+  "https://www.israelhayom.co.il/news/law/article/21980967",
+  "https://www.israelhayom.co.il/news/world-news/other/article/21981149",
+  "https://www.israelhayom.co.il/culture/films/article/21981198",
+  "https://www.israelhayom.co.il/forreal/localy/article/21981339",
+  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/21981132"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -2991,7 +2999,7 @@
   "https://www.calcalist.co.il/local_news/article/hjelwotymg",
   "https://www.calcalist.co.il/conferences/article/bkp8v00ty7e"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -3428,7 +3436,10 @@
   "https://alquds.com/ar/posts/281360",
   "https://alquds.com/ar/posts/281362",
   "https://alquds.com/ar/posts/281363",
-  "https://alquds.com/ar/posts/281367"
+  "https://alquds.com/ar/posts/281367",
+  "https://alquds.com/ar/posts/281369",
+  "https://alquds.com/ar/posts/281368",
+  "https://alquds.com/ar/posts/281370"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
