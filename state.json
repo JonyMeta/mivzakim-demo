@@ -614,7 +614,8 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-detains-at-least-22-palestinian-terror-suspects-in-2-days-of-west-bank-operations/",
   "https://www.timesofisrael.com/liveblog_entry/knesset-elects-ex-supreme-court-justice-yosef-elron-as-state-comptroller-after-post-was-vacant-for-5-months/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-aiming-to-swear-in-government-before-mandate-expires-sunday-even-without-utj-report/",
-  "https://www.timesofisrael.com/liveblog_entry/rubio-trump-sees-no-reason-to-attack-iran-right-now/"
+  "https://www.timesofisrael.com/liveblog_entry/rubio-trump-sees-no-reason-to-attack-iran-right-now/",
+  "https://www.timesofisrael.com/liveblog_entry/knesset-speaker-kahana-said-averse-to-backing-coalition-reliant-on-arab-led-joint-list/"
  ],
  "_errors": [],
  "maariv": [
@@ -1327,7 +1328,9 @@
   "129fd07be9332a10VgnVCM200000650a10acRCRD",
   "35d3c7a16a632a10VgnVCM200000650a10acRCRD",
   "de64b89e1b632a10VgnVCM100000830b320aRCRD",
-  "b869379567132a10VgnVCM100000830b320aRCRD"
+  "b869379567132a10VgnVCM100000830b320aRCRD",
+  "ec8dc7a16a632a10VgnVCM200000650a10acRCRD",
+  "16e7a0fd9b632a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -3072,7 +3075,12 @@
   "https://www.calcalist.co.il/market/article/v3floj0gu",
   "https://www.calcalist.co.il/local_news/article/sy11vtftj7x",
   "https://www.calcalist.co.il/style/article/hkq5rkty7e",
-  "https://www.calcalist.co.il/local_news/car/article/hjg0gyajme"
+  "https://www.calcalist.co.il/local_news/car/article/hjg0gyajme",
+  "https://www.calcalist.co.il/local_news/article/r1zuctpjqx",
+  "https://www.calcalist.co.il/local_news/article/hyixhta1ql",
+  "https://www.calcalist.co.il/local_news/article/hjvvyfp1xl",
+  "https://www.calcalist.co.il/world_news/article/skcq0f6yxe",
+  "https://www.calcalist.co.il/local_news/article/rj28oypy7l"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -3403,7 +3411,9 @@
   "https://www.wattan.net/ar/news/503157.html",
   "https://www.wattan.net/ar/news/503161.html",
   "https://www.wattan.net/ar/news/503162.html",
-  "https://www.wattan.net/ar/news/503163.html"
+  "https://www.wattan.net/ar/news/503163.html",
+  "https://www.wattan.net/ar/news/503165.html",
+  "https://www.wattan.net/ar/news/503166.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
