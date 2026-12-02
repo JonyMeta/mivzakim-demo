@@ -59,7 +59,25 @@ SOURCES = [
      "url": "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9"},
     {"id": "iranintl", "name": "Iran International", "on": True, "kind": "nota", "type": "rss", "lang": "inglés",
      "url": "https://www.iranintl.com/en/feed"},
+    # Medios de EE.UU.: solo notas sobre Israel / Medio Oriente ("tema": filtro por palabras clave, ver MEDIO_ORIENTE)
+    {"id": "nyt", "name": "New York Times", "on": True, "kind": "nota", "type": "rss", "lang": "inglés",
+     "url": "https://rss.nytimes.com/services/xml/rss/nyt/MiddleEast.xml"},
+    {"id": "axios", "name": "Axios", "on": True, "kind": "nota", "type": "rss", "lang": "inglés", "tema": True,
+     "url": "https://api.axios.com/feed/"},
+    {"id": "cnn", "name": "CNN", "on": True, "kind": "nota", "type": "sitemap", "lang": "inglés", "tema": True,
+     "url": "https://www.cnn.com/sitemap/news.xml"},
+    {"id": "wsj", "name": "Wall Street Journal", "on": True, "kind": "nota", "type": "sitemap", "lang": "inglés", "tema": True,
+     "url": "https://www.wsj.com/wsjsitemaps/wsj_google_news.xml"},
+    {"id": "wapo", "name": "Washington Post", "on": True, "kind": "nota", "type": "rss", "lang": "inglés", "tema": True,
+     "url": "https://feeds.washingtonpost.com/rss/world"},
 ]
+
+# Palabras clave para las fuentes con "tema": solo pasan notas que mencionen alguna (título, link o comienzo del texto).
+MEDIO_ORIENTE = re.compile(
+    r"israel|eisenkot|netanyahu|\bidf\b|jerusalem|tel.aviv|gaza|west.bank|hamas|hezbollah|lebanon|"
+    r"syria|iran|tehran|houthi|yemen|saudi|qatar|egypt|jordan|iraq|persian.gulf|gulf.states|"
+    r"hormuz|middle.?east|mideast|palestin",
+    re.I)
 
 FILTRAR_NOTAS = True      # en fuentes "nota", descartar deportes, farándula, estilo de vida, opinión, etc.
 STATE_FILE = Path(__file__).with_name("state.json")
@@ -189,6 +207,9 @@ def read_source(src):
     raw = fetch(src["url"])
     readers = {"rss": read_rss, "sitemap": read_sitemap, "kan": read_kan}
     items = readers[src["type"]](src, raw)
+    if src.get("tema"):
+        # título + link + comienzo del texto (Axios trae la nota entera: una mención al pasar no alcanza)
+        items = [i for i in items if MEDIO_ORIENTE.search(f'{i["title"]} {i["link"]} {i["body"][:300]}')]
     # más viejos primero, para mandarlos en orden
     items.sort(key=lambda i: i["dt"] or datetime.min.replace(tzinfo=timezone.utc))
     return items
