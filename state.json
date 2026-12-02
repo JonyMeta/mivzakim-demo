@@ -620,7 +620,8 @@
   "https://www.timesofisrael.com/liveblog_entry/knesset-speaker-kahana-said-averse-to-backing-coalition-reliant-on-arab-led-joint-list/",
   "https://www.timesofisrael.com/liveblog_entry/roads-close-in-south-due-to-floods-as-heavy-rainfall-is-seen-nationwide/",
   "https://www.timesofisrael.com/liveblog_entry/senior-defense-ministry-official-israel-on-track-to-reach-100-billion-in-defense-exports-over-the-next-5-years/",
-  "https://www.timesofisrael.com/liveblog_entry/zamir-says-idf-advancing-new-space-command-robotics-and-ai-branch/"
+  "https://www.timesofisrael.com/liveblog_entry/zamir-says-idf-advancing-new-space-command-robotics-and-ai-branch/",
+  "https://www.timesofisrael.com/liveblog_entry/yashar-says-mks-unwilling-to-back-government-formed-by-eisenkot-must-resign-from-knesset-reports/"
  ],
  "_errors": [],
  "maariv": [
@@ -887,7 +888,8 @@
   "1394634",
   "1394638",
   "1394646",
-  "1394649"
+  "1394649",
+  "1394652"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -2840,7 +2842,9 @@
   "1001565978",
   "1001565983",
   "1001565822",
-  "1001565988"
+  "1001565988",
+  "1001565989",
+  "1001565984"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -3127,7 +3131,8 @@
   "https://www.calcalist.co.il/conferences/article/rkwogcakqe",
   "https://www.calcalist.co.il/local_news/article/sj2qy9p1xx",
   "https://www.calcalist.co.il/local_news/article/rkawy961xl",
-  "https://www.calcalist.co.il/article/skddfut17l"
+  "https://www.calcalist.co.il/article/skddfut17l",
+  "https://www.calcalist.co.il/market/article/h1uzh9pj7e"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -3477,7 +3482,8 @@
   "https://www.wattan.net/ar/news/503176.html",
   "https://www.wattan.net/ar/news/503177.html",
   "https://www.wattan.net/ar/news/503178.html",
-  "https://www.wattan.net/ar/news/503180.html"
+  "https://www.wattan.net/ar/news/503180.html",
+  "https://www.wattan.net/ar/news/503181.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -3742,7 +3748,12 @@
   "https://www.aljazeera.net/?t=1796214068",
   "https://www.aljazeera.net/?t=1796204661",
   "https://www.aljazeera.net/?t=1796041573",
-  "https://www.aljazeera.net/?t=1796214299"
+  "https://www.aljazeera.net/?t=1796214299",
+  "https://www.aljazeera.net/?t=1796210713",
+  "https://www.aljazeera.net/?t=1796203969",
+  "https://www.aljazeera.net/?t=1796209651",
+  "https://www.aljazeera.net/?t=1796206286",
+  "https://www.aljazeera.net/?t=1796211302"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
