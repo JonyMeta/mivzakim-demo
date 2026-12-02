@@ -258,7 +258,8 @@
   "https://www.ynet.co.il/news/article/rjohnw617x",
   "https://www.ynet.co.il/news/article/hy5m4mtyml",
   "https://www.ynet.co.il/news/article/rkiowztjme",
-  "https://www.ynet.co.il/news/article/hjoz5f6kxx"
+  "https://www.ynet.co.il/news/article/hjoz5f6kxx",
+  "https://www.ynet.co.il/news/article/h1rerg6kmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -551,7 +552,9 @@
   "https://www.timesofisrael.com/liveblog_entry/eisenkots-party-slams-right-wing-rally-netanyahu-ben-gvir-paving-the-way-to-the-worst-of-all/",
   "https://www.timesofisrael.com/liveblog_entry/legendary-investor-warren-buffett-has-died-at-96-berkshire-hathaway-announces/"
  ],
- "_errors": [],
+ "_errors": [
+  "Israel Hayom: no pude leer la fuente"
+ ],
  "maariv": [
   "1393456",
   "1393460",
@@ -2398,7 +2401,9 @@
   "1001565916",
   "1001565918",
   "1001565905",
-  "1001565919"
+  "1001565919",
+  "1001565598",
+  "1001565877"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
