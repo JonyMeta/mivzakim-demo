@@ -48,6 +48,17 @@ SOURCES = [
      "url": "https://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=2"},
     {"id": "calcalist", "name": "Calcalist", "on": True, "kind": "nota", "type": "rss", "lang": "hebreo",
      "url": "https://www.calcalist.co.il/Integration/StoryRss3674.xml"},
+    # Medios palestinos y regionales (notas, pasan por el filtro)
+    {"id": "sada", "name": "Sada News", "on": True, "kind": "nota", "type": "rss", "lang": "árabe",
+     "url": "https://www.sadanews.ps/rss"},
+    {"id": "wattan", "name": "Wattan", "on": True, "kind": "nota", "type": "rss", "lang": "árabe",
+     "url": "https://www.wattan.net/rss"},
+    {"id": "alquds", "name": "Al-Quds", "on": True, "kind": "nota", "type": "rss", "lang": "árabe",
+     "url": "https://www.alquds.com/ar/rss"},
+    {"id": "aljazeera", "name": "Al Jazeera", "on": True, "kind": "nota", "type": "rss", "lang": "árabe",
+     "url": "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9"},
+    {"id": "iranintl", "name": "Iran International", "on": True, "kind": "nota", "type": "rss", "lang": "inglés",
+     "url": "https://www.iranintl.com/en/feed"},
 ]
 
 FILTRAR_NOTAS = True      # en fuentes "nota", descartar deportes, farándula, estilo de vida, opinión, etc.
