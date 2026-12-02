@@ -567,7 +567,8 @@
   "https://www.timesofisrael.com/liveblog_entry/minister-breaks-knesset-record-for-longest-ever-speech-talking-for-over-12-hours-during-filibuster/",
   "https://www.timesofisrael.com/liveblog_entry/after-5-months-without-a-state-comptroller-knesset-expected-to-tap-ex-justice-elron-to-the-role-today/",
   "https://www.timesofisrael.com/liveblog_entry/chinas-xi-says-important-agreements-reached-during-historic-visit-by-north-koreas-kim/",
-  "https://www.timesofisrael.com/liveblog_entry/yesh-atids-noam-tibon-said-set-to-be-environment-minister-ram-ben-barak-deputy-foreign-minister/"
+  "https://www.timesofisrael.com/liveblog_entry/yesh-atids-noam-tibon-said-set-to-be-environment-minister-ram-ben-barak-deputy-foreign-minister/",
+  "https://www.timesofisrael.com/liveblog_entry/chief-rabbi-orders-measures-to-improve-kosher-supervision-overseas-for-imported-food/"
  ],
  "_errors": [],
  "maariv": [
@@ -808,7 +809,8 @@
   "1394460",
   "1394463",
   "1394467",
-  "1394469"
+  "1394469",
+  "1394480"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -1206,7 +1208,9 @@
   "be44d4a427532a10VgnVCM200000650a10acRCRD",
   "5e47679507532a10VgnVCM100000830b320aRCRD",
   "7a1582cf08532a10VgnVCM200000650a10acRCRD",
-  "45bedb98b8532a10VgnVCM100000830b320aRCRD"
+  "45bedb98b8532a10VgnVCM100000830b320aRCRD",
+  "46e1cc8ec9532a10VgnVCM100000830b320aRCRD",
+  "9473cc8ec9532a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -2501,7 +2505,8 @@
   "1001564689",
   "1001565923",
   "1001565879",
-  "1001565925"
+  "1001565925",
+  "1001565926"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -2730,7 +2735,8 @@
   "https://www.calcalist.co.il/local_news/article/b1tjnmn1ml",
   "https://www.calcalist.co.il/world_news/article/sjunt7ajxe",
   "https://www.calcalist.co.il/local_news/article/h1ckyh6y7e",
-  "https://www.calcalist.co.il/calcalistech/article/rjed004pyml"
+  "https://www.calcalist.co.il/calcalistech/article/rjed004pyml",
+  "https://www.calcalist.co.il/article/sy9xckn17e"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -3048,7 +3054,9 @@
   "https://alquds.com/ar/posts/281261",
   "https://alquds.com/ar/community/4950",
   "https://alquds.com/ar/posts/281262",
-  "https://alquds.com/ar/community/4952"
+  "https://alquds.com/ar/community/4952",
+  "https://alquds.com/ar/posts/281264",
+  "https://alquds.com/ar/posts/281266"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
