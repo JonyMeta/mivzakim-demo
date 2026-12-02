@@ -1,0 +1,86 @@
+name: test-feeds
+on:
+  push:
+    paths: ['.github/workflows/test-feeds.yml']
+  workflow_dispatch: {}
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: pip install feedparser==6.0.11 requests==2.32.3
+      - shell: python
+        run: |
+          import requests, feedparser, gzip, re, time
+          import xml.etree.ElementTree as ET
+          UA = "Mozilla/5.0 (compatible; KanEspanolDemo/1.0; +https://www.kan.org.il)"
+          KW = re.compile(r"israel|gaza|iran|hamas|hezbollah|lebanon|syria|middle.?east|mideast|west.bank|netanyahu|houthi|yemen|jerusalem|tehran", re.I)
+          def get(u):
+              r = requests.get(u, headers={"User-Agent": UA}, timeout=30)
+              b = r.content
+              if b[:2] == b"\x1f\x8b":
+                  b = gzip.decompress(b)
+              return r.status_code, b
+          ROBOTS = {
+              "nyt": "https://www.nytimes.com/robots.txt",
+              "cnn": "https://edition.cnn.com/robots.txt",
+              "wapo": "https://www.washingtonpost.com/robots.txt",
+              "axios": "https://www.axios.com/robots.txt",
+              "wsj": "https://www.wsj.com/robots.txt",
+          }
+          C = [
+              ("nyt-me-rss", "https://rss.nytimes.com/services/xml/rss/nyt/MiddleEast.xml"),
+              ("nyt-world-rss", "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"),
+              ("cnn-me-rss", "http://rss.cnn.com/rss/edition_meast.rss"),
+              ("cnn-world-rss", "http://rss.cnn.com/rss/edition_world.rss"),
+              ("wapo-world-rss", "https://feeds.washingtonpost.com/rss/world"),
+              ("axios-rss", "https://api.axios.com/feed/"),
+              ("axios-rss2", "https://www.axios.com/feeds/feed.rss"),
+              ("wsj-world-rss", "https://feeds.a.dj.com/rss/RSSWorldNews.xml"),
+          ]
+          for k, u in ROBOTS.items():
+              try:
+                  st, b = get(u)
+                  t = b.decode("utf-8", "replace")
+                  sm = [l.split(":", 1)[1].strip() for l in t.splitlines() if l.lower().startswith("sitemap:")]
+                  news = [s for s in sm if "news" in s.lower()][:3]
+                  print("ROBOTS", k, st, "sitemaps=" + str(len(sm)), "news:", news)
+                  for i, s in enumerate(news):
+                      C.append((k + "-sm" + str(i), s))
+              except Exception as e:
+                  print("ROBOTS", k, "ERROR", type(e).__name__, str(e)[:80])
+          C += [
+              ("cnn-news-sm", "https://edition.cnn.com/sitemaps/cnn/news.xml"),
+              ("wapo-news-sm", "https://www.washingtonpost.com/sitemaps/news-sitemap.xml.gz"),
+          ]
+          for k, u in C:
+              try:
+                  st, b = get(u)
+                  f = feedparser.parse(b)
+                  if f.entries:
+                      ds = [e.get("published_parsed") or e.get("updated_parsed") for e in f.entries]
+                      ds = [d for d in ds if d]
+                      newest = time.strftime("%Y-%m-%d %H:%M", max(ds)) if ds else "-"
+                      me = [e.get("title", "") for e in f.entries if KW.search(e.get("title", "") + " " + e.get("summary", ""))]
+                      s0 = f.entries[0].get("summary", "")
+                      print("FEED", k, st, "items=" + str(len(f.entries)), "newest=" + newest, "ME=" + str(len(me)), "sumlen=" + str(len(s0)), "|", u)
+                      for t in me[:3]:
+                          print("     ", t[:90])
+                      continue
+                  try:
+                      root = ET.fromstring(b)
+                  except Exception:
+                      print("NONE", k, st, "|", u, "| head:", repr(b[:100]))
+                      continue
+                  ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9", "n": "http://www.google.com/schemas/sitemap-news/0.9"}
+                  urls = root.findall("s:url", ns)
+                  subs = [x.findtext("s:loc", default="", namespaces=ns) for x in root.findall("s:sitemap", ns)]
+                  titles = [(x.findtext("s:loc", default="", namespaces=ns), x.findtext("n:news/n:title", default="", namespaces=ns), x.findtext("n:news/n:publication_date", default="", namespaces=ns)) for x in urls]
+                  me = [t for t in titles if KW.search(t[0] + " " + t[1])]
+                  newest = max([t[2] for t in titles if t[2]], default="-")
+                  print("SITEMAP", k, st, "urls=" + str(len(urls)), "titled=" + str(sum(1 for t in titles if t[1])), "subs=" + str(len(subs)), "newest=" + newest[:16], "ME=" + str(len(me)), "|", u)
+                  for t in me[:4]:
+                      print("     ", t[1][:70], "|", t[0][:110])
+                  for s in subs[:4]:
+                      print("     sub:", s[:120])
+              except Exception as e:
+                  print("ERR", k, type(e).__name__, str(e)[:100], "|", u)
