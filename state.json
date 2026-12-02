@@ -1332,7 +1332,10 @@
   "b869379567132a10VgnVCM100000830b320aRCRD",
   "ec8dc7a16a632a10VgnVCM200000650a10acRCRD",
   "16e7a0fd9b632a10VgnVCM100000830b320aRCRD",
-  "64334a7924132a10VgnVCM100000700a10acRCRD"
+  "64334a7924132a10VgnVCM100000700a10acRCRD",
+  "ca337f6789632a10VgnVCM100000830b320aRCRD",
+  "1fcd89219b632a10VgnVCM200000650a10acRCRD",
+  "bd0389219b632a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -3085,7 +3088,7 @@
   "https://www.calcalist.co.il/world_news/article/skcq0f6yxe",
   "https://www.calcalist.co.il/local_news/article/rj28oypy7l"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -3274,7 +3277,8 @@
   "2026-12-02 13:58 עיריית ת\"א תפנה מכיכר דיזנגוף את פריטי ההנצחה לקורבנות 7.10: \"בשל מזג האוויר הסוער\"",
   "2026-12-02 14:21 בהסדר טיעון: הלן גלייזר, מנהלת גן בנתניה, הודתה בתקיפה של 8 פעוטות שבהם טיפלה ב-2024",
   "2026-12-02 14:29 לקראת כינוס איגוד השידור האירופי: אמנסטי קורא להשעות את ישראל מאירוויזיון 2027",
-  "2026-12-02 14:43 כמויות הגשם עד 14:00: פלמחים עם 78 מ\"מ משקעים, אשדוד עם 55 מ\"מ, ת\"א וי-ם עם 42 ו-31 מ\"מ"
+  "2026-12-02 14:43 כמויות הגשם עד 14:00: פלמחים עם 78 מ\"מ משקעים, אשדוד עם 55 מ\"מ, ת\"א וי-ם עם 42 ו-31 מ\"מ",
+  "2026-12-02 14:51 כדי לסכל ממשלה של איזנקוט: נתניהו שוחח טלפונית במוצ\"ש עם המנהיג הליטאי הרב משה הלל הירש"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -3345,7 +3349,8 @@
   "https://www.sadanews.ps/business/358542.html",
   "https://www.sadanews.ps/articles/358546.html",
   "https://www.sadanews.ps/news/358554.html",
-  "https://www.sadanews.ps/news/358558.html"
+  "https://www.sadanews.ps/news/358558.html",
+  "https://www.sadanews.ps/news/358562.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -3418,7 +3423,9 @@
   "https://www.wattan.net/ar/news/503162.html",
   "https://www.wattan.net/ar/news/503163.html",
   "https://www.wattan.net/ar/news/503165.html",
-  "https://www.wattan.net/ar/news/503166.html"
+  "https://www.wattan.net/ar/news/503166.html",
+  "https://www.wattan.net/ar/news/503167.html",
+  "https://www.wattan.net/ar/news/503168.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -3665,7 +3672,10 @@
   "https://www.aljazeera.net/?t=1796112493",
   "https://www.aljazeera.net/?t=1796213705",
   "https://www.aljazeera.net/?t=1796023144",
-  "https://www.aljazeera.net/?t=1796211811"
+  "https://www.aljazeera.net/?t=1796211811",
+  "https://www.aljazeera.net/?t=1796214068",
+  "https://www.aljazeera.net/?t=1796204661",
+  "https://www.aljazeera.net/?t=1796041573"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
