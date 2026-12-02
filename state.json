@@ -1321,7 +1321,9 @@
   "cc763c0e68632a10VgnVCM200000650a10acRCRD",
   "16cdfa35f9632a10VgnVCM100000830b320aRCRD",
   "c174ae805a632a10VgnVCM100000830b320aRCRD",
-  "d2763012c9632a10VgnVCM200000650a10acRCRD"
+  "d2763012c9632a10VgnVCM200000650a10acRCRD",
+  "129fd07be9332a10VgnVCM200000650a10acRCRD",
+  "35d3c7a16a632a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -2463,7 +2465,14 @@
   "https://www.israelhayom.co.il/news/local/article/21981357",
   "https://www.israelhayom.co.il/lifestyle/beauty/article/21981120",
   "https://www.israelhayom.co.il/news/law/article/21981851",
-  "https://www.israelhayom.co.il/lifestyle/beauty/article/21980609"
+  "https://www.israelhayom.co.il/lifestyle/beauty/article/21980609",
+  "https://www.israelhayom.co.il/news/defense/article/21981923",
+  "https://www.israelhayom.co.il/news/local/article/21982017",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/21981969",
+  "https://www.israelhayom.co.il/business/real-estate/article/21981955",
+  "https://www.israelhayom.co.il/forreal/global/article/21981909",
+  "https://www.israelhayom.co.il/culture/tv/article/21981142",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/21981838"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -2601,7 +2610,8 @@
   "https://www.jpost.com/israel-news/article-916835",
   "https://www.jpost.com/israel-news/defense-news/article-916845",
   "https://www.jpost.com/israel-news/article-916856",
-  "https://www.jpost.com/israel-news/sports/article-916819"
+  "https://www.jpost.com/israel-news/sports/article-916819",
+  "https://www.jpost.com/israel-news/article-916858"
  ],
  "globes": [
   "1001565252",
@@ -3047,7 +3057,9 @@
   "https://www.calcalist.co.il/conferences/article/h111dwfpjme",
   "https://www.calcalist.co.il/conferences/article/bjfqmtt1ml",
   "https://www.calcalist.co.il/world_news/article/byogbfty7e",
-  "https://www.calcalist.co.il/market/article/v3floj0gu"
+  "https://www.calcalist.co.il/market/article/v3floj0gu",
+  "https://www.calcalist.co.il/local_news/article/sy11vtftj7x",
+  "https://www.calcalist.co.il/style/article/hkq5rkty7e"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -3235,7 +3247,8 @@
   "2026-12-02 13:38 בשל חשד להתעללות בפעוטות: משרד החינוך הוציא צו סגירה למעון בחיפה",
   "2026-12-02 13:52 צבא סעודיה: יירטנו כטב\"ם ששיגרו החות'ים לעבר הבירה ריאד",
   "2026-12-02 13:58 \"עיריית ת\"א תפנה מכיכר דיזנגוף את פריטי ההנצחה לקורבנות 7.10: \"בשל מזג האוויר הסוער",
-  "2026-12-02 13:58 עיריית ת\"א תפנה מכיכר דיזנגוף את פריטי ההנצחה לקורבנות 7.10: \"בשל מזג האוויר הסוער\""
+  "2026-12-02 13:58 עיריית ת\"א תפנה מכיכר דיזנגוף את פריטי ההנצחה לקורבנות 7.10: \"בשל מזג האוויר הסוער\"",
+  "2026-12-02 14:21 בהסדר טיעון: הלן גלייזר, מנהלת גן בנתניה, הודתה בתקיפה של 8 פעוטות שבהם טיפלה ב-2024"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -3373,7 +3386,8 @@
   "https://www.wattan.net/ar/news/503153.html",
   "https://www.wattan.net/ar/news/503154.html",
   "https://www.wattan.net/ar/news/503156.html",
-  "https://www.wattan.net/ar/news/503157.html"
+  "https://www.wattan.net/ar/news/503157.html",
+  "https://www.wattan.net/ar/news/503161.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -3660,7 +3674,8 @@
   "https://www.iranintl.com/en/202612024006",
   "https://www.iranintl.com/en/202612027002",
   "https://www.iranintl.com/en/202612026707",
-  "https://www.iranintl.com/en/202612020147"
+  "https://www.iranintl.com/en/202612020147",
+  "https://www.iranintl.com/en/202612024545"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
