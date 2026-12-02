@@ -691,7 +691,8 @@
   "https://www.timesofisrael.com/liveblog_entry/iran-threatens-to-destroy-regional-energy-infrastructure-if-its-own-facilities-are-attacked/",
   "https://www.timesofisrael.com/liveblog_entry/bennett-rules-out-minority-govt-reliant-on-joint-list-but-also-raises-bar-for-utj/",
   "https://www.timesofisrael.com/liveblog_entry/golan-urges-byachad-members-to-defect-after-bennett-limits-eisenkots-path-to-coalition/",
-  "https://www.timesofisrael.com/liveblog_entry/democrats-vow-to-stop-ben-gvir-from-stacking-the-police-with-allies/"
+  "https://www.timesofisrael.com/liveblog_entry/democrats-vow-to-stop-ben-gvir-from-stacking-the-police-with-allies/",
+  "https://www.timesofisrael.com/liveblog_entry/dozens-of-hezbollah-supporters-stage-fresh-protests-against-govt-in-beirut/"
  ],
  "_errors": [],
  "maariv": [
@@ -3492,7 +3493,8 @@
   "https://www.calcalist.co.il/local_news/article/sytkojajxl",
   "https://www.calcalist.co.il/market/article/hkeo1lcyml",
   "https://www.calcalistech.com/ctechnews/article/b1gurgcy7e",
-  "https://www.calcalist.co.il/local_news/article/b17cnlayxl"
+  "https://www.calcalist.co.il/local_news/article/b17cnlayxl",
+  "https://www.calcalist.co.il/conferences/article/r1jkzctkqx"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
@@ -4375,7 +4377,12 @@
   "https://www.aljazeera.net/?t=1796233975",
   "https://www.aljazeera.net/?t=1796231168",
   "https://www.aljazeera.net/?t=1796241885",
-  "https://www.aljazeera.net/?t=1796234448"
+  "https://www.aljazeera.net/?t=1796234448",
+  "https://www.aljazeera.net/?t=1796237327",
+  "https://www.aljazeera.net/?t=1796218160",
+  "https://www.aljazeera.net/?t=1796137400",
+  "https://www.aljazeera.net/?t=1796223299",
+  "https://www.aljazeera.net/?t=1796238970"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
