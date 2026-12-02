@@ -1,0 +1,45 @@
+name: test-feeds
+on:
+  push:
+    paths: ['.github/workflows/test-feeds.yml']
+  workflow_dispatch: {}
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: pip install feedparser==6.0.11 requests==2.32.3
+      - shell: python
+        run: |
+          import requests, feedparser, time
+          UA = "Mozilla/5.0 (compatible; KanEspanolDemo/1.0; +https://www.kan.org.il)"
+          F = [
+            ("maan", "https://www.maannews.net/rss"),
+            ("wattan", "https://www.wattan.net/rss"),
+            ("sada", "https://www.sadanews.ps/rss"),
+            ("ayyam-local", "https://www.al-ayyam.ps/ar/RSS/8"),
+            ("ayyam-world", "https://www.al-ayyam.ps/ar/RSS/9"),
+            ("alhaya-rss", "https://www.alhaya.ps/rss"),
+            ("alhaya-feed", "https://www.alhaya.ps/feed"),
+            ("alhaya-ar", "https://www.alhaya.ps/ar/rss"),
+            ("ramallah", "https://ramallah.news/rss"),
+            ("alquds", "https://www.alquds.com/ar/rss"),
+            ("wafa-en", "https://english.wafa.ps/rss"),
+            ("iranintl", "https://www.iranintl.com/en/feed"),
+            ("alarabiya", "https://english.alarabiya.net/feed/rss2/en.xml"),
+            ("aljazeera-rss", "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9"),
+            ("aljazeera-2", "https://www.aljazeera.net/rss"),
+          ]
+          for k, u in F:
+              try:
+                  r = requests.get(u, headers={"User-Agent": UA}, timeout=30)
+                  f = feedparser.parse(r.content)
+                  ds = [e.get("published_parsed") or e.get("updated_parsed") for e in f.entries]
+                  ds = [d for d in ds if d]
+                  newest = time.strftime("%Y-%m-%d %H:%M", max(ds)) if ds else "-"
+                  t = f.entries[0].get("title", "")[:50] if f.entries else ""
+                  s = f.entries[0].get("summary", "") if f.entries else ""
+                  print(k.ljust(14), r.status_code, "items=" + str(len(f.entries)), "newest=" + newest, "sumlen=" + str(len(s)), "|", t)
+                  if not f.entries:
+                      print("   head:", repr(r.text[:120]))
+              except Exception as e:
+                  print(k.ljust(14), "ERROR", type(e).__name__, str(e)[:100])
