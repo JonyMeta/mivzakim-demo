@@ -772,7 +772,8 @@
   "https://www.timesofisrael.com/liveblog_entry/utj-envoy-said-to-quit-coalition-talks-over-concerns-proposed-draft-exemptions-wont-survive-high-court/",
   "https://www.timesofisrael.com/liveblog_entry/9-jewish-extremists-handed-west-bank-restraining-orders-over-weekend-attack-army-plans-to-issue-more/",
   "https://www.timesofisrael.com/liveblog_entry/gaza-force-chief-says-500-troops-to-deploy-to-rafah-will-eventually-facilitate-demilitarization/",
-  "https://www.timesofisrael.com/liveblog_entry/utj-to-review-idf-draft-deal-consult-with-rabbis-as-eisenkot-eyes-monday-swearing-in-report/"
+  "https://www.timesofisrael.com/liveblog_entry/utj-to-review-idf-draft-deal-consult-with-rabbis-as-eisenkot-eyes-monday-swearing-in-report/",
+  "https://www.timesofisrael.com/liveblog_entry/police-arrest-five-over-murder-of-11-year-old-in-east-jerusalem/"
  ],
  "_errors": [],
  "maariv": [
@@ -1114,7 +1115,8 @@
   "1394973",
   "1394998",
   "1395013",
-  "1395018"
+  "1395018",
+  "1395036"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -3674,7 +3676,8 @@
   "1001566155",
   "1001566156",
   "1001566167",
-  "1001566160"
+  "1001566160",
+  "1001566179"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -4039,7 +4042,7 @@
   "https://www.calcalist.co.il/calcalistech/article/h1mv8nrj7e",
   "https://www.calcalist.co.il/local_news/article/hkyiyrc1me"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -4974,7 +4977,13 @@
   "https://alquds.com/ar/posts/281862",
   "https://alquds.com/ar/posts/281864",
   "https://alquds.com/ar/posts/281863",
-  "https://alquds.com/ar/posts/281865"
+  "https://alquds.com/ar/posts/281865",
+  "https://alquds.com/ar/posts/281867",
+  "https://alquds.com/ar/posts/281869",
+  "https://alquds.com/ar/posts/281870",
+  "https://alquds.com/ar/posts/281871",
+  "https://alquds.com/ar/posts/281872",
+  "https://alquds.com/ar/posts/281873"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
