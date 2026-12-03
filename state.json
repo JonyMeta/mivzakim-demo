@@ -417,7 +417,8 @@
   "https://www.ynet.co.il/news/article/hyyqwmyeqe",
   "https://www.ynet.co.il/news/article/bkmq00mygml",
   "https://www.ynet.co.il/news/article/hjvtdfyx7l",
-  "https://www.ynet.co.il/news/article/bkvpom1gxl"
+  "https://www.ynet.co.il/news/article/bkvpom1gxl",
+  "https://www.ynet.co.il/news/article/b18wsfyxml"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -807,7 +808,8 @@
   "https://www.timesofisrael.com/liveblog_entry/united-torah-judaism-mk-says-rabbis-wont-decide-today-whether-to-join-eisenkot/",
   "https://www.timesofisrael.com/liveblog_entry/three-british-nationals-charged-with-trying-to-enter-uk-defense-ministry-owned-steelworks/",
   "https://www.timesofisrael.com/liveblog_entry/utj-leader-says-further-meetings-to-be-held-on-potential-coalition-with-eisenkot/",
-  "https://www.timesofisrael.com/liveblog_entry/eisenkots-yashar-to-hold-faction-meeting-later-this-evening/"
+  "https://www.timesofisrael.com/liveblog_entry/eisenkots-yashar-to-hold-faction-meeting-later-this-evening/",
+  "https://www.timesofisrael.com/liveblog_entry/houthis-claim-attack-that-killed-syrian-officers-at-saudi-military-camp/"
  ],
  "_errors": [],
  "maariv": [
@@ -1169,7 +1171,8 @@
   "1395137",
   "1395138",
   "1395145",
-  "1395157"
+  "1395157",
+  "1395162"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -4300,9 +4303,10 @@
   "https://www.calcalist.co.il/conferences/article/bjracgklql",
   "https://www.calcalist.co.il/conferences/article/rkftjwye7g",
   "https://www.calcalist.co.il/market/article/hyrhrzkgmx",
-  "https://www.calcalist.co.il/local_news/article/rjggdfke7e"
+  "https://www.calcalist.co.il/local_news/article/rjggdfke7e",
+  "https://www.calcalist.co.il/local_news/article/rj5isgjxxx"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -4552,7 +4556,8 @@
   "2026-12-03 17:59 סיעת \"ישר\" צפויה להתכנס בשעה 20:30 בהרצליה",
   "2026-12-03 18:20 ילדה בת 7 נפצעה קשה, ועוד חמישה אנשים נפצעו קל ובינוני בתאונת דרכים סמוך לכסייפה בדרום",
   "2026-12-03 18:21 בית המשפט האריך את מעצרם של שישה מהחשודים באונס הנערה בחולון עד מחר",
-  "2026-12-03 18:35 בן 30 נפצע קשה וארבעה בני אדם נוספים נפצעו קל ובינוני בתאונת דרכים ליד שגב שלום שבנגב"
+  "2026-12-03 18:35 בן 30 נפצע קשה וארבעה בני אדם נוספים נפצעו קל ובינוני בתאונת דרכים ליד שגב שלום שבנגב",
+  "2026-12-03 18:53 יהדות התורה: מציעים לקחת את הפרסומים על ההסכמות בעירבון מוגבל"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -4855,7 +4860,8 @@
   "https://www.wattan.net/ar/news/503286.html",
   "https://www.wattan.net/ar/news/503287.html",
   "https://www.wattan.net/ar/news/503288.html",
-  "https://www.wattan.net/ar/news/503289.html"
+  "https://www.wattan.net/ar/news/503289.html",
+  "https://www.wattan.net/ar/news/503290.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -5363,7 +5369,12 @@
   "https://alquds.com/ar/posts/281974",
   "https://alquds.com/ar/posts/281976",
   "https://alquds.com/ar/posts/281977",
-  "https://alquds.com/ar/posts/281979"
+  "https://alquds.com/ar/posts/281979",
+  "https://alquds.com/ar/posts/281983",
+  "https://alquds.com/ar/posts/281984",
+  "https://alquds.com/ar/posts/281985",
+  "https://alquds.com/ar/posts/281986",
+  "https://alquds.com/ar/posts/281987"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -5723,7 +5734,8 @@
   "https://www.aljazeera.net/?t=1796309304",
   "https://www.aljazeera.net/?t=1796303554",
   "https://www.aljazeera.net/?t=1796287724",
-  "https://www.aljazeera.net/?t=1796314325"
+  "https://www.aljazeera.net/?t=1796314325",
+  "https://www.aljazeera.net/?t=1796310439"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -5824,7 +5836,8 @@
   "https://www.nytimes.com/2026/12/02/world/middleeast/two-elderly-israeli-rabbis-may-decide-if-netanyahu-is-ousted.html",
   "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html",
   "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennet.html",
-  "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html"
+  "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
+  "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
