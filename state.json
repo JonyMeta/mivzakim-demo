@@ -409,7 +409,8 @@
   "https://www.ynet.co.il/news/article/skzzol1xqe",
   "https://www.ynet.co.il/news/article/rj4dnxyx7g",
   "https://www.ynet.co.il/news/article/sjqajwyxqx",
-  "https://www.ynet.co.il/news/article/hjqdgwke7l"
+  "https://www.ynet.co.il/news/article/hjqdgwke7l",
+  "https://www.ynet.co.il/news/article/b19od11yg7e"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -799,9 +800,7 @@
   "https://www.timesofisrael.com/liveblog_entry/united-torah-judaism-mk-says-rabbis-wont-decide-today-whether-to-join-eisenkot/",
   "https://www.timesofisrael.com/liveblog_entry/three-british-nationals-charged-with-trying-to-enter-uk-defense-ministry-owned-steelworks/"
  ],
- "_errors": [
-  "Traducción: falló"
- ],
+ "_errors": [],
  "maariv": [
   "1393456",
   "1393460",
@@ -2285,7 +2284,9 @@
   "https://www.haaretz.co.il/digital/podcast/2026-12-03/ty-article-podcast/000001a2-3c09-d77c-a9b7-3c3b070d0000",
   "https://www.haaretz.co.il/news/politi/2026-12-03/ty-article/.premium/000001a2-3bff-deb1-adee-bfffedee0000",
   "https://www.haaretz.co.il/news/politics/2026-12-03/ty-article/.premium/000001a2-3bba-d036-a7af-fbfa4c6d0000",
-  "https://www.haaretz.co.il/debate/2026-12-03/ty-article-magazine/.free/000001a2-3c3a-d399-a1fb-7cbe31bf0000"
+  "https://www.haaretz.co.il/debate/2026-12-03/ty-article-magazine/.free/000001a2-3c3a-d399-a1fb-7cbe31bf0000",
+  "https://www.haaretz.co.il/news/weather/2026-12-03/ty-article/.premium/000001a2-3c1b-d919-afbb-fcbbeaa90000",
+  "https://www.haaretz.co.il/news/picofweek/2026-12-03/ty-article-magazine/.premium/000001a2-3bca-dbe4-a3bb-7bfb46930000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -3414,7 +3415,12 @@
   "https://www.israelhayom.co.il/culture/tv/article/21992425",
   "https://www.israelhayom.co.il/news/politics/article/21992676",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/21992632",
-  "https://www.israelhayom.co.il/sport/other-sports/article/21992585"
+  "https://www.israelhayom.co.il/sport/other-sports/article/21992585",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/21992672",
+  "https://www.israelhayom.co.il/news/politics/article/21992739",
+  "https://www.israelhayom.co.il/culture/music/article/21992789",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/21992776",
+  "https://www.israelhayom.co.il/culture/tv/article/21992874"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -4228,7 +4234,10 @@
   "https://www.calcalist.co.il/conferences/article/hydngwkx7g",
   "https://www.calcalist.co.il/conferences/article/bjawfb1xxx",
   "https://www.calcalist.co.il/market/article/rjiwhwjx7e",
-  "https://www.calcalist.co.il/local_news/article/sjmddzjlqg"
+  "https://www.calcalist.co.il/local_news/article/sjmddzjlqg",
+  "https://www.calcalist.co.il/conferences/article/skungwjxqe",
+  "https://www.calcalist.co.il/conferences/article/bjracgklql",
+  "https://www.calcalist.co.il/conferences/article/rkftjwye7g"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
@@ -4474,7 +4483,8 @@
   "2026-12-03 16:03 החל מ-1 בינואר: התייקרות של 2% במחירי החשמל",
   "2026-12-03 16:39 גולדקנופף בסיום פגישת צוות המו\"מ: \"לא צפויה להתקבל החלטה היום\"",
   "2026-12-03 16:57 גורמים ביהדות התורה: יש מתווה סגור ומוסכם, מחכים לאישור סופי של הרבנים",
-  "2026-12-03 17:16 בת 22 נפצעה קשה ואישה נוספת נפצעה בינוני בתאונת דרכים בצומת אלון שבשומרון"
+  "2026-12-03 17:16 בת 22 נפצעה קשה ואישה נוספת נפצעה בינוני בתאונת דרכים בצומת אלון שבשומרון",
+  "2026-12-03 17:30 דיווח: החות'ים צפויים להכריז על פעולות צבאיות בעומק סעודיה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -4593,7 +4603,8 @@
   "https://www.sadanews.ps/news/358806.html",
   "https://www.sadanews.ps/business/358810.html",
   "https://www.sadanews.ps/news/358814.html",
-  "https://www.sadanews.ps/news/358829.html"
+  "https://www.sadanews.ps/news/358829.html",
+  "https://www.sadanews.ps/news/358850.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -4766,7 +4777,10 @@
   "https://www.wattan.net/ar/news/503278.html",
   "https://www.wattan.net/ar/news/503280.html",
   "https://www.wattan.net/ar/news/503279.html",
-  "https://www.wattan.net/ar/news/503281.html"
+  "https://www.wattan.net/ar/news/503281.html",
+  "https://www.wattan.net/ar/news/503282.html",
+  "https://www.wattan.net/ar/news/503283.html",
+  "https://www.wattan.net/ar/news/503284.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -5261,7 +5275,9 @@
   "https://alquds.com/ar/posts/281957",
   "https://alquds.com/ar/posts/281959",
   "https://alquds.com/ar/community/4996",
-  "https://alquds.com/ar/posts/281960"
+  "https://alquds.com/ar/posts/281960",
+  "https://alquds.com/ar/posts/281964",
+  "https://alquds.com/ar/posts/281965"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -5608,7 +5624,9 @@
   "https://www.aljazeera.net/?t=1796309230",
   "https://www.aljazeera.net/?t=1796309322",
   "https://www.aljazeera.net/?t=1796302071",
-  "https://www.aljazeera.net/?t=1796287966"
+  "https://www.aljazeera.net/?t=1796287966",
+  "https://www.aljazeera.net/?t=1796304319",
+  "https://www.aljazeera.net/?t=1796304367"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
