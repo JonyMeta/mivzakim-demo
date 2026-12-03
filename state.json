@@ -1127,7 +1127,9 @@
   "1395046",
   "1395050",
   "1395058",
-  "1395062"
+  "1395062",
+  "1395064",
+  "1395065"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -1753,7 +1755,9 @@
   "dac8e8bb39732a10VgnVCM100000830b320aRCRD",
   "50988d3e7fb32a10VgnVCM100000830b320aRCRD",
   "4efd5575d8d22a10VgnVCM100000700a10acRCRD",
-  "5618926d01c32a10VgnVCM100000830b320aRCRD"
+  "5618926d01c32a10VgnVCM100000830b320aRCRD",
+  "f202926d01c32a10VgnVCM100000830b320aRCRD",
+  "0711926d01c32a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -4099,9 +4103,12 @@
   "https://www.calcalist.co.il/local_news/article/ryv2jykl7e",
   "https://www.calcalist.co.il/local_news/article/rk1zzjjexg",
   "https://www.calcalist.co.il/local_news/article/hkwpaacjql",
-  "https://www.calcalist.co.il/market/article/hkf4vi715"
+  "https://www.calcalist.co.il/market/article/hkf4vi715",
+  "https://www.calcalist.co.il/market/article/hyua9y1e7l",
+  "https://www.calcalist.co.il/conferences/article/rye5211lqe",
+  "https://www.calcalist.co.il/local_news/article/syifqjkgqe"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -4452,7 +4459,8 @@
   "https://www.sadanews.ps/news/358771.html",
   "https://www.sadanews.ps/articles/358775.html",
   "https://www.sadanews.ps/articles/358779.html",
-  "https://www.sadanews.ps/news/358790.html"
+  "https://www.sadanews.ps/news/358790.html",
+  "https://www.sadanews.ps/news/358794.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -5070,7 +5078,8 @@
   "https://alquds.com/ar/posts/281888",
   "https://alquds.com/ar/posts/281889",
   "https://alquds.com/ar/posts/281894",
-  "https://alquds.com/ar/posts/281895"
+  "https://alquds.com/ar/posts/281895",
+  "https://alquds.com/ar/posts/281896"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
