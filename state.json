@@ -368,7 +368,8 @@
   "https://www.ynet.co.il/news/article/r1ucour1qx",
   "https://www.ynet.co.il/news/article/r1s00gpr1qx",
   "https://www.ynet.co.il/news/article/r1rikuaj7l",
-  "https://www.ynet.co.il/news/article/ryuiofcy7x"
+  "https://www.ynet.co.il/news/article/ryuiofcy7x",
+  "https://www.ynet.co.il/news/article/bk11he9r1xl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1604,7 +1605,8 @@
   "4b71cf4dcd832a10VgnVCM200000650a10acRCRD",
   "4ab0cd7499a32a10VgnVCM100000830b320aRCRD",
   "0f5c8e9de3a32a10VgnVCM200000650a10acRCRD",
-  "cd346ca2b9a32a10VgnVCM200000650a10acRCRD"
+  "cd346ca2b9a32a10VgnVCM200000650a10acRCRD",
+  "27576ca2b9a32a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -3152,7 +3154,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916932",
   "https://www.jpost.com/israel-news/article-916936",
   "https://www.jpost.com/israel-news/article-916935",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916937"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916937",
+  "https://www.jpost.com/israel-news/crime-in-israel/article-916938"
  ],
  "globes": [
   "1001565252",
@@ -3689,7 +3692,13 @@
   "https://www.calcalist.co.il/local_news/article/ryp1rjajqe",
   "https://www.calcalist.co.il/style/article/s1exacpy7e",
   "https://www.calcalist.co.il/market/article/90x9dqhx3",
-  "https://www.calcalist.co.il/market/article/b11wbtrkxx"
+  "https://www.calcalist.co.il/market/article/b11wbtrkxx",
+  "https://www.calcalist.co.il/magazine/article/19pjthg6x",
+  "https://www.calcalist.co.il/magazine/article/2xbu7utcu",
+  "https://www.calcalist.co.il/magazine/article/vb4lfkpmj",
+  "https://www.calcalist.co.il/magazine/article/n856wbkr6",
+  "https://www.calcalist.co.il/magazine/article/zk49ngh49",
+  "https://www.calcalist.co.il/magazine/article/rmzn6w8rp"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -4721,7 +4730,10 @@
   "https://www.aljazeera.net/?t=1796196850",
   "https://www.aljazeera.net/?t=1796277209",
   "https://www.aljazeera.net/?t=1796277903",
-  "https://www.aljazeera.net/?t=1796228617"
+  "https://www.aljazeera.net/?t=1796228617",
+  "https://www.aljazeera.net/?t=1796274199",
+  "https://www.aljazeera.net/?t=1796274566",
+  "https://www.aljazeera.net/?t=1796271678"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
