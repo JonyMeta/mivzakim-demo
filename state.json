@@ -1765,7 +1765,10 @@
   "5618926d01c32a10VgnVCM100000830b320aRCRD",
   "f202926d01c32a10VgnVCM100000830b320aRCRD",
   "0711926d01c32a10VgnVCM100000830b320aRCRD",
-  "9194784161c32a10VgnVCM200000650a10acRCRD"
+  "9194784161c32a10VgnVCM200000650a10acRCRD",
+  "488fdc7942c32a10VgnVCM200000650a10acRCRD",
+  "dd0edc7942c32a10VgnVCM200000650a10acRCRD",
+  "bf82dc7942c32a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -2243,7 +2246,10 @@
   "https://www.haaretz.co.il/news/world/asia/2026-12-03/ty-article-magazine/.premium/000001a2-3bd8-d77c-a9b7-3bfa37270000",
   "https://www.haaretz.co.il/digital/podcast/weekly/2026-12-03/ty-article-podcast/000001a2-3ba3-dd1f-a9a3-bfa735580000",
   "https://www.haaretz.co.il/food/oracoren/2026-12-03/ty-article-recipe/000001a2-3728-d445-a3ab-f7bbf9c10000",
-  "https://www.haaretz.co.il/news/world/asia/2026-12-03/ty-article-magazine/.premium/000001a2-3c09-dbe4-a3bb-7d3b32310000"
+  "https://www.haaretz.co.il/news/world/asia/2026-12-03/ty-article-magazine/.premium/000001a2-3c09-dbe4-a3bb-7d3b32310000",
+  "https://www.haaretz.co.il/food/2026-12-03/ty-article-magazine/.premium/000001a2-1859-d809-adef-7bfdf91a0000",
+  "https://www.haaretz.co.il/sport/world-soccer/2026-12-03/ty-article/000001a2-3c22-dbe4-a3bb-7d337bc90000",
+  "https://www.haaretz.co.il/digital/podcast/2026-12-03/ty-article-podcast/000001a2-3c09-d77c-a9b7-3c3b070d0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -4123,7 +4129,9 @@
   "https://www.calcalist.co.il/market/article/hyua9y1e7l",
   "https://www.calcalist.co.il/conferences/article/rye5211lqe",
   "https://www.calcalist.co.il/local_news/article/syifqjkgqe",
-  "https://www.calcalist.co.il/conferences/article/byqajxke7e"
+  "https://www.calcalist.co.il/conferences/article/byqajxke7e",
+  "https://www.calcalist.co.il/conferences/article/hk7zmg1emg",
+  "https://www.calcalist.co.il/conferences/article/b1ku7lkgql"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
@@ -5108,7 +5116,11 @@
   "https://alquds.com/ar/posts/281907",
   "https://alquds.com/ar/posts/281909",
   "https://alquds.com/ar/posts/281912",
-  "https://alquds.com/ar/posts/281911"
+  "https://alquds.com/ar/posts/281911",
+  "https://alquds.com/ar/posts/281913",
+  "https://alquds.com/ar/posts/281914",
+  "https://alquds.com/ar/posts/281916",
+  "https://alquds.com/ar/posts/281915"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
