@@ -1796,7 +1796,8 @@
   "9072c84fb5c32a10VgnVCM100000830b320aRCRD",
   "ba7061c69b032a10VgnVCM200000650a10acRCRD",
   "823a61c6a6c32a10VgnVCM100000830b320aRCRD",
-  "f8f6368728732a10VgnVCM100000830b320aRCRD"
+  "f8f6368728732a10VgnVCM100000830b320aRCRD",
+  "d0c161c6a6c32a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -4217,7 +4218,7 @@
   "https://www.calcalist.co.il/conferences/article/hydngwkx7g",
   "https://www.calcalist.co.il/conferences/article/bjawfb1xxx"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -4576,7 +4577,8 @@
   "https://www.sadanews.ps/news/358794.html",
   "https://www.sadanews.ps/news/358798.html",
   "https://www.sadanews.ps/business/358802.html",
-  "https://www.sadanews.ps/news/358806.html"
+  "https://www.sadanews.ps/news/358806.html",
+  "https://www.sadanews.ps/business/358810.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
