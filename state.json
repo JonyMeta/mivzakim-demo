@@ -1844,7 +1844,8 @@
   "cf75bc8ccac32a10VgnVCM100000830b320aRCRD",
   "b40261562cc32a10VgnVCM200000650a10acRCRD",
   "2a24129bddc32a10VgnVCM100000830b320aRCRD",
-  "c3babc0b8ec32a10VgnVCM200000650a10acRCRD"
+  "c3babc0b8ec32a10VgnVCM200000650a10acRCRD",
+  "1f36e8fee4c32a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -3501,7 +3502,8 @@
   "https://www.israelhayom.co.il/travel/tourism-news/article/21993694",
   "https://www.israelhayom.co.il/magazine/hashavua/article/21990576",
   "https://www.israelhayom.co.il/news/politics/article/21993756",
-  "https://www.israelhayom.co.il/magazine/hashavua/article/21991011"
+  "https://www.israelhayom.co.il/magazine/hashavua/article/21991011",
+  "https://www.israelhayom.co.il/tech/tech-news/article/21993784"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -4340,7 +4342,7 @@
   "https://www.calcalist.co.il/local_news/article/rj5isgjxxx",
   "https://www.calcalist.co.il/local_news/article/bk9u2fyl7g"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -4898,7 +4900,8 @@
   "https://www.wattan.net/ar/news/503289.html",
   "https://www.wattan.net/ar/news/503290.html",
   "https://www.wattan.net/ar/news/503292.html",
-  "https://www.wattan.net/ar/news/503293.html"
+  "https://www.wattan.net/ar/news/503293.html",
+  "https://www.wattan.net/ar/news/503294.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -5792,7 +5795,9 @@
   "https://www.aljazeera.net/?t=1796297192",
   "https://www.aljazeera.net/?t=1796315374",
   "https://www.aljazeera.net/?t=1796296030",
-  "https://www.aljazeera.net/?t=1796317110"
+  "https://www.aljazeera.net/?t=1796317110",
+  "https://www.aljazeera.net/?t=1796314376",
+  "https://www.aljazeera.net/?t=1796221739"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -5952,7 +5957,8 @@
   "https://www.wsj.com/finance/commodities-futures/oil-gains-amid-rising-middle-east-tensions-16afefae",
   "https://www.wsj.com/business/energy-oil/oil-prices-fall-as-rising-u-s-inventories-offset-middle-east-supply-fears-8a4355c8",
   "https://www.wsj.com/world/middle-east/hezbollah-protests-spark-violence-in-standoff-with-lebanon-2076d54d",
-  "https://www.wsj.com/world/middle-east/syrian-navy-head-dies-in-incident-at-saudi-military-base-d00e4139"
+  "https://www.wsj.com/world/middle-east/syrian-navy-head-dies-in-incident-at-saudi-military-base-d00e4139",
+  "https://www.wsj.com/opinion/a-strategy-for-rebuilding-gaza-bdc5fd77"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
