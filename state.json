@@ -407,7 +407,8 @@
   "https://www.ynet.co.il/news/article/bk91uljx7g",
   "https://www.ynet.co.il/news/article/bjodwx1lxl",
   "https://www.ynet.co.il/news/article/skzzol1xqe",
-  "https://www.ynet.co.il/news/article/rj4dnxyx7g"
+  "https://www.ynet.co.il/news/article/rj4dnxyx7g",
+  "https://www.ynet.co.il/news/article/sjqajwyxqx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1786,7 +1787,8 @@
   "95c136e6d4c32a10VgnVCM200000650a10acRCRD",
   "bc10658863c32a10VgnVCM100000830b320aRCRD",
   "368845987ba32a10VgnVCM100000830b320aRCRD",
-  "3bc8d46e95c32a10VgnVCM200000650a10acRCRD"
+  "3bc8d46e95c32a10VgnVCM200000650a10acRCRD",
+  "59ad64cd7db22a10VgnVCM100000700a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -3801,7 +3803,8 @@
   "1001566186",
   "1001566194",
   "1001566197",
-  "1001566222"
+  "1001566222",
+  "1001566225"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -4192,7 +4195,7 @@
   "https://www.calcalist.co.il/calcalistech/article/r1j9isryxx",
   "https://www.calcalist.co.il/conferences/article/hkzljzjlqx"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -5535,7 +5538,12 @@
   "https://www.aljazeera.net/?t=1796292566",
   "https://www.aljazeera.net/?t=1796295121",
   "https://www.aljazeera.net/?t=1796289932",
-  "https://www.aljazeera.net/?t=1796293735"
+  "https://www.aljazeera.net/?t=1796293735",
+  "https://www.aljazeera.net/?t=1796304185",
+  "https://www.aljazeera.net/?t=1796297842",
+  "https://www.aljazeera.net/?t=1796233210",
+  "https://www.aljazeera.net/?t=1796305573",
+  "https://www.aljazeera.net/?t=1796302908"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
