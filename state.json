@@ -824,7 +824,9 @@
   "https://www.timesofisrael.com/liveblog_entry/israels-un-envoy-says-awards-for-albanese-violate-rules-demands-investigation/",
   "https://www.timesofisrael.com/liveblog_entry/jabareen-urges-jewish-arab-partnership-after-bennett-rejects-minority-govt-reliant-on-joint-list/"
  ],
- "_errors": [],
+ "_errors": [
+  "Sada News: no pude leer la fuente"
+ ],
  "maariv": [
   "1393456",
   "1393460",
@@ -1883,7 +1885,8 @@
   "b8039c5a17d32a10VgnVCM200000650a10acRCRD",
   "5d97e8dbe7d32a10VgnVCM100000830b320aRCRD",
   "796044f9d8d32a10VgnVCM100000830b320aRCRD",
-  "27accb1559d32a10VgnVCM200000650a10acRCRD"
+  "27accb1559d32a10VgnVCM200000650a10acRCRD",
+  "c9cf5e91c6d32a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -5005,7 +5008,9 @@
   "https://www.wattan.net/ar/news/503306.html",
   "https://www.wattan.net/ar/news/503307.html",
   "https://www.wattan.net/ar/news/503308.html",
-  "https://www.wattan.net/ar/news/503309.html"
+  "https://www.wattan.net/ar/news/503309.html",
+  "https://www.wattan.net/ar/news/503310.html",
+  "https://www.wattan.net/ar/news/503311.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -5979,7 +5984,10 @@
   "https://www.aljazeera.net/?t=1796321356",
   "https://www.aljazeera.net/?t=1796316561",
   "https://www.aljazeera.net/?t=1796326650",
-  "https://www.aljazeera.net/?t=1796128675"
+  "https://www.aljazeera.net/?t=1796128675",
+  "https://www.aljazeera.net/?t=1796329851",
+  "https://www.aljazeera.net/?t=1796326983",
+  "https://www.aljazeera.net/?t=1796328639"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
