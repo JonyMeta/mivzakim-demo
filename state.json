@@ -830,7 +830,9 @@
   "https://www.timesofisrael.com/liveblog_entry/right-wing-provocateurs-demonstrate-in-bnei-brak-against-potential-utj-yashar-coalition-deal/",
   "https://www.timesofisrael.com/liveblog_entry/utj-reportedly-planning-to-push-shas-to-back-haredi-conscription-deal-with-yashar/"
  ],
- "_errors": [],
+ "_errors": [
+  "Sada News: no pude leer la fuente"
+ ],
  "maariv": [
   "1393456",
   "1393460",
@@ -4708,7 +4710,10 @@
   "2026-12-03 20:22 כ\"ץ קרא לפעול באיראן בהקדם; גורמים: \"ההתקדמות בנשק הכימי - לא איום קיומי על ישראל\"",
   "2026-12-03 21:52 דיווח: חברות טסלה ו-SpaceX צפויות להכריז על מיזוגן עד חג המולד",
   "2026-12-03 22:36 עם איתן גינזבורג במקום בנט: החלה פגישת ראשי גוש השינוי",
-  "2026-12-03 23:18 הסתיימה פגישת ראשי גוש השינוי"
+  "2026-12-03 23:18 הסתיימה פגישת ראשי גוש השינוי",
+  "2026-12-03 22:56 כדורסל ביורוליג: הפועל תל אביב הפסידה 83:74 לארמאני מילאנו",
+  "2026-12-03 23:28 גורם המעורה בפרטי פגישת ראשי גוש השינוי: איזנקוט מחכה לתשובת הרבנים - שתגיע במוצ\"ש",
+  "2026-12-03 23:51 כדורסל ביורוליג: מכבי תל אביב הפסידה 89:64 לבאסקוניה המדורגת אחרון בליגה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -5037,7 +5042,8 @@
   "https://www.wattan.net/ar/news/503312.html",
   "https://www.wattan.net/ar/news/503313.html",
   "https://www.wattan.net/ar/news/503314.html",
-  "https://www.wattan.net/ar/news/503315.html"
+  "https://www.wattan.net/ar/news/503315.html",
+  "https://www.wattan.net/ar/news/503316.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -5621,7 +5627,8 @@
   "https://alquds.com/ar/posts/282099",
   "https://alquds.com/ar/posts/282100",
   "https://alquds.com/ar/posts/282102",
-  "https://alquds.com/ar/community/4999"
+  "https://alquds.com/ar/community/4999",
+  "https://alquds.com/ar/community/5000"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
