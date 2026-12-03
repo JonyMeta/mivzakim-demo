@@ -405,7 +405,8 @@
   "https://www.ynet.co.il/news/article/h1fttykxxx",
   "https://www.ynet.co.il/news/article/r1dtjejlxx",
   "https://www.ynet.co.il/news/article/bk91uljx7g",
-  "https://www.ynet.co.il/news/article/bjodwx1lxl"
+  "https://www.ynet.co.il/news/article/bjodwx1lxl",
+  "https://www.ynet.co.il/news/article/skzzol1xqe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -792,9 +793,7 @@
   "https://www.timesofisrael.com/liveblog_entry/families-of-oct-7-victims-reservists-group-to-hold-rally-dec-12-backing-change-government/",
   "https://www.timesofisrael.com/liveblog_entry/tv-yashar-utj-agree-to-enshrine-exemptions-for-haredim-in-basic-law-those-who-serve/"
  ],
- "_errors": [
-  "Traducción: falló"
- ],
+ "_errors": [],
  "maariv": [
   "1393456",
   "1393460",
@@ -3784,7 +3783,8 @@
   "1001566179",
   "1001566184",
   "1001566186",
-  "1001566194"
+  "1001566194",
+  "1001566197"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -4167,7 +4167,8 @@
   "https://www.calcalist.co.il/conferences/article/ryyz4ljeml",
   "https://www.calcalist.co.il/local_news/article/b1h8sxyl7x",
   "https://www.calcalist.co.il/article/hyozhekl7l",
-  "https://www.calcalist.co.il/market/article/bko00mgjlxl"
+  "https://www.calcalist.co.il/market/article/bko00mgjlxl",
+  "https://www.calcalist.co.il/local_news/article/sjqqpeke7e"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -5169,7 +5170,13 @@
   "https://alquds.com/ar/community/4994",
   "https://alquds.com/ar/posts/281928",
   "https://alquds.com/ar/posts/281929",
-  "https://alquds.com/ar/posts/281930"
+  "https://alquds.com/ar/posts/281930",
+  "https://alquds.com/ar/posts/281933",
+  "https://alquds.com/ar/posts/281934",
+  "https://alquds.com/ar/posts/281935",
+  "https://alquds.com/ar/posts/281936",
+  "https://alquds.com/ar/posts/281937",
+  "https://alquds.com/ar/posts/281938"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
