@@ -3815,7 +3815,7 @@
   "https://www.calcalist.co.il/shopping/article/s1tddkc17x",
   "https://www.calcalist.co.il/calcalistech/article/hjzwoorkmg"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -4040,7 +4040,8 @@
   "2026-12-03 09:58 בנט בהתייחסות ראשונה לדרמה הפוליטית במפלגתו: \"אני נשאר\"",
   "2026-12-03 10:12 מאחורי המרד: ראש המטה של בנט היה בקשר עם לפיד - וארגן את פגישת הפרישה של חברי הסיעה",
   "2026-12-03 09:58 בנט בתגובה ראשונה: \"אני נשאר\"",
-  "2026-12-03 10:40 ראש אגף התכנון בצה\"ל חשף: מאז 7.10 ביססנו שיתופי פעולה חשאיים עם יותר מ-5 מדינות חדשות"
+  "2026-12-03 10:40 ראש אגף התכנון בצה\"ל חשף: מאז 7.10 ביססנו שיתופי פעולה חשאיים עם יותר מ-5 מדינות חדשות",
+  "2026-12-03 10:44 ליברמן: קורא לחבריי בליכוד להדיח את נתניהו ולהקים ממשלת אחדות אמיתית"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -4140,7 +4141,8 @@
   "https://www.sadanews.ps/news/358712.html",
   "https://www.sadanews.ps/news/358716.html",
   "https://www.sadanews.ps/news/358720.html",
-  "https://www.sadanews.ps/business/358724.html"
+  "https://www.sadanews.ps/business/358724.html",
+  "https://www.sadanews.ps/news/358728.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -4288,7 +4290,8 @@
   "https://www.wattan.net/ar/news/503242.html",
   "https://www.wattan.net/ar/news/503243.html",
   "https://www.wattan.net/ar/news/503244.html",
-  "https://www.wattan.net/ar/news/503245.html"
+  "https://www.wattan.net/ar/news/503245.html",
+  "https://www.wattan.net/ar/news/503246.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -4919,7 +4922,9 @@
   "https://www.aljazeera.net/?t=1796276528",
   "https://www.aljazeera.net/?t=1796281498",
   "https://www.aljazeera.net/?t=1796207205",
-  "https://www.aljazeera.net/?t=1796281639"
+  "https://www.aljazeera.net/?t=1796281639",
+  "https://www.aljazeera.net/?t=1796251834",
+  "https://www.aljazeera.net/?t=1796220244"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
