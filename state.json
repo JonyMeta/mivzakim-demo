@@ -1785,7 +1785,8 @@
   "c0f9434014c32a10VgnVCM200000650a10acRCRD",
   "95c136e6d4c32a10VgnVCM200000650a10acRCRD",
   "bc10658863c32a10VgnVCM100000830b320aRCRD",
-  "368845987ba32a10VgnVCM100000830b320aRCRD"
+  "368845987ba32a10VgnVCM100000830b320aRCRD",
+  "3bc8d46e95c32a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -3799,7 +3800,8 @@
   "1001566184",
   "1001566186",
   "1001566194",
-  "1001566197"
+  "1001566197",
+  "1001566222"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -4186,7 +4188,9 @@
   "https://www.calcalist.co.il/local_news/article/sjqqpeke7e",
   "https://www.calcalist.co.il/conferences/article/skw11pxjeqx",
   "https://www.calcalist.co.il/conferences/article/hygpplygmg",
-  "https://www.calcalist.co.il/conferences/article/h111ialkg7g"
+  "https://www.calcalist.co.il/conferences/article/h111ialkg7g",
+  "https://www.calcalist.co.il/calcalistech/article/r1j9isryxx",
+  "https://www.calcalist.co.il/conferences/article/hkzljzjlqx"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
@@ -4429,7 +4433,8 @@
   "2026-12-03 15:18 לה פן: אבטל את ההכרה במדינה פלסטינית אם אבחר לנשיאה",
   "2026-12-03 15:23 צה\"ל: חוסלו שני מחבלים שחדרו לישראל ב-7 באוקטובר",
   "2026-12-03 15:34 בית הרב לנדו: \"יש לחצים ממושכים והצקות אין סופיות מחוגי ימין; המו\"מ יימשך\"",
-  "2026-12-03 16:03 החל מ-1 בינואר: התייקרות של 2% במחירי החשמל"
+  "2026-12-03 16:03 החל מ-1 בינואר: התייקרות של 2% במחירי החשמל",
+  "2026-12-03 16:39 גולדקנופף בסיום פגישת צוות המו\"מ: \"לא צפויה להתקבל החלטה היום\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -4544,7 +4549,8 @@
   "https://www.sadanews.ps/news/358790.html",
   "https://www.sadanews.ps/news/358794.html",
   "https://www.sadanews.ps/news/358798.html",
-  "https://www.sadanews.ps/business/358802.html"
+  "https://www.sadanews.ps/business/358802.html",
+  "https://www.sadanews.ps/news/358806.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -4714,7 +4720,9 @@
   "https://www.wattan.net/ar/news/503275.html",
   "https://www.wattan.net/ar/news/503276.html",
   "https://www.wattan.net/ar/news/503277.html",
-  "https://www.wattan.net/ar/news/503278.html"
+  "https://www.wattan.net/ar/news/503278.html",
+  "https://www.wattan.net/ar/news/503280.html",
+  "https://www.wattan.net/ar/news/503279.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
