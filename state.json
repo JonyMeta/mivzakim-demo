@@ -762,9 +762,12 @@
   "https://www.timesofisrael.com/liveblog_entry/high-court-hears-challenge-to-law-barring-citizenship-for-palestinian-spouses-of-israelis/",
   "https://www.timesofisrael.com/liveblog_entry/liberman-urges-likud-to-oust-netanyahu-forge-unity-government-after-bennett-waffles-on-minority-coalition/",
   "https://www.timesofisrael.com/liveblog_entry/byachad-breakaway-mks-meet-eisenkot-without-bennett-in-bid-to-advance-coalition-talks/",
-  "https://www.timesofisrael.com/liveblog_entry/us-defense-contractor-anduril-to-set-up-shop-in-israel/"
+  "https://www.timesofisrael.com/liveblog_entry/us-defense-contractor-anduril-to-set-up-shop-in-israel/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-could-declare-tonight-he-can-form-government-if-rabbis-okay-draft-exemption-deal/"
  ],
- "_errors": [],
+ "_errors": [
+  "Traducción: falló"
+ ],
  "maariv": [
   "1393456",
   "1393460",
@@ -1101,7 +1104,8 @@
   "1394939",
   "1394944",
   "1394949",
-  "1394973"
+  "1394973",
+  "1394998"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -1707,7 +1711,9 @@
   "0596b0a167b32a10VgnVCM100000830b320aRCRD",
   "6b18f29508b32a10VgnVCM100000830b320aRCRD",
   "492c0f6cf4b32a10VgnVCM200000650a10acRCRD",
-  "991e73037c832a10VgnVCM100000830b320aRCRD"
+  "991e73037c832a10VgnVCM100000830b320aRCRD",
+  "ddeb5f4997b32a10VgnVCM200000650a10acRCRD",
+  "5f7d628038b32a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -2160,7 +2166,12 @@
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-03/ty-article/000001a2-3b4e-d839-a9bf-3f6ec7ac0000",
   "https://www.haaretz.co.il/gallery/galleryfriday/the-scream/2026-12-03/ty-article-magazine/.highlight/000001a2-362b-d4e3-a3a6-f72be6920000",
   "https://www.haaretz.co.il/news/weather/2026-12-03/ty-article/000001a2-3b4c-d839-a9bf-3f6ca8ec0000",
-  "https://www.haaretz.co.il/news/law/2026-12-03/ty-article/000001a2-3b84-d4e3-a3a6-fbaf8e390000"
+  "https://www.haaretz.co.il/news/law/2026-12-03/ty-article/000001a2-3b84-d4e3-a3a6-fbaf8e390000",
+  "https://www.haaretz.co.il/gallery/galleryfriday/targeting/2026-12-03/ty-article-magazine/.highlight/000001a2-30d3-d839-a9bf-36fb2dae0000",
+  "https://www.haaretz.co.il/magazine/2026-12-03/ty-article-magazine/.highlight/000001a2-367a-df92-a1ff-77ff93f80000",
+  "https://www.haaretz.co.il/gallery/art/2026-12-03/ty-article-magazine/000001a2-228e-d47d-a3a3-e2de96b90000",
+  "https://www.haaretz.co.il/gallery/television/2026-12-03/ty-article-timeline/.premium/000001a2-36c4-d839-a9bf-36ecf1e70000",
+  "https://www.haaretz.co.il/gallery/galleryfriday/2026-12-03/ty-article-magazine/.highlight/000001a2-3214-d839-a9bf-363c22410000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -3182,7 +3193,24 @@
   "https://www.israelhayom.co.il/culture/internet-culture/article/21988920",
   "https://www.israelhayom.co.il/news/defense/article/21988678",
   "https://www.israelhayom.co.il/tech/tech-news/article/21988783",
-  "https://www.israelhayom.co.il/magazine/shishabat/article/21981517"
+  "https://www.israelhayom.co.il/magazine/shishabat/article/21981517",
+  "https://www.israelhayom.co.il/business/real-estate/article/21971033",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/21989330",
+  "https://www.israelhayom.co.il/food/food-news/article/21983190",
+  "https://www.israelhayom.co.il/culture/films/article/21988480",
+  "https://www.israelhayom.co.il/business/article/21989061",
+  "https://www.israelhayom.co.il/magazine/hashavua/article/21989153",
+  "https://www.israelhayom.co.il/business/article/21989369",
+  "https://www.israelhayom.co.il/culture/books/article/21980198",
+  "https://www.israelhayom.co.il/magazine/hashavua/article/21988159",
+  "https://www.israelhayom.co.il/culture/music/article/21989371",
+  "https://www.israelhayom.co.il/news/politics/article/21989105",
+  "https://www.israelhayom.co.il/magazine/hashavua/article/21988918",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/21989477",
+  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/21989583",
+  "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/21989266",
+  "https://www.israelhayom.co.il/business/article/21988869",
+  "https://www.israelhayom.co.il/news/crime/article/21989380"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -3939,9 +3967,11 @@
   "https://www.calcalist.co.il/market/article/bjfztn0ymg",
   "https://www.calcalist.co.il/market/article/3b5nd6s0t",
   "https://www.calcalist.co.il/local_news/article/skb90h01mx",
-  "https://www.calcalist.co.il/style/article/sjw3b6ck7x"
+  "https://www.calcalist.co.il/style/article/sjw3b6ck7x",
+  "https://www.calcalist.co.il/calcalistech/article/h1xijn0kqx",
+  "https://www.calcalist.co.il/local_news/article/rykqk6rj7g"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -4433,7 +4463,8 @@
   "https://www.wattan.net/ar/news/503256.html",
   "https://www.wattan.net/ar/news/503257.html",
   "https://www.wattan.net/ar/news/503258.html",
-  "https://www.wattan.net/ar/news/503259.html"
+  "https://www.wattan.net/ar/news/503259.html",
+  "https://www.wattan.net/ar/news/503260.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -4838,7 +4869,11 @@
   "https://alquds.com/ar/posts/281828",
   "https://alquds.com/ar/posts/281827",
   "https://alquds.com/ar/posts/281829",
-  "https://alquds.com/ar/posts/281830"
+  "https://alquds.com/ar/posts/281830",
+  "https://alquds.com/ar/posts/281831",
+  "https://alquds.com/ar/posts/281832",
+  "https://alquds.com/ar/posts/281834",
+  "https://alquds.com/ar/community/4991"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -5123,7 +5158,19 @@
   "https://www.aljazeera.net/?t=1796290022",
   "https://www.aljazeera.net/?t=1796282339",
   "https://www.aljazeera.net/?t=1796292674",
-  "https://www.aljazeera.net/?t=1796290301"
+  "https://www.aljazeera.net/?t=1796290301",
+  "https://www.aljazeera.net/?t=1796281606",
+  "https://www.aljazeera.net/?t=1796291010",
+  "https://www.aljazeera.net/?t=1796287224",
+  "https://www.aljazeera.net/?t=1796294997",
+  "https://www.aljazeera.net/?p=10194368",
+  "https://www.aljazeera.net/?t=1796283462",
+  "https://www.aljazeera.net/?t=1796285293",
+  "https://www.aljazeera.net/?t=1796291763",
+  "https://www.aljazeera.net/?t=1796289124",
+  "https://www.aljazeera.net/?t=1796290706",
+  "https://www.aljazeera.net/?t=1796215053",
+  "https://www.aljazeera.net/?t=1796292111"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -5279,6 +5326,8 @@
   "https://www.washingtonpost.com/national-security/2026/12/01/us-defenses-failed-detect-iranian-drone-that-killed-6-troops-military-finds/",
   "https://www.washingtonpost.com/world/2026/12/02/100-days-into-us-pressure-campaign-iran-is-showing-signs-desperation-treasury-says/",
   "https://www.washingtonpost.com/world/2026/12/02/lebanon-arrests-ex-official-who-detained-missing-journalist-austin-tice-syria/",
-  "https://www.washingtonpost.com/world/2026/12/02/israels-eisenkot-racing-stich-coalition-together-deadline-nears/"
+  "https://www.washingtonpost.com/world/2026/12/02/israels-eisenkot-racing-stich-coalition-together-deadline-nears/",
+  "https://www.washingtonpost.com/world/2026/12/03/eisenkot-closer-forming-israeli-government-despite-bennett-curveball/",
+  "https://www.washingtonpost.com/world/2026/12/03/iran-is-testing-limits-trumps-blockade-struggling-break-through/"
  ]
 }
