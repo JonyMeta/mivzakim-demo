@@ -399,7 +399,8 @@
   "https://www.ynet.co.il/news/article/bjkzvcajml",
   "https://www.ynet.co.il/news/article/bky4w0ajqx",
   "https://www.ynet.co.il/news/article/h1cqir0k7e",
-  "https://www.ynet.co.il/news/article/sjfyaaayxg"
+  "https://www.ynet.co.il/news/article/sjfyaaayxg",
+  "https://www.ynet.co.il/news/article/sjdbzrakml"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1119,7 +1120,8 @@
   "1395018",
   "1395036",
   "1395046",
-  "1395050"
+  "1395050",
+  "1395058"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -3292,7 +3294,19 @@
   "https://www.israelhayom.co.il/forreal/global/article/21990542",
   "https://www.israelhayom.co.il/news/politics/article/21990550",
   "https://www.israelhayom.co.il/culture/music/article/21990316",
-  "https://www.israelhayom.co.il/culture/films/article/21989484"
+  "https://www.israelhayom.co.il/culture/films/article/21989484",
+  "https://www.israelhayom.co.il/news/local/article/21990806",
+  "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/21990669",
+  "https://www.israelhayom.co.il/maariv-lanoar/teen-magazine/article/21990668",
+  "https://www.israelhayom.co.il/food/food-news/article/21990191",
+  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/21990747",
+  "https://www.israelhayom.co.il/news/defense/article/21990445",
+  "https://www.israelhayom.co.il/business/article/21991002",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/21991081",
+  "https://www.israelhayom.co.il/tech/tech-news/article/21990984",
+  "https://www.israelhayom.co.il/health/article/21990996",
+  "https://www.israelhayom.co.il/forreal/localy/article/21990839",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/21991277"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -4073,7 +4087,7 @@
   "https://www.calcalist.co.il/local_news/article/rk1zzjjexg",
   "https://www.calcalist.co.il/local_news/article/hkwpaacjql"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -4418,7 +4432,9 @@
   "https://www.sadanews.ps/news/358759.html",
   "https://www.sadanews.ps/articles/358763.html",
   "https://www.sadanews.ps/news/358767.html",
-  "https://www.sadanews.ps/news/358771.html"
+  "https://www.sadanews.ps/news/358771.html",
+  "https://www.sadanews.ps/articles/358775.html",
+  "https://www.sadanews.ps/articles/358779.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
