@@ -785,11 +785,10 @@
   "https://www.timesofisrael.com/liveblog_entry/pa-rejects-transfer-of-withheld-tax-revenues-to-board-of-peace-for-gaza-recovery/",
   "https://www.timesofisrael.com/liveblog_entry/report-details-blocs-long-simmering-suspicions-bennett-was-not-on-same-team/",
   "https://www.timesofisrael.com/liveblog_entry/five-more-settler-extremists-hit-with-west-bank-bans/",
-  "https://www.timesofisrael.com/liveblog_entry/strikes-kill-two-hamas-commanders-who-took-part-in-october-7-attack-idf/"
+  "https://www.timesofisrael.com/liveblog_entry/strikes-kill-two-hamas-commanders-who-took-part-in-october-7-attack-idf/",
+  "https://www.timesofisrael.com/liveblog_entry/trump-denies-reported-plans-to-sack-bad-ass-hegseth-as-defense-secretary/"
  ],
- "_errors": [
-  "N12: no pude leer la fuente"
- ],
+ "_errors": [],
  "maariv": [
   "1393456",
   "1393460",
@@ -1136,7 +1135,8 @@
   "1395058",
   "1395062",
   "1395064",
-  "1395065"
+  "1395065",
+  "1395079"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -1764,7 +1764,8 @@
   "4efd5575d8d22a10VgnVCM100000700a10acRCRD",
   "5618926d01c32a10VgnVCM100000830b320aRCRD",
   "f202926d01c32a10VgnVCM100000830b320aRCRD",
-  "0711926d01c32a10VgnVCM100000830b320aRCRD"
+  "0711926d01c32a10VgnVCM100000830b320aRCRD",
+  "9194784161c32a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -4124,7 +4125,7 @@
   "https://www.calcalist.co.il/local_news/article/syifqjkgqe",
   "https://www.calcalist.co.il/conferences/article/byqajxke7e"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -4644,7 +4645,8 @@
   "https://www.wattan.net/ar/news/503265.html",
   "https://www.wattan.net/ar/news/503266.html",
   "https://www.wattan.net/ar/news/503267.html",
-  "https://www.wattan.net/ar/news/503272.html"
+  "https://www.wattan.net/ar/news/503272.html",
+  "https://www.wattan.net/ar/news/503275.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -5102,7 +5104,11 @@
   "https://alquds.com/ar/posts/281901",
   "https://alquds.com/ar/posts/281903",
   "https://alquds.com/ar/posts/281902",
-  "https://alquds.com/ar/posts/281906"
+  "https://alquds.com/ar/posts/281906",
+  "https://alquds.com/ar/posts/281907",
+  "https://alquds.com/ar/posts/281909",
+  "https://alquds.com/ar/posts/281912",
+  "https://alquds.com/ar/posts/281911"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -5424,7 +5430,13 @@
   "https://www.aljazeera.net/?t=1796286170",
   "https://www.aljazeera.net/?t=1796298023",
   "https://www.aljazeera.net/?t=1796288461",
-  "https://www.aljazeera.net/?t=1796302110"
+  "https://www.aljazeera.net/?t=1796302110",
+  "https://www.aljazeera.net/?t=1796302444",
+  "https://www.aljazeera.net/?t=1796300170",
+  "https://www.aljazeera.net/?t=1796301116",
+  "https://www.aljazeera.net/?t=1796127588",
+  "https://www.aljazeera.net/?t=1796298998",
+  "https://www.aljazeera.net/?t=1796296284"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
