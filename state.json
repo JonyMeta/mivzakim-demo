@@ -792,7 +792,8 @@
   "https://www.timesofisrael.com/liveblog_entry/strikes-kill-two-hamas-commanders-who-took-part-in-october-7-attack-idf/",
   "https://www.timesofisrael.com/liveblog_entry/trump-denies-reported-plans-to-sack-bad-ass-hegseth-as-defense-secretary/",
   "https://www.timesofisrael.com/liveblog_entry/families-of-oct-7-victims-reservists-group-to-hold-rally-dec-12-backing-change-government/",
-  "https://www.timesofisrael.com/liveblog_entry/tv-yashar-utj-agree-to-enshrine-exemptions-for-haredim-in-basic-law-those-who-serve/"
+  "https://www.timesofisrael.com/liveblog_entry/tv-yashar-utj-agree-to-enshrine-exemptions-for-haredim-in-basic-law-those-who-serve/",
+  "https://www.timesofisrael.com/liveblog_entry/houthi-strike-killed-senior-syrian-military-officers-deployed-to-saudi-arabia-syrian-officials/"
  ],
  "_errors": [],
  "maariv": [
@@ -1144,7 +1145,8 @@
   "1395065",
   "1395079",
   "1395088",
-  "1395091"
+  "1395091",
+  "1395104"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -1782,7 +1784,8 @@
   "1ccc864e8e532a10VgnVCM100000830b320aRCRD",
   "c0f9434014c32a10VgnVCM200000650a10acRCRD",
   "95c136e6d4c32a10VgnVCM200000650a10acRCRD",
-  "bc10658863c32a10VgnVCM100000830b320aRCRD"
+  "bc10658863c32a10VgnVCM100000830b320aRCRD",
+  "368845987ba32a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -3565,7 +3568,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916984",
   "https://www.jpost.com/israel-news/crime-in-israel/article-917001",
   "https://www.jpost.com/israel-news/article-917013",
-  "https://www.jpost.com/israel-news/defense-news/article-917018"
+  "https://www.jpost.com/israel-news/defense-news/article-917018",
+  "https://www.jpost.com/israel-news/article-917020"
  ],
  "globes": [
   "1001565252",
@@ -4179,7 +4183,10 @@
   "https://www.calcalist.co.il/local_news/article/b1h8sxyl7x",
   "https://www.calcalist.co.il/article/hyozhekl7l",
   "https://www.calcalist.co.il/market/article/bko00mgjlxl",
-  "https://www.calcalist.co.il/local_news/article/sjqqpeke7e"
+  "https://www.calcalist.co.il/local_news/article/sjqqpeke7e",
+  "https://www.calcalist.co.il/conferences/article/skw11pxjeqx",
+  "https://www.calcalist.co.il/conferences/article/hygpplygmg",
+  "https://www.calcalist.co.il/conferences/article/h111ialkg7g"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
@@ -4706,7 +4713,8 @@
   "https://www.wattan.net/ar/news/503272.html",
   "https://www.wattan.net/ar/news/503275.html",
   "https://www.wattan.net/ar/news/503276.html",
-  "https://www.wattan.net/ar/news/503277.html"
+  "https://www.wattan.net/ar/news/503277.html",
+  "https://www.wattan.net/ar/news/503278.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
