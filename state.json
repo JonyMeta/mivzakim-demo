@@ -794,7 +794,8 @@
   "https://www.timesofisrael.com/liveblog_entry/trump-denies-reported-plans-to-sack-bad-ass-hegseth-as-defense-secretary/",
   "https://www.timesofisrael.com/liveblog_entry/families-of-oct-7-victims-reservists-group-to-hold-rally-dec-12-backing-change-government/",
   "https://www.timesofisrael.com/liveblog_entry/tv-yashar-utj-agree-to-enshrine-exemptions-for-haredim-in-basic-law-those-who-serve/",
-  "https://www.timesofisrael.com/liveblog_entry/houthi-strike-killed-senior-syrian-military-officers-deployed-to-saudi-arabia-syrian-officials/"
+  "https://www.timesofisrael.com/liveblog_entry/houthi-strike-killed-senior-syrian-military-officers-deployed-to-saudi-arabia-syrian-officials/",
+  "https://www.timesofisrael.com/liveblog_entry/united-torah-judaism-mk-says-rabbis-wont-decide-today-whether-to-join-eisenkot/"
  ],
  "_errors": [],
  "maariv": [
@@ -3808,7 +3809,8 @@
   "1001566194",
   "1001566197",
   "1001566222",
-  "1001566225"
+  "1001566225",
+  "1001566199"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -4199,9 +4201,11 @@
   "https://www.calcalist.co.il/calcalistech/article/r1j9isryxx",
   "https://www.calcalist.co.il/conferences/article/hkzljzjlqx",
   "https://www.calcalist.co.il/conferences/article/s1dvwwjlqe",
-  "https://www.calcalist.co.il/conferences/article/rkl5wzylxl"
+  "https://www.calcalist.co.il/conferences/article/rkl5wzylxl",
+  "https://www.calcalist.co.il/conferences/article/r1aygbkg7g",
+  "https://www.calcalist.co.il/conferences/article/hydngwkx7g"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -4443,7 +4447,8 @@
   "2026-12-03 15:23 צה\"ל: חוסלו שני מחבלים שחדרו לישראל ב-7 באוקטובר",
   "2026-12-03 15:34 בית הרב לנדו: \"יש לחצים ממושכים והצקות אין סופיות מחוגי ימין; המו\"מ יימשך\"",
   "2026-12-03 16:03 החל מ-1 בינואר: התייקרות של 2% במחירי החשמל",
-  "2026-12-03 16:39 גולדקנופף בסיום פגישת צוות המו\"מ: \"לא צפויה להתקבל החלטה היום\""
+  "2026-12-03 16:39 גולדקנופף בסיום פגישת צוות המו\"מ: \"לא צפויה להתקבל החלטה היום\"",
+  "2026-12-03 16:57 גורמים ביהדות התורה: יש מתווה סגור ומוסכם, מחכים לאישור סופי של הרבנים"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
