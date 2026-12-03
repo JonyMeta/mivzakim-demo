@@ -1845,7 +1845,11 @@
   "b40261562cc32a10VgnVCM200000650a10acRCRD",
   "2a24129bddc32a10VgnVCM100000830b320aRCRD",
   "c3babc0b8ec32a10VgnVCM200000650a10acRCRD",
-  "1f36e8fee4c32a10VgnVCM100000830b320aRCRD"
+  "1f36e8fee4c32a10VgnVCM100000830b320aRCRD",
+  "4a90f2cbfec32a10VgnVCM100000830b320aRCRD",
+  "fd13f2cbfec32a10VgnVCM100000830b320aRCRD",
+  "9f64129bddc32a10VgnVCM100000830b320aRCRD",
+  "1ff3f2cbfec32a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -3692,7 +3696,8 @@
   "https://www.jpost.com/israel-news/defense-news/article-917041",
   "https://www.jpost.com/israel-news/defense-news/article-917046",
   "https://www.jpost.com/israel-news/defense-news/article-917043",
-  "https://www.jpost.com/israel-news/crime-in-israel/article-917052"
+  "https://www.jpost.com/israel-news/crime-in-israel/article-917052",
+  "https://www.jpost.com/israel-news/article-917053"
  ],
  "globes": [
   "1001565252",
@@ -4342,7 +4347,7 @@
   "https://www.calcalist.co.il/local_news/article/rj5isgjxxx",
   "https://www.calcalist.co.il/local_news/article/bk9u2fyl7g"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -4594,7 +4599,8 @@
   "2026-12-03 18:21 בית המשפט האריך את מעצרם של שישה מהחשודים באונס הנערה בחולון עד מחר",
   "2026-12-03 18:35 בן 30 נפצע קשה וארבעה בני אדם נוספים נפצעו קל ובינוני בתאונת דרכים ליד שגב שלום שבנגב",
   "2026-12-03 18:53 יהדות התורה: מציעים לקחת את הפרסומים על ההסכמות בעירבון מוגבל",
-  "2026-12-03 19:17 לאחר כינוס \"ישר\": איזנקוט ייפגש הערב עם ראשי גוש השינוי - ללא בנט"
+  "2026-12-03 19:17 לאחר כינוס \"ישר\": איזנקוט ייפגש הערב עם ראשי גוש השינוי - ללא בנט",
+  "2026-12-03 19:47 איזנקוט לח\"כים שמרדו בבנט: ותרו על האוצר - תמורת מספר תיקים קטנים"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -4901,7 +4907,8 @@
   "https://www.wattan.net/ar/news/503290.html",
   "https://www.wattan.net/ar/news/503292.html",
   "https://www.wattan.net/ar/news/503293.html",
-  "https://www.wattan.net/ar/news/503294.html"
+  "https://www.wattan.net/ar/news/503294.html",
+  "https://www.wattan.net/ar/news/503295.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -5427,7 +5434,8 @@
   "https://alquds.com/ar/posts/282000",
   "https://alquds.com/ar/posts/282002",
   "https://alquds.com/ar/posts/282003",
-  "https://alquds.com/ar/posts/282009"
+  "https://alquds.com/ar/posts/282009",
+  "https://alquds.com/ar/posts/282010"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -5798,7 +5806,11 @@
   "https://www.aljazeera.net/?t=1796296030",
   "https://www.aljazeera.net/?t=1796317110",
   "https://www.aljazeera.net/?t=1796314376",
-  "https://www.aljazeera.net/?t=1796221739"
+  "https://www.aljazeera.net/?t=1796221739",
+  "https://www.aljazeera.net/?t=1796306358",
+  "https://www.aljazeera.net/?t=1796316719",
+  "https://www.aljazeera.net/?t=1796309692",
+  "https://www.aljazeera.net/?t=1796304860"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -5938,7 +5950,8 @@
   "https://www.cnn.com/2026/12/02/world/video/iran-front-line-strait-hormuz-pleitgen-pkg-latam-intl",
   "https://www.cnn.com/2026/12/02/middleeast/iran-war-strait-of-hormuz-intl",
   "https://www.cnn.com/2026/12/02/world/video/gazas-tent-cities-flood-amid-heavy-rains-digvid",
-  "https://www.cnn.com/2026/12/03/middleeast/netanyahu-elections-arab-eisenkot-intl"
+  "https://www.cnn.com/2026/12/03/middleeast/netanyahu-elections-arab-eisenkot-intl",
+  "https://www.cnn.com/2026/12/03/politics/video/cnn-jim-banks-jensen-huang-testimony-senate-digvid"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
