@@ -418,7 +418,8 @@
   "https://www.ynet.co.il/news/article/bkmq00mygml",
   "https://www.ynet.co.il/news/article/hjvtdfyx7l",
   "https://www.ynet.co.il/news/article/bkvpom1gxl",
-  "https://www.ynet.co.il/news/article/b18wsfyxml"
+  "https://www.ynet.co.il/news/article/b18wsfyxml",
+  "https://www.ynet.co.il/news/article/sk11f1qyg7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -811,7 +812,9 @@
   "https://www.timesofisrael.com/liveblog_entry/eisenkots-yashar-to-hold-faction-meeting-later-this-evening/",
   "https://www.timesofisrael.com/liveblog_entry/houthis-claim-attack-that-killed-syrian-officers-at-saudi-military-camp/"
  ],
- "_errors": [],
+ "_errors": [
+  "Traducción: falló"
+ ],
  "maariv": [
   "1393456",
   "1393460",
@@ -3476,7 +3479,11 @@
   "https://www.israelhayom.co.il/lifestyle/design/article/21993292",
   "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/21993232",
   "https://www.israelhayom.co.il/sport/offside/article/21993415",
-  "https://www.israelhayom.co.il/sport/offside/article/21993179"
+  "https://www.israelhayom.co.il/sport/offside/article/21993179",
+  "https://www.israelhayom.co.il/magazine/hashavua/article/21985357",
+  "https://www.israelhayom.co.il/food/food-news/article/21993235",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/21993308",
+  "https://www.israelhayom.co.il/culture/tv/article/21992948"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -3904,7 +3911,9 @@
   "1001565944",
   "1001566284",
   "1001566257",
-  "1001566193"
+  "1001566193",
+  "1001566206",
+  "1001566272"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -4308,7 +4317,7 @@
   "https://www.calcalist.co.il/local_news/article/rjggdfke7e",
   "https://www.calcalist.co.il/local_news/article/rj5isgjxxx"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -5739,7 +5748,11 @@
   "https://www.aljazeera.net/?t=1796287724",
   "https://www.aljazeera.net/?t=1796314325",
   "https://www.aljazeera.net/?t=1796310439",
-  "https://www.aljazeera.net/?t=1796314913"
+  "https://www.aljazeera.net/?t=1796314913",
+  "https://www.aljazeera.net/?t=1796311617",
+  "https://www.aljazeera.net/?t=1796305838",
+  "https://www.aljazeera.net/?t=1796308812",
+  "https://www.aljazeera.net/?t=1796297192"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -5910,6 +5923,7 @@
   "https://www.washingtonpost.com/world/2026/12/02/lebanon-arrests-ex-official-who-detained-missing-journalist-austin-tice-syria/",
   "https://www.washingtonpost.com/world/2026/12/02/israels-eisenkot-racing-stich-coalition-together-deadline-nears/",
   "https://www.washingtonpost.com/world/2026/12/03/eisenkot-closer-forming-israeli-government-despite-bennett-curveball/",
-  "https://www.washingtonpost.com/world/2026/12/03/iran-is-testing-limits-trumps-blockade-struggling-break-through/"
+  "https://www.washingtonpost.com/world/2026/12/03/iran-is-testing-limits-trumps-blockade-struggling-break-through/",
+  "https://www.washingtonpost.com/world/2026/12/03/beirut-braces-more-violence-after-hezbollah-supporters-clash-with-lebanese-army/"
  ]
 }
