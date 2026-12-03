@@ -370,7 +370,8 @@
   "https://www.ynet.co.il/news/article/r1rikuaj7l",
   "https://www.ynet.co.il/news/article/ryuiofcy7x",
   "https://www.ynet.co.il/news/article/bk11he9r1xl",
-  "https://www.ynet.co.il/news/article/byes00501mg"
+  "https://www.ynet.co.il/news/article/byes00501mg",
+  "https://www.ynet.co.il/news/article/hjnafcaj7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -727,7 +728,8 @@
   "https://www.timesofisrael.com/liveblog_entry/fort-hood-shooter-hasan-asks-supreme-court-to-halt-execution/",
   "https://www.timesofisrael.com/liveblog_entry/us-iran-fighting-around-hormuz-heating-up-significantly-report/",
   "https://www.timesofisrael.com/liveblog_entry/do-not-underestimate-tech-giants-issue-urgent-encryption-warning-amid-ai-hacking-jitters/",
-  "https://www.timesofisrael.com/liveblog_entry/raams-abbas-says-eisenkot-led-government-still-close-at-hand-despite-bennett-balk/"
+  "https://www.timesofisrael.com/liveblog_entry/raams-abbas-says-eisenkot-led-government-still-close-at-hand-despite-bennett-balk/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-weighing-asking-herzog-for-more-time-to-form-government-reports/"
  ],
  "_errors": [],
  "maariv": [
@@ -2045,7 +2047,9 @@
   "https://www.haaretz.co.il/sport/other/2026-12-03/ty-article/000001a2-3a9d-d839-a9bf-3ebd2f540000",
   "https://www.haaretz.co.il/gallery/media/2026-12-03/ty-article/.premium/000001a2-3aa0-df92-a1ff-7bef38ab0000",
   "https://www.haaretz.co.il/magazine/flights/2026-12-03/ty-article-magazine/.highlight/000001a2-3731-d445-a3ab-f7bb1e1f0000",
-  "https://www.haaretz.co.il/news/world/america/2026-12-03/ty-article/.premium/000001a2-391d-d4e3-a3a6-fb3f047b0000"
+  "https://www.haaretz.co.il/news/world/america/2026-12-03/ty-article/.premium/000001a2-391d-d4e3-a3a6-fb3f047b0000",
+  "https://www.haaretz.co.il/news/politi/2026-12-03/ty-article/.premium/000001a2-3acc-d839-a9bf-3eecc5b70000",
+  "https://www.haaretz.co.il/magazine/on-the-line/2026-12-03/ty-article/.highlight/000001a2-36f0-d4e3-a3a6-f7fb0f640000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -3007,7 +3011,11 @@
   "https://www.israelhayom.co.il/tech/tech-news/article/21986915",
   "https://www.israelhayom.co.il/food/recipes/article/21986995",
   "https://www.israelhayom.co.il/sport/world-basketball/article/21987042",
-  "https://www.israelhayom.co.il/culture/films/article/21986938"
+  "https://www.israelhayom.co.il/culture/films/article/21986938",
+  "https://www.israelhayom.co.il/tech/tech-news/article/21987062",
+  "https://www.israelhayom.co.il/culture/tv/article/21987156",
+  "https://www.israelhayom.co.il/news/politics/article/21987198",
+  "https://www.israelhayom.co.il/culture/music/article/21980246"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -3177,7 +3185,8 @@
   "https://www.jpost.com/israel-news/article-916936",
   "https://www.jpost.com/israel-news/article-916935",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916937",
-  "https://www.jpost.com/israel-news/crime-in-israel/article-916938"
+  "https://www.jpost.com/israel-news/crime-in-israel/article-916938",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916942"
  ],
  "globes": [
   "1001565252",
@@ -3722,7 +3731,8 @@
   "https://www.calcalist.co.il/magazine/article/zk49ngh49",
   "https://www.calcalist.co.il/magazine/article/rmzn6w8rp",
   "https://www.calcalist.co.il/local_news/article/hyg8e9akqe",
-  "https://www.calcalist.co.il/calcalistech/article/bj00szc0yqx"
+  "https://www.calcalist.co.il/calcalistech/article/bj00szc0yqx",
+  "https://www.calcalist.co.il/local_news/article/bkuam5ckqe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -4784,7 +4794,8 @@
   "https://www.aljazeera.net/?t=1796280332",
   "https://www.aljazeera.net/?t=1796158918",
   "https://www.aljazeera.net/?t=1795339463",
-  "https://www.aljazeera.net/?t=1796267040"
+  "https://www.aljazeera.net/?t=1796267040",
+  "https://www.aljazeera.net/?t=1796218270"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
