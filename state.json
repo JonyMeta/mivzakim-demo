@@ -4282,7 +4282,8 @@
   "https://www.calcalist.co.il/local_news/article/sjmddzjlqg",
   "https://www.calcalist.co.il/conferences/article/skungwjxqe",
   "https://www.calcalist.co.il/conferences/article/bjracgklql",
-  "https://www.calcalist.co.il/conferences/article/rkftjwye7g"
+  "https://www.calcalist.co.il/conferences/article/rkftjwye7g",
+  "https://www.calcalist.co.il/market/article/hyrhrzkgmx"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -4531,7 +4532,9 @@
   "2026-12-03 17:16 בת 22 נפצעה קשה ואישה נוספת נפצעה בינוני בתאונת דרכים בצומת אלון שבשומרון",
   "2026-12-03 17:30 דיווח: החות'ים צפויים להכריז על פעולות צבאיות בעומק סעודיה",
   "2026-12-03 17:37 מנכ\"ל אנבידיה: \"לא העברתי מידע חסוי לאליס הואנג, ולא קיבלתי תדריך מודיעיני לגביה\"",
-  "2026-12-03 17:59 סיעת \"ישר\" צפויה להתכנס בשעה 20:30 בהרצליה"
+  "2026-12-03 17:59 סיעת \"ישר\" צפויה להתכנס בשעה 20:30 בהרצליה",
+  "2026-12-03 18:20 ילדה בת 7 נפצעה קשה, ועוד חמישה אנשים נפצעו קל ובינוני בתאונת דרכים סמוך לכסייפה בדרום",
+  "2026-12-03 18:21 בית המשפט האריך את מעצרם של שישה מהחשודים באונס הנערה בחולון עד מחר"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -4651,7 +4654,8 @@
   "https://www.sadanews.ps/business/358810.html",
   "https://www.sadanews.ps/news/358814.html",
   "https://www.sadanews.ps/news/358829.html",
-  "https://www.sadanews.ps/news/358850.html"
+  "https://www.sadanews.ps/news/358850.html",
+  "https://www.sadanews.ps/business/358854.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -5333,7 +5337,13 @@
   "https://alquds.com/ar/posts/281966",
   "https://alquds.com/ar/posts/281967",
   "https://alquds.com/ar/posts/281970",
-  "https://alquds.com/ar/posts/281971"
+  "https://alquds.com/ar/posts/281971",
+  "https://alquds.com/ar/posts/281973",
+  "https://alquds.com/ar/posts/281972",
+  "https://alquds.com/ar/posts/281975",
+  "https://alquds.com/ar/posts/281974",
+  "https://alquds.com/ar/posts/281976",
+  "https://alquds.com/ar/posts/281977"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
