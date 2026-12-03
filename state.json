@@ -1788,7 +1788,11 @@
   "bc10658863c32a10VgnVCM100000830b320aRCRD",
   "368845987ba32a10VgnVCM100000830b320aRCRD",
   "3bc8d46e95c32a10VgnVCM200000650a10acRCRD",
-  "59ad64cd7db22a10VgnVCM100000700a10acRCRD"
+  "59ad64cd7db22a10VgnVCM100000700a10acRCRD",
+  "864bbafd06c32a10VgnVCM200000650a10acRCRD",
+  "64632d56194f1a10VgnVCM100000700a10acRCRD",
+  "9072c84fb5c32a10VgnVCM100000830b320aRCRD",
+  "ba7061c69b032a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -4193,9 +4197,11 @@
   "https://www.calcalist.co.il/conferences/article/hygpplygmg",
   "https://www.calcalist.co.il/conferences/article/h111ialkg7g",
   "https://www.calcalist.co.il/calcalistech/article/r1j9isryxx",
-  "https://www.calcalist.co.il/conferences/article/hkzljzjlqx"
+  "https://www.calcalist.co.il/conferences/article/hkzljzjlqx",
+  "https://www.calcalist.co.il/conferences/article/s1dvwwjlqe",
+  "https://www.calcalist.co.il/conferences/article/rkl5wzylxl"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -5206,7 +5212,13 @@
   "https://alquds.com/ar/posts/281935",
   "https://alquds.com/ar/posts/281936",
   "https://alquds.com/ar/posts/281937",
-  "https://alquds.com/ar/posts/281938"
+  "https://alquds.com/ar/posts/281938",
+  "https://alquds.com/ar/posts/281942",
+  "https://alquds.com/ar/posts/281944",
+  "https://alquds.com/ar/posts/281945",
+  "https://alquds.com/ar/posts/281946",
+  "https://alquds.com/ar/posts/281948",
+  "https://alquds.com/ar/posts/281947"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -5543,7 +5555,10 @@
   "https://www.aljazeera.net/?t=1796297842",
   "https://www.aljazeera.net/?t=1796233210",
   "https://www.aljazeera.net/?t=1796305573",
-  "https://www.aljazeera.net/?t=1796302908"
+  "https://www.aljazeera.net/?t=1796302908",
+  "https://www.aljazeera.net/?t=1796308585",
+  "https://www.aljazeera.net/?t=1796304640",
+  "https://www.aljazeera.net/?t=1796301739"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -5612,7 +5627,8 @@
   "https://www.iranintl.com/en/202612030820",
   "https://www.iranintl.com/en/202612035841",
   "https://www.iranintl.com/en/202612039538",
-  "https://www.iranintl.com/en/202612036921"
+  "https://www.iranintl.com/en/202612036921",
+  "https://www.iranintl.com/en/202612030232"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -5695,7 +5711,8 @@
   "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-02-2026/card/ships-keep-getting-hit-at-hormuz-pushing-oil-prices-up-qyiqQpLqq2v3HuoT7jlF",
   "https://www.wsj.com/business/energy-oil/oil-prices-rise-as-attacks-on-shipping-renew-supply-concerns-72f9a67f",
   "https://www.wsj.com/finance/commodities-futures/oil-gains-amid-rising-middle-east-tensions-16afefae",
-  "https://www.wsj.com/business/energy-oil/oil-prices-fall-as-rising-u-s-inventories-offset-middle-east-supply-fears-8a4355c8"
+  "https://www.wsj.com/business/energy-oil/oil-prices-fall-as-rising-u-s-inventories-offset-middle-east-supply-fears-8a4355c8",
+  "https://www.wsj.com/world/middle-east/hezbollah-protests-spark-violence-in-standoff-with-lebanon-2076d54d"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
