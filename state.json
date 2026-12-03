@@ -824,7 +824,9 @@
   "https://www.timesofisrael.com/liveblog_entry/israels-un-envoy-says-awards-for-albanese-violate-rules-demands-investigation/",
   "https://www.timesofisrael.com/liveblog_entry/jabareen-urges-jewish-arab-partnership-after-bennett-rejects-minority-govt-reliant-on-joint-list/"
  ],
- "_errors": [],
+ "_errors": [
+  "Sada News: no pude leer la fuente"
+ ],
  "maariv": [
   "1393456",
   "1393460",
@@ -3749,7 +3751,8 @@
   "https://www.jpost.com/israel-news/defense-news/article-917046",
   "https://www.jpost.com/israel-news/defense-news/article-917043",
   "https://www.jpost.com/israel-news/crime-in-israel/article-917052",
-  "https://www.jpost.com/israel-news/article-917053"
+  "https://www.jpost.com/israel-news/article-917053",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917064"
  ],
  "globes": [
   "1001565252",
@@ -4406,7 +4409,7 @@
   "https://www.calcalistech.com/ctechnews/article/931hjffx3",
   "https://www.calcalist.co.il/calcalistech/article/r1mkwbkxql"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -4660,7 +4663,8 @@
   "2026-12-03 18:53 יהדות התורה: מציעים לקחת את הפרסומים על ההסכמות בעירבון מוגבל",
   "2026-12-03 19:17 לאחר כינוס \"ישר\": איזנקוט ייפגש הערב עם ראשי גוש השינוי - ללא בנט",
   "2026-12-03 19:47 איזנקוט לח\"כים שמרדו בבנט: ותרו על האוצר - תמורת מספר תיקים קטנים",
-  "2026-12-03 20:22 כ\"ץ קרא לפעול באיראן בהקדם; גורמים: \"ההתקדמות בנשק הכימי - לא איום קיומי על ישראל\""
+  "2026-12-03 20:22 כ\"ץ קרא לפעול באיראן בהקדם; גורמים: \"ההתקדמות בנשק הכימי - לא איום קיומי על ישראל\"",
+  "2026-12-03 21:52 דיווח: חברות טסלה ו-SpaceX צפויות להכריז על מיזוגן עד חג המולד"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -4980,7 +4984,8 @@
   "https://www.wattan.net/ar/news/503303.html",
   "https://www.wattan.net/ar/news/503304.html",
   "https://www.wattan.net/ar/news/503305.html",
-  "https://www.wattan.net/ar/news/503306.html"
+  "https://www.wattan.net/ar/news/503306.html",
+  "https://www.wattan.net/ar/news/503307.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -5936,7 +5941,8 @@
   "https://www.aljazeera.net/?t=1796323899",
   "https://www.aljazeera.net/?t=1796315940",
   "https://www.aljazeera.net/?t=1796325113",
-  "https://www.aljazeera.net/?t=1796306197"
+  "https://www.aljazeera.net/?t=1796306197",
+  "https://www.aljazeera.net/?t=1796323019"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
