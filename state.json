@@ -1172,7 +1172,8 @@
   "1395138",
   "1395145",
   "1395157",
-  "1395162"
+  "1395162",
+  "1395164"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -1832,7 +1833,8 @@
   "befcbf0a8ac32a10VgnVCM200000650a10acRCRD",
   "03e061c6a6c32a10VgnVCM100000830b320aRCRD",
   "b3b0bf0a8ac32a10VgnVCM200000650a10acRCRD",
-  "cf75bc8ccac32a10VgnVCM100000830b320aRCRD"
+  "cf75bc8ccac32a10VgnVCM100000830b320aRCRD",
+  "b40261562cc32a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -4306,7 +4308,7 @@
   "https://www.calcalist.co.il/local_news/article/rjggdfke7e",
   "https://www.calcalist.co.il/local_news/article/rj5isgjxxx"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -5374,7 +5376,8 @@
   "https://alquds.com/ar/posts/281984",
   "https://alquds.com/ar/posts/281985",
   "https://alquds.com/ar/posts/281986",
-  "https://alquds.com/ar/posts/281987"
+  "https://alquds.com/ar/posts/281987",
+  "https://alquds.com/ar/posts/281988"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -5735,7 +5738,8 @@
   "https://www.aljazeera.net/?t=1796303554",
   "https://www.aljazeera.net/?t=1796287724",
   "https://www.aljazeera.net/?t=1796314325",
-  "https://www.aljazeera.net/?t=1796310439"
+  "https://www.aljazeera.net/?t=1796310439",
+  "https://www.aljazeera.net/?t=1796314913"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -5837,7 +5841,8 @@
   "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html",
   "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennet.html",
   "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
-  "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html"
+  "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
+  "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
