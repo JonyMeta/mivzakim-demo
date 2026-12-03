@@ -406,7 +406,8 @@
   "https://www.ynet.co.il/news/article/r1dtjejlxx",
   "https://www.ynet.co.il/news/article/bk91uljx7g",
   "https://www.ynet.co.il/news/article/bjodwx1lxl",
-  "https://www.ynet.co.il/news/article/skzzol1xqe"
+  "https://www.ynet.co.il/news/article/skzzol1xqe",
+  "https://www.ynet.co.il/news/article/rj4dnxyx7g"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1779,7 +1780,9 @@
   "e0f5e2f332c32a10VgnVCM100000830b320aRCRD",
   "693c658863c32a10VgnVCM100000830b320aRCRD",
   "1ccc864e8e532a10VgnVCM100000830b320aRCRD",
-  "c0f9434014c32a10VgnVCM200000650a10acRCRD"
+  "c0f9434014c32a10VgnVCM200000650a10acRCRD",
+  "95c136e6d4c32a10VgnVCM200000650a10acRCRD",
+  "bc10658863c32a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -3372,7 +3375,15 @@
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/21991929",
   "https://www.israelhayom.co.il/news/politics/article/21991688",
   "https://www.israelhayom.co.il/business/article/21991941",
-  "https://www.israelhayom.co.il/travel/aviation/article/21992152"
+  "https://www.israelhayom.co.il/travel/aviation/article/21992152",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/21991540",
+  "https://www.israelhayom.co.il/forreal/localy/article/21980339",
+  "https://www.israelhayom.co.il/business/real-estate/article/21992156",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/21991616",
+  "https://www.israelhayom.co.il/sport/other-sports/article/21992104",
+  "https://www.israelhayom.co.il/culture/films/article/21991484",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/21991662",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/21992344"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -4170,7 +4181,7 @@
   "https://www.calcalist.co.il/market/article/bko00mgjlxl",
   "https://www.calcalist.co.il/local_news/article/sjqqpeke7e"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
