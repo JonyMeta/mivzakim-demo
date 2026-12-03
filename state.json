@@ -751,7 +751,8 @@
   "https://www.timesofisrael.com/liveblog_entry/bennett-says-he-is-staying-in-politics-after-being-isolated-by-his-own-faction/",
   "https://www.timesofisrael.com/liveblog_entry/palestinian-planning-imminent-attack-captured-in-west-bank-army-says/",
   "https://www.timesofisrael.com/liveblog_entry/idf-forged-covert-ties-with-several-new-countries-since-october-7-general-says/",
-  "https://www.timesofisrael.com/liveblog_entry/yashar-and-utj-said-to-agree-on-new-draft-exemption-deal/"
+  "https://www.timesofisrael.com/liveblog_entry/yashar-and-utj-said-to-agree-on-new-draft-exemption-deal/",
+  "https://www.timesofisrael.com/liveblog_entry/high-court-hears-challenge-to-law-barring-citizenship-for-palestinian-spouses-of-israelis/"
  ],
  "_errors": [],
  "maariv": [
@@ -1679,7 +1680,8 @@
   "356a4456f2b32a10VgnVCM100000830b320aRCRD",
   "b4a13f6183b32a10VgnVCM200000650a10acRCRD",
   "78e3a98248932a10VgnVCM100000830b320aRCRD",
-  "4dc03f6183b32a10VgnVCM200000650a10acRCRD"
+  "4dc03f6183b32a10VgnVCM200000650a10acRCRD",
+  "097d589a04b32a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -3516,7 +3518,8 @@
   "1001566129",
   "1001566130",
   "1001566128",
-  "1001566141"
+  "1001566141",
+  "1001566142"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -3866,7 +3869,8 @@
   "https://www.calcalist.co.il/world_news/article/bkiztj0jxx",
   "https://www.calcalist.co.il/world_news/article/hkdbcct1xg",
   "https://www.calcalist.co.il/calcalistech/article/hk6vmhck7e",
-  "https://www.calcalist.co.il/real-estate/article/hkrcy2rymx"
+  "https://www.calcalist.co.il/real-estate/article/hkrcy2rymx",
+  "https://www.calcalist.co.il/calcalistech/article/s1pge2rjmx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -4094,7 +4098,8 @@
   "2026-12-03 10:12 מאחורי המרד: ראש המטה של בנט היה בקשר עם לפיד - וארגן את פגישת הפרישה של חברי הסיעה",
   "2026-12-03 09:58 בנט בתגובה ראשונה: \"אני נשאר\"",
   "2026-12-03 10:40 ראש אגף התכנון בצה\"ל חשף: מאז 7.10 ביססנו שיתופי פעולה חשאיים עם יותר מ-5 מדינות חדשות",
-  "2026-12-03 10:44 ליברמן: קורא לחבריי בליכוד להדיח את נתניהו ולהקים ממשלת אחדות אמיתית"
+  "2026-12-03 10:44 ליברמן: קורא לחבריי בליכוד להדיח את נתניהו ולהקים ממשלת אחדות אמיתית",
+  "2026-12-03 11:30 צה\"ל פרסם הקלטה של תושב עזה: \"אנשי חמאס חוסמים את פתחי הניקוז ומביימים הצפות\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -4727,7 +4732,11 @@
   "https://alquds.com/ar/posts/281792",
   "https://alquds.com/ar/posts/281793",
   "https://alquds.com/ar/posts/281796",
-  "https://alquds.com/ar/posts/281795"
+  "https://alquds.com/ar/posts/281795",
+  "https://alquds.com/ar/community/4989",
+  "https://alquds.com/ar/posts/281797",
+  "https://alquds.com/ar/posts/281798",
+  "https://alquds.com/ar/posts/281799"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
