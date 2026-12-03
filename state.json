@@ -731,7 +731,8 @@
   "https://www.timesofisrael.com/liveblog_entry/us-iran-fighting-around-hormuz-heating-up-significantly-report/",
   "https://www.timesofisrael.com/liveblog_entry/do-not-underestimate-tech-giants-issue-urgent-encryption-warning-amid-ai-hacking-jitters/",
   "https://www.timesofisrael.com/liveblog_entry/raams-abbas-says-eisenkot-led-government-still-close-at-hand-despite-bennett-balk/",
-  "https://www.timesofisrael.com/liveblog_entry/eisenkot-weighing-asking-herzog-for-more-time-to-form-government-reports/"
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-weighing-asking-herzog-for-more-time-to-form-government-reports/",
+  "https://www.timesofisrael.com/liveblog_entry/bennett-says-he-wont-vote-to-block-eisenkot-government-reports/"
  ],
  "_errors": [],
  "maariv": [
@@ -1054,7 +1055,8 @@
   "1394874",
   "1394877",
   "1394879",
-  "1394882"
+  "1394882",
+  "1394889"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -3738,7 +3740,10 @@
   "https://www.calcalist.co.il/magazine/article/rmzn6w8rp",
   "https://www.calcalist.co.il/local_news/article/hyg8e9akqe",
   "https://www.calcalist.co.il/calcalistech/article/bj00szc0yqx",
-  "https://www.calcalist.co.il/local_news/article/bkuam5ckqe"
+  "https://www.calcalist.co.il/local_news/article/bkuam5ckqe",
+  "https://www.calcalist.co.il/calcalistech/article/bjsby5c1xe",
+  "https://www.calcalist.co.il/article/rjos99c1mg",
+  "https://www.calcalist.co.il/local_news/article/ryegt5rkqx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -4195,7 +4200,8 @@
   "https://www.wattan.net/ar/news/503236.html",
   "https://www.wattan.net/ar/news/503237.html",
   "https://www.wattan.net/ar/news/503238.html",
-  "https://www.wattan.net/ar/news/503239.html"
+  "https://www.wattan.net/ar/news/503239.html",
+  "https://www.wattan.net/ar/news/503240.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
