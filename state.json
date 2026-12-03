@@ -780,7 +780,9 @@
   "https://www.timesofisrael.com/liveblog_entry/third-jerusalem-light-rail-segment-on-track-for-friday-launch/",
   "https://www.timesofisrael.com/liveblog_entry/flydubai-flight-lands-in-tel-aviv-for-first-time-since-thwarted-attack/",
   "https://www.timesofisrael.com/liveblog_entry/le-pen-says-shell-revoke-frances-palestine-recognition-if-elected/",
-  "https://www.timesofisrael.com/liveblog_entry/pa-rejects-transfer-of-withheld-tax-revenues-to-board-of-peace-for-gaza-recovery/"
+  "https://www.timesofisrael.com/liveblog_entry/pa-rejects-transfer-of-withheld-tax-revenues-to-board-of-peace-for-gaza-recovery/",
+  "https://www.timesofisrael.com/liveblog_entry/report-details-blocs-long-simmering-suspicions-bennett-was-not-on-same-team/",
+  "https://www.timesofisrael.com/liveblog_entry/five-more-settler-extremists-hit-with-west-bank-bans/"
  ],
  "_errors": [],
  "maariv": [
@@ -3321,7 +3323,12 @@
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/21991277",
   "https://www.israelhayom.co.il/culture/tv/article/21991253",
   "https://www.israelhayom.co.il/you-may-find-interesting/article/21990705",
-  "https://www.israelhayom.co.il/culture/tv/article/21991336"
+  "https://www.israelhayom.co.il/culture/tv/article/21991336",
+  "https://www.israelhayom.co.il/news/defense/article/21991237",
+  "https://www.israelhayom.co.il/magazine/shishabat/article/21988297",
+  "https://www.israelhayom.co.il/culture/books/article/21980374",
+  "https://www.israelhayom.co.il/news/local/article/21991164",
+  "https://www.israelhayom.co.il/food/recommendations/article/21990067"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -4108,7 +4115,7 @@
   "https://www.calcalist.co.il/conferences/article/rye5211lqe",
   "https://www.calcalist.co.il/local_news/article/syifqjkgqe"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -4460,7 +4467,8 @@
   "https://www.sadanews.ps/articles/358775.html",
   "https://www.sadanews.ps/articles/358779.html",
   "https://www.sadanews.ps/news/358790.html",
-  "https://www.sadanews.ps/news/358794.html"
+  "https://www.sadanews.ps/news/358794.html",
+  "https://www.sadanews.ps/news/358798.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
