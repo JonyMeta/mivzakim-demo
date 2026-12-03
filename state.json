@@ -404,7 +404,8 @@
   "https://www.ynet.co.il/news/article/h1rnjykx7e",
   "https://www.ynet.co.il/news/article/h1fttykxxx",
   "https://www.ynet.co.il/news/article/r1dtjejlxx",
-  "https://www.ynet.co.il/news/article/bk91uljx7g"
+  "https://www.ynet.co.il/news/article/bk91uljx7g",
+  "https://www.ynet.co.il/news/article/bjodwx1lxl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2258,7 +2259,8 @@
   "https://www.haaretz.co.il/news/world/asia/2026-12-03/ty-article-magazine/.premium/000001a2-3c09-dbe4-a3bb-7d3b32310000",
   "https://www.haaretz.co.il/food/2026-12-03/ty-article-magazine/.premium/000001a2-1859-d809-adef-7bfdf91a0000",
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-03/ty-article/000001a2-3c22-dbe4-a3bb-7d337bc90000",
-  "https://www.haaretz.co.il/digital/podcast/2026-12-03/ty-article-podcast/000001a2-3c09-d77c-a9b7-3c3b070d0000"
+  "https://www.haaretz.co.il/digital/podcast/2026-12-03/ty-article-podcast/000001a2-3c09-d77c-a9b7-3c3b070d0000",
+  "https://www.haaretz.co.il/news/politi/2026-12-03/ty-article/.premium/000001a2-3bff-deb1-adee-bfffedee0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -3362,7 +3364,14 @@
   "https://www.israelhayom.co.il/news/welfare/article/21991201",
   "https://www.israelhayom.co.il/news/defense/article/21991566",
   "https://www.israelhayom.co.il/magazine/shishabat/article/21987922",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/21991825"
+  "https://www.israelhayom.co.il/culture/internet-culture/article/21991825",
+  "https://www.israelhayom.co.il/culture/tv/article/21991885",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/21991726",
+  "https://www.israelhayom.co.il/news/crime/article/21992114",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/21991929",
+  "https://www.israelhayom.co.il/news/politics/article/21991688",
+  "https://www.israelhayom.co.il/business/article/21991941",
+  "https://www.israelhayom.co.il/travel/aviation/article/21992152"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -4158,7 +4167,7 @@
   "https://www.calcalist.co.il/article/hyozhekl7l",
   "https://www.calcalist.co.il/market/article/bko00mgjlxl"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -5489,7 +5498,8 @@
   "https://www.aljazeera.net/?t=1796296284",
   "https://www.aljazeera.net/?t=1796292566",
   "https://www.aljazeera.net/?t=1796295121",
-  "https://www.aljazeera.net/?t=1796289932"
+  "https://www.aljazeera.net/?t=1796289932",
+  "https://www.aljazeera.net/?t=1796293735"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
