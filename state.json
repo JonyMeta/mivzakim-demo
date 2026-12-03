@@ -825,7 +825,7 @@
   "https://www.timesofisrael.com/liveblog_entry/jabareen-urges-jewish-arab-partnership-after-bennett-rejects-minority-govt-reliant-on-joint-list/"
  ],
  "_errors": [
-  "Sada News: no pude leer la fuente"
+  "Calcalist: no pude leer la fuente"
  ],
  "maariv": [
   "1393456",
@@ -1874,7 +1874,8 @@
   "5129cee5d3d32a10VgnVCM100000830b320aRCRD",
   "a3e65e91c6d32a10VgnVCM200000650a10acRCRD",
   "d4f65e91c6d32a10VgnVCM200000650a10acRCRD",
-  "e3474ee696d32a10VgnVCM100000830b320aRCRD"
+  "e3474ee696d32a10VgnVCM100000830b320aRCRD",
+  "a85d9c5a17d32a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -3561,7 +3562,10 @@
   "https://www.israelhayom.co.il/magazine/shishabat/article/21988780",
   "https://www.israelhayom.co.il/news/politics/article/21994321",
   "https://www.israelhayom.co.il/news/defense/article/21994306",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/21994132"
+  "https://www.israelhayom.co.il/news/world-news/europe/article/21994132",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/21994497",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/21994447",
+  "https://www.israelhayom.co.il/news/law/article/21994575"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -4409,7 +4413,7 @@
   "https://www.calcalistech.com/ctechnews/article/931hjffx3",
   "https://www.calcalist.co.il/calcalistech/article/r1mkwbkxql"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
