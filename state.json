@@ -392,7 +392,8 @@
   "https://www.ynet.co.il/news/article/rkfu00na17g",
   "https://www.ynet.co.il/news/article/bk0z1tcy7g",
   "https://www.ynet.co.il/news/article/b1bnzaajxl",
-  "https://www.ynet.co.il/news/article/b1gcvtrkme"
+  "https://www.ynet.co.il/news/article/b1gcvtrkme",
+  "https://www.ynet.co.il/news/article/bjxec2akxx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -760,7 +761,8 @@
   "https://www.timesofisrael.com/liveblog_entry/yashar-and-utj-said-to-agree-on-new-draft-exemption-deal/",
   "https://www.timesofisrael.com/liveblog_entry/high-court-hears-challenge-to-law-barring-citizenship-for-palestinian-spouses-of-israelis/",
   "https://www.timesofisrael.com/liveblog_entry/liberman-urges-likud-to-oust-netanyahu-forge-unity-government-after-bennett-waffles-on-minority-coalition/",
-  "https://www.timesofisrael.com/liveblog_entry/byachad-breakaway-mks-meet-eisenkot-without-bennett-in-bid-to-advance-coalition-talks/"
+  "https://www.timesofisrael.com/liveblog_entry/byachad-breakaway-mks-meet-eisenkot-without-bennett-in-bid-to-advance-coalition-talks/",
+  "https://www.timesofisrael.com/liveblog_entry/us-defense-contractor-anduril-to-set-up-shop-in-israel/"
  ],
  "_errors": [],
  "maariv": [
@@ -2155,7 +2157,8 @@
   "https://www.haaretz.co.il/news/world/europe/2026-12-03/ty-article/.premium/000001a2-3b3c-d839-a9bf-3f3cb1c20000",
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-03/ty-article/000001a2-3b4e-d839-a9bf-3f6ec7ac0000",
   "https://www.haaretz.co.il/gallery/galleryfriday/the-scream/2026-12-03/ty-article-magazine/.highlight/000001a2-362b-d4e3-a3a6-f72be6920000",
-  "https://www.haaretz.co.il/news/weather/2026-12-03/ty-article/000001a2-3b4c-d839-a9bf-3f6ca8ec0000"
+  "https://www.haaretz.co.il/news/weather/2026-12-03/ty-article/000001a2-3b4c-d839-a9bf-3f6ca8ec0000",
+  "https://www.haaretz.co.il/news/law/2026-12-03/ty-article/000001a2-3b84-d4e3-a3a6-fbaf8e390000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -3934,7 +3937,7 @@
   "https://www.calcalist.co.il/local_news/article/skb90h01mx",
   "https://www.calcalist.co.il/style/article/sjw3b6ck7x"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -4423,7 +4426,8 @@
   "https://www.wattan.net/ar/news/503250.html",
   "https://www.wattan.net/ar/news/503256.html",
   "https://www.wattan.net/ar/news/503257.html",
-  "https://www.wattan.net/ar/news/503258.html"
+  "https://www.wattan.net/ar/news/503258.html",
+  "https://www.wattan.net/ar/news/503259.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -4822,7 +4826,13 @@
   "https://alquds.com/ar/posts/281821",
   "https://alquds.com/ar/posts/281822",
   "https://alquds.com/ar/posts/281823",
-  "https://alquds.com/ar/posts/281824"
+  "https://alquds.com/ar/posts/281824",
+  "https://alquds.com/ar/posts/281826",
+  "https://alquds.com/ar/posts/281825",
+  "https://alquds.com/ar/posts/281828",
+  "https://alquds.com/ar/posts/281827",
+  "https://alquds.com/ar/posts/281829",
+  "https://alquds.com/ar/posts/281830"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
