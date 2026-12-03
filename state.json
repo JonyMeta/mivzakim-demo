@@ -3829,7 +3829,8 @@
   "1001566197",
   "1001566222",
   "1001566225",
-  "1001566199"
+  "1001566199",
+  "1001566245"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -4224,7 +4225,8 @@
   "https://www.calcalist.co.il/conferences/article/r1aygbkg7g",
   "https://www.calcalist.co.il/conferences/article/hydngwkx7g",
   "https://www.calcalist.co.il/conferences/article/bjawfb1xxx",
-  "https://www.calcalist.co.il/market/article/rjiwhwjx7e"
+  "https://www.calcalist.co.il/market/article/rjiwhwjx7e",
+  "https://www.calcalist.co.il/local_news/article/sjmddzjlqg"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
@@ -4761,7 +4763,8 @@
   "https://www.wattan.net/ar/news/503277.html",
   "https://www.wattan.net/ar/news/503278.html",
   "https://www.wattan.net/ar/news/503280.html",
-  "https://www.wattan.net/ar/news/503279.html"
+  "https://www.wattan.net/ar/news/503279.html",
+  "https://www.wattan.net/ar/news/503281.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -5249,7 +5252,14 @@
   "https://alquds.com/ar/posts/281946",
   "https://alquds.com/ar/posts/281948",
   "https://alquds.com/ar/posts/281947",
-  "https://alquds.com/ar/posts/281950"
+  "https://alquds.com/ar/posts/281950",
+  "https://alquds.com/ar/posts/281952",
+  "https://alquds.com/ar/posts/281954",
+  "https://alquds.com/ar/posts/281956",
+  "https://alquds.com/ar/posts/281957",
+  "https://alquds.com/ar/posts/281959",
+  "https://alquds.com/ar/community/4996",
+  "https://alquds.com/ar/posts/281960"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -5592,7 +5602,11 @@
   "https://www.aljazeera.net/?t=1796301739",
   "https://www.aljazeera.net/?t=1796306994",
   "https://www.aljazeera.net/?t=1796304499",
-  "https://www.aljazeera.net/?t=1796304171"
+  "https://www.aljazeera.net/?t=1796304171",
+  "https://www.aljazeera.net/?t=1796309230",
+  "https://www.aljazeera.net/?t=1796309322",
+  "https://www.aljazeera.net/?t=1796302071",
+  "https://www.aljazeera.net/?t=1796287966"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
