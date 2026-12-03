@@ -394,7 +394,8 @@
   "https://www.ynet.co.il/news/article/b1bnzaajxl",
   "https://www.ynet.co.il/news/article/b1gcvtrkme",
   "https://www.ynet.co.il/news/article/bjxec2akxx",
-  "https://www.ynet.co.il/news/article/rk1ppta1xe"
+  "https://www.ynet.co.il/news/article/rk1ppta1xe",
+  "https://www.ynet.co.il/news/article/rkvokcr17x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1720,7 +1721,8 @@
   "7bd57181a9b32a10VgnVCM200000650a10acRCRD",
   "67fa6be313632a10VgnVCM100000830b320aRCRD",
   "f1d60547b9b32a10VgnVCM100000830b320aRCRD",
-  "c13d65af3ab32a10VgnVCM100000830b320aRCRD"
+  "c13d65af3ab32a10VgnVCM100000830b320aRCRD",
+  "d69e49a28ab32a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -3226,7 +3228,11 @@
   "https://www.israelhayom.co.il/business/consumers/article/21989873",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/21989211",
   "https://www.israelhayom.co.il/forreal/localy/article/21989826",
-  "https://www.israelhayom.co.il/food/food-news/article/21988605"
+  "https://www.israelhayom.co.il/food/food-news/article/21988605",
+  "https://www.israelhayom.co.il/culture/tv/article/21989624",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/21990020",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/21990023",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/21990083"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -3990,7 +3996,7 @@
   "https://www.calcalist.co.il/local_news/article/h1vdc60jqg",
   "https://www.calcalist.co.il/local_news/article/hyopkaajmg"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
