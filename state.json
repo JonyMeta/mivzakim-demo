@@ -819,7 +819,8 @@
   "https://www.timesofisrael.com/liveblog_entry/after-yashar-faction-meeting-eisenkot-to-meet-with-heads-of-allied-parties-minus-bennett/",
   "https://www.timesofisrael.com/liveblog_entry/eight-israelis-became-billionaires-this-year-raising-the-total-to-41/",
   "https://www.timesofisrael.com/liveblog_entry/after-split-from-bennett-byachad-rebels-said-to-pledge-support-for-any-eisenkot-led-government/",
-  "https://www.timesofisrael.com/liveblog_entry/ny-man-sentenced-to-year-in-prison-for-punching-rabbi-on-holocaust-remembrance-day/"
+  "https://www.timesofisrael.com/liveblog_entry/ny-man-sentenced-to-year-in-prison-for-punching-rabbi-on-holocaust-remembrance-day/",
+  "https://www.timesofisrael.com/liveblog_entry/israels-un-envoy-says-awards-for-albanese-violate-rules-demands-investigation/"
  ],
  "_errors": [],
  "maariv": [
@@ -4395,7 +4396,7 @@
   "https://www.calcalist.co.il/market/article/r1luunklqg",
   "https://www.calcalist.co.il/market/article/synip4kg7x"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -5914,7 +5915,9 @@
   "https://www.aljazeera.net/?t=1796316655",
   "https://www.aljazeera.net/?t=1796317163",
   "https://www.aljazeera.net/?t=1796323440",
-  "https://www.aljazeera.net/?t=1796315293"
+  "https://www.aljazeera.net/?t=1796315293",
+  "https://www.aljazeera.net/?t=1796323899",
+  "https://www.aljazeera.net/?t=1796315940"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
