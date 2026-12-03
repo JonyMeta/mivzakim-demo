@@ -1864,7 +1864,9 @@
   "5aac614c90d32a10VgnVCM100000830b320aRCRD",
   "b280908342d32a10VgnVCM200000650a10acRCRD",
   "a3cf908342d32a10VgnVCM200000650a10acRCRD",
-  "5784420ba2d32a10VgnVCM100000830b320aRCRD"
+  "5784420ba2d32a10VgnVCM100000830b320aRCRD",
+  "9685614c90d32a10VgnVCM100000830b320aRCRD",
+  "5129cee5d3d32a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -4381,7 +4383,9 @@
   "https://www.calcalist.co.il/local_news/article/rjggdfke7e",
   "https://www.calcalist.co.il/local_news/article/rj5isgjxxx",
   "https://www.calcalist.co.il/local_news/article/bk9u2fyl7g",
-  "https://www.calcalist.co.il/market/article/hy2iznyx7x"
+  "https://www.calcalist.co.il/market/article/hy2iznyx7x",
+  "https://www.calcalist.co.il/market/article/r1luunklqg",
+  "https://www.calcalist.co.il/market/article/synip4kg7x"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -4952,7 +4956,9 @@
   "https://www.wattan.net/ar/news/503298.html",
   "https://www.wattan.net/ar/news/503299.html",
   "https://www.wattan.net/ar/news/503300.html",
-  "https://www.wattan.net/ar/news/503301.html"
+  "https://www.wattan.net/ar/news/503301.html",
+  "https://www.wattan.net/ar/news/503302.html",
+  "https://www.wattan.net/ar/news/503303.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
