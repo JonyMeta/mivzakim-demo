@@ -824,9 +824,7 @@
   "https://www.timesofisrael.com/liveblog_entry/israels-un-envoy-says-awards-for-albanese-violate-rules-demands-investigation/",
   "https://www.timesofisrael.com/liveblog_entry/jabareen-urges-jewish-arab-partnership-after-bennett-rejects-minority-govt-reliant-on-joint-list/"
  ],
- "_errors": [
-  "Traducción: falló"
- ],
+ "_errors": [],
  "maariv": [
   "1393456",
   "1393460",
@@ -1193,7 +1191,8 @@
   "1395177",
   "1395185",
   "1395201",
-  "1395203"
+  "1395203",
+  "1395229"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -1876,7 +1875,9 @@
   "d4f65e91c6d32a10VgnVCM200000650a10acRCRD",
   "e3474ee696d32a10VgnVCM100000830b320aRCRD",
   "a85d9c5a17d32a10VgnVCM200000650a10acRCRD",
-  "c001420ba2d32a10VgnVCM100000830b320aRCRD"
+  "c001420ba2d32a10VgnVCM100000830b320aRCRD",
+  "b8039c5a17d32a10VgnVCM200000650a10acRCRD",
+  "5d97e8dbe7d32a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -3566,7 +3567,8 @@
   "https://www.israelhayom.co.il/news/world-news/europe/article/21994132",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/21994497",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/21994447",
-  "https://www.israelhayom.co.il/news/law/article/21994575"
+  "https://www.israelhayom.co.il/news/law/article/21994575",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/21994373"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -3757,7 +3759,8 @@
   "https://www.jpost.com/israel-news/defense-news/article-917043",
   "https://www.jpost.com/israel-news/crime-in-israel/article-917052",
   "https://www.jpost.com/israel-news/article-917053",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917064"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917064",
+  "https://www.jpost.com/israel-news/article-917066"
  ],
  "globes": [
   "1001565252",
