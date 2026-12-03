@@ -3081,7 +3081,8 @@
   "https://www.jpost.com/israel-news/article-916921",
   "https://www.jpost.com/israel-news/culture/article-916925",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916926",
-  "https://www.jpost.com/israel-news/article-916929"
+  "https://www.jpost.com/israel-news/article-916929",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916932"
  ],
  "globes": [
   "1001565252",
@@ -3283,7 +3284,10 @@
   "1001566114",
   "1001566006",
   "1001566010",
-  "1001566038"
+  "1001566038",
+  "1001566004",
+  "1001566040",
+  "1001565995"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -3599,9 +3603,16 @@
   "https://www.calcalistech.com/ctechnews/article/b1gurgcy7e",
   "https://www.calcalist.co.il/local_news/article/b17cnlayxl",
   "https://www.calcalist.co.il/conferences/article/r1jkzctkqx",
-  "https://www.calcalist.co.il/calcalistech/article/ryjplwc1qe"
+  "https://www.calcalist.co.il/calcalistech/article/ryjplwc1qe",
+  "https://www.calcalist.co.il/market/article/r5jedwqvc",
+  "https://www.calcalist.co.il/market/article/rkpteja1mg",
+  "https://www.calcalist.co.il/market/article/e2pmm05pn",
+  "https://www.calcalist.co.il/shopping/article/rjvzoeakmg",
+  "https://www.calcalist.co.il/calcalistech/article/sj3ysgrkmx",
+  "https://www.calcalist.co.il/shopping/article/skwnrgc1mx",
+  "https://www.calcalist.co.il/local_news/article/rkfge110yqe"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
