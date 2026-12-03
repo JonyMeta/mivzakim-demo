@@ -787,7 +787,9 @@
   "https://www.timesofisrael.com/liveblog_entry/five-more-settler-extremists-hit-with-west-bank-bans/",
   "https://www.timesofisrael.com/liveblog_entry/strikes-kill-two-hamas-commanders-who-took-part-in-october-7-attack-idf/"
  ],
- "_errors": [],
+ "_errors": [
+  "N12: no pude leer la fuente"
+ ],
  "maariv": [
   "1393456",
   "1393460",
@@ -2238,7 +2240,9 @@
   "https://www.haaretz.co.il/magazine/2026-12-03/ty-article-magazine/.highlight/000001a2-3654-df92-a1ff-77ffad800000",
   "https://www.haaretz.co.il/gallery/art/artreview/2026-12-03/ty-article-magazine/.highlight/000001a2-3b8c-d4e3-a3a6-fbaf62920000",
   "https://www.haaretz.co.il/news/world/asia/2026-12-03/ty-article-magazine/.premium/000001a2-3bd8-d77c-a9b7-3bfa37270000",
-  "https://www.haaretz.co.il/digital/podcast/weekly/2026-12-03/ty-article-podcast/000001a2-3ba3-dd1f-a9a3-bfa735580000"
+  "https://www.haaretz.co.il/digital/podcast/weekly/2026-12-03/ty-article-podcast/000001a2-3ba3-dd1f-a9a3-bfa735580000",
+  "https://www.haaretz.co.il/food/oracoren/2026-12-03/ty-article-recipe/000001a2-3728-d445-a3ab-f7bbf9c10000",
+  "https://www.haaretz.co.il/news/world/asia/2026-12-03/ty-article-magazine/.premium/000001a2-3c09-dbe4-a3bb-7d3b32310000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -3740,7 +3744,8 @@
   "1001566160",
   "1001566179",
   "1001566184",
-  "1001566186"
+  "1001566186",
+  "1001566194"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -4116,7 +4121,8 @@
   "https://www.calcalist.co.il/market/article/hkf4vi715",
   "https://www.calcalist.co.il/market/article/hyua9y1e7l",
   "https://www.calcalist.co.il/conferences/article/rye5211lqe",
-  "https://www.calcalist.co.il/local_news/article/syifqjkgqe"
+  "https://www.calcalist.co.il/local_news/article/syifqjkgqe",
+  "https://www.calcalist.co.il/conferences/article/byqajxke7e"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
