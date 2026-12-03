@@ -415,7 +415,8 @@
   "https://www.ynet.co.il/news/article/bje3tbjl7g",
   "https://www.ynet.co.il/news/article/bjb4xgjlml",
   "https://www.ynet.co.il/news/article/hyyqwmyeqe",
-  "https://www.ynet.co.il/news/article/bkmq00mygml"
+  "https://www.ynet.co.il/news/article/bkmq00mygml",
+  "https://www.ynet.co.il/news/article/hjvtdfyx7l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1166,7 +1167,8 @@
   "1395134",
   "1395137",
   "1395138",
-  "1395145"
+  "1395145",
+  "1395157"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -4294,9 +4296,10 @@
   "https://www.calcalist.co.il/conferences/article/skungwjxqe",
   "https://www.calcalist.co.il/conferences/article/bjracgklql",
   "https://www.calcalist.co.il/conferences/article/rkftjwye7g",
-  "https://www.calcalist.co.il/market/article/hyrhrzkgmx"
+  "https://www.calcalist.co.il/market/article/hyrhrzkgmx",
+  "https://www.calcalist.co.il/local_news/article/rjggdfke7e"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -5712,7 +5715,9 @@
   "https://www.aljazeera.net/?t=1796281049",
   "https://www.aljazeera.net/?t=1796300376",
   "https://www.aljazeera.net/?t=1796136900",
-  "https://www.aljazeera.net/?t=1796159012"
+  "https://www.aljazeera.net/?t=1796159012",
+  "https://www.aljazeera.net/?t=1796309304",
+  "https://www.aljazeera.net/?t=1796303554"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
