@@ -410,7 +410,8 @@
   "https://www.ynet.co.il/news/article/rj4dnxyx7g",
   "https://www.ynet.co.il/news/article/sjqajwyxqx",
   "https://www.ynet.co.il/news/article/hjqdgwke7l",
-  "https://www.ynet.co.il/news/article/b19od11yg7e"
+  "https://www.ynet.co.il/news/article/b19od11yg7e",
+  "https://www.ynet.co.il/news/article/hjbkiz1e7g"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -800,9 +801,7 @@
   "https://www.timesofisrael.com/liveblog_entry/united-torah-judaism-mk-says-rabbis-wont-decide-today-whether-to-join-eisenkot/",
   "https://www.timesofisrael.com/liveblog_entry/three-british-nationals-charged-with-trying-to-enter-uk-defense-ministry-owned-steelworks/"
  ],
- "_errors": [
-  "Traducción: falló"
- ],
+ "_errors": [],
  "maariv": [
   "1393456",
   "1393460",
@@ -1154,7 +1153,9 @@
   "1395088",
   "1395091",
   "1395104",
-  "1395121"
+  "1395121",
+  "1395131",
+  "1395132"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -1802,7 +1803,8 @@
   "ba7061c69b032a10VgnVCM200000650a10acRCRD",
   "823a61c6a6c32a10VgnVCM100000830b320aRCRD",
   "f8f6368728732a10VgnVCM100000830b320aRCRD",
-  "d0c161c6a6c32a10VgnVCM100000830b320aRCRD"
+  "d0c161c6a6c32a10VgnVCM100000830b320aRCRD",
+  "3c742c1978c32a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -2288,7 +2290,9 @@
   "https://www.haaretz.co.il/news/politics/2026-12-03/ty-article/.premium/000001a2-3bba-d036-a7af-fbfa4c6d0000",
   "https://www.haaretz.co.il/debate/2026-12-03/ty-article-magazine/.free/000001a2-3c3a-d399-a1fb-7cbe31bf0000",
   "https://www.haaretz.co.il/news/weather/2026-12-03/ty-article/.premium/000001a2-3c1b-d919-afbb-fcbbeaa90000",
-  "https://www.haaretz.co.il/news/picofweek/2026-12-03/ty-article-magazine/.premium/000001a2-3bca-dbe4-a3bb-7bfb46930000"
+  "https://www.haaretz.co.il/news/picofweek/2026-12-03/ty-article-magazine/.premium/000001a2-3bca-dbe4-a3bb-7bfb46930000",
+  "https://www.haaretz.co.il/news/politics/2026-12-03/ty-article/.premium/000001a2-3b83-df92-a1ff-7bef2a4c0000",
+  "https://www.haaretz.co.il/digital/daily/2026-12-03/ty-article/.premium/000001a2-3c7d-deb1-adee-be7fcb060000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -3606,7 +3610,8 @@
   "https://www.jpost.com/israel-news/article-917013",
   "https://www.jpost.com/israel-news/defense-news/article-917018",
   "https://www.jpost.com/israel-news/article-917020",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917030"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917030",
+  "https://www.jpost.com/israel-news/culture/article-917035"
  ],
  "globes": [
   "1001565252",
@@ -3840,7 +3845,8 @@
   "1001566222",
   "1001566225",
   "1001566199",
-  "1001566245"
+  "1001566245",
+  "1001566254"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -4486,7 +4492,8 @@
   "2026-12-03 16:39 גולדקנופף בסיום פגישת צוות המו\"מ: \"לא צפויה להתקבל החלטה היום\"",
   "2026-12-03 16:57 גורמים ביהדות התורה: יש מתווה סגור ומוסכם, מחכים לאישור סופי של הרבנים",
   "2026-12-03 17:16 בת 22 נפצעה קשה ואישה נוספת נפצעה בינוני בתאונת דרכים בצומת אלון שבשומרון",
-  "2026-12-03 17:30 דיווח: החות'ים צפויים להכריז על פעולות צבאיות בעומק סעודיה"
+  "2026-12-03 17:30 דיווח: החות'ים צפויים להכריז על פעולות צבאיות בעומק סעודיה",
+  "2026-12-03 17:37 מנכ\"ל אנבידיה: \"לא העברתי מידע חסוי לאליס הואנג, ולא קיבלתי תדריך מודיעיני לגביה\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -4782,7 +4789,8 @@
   "https://www.wattan.net/ar/news/503281.html",
   "https://www.wattan.net/ar/news/503282.html",
   "https://www.wattan.net/ar/news/503283.html",
-  "https://www.wattan.net/ar/news/503284.html"
+  "https://www.wattan.net/ar/news/503284.html",
+  "https://www.wattan.net/ar/news/503285.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
