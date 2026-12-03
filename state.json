@@ -379,7 +379,8 @@
   "https://www.ynet.co.il/news/article/sk4lfj0yqg",
   "https://www.ynet.co.il/news/article/hjqlmjrj7e",
   "https://www.ynet.co.il/news/article/hkc1fj0kxg",
-  "https://www.ynet.co.il/news/article/bkvusirymx"
+  "https://www.ynet.co.il/news/article/bkvusirymx",
+  "https://www.ynet.co.il/news/article/rkkxwscjqg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1068,7 +1069,9 @@
   "1394897",
   "1394901",
   "1394903",
-  "1394907"
+  "1394907",
+  "1394912",
+  "1394915"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -1645,7 +1648,8 @@
   "78a63a5efca32a10VgnVCM200000650a10acRCRD",
   "407cafc2dca32a10VgnVCM100000830b320aRCRD",
   "f78e7857f1932a10VgnVCM100000830b320aRCRD",
-  "cd55546f7ea32a10VgnVCM200000650a10acRCRD"
+  "cd55546f7ea32a10VgnVCM200000650a10acRCRD",
+  "cc24af7265732a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -3441,7 +3445,8 @@
   "1001566120",
   "1001566046",
   "1001566126",
-  "1001566129"
+  "1001566129",
+  "1001566130"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -3783,7 +3788,8 @@
   "https://www.calcalist.co.il/article/rjos99c1mg",
   "https://www.calcalist.co.il/local_news/article/ryegt5rkqx",
   "https://www.calcalist.co.il/calcalistech/article/hkd9qo0ymg",
-  "https://www.calcalist.co.il/calcalistech/article/hkn0yja1xe"
+  "https://www.calcalist.co.il/calcalistech/article/hkn0yja1xe",
+  "https://www.calcalist.co.il/market/article/rkxbbi01qe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -4008,7 +4014,8 @@
   "2026-12-03 09:26 אישה בת 84 נמצאה בבית בדייר חנא עם היפותרמיה, מצבה קשה",
   "2026-12-03 09:32 ששת חברי סיעת \"ביחד\" הודיעו - ממשיכים במו\"מ עצמאי מול ישר כדי להקים ממשלה",
   "2026-12-03 09:58 בנט בהתייחסות ראשונה לדרמה הפוליטית במפלגתו: \"אני נשאר\"",
-  "2026-12-03 10:12 מאחורי המרד: ראש המטה של בנט היה בקשר עם לפיד - וארגן את פגישת הפרישה של חברי הסיעה"
+  "2026-12-03 10:12 מאחורי המרד: ראש המטה של בנט היה בקשר עם לפיד - וארגן את פגישת הפרישה של חברי הסיעה",
+  "2026-12-03 09:58 בנט בתגובה ראשונה: \"אני נשאר\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -4104,7 +4111,9 @@
   "https://www.sadanews.ps/news/358696.html",
   "https://www.sadanews.ps/business/358700.html",
   "https://www.sadanews.ps/articles/358704.html",
-  "https://www.sadanews.ps/business/358708.html"
+  "https://www.sadanews.ps/business/358708.html",
+  "https://www.sadanews.ps/news/358712.html",
+  "https://www.sadanews.ps/news/358716.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -4615,7 +4624,11 @@
   "https://alquds.com/ar/posts/281767",
   "https://alquds.com/ar/posts/281769",
   "https://alquds.com/ar/posts/281772",
-  "https://alquds.com/ar/posts/281773"
+  "https://alquds.com/ar/posts/281773",
+  "https://alquds.com/ar/posts/281776",
+  "https://alquds.com/ar/posts/281777",
+  "https://alquds.com/ar/posts/281779",
+  "https://alquds.com/ar/posts/281780"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
