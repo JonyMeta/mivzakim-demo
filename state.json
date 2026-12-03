@@ -3624,7 +3624,9 @@
   "https://www.calcalist.co.il/shopping/article/rjvzoeakmg",
   "https://www.calcalist.co.il/calcalistech/article/sj3ysgrkmx",
   "https://www.calcalist.co.il/shopping/article/skwnrgc1mx",
-  "https://www.calcalist.co.il/local_news/article/rkfge110yqe"
+  "https://www.calcalist.co.il/local_news/article/rkfge110yqe",
+  "https://www.calcalist.co.il/local_news/article/sj9elk0kmx",
+  "https://www.calcalist.co.il/local_news/article/ryp1rjajqe"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -3840,7 +3842,8 @@
   "2026-12-03 00:58 גורם חרדי לכאן חדשות: איזנקוט ויהדות התורה הגיעו לפריצת דרך על חוק הגיוס",
   "2026-12-03 01:17 דיווח: טראמפ קיים התייעצויות על הדחת שר ההגנה האמריקני הגסת'",
   "2026-12-03 02:29 סעודיה: טיל ששיגרו החות'ים יורט בשמי הבירה ריאד, רסיסים פגעו בבניין משרדים",
-  "2026-12-03 05:39 דיווח בסעודיה: 4 נפצעו בפגיעת רסיסי היירוט בבניין בבירה ריאד"
+  "2026-12-03 05:39 דיווח בסעודיה: 4 נפצעו בפגיעת רסיסי היירוט בבניין בבירה ריאד",
+  "2026-12-03 06:00 התחזית: התקררות נוספת. בצפון ובמרכז יוסיפו לרדת גשמים מקומיים, בחרמון יירד שלג"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
