@@ -3804,7 +3804,8 @@
   "https://www.israelhayom.co.il/news/local/article/21996385",
   "https://www.israelhayom.co.il/tech/space/article/21996235",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/21996583",
-  "https://www.israelhayom.co.il/news/politics/article/21996620"
+  "https://www.israelhayom.co.il/news/politics/article/21996620",
+  "https://www.israelhayom.co.il/sport/other-sports/article/21996322"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -4694,7 +4695,8 @@
   "https://www.calcalist.co.il/market/article/rkibn11gx7x",
   "https://www.calcalist.co.il/local_news/article/rk111bjs11xxqg",
   "https://www.calcalist.co.il/calcalistech/article/r1paizexxx",
-  "https://www.calcalist.co.il/local_news/article/h103gmexmx"
+  "https://www.calcalist.co.il/local_news/article/h103gmexmx",
+  "https://www.calcalist.co.il/calcalistech/article/skyvrzggqg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -5350,7 +5352,8 @@
   "https://www.wattan.net/ar/news/503343.html",
   "https://www.wattan.net/ar/news/503344.html",
   "https://www.wattan.net/ar/news/503345.html",
-  "https://www.wattan.net/ar/news/503346.html"
+  "https://www.wattan.net/ar/news/503346.html",
+  "https://www.wattan.net/ar/news/503347.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -6054,7 +6057,9 @@
   "https://alquds.com/ar/posts/282270",
   "https://alquds.com/ar/posts/282271",
   "https://alquds.com/ar/posts/282277",
-  "https://alquds.com/ar/posts/282276"
+  "https://alquds.com/ar/posts/282276",
+  "https://alquds.com/ar/posts/282279",
+  "https://alquds.com/ar/community/5019"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -6525,7 +6530,9 @@
   "https://www.aljazeera.net/?t=1796373682",
   "https://www.aljazeera.net/?t=1796370808",
   "https://www.aljazeera.net/?t=1796376759",
-  "https://www.aljazeera.net/?t=1796372798"
+  "https://www.aljazeera.net/?t=1796372798",
+  "https://www.aljazeera.net/?t=1796381498",
+  "https://www.aljazeera.net/?t=1795777948"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -6713,7 +6720,8 @@
   "https://www.washingtonpost.com/world/2026/12/02/israels-eisenkot-racing-stich-coalition-together-deadline-nears/",
   "https://www.washingtonpost.com/world/2026/12/03/eisenkot-closer-forming-israeli-government-despite-bennett-curveball/",
   "https://www.washingtonpost.com/world/2026/12/03/iran-is-testing-limits-trumps-blockade-struggling-break-through/",
-  "https://www.washingtonpost.com/world/2026/12/03/beirut-braces-more-violence-after-hezbollah-supporters-clash-with-lebanese-army/"
+  "https://www.washingtonpost.com/world/2026/12/03/beirut-braces-more-violence-after-hezbollah-supporters-clash-with-lebanese-army/",
+  "https://www.washingtonpost.com/world/2026/12/04/us-led-force-enter-gaza-small-step-trumps-peace-plan/"
  ],
  "_racha": {}
 }
