@@ -2061,7 +2061,8 @@
   "f1482d6743142a10VgnVCM100000830b320aRCRD",
   "fee55c95d2142a10VgnVCM200000650a10acRCRD",
   "59f12d6743142a10VgnVCM100000830b320aRCRD",
-  "dc8a993094142a10VgnVCM200000650a10acRCRD"
+  "dc8a993094142a10VgnVCM200000650a10acRCRD",
+  "cf18423795142a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -3878,7 +3879,8 @@
   "https://www.israelhayom.co.il/forreal/localy/article/21996970",
   "https://www.israelhayom.co.il/news/world-news/europe/article/21997155",
   "https://www.israelhayom.co.il/tech/apps/article/21996991",
-  "https://www.israelhayom.co.il/news/world-news/other/article/21997076"
+  "https://www.israelhayom.co.il/news/world-news/other/article/21997076",
+  "https://www.israelhayom.co.il/travel/travel-abroad/article/21997284"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -4779,7 +4781,7 @@
   "https://www.calcalist.co.il/local_news/article/hypgvmggxl",
   "https://www.calcalist.co.il/world_news/article/h1yb811k4ee7g"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
