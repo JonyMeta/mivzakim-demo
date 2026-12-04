@@ -436,7 +436,8 @@
   "https://www.ynet.co.il/news/article/hyrhbjkx7x",
   "https://www.ynet.co.il/news/article/rkvpnskgmg",
   "https://www.ynet.co.il/news/article/sk1em21lmg",
-  "https://www.ynet.co.il/news/article/syfma2kxmg"
+  "https://www.ynet.co.il/news/article/syfma2kxmg",
+  "https://www.ynet.co.il/news/article/b10tgpjlme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1933,7 +1934,11 @@
   "5af110abc0f32a10VgnVCM200000650a10acRCRD",
   "ca889f7615f32a10VgnVCM100000830b320aRCRD",
   "f2f6c34fa3f32a10VgnVCM200000650a10acRCRD",
-  "0ae5d1697fd32a10VgnVCM200000650a10acRCRD"
+  "0ae5d1697fd32a10VgnVCM200000650a10acRCRD",
+  "cd6947a8e5f32a10VgnVCM200000650a10acRCRD",
+  "4d5947a8e5f32a10VgnVCM200000650a10acRCRD",
+  "0b2d98fcc2e32a10VgnVCM200000650a10acRCRD",
+  "90d09f7615f32a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -4534,7 +4539,13 @@
   "https://www.calcalist.co.il/market/article/r1luunklqg",
   "https://www.calcalist.co.il/market/article/synip4kg7x",
   "https://www.calcalistech.com/ctechnews/article/931hjffx3",
-  "https://www.calcalist.co.il/calcalistech/article/r1mkwbkxql"
+  "https://www.calcalist.co.il/calcalistech/article/r1mkwbkxql",
+  "https://www.calcalist.co.il/local_news/article/b1c1rh0jmg",
+  "https://www.calcalist.co.il/world_news/article/rktlqcrk7e",
+  "https://www.calcalist.co.il/calcalistech/article/hjy66frjql",
+  "https://www.calcalist.co.il/local_news/car/article/rk7ois9yme",
+  "https://www.calcalist.co.il/local_news/article/hyswe1ygql",
+  "https://www.calcalist.co.il/calcalistech/article/b1ehbza17e"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -5135,7 +5146,9 @@
   "https://www.wattan.net/ar/news/503320.html",
   "https://www.wattan.net/ar/news/503321.html",
   "https://www.wattan.net/ar/news/503322.html",
-  "https://www.wattan.net/ar/news/503323.html"
+  "https://www.wattan.net/ar/news/503323.html",
+  "https://www.wattan.net/ar/news/503324.html",
+  "https://www.wattan.net/ar/news/503325.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
