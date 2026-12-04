@@ -79,6 +79,7 @@ MEDIO_ORIENTE = re.compile(
     r"hormuz|middle.?east|mideast|palestin",
     re.I)
 
+ALERT_AFTER = 6           # avisar de un error recién cuando se repite 6 corridas seguidas (~30 min)
 FILTRAR_NOTAS = True      # en fuentes "nota", descartar deportes, farándula, estilo de vida, opinión, etc.
 STATE_FILE = Path(__file__).with_name("state.json")
 GLOSSARY_FILE = Path(__file__).with_name("glosario.txt")
@@ -139,9 +140,16 @@ def parse_date(value):
 
 
 def fetch(url):
-    r = requests.get(url, headers={"User-Agent": UA}, timeout=30)
-    r.raise_for_status()
-    return r.content
+    """Baja la fuente. Si falla, espera unos segundos y reintenta una vez (los cortes suelen ser de segundos)."""
+    for attempt in (1, 2):
+        try:
+            r = requests.get(url, headers={"User-Agent": UA}, timeout=30)
+            r.raise_for_status()
+            return r.content
+        except requests.RequestException:
+            if attempt == 2:
+                raise
+            time.sleep(5)
 
 
 def read_rss(src, raw):
@@ -363,11 +371,23 @@ GLOSARIO:
 
 # ---------------------------------------------------------------- Telegram
 def tg(method, **params):
-    r = requests.post(f"https://api.telegram.org/bot{TG_TOKEN}/{method}", json=params, timeout=30)
-    data = r.json()
-    if not data.get("ok"):
-        raise RuntimeError(f"Telegram {method}: {data}")
-    return data["result"]
+    """Llama a Telegram. Reintenta hasta 3 veces si se corta la conexión, si pide esperar (429) o si falla su servidor."""
+    for attempt in range(1, 4):
+        try:
+            r = requests.post(f"https://api.telegram.org/bot{TG_TOKEN}/{method}", json=params, timeout=30)
+            data = r.json()
+        except (requests.RequestException, ValueError) as ex:
+            if attempt == 3:
+                raise RuntimeError(f"Telegram {method}: sin conexión ({type(ex).__name__})")
+            time.sleep(3 * attempt)
+            continue
+        if data.get("ok"):
+            return data["result"]
+        code = data.get("error_code")
+        if attempt < 3 and (code == 429 or (code or 0) >= 500):
+            time.sleep(min(int(data.get("parameters", {}).get("retry_after", 3 * attempt)), 30))
+            continue
+        raise RuntimeError(f"Telegram {method}: {data.get('description', data)}")
 
 
 def show_chat_ids():
@@ -467,7 +487,7 @@ def main():
         candidates = candidates[-MAX_PER_RUN:]
 
     failed_uids = set()
-    sent = skipped = 0
+    sent = skipped = send_fails = 0
     t_start = time.time()
     for start in range(0, len(candidates), BATCH):
         chunk = candidates[start:start + BATCH]
@@ -481,12 +501,23 @@ def main():
             failed_uids |= {i["uid"] for i in chunk}  # no se marcan como vistos: se reintentan
             continue
         for it, tr in zip(chunk, translations):
+            if send_fails >= 3:  # Telegram caído: lo que queda se reintenta en la próxima corrida
+                failed_uids.add(it["uid"])
+                continue
             pub = tr.get("publicar", True)
             if pub is False or str(pub).strip().lower() in ("false", "no", "0"):
                 skipped += 1
                 continue
-            send(format_message(it["src"], it, tr))
-            sent += 1
+            try:
+                send(format_message(it["src"], it, tr))
+                sent += 1
+                send_fails = 0
+            except Exception as ex:  # no se marca como visto: se reintenta en la próxima corrida
+                failed_uids.add(it["uid"])
+                send_fails += 1
+                log(f"No pude mandar a Telegram ({ex})")
+                if send_fails == 3:
+                    errors.append(f"Telegram: no pude mandar mensajes ({ex})")
     if candidates:
         log(f"Enviados: {sent} · Descartados por el filtro o duplicados: {skipped}"
             + (f" · Pendientes por error: {len(failed_uids)}" if failed_uids else ""))
@@ -494,18 +525,26 @@ def main():
     for sid, uids in mark_seen.items():
         state[sid] = list(state.get(sid, [])) + [u for u in uids if u not in failed_uids]
 
-    # avisar por Telegram solo cuando cambia el tipo de error (no cada 10 minutos)
-    error_kinds = sorted(e.split(" (")[0] for e in errors)
-    notify = error_kinds and error_kinds != state.get("_errors", [])
-    state["_errors"] = error_kinds
+    # Avisar por Telegram solo si un error se repite ALERT_AFTER corridas seguidas (los cortes
+    # de un rato no avisan), y avisar una vez cuando ese problema se arregla.
+    racha = state.get("_racha", {})
+    now = {e.split(" (")[0]: e for e in errors}
+    nuevos_avisos = [now[k] for k in now if racha.get(k, 0) + 1 == ALERT_AFTER]
+    arreglados = [k for k, n in racha.items() if k not in now and n >= ALERT_AFTER]
+    state["_racha"] = {k: racha.get(k, 0) + 1 for k in now}
+    state.pop("_errors", None)
     if _preferred:
         state["_model"] = _preferred
     save_state(state)
     for err in errors:
         log("ERROR:", err)
-    if notify and not DRY_RUN and TG_CHAT:
+    if not DRY_RUN and TG_CHAT:
         try:
-            tg("sendMessage", chat_id=TG_CHAT, text="⚠️ Mivzakim: " + " | ".join(errors)[:3500])
+            if nuevos_avisos:
+                tg("sendMessage", chat_id=TG_CHAT,
+                   text=f"⚠️ Mivzakim (falla hace {ALERT_AFTER * 5} min): " + " | ".join(nuevos_avisos)[:3500])
+            if arreglados:
+                tg("sendMessage", chat_id=TG_CHAT, text="✅ Mivzakim: volvió a funcionar: " + ", ".join(k.split(":")[0] for k in arreglados))
         except Exception:
             pass
 
