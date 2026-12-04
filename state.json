@@ -475,7 +475,8 @@
   "https://www.ynet.co.il/news/article/rywizixgqg",
   "https://www.ynet.co.il/news/article/h1hteugg7l",
   "https://www.ynet.co.il/news/article/ryc158exxx",
-  "https://www.ynet.co.il/news/article/s1cvuwglmg"
+  "https://www.ynet.co.il/news/article/s1cvuwglmg",
+  "https://www.ynet.co.il/news/article/s1wu11delmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2113,7 +2114,8 @@
   "aa150e8e6c142a10VgnVCM200000650a10acRCRD",
   "442e10188d142a10VgnVCM100000830b320aRCRD",
   "13f70e8e6c142a10VgnVCM200000650a10acRCRD",
-  "feedaa5e8e142a10VgnVCM200000650a10acRCRD"
+  "feedaa5e8e142a10VgnVCM200000650a10acRCRD",
+  "35897dcaa7e32a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -4874,7 +4876,7 @@
   "https://www.calcalistech.com/ctechnews/article/bjkpyvgemg",
   "https://www.calcalist.co.il/local_news/article/sk7wslgx7g"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -5576,7 +5578,8 @@
   "https://www.wattan.net/ar/news/503363.html",
   "https://www.wattan.net/ar/news/503364.html",
   "https://www.wattan.net/ar/news/503365.html",
-  "https://www.wattan.net/ar/news/503366.html"
+  "https://www.wattan.net/ar/news/503366.html",
+  "https://www.wattan.net/ar/news/503367.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -6364,7 +6367,10 @@
   "https://alquds.com/ar/posts/282409",
   "https://alquds.com/ar/posts/282410",
   "https://alquds.com/ar/posts/282411",
-  "https://alquds.com/ar/posts/282412"
+  "https://alquds.com/ar/posts/282412",
+  "https://alquds.com/ar/posts/282414",
+  "https://alquds.com/ar/posts/282415",
+  "https://alquds.com/ar/posts/282416"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
