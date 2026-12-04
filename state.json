@@ -443,7 +443,8 @@
   "https://www.ynet.co.il/news/article/bjvisa1l7x",
   "https://www.ynet.co.il/news/article/sj1qmcylml",
   "https://www.ynet.co.il/news/article/ry0rz1lg7g",
-  "https://www.ynet.co.il/news/article/ryvdeyglxl"
+  "https://www.ynet.co.il/news/article/ryvdeyglxl",
+  "https://www.ynet.co.il/news/article/hkrhvelgxg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -853,7 +854,8 @@
   "https://www.timesofisrael.com/liveblog_entry/canadian-museum-for-human-rights-ceo-resigns-following-controversial-nakba-exhibit/",
   "https://www.timesofisrael.com/liveblog_entry/half-of-young-americans-view-israel-as-an-enemy-of-the-us-finds-new-survey/",
   "https://www.timesofisrael.com/liveblog_entry/settlers-allegedly-burn-cars-spray-paint-revenge-on-wall-south-of-nablus/",
-  "https://www.timesofisrael.com/liveblog_entry/footage-shows-lebanese-army-soldiers-beating-young-man-carrying-hezbollah-flag/"
+  "https://www.timesofisrael.com/liveblog_entry/footage-shows-lebanese-army-soldiers-beating-young-man-carrying-hezbollah-flag/",
+  "https://www.timesofisrael.com/liveblog_entry/jewish-man-indicted-on-terror-charges-for-kafr-qasim-ramming-claimed-to-avenge-oct-7/"
  ],
  "maariv": [
   "1393456",
@@ -1968,7 +1970,8 @@
   "89adbc8ccac32a10VgnVCM100000830b320aRCRD",
   "172cc049b0042a10VgnVCM200000650a10acRCRD",
   "b9ea9f2c21042a10VgnVCM100000830b320aRCRD",
-  "e6f2c049b0042a10VgnVCM200000650a10acRCRD"
+  "e6f2c049b0042a10VgnVCM200000650a10acRCRD",
+  "38ad8ded27d32a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -3937,7 +3940,9 @@
   "https://www.jpost.com/israel-news/crime-in-israel/article-917075",
   "https://www.jpost.com/israel-news/sports/article-917078",
   "https://www.jpost.com/israel-news/article-917079",
-  "https://www.jpost.com/israel-news/article-917081"
+  "https://www.jpost.com/israel-news/article-917081",
+  "https://www.jpost.com/israel-news/crime-in-israel/article-917097",
+  "https://www.jpost.com/israel-news/article-917096"
  ],
  "globes": [
   "1001565252",
@@ -4614,7 +4619,8 @@
   "https://www.calcalist.co.il/market/article/rj915cyexx",
   "https://www.calcalist.co.il/market/article/rkzzpr1lml",
   "https://www.calcalist.co.il/market/article/bjywk1lx7g",
-  "https://www.calcalist.co.il/local_news/article/h1h115rygmx"
+  "https://www.calcalist.co.il/local_news/article/h1h115rygmx",
+  "https://www.calcalist.co.il/market/article/rki7vexxxx"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -5908,7 +5914,13 @@
   "https://alquds.com/ar/posts/282213",
   "https://alquds.com/ar/community/5012",
   "https://alquds.com/ar/community/5014",
-  "https://alquds.com/ar/posts/282214"
+  "https://alquds.com/ar/posts/282214",
+  "https://alquds.com/ar/posts/282215",
+  "https://alquds.com/ar/posts/282216",
+  "https://alquds.com/ar/posts/282217",
+  "https://alquds.com/ar/posts/282218",
+  "https://alquds.com/ar/posts/282219",
+  "https://alquds.com/ar/posts/282220"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
