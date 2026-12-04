@@ -912,7 +912,8 @@
   "https://www.timesofisrael.com/liveblog_entry/iaf-helicopter-hit-by-gunfire-during-clash-in-southern-syria-lands-safely/",
   "https://www.timesofisrael.com/liveblog_entry/israeli-author-eshkol-nevos-book-event-cancelled-in-rome-sparking-censorship-dispute/",
   "https://www.timesofisrael.com/liveblog_entry/jared-kushner-sues-publisher-journalist-over-book-about-middle-east-ties/",
-  "https://www.timesofisrael.com/liveblog_entry/syria-says-will-not-tolerate-any-violation-of-israel-truce-state-media-reports/"
+  "https://www.timesofisrael.com/liveblog_entry/syria-says-will-not-tolerate-any-violation-of-israel-truce-state-media-reports/",
+  "https://www.timesofisrael.com/liveblog_entry/pakistan-pm-offers-to-host-iran-us-talks-in-islamabad/"
  ],
  "maariv": [
   "1393456",
@@ -3926,7 +3927,8 @@
   "https://www.israelhayom.co.il/sport/other-sports/article/21997539",
   "https://www.israelhayom.co.il/forreal/localy/article/21997446",
   "https://www.israelhayom.co.il/culture/tv/article/21997647",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/21997649"
+  "https://www.israelhayom.co.il/sport/world-soccer/article/21997649",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/21997707"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -4834,7 +4836,7 @@
   "https://www.calcalist.co.il/calcalistech/article/r1dcx7llxx",
   "https://www.calcalist.co.il/hky0wule7e"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -6810,7 +6812,11 @@
   "https://www.aljazeera.net/?t=1795499362",
   "https://www.aljazeera.net/?t=1796369112",
   "https://www.aljazeera.net/?t=1796328445",
-  "https://www.aljazeera.net/?t=1796318064"
+  "https://www.aljazeera.net/?t=1796318064",
+  "https://www.aljazeera.net/?t=1796233311",
+  "https://www.aljazeera.net/?t=1796391564",
+  "https://www.aljazeera.net/?t=1796209252",
+  "https://www.aljazeera.net/?t=1796393802"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
