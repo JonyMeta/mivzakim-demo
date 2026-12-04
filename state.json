@@ -894,7 +894,8 @@
   "https://www.timesofisrael.com/liveblog_entry/in-u-turn-netanyahu-pledges-to-establish-oct-7-commission-of-inquiry-under-unity-government/",
   "https://www.timesofisrael.com/liveblog_entry/idf-estimates-that-6-gunmen-approached-troops-in-syria-choppers-killed-some-or-all-of-them/",
   "https://www.timesofisrael.com/liveblog_entry/how-dare-you-abandon-the-idf-ex-defense-minister-gallant-blasts-yashar-utj-draft-deal/",
-  "https://www.timesofisrael.com/liveblog_entry/idf-says-some-of-6-gunmen-who-entered-south-syria-buffer-zone-killed-incident-ongoing/"
+  "https://www.timesofisrael.com/liveblog_entry/idf-says-some-of-6-gunmen-who-entered-south-syria-buffer-zone-killed-incident-ongoing/",
+  "https://www.timesofisrael.com/liveblog_entry/breakaway-byachad-mks-appoint-eitan-ginzburg-as-interim-faction-chair/"
  ],
  "maariv": [
   "1393456",
@@ -4781,7 +4782,7 @@
   "https://www.calcalist.co.il/local_news/article/hypgvmggxl",
   "https://www.calcalist.co.il/world_news/article/h1yb811k4ee7g"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -5063,7 +5064,8 @@
   "2026-12-04 15:47 איזנקוט: נתניהו שולח מפגינים אל בתי ח\"כים באישון לילה, זו התנהגות היסטרית וחסרת רסן",
   "2026-12-04 15:53 צה\"ל על התקרית בגבול סוריה: האירוע עודנו מתנהל, כוח עתודה מטכ\"לי הוקפץ למרחב",
   "2026-12-04 15:40 טראמפ: \"זה יהיה הגיוני שישראל תשוב לתקוף באיראן כשהממשלה החדשה תיכנס לתפקידה\"",
-  "2026-12-04 15:45 צה\"ל על התקרית בגבול סוריה: האירוע עודנו מתנהל, כוח עתודה מטכ\"לי הוקפץ למרחב"
+  "2026-12-04 15:45 צה\"ל על התקרית בגבול סוריה: האירוע עודנו מתנהל, כוח עתודה מטכ\"לי הוקפץ למרחב",
+  "2026-12-04 16:02 איזנקוט: פועל על מנת להקים ממשלה רחבה ככל הניתן, אם לא אצליח להרחיבה - אצא לבחירות"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -6208,7 +6210,8 @@
   "https://alquds.com/ar/posts/282344",
   "https://alquds.com/ar/posts/282345",
   "https://alquds.com/ar/posts/282346",
-  "https://alquds.com/ar/posts/282348"
+  "https://alquds.com/ar/posts/282348",
+  "https://alquds.com/ar/posts/282350"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -6719,7 +6722,10 @@
   "https://www.aljazeera.net/?t=1796385500",
   "https://www.aljazeera.net/?t=1796282110",
   "https://www.aljazeera.net/?t=1796309987",
-  "https://www.aljazeera.net/?t=1796386213"
+  "https://www.aljazeera.net/?t=1796386213",
+  "https://www.aljazeera.net/?t=1796376728",
+  "https://www.aljazeera.net/?t=1796386042",
+  "https://www.aljazeera.net/?t=1796390911"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
