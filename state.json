@@ -3782,7 +3782,8 @@
   "https://www.israelhayom.co.il/news/local/article/21996224",
   "https://www.israelhayom.co.il/travel/aviation/article/21996275",
   "https://www.israelhayom.co.il/sport/offside/article/21995886",
-  "https://www.israelhayom.co.il/food/food-news/article/21993463"
+  "https://www.israelhayom.co.il/food/food-news/article/21993463",
+  "https://www.israelhayom.co.il/tech/archaeology/article/21996239"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -3982,7 +3983,8 @@
   "https://www.jpost.com/israel-news/article-917079",
   "https://www.jpost.com/israel-news/article-917081",
   "https://www.jpost.com/israel-news/crime-in-israel/article-917097",
-  "https://www.jpost.com/israel-news/article-917096"
+  "https://www.jpost.com/israel-news/article-917096",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917104"
  ],
  "globes": [
   "1001565252",
@@ -4668,7 +4670,7 @@
   "https://www.calcalist.co.il/local_news/article/rk111bjs11xxqg",
   "https://www.calcalist.co.il/calcalistech/article/r1paizexxx"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -4936,7 +4938,8 @@
   "2026-12-04 08:56 בעקבות מזג האוויר הגשום: הספארי ברמת גן יישאר סגור למבקרים במהלך סוף השבוע",
   "2026-12-04 09:12 תושב הצפון נאשם בניסיון לרצח של 5: \"החליט לגרום למותם של אזרחים ערבים כנקמה על 7.10\"",
   "2026-12-04 10:22 סקר מדאיג בארה\"ב: כמחצית מהצעירים רואים בישראל \"מדינת אויב\"",
-  "2026-12-04 10:50 בעקבות תקרית בטיחות: לפחות חמישה הרוגים במרכז למחקר גרעיני ברוסיה"
+  "2026-12-04 10:50 בעקבות תקרית בטיחות: לפחות חמישה הרוגים במרכז למחקר גרעיני ברוסיה",
+  "2026-12-04 12:16 תושב קריית מלאכי חשוד שהתקין מצלמה בשירותים ציבוריים ותיעד נשים ונערות"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -5312,7 +5315,9 @@
   "https://www.wattan.net/ar/news/503338.html",
   "https://www.wattan.net/ar/news/503339.html",
   "https://www.wattan.net/ar/news/503340.html",
-  "https://www.wattan.net/ar/news/503341.html"
+  "https://www.wattan.net/ar/news/503341.html",
+  "https://www.wattan.net/ar/news/503342.html",
+  "https://www.wattan.net/ar/news/503343.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -6000,7 +6005,12 @@
   "https://alquds.com/ar/posts/282245",
   "https://alquds.com/ar/posts/282246",
   "https://alquds.com/ar/posts/282247",
-  "https://alquds.com/ar/posts/282248"
+  "https://alquds.com/ar/posts/282248",
+  "https://alquds.com/ar/posts/282252",
+  "https://alquds.com/ar/posts/282253",
+  "https://alquds.com/ar/posts/282254",
+  "https://alquds.com/ar/posts/282256",
+  "https://alquds.com/ar/posts/282255"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
