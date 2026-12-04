@@ -895,7 +895,8 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-estimates-that-6-gunmen-approached-troops-in-syria-choppers-killed-some-or-all-of-them/",
   "https://www.timesofisrael.com/liveblog_entry/how-dare-you-abandon-the-idf-ex-defense-minister-gallant-blasts-yashar-utj-draft-deal/",
   "https://www.timesofisrael.com/liveblog_entry/idf-says-some-of-6-gunmen-who-entered-south-syria-buffer-zone-killed-incident-ongoing/",
-  "https://www.timesofisrael.com/liveblog_entry/breakaway-byachad-mks-appoint-eitan-ginzburg-as-interim-faction-chair/"
+  "https://www.timesofisrael.com/liveblog_entry/breakaway-byachad-mks-appoint-eitan-ginzburg-as-interim-faction-chair/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-accuses-netanyahu-of-harassing-yashar-mks-and-their-families-despite-calling-for-unity/"
  ],
  "maariv": [
   "1393456",
@@ -4782,7 +4783,7 @@
   "https://www.calcalist.co.il/local_news/article/hypgvmggxl",
   "https://www.calcalist.co.il/world_news/article/h1yb811k4ee7g"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
