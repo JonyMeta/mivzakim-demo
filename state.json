@@ -4025,7 +4025,9 @@
   "https://www.israelhayom.co.il/lifestyle/relationship/article/21998309",
   "https://www.israelhayom.co.il/sport/world-basketball/article/21998297",
   "https://www.israelhayom.co.il/news/world-news/usa/article/21998311",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/21998313"
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/21998313",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/21998455",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/21998492"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -4947,7 +4949,8 @@
   "https://www.calcalistech.com/ctechnews/article/bjkpyvgemg",
   "https://www.calcalist.co.il/local_news/article/sk7wslgx7g",
   "https://www.calcalist.co.il/world_news/article/ryafhdglmg",
-  "https://www.calcalist.co.il/market/article/hjuh00flg7e"
+  "https://www.calcalist.co.il/market/article/hjuh00flg7e",
+  "https://www.calcalist.co.il/local_news/article/ry0ia9xemx"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -5682,7 +5685,8 @@
   "https://www.wattan.net/ar/news/503378.html",
   "https://www.wattan.net/ar/news/503379.html",
   "https://www.wattan.net/ar/news/503380.html",
-  "https://www.wattan.net/ar/news/503381.html"
+  "https://www.wattan.net/ar/news/503381.html",
+  "https://www.wattan.net/ar/news/503382.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -7101,7 +7105,8 @@
   "https://www.aljazeera.net/?t=1796403223",
   "https://www.aljazeera.net/?t=1796413661",
   "https://www.aljazeera.net/?t=1796405750",
-  "https://www.aljazeera.net/?t=1796412204"
+  "https://www.aljazeera.net/?t=1796412204",
+  "https://www.aljazeera.net/?t=1796416487"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -7303,7 +7308,8 @@
   "https://www.washingtonpost.com/world/2026/12/03/eisenkot-closer-forming-israeli-government-despite-bennett-curveball/",
   "https://www.washingtonpost.com/world/2026/12/03/iran-is-testing-limits-trumps-blockade-struggling-break-through/",
   "https://www.washingtonpost.com/world/2026/12/03/beirut-braces-more-violence-after-hezbollah-supporters-clash-with-lebanese-army/",
-  "https://www.washingtonpost.com/world/2026/12/04/us-led-force-enter-gaza-small-step-trumps-peace-plan/"
+  "https://www.washingtonpost.com/world/2026/12/04/us-led-force-enter-gaza-small-step-trumps-peace-plan/",
+  "https://www.washingtonpost.com/world/2026/12/04/eisenkot-rebuffs-11th-hour-unity-government-push-by-netanyahu/"
  ],
  "_racha": {}
 }
