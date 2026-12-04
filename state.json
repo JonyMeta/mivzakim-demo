@@ -847,9 +847,6 @@
   "https://www.timesofisrael.com/liveblog_entry/board-of-peace-criticizes-hamas-over-reports-it-is-exploiting-suffering-of-civilians-during-winter-storms/",
   "https://www.timesofisrael.com/liveblog_entry/canadian-museum-for-human-rights-ceo-resigns-following-controversial-nakba-exhibit/"
  ],
- "_errors": [
-  "Sada News: no pude leer la fuente"
- ],
  "maariv": [
   "1393456",
   "1393460",
@@ -4553,7 +4550,8 @@
   "https://www.calcalist.co.il/calcalistech/article/hjy66frjql",
   "https://www.calcalist.co.il/local_news/car/article/rk7ois9yme",
   "https://www.calcalist.co.il/local_news/article/hyswe1ygql",
-  "https://www.calcalist.co.il/calcalistech/article/b1ehbza17e"
+  "https://www.calcalist.co.il/calcalistech/article/b1ehbza17e",
+  "https://www.calcalist.co.il/local_news/article/rydx8ocyqg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -6402,5 +6400,8 @@
   "https://www.washingtonpost.com/world/2026/12/03/eisenkot-closer-forming-israeli-government-despite-bennett-curveball/",
   "https://www.washingtonpost.com/world/2026/12/03/iran-is-testing-limits-trumps-blockade-struggling-break-through/",
   "https://www.washingtonpost.com/world/2026/12/03/beirut-braces-more-violence-after-hezbollah-supporters-clash-with-lebanese-army/"
- ]
+ ],
+ "_racha": {
+  "Sada News: no pude leer la fuente": 1
+ }
 }
