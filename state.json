@@ -1956,7 +1956,9 @@
   "a4a0ae5b2af32a10VgnVCM100000830b320aRCRD",
   "d195ae5b2af32a10VgnVCM100000830b320aRCRD",
   "a386cdfb73c32a10VgnVCM200000650a10acRCRD",
-  "bcee0f48bcf32a10VgnVCM100000830b320aRCRD"
+  "bcee0f48bcf32a10VgnVCM100000830b320aRCRD",
+  "90dd2ee4edf32a10VgnVCM200000650a10acRCRD",
+  "94270f48bcf32a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -5216,7 +5218,9 @@
   "https://www.wattan.net/ar/news/503326.html",
   "https://www.wattan.net/ar/news/503327.html",
   "https://www.wattan.net/ar/news/503328.html",
-  "https://www.wattan.net/ar/news/503329.html"
+  "https://www.wattan.net/ar/news/503329.html",
+  "https://www.wattan.net/ar/news/503330.html",
+  "https://www.wattan.net/ar/news/503331.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -5855,7 +5859,10 @@
   "https://alquds.com/ar/posts/282186",
   "https://alquds.com/ar/posts/282190",
   "https://alquds.com/ar/posts/282192",
-  "https://alquds.com/ar/posts/282191"
+  "https://alquds.com/ar/posts/282191",
+  "https://alquds.com/ar/posts/282194",
+  "https://alquds.com/ar/posts/282195",
+  "https://alquds.com/ar/posts/282196"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -6288,7 +6295,10 @@
   "https://www.aljazeera.net/?t=1796213673",
   "https://www.aljazeera.net/?t=1789384342",
   "https://www.aljazeera.net/?t=1793464016",
-  "https://www.aljazeera.net/?t=1796360105"
+  "https://www.aljazeera.net/?t=1796360105",
+  "https://www.aljazeera.net/?t=1796361836",
+  "https://www.aljazeera.net/?t=1796362190",
+  "https://www.aljazeera.net/?t=1796361057"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -6474,7 +6484,5 @@
   "https://www.washingtonpost.com/world/2026/12/03/iran-is-testing-limits-trumps-blockade-struggling-break-through/",
   "https://www.washingtonpost.com/world/2026/12/03/beirut-braces-more-violence-after-hezbollah-supporters-clash-with-lebanese-army/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
