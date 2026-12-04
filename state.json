@@ -438,7 +438,9 @@
   "https://www.ynet.co.il/news/article/sk1em21lmg",
   "https://www.ynet.co.il/news/article/syfma2kxmg",
   "https://www.ynet.co.il/news/article/b10tgpjlme",
-  "https://www.ynet.co.il/news/article/h15t56kx7g"
+  "https://www.ynet.co.il/news/article/h15t56kx7g",
+  "https://www.ynet.co.il/news/article/rjslwr1eqe",
+  "https://www.ynet.co.il/news/article/bjvisa1l7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -845,7 +847,8 @@
   "https://www.timesofisrael.com/liveblog_entry/differing-opinions-said-emerging-among-yashar-lawmakers-about-best-way-to-form-government/",
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-pushing-trump-to-approve-military-op-that-would-see-thousands-of-iranian-civilians-killed-report/",
   "https://www.timesofisrael.com/liveblog_entry/board-of-peace-criticizes-hamas-over-reports-it-is-exploiting-suffering-of-civilians-during-winter-storms/",
-  "https://www.timesofisrael.com/liveblog_entry/canadian-museum-for-human-rights-ceo-resigns-following-controversial-nakba-exhibit/"
+  "https://www.timesofisrael.com/liveblog_entry/canadian-museum-for-human-rights-ceo-resigns-following-controversial-nakba-exhibit/",
+  "https://www.timesofisrael.com/liveblog_entry/half-of-young-americans-view-israel-as-an-enemy-of-the-us-finds-new-survey/"
  ],
  "maariv": [
   "1393456",
@@ -4553,7 +4556,8 @@
   "https://www.calcalist.co.il/local_news/car/article/rk7ois9yme",
   "https://www.calcalist.co.il/local_news/article/hyswe1ygql",
   "https://www.calcalist.co.il/calcalistech/article/b1ehbza17e",
-  "https://www.calcalist.co.il/local_news/article/rydx8ocyqg"
+  "https://www.calcalist.co.il/local_news/article/rydx8ocyqg",
+  "https://www.calcalist.co.il/calcalistech/article/s17kapjxxe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -5156,7 +5160,8 @@
   "https://www.wattan.net/ar/news/503322.html",
   "https://www.wattan.net/ar/news/503323.html",
   "https://www.wattan.net/ar/news/503324.html",
-  "https://www.wattan.net/ar/news/503325.html"
+  "https://www.wattan.net/ar/news/503325.html",
+  "https://www.wattan.net/ar/news/503326.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -6404,6 +6409,6 @@
   "https://www.washingtonpost.com/world/2026/12/03/beirut-braces-more-violence-after-hezbollah-supporters-clash-with-lebanese-army/"
  ],
  "_racha": {
-  "Sada News: no pude leer la fuente": 2
+  "Sada News: no pude leer la fuente": 3
  }
 }
