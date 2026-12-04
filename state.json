@@ -470,7 +470,8 @@
   "https://www.ynet.co.il/news/article/sy5mssegxg",
   "https://www.ynet.co.il/news/article/ry3xubeeqg",
   "https://www.ynet.co.il/news/article/rkra2rglql",
-  "https://www.ynet.co.il/news/article/syhty8gl7g"
+  "https://www.ynet.co.il/news/article/syhty8gl7g",
+  "https://www.ynet.co.il/news/article/s1xgwllgqe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4373,7 +4374,8 @@
   "1001566346",
   "1001566347",
   "1001566282",
-  "1001565867"
+  "1001565867",
+  "1001566348"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -4809,7 +4811,7 @@
   "https://www.calcalist.co.il/world_news/article/h1yb811k4ee7g",
   "https://www.calcalist.co.il/calcalistech/article/r1dcx7llxx"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -6246,7 +6248,16 @@
   "https://alquds.com/ar/posts/282357",
   "https://alquds.com/ar/posts/282359",
   "https://alquds.com/ar/posts/282360",
-  "https://alquds.com/ar/posts/282361"
+  "https://alquds.com/ar/posts/282361",
+  "https://alquds.com/ar/posts/282365",
+  "https://alquds.com/ar/posts/282366",
+  "https://alquds.com/ar/posts/282367",
+  "https://alquds.com/ar/posts/282369",
+  "https://alquds.com/ar/posts/282370",
+  "https://alquds.com/ar/posts/282372",
+  "https://alquds.com/ar/posts/282373",
+  "https://alquds.com/ar/posts/282374",
+  "https://alquds.com/ar/posts/282375"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -6961,5 +6972,7 @@
   "https://www.washingtonpost.com/world/2026/12/03/beirut-braces-more-violence-after-hezbollah-supporters-clash-with-lebanese-army/",
   "https://www.washingtonpost.com/world/2026/12/04/us-led-force-enter-gaza-small-step-trumps-peace-plan/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
