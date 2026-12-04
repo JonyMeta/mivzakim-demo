@@ -472,7 +472,8 @@
   "https://www.ynet.co.il/news/article/rkra2rglql",
   "https://www.ynet.co.il/news/article/syhty8gl7g",
   "https://www.ynet.co.il/news/article/s1xgwllgqe",
-  "https://www.ynet.co.il/news/article/rywizixgqg"
+  "https://www.ynet.co.il/news/article/rywizixgqg",
+  "https://www.ynet.co.il/news/article/h1hteugg7l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -907,7 +908,9 @@
   "https://www.timesofisrael.com/liveblog_entry/iran-stresses-right-to-self-defense-while-calling-for-peaceful-settlement/",
   "https://www.timesofisrael.com/liveblog_entry/british-iranian-national-pleads-not-guilty-to-assisting-iranian-intelligence/",
   "https://www.timesofisrael.com/liveblog_entry/three-troops-wounded-as-settlers-attack-security-forces-during-illegal-outpost-raids/",
-  "https://www.timesofisrael.com/liveblog_entry/iaf-helicopter-hit-by-gunfire-during-clash-in-southern-syria-lands-safely/"
+  "https://www.timesofisrael.com/liveblog_entry/iaf-helicopter-hit-by-gunfire-during-clash-in-southern-syria-lands-safely/",
+  "https://www.timesofisrael.com/liveblog_entry/israeli-author-eshkol-nevos-book-event-cancelled-in-rome-sparking-censorship-dispute/",
+  "https://www.timesofisrael.com/liveblog_entry/jared-kushner-sues-publisher-journalist-over-book-about-middle-east-ties/"
  ],
  "maariv": [
   "1393456",
@@ -2084,7 +2087,8 @@
   "dc8a993094142a10VgnVCM200000650a10acRCRD",
   "cf18423795142a10VgnVCM100000830b320aRCRD",
   "cffcd5b006142a10VgnVCM200000650a10acRCRD",
-  "7c12d5b006142a10VgnVCM200000650a10acRCRD"
+  "7c12d5b006142a10VgnVCM200000650a10acRCRD",
+  "9631c611b8142a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -2618,7 +2622,8 @@
   "https://www.haaretz.co.il/sport/israel-soccer/2026-12-04/ty-article-magazine/.premium/000001a2-40d7-dbe4-a3bb-61f7ee010000",
   "https://www.haaretz.co.il/news/politi/2026-12-04/ty-article/000001a2-415f-deb1-adee-ff5f97800000",
   "https://www.haaretz.co.il/news/world/europe/2026-12-04/ty-article/.premium/000001a2-413b-deb1-adee-ff7f77c50000",
-  "https://www.haaretz.co.il/sport/other/2026-12-04/ty-article/000001a2-4181-df29-afbb-7fcde1b80000"
+  "https://www.haaretz.co.il/sport/other/2026-12-04/ty-article/000001a2-4181-df29-afbb-7fcde1b80000",
+  "https://www.haaretz.co.il/sport/world-soccer/2026-12-04/ty-article/000001a2-418b-df29-afbb-7fcff1a60000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -4123,7 +4128,8 @@
   "https://www.jpost.com/israel-news/culture/article-917017",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917119",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917125",
-  "https://www.jpost.com/israel-news/defense-news/article-917067"
+  "https://www.jpost.com/israel-news/defense-news/article-917067",
+  "https://www.jpost.com/israel-news/article-917127"
  ],
  "globes": [
   "1001565252",
@@ -4818,7 +4824,8 @@
   "https://www.calcalist.co.il/calcalistech/article/skyvrzggqg",
   "https://www.calcalist.co.il/local_news/article/hypgvmggxl",
   "https://www.calcalist.co.il/world_news/article/h1yb811k4ee7g",
-  "https://www.calcalist.co.il/calcalistech/article/r1dcx7llxx"
+  "https://www.calcalist.co.il/calcalistech/article/r1dcx7llxx",
+  "https://www.calcalist.co.il/hky0wule7e"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -5504,7 +5511,8 @@
   "https://www.wattan.net/ar/news/503352.html",
   "https://www.wattan.net/ar/news/503353.html",
   "https://www.wattan.net/ar/news/503354.html",
-  "https://www.wattan.net/ar/news/503355.html"
+  "https://www.wattan.net/ar/news/503355.html",
+  "https://www.wattan.net/ar/news/503356.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -6267,7 +6275,8 @@
   "https://alquds.com/ar/posts/282372",
   "https://alquds.com/ar/posts/282373",
   "https://alquds.com/ar/posts/282374",
-  "https://alquds.com/ar/posts/282375"
+  "https://alquds.com/ar/posts/282375",
+  "https://alquds.com/ar/posts/282378"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -6787,7 +6796,8 @@
   "https://www.aljazeera.net/?t=1796186564",
   "https://www.aljazeera.net/?t=1795499362",
   "https://www.aljazeera.net/?t=1796369112",
-  "https://www.aljazeera.net/?t=1796328445"
+  "https://www.aljazeera.net/?t=1796328445",
+  "https://www.aljazeera.net/?t=1796318064"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -6869,7 +6879,8 @@
   "https://www.iranintl.com/en/202612047580",
   "https://www.iranintl.com/en/202612044234",
   "https://www.iranintl.com/en/202612048393",
-  "https://www.iranintl.com/en/202612040939"
+  "https://www.iranintl.com/en/202612040939",
+  "https://www.iranintl.com/en/202612048657"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -6982,7 +6993,5 @@
   "https://www.washingtonpost.com/world/2026/12/03/beirut-braces-more-violence-after-hezbollah-supporters-clash-with-lebanese-army/",
   "https://www.washingtonpost.com/world/2026/12/04/us-led-force-enter-gaza-small-step-trumps-peace-plan/"
  ],
- "_racha": {
-  "Traducción: falló": 1
- }
+ "_racha": {}
 }
