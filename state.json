@@ -2466,7 +2466,8 @@
   "https://www.haaretz.co.il/opinions/2026-12-04/ty-article-opinion/.premium/000001a2-3cd9-d399-a1fb-7cfd20ac0000",
   "https://www.haaretz.co.il/news/twilightzone/2026-12-04/ty-article/.premium/000001a2-3d66-dbe4-a3bb-7d77612c0000",
   "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-04/ty-article/.premium/000001a2-3d8d-d399-a1fb-7dad76b50000",
-  "https://www.haaretz.co.il/news/magazine/2026-12-04/ty-article-magazine/.premium/000001a2-311e-d4e3-a3a6-f33f851e0000"
+  "https://www.haaretz.co.il/news/magazine/2026-12-04/ty-article-magazine/.premium/000001a2-311e-d4e3-a3a6-f33f851e0000",
+  "https://www.haaretz.co.il/news/world/africa/2026-12-04/ty-article/.premium/000001a2-3d55-d180-a5a6-3d7d382c0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -3697,7 +3698,10 @@
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/21995295",
   "https://www.israelhayom.co.il/food/restaurant-reviews/article/21992311",
   "https://www.israelhayom.co.il/sport/world-basketball/article/21995545",
-  "https://www.israelhayom.co.il/culture/films/article/21992684"
+  "https://www.israelhayom.co.il/culture/films/article/21992684",
+  "https://www.israelhayom.co.il/sport/article/21995601",
+  "https://www.israelhayom.co.il/news/politics/article/21995599",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/21990367"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -4564,7 +4568,8 @@
   "https://www.calcalist.co.il/calcalistech/article/b1ehbza17e",
   "https://www.calcalist.co.il/local_news/article/rydx8ocyqg",
   "https://www.calcalist.co.il/calcalistech/article/s17kapjxxe",
-  "https://www.calcalist.co.il/calcalistech/article/r1b700srkql"
+  "https://www.calcalist.co.il/calcalistech/article/r1b700srkql",
+  "https://www.calcalist.co.il/local_news/article/b1y6j501qx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -4956,7 +4961,8 @@
   "https://www.sadanews.ps/business/358867.html",
   "https://www.sadanews.ps/articles/358868.html",
   "https://www.sadanews.ps/news/358878.html",
-  "https://www.sadanews.ps/news/358882.html"
+  "https://www.sadanews.ps/news/358882.html",
+  "https://www.sadanews.ps/news/358893.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
