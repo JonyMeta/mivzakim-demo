@@ -1963,7 +1963,9 @@
   "5be87565fef32a10VgnVCM100000830b320aRCRD",
   "09fc7565fef32a10VgnVCM100000830b320aRCRD",
   "255e7565fef32a10VgnVCM100000830b320aRCRD",
-  "e5c8c049b0042a10VgnVCM200000650a10acRCRD"
+  "e5c8c049b0042a10VgnVCM200000650a10acRCRD",
+  "c1d89f2c21042a10VgnVCM100000830b320aRCRD",
+  "89adbc8ccac32a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -3728,7 +3730,11 @@
   "https://www.israelhayom.co.il/forreal/localy/article/21995216",
   "https://www.israelhayom.co.il/tech/apps/article/21995713",
   "https://www.israelhayom.co.il/sport/world-basketball/article/21995732",
-  "https://www.israelhayom.co.il/culture/books/article/21986591"
+  "https://www.israelhayom.co.il/culture/books/article/21986591",
+  "https://www.israelhayom.co.il/sport/offside/article/21995825",
+  "https://www.israelhayom.co.il/forreal/localy/article/21995804",
+  "https://www.israelhayom.co.il/news/politics/article/21995862",
+  "https://www.israelhayom.co.il/tech/tech-news/article/21995791"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -4180,7 +4186,8 @@
   "1001566270",
   "1001566260",
   "1001566345",
-  "1001566343"
+  "1001566343",
+  "1001566279"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -6327,7 +6334,9 @@
   "https://www.aljazeera.net/?t=1795429109",
   "https://www.aljazeera.net/?t=1796368004",
   "https://www.aljazeera.net/?t=1795963042",
-  "https://www.aljazeera.net/?t=1796365016"
+  "https://www.aljazeera.net/?t=1796365016",
+  "https://www.aljazeera.net/?t=1796368380",
+  "https://www.aljazeera.net/?t=1796368190"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
