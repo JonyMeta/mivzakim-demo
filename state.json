@@ -856,7 +856,8 @@
   "https://www.timesofisrael.com/liveblog_entry/half-of-young-americans-view-israel-as-an-enemy-of-the-us-finds-new-survey/",
   "https://www.timesofisrael.com/liveblog_entry/settlers-allegedly-burn-cars-spray-paint-revenge-on-wall-south-of-nablus/",
   "https://www.timesofisrael.com/liveblog_entry/footage-shows-lebanese-army-soldiers-beating-young-man-carrying-hezbollah-flag/",
-  "https://www.timesofisrael.com/liveblog_entry/jewish-man-indicted-on-terror-charges-for-kafr-qasim-ramming-claimed-to-avenge-oct-7/"
+  "https://www.timesofisrael.com/liveblog_entry/jewish-man-indicted-on-terror-charges-for-kafr-qasim-ramming-claimed-to-avenge-oct-7/",
+  "https://www.timesofisrael.com/liveblog_entry/mks-at-yashar-faction-meeting-reportedly-express-strong-opposition-to-utj-deal/"
  ],
  "maariv": [
   "1393456",
@@ -1977,7 +1978,9 @@
   "64d0e431e2042a10VgnVCM200000650a10acRCRD",
   "2182da0543042a10VgnVCM100000830b320aRCRD",
   "fc2a1b5064042a10VgnVCM200000650a10acRCRD",
-  "c1d8da0543042a10VgnVCM100000830b320aRCRD"
+  "c1d8da0543042a10VgnVCM100000830b320aRCRD",
+  "dcd21b5064042a10VgnVCM200000650a10acRCRD",
+  "b6431b5064042a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -3756,7 +3759,10 @@
   "https://www.israelhayom.co.il/travel/tourism-news/article/21995999",
   "https://www.israelhayom.co.il/forreal/localy/article/21995931",
   "https://www.israelhayom.co.il/news/world-news/europe/article/21996130",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/21996115"
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/21996115",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/21995181",
+  "https://www.israelhayom.co.il/tech/tech-news/article/21995907",
+  "https://www.israelhayom.co.il/news/local/article/21996224"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -4635,7 +4641,8 @@
   "https://www.calcalist.co.il/market/article/bjywk1lx7g",
   "https://www.calcalist.co.il/local_news/article/h1h115rygmx",
   "https://www.calcalist.co.il/market/article/rki7vexxxx",
-  "https://www.calcalist.co.il/world_news/article/byhp9gllql"
+  "https://www.calcalist.co.il/world_news/article/byhp9gllql",
+  "https://www.calcalist.co.il/world_news/article/s1rpfwexxx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -6486,7 +6493,8 @@
   "https://www.iranintl.com/en/202612049855",
   "https://www.iranintl.com/en/202612040201",
   "https://www.iranintl.com/en/202612034787",
-  "https://www.iranintl.com/en/202612039278"
+  "https://www.iranintl.com/en/202612039278",
+  "https://www.iranintl.com/en/202612042270"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
