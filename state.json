@@ -3714,7 +3714,9 @@
   "https://www.israelhayom.co.il/news/politics/article/21995599",
   "https://www.israelhayom.co.il/lifestyle/fashion/article/21990367",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/21995635",
-  "https://www.israelhayom.co.il/tech/space/article/21995675"
+  "https://www.israelhayom.co.il/tech/space/article/21995675",
+  "https://www.israelhayom.co.il/news/crime/article/21995715",
+  "https://www.israelhayom.co.il/health/article/21995717"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -4993,7 +4995,8 @@
   "https://www.sadanews.ps/news/358921.html",
   "https://www.sadanews.ps/news/358925.html",
   "https://www.sadanews.ps/news/358929.html",
-  "https://www.sadanews.ps/news/358948.html"
+  "https://www.sadanews.ps/news/358948.html",
+  "https://www.sadanews.ps/news/358952.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -6471,5 +6474,7 @@
   "https://www.washingtonpost.com/world/2026/12/03/iran-is-testing-limits-trumps-blockade-struggling-break-through/",
   "https://www.washingtonpost.com/world/2026/12/03/beirut-braces-more-violence-after-hezbollah-supporters-clash-with-lebanese-army/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
