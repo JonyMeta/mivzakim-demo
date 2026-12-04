@@ -1226,7 +1226,10 @@
   "1395249",
   "1395257",
   "1395258",
-  "1395259"
+  "1395259",
+  "1395269",
+  "1395270",
+  "1395271"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -4141,7 +4144,8 @@
   "1001566339",
   "1001566268",
   "1001566248",
-  "1001566270"
+  "1001566270",
+  "1001566260"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -5792,7 +5796,8 @@
   "https://alquds.com/ar/posts/282173",
   "https://alquds.com/ar/posts/282175",
   "https://alquds.com/ar/posts/282176",
-  "https://alquds.com/ar/posts/282177"
+  "https://alquds.com/ar/posts/282177",
+  "https://alquds.com/ar/posts/282180"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -6408,7 +6413,5 @@
   "https://www.washingtonpost.com/world/2026/12/03/iran-is-testing-limits-trumps-blockade-struggling-break-through/",
   "https://www.washingtonpost.com/world/2026/12/03/beirut-braces-more-violence-after-hezbollah-supporters-clash-with-lebanese-army/"
  ],
- "_racha": {
-  "Sada News: no pude leer la fuente": 3
- }
+ "_racha": {}
 }
