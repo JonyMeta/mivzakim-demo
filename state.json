@@ -473,7 +473,8 @@
   "https://www.ynet.co.il/news/article/syhty8gl7g",
   "https://www.ynet.co.il/news/article/s1xgwllgqe",
   "https://www.ynet.co.il/news/article/rywizixgqg",
-  "https://www.ynet.co.il/news/article/h1hteugg7l"
+  "https://www.ynet.co.il/news/article/h1hteugg7l",
+  "https://www.ynet.co.il/news/article/ryc158exxx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1319,7 +1320,9 @@
   "1395387",
   "1395388",
   "1395390",
-  "1395392"
+  "1395392",
+  "1395393",
+  "1395395"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -4831,7 +4834,7 @@
   "https://www.calcalist.co.il/calcalistech/article/r1dcx7llxx",
   "https://www.calcalist.co.il/hky0wule7e"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -5517,7 +5520,9 @@
   "https://www.wattan.net/ar/news/503353.html",
   "https://www.wattan.net/ar/news/503354.html",
   "https://www.wattan.net/ar/news/503355.html",
-  "https://www.wattan.net/ar/news/503356.html"
+  "https://www.wattan.net/ar/news/503356.html",
+  "https://www.wattan.net/ar/news/503357.html",
+  "https://www.wattan.net/ar/news/503358.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
