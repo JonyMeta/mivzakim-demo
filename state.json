@@ -3945,7 +3945,8 @@
   "https://www.israelhayom.co.il/sport/world-soccer/article/21997795",
   "https://www.israelhayom.co.il/news/crime/article/21997808",
   "https://www.israelhayom.co.il/culture/tv/article/21997797",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/21997865"
+  "https://www.israelhayom.co.il/sport/world-basketball/article/21997865",
+  "https://www.israelhayom.co.il/news/defense/article/21997552"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -4417,7 +4418,8 @@
   "1001566347",
   "1001566282",
   "1001565867",
-  "1001566348"
+  "1001566348",
+  "1001566212"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -4852,9 +4854,10 @@
   "https://www.calcalist.co.il/local_news/article/hypgvmggxl",
   "https://www.calcalist.co.il/world_news/article/h1yb811k4ee7g",
   "https://www.calcalist.co.il/calcalistech/article/r1dcx7llxx",
-  "https://www.calcalist.co.il/hky0wule7e"
+  "https://www.calcalist.co.il/hky0wule7e",
+  "https://www.calcalist.co.il/calcalistech/article/r1mj7pxgxe"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
