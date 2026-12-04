@@ -3763,7 +3763,8 @@
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/21996115",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/21995181",
   "https://www.israelhayom.co.il/tech/tech-news/article/21995907",
-  "https://www.israelhayom.co.il/news/local/article/21996224"
+  "https://www.israelhayom.co.il/news/local/article/21996224",
+  "https://www.israelhayom.co.il/travel/aviation/article/21996275"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -4643,7 +4644,8 @@
   "https://www.calcalist.co.il/local_news/article/h1h115rygmx",
   "https://www.calcalist.co.il/market/article/rki7vexxxx",
   "https://www.calcalist.co.il/world_news/article/byhp9gllql",
-  "https://www.calcalist.co.il/world_news/article/s1rpfwexxx"
+  "https://www.calcalist.co.il/world_news/article/s1rpfwexxx",
+  "https://www.calcalist.co.il/market/article/r11flbxlxx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -6418,7 +6420,12 @@
   "https://www.aljazeera.net/?t=1795944155",
   "https://www.aljazeera.net/?t=1796369971",
   "https://www.aljazeera.net/?t=1796373364",
-  "https://www.aljazeera.net/?p=10198592"
+  "https://www.aljazeera.net/?p=10198592",
+  "https://www.aljazeera.net/?t=1796370318",
+  "https://www.aljazeera.net/?t=1796365653",
+  "https://www.aljazeera.net/?t=1796372445",
+  "https://www.aljazeera.net/?t=1796273754",
+  "https://www.aljazeera.net/?t=1796370617"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
