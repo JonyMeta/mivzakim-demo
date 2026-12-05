@@ -2329,7 +2329,9 @@
   "5217bb157b642a10VgnVCM100000830b320aRCRD",
   "ad7c65d18c642a10VgnVCM100000830b320aRCRD",
   "83df65d18c642a10VgnVCM100000830b320aRCRD",
-  "b5ea89ea8b642a10VgnVCM200000650a10acRCRD"
+  "b5ea89ea8b642a10VgnVCM200000650a10acRCRD",
+  "dafe65d18c642a10VgnVCM100000830b320aRCRD",
+  "902b833f3e642a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -4798,7 +4800,8 @@
   "1001565875",
   "1001566137",
   "1001566354",
-  "1001566356"
+  "1001566356",
+  "1001566201"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -5251,7 +5254,7 @@
   "https://www.calcalist.co.il/calcalistech/article/sk5jms11gqe",
   "https://www.calcalist.co.il/local_news/article/bjplfj11lqe"
  ],
- "_model": "gemini-3.1-flash-lite-preview",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -6110,7 +6113,8 @@
   "https://www.wattan.net/ar/news/503439.html",
   "https://www.wattan.net/ar/news/503440.html",
   "https://www.wattan.net/ar/news/503441.html",
-  "https://www.wattan.net/ar/news/503442.html"
+  "https://www.wattan.net/ar/news/503442.html",
+  "https://www.wattan.net/ar/news/503443.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -7095,7 +7099,10 @@
   "https://alquds.com/ar/posts/282721",
   "https://alquds.com/ar/posts/282725",
   "https://alquds.com/ar/posts/282726",
-  "https://alquds.com/ar/posts/282727"
+  "https://alquds.com/ar/posts/282727",
+  "https://alquds.com/ar/posts/282730",
+  "https://alquds.com/ar/posts/282729",
+  "https://alquds.com/ar/posts/282733"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
