@@ -547,7 +547,8 @@
   "https://www.ynet.co.il/news/article/rkrzbrze7x",
   "https://www.ynet.co.il/news/article/hj9c4jflme",
   "https://www.ynet.co.il/news/article/b1vbekfxmg",
-  "https://www.ynet.co.il/news/article/ryb73jmg7g"
+  "https://www.ynet.co.il/news/article/ryb73jmg7g",
+  "https://www.ynet.co.il/news/article/hjqowgmxxl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2404,7 +2405,8 @@
   "4a5f6c97da742a10VgnVCM200000650a10acRCRD",
   "27e33cee7a742a10VgnVCM100000830b320aRCRD",
   "6c18c4a71c742a10VgnVCM200000650a10acRCRD",
-  "c2608b940c742a10VgnVCM100000830b320aRCRD"
+  "c2608b940c742a10VgnVCM100000830b320aRCRD",
+  "9c4b1013ed742a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -5961,7 +5963,8 @@
   "https://www.sadanews.ps/news/359252.html",
   "https://www.sadanews.ps/news/359256.html",
   "https://www.sadanews.ps/news/359260.html",
-  "https://www.sadanews.ps/news/359264.html"
+  "https://www.sadanews.ps/news/359264.html",
+  "https://www.sadanews.ps/news/359268.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -7337,7 +7340,9 @@
   "https://alquds.com/ar/posts/282813",
   "https://alquds.com/ar/posts/282814",
   "https://alquds.com/ar/posts/282815",
-  "https://alquds.com/ar/posts/282816"
+  "https://alquds.com/ar/posts/282816",
+  "https://alquds.com/ar/posts/282818",
+  "https://alquds.com/ar/posts/282819"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -8305,5 +8310,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/04/us-military-jet-goes-down-near-iran-pilot-is-safely-rescued/",
   "https://www.washingtonpost.com/world/2026/12/05/ai-is-connecting-names-faces-across-patchwork-holocaust-records/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
