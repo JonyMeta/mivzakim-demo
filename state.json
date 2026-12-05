@@ -1057,7 +1057,8 @@
   "https://www.timesofisrael.com/liveblog_entry/firing-squad-executes-former-us-army-maj-nidal-hasan-at-fort-hood-where-he-killed-13-people/",
   "https://www.timesofisrael.com/liveblog_entry/hezbollah-protests-in-lebanon-continue-for-5th-day-as-countrys-pm-decries-warfare/",
   "https://www.timesofisrael.com/liveblog_entry/after-fort-hood-shooter-is-executed-ben-gvir-posts-soon-in-israel/",
-  "https://www.timesofisrael.com/liveblog_entry/as-utj-chief-meets-top-rabbi-far-right-provocateur-mordechai-david-clashes-with-haredi-youth/"
+  "https://www.timesofisrael.com/liveblog_entry/as-utj-chief-meets-top-rabbi-far-right-provocateur-mordechai-david-clashes-with-haredi-youth/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-meets-lapid-amid-coalition-talks-reports/"
  ],
  "maariv": [
   "1393456",
@@ -5421,7 +5422,8 @@
   "https://www.calcalist.co.il/local_news/article/bjplfj11lqe",
   "https://www.calcalist.co.il/market/article/sk7oehwgqx",
   "https://www.calcalist.co.il/calcalistech/article/sks4aaweqx",
-  "https://www.calcalistech.com/ctechnews/article/3ttqlgmlz"
+  "https://www.calcalistech.com/ctechnews/article/3ttqlgmlz",
+  "https://www.calcalist.co.il/calcalistech/article/sykwsezeqx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -8088,7 +8090,10 @@
   "https://www.aljazeera.net/?t=1796497040",
   "https://www.aljazeera.net/?t=1796492094",
   "https://www.aljazeera.net/?t=1796494193",
-  "https://www.aljazeera.net/?t=1796498541"
+  "https://www.aljazeera.net/?t=1796498541",
+  "https://www.aljazeera.net/?t=1796484965",
+  "https://www.aljazeera.net/?t=1796463472",
+  "https://www.aljazeera.net/?t=1796496505"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -8267,7 +8272,8 @@
   "https://www.cnn.com/2026/12/04/politics/us-fighter-down-strait-of-hormuz-pilot-rescued",
   "https://www.cnn.com/2026/12/04/world/video/us-fighter-jet-down-pilot-rescued-strait-of-hormuz-digvid",
   "https://www.cnn.com/2026/12/04/us/video/ac360-us-f-16-pilot-rescued-after-fighter-jet-went-down-near-strait-of-hormuz-sources-say",
-  "https://www.cnn.com/2026/12/05/world/video/houthi-gains-yemen-hormuz-oil-iran-digvid-invs"
+  "https://www.cnn.com/2026/12/05/world/video/houthi-gains-yemen-hormuz-oil-iran-digvid-invs",
+  "https://www.cnn.com/2026/12/05/world/video/iran-strait-hormuz-jet-f-16-crash-araghchi-pleitgen-latam-intl"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
