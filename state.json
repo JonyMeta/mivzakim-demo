@@ -541,7 +541,9 @@
   "https://www.ynet.co.il/news/article/hkgkhpwgme",
   "https://www.ynet.co.il/news/article/hybghp11lxx",
   "https://www.ynet.co.il/news/article/r18k4pzlxx",
-  "https://www.ynet.co.il/news/article/hjpijczgml"
+  "https://www.ynet.co.il/news/article/hjpijczgml",
+  "https://www.ynet.co.il/news/article/sysmotblql",
+  "https://www.ynet.co.il/news/article/rk3omrzgmx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4890,7 +4892,8 @@
   "1001564699",
   "1001566359",
   "1001565873",
-  "1001566360"
+  "1001566360",
+  "1001566170"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -5342,7 +5345,8 @@
   "https://www.calcalist.co.il/calcalistech/article/sko5wtbe7e",
   "https://www.calcalist.co.il/calcalistech/article/sk5jms11gqe",
   "https://www.calcalist.co.il/local_news/article/bjplfj11lqe",
-  "https://www.calcalist.co.il/market/article/sk7oehwgqx"
+  "https://www.calcalist.co.il/market/article/sk7oehwgqx",
+  "https://www.calcalist.co.il/calcalistech/article/sks4aaweqx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -7939,7 +7943,9 @@
   "https://www.aljazeera.net/?t=1796485539",
   "https://www.aljazeera.net/?t=1796484459",
   "https://www.aljazeera.net/?t=1796490721",
-  "https://www.aljazeera.net/?t=1796488856"
+  "https://www.aljazeera.net/?t=1796488856",
+  "https://www.aljazeera.net/?t=1796483061",
+  "https://www.aljazeera.net/?t=1796488428"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -8166,5 +8172,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/04/us-military-jet-goes-down-near-iran-pilot-is-safely-rescued/",
   "https://www.washingtonpost.com/world/2026/12/05/ai-is-connecting-names-faces-across-patchwork-holocaust-records/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
