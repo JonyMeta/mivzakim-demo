@@ -1020,7 +1020,9 @@
   "https://www.timesofisrael.com/liveblog_entry/saudi-led-coalition-in-yemen-announces-decisive-military-response-to-houthi-attacks/",
   "https://www.timesofisrael.com/liveblog_entry/hezbollah-chief-vows-more-protests-over-smuggling-case-accuses-beirut-of-cowing-to-israel-and-us/",
   "https://www.timesofisrael.com/liveblog_entry/iranian-fm-araghchi-says-he-still-hasnt-met-with-khamenei-since-start-of-war/",
-  "https://www.timesofisrael.com/liveblog_entry/mladenov-multinational-gaza-peacekeeping-force-will-prepare-palestinian-technocrats-to-disarm-hamas/"
+  "https://www.timesofisrael.com/liveblog_entry/mladenov-multinational-gaza-peacekeeping-force-will-prepare-palestinian-technocrats-to-disarm-hamas/",
+  "https://www.timesofisrael.com/liveblog_entry/houthis-vow-to-target-landmark-saudi-skyscraper-aramco-hq-if-riyadh-backed-coalition-attacks-sanaa/",
+  "https://www.timesofisrael.com/liveblog_entry/venezuelan-opposition-leaders-convoy-attacked-apparently-without-injury-witness-says/"
  ],
  "maariv": [
   "1393456",
@@ -1468,7 +1470,8 @@
   "1395507",
   "1395508",
   "1395514",
-  "1395516"
+  "1395516",
+  "1395553"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -2316,7 +2319,8 @@
   "67e449b3f8642a10VgnVCM200000650a10acRCRD",
   "28e9bb157b642a10VgnVCM100000830b320aRCRD",
   "6f3da17039642a10VgnVCM100000830b320aRCRD",
-  "6533bb157b642a10VgnVCM100000830b320aRCRD"
+  "6533bb157b642a10VgnVCM100000830b320aRCRD",
+  "5217bb157b642a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -4262,7 +4266,11 @@
   "https://www.israelhayom.co.il/sport/offside/article/22000233",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22000265",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22000148",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22000346"
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22000346",
+  "https://www.israelhayom.co.il/news/politics/article/22000338",
+  "https://www.israelhayom.co.il/lifestyle/design/article/22000334",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22000336",
+  "https://www.israelhayom.co.il/news/article/22000023"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -5227,7 +5235,8 @@
   "https://www.calcalist.co.il/calcalistech/article/s11an811exl",
   "https://www.calcalist.co.il/market/article/s12jrjlgmg",
   "https://www.calcalist.co.il/calcalistech/article/sko5wtbe7e",
-  "https://www.calcalist.co.il/calcalistech/article/sk5jms11gqe"
+  "https://www.calcalist.co.il/calcalistech/article/sk5jms11gqe",
+  "https://www.calcalist.co.il/local_news/article/bjplfj11lqe"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -5756,7 +5765,8 @@
   "https://www.sadanews.ps/news/359220.html",
   "https://www.sadanews.ps/articles/359224.html",
   "https://www.sadanews.ps/news/359228.html",
-  "https://www.sadanews.ps/articles/359232.html"
+  "https://www.sadanews.ps/articles/359232.html",
+  "https://www.sadanews.ps/articles/359236.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -7060,7 +7070,9 @@
   "https://alquds.com/ar/posts/282712",
   "https://alquds.com/ar/posts/282713",
   "https://alquds.com/ar/posts/282716",
-  "https://alquds.com/ar/posts/282717"
+  "https://alquds.com/ar/posts/282717",
+  "https://alquds.com/ar/posts/282720",
+  "https://alquds.com/ar/posts/282721"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -7745,7 +7757,11 @@
   "https://www.aljazeera.net/?t=1796475366",
   "https://www.aljazeera.net/?t=1796475900",
   "https://www.aljazeera.net/?t=1796477754",
-  "https://www.aljazeera.net/?t=1796401698"
+  "https://www.aljazeera.net/?t=1796401698",
+  "https://www.aljazeera.net/?t=1796296118",
+  "https://www.aljazeera.net/?t=1796479319",
+  "https://www.aljazeera.net/?t=1796212682",
+  "https://www.aljazeera.net/?t=1796477161"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -7876,7 +7892,8 @@
   "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html",
   "https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html",
   "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
-  "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html"
+  "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+  "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
