@@ -1707,7 +1707,8 @@
   "1395970",
   "1395971",
   "1395973",
-  "1395974"
+  "1395974",
+  "1395975"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -2750,7 +2751,9 @@
   "ba5b2c2383c42a10VgnVCM100000830b320aRCRD",
   "fef8746f7bc42a10VgnVCM100000830b320aRCRD",
   "9429746f7bc42a10VgnVCM100000830b320aRCRD",
-  "423750ac0ac42a10VgnVCM100000830b320aRCRD"
+  "423750ac0ac42a10VgnVCM100000830b320aRCRD",
+  "2cba746f7bc42a10VgnVCM100000830b320aRCRD",
+  "13e0dadc70a42a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -5352,7 +5355,8 @@
   "https://www.jpost.com/israel-news/article-917322",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917323",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917318",
-  "https://www.jpost.com/israel-news/culture/article-917324"
+  "https://www.jpost.com/israel-news/culture/article-917324",
+  "https://www.jpost.com/israel-news/sports/article-917325"
  ],
  "globes": [
   "1001565252",
@@ -5680,7 +5684,8 @@
   "1001566428",
   "1001566455",
   "1001566459",
-  "1001566489"
+  "1001566489",
+  "1001566355"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -6193,7 +6198,8 @@
   "https://www.calcalist.co.il/local_news/article/rjxdrwmexg",
   "https://www.calcalist.co.il/local_news/article/bjlftzqxxl",
   "https://www.calcalist.co.il/world_news/article/rykg77ql7g",
-  "https://www.calcalist.co.il/calcalistech/article/skk00l11qe7e"
+  "https://www.calcalist.co.il/calcalistech/article/skk00l11qe7e",
+  "https://www.calcalist.co.il/local_news/article/rjxrhymxqx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -6574,7 +6580,8 @@
   "2026-12-06 18:52 תן נגוע בכלבת אותר בקיבוץ בית אלפא, עד כה ידוע על 3 בני אדם שבאו איתו במגע",
   "2026-12-06 19:04 הליכוד בקריאה לח\"כים מגוש השינוי: \"אל תתפטרו, אל תימנעו, הצביעו נגד\"",
   "2026-12-06 20:00 איזנקוט לח\"כים בסיעתו: אם נשביע ממשלת מיעוט ולא נצליח להרחיב אותה - נקבע תאריך לבחירות",
-  "2026-12-06 20:42 משרד הבריאות: כלב נגוע בכלבת נמצא באזור כפר אדומים, אדם אחד נחשף אליו"
+  "2026-12-06 20:42 משרד הבריאות: כלב נגוע בכלבת נמצא באזור כפר אדומים, אדם אחד נחשף אליו",
+  "2026-12-06 21:14 איזנקוט הודיע לנשיא הרצוג: עלה בידי להרכיב ממשלה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -7214,7 +7221,8 @@
   "https://www.wattan.net/ar/news/503520.html",
   "https://www.wattan.net/ar/news/503521.html",
   "https://www.wattan.net/ar/news/503522.html",
-  "https://www.wattan.net/ar/news/503523.html"
+  "https://www.wattan.net/ar/news/503523.html",
+  "https://www.wattan.net/ar/news/503524.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -8491,7 +8499,9 @@
   "https://alquds.com/ar/posts/283210",
   "https://alquds.com/ar/posts/283212",
   "https://alquds.com/ar/posts/283211",
-  "https://alquds.com/ar/posts/283213"
+  "https://alquds.com/ar/posts/283213",
+  "https://alquds.com/ar/posts/283214",
+  "https://alquds.com/ar/posts/283215"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -9579,7 +9589,8 @@
   "https://www.axios.com/2026/12/03/eisenkot-new-government-netanyahu-bennett",
   "https://www.axios.com/2026/12/04/democrats-netanyahu-israel-eisenkot-congress",
   "https://www.axios.com/2026/12/04/vance-qatar-uae-mediate-iran-war",
-  "https://www.axios.com/2026/12/05/f-16-downed-iran-hormuz-usv"
+  "https://www.axios.com/2026/12/05/f-16-downed-iran-hormuz-usv",
+  "https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu"
  ],
  "cnn": [
   "https://www.cnn.com/2026/11/30/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk",
@@ -9616,7 +9627,8 @@
   "https://www.cnn.com/2026/12/05/world/video/iran-strait-hormuz-jet-f-16-crash-araghchi-pleitgen-latam-intl",
   "https://www.cnn.com/2026/12/06/politics/republicans-iran-war-funding-deal",
   "https://www.cnn.com/2026/12/06/middleeast/tehran-war-us-daily-life-intl",
-  "https://www.cnn.com/2026/12/06/middleeast/israel-eisenkot-government-deadline-intl"
+  "https://www.cnn.com/2026/12/06/middleeast/israel-eisenkot-government-deadline-intl",
+  "https://www.cnn.com/2026/12/06/middleeast/israel-coalition-government-netanyahu-eisenkot-intl"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
