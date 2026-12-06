@@ -1684,7 +1684,8 @@
   "1395908",
   "1395913",
   "1395915",
-  "1395926"
+  "1395926",
+  "1395932"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -5011,7 +5012,12 @@
   "https://www.israelhayom.co.il/news/world-news/usa/article/22008609",
   "https://www.israelhayom.co.il/news/crime/article/22008945",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22008987",
-  "https://www.israelhayom.co.il/news/law/article/22009024"
+  "https://www.israelhayom.co.il/news/law/article/22009024",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22008981",
+  "https://www.israelhayom.co.il/culture/tv/article/22009131",
+  "https://www.israelhayom.co.il/forreal/localy/article/22009038",
+  "https://www.israelhayom.co.il/news/crime/article/22009133",
+  "https://www.israelhayom.co.il/culture/tv/article/22009272"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -5270,7 +5276,8 @@
   "https://www.jpost.com/israel-news/article-917293",
   "https://www.jpost.com/israel-news/article-917301",
   "https://www.jpost.com/israel-news/article-917303",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917307"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917307",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917313"
  ],
  "globes": [
   "1001565252",
@@ -5595,7 +5602,9 @@
   "1001566467",
   "1001566507",
   "1001566492",
-  "1001566428"
+  "1001566428",
+  "1001566455",
+  "1001566459"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -7109,7 +7118,8 @@
   "https://www.wattan.net/ar/news/503509.html",
   "https://www.wattan.net/ar/news/503510.html",
   "https://www.wattan.net/ar/news/503511.html",
-  "https://www.wattan.net/ar/news/503512.html"
+  "https://www.wattan.net/ar/news/503512.html",
+  "https://www.wattan.net/ar/news/503513.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -8354,7 +8364,10 @@
   "https://alquds.com/ar/posts/283160",
   "https://alquds.com/ar/posts/283162",
   "https://alquds.com/ar/posts/283163",
-  "https://alquds.com/ar/posts/283167"
+  "https://alquds.com/ar/posts/283167",
+  "https://alquds.com/ar/posts/283168",
+  "https://alquds.com/ar/posts/283169",
+  "https://alquds.com/ar/posts/283171"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -9495,7 +9508,10 @@
   "https://www.washingtonpost.com/world/2026/12/04/eisenkot-rebuffs-11th-hour-unity-government-push-by-netanyahu/",
   "https://www.washingtonpost.com/national-security/2026/12/04/us-military-jet-goes-down-near-iran-pilot-is-safely-rescued/",
   "https://www.washingtonpost.com/world/2026/12/05/ai-is-connecting-names-faces-across-patchwork-holocaust-records/",
-  "https://www.washingtonpost.com/world/2026/12/05/hezbollah-leader-vows-more-protests-after-clashes-erupt-across-beirut-over-groups-arms/"
+  "https://www.washingtonpost.com/world/2026/12/05/hezbollah-leader-vows-more-protests-after-clashes-erupt-across-beirut-over-groups-arms/",
+  "https://www.washingtonpost.com/world/2026/12/06/israel-says-it-killed-senior-hamas-leader-gaza-strike/"
  ],
- "_racha": {}
+ "_racha": {
+  "Times of Israel: no pude leer la fuente": 1
+ }
 }
