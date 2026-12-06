@@ -596,7 +596,8 @@
   "https://www.ynet.co.il/news/article/hyiv1e7gxe",
   "https://www.ynet.co.il/news/article/bykoexxlqx",
   "https://www.ynet.co.il/news/article/r1svggqg7l",
-  "https://www.ynet.co.il/news/article/b1ceeemxxg"
+  "https://www.ynet.co.il/news/article/b1ceeemxxg",
+  "https://www.ynet.co.il/news/article/bjaq9exx7l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2674,7 +2675,8 @@
   "cfb515354ab42a10VgnVCM200000650a10acRCRD",
   "15a009e227b42a10VgnVCM100000830b320aRCRD",
   "83b987317db42a10VgnVCM200000650a10acRCRD",
-  "dae487317db42a10VgnVCM200000650a10acRCRD"
+  "dae487317db42a10VgnVCM200000650a10acRCRD",
+  "e53eba118eb42a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -4952,7 +4954,14 @@
   "https://www.israelhayom.co.il/news/world-news/usa/article/22007711",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22007807",
   "https://www.israelhayom.co.il/food/recipes/article/22006092",
-  "https://www.israelhayom.co.il/news/local/article/22008023"
+  "https://www.israelhayom.co.il/news/local/article/22008023",
+  "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22007919",
+  "https://www.israelhayom.co.il/culture/music/article/22007411",
+  "https://www.israelhayom.co.il/sport/other-sports/article/22008038",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22008055",
+  "https://www.israelhayom.co.il/business/real-estate/article/22007979",
+  "https://www.israelhayom.co.il/business/real-estate/article/22006995",
+  "https://www.israelhayom.co.il/news/crime/article/22007998"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -5527,7 +5536,8 @@
   "1001566374",
   "1001566412",
   "1001566410",
-  "1001566419"
+  "1001566419",
+  "1001566413"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -8231,7 +8241,11 @@
   "https://alquds.com/ar/posts/283108",
   "https://alquds.com/ar/posts/283110",
   "https://alquds.com/ar/posts/283111",
-  "https://alquds.com/ar/posts/283112"
+  "https://alquds.com/ar/posts/283112",
+  "https://alquds.com/ar/posts/283124",
+  "https://alquds.com/ar/posts/283125",
+  "https://alquds.com/ar/posts/283126",
+  "https://alquds.com/ar/posts/283127"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -9102,7 +9116,9 @@
   "https://www.aljazeera.net/?t=1796565359",
   "https://www.aljazeera.net/?t=1796564317",
   "https://www.aljazeera.net/?t=1796562098",
-  "https://www.aljazeera.net/?t=1796568500"
+  "https://www.aljazeera.net/?t=1796568500",
+  "https://www.aljazeera.net/?t=1796552350",
+  "https://www.aljazeera.net/?t=1796485975"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
