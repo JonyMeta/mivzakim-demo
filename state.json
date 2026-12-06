@@ -2726,7 +2726,8 @@
   "280504dee6c42a10VgnVCM200000650a10acRCRD",
   "da02b09017c42a10VgnVCM100000830b320aRCRD",
   "794e5aad28c42a10VgnVCM200000650a10acRCRD",
-  "e5b7b09017c42a10VgnVCM100000830b320aRCRD"
+  "e5b7b09017c42a10VgnVCM100000830b320aRCRD",
+  "11875aad28c42a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -5050,7 +5051,10 @@
   "https://www.israelhayom.co.il/news/local/article/22009447",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22009346",
   "https://www.israelhayom.co.il/culture/tv/article/22009553",
-  "https://www.israelhayom.co.il/tech/tech-news/article/22009313"
+  "https://www.israelhayom.co.il/tech/tech-news/article/22009313",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22009740",
+  "https://www.israelhayom.co.il/forreal/localy/article/22009619",
+  "https://www.israelhayom.co.il/news/world-news/other/article/22009773"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -5313,7 +5317,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917313",
   "https://www.jpost.com/israel-news/article-917319",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917317",
-  "https://www.jpost.com/israel-news/article-917321"
+  "https://www.jpost.com/israel-news/article-917321",
+  "https://www.jpost.com/israel-news/article-917322"
  ],
  "globes": [
   "1001565252",
@@ -6152,7 +6157,8 @@
   "https://www.calcalist.co.il/local_news/article/bkoaswxx7e",
   "https://www.calcalistech.com/ctechnews/article/2bpqiexpt",
   "https://www.calcalist.co.il/local_news/article/rjxdrwmexg",
-  "https://www.calcalist.co.il/local_news/article/bjlftzqxxl"
+  "https://www.calcalist.co.il/local_news/article/bjlftzqxxl",
+  "https://www.calcalist.co.il/world_news/article/rykg77ql7g"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -6531,7 +6537,8 @@
   "2026-12-06 18:10 נעצר חשוד רביעי באירוע הירי בשדרות רוטשילד בשבוע שעבר",
   "2026-12-06 18:15 8 מהנערים החשודים בפרשת אונס הקטינה בחולון שוחררו למעצר בית",
   "2026-12-06 18:52 תן נגוע בכלבת אותר בקיבוץ בית אלפא, עד כה ידוע על 3 בני אדם שבאו איתו במגע",
-  "2026-12-06 19:04 הליכוד בקריאה לח\"כים מגוש השינוי: \"אל תתפטרו, אל תימנעו, הצביעו נגד\""
+  "2026-12-06 19:04 הליכוד בקריאה לח\"כים מגוש השינוי: \"אל תתפטרו, אל תימנעו, הצביעו נגד\"",
+  "2026-12-06 20:00 איזנקוט לח\"כים בסיעתו: אם נשביע ממשלת מיעוט ולא נצליח להרחיב אותה - נקבע תאריך לבחירות"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
