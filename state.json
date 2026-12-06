@@ -1126,7 +1126,8 @@
   "https://www.timesofisrael.com/liveblog_entry/schumer-to-retire-in-2028-its-time-to-pass-the-torch/",
   "https://www.timesofisrael.com/liveblog_entry/5-charged-with-spying-for-iran-were-tasked-with-photographing-military-bases-homes-of-security-officials/",
   "https://www.timesofisrael.com/liveblog_entry/heavy-rains-cause-flooding-in-gaza-central-israel/",
-  "https://www.timesofisrael.com/liveblog_entry/iranian-army-says-tanker-hits-mine-east-of-strait-of-hormuz/"
+  "https://www.timesofisrael.com/liveblog_entry/iranian-army-says-tanker-hits-mine-east-of-strait-of-hormuz/",
+  "https://www.timesofisrael.com/liveblog_entry/2-9-million-israelis-lived-in-food-insecurity-in-2025-including-nearly-1-million-children/"
  ],
  "maariv": [
   "1393456",
@@ -1626,7 +1627,8 @@
   "1395792",
   "1395799",
   "1395801",
-  "1395826"
+  "1395826",
+  "1395831"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -2608,7 +2610,8 @@
   "c8c76861bfa42a10VgnVCM200000650a10acRCRD",
   "26aa6861bfa42a10VgnVCM200000650a10acRCRD",
   "736a0298f2b42a10VgnVCM200000650a10acRCRD",
-  "75a9e6c0f2b42a10VgnVCM100000830b320aRCRD"
+  "75a9e6c0f2b42a10VgnVCM100000830b320aRCRD",
+  "0087e6c0f2b42a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -4818,7 +4821,17 @@
   "https://www.israelhayom.co.il/news/article/22005717",
   "https://www.israelhayom.co.il/culture/music/article/22004972",
   "https://www.israelhayom.co.il/lifestyle/fashion/article/22005965",
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/22006030"
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22006030",
+  "https://www.israelhayom.co.il/culture/films/article/22005620",
+  "https://www.israelhayom.co.il/forreal/localy/article/22006011",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22005693",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22006078",
+  "https://www.israelhayom.co.il/food/recommendations/article/22005712",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22004322",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22006038",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22006187",
+  "https://www.israelhayom.co.il/news/crime/article/22006107",
+  "https://www.israelhayom.co.il/food/food-news/article/22006221"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -5874,7 +5887,7 @@
   "https://www.calcalist.co.il/local_news/article/bkruf6fg7g",
   "https://www.calcalist.co.il/article/hko5jtmgxe"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -7998,7 +8011,9 @@
   "https://alquds.com/ar/posts/283021",
   "https://alquds.com/ar/posts/283023",
   "https://alquds.com/ar/posts/283025",
-  "https://alquds.com/ar/posts/283026"
+  "https://alquds.com/ar/posts/283026",
+  "https://alquds.com/ar/posts/283034",
+  "https://alquds.com/ar/posts/283035"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
