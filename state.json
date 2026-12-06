@@ -2559,7 +2559,9 @@
   "9746eddc98a42a10VgnVCM100000830b320aRCRD",
   "02372b40a4a42a10VgnVCM100000830b320aRCRD",
   "094d2b7ff6a42a10VgnVCM200000650a10acRCRD",
-  "7fbf1fb369a42a10VgnVCM100000830b320aRCRD"
+  "7fbf1fb369a42a10VgnVCM100000830b320aRCRD",
+  "c804702759a42a10VgnVCM200000650a10acRCRD",
+  "13251fb369a42a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -5266,7 +5268,9 @@
   "1001566362",
   "1001566363",
   "1001566364",
-  "1001566373"
+  "1001566373",
+  "1001566377",
+  "1001566379"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -5741,7 +5745,8 @@
   "https://www.calcalist.co.il/conferences/article/hjw311ia1xl",
   "https://www.calcalist.co.il/calcalistech/article/rydj75zxmg",
   "https://www.calcalistech.com/ctechnews/article/go68s4vbb",
-  "https://www.calcalist.co.il/local_news/article/bymgyigxxe"
+  "https://www.calcalist.co.il/local_news/article/bymgyigxxe",
+  "https://www.calcalist.co.il/local_news/article/hyxeromlml"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
