@@ -2458,7 +2458,8 @@
   "3bf517eac2842a10VgnVCM100000830b320aRCRD",
   "ea4d3b9c25842a10VgnVCM100000830b320aRCRD",
   "ebdf07eb71942a10VgnVCM200000650a10acRCRD",
-  "a0397f59c5842a10VgnVCM200000650a10acRCRD"
+  "a0397f59c5842a10VgnVCM200000650a10acRCRD",
+  "49746efa67942a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -4521,7 +4522,10 @@
   "https://www.israelhayom.co.il/news/world-news/article/22003376",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22003400",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22003431",
-  "https://www.israelhayom.co.il/weather/article/22002954"
+  "https://www.israelhayom.co.il/weather/article/22002954",
+  "https://www.israelhayom.co.il/news/politics/article/22002941",
+  "https://www.israelhayom.co.il/news/local/article/22002483",
+  "https://www.israelhayom.co.il/news/defense/article/22002755"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -5526,7 +5530,9 @@
   "https://www.calcalist.co.il/calcalistech/article/sks4aaweqx",
   "https://www.calcalistech.com/ctechnews/article/3ttqlgmlz",
   "https://www.calcalist.co.il/calcalistech/article/sykwsezeqx",
-  "https://www.calcalist.co.il/local_news/article/hyc0fzzx7x"
+  "https://www.calcalist.co.il/local_news/article/hyc0fzzx7x",
+  "https://www.calcalist.co.il/calcalistech/article/rketp3wx7e",
+  "https://www.calcalist.co.il/market/article/byrvsawgmg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
