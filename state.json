@@ -1673,7 +1673,8 @@
   "1395886",
   "1395900",
   "1395906",
-  "1395908"
+  "1395908",
+  "1395913"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -2689,7 +2690,8 @@
   "7f001d2a6fb42a10VgnVCM100000830b320aRCRD",
   "4b411d2a6fb42a10VgnVCM100000830b320aRCRD",
   "d2fe23b93d842a10VgnVCM200000650a10acRCRD",
-  "13c7b439bab42a10VgnVCM100000830b320aRCRD"
+  "13c7b439bab42a10VgnVCM100000830b320aRCRD",
+  "489afd3312c42a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -4985,7 +4987,8 @@
   "https://www.israelhayom.co.il/forreal/localy/article/22008476",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22008677",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22008680",
-  "https://www.israelhayom.co.il/news/defense/article/22008624"
+  "https://www.israelhayom.co.il/news/defense/article/22008624",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22008609"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -6069,7 +6072,8 @@
   "https://www.calcalist.co.il/real-estate/article/l7f752au1",
   "https://www.calcalist.co.il/world_news/article/sjbkaemx7l",
   "https://www.calcalist.co.il/local_news/article/bju7kwxgxl",
-  "https://www.calcalist.co.il/local_news/article/sy36qbqgmg"
+  "https://www.calcalist.co.il/local_news/article/sy36qbqgmg",
+  "https://www.calcalist.co.il/local_news/article/skcr00b7xxl"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -6444,7 +6448,9 @@
   "2026-12-06 16:43 לוחמי אש חילצו שמונה לכודים מבניין בוער בבית דגן, בהם שלושה ילדים",
   "2026-12-06 17:36 נסגר התיק נגד עורך מעריב גולן בר יוסף, שנחשד בעבירות מין, מחוסר אשמה",
   "2026-12-06 17:54 ביהדות התורה דוחקים באיזנקוט לבקש הארכה למנדט; המפלגה לא צפויה למסור תשובה סופית הערב",
-  "2026-12-06 18:08 שעות אחרונות לפקיעת המנדט: סיעת ישר תערוך ישיבה בזום ב-19:00"
+  "2026-12-06 18:08 שעות אחרונות לפקיעת המנדט: סיעת ישר תערוך ישיבה בזום ב-19:00",
+  "2026-12-06 18:10 נעצר חשוד רביעי באירוע הירי בשדרות רוטשילד בשבוע שעבר",
+  "2026-12-06 18:15 8 מהנערים החשודים בפרשת אונס הקטינה בחולון שוחררו למעצר בית"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -7063,7 +7069,8 @@
   "https://www.wattan.net/ar/news/503502.html",
   "https://www.wattan.net/ar/news/503504.html",
   "https://www.wattan.net/ar/news/503506.html",
-  "https://www.wattan.net/ar/news/503507.html"
+  "https://www.wattan.net/ar/news/503507.html",
+  "https://www.wattan.net/ar/news/503508.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -8294,7 +8301,13 @@
   "https://alquds.com/ar/posts/283141",
   "https://alquds.com/ar/posts/283142",
   "https://alquds.com/ar/posts/283143",
-  "https://alquds.com/ar/posts/283146"
+  "https://alquds.com/ar/posts/283146",
+  "https://alquds.com/ar/posts/283150",
+  "https://alquds.com/ar/posts/283151",
+  "https://alquds.com/ar/posts/283152",
+  "https://alquds.com/ar/posts/283154",
+  "https://alquds.com/ar/posts/283153",
+  "https://alquds.com/ar/posts/283155"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
