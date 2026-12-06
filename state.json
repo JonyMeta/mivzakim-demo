@@ -1140,7 +1140,8 @@
   "https://www.timesofisrael.com/liveblog_entry/reports-palestinians-attacked-with-tear-gas-by-settlers-as-they-tried-to-fix-slashed-power-line/",
   "https://www.timesofisrael.com/liveblog_entry/cyber-directorate-calls-for-faster-adoption-of-post-quantum-cryptography-fearing-ai-threat-to-current-encryption-methods/",
   "https://www.timesofisrael.com/liveblog_entry/hamas-confirms-military-chief-nafez-sabih-killed-in-israeli-strike-in-gaza-city/",
-  "https://www.timesofisrael.com/liveblog_entry/eisenkot-could-continue-coalition-talks-for-another-week-or-more-even-after-declaring-he-has-formed-a-government/"
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-could-continue-coalition-talks-for-another-week-or-more-even-after-declaring-he-has-formed-a-government/",
+  "https://www.timesofisrael.com/liveblog_entry/iran-linked-hacker-group-threatens-eisenkot-claiming-to-have-accessed-secret-military-plans-he-drew-up/"
  ],
  "maariv": [
   "1393456",
@@ -1650,7 +1651,8 @@
   "1395837",
   "1395842",
   "1395848",
-  "1395856"
+  "1395856",
+  "1395862"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -2656,7 +2658,8 @@
   "496915354ab42a10VgnVCM200000650a10acRCRD",
   "11241d61d9b42a10VgnVCM100000830b320aRCRD",
   "7666c475f7b42a10VgnVCM100000830b320aRCRD",
-  "9f1cb439bab42a10VgnVCM100000830b320aRCRD"
+  "9f1cb439bab42a10VgnVCM100000830b320aRCRD",
+  "cfb515354ab42a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -4914,7 +4917,12 @@
   "https://www.israelhayom.co.il/news/world-news/usa/article/22007193",
   "https://www.israelhayom.co.il/lifestyle/wellness/article/22007191",
   "https://www.israelhayom.co.il/culture/music/article/22007028",
-  "https://www.israelhayom.co.il/tech/apps/article/22006504"
+  "https://www.israelhayom.co.il/tech/apps/article/22006504",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22006931",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22006075",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22007406",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22006502",
+  "https://www.israelhayom.co.il/food/recipes/article/22005391"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -6968,7 +6976,8 @@
   "https://www.wattan.net/ar/news/503496.html",
   "https://www.wattan.net/ar/news/503497.html",
   "https://www.wattan.net/ar/news/503499.html",
-  "https://www.wattan.net/ar/news/503500.html"
+  "https://www.wattan.net/ar/news/503500.html",
+  "https://www.wattan.net/ar/news/503501.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -8168,7 +8177,11 @@
   "https://alquds.com/ar/posts/283081",
   "https://alquds.com/ar/community/5069",
   "https://alquds.com/ar/posts/283088",
-  "https://alquds.com/ar/posts/283089"
+  "https://alquds.com/ar/posts/283089",
+  "https://alquds.com/ar/posts/283090",
+  "https://alquds.com/ar/posts/283093",
+  "https://alquds.com/ar/posts/283094",
+  "https://alquds.com/ar/posts/283095"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -9026,7 +9039,11 @@
   "https://www.aljazeera.net/?t=1796562992",
   "https://www.aljazeera.net/?t=1796547904",
   "https://www.aljazeera.net/?t=1796545623",
-  "https://www.aljazeera.net/?t=1796563285"
+  "https://www.aljazeera.net/?t=1796563285",
+  "https://www.aljazeera.net/?t=1796561992",
+  "https://www.aljazeera.net/?t=1796042755",
+  "https://www.aljazeera.net/?t=1796559590",
+  "https://www.aljazeera.net/?t=1796500597"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
