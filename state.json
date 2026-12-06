@@ -559,7 +559,8 @@
   "https://www.ynet.co.il/news/article/hjjs11vze7l",
   "https://www.ynet.co.il/news/article/bkadlrglmg",
   "https://www.ynet.co.il/news/article/sjt26hzlme",
-  "https://www.ynet.co.il/news/article/Skc438MxXl"
+  "https://www.ynet.co.il/news/article/Skc438MxXl",
+  "https://www.ynet.co.il/news/article/hj541vzlmx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5091,7 +5092,8 @@
   "1001566365",
   "1001566366",
   "1001566362",
-  "1001566363"
+  "1001566363",
+  "1001566364"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -5549,7 +5551,9 @@
   "https://www.calcalist.co.il/calcalistech/article/sykwsezeqx",
   "https://www.calcalist.co.il/local_news/article/hyc0fzzx7x",
   "https://www.calcalist.co.il/calcalistech/article/rketp3wx7e",
-  "https://www.calcalist.co.il/market/article/byrvsawgmg"
+  "https://www.calcalist.co.il/market/article/byrvsawgmg",
+  "https://www.calcalist.co.il/market/article/sk3butwlql",
+  "https://www.calcalist.co.il/local_news/article/bkfncnblmx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -7520,7 +7524,9 @@
   "https://alquds.com/ar/posts/282871",
   "https://alquds.com/ar/posts/282874",
   "https://alquds.com/ar/posts/282878",
-  "https://alquds.com/ar/posts/282879"
+  "https://alquds.com/ar/posts/282879",
+  "https://alquds.com/ar/posts/282886",
+  "https://alquds.com/ar/posts/282887"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
