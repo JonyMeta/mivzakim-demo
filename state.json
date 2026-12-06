@@ -2475,7 +2475,8 @@
   "8bea099859942a10VgnVCM100000830b320aRCRD",
   "32148323f7942a10VgnVCM200000650a10acRCRD",
   "63558323f7942a10VgnVCM200000650a10acRCRD",
-  "6a01099859942a10VgnVCM100000830b320aRCRD"
+  "6a01099859942a10VgnVCM100000830b320aRCRD",
+  "48047f59c5842a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -7553,7 +7554,8 @@
   "https://alquds.com/ar/posts/282887",
   "https://alquds.com/ar/community/5051",
   "https://alquds.com/ar/posts/282888",
-  "https://alquds.com/ar/posts/282889"
+  "https://alquds.com/ar/posts/282889",
+  "https://alquds.com/ar/community/5052"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -8558,5 +8560,7 @@
   "https://www.washingtonpost.com/world/2026/12/05/ai-is-connecting-names-faces-across-patchwork-holocaust-records/",
   "https://www.washingtonpost.com/world/2026/12/05/hezbollah-leader-vows-more-protests-after-clashes-erupt-across-beirut-over-groups-arms/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
