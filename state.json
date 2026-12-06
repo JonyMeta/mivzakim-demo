@@ -2595,7 +2595,9 @@
   "80b4702759a42a10VgnVCM200000650a10acRCRD",
   "a8ecb7491fa42a10VgnVCM100000830b320aRCRD",
   "7f60acba7ea42a10VgnVCM100000830b320aRCRD",
-  "b35a3ac3cfa42a10VgnVCM100000830b320aRCRD"
+  "b35a3ac3cfa42a10VgnVCM100000830b320aRCRD",
+  "8ca06861bfa42a10VgnVCM200000650a10acRCRD",
+  "d04ae6377da42a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -4785,7 +4787,15 @@
   "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22005344",
   "https://www.israelhayom.co.il/lifestyle/fashion/article/22005190",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22005418",
-  "https://www.israelhayom.co.il/food/food-news/article/22005084"
+  "https://www.israelhayom.co.il/food/food-news/article/22005084",
+  "https://www.israelhayom.co.il/forreal/localy/article/22005552",
+  "https://www.israelhayom.co.il/sport/offside/article/22005505",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22005359",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22005489",
+  "https://www.israelhayom.co.il/news/politics/article/22005697",
+  "https://www.israelhayom.co.il/news/world-news/other/article/22005656",
+  "https://www.israelhayom.co.il/sport/offside/article/22005826",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22005813"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -6197,7 +6207,8 @@
   "2026-12-06 11:17 ראש ה-CIA: ארצות הברית יודעת על מיקומו של האורניום המועשר האיראני",
   "2026-12-06 08:41 ראש ה-CIA: ארצות הברית יודעת על מיקומו של האורניום המועשר האיראני",
   "2026-12-06 10:51 דיווח: מרין לה פן וג'ורג'ה מלוני ייפגשו היום ברומא לדון בשיתוף פעולה פוליטי",
-  "2026-12-06 10:53 כביש 531 הסמוך למחלף אלישמע נחסם לתנועה בגלל רכב שעלה באש"
+  "2026-12-06 10:53 כביש 531 הסמוך למחלף אלישמע נחסם לתנועה בגלל רכב שעלה באש",
+  "2026-12-06 12:33 חבר הקבינט אלי כהן: \"אחרי 7.10, זה הזמן להקים ממשלה עם אלו שמזדהים עם האויבים שלנו?\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -6432,7 +6443,8 @@
   "https://www.sadanews.ps/news/359381.html",
   "https://www.sadanews.ps/news/359385.html",
   "https://www.sadanews.ps/news/359389.html",
-  "https://www.sadanews.ps/articles/359393.html"
+  "https://www.sadanews.ps/articles/359393.html",
+  "https://www.sadanews.ps/news/359397.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -8756,7 +8768,10 @@
   "https://www.aljazeera.net/?t=1796539305",
   "https://www.aljazeera.net/?t=1796551393",
   "https://www.aljazeera.net/?t=1796550051",
-  "https://www.aljazeera.net/?t=1796539182"
+  "https://www.aljazeera.net/?t=1796539182",
+  "https://www.aljazeera.net/?p=10209007",
+  "https://www.aljazeera.net/?t=1796541289",
+  "https://www.aljazeera.net/?t=1796546745"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -8851,7 +8866,8 @@
   "https://www.iranintl.com/en/202612044335",
   "https://www.iranintl.com/en/202612053301",
   "https://www.iranintl.com/en/202612065876",
-  "https://www.iranintl.com/en/202612067219"
+  "https://www.iranintl.com/en/202612067219",
+  "https://www.iranintl.com/en/202612060641"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -8891,7 +8907,8 @@
   "https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html",
   "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
   "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
-  "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html"
+  "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
+  "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
