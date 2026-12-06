@@ -2651,7 +2651,9 @@
   "48cf7f59c5842a10VgnVCM200000650a10acRCRD",
   "38da108609b42a10VgnVCM200000650a10acRCRD",
   "1d6e108609b42a10VgnVCM200000650a10acRCRD",
-  "ba2fe4eb29b42a10VgnVCM100000830b320aRCRD"
+  "ba2fe4eb29b42a10VgnVCM100000830b320aRCRD",
+  "496915354ab42a10VgnVCM200000650a10acRCRD",
+  "11241d61d9b42a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -4901,7 +4903,14 @@
   "https://www.israelhayom.co.il/news/world-news/europe/article/22005959",
   "https://www.israelhayom.co.il/news/politics/article/22007032",
   "https://www.israelhayom.co.il/forreal/localy/article/22006880",
-  "https://www.israelhayom.co.il/food/food-news/article/22005782"
+  "https://www.israelhayom.co.il/food/food-news/article/22005782",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22007239",
+  "https://www.israelhayom.co.il/forreal/global/article/22006984",
+  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22006991",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22007193",
+  "https://www.israelhayom.co.il/lifestyle/wellness/article/22007191",
+  "https://www.israelhayom.co.il/culture/music/article/22007028",
+  "https://www.israelhayom.co.il/tech/apps/article/22006504"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -8150,7 +8159,9 @@
   "https://alquds.com/ar/posts/283079",
   "https://alquds.com/ar/posts/283080",
   "https://alquds.com/ar/posts/283081",
-  "https://alquds.com/ar/community/5069"
+  "https://alquds.com/ar/community/5069",
+  "https://alquds.com/ar/posts/283088",
+  "https://alquds.com/ar/posts/283089"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -9196,7 +9207,8 @@
   "https://www.cnn.com/2026/12/05/world/video/houthi-gains-yemen-hormuz-oil-iran-digvid-invs",
   "https://www.cnn.com/2026/12/05/world/video/iran-strait-hormuz-jet-f-16-crash-araghchi-pleitgen-latam-intl",
   "https://www.cnn.com/2026/12/06/politics/republicans-iran-war-funding-deal",
-  "https://www.cnn.com/2026/12/06/middleeast/tehran-war-us-daily-life-intl"
+  "https://www.cnn.com/2026/12/06/middleeast/tehran-war-us-daily-life-intl",
+  "https://www.cnn.com/2026/12/06/middleeast/israel-eisenkot-government-deadline-intl"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
