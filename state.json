@@ -577,7 +577,8 @@
   "https://www.ynet.co.il/news/article/s1nj5tzgml",
   "https://www.ynet.co.il/news/article/sjxkz5fx7e",
   "https://www.ynet.co.il/news/article/hyhcx5zexg",
-  "https://www.ynet.co.il/news/article/rkskdczgxe"
+  "https://www.ynet.co.il/news/article/rkskdczgxe",
+  "https://www.ynet.co.il/news/article/hkw9fsfl7e"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1112,7 +1113,8 @@
   "https://www.timesofisrael.com/liveblog_entry/latest-chief-of-hamass-military-wing-killed-in-overnight-gaza-city-strike-idf-confirms/",
   "https://www.timesofisrael.com/liveblog_entry/lebanons-president-urges-de-escalation-after-days-of-hezbollah-supporters-protests/",
   "https://www.timesofisrael.com/liveblog_entry/utj-says-key-issues-remain-unresolved-in-coalition-talks-ministerial-portfolios-not-yet-discussed/",
-  "https://www.timesofisrael.com/liveblog_entry/report-head-of-shin-bet-unit-tasked-with-combating-jewish-terror-leaving-position-amid-disagreements-with-zini/"
+  "https://www.timesofisrael.com/liveblog_entry/report-head-of-shin-bet-unit-tasked-with-combating-jewish-terror-leaving-position-amid-disagreements-with-zini/",
+  "https://www.timesofisrael.com/liveblog_entry/baltimore-police-investigating-vandalism-hate-crime-at-well-known-hanukkah-house/"
  ],
  "maariv": [
   "1393456",
@@ -4696,7 +4698,16 @@
   "https://www.israelhayom.co.il/sport/opinions-sport/article/22004212",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22004442",
   "https://www.israelhayom.co.il/lifestyle/fashion/article/22004492",
-  "https://www.israelhayom.co.il/news/politics/article/22004475"
+  "https://www.israelhayom.co.il/news/politics/article/22004475",
+  "https://www.israelhayom.co.il/culture/tv/article/22004494",
+  "https://www.israelhayom.co.il/business/article/22004536",
+  "https://www.israelhayom.co.il/lifestyle/design/article/22004623",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22004525",
+  "https://www.israelhayom.co.il/weather/article/22004597",
+  "https://www.israelhayom.co.il/forreal/global/article/22004595",
+  "https://www.israelhayom.co.il/forreal/localy/article/22004587",
+  "https://www.israelhayom.co.il/news/crime/article/22004689",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22004327"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -5726,7 +5737,9 @@
   "https://www.calcalist.co.il/local_news/article/hkweatme7e",
   "https://www.calcalist.co.il/calcalistech/article/h100e11czlxx",
   "https://www.calcalist.co.il/conferences/article/hjw311ia1xl",
-  "https://www.calcalist.co.il/calcalistech/article/rydj75zxmg"
+  "https://www.calcalist.co.il/calcalistech/article/rydj75zxmg",
+  "https://www.calcalistech.com/ctechnews/article/go68s4vbb",
+  "https://www.calcalist.co.il/local_news/article/bymgyigxxe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -6309,7 +6322,8 @@
   "https://www.sadanews.ps/news/359315.html",
   "https://www.sadanews.ps/business/359319.html",
   "https://www.sadanews.ps/news/359323.html",
-  "https://www.sadanews.ps/news/359341.html"
+  "https://www.sadanews.ps/news/359341.html",
+  "https://www.sadanews.ps/news/359345.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -7790,7 +7804,8 @@
   "https://alquds.com/ar/posts/282956",
   "https://alquds.com/ar/posts/282958",
   "https://alquds.com/ar/posts/282959",
-  "https://alquds.com/ar/posts/282962"
+  "https://alquds.com/ar/posts/282962",
+  "https://alquds.com/ar/posts/282965"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
