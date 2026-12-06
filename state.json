@@ -2531,7 +2531,9 @@
   "b77ec47cbb842a10VgnVCM200000650a10acRCRD",
   "3486195cd8b32a10VgnVCM100000830b320aRCRD",
   "8781a11685a42a10VgnVCM100000830b320aRCRD",
-  "86396f8885a42a10VgnVCM200000650a10acRCRD"
+  "86396f8885a42a10VgnVCM200000650a10acRCRD",
+  "fa666f8885a42a10VgnVCM200000650a10acRCRD",
+  "60e76f8885a42a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -4647,7 +4649,13 @@
   "https://www.israelhayom.co.il/news/politics/article/22004017",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22004046",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22003981",
-  "https://www.israelhayom.co.il/news/crime/article/22004020"
+  "https://www.israelhayom.co.il/news/crime/article/22004020",
+  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22004001",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22004164",
+  "https://www.israelhayom.co.il/culture/films/article/22003988",
+  "https://www.israelhayom.co.il/forreal/localy/article/22004204",
+  "https://www.israelhayom.co.il/news/world-news/other/article/22004052",
+  "https://www.israelhayom.co.il/lifestyle/faith-and-tradition/article/22004220"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -6606,7 +6614,8 @@
   "https://www.wattan.net/ar/news/503466.html",
   "https://www.wattan.net/ar/news/503467.html",
   "https://www.wattan.net/ar/news/503468.html",
-  "https://www.wattan.net/ar/news/503469.html"
+  "https://www.wattan.net/ar/news/503469.html",
+  "https://www.wattan.net/ar/news/503470.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -8510,7 +8519,9 @@
   "https://www.aljazeera.net/?t=1796457737",
   "https://www.aljazeera.net/?t=1796541917",
   "https://www.aljazeera.net/?t=1796538647",
-  "https://www.aljazeera.net/?t=1796543220"
+  "https://www.aljazeera.net/?t=1796543220",
+  "https://www.aljazeera.net/?t=1796328361",
+  "https://www.aljazeera.net/?t=1796543694"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -8743,5 +8754,7 @@
   "https://www.washingtonpost.com/world/2026/12/05/ai-is-connecting-names-faces-across-patchwork-holocaust-records/",
   "https://www.washingtonpost.com/world/2026/12/05/hezbollah-leader-vows-more-protests-after-clashes-erupt-across-beirut-over-groups-arms/"
  ],
- "_racha": {}
+ "_racha": {
+  "Times of Israel: no pude leer la fuente": 1
+ }
 }
