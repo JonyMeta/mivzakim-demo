@@ -613,7 +613,9 @@
   "https://www.ynet.co.il/news/article/s1jumnmxxl",
   "https://www.ynet.co.il/news/article/b1iqhnmlqe",
   "https://www.ynet.co.il/news/article/rjli447eml",
-  "https://www.ynet.co.il/news/article/byi8pnqx7l"
+  "https://www.ynet.co.il/news/article/byi8pnqx7l",
+  "https://www.ynet.co.il/news/article/rjvbl47xml",
+  "https://www.ynet.co.il/news/article/r13wfe7e7e"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -6228,7 +6230,9 @@
   "https://www.calcalist.co.il/calcalistech/article/skk00l11qe7e",
   "https://www.calcalist.co.il/local_news/article/rjxrhymxqx",
   "https://www.calcalist.co.il/local_news/article/b1msf3ze7e",
-  "https://www.calcalist.co.il/local_news/article/b1hlrgqg7g"
+  "https://www.calcalist.co.il/local_news/article/b1hlrgqg7g",
+  "https://www.calcalist.co.il/local_news/article/bycaon7lmg",
+  "https://www.calcalist.co.il/local_news/article/bya7d4xgxl"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -6613,7 +6617,9 @@
   "2026-12-06 21:14 איזנקוט הודיע לנשיא הרצוג: עלה בידי להרכיב ממשלה",
   "2026-12-06 21:27 איזנקוט: \"הגיע הזמן לשינוי הכיוון הלאומי. מתחילים בראש ובראשונה בהחלפת הממשלה\"",
   "2026-12-06 21:33 ג'בארין: זו הבשורה שהציבור חיכה לה, ערבים ויהודים כאחד",
-  "2026-12-06 21:39 סמוטריץ': גוש השמאל דוהר לממשלת אסון"
+  "2026-12-06 21:39 סמוטריץ': גוש השמאל דוהר לממשלת אסון",
+  "2026-12-06 21:33 ג'בארין מגיב להצהרת איזנקוט: זו הבשורה שהציבור חיכה לה, ערבים ויהודים כאחד",
+  "2026-12-06 21:39 סמוטריץ' על הצהרת איזנקוט: גוש השמאל דוהר לממשלת אסון"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -8540,7 +8546,11 @@
   "https://alquds.com/ar/posts/283216",
   "https://alquds.com/ar/posts/283217",
   "https://alquds.com/ar/posts/283218",
-  "https://alquds.com/ar/posts/283221"
+  "https://alquds.com/ar/posts/283221",
+  "https://alquds.com/ar/posts/283223",
+  "https://alquds.com/ar/posts/283224",
+  "https://alquds.com/ar/posts/283225",
+  "https://alquds.com/ar/posts/283226"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -9478,7 +9488,8 @@
   "https://www.aljazeera.net/?t=1796581605",
   "https://www.aljazeera.net/?t=1796573136",
   "https://www.aljazeera.net/?t=1796582744",
-  "https://www.aljazeera.net/?t=1796583454"
+  "https://www.aljazeera.net/?t=1796583454",
+  "https://www.aljazeera.net/?t=1796569859"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
