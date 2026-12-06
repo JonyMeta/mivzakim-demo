@@ -1125,7 +1125,8 @@
   "https://www.timesofisrael.com/liveblog_entry/albanese-booed-by-some-at-bondi-terror-attack-anniversary-event/",
   "https://www.timesofisrael.com/liveblog_entry/schumer-to-retire-in-2028-its-time-to-pass-the-torch/",
   "https://www.timesofisrael.com/liveblog_entry/5-charged-with-spying-for-iran-were-tasked-with-photographing-military-bases-homes-of-security-officials/",
-  "https://www.timesofisrael.com/liveblog_entry/heavy-rains-cause-flooding-in-gaza-central-israel/"
+  "https://www.timesofisrael.com/liveblog_entry/heavy-rains-cause-flooding-in-gaza-central-israel/",
+  "https://www.timesofisrael.com/liveblog_entry/iranian-army-says-tanker-hits-mine-east-of-strait-of-hormuz/"
  ],
  "maariv": [
   "1393456",
@@ -1624,7 +1625,8 @@
   "1395798",
   "1395792",
   "1395799",
-  "1395801"
+  "1395801",
+  "1395826"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -2604,7 +2606,9 @@
   "9e2a8d09f0b42a10VgnVCM100000830b320aRCRD",
   "ed8f8d09f0b42a10VgnVCM100000830b320aRCRD",
   "c8c76861bfa42a10VgnVCM200000650a10acRCRD",
-  "26aa6861bfa42a10VgnVCM200000650a10acRCRD"
+  "26aa6861bfa42a10VgnVCM200000650a10acRCRD",
+  "736a0298f2b42a10VgnVCM200000650a10acRCRD",
+  "75a9e6c0f2b42a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -5065,7 +5069,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230",
   "https://www.jpost.com/israel-news/crime-in-israel/article-917229",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917250",
-  "https://www.jpost.com/israel-news/culture/article-917262"
+  "https://www.jpost.com/israel-news/culture/article-917262",
+  "https://www.jpost.com/israel-news/article-917273"
  ],
  "globes": [
   "1001565252",
@@ -5864,7 +5869,9 @@
   "https://www.calcalist.co.il/local_news/article/hkty6iflxl",
   "https://www.calcalistech.com/ctechnews/article/w8vzyrof6",
   "https://www.calcalist.co.il/style/article/ryffj6mx7e",
-  "https://www.calcalist.co.il/calcalistech/article/r11ibpgxme"
+  "https://www.calcalist.co.il/calcalistech/article/r11ibpgxme",
+  "https://www.calcalist.co.il/local_news/article/bkruf6fg7g",
+  "https://www.calcalist.co.il/article/hko5jtmgxe"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -8822,7 +8829,13 @@
   "https://www.aljazeera.net/?t=1796554880",
   "https://www.aljazeera.net/?t=1796469225",
   "https://www.aljazeera.net/?t=1796550714",
-  "https://www.aljazeera.net/?t=1796548805"
+  "https://www.aljazeera.net/?t=1796548805",
+  "https://www.aljazeera.net/?t=1796546967",
+  "https://www.aljazeera.net/?t=1796552743",
+  "https://www.aljazeera.net/?t=1796547794",
+  "https://www.aljazeera.net/?t=1796552152",
+  "https://www.aljazeera.net/?t=1796554711",
+  "https://www.aljazeera.net/?t=1796551952"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
