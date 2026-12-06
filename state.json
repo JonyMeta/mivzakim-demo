@@ -576,7 +576,8 @@
   "https://www.ynet.co.il/news/article/sjsgtkzl7l",
   "https://www.ynet.co.il/news/article/s1nj5tzgml",
   "https://www.ynet.co.il/news/article/sjxkz5fx7e",
-  "https://www.ynet.co.il/news/article/hyhcx5zexg"
+  "https://www.ynet.co.il/news/article/hyhcx5zexg",
+  "https://www.ynet.co.il/news/article/rkskdczgxe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1595,7 +1596,9 @@
   "1395740",
   "1395745",
   "1395746",
-  "1395751"
+  "1395751",
+  "1395754",
+  "1395755"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -2540,7 +2543,9 @@
   "fa666f8885a42a10VgnVCM200000650a10acRCRD",
   "60e76f8885a42a10VgnVCM200000650a10acRCRD",
   "e0ecca58f5a42a10VgnVCM200000650a10acRCRD",
-  "61deca58f5a42a10VgnVCM200000650a10acRCRD"
+  "61deca58f5a42a10VgnVCM200000650a10acRCRD",
+  "14dfaaae02a42a10VgnVCM100000830b320aRCRD",
+  "2ead2b7ff6a42a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -5228,7 +5233,8 @@
   "1001566366",
   "1001566362",
   "1001566363",
-  "1001566364"
+  "1001566364",
+  "1001566373"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -5699,7 +5705,8 @@
   "https://www.calcalist.co.il/local_news/car/article/hjy1pkmg7x",
   "https://www.calcalistech.com/ctechnews/article/sjmr3ymgxe",
   "https://www.calcalist.co.il/local_news/article/hkweatme7e",
-  "https://www.calcalist.co.il/calcalistech/article/h100e11czlxx"
+  "https://www.calcalist.co.il/calcalistech/article/h100e11czlxx",
+  "https://www.calcalist.co.il/conferences/article/hjw311ia1xl"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -6057,7 +6064,8 @@
   "2026-12-06 08:29 שעות לפקיעת המנדט: איזנקוט נערך להכריז \"עלה בידי\" בשעות הצהריים",
   "2026-12-06 08:58 חלוקת התיקים המסתמנת: גינזבורג ימונה לשר הבריאות, טרנר לשרת התחבורה ושלו לסגן שר",
   "2026-12-06 09:11 דיווח בקטר: ראש הזרוע הצבאית של חמאס נאפז סביח חוסל בתקיפה הישראלית ברצועה",
-  "2026-12-06 09:49 צה\"ל מאשר: ראש הזרוע הצבאית של חמאס חוסל ברצועת עזה"
+  "2026-12-06 09:49 צה\"ל מאשר: ראש הזרוע הצבאית של חמאס חוסל ברצועת עזה",
+  "2026-12-06 09:22 החשד להתעללות במעון בחריש: שתי הסייעות, מאי מיכאלוב וסעדה אגבריה, ישוחררו למעצר בית"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
