@@ -1605,7 +1605,8 @@
   "1395755",
   "1395758",
   "1395759",
-  "1395760"
+  "1395760",
+  "1395775"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -2561,7 +2562,8 @@
   "094d2b7ff6a42a10VgnVCM200000650a10acRCRD",
   "7fbf1fb369a42a10VgnVCM100000830b320aRCRD",
   "c804702759a42a10VgnVCM200000650a10acRCRD",
-  "13251fb369a42a10VgnVCM100000830b320aRCRD"
+  "13251fb369a42a10VgnVCM100000830b320aRCRD",
+  "883e2b7ff6a42a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -3184,7 +3186,8 @@
   "https://www.haaretz.co.il/news/elections/2026-12-06/ty-article/.premium/000001a2-4a57-dbe4-a3bb-6b77d3560000",
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-06/ty-article-magazine/.premium/000001a2-47e7-d919-afbb-d7ef13fa0000",
   "https://www.haaretz.co.il/news/world/europe/2026-12-06/ty-article/.premium/000001a2-4a60-dbe4-a3bb-6b73702d0000",
-  "https://www.haaretz.co.il/food/soups/2026-12-06/ty-article-magazine/0000017f-f640-d5bd-a17f-f67aefff0000"
+  "https://www.haaretz.co.il/food/soups/2026-12-06/ty-article-magazine/0000017f-f640-d5bd-a17f-f67aefff0000",
+  "https://www.haaretz.co.il/news/elections/2026-12-06/ty-article/.highlight/000001a2-47d5-deb1-adee-ffdfc7250000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -4711,7 +4714,13 @@
   "https://www.israelhayom.co.il/forreal/global/article/22004595",
   "https://www.israelhayom.co.il/forreal/localy/article/22004587",
   "https://www.israelhayom.co.il/news/crime/article/22004689",
-  "https://www.israelhayom.co.il/tech/tech-news/article/22004327"
+  "https://www.israelhayom.co.il/tech/tech-news/article/22004327",
+  "https://www.israelhayom.co.il/news/local/article/22004693",
+  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22004797",
+  "https://www.israelhayom.co.il/culture/tv/article/22004435",
+  "https://www.israelhayom.co.il/news/politics/article/22004755",
+  "https://www.israelhayom.co.il/culture/music/article/22004810",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22004318"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -5746,7 +5755,8 @@
   "https://www.calcalist.co.il/calcalistech/article/rydj75zxmg",
   "https://www.calcalistech.com/ctechnews/article/go68s4vbb",
   "https://www.calcalist.co.il/local_news/article/bymgyigxxe",
-  "https://www.calcalist.co.il/local_news/article/hyxeromlml"
+  "https://www.calcalist.co.il/local_news/article/hyxeromlml",
+  "https://www.calcalist.co.il/local_news/car/article/bkesc9mexl"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -6107,7 +6117,8 @@
   "2026-12-06 09:49 צה\"ל מאשר: ראש הזרוע הצבאית של חמאס חוסל ברצועת עזה",
   "2026-12-06 09:22 החשד להתעללות במעון בחריש: שתי הסייעות, מאי מיכאלוב וסעדה אגבריה, ישוחררו למעצר בית",
   "2026-12-06 10:20 יהדות התורה: \"לא דנו ולו פעם אחת בנושא חלוקת התיקים\"",
-  "2026-12-06 10:40 הרב בני קלמנזון נגד גדי איזנקוט: \"מרגיש מרומה, סמוטריץ' צדק במאת האחוזים\""
+  "2026-12-06 10:40 הרב בני קלמנזון נגד גדי איזנקוט: \"מרגיש מרומה, סמוטריץ' צדק במאת האחוזים\"",
+  "2026-12-06 11:17 ראש ה-CIA: ארצות הברית יודעת על מיקומו של האורניום המועשר האיראני"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -6330,7 +6341,8 @@
   "https://www.sadanews.ps/business/359319.html",
   "https://www.sadanews.ps/news/359323.html",
   "https://www.sadanews.ps/news/359341.html",
-  "https://www.sadanews.ps/news/359345.html"
+  "https://www.sadanews.ps/news/359345.html",
+  "https://www.sadanews.ps/news/359349.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -7812,7 +7824,8 @@
   "https://alquds.com/ar/posts/282958",
   "https://alquds.com/ar/posts/282959",
   "https://alquds.com/ar/posts/282962",
-  "https://alquds.com/ar/posts/282965"
+  "https://alquds.com/ar/posts/282965",
+  "https://alquds.com/ar/posts/282966"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -8616,7 +8629,8 @@
   "https://www.aljazeera.net/?t=1796539005",
   "https://www.aljazeera.net/?t=1796544385",
   "https://www.aljazeera.net/?t=1796545000",
-  "https://www.aljazeera.net/?t=1796546007"
+  "https://www.aljazeera.net/?t=1796546007",
+  "https://www.aljazeera.net/?t=1796544092"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
