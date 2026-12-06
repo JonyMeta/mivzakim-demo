@@ -579,7 +579,8 @@
   "https://www.ynet.co.il/news/article/hyhcx5zexg",
   "https://www.ynet.co.il/news/article/rkskdczgxe",
   "https://www.ynet.co.il/news/article/hkw9fsfl7e",
-  "https://www.ynet.co.il/news/article/hjjbiigeml"
+  "https://www.ynet.co.il/news/article/hjjbiigeml",
+  "https://www.ynet.co.il/news/article/r19e112fg7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4737,7 +4738,14 @@
   "https://www.israelhayom.co.il/tech/tech-news/article/22004318",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22004804",
   "https://www.israelhayom.co.il/news/local/article/22004817",
-  "https://www.israelhayom.co.il/forreal/paparazzi/article/22004737"
+  "https://www.israelhayom.co.il/forreal/paparazzi/article/22004737",
+  "https://www.israelhayom.co.il/news/defense/article/22005001",
+  "https://www.israelhayom.co.il/sport/offside/article/22005101",
+  "https://www.israelhayom.co.il/lifestyle/faith-and-tradition/article/22005004",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22004806",
+  "https://www.israelhayom.co.il/food/food-news/article/22004892",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22005192",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22005257"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -5777,7 +5785,8 @@
   "https://www.calcalist.co.il/local_news/article/hyxeromlml",
   "https://www.calcalist.co.il/local_news/car/article/bkesc9mexl",
   "https://www.calcalist.co.il/market/article/hja0ijmlxe",
-  "https://www.calcalist.co.il/local_news/article/r1gbdjggmx"
+  "https://www.calcalist.co.il/local_news/article/r1gbdjggmx",
+  "https://www.calcalist.co.il/local_news/article/hkty6iflxl"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -6730,7 +6739,8 @@
   "https://www.wattan.net/ar/news/503472.html",
   "https://www.wattan.net/ar/news/503473.html",
   "https://www.wattan.net/ar/news/503475.html",
-  "https://www.wattan.net/ar/news/503477.html"
+  "https://www.wattan.net/ar/news/503477.html",
+  "https://www.wattan.net/ar/news/503478.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -7857,7 +7867,8 @@
   "https://alquds.com/ar/posts/282966",
   "https://alquds.com/ar/posts/282970",
   "https://alquds.com/ar/posts/282971",
-  "https://alquds.com/ar/posts/282972"
+  "https://alquds.com/ar/posts/282972",
+  "https://alquds.com/ar/posts/282973"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -8901,5 +8912,7 @@
   "https://www.washingtonpost.com/world/2026/12/05/ai-is-connecting-names-faces-across-patchwork-holocaust-records/",
   "https://www.washingtonpost.com/world/2026/12/05/hezbollah-leader-vows-more-protests-after-clashes-erupt-across-beirut-over-groups-arms/"
  ],
- "_racha": {}
+ "_racha": {
+  "Sada News: no pude leer la fuente": 1
+ }
 }
