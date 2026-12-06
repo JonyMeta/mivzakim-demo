@@ -602,7 +602,8 @@
   "https://www.ynet.co.il/news/article/sjehnzqlxg",
   "https://www.ynet.co.il/news/article/h1pouzxxqx",
   "https://www.ynet.co.il/news/article/sjm9tbmg7g",
-  "https://www.ynet.co.il/news/article/rya3kbqlmg"
+  "https://www.ynet.co.il/news/article/rya3kbqlmg",
+  "https://www.ynet.co.il/news/article/hycotb7exl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2702,7 +2703,8 @@
   "8d00b62042c42a10VgnVCM200000650a10acRCRD",
   "3c04fd3312c42a10VgnVCM100000830b320aRCRD",
   "e255fd3312c42a10VgnVCM100000830b320aRCRD",
-  "44482c2383c42a10VgnVCM100000830b320aRCRD"
+  "44482c2383c42a10VgnVCM100000830b320aRCRD",
+  "b5bdc3cc83c42a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -5588,7 +5590,8 @@
   "1001566413",
   "1001566494",
   "1001566467",
-  "1001566507"
+  "1001566507",
+  "1001566492"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -6096,7 +6099,8 @@
   "https://www.calcalist.co.il/local_news/article/sy36qbqgmg",
   "https://www.calcalist.co.il/local_news/article/skcr00b7xxl",
   "https://www.calcalist.co.il/world_news/article/hkwsqbxexl",
-  "https://www.calcalist.co.il/local_news/article/bkoaswxx7e"
+  "https://www.calcalist.co.il/local_news/article/bkoaswxx7e",
+  "https://www.calcalistech.com/ctechnews/article/2bpqiexpt"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -8337,7 +8341,11 @@
   "https://alquds.com/ar/posts/283155",
   "https://alquds.com/ar/posts/283156",
   "https://alquds.com/ar/posts/283157",
-  "https://alquds.com/ar/community/5070"
+  "https://alquds.com/ar/community/5070",
+  "https://alquds.com/ar/posts/283159",
+  "https://alquds.com/ar/posts/283160",
+  "https://alquds.com/ar/posts/283162",
+  "https://alquds.com/ar/posts/283163"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
