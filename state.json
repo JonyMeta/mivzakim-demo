@@ -565,7 +565,8 @@
   "https://www.ynet.co.il/news/article/rjbledfgxl",
   "https://www.ynet.co.il/news/article/hjnkrvmeml",
   "https://www.ynet.co.il/news/article/rytdbozx7x",
-  "https://www.ynet.co.il/news/article/h1bum00mxxx"
+  "https://www.ynet.co.il/news/article/h1bum00mxxx",
+  "https://www.ynet.co.il/news/article/rkbxidglql"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4583,7 +4584,11 @@
   "https://www.israelhayom.co.il/food/recipes/article/21991235",
   "https://www.israelhayom.co.il/news/local/article/22003506",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22003510",
-  "https://www.israelhayom.co.il/news/politics/article/22003556"
+  "https://www.israelhayom.co.il/news/politics/article/22003556",
+  "https://www.israelhayom.co.il/culture/tv/article/22003563",
+  "https://www.israelhayom.co.il/sport/article/22003512",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22003682",
+  "https://www.israelhayom.co.il/news/local/article/22003739"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -5948,7 +5953,8 @@
   "2026-12-06 05:53 צה\"ל ושב\"כ תקפו מחבל בכיר בחמאס ברצועת עזה",
   "2026-12-06 06:19 רוכב אופנוע בן 29 נהרג בתאונה עם משאית על כביש 1 סמוך למעלה אדומים",
   "2026-12-06 07:13 נתניהו וכ\"ץ בהודעה: יעד התקיפה בעזה הוא ראש הזרוע הצבאית של חמאס ברצועה נאפז סביח",
-  "2026-12-06 07:56 הולך רגל כבן 30 נהרג מפגיעת שני אוטובוסים בבית שמש"
+  "2026-12-06 07:56 הולך רגל כבן 30 נהרג מפגיעת שני אוטובוסים בבית שמש",
+  "2026-12-06 07:56 הולך רגל כבן 40 נלכד בין שני אוטובוסים ונהרג"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -8599,5 +8605,7 @@
   "https://www.washingtonpost.com/world/2026/12/05/ai-is-connecting-names-faces-across-patchwork-holocaust-records/",
   "https://www.washingtonpost.com/world/2026/12/05/hezbollah-leader-vows-more-protests-after-clashes-erupt-across-beirut-over-groups-arms/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
