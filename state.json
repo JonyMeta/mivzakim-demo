@@ -604,7 +604,8 @@
   "https://www.ynet.co.il/news/article/sjm9tbmg7g",
   "https://www.ynet.co.il/news/article/rya3kbqlmg",
   "https://www.ynet.co.il/news/article/hycotb7exl",
-  "https://www.ynet.co.il/news/article/ryjv00z7xqg"
+  "https://www.ynet.co.il/news/article/ryjv00z7xqg",
+  "https://www.ynet.co.il/news/article/h1800pgxexl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1165,7 +1166,8 @@
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-shares-clip-of-holocaust-denier-nick-fuentes-saying-israel-will-be-weaker-without-him-as-pm/",
   "https://www.timesofisrael.com/liveblog_entry/yashar-said-set-to-convene-at-7-p-m-hours-before-eisenkots-mandate-expires/",
   "https://www.timesofisrael.com/liveblog_entry/herzog-steinmeier-visit-yad-vashem-during-german-presidents-farewell-visit/",
-  "https://www.timesofisrael.com/liveblog_entry/idf-shares-hamas-bodycam-footage-from-may-2025-showing-group-using-aid-warehouse-as-staging-ground/"
+  "https://www.timesofisrael.com/liveblog_entry/idf-shares-hamas-bodycam-footage-from-may-2025-showing-group-using-aid-warehouse-as-staging-ground/",
+  "https://www.timesofisrael.com/liveblog_entry/houthis-claim-attack-on-riyadhs-faisaliah-tower/"
  ],
  "maariv": [
   "1393456",
@@ -5019,7 +5021,9 @@
   "https://www.israelhayom.co.il/culture/tv/article/22009131",
   "https://www.israelhayom.co.il/forreal/localy/article/22009038",
   "https://www.israelhayom.co.il/news/crime/article/22009133",
-  "https://www.israelhayom.co.il/culture/tv/article/22009272"
+  "https://www.israelhayom.co.il/culture/tv/article/22009272",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22009327",
+  "https://www.israelhayom.co.il/news/politics/article/22009348"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -8372,7 +8376,8 @@
   "https://alquds.com/ar/posts/283167",
   "https://alquds.com/ar/posts/283168",
   "https://alquds.com/ar/posts/283169",
-  "https://alquds.com/ar/posts/283171"
+  "https://alquds.com/ar/posts/283171",
+  "https://alquds.com/ar/posts/283173"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -9518,7 +9523,5 @@
   "https://www.washingtonpost.com/world/2026/12/05/hezbollah-leader-vows-more-protests-after-clashes-erupt-across-beirut-over-groups-arms/",
   "https://www.washingtonpost.com/world/2026/12/06/israel-says-it-killed-senior-hamas-leader-gaza-strike/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
