@@ -5030,7 +5030,9 @@
   "https://www.israelhayom.co.il/news/crime/article/22009133",
   "https://www.israelhayom.co.il/culture/tv/article/22009272",
   "https://www.israelhayom.co.il/tech/tech-news/article/22009327",
-  "https://www.israelhayom.co.il/news/politics/article/22009348"
+  "https://www.israelhayom.co.il/news/politics/article/22009348",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22009462",
+  "https://www.israelhayom.co.il/news/defense/article/22009381"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -6749,7 +6751,8 @@
   "https://www.sadanews.ps/news/359416.html",
   "https://www.sadanews.ps/news/359427.html",
   "https://www.sadanews.ps/news/359431.html",
-  "https://www.sadanews.ps/business/359435.html"
+  "https://www.sadanews.ps/business/359435.html",
+  "https://www.sadanews.ps/news/359443.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -9294,7 +9297,12 @@
   "https://www.aljazeera.net/?t=1796569632",
   "https://www.aljazeera.net/?t=1796569290",
   "https://www.aljazeera.net/?t=1796572132",
-  "https://www.aljazeera.net/?t=1796573309"
+  "https://www.aljazeera.net/?t=1796573309",
+  "https://www.aljazeera.net/?t=1796561283",
+  "https://www.aljazeera.net/?t=1796560579",
+  "https://www.aljazeera.net/?t=1796574299",
+  "https://www.aljazeera.net/?t=1796574470",
+  "https://www.aljazeera.net/?t=1796571032"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -9534,7 +9542,5 @@
   "https://www.washingtonpost.com/world/2026/12/05/hezbollah-leader-vows-more-protests-after-clashes-erupt-across-beirut-over-groups-arms/",
   "https://www.washingtonpost.com/world/2026/12/06/israel-says-it-killed-senior-hamas-leader-gaza-strike/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
