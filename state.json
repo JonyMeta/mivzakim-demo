@@ -1195,7 +1195,9 @@
   "https://www.timesofisrael.com/liveblog_entry/bennett-claims-he-never-hid-netanyahu-talks-from-eisenkot-says-six-lawmakers-defection-wasnt-easy/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-vows-to-broaden-emergency-government-says-door-remains-open-to-likud-and-haredi-parties/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-draws-allies-support-and-right-wing-condemnations-after-announcing-he-can-form-government/",
-  "https://www.timesofisrael.com/liveblog_entry/eisenkot-accuses-outgoing-leadership-of-undermining-democracy-exploiting-national-security-to-cling-to-power/"
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-accuses-outgoing-leadership-of-undermining-democracy-exploiting-national-security-to-cling-to-power/",
+  "https://www.timesofisrael.com/liveblog_entry/likud-eisenkot-chose-coalition-controlled-by-terrorism-supporters-unity-is-the-only-answer/",
+  "https://www.timesofisrael.com/liveblog_entry/us-military-says-it-struck-tanker-in-gulf-of-oman-that-tried-to-break-blockade-on-iran/"
  ],
  "maariv": [
   "1393456",
@@ -6256,7 +6258,8 @@
   "https://www.calcalist.co.il/local_news/article/b1msf3ze7e",
   "https://www.calcalist.co.il/local_news/article/b1hlrgqg7g",
   "https://www.calcalist.co.il/local_news/article/bycaon7lmg",
-  "https://www.calcalist.co.il/local_news/article/bya7d4xgxl"
+  "https://www.calcalist.co.il/local_news/article/bya7d4xgxl",
+  "https://www.calcalist.co.il/local_news/article/hysskhxxmx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -7289,7 +7292,8 @@
   "https://www.wattan.net/ar/news/503524.html",
   "https://www.wattan.net/ar/news/503525.html",
   "https://www.wattan.net/ar/news/503526.html",
-  "https://www.wattan.net/ar/news/503527.html"
+  "https://www.wattan.net/ar/news/503527.html",
+  "https://www.wattan.net/ar/news/503528.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -9769,7 +9773,8 @@
   "https://www.washingtonpost.com/national-security/2026/12/04/us-military-jet-goes-down-near-iran-pilot-is-safely-rescued/",
   "https://www.washingtonpost.com/world/2026/12/05/ai-is-connecting-names-faces-across-patchwork-holocaust-records/",
   "https://www.washingtonpost.com/world/2026/12/05/hezbollah-leader-vows-more-protests-after-clashes-erupt-across-beirut-over-groups-arms/",
-  "https://www.washingtonpost.com/world/2026/12/06/israel-says-it-killed-senior-hamas-leader-gaza-strike/"
+  "https://www.washingtonpost.com/world/2026/12/06/israel-says-it-killed-senior-hamas-leader-gaza-strike/",
+  "https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/"
  ],
  "_racha": {}
 }
