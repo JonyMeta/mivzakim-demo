@@ -2709,7 +2709,8 @@
   "e255fd3312c42a10VgnVCM100000830b320aRCRD",
   "44482c2383c42a10VgnVCM100000830b320aRCRD",
   "b5bdc3cc83c42a10VgnVCM200000650a10acRCRD",
-  "dacfc3cc83c42a10VgnVCM200000650a10acRCRD"
+  "dacfc3cc83c42a10VgnVCM200000650a10acRCRD",
+  "e8cd9096f4c42a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -5605,7 +5606,8 @@
   "1001566492",
   "1001566428",
   "1001566455",
-  "1001566459"
+  "1001566459",
+  "1001566489"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -9516,5 +9518,7 @@
   "https://www.washingtonpost.com/world/2026/12/05/hezbollah-leader-vows-more-protests-after-clashes-erupt-across-beirut-over-groups-arms/",
   "https://www.washingtonpost.com/world/2026/12/06/israel-says-it-killed-senior-hamas-leader-gaza-strike/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
