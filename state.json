@@ -5470,7 +5470,13 @@
   "https://www.israelhayom.co.il/culture/tv/article/22012301",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22012881",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22013062",
-  "https://www.israelhayom.co.il/news/politics/article/22013043"
+  "https://www.israelhayom.co.il/news/politics/article/22013043",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22013137",
+  "https://www.israelhayom.co.il/news/politics/article/22013110",
+  "https://www.israelhayom.co.il/forreal/localy/article/22013108",
+  "https://www.israelhayom.co.il/food/recipes/article/22013070",
+  "https://www.israelhayom.co.il/news/politics/article/22013289",
+  "https://www.israelhayom.co.il/sport/offside/article/22013160"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -6670,7 +6676,9 @@
   "https://www.calcalist.co.il/local_news/article/h1ouhwvxqe",
   "https://www.calcalist.co.il/conferences/article/rjiicznl7e",
   "https://www.calcalist.co.il/article/hkexvzvemg",
-  "https://www.calcalist.co.il/conferences/article/rjmrfzvlxg"
+  "https://www.calcalist.co.il/conferences/article/rjmrfzvlxg",
+  "https://www.calcalist.co.il/world_news/article/byqkr11ne7e",
+  "https://www.calcalist.co.il/conferences/article/h1sbkmnl7g"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -7083,7 +7091,8 @@
   "2026-12-07 11:13 מהפכה בשירותים החשאיים הגרמניים: היתר לפעולות אקטיביות בנוסח המוסד הישראלי",
   "2026-12-07 11:22 הצלם מיכה בר-עם, חתן פרס ישראל, הלך לעולמו בגיל 96",
   "2026-12-07 11:57 בכיר איראני: אין הבדל בין נתניהו לאיזנקוט, חילופי שלטון לא ישנו את מהות המדיניות בישראל",
-  "2026-12-07 12:42 איזנקוט הודיע גם ליו\"ר הכנסת כי עלה בידו להרכיב ממשלה, הצבעה תתקיים בכנסת בתוך ימים"
+  "2026-12-07 12:42 איזנקוט הודיע גם ליו\"ר הכנסת כי עלה בידו להרכיב ממשלה, הצבעה תתקיים בכנסת בתוך ימים",
+  "2026-12-07 13:02 הרצוג: \"יש להמשיך לפעול להרחבת הממשלה, אני מודע לסערת הרגשות אצל חלק מהאזרחים\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -7358,7 +7367,8 @@
   "https://www.sadanews.ps/news/359580.html",
   "https://www.sadanews.ps/articles/359598.html",
   "https://www.sadanews.ps/news/359602.html",
-  "https://www.sadanews.ps/business/359606.html"
+  "https://www.sadanews.ps/business/359606.html",
+  "https://www.sadanews.ps/business/359610.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -9221,7 +9231,11 @@
   "https://alquds.com/ar/posts/283453",
   "https://alquds.com/ar/posts/283454",
   "https://alquds.com/ar/posts/283456",
-  "https://alquds.com/ar/community/5085"
+  "https://alquds.com/ar/community/5085",
+  "https://alquds.com/ar/posts/283457",
+  "https://alquds.com/ar/posts/283458",
+  "https://alquds.com/ar/posts/283460",
+  "https://alquds.com/ar/community/5087"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -10254,7 +10268,11 @@
   "https://www.aljazeera.net/?t=1796637396",
   "https://www.aljazeera.net/?t=1796634317",
   "https://www.aljazeera.net/?t=1796632008",
-  "https://www.aljazeera.net/?t=1796632908"
+  "https://www.aljazeera.net/?t=1796632908",
+  "https://www.aljazeera.net/?t=1796631941",
+  "https://www.aljazeera.net/?t=1796474006",
+  "https://www.aljazeera.net/?t=1796639769",
+  "https://www.aljazeera.net/?t=1796636222"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -10517,7 +10535,8 @@
   "https://www.washingtonpost.com/world/2026/12/05/hezbollah-leader-vows-more-protests-after-clashes-erupt-across-beirut-over-groups-arms/",
   "https://www.washingtonpost.com/world/2026/12/06/israel-says-it-killed-senior-hamas-leader-gaza-strike/",
   "https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/",
-  "https://www.washingtonpost.com/world/2026/12/06/iran-ends-legal-limbo-women-who-use-motorcycles/"
+  "https://www.washingtonpost.com/world/2026/12/06/iran-ends-legal-limbo-women-who-use-motorcycles/",
+  "https://www.washingtonpost.com/national-security/2026/12/07/iran-war-needs-independent-probe-similar-911-commission-senate-democrats-say/"
  ],
  "_racha": {}
 }
