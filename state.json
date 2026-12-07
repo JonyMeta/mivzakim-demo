@@ -638,7 +638,9 @@
   "https://www.ynet.co.il/news/article/bjks0uxxqg",
   "https://www.ynet.co.il/news/article/sy7irfxgmx",
   "https://www.ynet.co.il/news/article/s1que9mxmg",
-  "https://www.ynet.co.il/news/article/hyt6do7xql"
+  "https://www.ynet.co.il/news/article/hyt6do7xql",
+  "https://www.ynet.co.il/news/article/bkiyzhxl7x",
+  "https://www.ynet.co.il/news/article/byzlmhxlmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5529,7 +5531,8 @@
   "https://www.jpost.com/israel-news/defense-news/article-917337",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917339",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917338",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917342"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917342",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917344"
  ],
  "globes": [
   "1001565252",
@@ -5865,7 +5868,9 @@
   "1001566473",
   "1001566430",
   "1001566471",
-  "1001566485"
+  "1001566485",
+  "1001566450",
+  "1001566433"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -7437,7 +7442,8 @@
   "https://www.wattan.net/ar/news/503530.html",
   "https://www.wattan.net/ar/news/503531.html",
   "https://www.wattan.net/ar/news/503532.html",
-  "https://www.wattan.net/ar/news/503533.html"
+  "https://www.wattan.net/ar/news/503533.html",
+  "https://www.wattan.net/ar/news/503534.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -10021,7 +10027,5 @@
   "https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/",
   "https://www.washingtonpost.com/world/2026/12/06/iran-ends-legal-limbo-women-who-use-motorcycles/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
