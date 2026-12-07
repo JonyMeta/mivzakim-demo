@@ -1839,7 +1839,8 @@
   "1396140",
   "1396156",
   "1396159",
-  "1396167"
+  "1396167",
+  "1396170"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -2957,7 +2958,8 @@
   "a6d256b39cf42a10VgnVCM200000650a10acRCRD",
   "68741f753df42a10VgnVCM200000650a10acRCRD",
   "72731f753df42a10VgnVCM200000650a10acRCRD",
-  "246245515df42a10VgnVCM100000830b320aRCRD"
+  "246245515df42a10VgnVCM100000830b320aRCRD",
+  "a009e165def42a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -5436,7 +5438,19 @@
   "https://www.israelhayom.co.il/culture/art/article/22012347",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22012170",
   "https://www.israelhayom.co.il/news/politics/article/22012417",
-  "https://www.israelhayom.co.il/forreal/global/article/22012572"
+  "https://www.israelhayom.co.il/forreal/global/article/22012572",
+  "https://www.israelhayom.co.il/culture/music/article/22012610",
+  "https://www.israelhayom.co.il/news/crime/article/22012549",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22012676",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22012448",
+  "https://www.israelhayom.co.il/culture/tv/article/22012465",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22012591",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22012811",
+  "https://www.israelhayom.co.il/news/transportation/article/22012773",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22012588",
+  "https://www.israelhayom.co.il/news/politics/article/22012869",
+  "https://www.israelhayom.co.il/forreal/localy/article/22008958",
+  "https://www.israelhayom.co.il/culture/radio/article/22012829"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -5719,7 +5733,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917351",
   "https://www.jpost.com/israel-news/defense-news/article-917361",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917356",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917360"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917360",
+  "https://www.jpost.com/israel-news/crime-in-israel/article-917370"
  ],
  "globes": [
   "1001565252",
@@ -6622,7 +6637,10 @@
   "https://www.calcalist.co.il/conferences/article/bjzt4e4x7g",
   "https://www.calcalist.co.il/conferences/article/hks3neegqx",
   "https://www.calcalist.co.il/calcalistech/article/skihmm4jql",
-  "https://www.calcalist.co.il/article/r12f3gee7x"
+  "https://www.calcalist.co.il/article/r12f3gee7x",
+  "https://www.calcalist.co.il/calcalistech/article/hjkkwzvgxg",
+  "https://www.calcalist.co.il/article/sk100senlqg",
+  "https://www.calcalist.co.il/conferences/article/r1i6aofeme"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -7306,7 +7324,8 @@
   "https://www.sadanews.ps/business/359565.html",
   "https://www.sadanews.ps/business/359569.html",
   "https://www.sadanews.ps/news/359580.html",
-  "https://www.sadanews.ps/articles/359598.html"
+  "https://www.sadanews.ps/articles/359598.html",
+  "https://www.sadanews.ps/news/359602.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -10318,7 +10337,8 @@
   "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/here-are-5-things-to-know-about-gadi-eisenkot",
   "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/eisenkot-still-has-work-to-do-before-he-can-become-prime-minister",
   "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
-  "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html"
+  "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+  "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
