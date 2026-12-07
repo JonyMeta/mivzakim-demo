@@ -5747,7 +5747,11 @@
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22016667",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22016768",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22016763",
-  "https://www.israelhayom.co.il/tech/article/22016109"
+  "https://www.israelhayom.co.il/tech/article/22016109",
+  "https://www.israelhayom.co.il/news/politics/article/22016857",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22016783",
+  "https://www.israelhayom.co.il/travel/israelisabroad/article/22016881",
+  "https://www.israelhayom.co.il/news/politics/article/22016837"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -7030,7 +7034,7 @@
   "https://www.calcalist.co.il/real-estate/article/sy0zoheexx",
   "https://www.calcalist.co.il/calcalistech/article/ry3nuuegmg"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
