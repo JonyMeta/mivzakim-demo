@@ -660,7 +660,8 @@
   "https://www.ynet.co.il/news/article/skqq6evg7e",
   "https://www.ynet.co.il/news/article/h100clzex7x",
   "https://www.ynet.co.il/news/article/sykjrz4xql",
-  "https://www.ynet.co.il/news/article/byc0egnxmg"
+  "https://www.ynet.co.il/news/article/byc0egnxmg",
+  "https://www.ynet.co.il/news/article/r1ep11zvlxl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1845,7 +1846,8 @@
   "1396167",
   "1396170",
   "1396175",
-  "1396185"
+  "1396185",
+  "1396201"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -3684,7 +3686,9 @@
   "https://www.haaretz.co.il/news/politi/2026-12-07/ty-article/.premium/000001a2-4fca-dee8-a5be-efeee0de0000",
   "https://www.haaretz.co.il/food/hanukkah-recipes/2026-12-07/ty-article-recipe/000001a2-4b07-d919-afbb-dbaf6d9b0000",
   "https://www.haaretz.co.il/food/2026-12-07/ty-article-magazine/000001a2-4af5-dd1f-a9a3-cff7dd7a0000",
-  "https://www.haaretz.co.il/news/politics/2026-12-07/ty-article/.premium/000001a2-4c68-dee8-a5be-ecec0cef0000"
+  "https://www.haaretz.co.il/news/politics/2026-12-07/ty-article/.premium/000001a2-4c68-dee8-a5be-ecec0cef0000",
+  "https://www.haaretz.co.il/gallery/art/2026-12-07/ty-article-magazine/.premium/000001a2-4fac-dbb4-a5bf-ffbe76f60000",
+  "https://www.haaretz.co.il/food/nuritpeled/2026-12-07/ty-article-recipe/000001a2-4b71-dee8-a5be-effddef30000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -6678,9 +6682,12 @@
   "https://www.calcalist.co.il/article/hkexvzvemg",
   "https://www.calcalist.co.il/conferences/article/rjmrfzvlxg",
   "https://www.calcalist.co.il/world_news/article/byqkr11ne7e",
-  "https://www.calcalist.co.il/conferences/article/h1sbkmnl7g"
+  "https://www.calcalist.co.il/conferences/article/h1sbkmnl7g",
+  "https://www.calcalist.co.il/local_news/article/hkoe1gveme",
+  "https://www.calcalist.co.il/local_news/article/hky1xfnlqg",
+  "https://www.calcalist.co.il/article/bkfaezex7e"
  ],
- "_model": "gemini-3.1-flash-lite-preview",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
