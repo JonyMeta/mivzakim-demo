@@ -671,7 +671,8 @@
   "https://www.ynet.co.il/news/article/rjjnmx4exx",
   "https://www.ynet.co.il/news/article/rkuvuq4l7l",
   "https://www.ynet.co.il/news/article/rk5w97vl7e",
-  "https://www.ynet.co.il/news/article/r1mcx4vgqe"
+  "https://www.ynet.co.il/news/article/r1mcx4vgqe",
+  "https://www.ynet.co.il/news/article/sjign4nxxx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1273,7 +1274,8 @@
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-eager-to-replace-mossad-shin-bet-heads-appointed-by-netanyahu-report/",
   "https://www.timesofisrael.com/liveblog_entry/yashars-peretz-leaning-toward-voting-against-eisenkot-government-tropper-expected-to-decide-on-resignation-soon-report/",
   "https://www.timesofisrael.com/liveblog_entry/bank-of-israel-chief-urges-next-government-to-work-against-imposition-of-sanctions/",
-  "https://www.timesofisrael.com/liveblog_entry/democrats-joint-list-lawmakers-seek-repeal-of-nation-state-law-drawing-likud-rebuke/"
+  "https://www.timesofisrael.com/liveblog_entry/democrats-joint-list-lawmakers-seek-repeal-of-nation-state-law-drawing-likud-rebuke/",
+  "https://www.timesofisrael.com/liveblog_entry/yashar-utj-draft-deal-said-to-grant-haredi-party-veto-on-religion-and-state-issues/"
  ],
  "maariv": [
   "1393456",
@@ -3024,7 +3026,8 @@
   "d02fbeb7f7052a10VgnVCM100000830b320aRCRD",
   "9014e42528052a10VgnVCM200000650a10acRCRD",
   "d735e42528052a10VgnVCM200000650a10acRCRD",
-  "c7bdf4f649052a10VgnVCM100000830b320aRCRD"
+  "c7bdf4f649052a10VgnVCM100000830b320aRCRD",
+  "9bfd90714a052a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -5582,7 +5585,11 @@
   "https://www.israelhayom.co.il/sport/offside/article/22014470",
   "https://www.israelhayom.co.il/forreal/paparazzi/article/22014596",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22014617",
-  "https://www.israelhayom.co.il/forreal/localy/article/22014552"
+  "https://www.israelhayom.co.il/forreal/localy/article/22014552",
+  "https://www.israelhayom.co.il/food/food-news/article/22014321",
+  "https://www.israelhayom.co.il/business/article/22014668",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22014540",
+  "https://www.israelhayom.co.il/culture/tv/article/22014518"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -6228,7 +6235,8 @@
   "1001566447",
   "1001566548",
   "1001566552",
-  "1001566554"
+  "1001566554",
+  "1001566558"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -6825,7 +6833,7 @@
   "https://www.calcalist.co.il/calcalistech/article/h1v6h14exl",
   "https://www.calcalist.co.il/market/article/hy3k07eeql"
  ],
- "_model": "gemini-3.6-flash",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -7240,7 +7248,8 @@
   "2026-12-07 13:02 הרצוג: \"יש להמשיך לפעול להרחבת הממשלה, אני מודע לסערת הרגשות אצל חלק מהאזרחים\"",
   "2026-12-07 13:50 כ\"ץ: הצעתי לאיזנקוט רשת ביטחון אם הח\"כים הערבים יסירו את תמיכתם במקרה של תקיפה באיראן",
   "2026-12-07 14:04 דיווח: הופסקו המגעים למיזוג טסלה ו-SpaceX",
-  "2026-12-07 14:57 רופא מהנגב נאשם שביצע מעשים מגונים בחיילת: \"הציג את מעשיו כחלק מבדיקה רפואית\""
+  "2026-12-07 14:57 רופא מהנגב נאשם שביצע מעשים מגונים בחיילת: \"הציג את מעשיו כחלק מבדיקה רפואית\"",
+  "2026-12-07 15:22 דיווחים בתימן: סעודיה תקפה אתרים חות'יים בצנעא"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -9436,7 +9445,15 @@
   "https://alquds.com/ar/posts/283505",
   "https://alquds.com/ar/posts/283507",
   "https://alquds.com/ar/community/5091",
-  "https://alquds.com/ar/posts/283517"
+  "https://alquds.com/ar/posts/283517",
+  "https://alquds.com/ar/posts/283510",
+  "https://alquds.com/ar/posts/283509",
+  "https://alquds.com/ar/posts/283511",
+  "https://alquds.com/ar/posts/283515",
+  "https://alquds.com/ar/posts/283514",
+  "https://alquds.com/ar/posts/283513",
+  "https://alquds.com/ar/posts/283512",
+  "https://alquds.com/ar/community/5092"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -10779,7 +10796,5 @@
   "https://www.washingtonpost.com/world/2026/12/06/iran-ends-legal-limbo-women-who-use-motorcycles/",
   "https://www.washingtonpost.com/national-security/2026/12/07/iran-war-needs-independent-probe-similar-911-commission-senate-democrats-say/"
  ],
- "_racha": {
-  "Traducción: falló": 7
- }
+ "_racha": {}
 }
