@@ -3521,7 +3521,24 @@
   "https://www.haaretz.co.il/opinions/editorial-articles/2026-12-07/ty-article-opinion/000001a2-4c42-dee8-a5be-eceede1b0000",
   "https://www.haaretz.co.il/opinions/caricatures/2026-12-07/ty-article-opinion/000001a2-4ce2-d3d1-a3a3-effa39580000",
   "https://www.haaretz.co.il/news/dailynews/2026-12-07/ty-article-live/000001a2-4d63-d1ea-abaa-cf7f65690000",
-  "https://www.haaretz.co.il/sport/world-soccer/2026-12-07/ty-article/000001a2-4d57-dbb4-a5bf-fd5f5eae0000"
+  "https://www.haaretz.co.il/sport/world-soccer/2026-12-07/ty-article/000001a2-4d57-dbb4-a5bf-fd5f5eae0000",
+  "https://www.haaretz.co.il/sport/nba/2026-12-07/ty-article/000001a2-4e74-dbb4-a5bf-fe7e4df40000",
+  "https://www.haaretz.co.il/food/street-food-review/2026-12-07/ty-article-review/.highlight/000001a2-407d-dbe4-a3bb-617f1eaf0000",
+  "https://www.haaretz.co.il/opinions/2026-12-07/ty-article-opinion/.premium/000001a2-4c59-d3d1-a3a3-ef5b01d20000",
+  "https://www.haaretz.co.il/opinions/2026-12-07/ty-article-opinion/.premium/000001a2-4c60-d276-abae-dff3d34b0000",
+  "https://www.haaretz.co.il/opinions/2026-12-07/ty-article-opinion/.premium/000001a2-4b25-d1ea-abaa-cb7db77e0000",
+  "https://www.haaretz.co.il/opinions/2026-12-07/ty-article-opinion/.highlight/000001a2-4c6d-d276-abae-dfff20260000",
+  "https://www.haaretz.co.il/health/hadarkosher/2026-12-07/ty-article-magazine/.premium/000001a2-3693-df92-a1ff-77ff49fe0000",
+  "https://www.haaretz.co.il/gallery/literature/2026-12-07/ty-article-magazine/.premium/000001a2-1ba9-d29a-adb6-5ff97af20000",
+  "https://www.haaretz.co.il/gallery/television/guide/2026-12-07/ty-article/.premium/000001a2-4b78-dec8-a3ff-ebff82f80000",
+  "https://www.haaretz.co.il/family/modernlove/2026-12-07/ty-article-magazine/.premium/000001a2-3b74-d4e3-a3a6-fb7f433e0000",
+  "https://www.haaretz.co.il/news/politi/2026-12-07/ty-article/.highlight/000001a2-4d35-d3d1-a3a3-ef3f74800000",
+  "https://www.haaretz.co.il/news/politi/2026-12-07/ty-article/.premium/000001a2-4d3b-d3d1-a3a3-ef3b60260000",
+  "https://www.haaretz.co.il/news/politi/2026-12-07/ty-article/.premium/000001a2-4bd3-d276-abae-dbd3985c0000",
+  "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-07/ty-article/.highlight/000001a2-4d26-dbb4-a5bf-fd3efd010000",
+  "https://www.haaretz.co.il/news/politi/2026-12-07/ty-article/.premium/000001a2-4b77-dbb4-a5bf-fb7f8dc30000",
+  "https://www.haaretz.co.il/news/politics/2026-12-07/ty-article/.premium/000001a2-4cf0-d3d1-a3a3-effa01060000",
+  "https://www.haaretz.co.il/news/law/netanyahutrial/2026-12-07/ty-article-magazine/.premium/000001a2-3bbc-da52-a3e7-ffbd59e80000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -5233,7 +5250,8 @@
   "https://www.israelhayom.co.il/news/welfare/article/22011123",
   "https://www.israelhayom.co.il/business/consumers/article/22011138",
   "https://www.israelhayom.co.il/weather/article/22011155",
-  "https://www.israelhayom.co.il/news/world-news/other/article/22011163"
+  "https://www.israelhayom.co.il/news/world-news/other/article/22011163",
+  "https://www.israelhayom.co.il/news/defense/article/22010688"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -5844,7 +5862,8 @@
   "1001566448",
   "1001566475",
   "1001566473",
-  "1001566430"
+  "1001566430",
+  "1001566471"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -6363,7 +6382,12 @@
   "https://www.calcalist.co.il/local_news/article/b1hlrgqg7g",
   "https://www.calcalist.co.il/local_news/article/bycaon7lmg",
   "https://www.calcalist.co.il/local_news/article/bya7d4xgxl",
-  "https://www.calcalist.co.il/local_news/article/hysskhxxmx"
+  "https://www.calcalist.co.il/local_news/article/hysskhxxmx",
+  "https://www.calcalist.co.il/market/article/s108u7qxqx",
+  "https://www.calcalist.co.il/local_news/article/hkt11p4ql7l",
+  "https://www.calcalist.co.il/local_news/article/sj6wfbxgxl",
+  "https://www.calcalist.co.il/calcalistech/article/sjklz7mgxx",
+  "https://www.calcalist.co.il/calcalistech/article/0j357ejyd"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
