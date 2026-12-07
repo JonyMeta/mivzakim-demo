@@ -659,7 +659,8 @@
   "https://www.ynet.co.il/news/article/h1mp8xvg7e",
   "https://www.ynet.co.il/news/article/skqq6evg7e",
   "https://www.ynet.co.il/news/article/h100clzex7x",
-  "https://www.ynet.co.il/news/article/sykjrz4xql"
+  "https://www.ynet.co.il/news/article/sykjrz4xql",
+  "https://www.ynet.co.il/news/article/byc0egnxmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2970,7 +2971,8 @@
   "a123ae70dc802a10VgnVCM100000700a10acRCRD",
   "6d44bcae41052a10VgnVCM100000830b320aRCRD",
   "a5d925c9ddf42a10VgnVCM200000650a10acRCRD",
-  "c854bcae41052a10VgnVCM100000830b320aRCRD"
+  "c854bcae41052a10VgnVCM100000830b320aRCRD",
+  "fcb425c9ddf42a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -3681,7 +3683,8 @@
   "https://www.haaretz.co.il/opinions/2026-12-07/ty-article-opinion/.premium/000001a2-4ba6-dbb4-a5bf-fbbe06260000",
   "https://www.haaretz.co.il/news/politi/2026-12-07/ty-article/.premium/000001a2-4fca-dee8-a5be-efeee0de0000",
   "https://www.haaretz.co.il/food/hanukkah-recipes/2026-12-07/ty-article-recipe/000001a2-4b07-d919-afbb-dbaf6d9b0000",
-  "https://www.haaretz.co.il/food/2026-12-07/ty-article-magazine/000001a2-4af5-dd1f-a9a3-cff7dd7a0000"
+  "https://www.haaretz.co.il/food/2026-12-07/ty-article-magazine/000001a2-4af5-dd1f-a9a3-cff7dd7a0000",
+  "https://www.haaretz.co.il/news/politics/2026-12-07/ty-article/.premium/000001a2-4c68-dee8-a5be-ecec0cef0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -6102,7 +6105,8 @@
   "1001566533",
   "1001566511",
   "1001566536",
-  "1001566540"
+  "1001566540",
+  "1001566544"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -6664,7 +6668,9 @@
   "https://www.calcalist.co.il/conferences/article/hk0b4b4gxg",
   "https://www.calcalistech.com/ctechnews/article/hjknv11exql",
   "https://www.calcalist.co.il/local_news/article/h1ouhwvxqe",
-  "https://www.calcalist.co.il/conferences/article/rjiicznl7e"
+  "https://www.calcalist.co.il/conferences/article/rjiicznl7e",
+  "https://www.calcalist.co.il/article/hkexvzvemg",
+  "https://www.calcalist.co.il/conferences/article/rjmrfzvlxg"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
