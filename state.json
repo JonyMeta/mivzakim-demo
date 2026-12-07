@@ -3005,7 +3005,9 @@
   "ba47b34655052a10VgnVCM200000650a10acRCRD",
   "6ec3092842052a10VgnVCM100000830b320aRCRD",
   "86a0402f56052a10VgnVCM100000830b320aRCRD",
-  "b7441d61d9b42a10VgnVCM100000830b320aRCRD"
+  "b7441d61d9b42a10VgnVCM100000830b320aRCRD",
+  "82fb473332b42a10VgnVCM100000830b320aRCRD",
+  "19f0465456052a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -6181,7 +6183,8 @@
   "1001566545",
   "1001566447",
   "1001566548",
-  "1001566552"
+  "1001566552",
+  "1001566554"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -6763,7 +6766,8 @@
   "https://www.calcalist.co.il/article/hjggjmnlme",
   "https://www.calcalist.co.il/conferences/article/rjyx0mnx7l",
   "https://www.calcalist.co.il/market/article/h11ktmve7l",
-  "https://www.calcalist.co.il/conferences/article/rjmyz7nlmx"
+  "https://www.calcalist.co.il/conferences/article/rjmyz7nlmx",
+  "https://www.calcalist.co.il/market/article/hkiyxxegxe"
  ],
  "_model": "gemini-3.6-flash",
  "kan": [
@@ -9354,7 +9358,14 @@
   "https://alquds.com/ar/posts/283482",
   "https://alquds.com/ar/posts/283485",
   "https://alquds.com/ar/posts/283486",
-  "https://alquds.com/ar/posts/283487"
+  "https://alquds.com/ar/posts/283487",
+  "https://alquds.com/ar/posts/283488",
+  "https://alquds.com/ar/posts/283489",
+  "https://alquds.com/ar/posts/283490",
+  "https://alquds.com/ar/posts/283491",
+  "https://alquds.com/ar/posts/283492",
+  "https://alquds.com/ar/posts/283493",
+  "https://alquds.com/ar/community/5090"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
