@@ -3134,7 +3134,10 @@
   "e085e7687e152a10VgnVCM200000650a10acRCRD",
   "ab002b27ca152a10VgnVCM100000830b320aRCRD",
   "22d208b63f152a10VgnVCM200000650a10acRCRD",
-  "2e9308b63f152a10VgnVCM200000650a10acRCRD"
+  "2e9308b63f152a10VgnVCM200000650a10acRCRD",
+  "2dd63d59df152a10VgnVCM100000830b320aRCRD",
+  "6b6608b63f152a10VgnVCM200000650a10acRCRD",
+  "5943c68639152a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -7076,7 +7079,8 @@
   "https://www.calcalist.co.il/local_news/article/hy68is4gxg",
   "https://www.calcalist.co.il/real-estate/article/sy0zoheexx",
   "https://www.calcalist.co.il/calcalistech/article/ry3nuuegmg",
-  "https://www.calcalist.co.il/world_news/article/hk3jyf4lxe"
+  "https://www.calcalist.co.il/world_news/article/hk3jyf4lxe",
+  "https://www.calcalist.co.il/local_news/article/byqhziex7g"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -10978,7 +10982,9 @@
   "https://www.aljazeera.net/?t=1796671169",
   "https://www.aljazeera.net/?t=1796660226",
   "https://www.aljazeera.net/?t=1796672064",
-  "https://www.aljazeera.net/?t=1796669947"
+  "https://www.aljazeera.net/?t=1796669947",
+  "https://www.aljazeera.net/?t=1796664765",
+  "https://www.aljazeera.net/?t=1796670035"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
