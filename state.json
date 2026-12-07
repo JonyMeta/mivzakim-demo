@@ -1254,7 +1254,8 @@
   "https://www.timesofisrael.com/liveblog_entry/yashar-herzogs-office-deny-katzs-claim-eisenkot-rushed-formation-of-government-to-block-iran-strike/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-formally-notifies-knesset-speaker-he-has-formed-government-paving-way-for-swearing-in-within-a-week-report/",
   "https://www.timesofisrael.com/liveblog_entry/iran-it-makes-no-difference-to-us-who-becomes-israels-leader/",
-  "https://www.timesofisrael.com/liveblog_entry/off-duty-idf-soldier-indicted-for-opening-fire-on-palestinians-in-west-bank-village/"
+  "https://www.timesofisrael.com/liveblog_entry/off-duty-idf-soldier-indicted-for-opening-fire-on-palestinians-in-west-bank-village/",
+  "https://www.timesofisrael.com/liveblog_entry/knesset-panel-advances-legislation-to-repeal-changes-to-judicial-selection-committee/"
  ],
  "maariv": [
   "1393456",
@@ -5483,7 +5484,13 @@
   "https://www.israelhayom.co.il/forreal/localy/article/22013108",
   "https://www.israelhayom.co.il/food/recipes/article/22013070",
   "https://www.israelhayom.co.il/news/politics/article/22013289",
-  "https://www.israelhayom.co.il/sport/offside/article/22013160"
+  "https://www.israelhayom.co.il/sport/offside/article/22013160",
+  "https://www.israelhayom.co.il/news/politics/article/22013182",
+  "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22013468",
+  "https://www.israelhayom.co.il/culture/music/article/22013049",
+  "https://www.israelhayom.co.il/culture/films/article/22013242",
+  "https://www.israelhayom.co.il/news/crime/article/22013403",
+  "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22013374"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -6119,7 +6126,9 @@
   "1001566511",
   "1001566536",
   "1001566540",
-  "1001566544"
+  "1001566544",
+  "1001566545",
+  "1001566447"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -6688,9 +6697,11 @@
   "https://www.calcalist.co.il/conferences/article/h1sbkmnl7g",
   "https://www.calcalist.co.il/local_news/article/hkoe1gveme",
   "https://www.calcalist.co.il/local_news/article/hky1xfnlqg",
-  "https://www.calcalist.co.il/article/bkfaezex7e"
+  "https://www.calcalist.co.il/article/bkfaezex7e",
+  "https://www.calcalist.co.il/market/article/s1uynmnxme",
+  "https://www.calcalist.co.il/conferences/article/s1ybqzvl7e"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -7819,7 +7830,8 @@
   "https://www.wattan.net/ar/news/503572.html",
   "https://www.wattan.net/ar/news/503573.html",
   "https://www.wattan.net/ar/news/503575.html",
-  "https://www.wattan.net/ar/news/503576.html"
+  "https://www.wattan.net/ar/news/503576.html",
+  "https://www.wattan.net/ar/news/503578.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -9245,7 +9257,10 @@
   "https://alquds.com/ar/posts/283457",
   "https://alquds.com/ar/posts/283458",
   "https://alquds.com/ar/posts/283460",
-  "https://alquds.com/ar/community/5087"
+  "https://alquds.com/ar/community/5087",
+  "https://alquds.com/ar/posts/283463",
+  "https://alquds.com/ar/posts/283465",
+  "https://alquds.com/ar/posts/283467"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
