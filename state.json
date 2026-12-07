@@ -6660,7 +6660,8 @@
   "https://www.calcalist.co.il/conferences/article/rkxpzwvxxe",
   "https://www.calcalist.co.il/conferences/article/hk0b4b4gxg",
   "https://www.calcalistech.com/ctechnews/article/hjknv11exql",
-  "https://www.calcalist.co.il/local_news/article/h1ouhwvxqe"
+  "https://www.calcalist.co.il/local_news/article/h1ouhwvxqe",
+  "https://www.calcalist.co.il/conferences/article/rjiicznl7e"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -7072,7 +7073,8 @@
   "2026-12-07 11:12 ב\"ישר\" משיבים לכ\"ץ: הוא משקר. איזנקוט הודיע לנתניהו וטראמפ כי יתמוך בפעולה צבאית באיראן",
   "2026-12-07 11:13 מהפכה בשירותים החשאיים הגרמניים: היתר לפעולות אקטיביות בנוסח המוסד הישראלי",
   "2026-12-07 11:22 הצלם מיכה בר-עם, חתן פרס ישראל, הלך לעולמו בגיל 96",
-  "2026-12-07 11:57 בכיר איראני: אין הבדל בין נתניהו לאיזנקוט, חילופי שלטון לא ישנו את מהות המדיניות בישראל"
+  "2026-12-07 11:57 בכיר איראני: אין הבדל בין נתניהו לאיזנקוט, חילופי שלטון לא ישנו את מהות המדיניות בישראל",
+  "2026-12-07 12:42 איזנקוט הודיע גם ליו\"ר הכנסת כי עלה בידו להרכיב ממשלה, הצבעה תתקיים בכנסת בתוך ימים"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -7346,7 +7348,8 @@
   "https://www.sadanews.ps/business/359569.html",
   "https://www.sadanews.ps/news/359580.html",
   "https://www.sadanews.ps/articles/359598.html",
-  "https://www.sadanews.ps/news/359602.html"
+  "https://www.sadanews.ps/news/359602.html",
+  "https://www.sadanews.ps/business/359606.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -7785,7 +7788,8 @@
   "https://www.wattan.net/ar/news/503569.html",
   "https://www.wattan.net/ar/news/503571.html",
   "https://www.wattan.net/ar/news/503572.html",
-  "https://www.wattan.net/ar/news/503573.html"
+  "https://www.wattan.net/ar/news/503573.html",
+  "https://www.wattan.net/ar/news/503575.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -9202,7 +9206,12 @@
   "https://alquds.com/ar/posts/283448",
   "https://alquds.com/ar/posts/283449",
   "https://alquds.com/ar/posts/283450",
-  "https://alquds.com/ar/posts/283451"
+  "https://alquds.com/ar/posts/283451",
+  "https://alquds.com/ar/posts/283452",
+  "https://alquds.com/ar/posts/283453",
+  "https://alquds.com/ar/posts/283454",
+  "https://alquds.com/ar/posts/283456",
+  "https://alquds.com/ar/community/5085"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -10233,7 +10242,9 @@
   "https://www.aljazeera.net/?t=1796633788",
   "https://www.aljazeera.net/?t=1795611989",
   "https://www.aljazeera.net/?t=1796637396",
-  "https://www.aljazeera.net/?t=1796634317"
+  "https://www.aljazeera.net/?t=1796634317",
+  "https://www.aljazeera.net/?t=1796632008",
+  "https://www.aljazeera.net/?t=1796632908"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
