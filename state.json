@@ -669,7 +669,8 @@
   "https://www.ynet.co.il/news/article/b1ed3gelqx",
   "https://www.ynet.co.il/news/article/ryzzwxvxxl",
   "https://www.ynet.co.il/news/article/rjjnmx4exx",
-  "https://www.ynet.co.il/news/article/rkuvuq4l7l"
+  "https://www.ynet.co.il/news/article/rkuvuq4l7l",
+  "https://www.ynet.co.il/news/article/rk5w97vl7e"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1270,7 +1271,8 @@
   "https://www.timesofisrael.com/liveblog_entry/residents-evacuated-after-a-suspicious-package-was-sent-to-a-uk-military-barracks/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-eager-to-replace-mossad-shin-bet-heads-appointed-by-netanyahu-report/",
   "https://www.timesofisrael.com/liveblog_entry/yashars-peretz-leaning-toward-voting-against-eisenkot-government-tropper-expected-to-decide-on-resignation-soon-report/",
-  "https://www.timesofisrael.com/liveblog_entry/bank-of-israel-chief-urges-next-government-to-work-against-imposition-of-sanctions/"
+  "https://www.timesofisrael.com/liveblog_entry/bank-of-israel-chief-urges-next-government-to-work-against-imposition-of-sanctions/",
+  "https://www.timesofisrael.com/liveblog_entry/democrats-joint-list-lawmakers-seek-repeal-of-nation-state-law-drawing-likud-rebuke/"
  ],
  "maariv": [
   "1393456",
@@ -1870,7 +1872,9 @@
   "1396217",
   "1396221",
   "1396226",
-  "1396231"
+  "1396231",
+  "1396240",
+  "1396243"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -3010,7 +3014,10 @@
   "b7441d61d9b42a10VgnVCM100000830b320aRCRD",
   "82fb473332b42a10VgnVCM100000830b320aRCRD",
   "19f0465456052a10VgnVCM200000650a10acRCRD",
-  "e77cbeb7f7052a10VgnVCM100000830b320aRCRD"
+  "e77cbeb7f7052a10VgnVCM100000830b320aRCRD",
+  "f74d77f835052a10VgnVCM100000830b320aRCRD",
+  "40c297b794052a10VgnVCM100000830b320aRCRD",
+  "d02fbeb7f7052a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -7475,7 +7482,8 @@
   "https://www.sadanews.ps/news/359618.html",
   "https://www.sadanews.ps/news/359622.html",
   "https://www.sadanews.ps/news/359626.html",
-  "https://www.sadanews.ps/business/359630.html"
+  "https://www.sadanews.ps/business/359630.html",
+  "https://www.sadanews.ps/business/359634.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -9381,7 +9389,9 @@
   "https://alquds.com/ar/posts/283494",
   "https://alquds.com/ar/posts/283496",
   "https://alquds.com/ar/posts/283495",
-  "https://alquds.com/ar/posts/283497"
+  "https://alquds.com/ar/posts/283497",
+  "https://alquds.com/ar/posts/283498",
+  "https://alquds.com/ar/posts/283499"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -10707,7 +10717,5 @@
   "https://www.washingtonpost.com/world/2026/12/06/iran-ends-legal-limbo-women-who-use-motorcycles/",
   "https://www.washingtonpost.com/national-security/2026/12/07/iran-war-needs-independent-probe-similar-911-commission-senate-democrats-say/"
  ],
- "_racha": {
-  "Traducción: falló": 1
- }
+ "_racha": {}
 }
