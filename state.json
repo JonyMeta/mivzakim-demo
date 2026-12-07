@@ -6395,7 +6395,8 @@
   "https://www.calcalist.co.il/local_news/article/sj6wfbxgxl",
   "https://www.calcalist.co.il/calcalistech/article/sjklz7mgxx",
   "https://www.calcalist.co.il/calcalistech/article/0j357ejyd",
-  "https://www.calcalist.co.il/calcalistech/article/sjmqqmmgmg"
+  "https://www.calcalist.co.il/calcalistech/article/sjmqqmmgmg",
+  "https://www.calcalist.co.il/market/article/skfp2mmgqx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -8789,7 +8790,8 @@
   "https://alquds.com/ar/posts/283326",
   "https://alquds.com/ar/posts/283335",
   "https://alquds.com/ar/posts/283336",
-  "https://alquds.com/ar/posts/283338"
+  "https://alquds.com/ar/posts/283338",
+  "https://alquds.com/ar/posts/283342"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
