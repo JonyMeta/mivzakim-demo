@@ -1778,7 +1778,8 @@
   "1396040",
   "1396041",
   "1396042",
-  "1396043"
+  "1396043",
+  "1396044"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -5863,7 +5864,8 @@
   "1001566475",
   "1001566473",
   "1001566430",
-  "1001566471"
+  "1001566471",
+  "1001566485"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -6387,7 +6389,8 @@
   "https://www.calcalist.co.il/local_news/article/hkt11p4ql7l",
   "https://www.calcalist.co.il/local_news/article/sj6wfbxgxl",
   "https://www.calcalist.co.il/calcalistech/article/sjklz7mgxx",
-  "https://www.calcalist.co.il/calcalistech/article/0j357ejyd"
+  "https://www.calcalist.co.il/calcalistech/article/0j357ejyd",
+  "https://www.calcalist.co.il/calcalistech/article/sjmqqmmgmg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -8779,7 +8782,8 @@
   "https://alquds.com/ar/posts/283322",
   "https://alquds.com/ar/posts/283326",
   "https://alquds.com/ar/posts/283335",
-  "https://alquds.com/ar/posts/283336"
+  "https://alquds.com/ar/posts/283336",
+  "https://alquds.com/ar/posts/283338"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -10017,5 +10021,7 @@
   "https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/",
   "https://www.washingtonpost.com/world/2026/12/06/iran-ends-legal-limbo-women-who-use-motorcycles/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
