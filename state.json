@@ -3000,7 +3000,8 @@
   "4ab5c4e583052a10VgnVCM100000830b320aRCRD",
   "0de897b794052a10VgnVCM100000830b320aRCRD",
   "852597b794052a10VgnVCM100000830b320aRCRD",
-  "ba47b34655052a10VgnVCM200000650a10acRCRD"
+  "ba47b34655052a10VgnVCM200000650a10acRCRD",
+  "6ec3092842052a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -6749,9 +6750,10 @@
   "https://www.calcalist.co.il/article/rj68ag4gxx",
   "https://www.calcalist.co.il/market/article/syapam4gxl",
   "https://www.calcalist.co.il/article/hjggjmnlme",
-  "https://www.calcalist.co.il/conferences/article/rjyx0mnx7l"
+  "https://www.calcalist.co.il/conferences/article/rjyx0mnx7l",
+  "https://www.calcalist.co.il/market/article/h11ktmve7l"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -7443,7 +7445,9 @@
   "https://www.sadanews.ps/business/359606.html",
   "https://www.sadanews.ps/business/359610.html",
   "https://www.sadanews.ps/news/359614.html",
-  "https://www.sadanews.ps/news/359618.html"
+  "https://www.sadanews.ps/news/359618.html",
+  "https://www.sadanews.ps/news/359622.html",
+  "https://www.sadanews.ps/news/359626.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -7892,7 +7896,8 @@
   "https://www.wattan.net/ar/news/503584.html",
   "https://www.wattan.net/ar/news/503585.html",
   "https://www.wattan.net/ar/news/503586.html",
-  "https://www.wattan.net/ar/news/503587.html"
+  "https://www.wattan.net/ar/news/503587.html",
+  "https://www.wattan.net/ar/news/503588.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -10596,7 +10601,8 @@
   "https://www.cnn.com/2026/12/07/middleeast/who-is-gadi-eisenkot-israel-netanyahu-intl",
   "https://www.cnn.com/2026/12/07/business/video/mme-ep59-jordan-investment",
   "https://www.cnn.com/2026/12/07/world/video/baghaei-iran-us-demands-negotiations-intldsk",
-  "https://www.cnn.com/2026/12/07/business/video/mme-digital-economy-and-entrpreneurship"
+  "https://www.cnn.com/2026/12/07/business/video/mme-digital-economy-and-entrpreneurship",
+  "https://www.cnn.com/2026/12/07/world/video/netanyahu-israel-prime-minister-new-government"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
