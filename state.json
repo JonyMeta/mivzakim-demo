@@ -1284,7 +1284,9 @@
   "https://www.timesofisrael.com/liveblog_entry/yashar-utj-draft-deal-said-to-grant-haredi-party-veto-on-religion-and-state-issues/",
   "https://www.timesofisrael.com/liveblog_entry/greece-and-bahrain-announce-un-group-of-friends-for-red-sea-freedom-of-navigation/",
   "https://www.timesofisrael.com/liveblog_entry/iran-nuclear-chief-says-supreme-leader-does-not-allow-nuclear-talks/",
-  "https://www.timesofisrael.com/liveblog_entry/icc-states-adopt-resolution-trying-to-mitigate-or-delay-us-sanctions/"
+  "https://www.timesofisrael.com/liveblog_entry/icc-states-adopt-resolution-trying-to-mitigate-or-delay-us-sanctions/",
+  "https://www.timesofisrael.com/liveblog_entry/breakaway-byachad-mk-says-she-received-threats-invoking-son-killed-on-october-7/",
+  "https://www.timesofisrael.com/liveblog_entry/palestinian-authority-president-meets-syrian-leader-in-jordan/"
  ],
  "maariv": [
   "1393456",
@@ -1898,7 +1900,8 @@
   "1396294",
   "1396300",
   "1396304",
-  "1396308"
+  "1396308",
+  "1396310"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -3059,7 +3062,11 @@
   "0158a68bde052a10VgnVCM200000650a10acRCRD",
   "1aa1acd91e052a10VgnVCM100000830b320aRCRD",
   "d2d9b4f3cd052a10VgnVCM200000650a10acRCRD",
-  "54f1a68bde052a10VgnVCM200000650a10acRCRD"
+  "54f1a68bde052a10VgnVCM200000650a10acRCRD",
+  "b7f742cbee052a10VgnVCM100000830b320aRCRD",
+  "a7178a23af052a10VgnVCM100000830b320aRCRD",
+  "599aa68bde052a10VgnVCM200000650a10acRCRD",
+  "8fc2a9b820152a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -5649,7 +5656,12 @@
   "https://www.israelhayom.co.il/business/article/22015578",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22015376",
   "https://www.israelhayom.co.il/lifestyle/design/article/22015426",
-  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22015520"
+  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22015520",
+  "https://www.israelhayom.co.il/news/law/article/22015584",
+  "https://www.israelhayom.co.il/food/recommendations/article/21879915",
+  "https://www.israelhayom.co.il/news/politics/article/22015816",
+  "https://www.israelhayom.co.il/news/politics/article/22015841",
+  "https://www.israelhayom.co.il/culture/films/article/22014948"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -5940,7 +5952,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917392",
   "https://www.jpost.com/israel-news/article-917395",
   "https://www.jpost.com/israel-news/article-917397",
-  "https://www.jpost.com/israel-news/article-917396"
+  "https://www.jpost.com/israel-news/article-917396",
+  "https://www.jpost.com/israel-news/culture/article-917390"
  ],
  "globes": [
   "1001565252",
@@ -6901,9 +6914,11 @@
   "https://www.calcalist.co.il/market/article/bkai3n4exe",
   "https://www.calcalist.co.il/calcalistech/article/syuhs4vxxl",
   "https://www.calcalist.co.il/local_news/article/rk2yfh4g7e",
-  "https://www.calcalist.co.il/local_news/article/rkfbxh4e7l"
+  "https://www.calcalist.co.il/local_news/article/rkfbxh4e7l",
+  "https://www.calcalist.co.il/local_news/article/hyiafhvexg",
+  "https://www.calcalist.co.il/calcalistech/article/hkau00s4lxg"
  ],
- "_model": "gemini-3.1-flash-lite-preview",
+ "_model": "gemini-3.6-flash",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -7320,7 +7335,8 @@
   "2026-12-07 14:04 דיווח: הופסקו המגעים למיזוג טסלה ו-SpaceX",
   "2026-12-07 14:57 רופא מהנגב נאשם שביצע מעשים מגונים בחיילת: \"הציג את מעשיו כחלק מבדיקה רפואית\"",
   "2026-12-07 15:22 דיווחים בתימן: סעודיה תקפה אתרים חות'יים בצנעא",
-  "2026-12-07 15:27 גורמים ביהדות התורה: \"השאלה היא מתי ניכנס לממשלה ולא אם, מתקרבים לסיכומים סופיים\""
+  "2026-12-07 15:27 גורמים ביהדות התורה: \"השאלה היא מתי ניכנס לממשלה ולא אם, מתקרבים לסיכומים סופיים\"",
+  "2026-12-07 17:05 גבר בשנות ה-70 לחייו נחקר בחשד להסתה לאלימות ואיומים על ח\"כ יאיר גולן"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -9566,7 +9582,9 @@
   "https://alquds.com/ar/posts/283558",
   "https://alquds.com/ar/posts/283559",
   "https://alquds.com/ar/posts/283560",
-  "https://alquds.com/ar/posts/283561"
+  "https://alquds.com/ar/posts/283561",
+  "https://alquds.com/ar/posts/283566",
+  "https://alquds.com/ar/posts/283573"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -10928,6 +10946,6 @@
   "https://www.washingtonpost.com/national-security/2026/12/07/iran-war-needs-independent-probe-similar-911-commission-senate-democrats-say/"
  ],
  "_racha": {
-  "Traducción: falló": 13
+  "Traducción: falló": 14
  }
 }
