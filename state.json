@@ -677,7 +677,8 @@
   "https://www.ynet.co.il/news/article/h1y2q4exml",
   "https://www.ynet.co.il/news/article/rymo3n4l7e",
   "https://www.ynet.co.il/news/article/sjuxfsng7x",
-  "https://www.ynet.co.il/news/article/syu8ebeexe"
+  "https://www.ynet.co.il/news/article/syu8ebeexe",
+  "https://www.ynet.co.il/news/article/b1vtsr4lqg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1896,7 +1897,8 @@
   "1396291",
   "1396294",
   "1396300",
-  "1396304"
+  "1396304",
+  "1396308"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -3055,7 +3057,9 @@
   "99215e0a2ca42a10VgnVCM200000650a10acRCRD",
   "e47dacd91e052a10VgnVCM100000830b320aRCRD",
   "0158a68bde052a10VgnVCM200000650a10acRCRD",
-  "1aa1acd91e052a10VgnVCM100000830b320aRCRD"
+  "1aa1acd91e052a10VgnVCM100000830b320aRCRD",
+  "d2d9b4f3cd052a10VgnVCM200000650a10acRCRD",
+  "54f1a68bde052a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -5644,7 +5648,8 @@
   "https://www.israelhayom.co.il/news/world-news/europe/article/22015553",
   "https://www.israelhayom.co.il/business/article/22015578",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22015376",
-  "https://www.israelhayom.co.il/lifestyle/design/article/22015426"
+  "https://www.israelhayom.co.il/lifestyle/design/article/22015426",
+  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22015520"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -6895,7 +6900,8 @@
   "https://www.calcalist.co.il/calcalistech/article/r1weh74l7x",
   "https://www.calcalist.co.il/market/article/bkai3n4exe",
   "https://www.calcalist.co.il/calcalistech/article/syuhs4vxxl",
-  "https://www.calcalist.co.il/local_news/article/rk2yfh4g7e"
+  "https://www.calcalist.co.il/local_news/article/rk2yfh4g7e",
+  "https://www.calcalist.co.il/local_news/article/rkfbxh4e7l"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -8054,7 +8060,8 @@
   "https://www.wattan.net/ar/news/503594.html",
   "https://www.wattan.net/ar/news/503595.html",
   "https://www.wattan.net/ar/news/503596.html",
-  "https://www.wattan.net/ar/news/503597.html"
+  "https://www.wattan.net/ar/news/503597.html",
+  "https://www.wattan.net/ar/news/503602.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -10646,7 +10653,10 @@
   "https://www.aljazeera.net/?t=1796648517",
   "https://www.aljazeera.net/?t=1796296623",
   "https://www.aljazeera.net/?t=1796649631",
-  "https://www.aljazeera.net/?t=1796642411"
+  "https://www.aljazeera.net/?t=1796642411",
+  "https://www.aljazeera.net/?t=1796655157",
+  "https://www.aljazeera.net/?t=1796646380",
+  "https://www.aljazeera.net/?t=1796654777"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -10918,6 +10928,6 @@
   "https://www.washingtonpost.com/national-security/2026/12/07/iran-war-needs-independent-probe-similar-911-commission-senate-democrats-say/"
  ],
  "_racha": {
-  "Traducción: falló": 12
+  "Traducción: falló": 13
  }
 }
