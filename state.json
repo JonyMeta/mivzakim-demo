@@ -685,7 +685,9 @@
   "https://www.ynet.co.il/news/article/byocjv4gqx",
   "https://www.ynet.co.il/news/article/sywcwwexql",
   "https://www.ynet.co.il/news/article/hyj11bdnxqx",
-  "https://www.ynet.co.il/news/article/Sy1RsPNl7e"
+  "https://www.ynet.co.il/news/article/Sy1RsPNl7e",
+  "https://www.ynet.co.il/news/article/skiql00nxxg",
+  "https://www.ynet.co.il/news/article/hycrsvvxqe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1301,7 +1303,8 @@
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-urges-unity-against-israels-enemies-at-hanukkah-candle-lighting/",
   "https://www.timesofisrael.com/liveblog_entry/gur-hasidic-leader-gives-utj-go-ahead-to-continue-coalition-talks/",
   "https://www.timesofisrael.com/liveblog_entry/jewish-columbia-students-spat-at-after-hanukkah-event-in-off-campus-incident/",
-  "https://www.timesofisrael.com/liveblog_entry/iran-says-four-oil-tankers-hit-mines-caught-fire-in-strait-of-hormuz/"
+  "https://www.timesofisrael.com/liveblog_entry/iran-says-four-oil-tankers-hit-mines-caught-fire-in-strait-of-hormuz/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-meets-mk-weighing-vote-against-government-as-netanyahu-urges-lawmakers-opposition/"
  ],
  "maariv": [
   "1393456",
@@ -7034,7 +7037,7 @@
   "https://www.calcalist.co.il/real-estate/article/sy0zoheexx",
   "https://www.calcalist.co.il/calcalistech/article/ry3nuuegmg"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -9768,7 +9771,12 @@
   "https://alquds.com/ar/posts/283649",
   "https://alquds.com/ar/posts/283651",
   "https://alquds.com/ar/posts/283650",
-  "https://alquds.com/ar/posts/283654"
+  "https://alquds.com/ar/posts/283654",
+  "https://alquds.com/ar/posts/283657",
+  "https://alquds.com/ar/posts/283658",
+  "https://alquds.com/ar/posts/283660",
+  "https://alquds.com/ar/posts/283661",
+  "https://alquds.com/ar/posts/283662"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -10884,7 +10892,12 @@
   "https://www.aljazeera.net/?t=1796654040",
   "https://www.aljazeera.net/?t=1796638585",
   "https://www.aljazeera.net/?t=1796648559",
-  "https://www.aljazeera.net/?t=1796656697"
+  "https://www.aljazeera.net/?t=1796656697",
+  "https://www.aljazeera.net/?t=1796638764",
+  "https://www.aljazeera.net/?t=1796653427",
+  "https://www.aljazeera.net/?t=1796663726",
+  "https://www.aljazeera.net/?t=1796663482",
+  "https://www.aljazeera.net/?t=1796659676"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
