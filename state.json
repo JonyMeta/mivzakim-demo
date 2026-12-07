@@ -6642,9 +6642,11 @@
   "https://www.calcalist.co.il/article/r12f3gee7x",
   "https://www.calcalist.co.il/calcalistech/article/hjkkwzvgxg",
   "https://www.calcalist.co.il/article/sk100senlqg",
-  "https://www.calcalist.co.il/conferences/article/r1i6aofeme"
+  "https://www.calcalist.co.il/conferences/article/r1i6aofeme",
+  "https://www.calcalist.co.il/world_news/article/s1pvwzvemg",
+  "https://www.calcalist.co.il/conferences/article/rkxpzwvxxe"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -7764,7 +7766,8 @@
   "https://www.wattan.net/ar/news/503562.html",
   "https://www.wattan.net/ar/news/503564.html",
   "https://www.wattan.net/ar/news/503567.html",
-  "https://www.wattan.net/ar/news/503569.html"
+  "https://www.wattan.net/ar/news/503569.html",
+  "https://www.wattan.net/ar/news/503571.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -10403,7 +10406,8 @@
   "https://www.cnn.com/2026/12/06/world/video/eisenkot-forms-israeli-government-intldsk-digivid",
   "https://www.cnn.com/2026/12/06/politics/fighter-jet-strait-of-hormuz-downed-friendly-fire",
   "https://www.cnn.com/2026/12/07/middleeast/who-is-gadi-eisenkot-israel-netanyahu-intl",
-  "https://www.cnn.com/2026/12/07/business/video/mme-ep59-jordan-investment"
+  "https://www.cnn.com/2026/12/07/business/video/mme-ep59-jordan-investment",
+  "https://www.cnn.com/2026/12/07/world/video/baghaei-iran-us-demands-negotiations-intldsk"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
