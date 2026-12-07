@@ -1929,7 +1929,8 @@
   "1396342",
   "1396343",
   "1396363",
-  "1396388"
+  "1396388",
+  "1396393"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -3866,7 +3867,8 @@
   "https://www.haaretz.co.il/news/elections/2026-12-07/ty-article/.premium/000001a2-5178-db98-adae-ff787bd50000",
   "https://www.haaretz.co.il/news/elections/2026-12-07/ty-article/000001a2-51ae-dee8-a5be-f5ae51730000",
   "https://www.haaretz.co.il/opinions/2026-12-07/ty-article-opinion/.premium/000001a2-5107-db98-adae-ff2776430000",
-  "https://www.haaretz.co.il/sport/basketball/2026-12-07/ty-article/000001a2-51c7-db98-adae-ffe70ba70000"
+  "https://www.haaretz.co.il/sport/basketball/2026-12-07/ty-article/000001a2-51c7-db98-adae-ffe70ba70000",
+  "https://www.haaretz.co.il/news/world/asia/2026-12-07/ty-article/.premium/000001a2-51b5-d276-abae-dbf7389b0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -11200,5 +11202,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/07/iran-war-needs-independent-probe-similar-911-commission-senate-democrats-say/",
   "https://www.washingtonpost.com/world/2026/12/07/what-know-about-gadi-eisenkot-israels-likely-next-prime-minister/"
  ],
- "_racha": {}
+ "_racha": {
+  "N12: no pude leer la fuente": 1
+ }
 }
