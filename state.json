@@ -1874,7 +1874,8 @@
   "1396226",
   "1396231",
   "1396240",
-  "1396243"
+  "1396243",
+  "1396251"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -6795,9 +6796,10 @@
   "https://www.calcalist.co.il/world_news/article/rkq11vxegml",
   "https://www.calcalist.co.il/local_news/article/r1jp9mvlml",
   "https://www.calcalist.co.il/local_news/article/s1mfym4lqx",
-  "https://www.calcalist.co.il/local_news/article/sylh00mexxe"
+  "https://www.calcalist.co.il/local_news/article/sylh00mexxe",
+  "https://www.calcalist.co.il/world_news/article/s1ola74g7g"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3-flash-preview",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -10735,6 +10737,6 @@
   "https://www.washingtonpost.com/national-security/2026/12/07/iran-war-needs-independent-probe-similar-911-commission-senate-democrats-say/"
  ],
  "_racha": {
-  "Traducción: falló": 3
+  "Traducción: falló": 4
  }
 }
