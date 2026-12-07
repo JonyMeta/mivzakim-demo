@@ -3081,7 +3081,10 @@
   "f2d1f123f0152a10VgnVCM200000650a10acRCRD",
   "7ebe42cbee052a10VgnVCM100000830b320aRCRD",
   "a456792a61152a10VgnVCM100000830b320aRCRD",
-  "47aabdcba7052a10VgnVCM200000650a10acRCRD"
+  "47aabdcba7052a10VgnVCM200000650a10acRCRD",
+  "bb0da97c93152a10VgnVCM200000650a10acRCRD",
+  "de5b06df52152a10VgnVCM100000830b320aRCRD",
+  "c35c90714a052a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -5695,7 +5698,10 @@
   "https://www.israelhayom.co.il/food/recipes/article/21974354",
   "https://www.israelhayom.co.il/forreal/localy/article/22015777",
   "https://www.israelhayom.co.il/culture/films/article/22016211",
-  "https://www.israelhayom.co.il/news/local/article/22016251"
+  "https://www.israelhayom.co.il/news/local/article/22016251",
+  "https://www.israelhayom.co.il/tech/animals/article/22016077",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22016194",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22016262"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -5990,7 +5996,8 @@
   "https://www.jpost.com/israel-news/culture/article-917390",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917412",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917415",
-  "https://www.jpost.com/israel-news/defense-news/article-917409"
+  "https://www.jpost.com/israel-news/defense-news/article-917409",
+  "https://www.jpost.com/israel-news/article-917419"
  ],
  "globes": [
   "1001565252",
@@ -6962,7 +6969,8 @@
   "https://www.calcalist.co.il/shopping/article/sjjonhexxe",
   "https://www.calcalist.co.il/market/article/bjhg3sveqg",
   "https://www.calcalist.co.il/local_news/article/hy68is4gxg",
-  "https://www.calcalist.co.il/real-estate/article/sy0zoheexx"
+  "https://www.calcalist.co.il/real-estate/article/sy0zoheexx",
+  "https://www.calcalist.co.il/calcalistech/article/ry3nuuegmg"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -7384,7 +7392,8 @@
   "2026-12-07 15:27 גורמים ביהדות התורה: \"השאלה היא מתי ניכנס לממשלה ולא אם, מתקרבים לסיכומים סופיים\"",
   "2026-12-07 17:05 גבר בשנות ה-70 לחייו נחקר בחשד להסתה לאלימות ואיומים על ח\"כ יאיר גולן",
   "2026-12-07 17:30 נציג ח\"כים מיהדות התורה במו\"מ על הגיוס: \"המתווה מעורפל ומקבע סנקציות\"",
-  "2026-12-07 17:45 תושב דימונה הורשע ברצח סוחר זהב פלסטיני בבאר שבע בשל ויכוח על עסקה"
+  "2026-12-07 17:45 תושב דימונה הורשע ברצח סוחר זהב פלסטיני בבאר שבע בשל ויכוח על עסקה",
+  "2026-12-07 18:06 מסתמן: איזנקוט מתכנן להשביע את הממשלה בצהרי יום חמישי"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -8128,7 +8137,8 @@
   "https://www.wattan.net/ar/news/503596.html",
   "https://www.wattan.net/ar/news/503597.html",
   "https://www.wattan.net/ar/news/503602.html",
-  "https://www.wattan.net/ar/news/503604.html"
+  "https://www.wattan.net/ar/news/503604.html",
+  "https://www.wattan.net/ar/news/503606.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -11036,6 +11046,6 @@
   "https://www.washingtonpost.com/national-security/2026/12/07/iran-war-needs-independent-probe-similar-911-commission-senate-democrats-say/"
  ],
  "_racha": {
-  "Traducción: falló": 31
+  "Traducción: falló": 32
  }
 }
