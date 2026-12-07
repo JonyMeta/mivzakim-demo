@@ -6090,7 +6090,8 @@
   "https://www.jpost.com/israel-news/crime-in-israel/article-917418",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917431",
   "https://www.jpost.com/israel-news/article-917436",
-  "https://www.jpost.com/israel-news/article-917441"
+  "https://www.jpost.com/israel-news/article-917441",
+  "https://www.jpost.com/israel-news/article-917442"
  ],
  "globes": [
   "1001565252",
@@ -7074,7 +7075,7 @@
   "https://www.calcalist.co.il/calcalistech/article/ry3nuuegmg",
   "https://www.calcalist.co.il/world_news/article/hk3jyf4lxe"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -10964,7 +10965,8 @@
   "https://www.aljazeera.net/?t=1796645753",
   "https://www.aljazeera.net/?t=1796642292",
   "https://www.aljazeera.net/?t=1796665139",
-  "https://www.aljazeera.net/?t=1796579422"
+  "https://www.aljazeera.net/?t=1796579422",
+  "https://www.aljazeera.net/?t=1796662159"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -11181,7 +11183,8 @@
   "https://www.cnn.com/2026/12/07/world/video/baghaei-iran-us-demands-negotiations-intldsk",
   "https://www.cnn.com/2026/12/07/business/video/mme-digital-economy-and-entrpreneurship",
   "https://www.cnn.com/2026/12/07/world/video/netanyahu-israel-prime-minister-new-government",
-  "https://www.cnn.com/2026/12/07/tv/video/amanpour-israel-gadi-eisenkot-noa-landau"
+  "https://www.cnn.com/2026/12/07/tv/video/amanpour-israel-gadi-eisenkot-noa-landau",
+  "https://www.cnn.com/2026/12/07/world/video/cncpm-friendly-fire-likely-downed-fighter-jet-near-strait-of-hormuz"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
