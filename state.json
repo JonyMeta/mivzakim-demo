@@ -3106,7 +3106,8 @@
   "f1727d2586152a10VgnVCM200000650a10acRCRD",
   "4c307d2586152a10VgnVCM200000650a10acRCRD",
   "8359c68639152a10VgnVCM200000650a10acRCRD",
-  "847e424278152a10VgnVCM100000830b320aRCRD"
+  "847e424278152a10VgnVCM100000830b320aRCRD",
+  "31808a23af052a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -5736,7 +5737,10 @@
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22016558",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22016426",
   "https://www.israelhayom.co.il/lifestyle/beauty/article/22016506",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22016667"
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22016667",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22016768",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22016763",
+  "https://www.israelhayom.co.il/tech/article/22016109"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -6404,7 +6408,8 @@
   "1001566578",
   "1001566625",
   "1001566572",
-  "1001566576"
+  "1001566576",
+  "1001566574"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -7017,7 +7022,7 @@
   "https://www.calcalist.co.il/real-estate/article/sy0zoheexx",
   "https://www.calcalist.co.il/calcalistech/article/ry3nuuegmg"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -7439,7 +7444,8 @@
   "2026-12-07 17:30 נציג ח\"כים מיהדות התורה במו\"מ על הגיוס: \"המתווה מעורפל ומקבע סנקציות\"",
   "2026-12-07 17:45 תושב דימונה הורשע ברצח סוחר זהב פלסטיני בבאר שבע בשל ויכוח על עסקה",
   "2026-12-07 18:06 מסתמן: איזנקוט מתכנן להשביע את הממשלה בצהרי יום חמישי",
-  "2026-12-07 18:48 האדמו\"ר מגור אישר ליהדות התורה להתקדם במשא ומתן על מתווה הגיוס"
+  "2026-12-07 18:48 האדמו\"ר מגור אישר ליהדות התורה להתקדם במשא ומתן על מתווה הגיוס",
+  "2026-12-07 20:01 ברקע פרשת ההשפעה הזרה בבחירות: איזנקוט מתכנן להקים ועדה שתבחן את התנהלות ראש שב\"כ"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -11140,7 +11146,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/07/iran-war-needs-independent-probe-similar-911-commission-senate-democrats-say/",
   "https://www.washingtonpost.com/world/2026/12/07/what-know-about-gadi-eisenkot-israels-likely-next-prime-minister/"
  ],
- "_racha": {
-  "Traducción: falló": 1
- }
+ "_racha": {}
 }
