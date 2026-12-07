@@ -1264,7 +1264,9 @@
   "https://www.timesofisrael.com/liveblog_entry/herzog-it-is-still-possible-to-create-broader-government-and-greater-unity/",
   "https://www.timesofisrael.com/liveblog_entry/katz-doubles-down-on-claim-eisenkot-rushed-to-form-government-to-thwart-iran-strike/",
   "https://www.timesofisrael.com/liveblog_entry/knesset-speaker-says-vote-on-eisenkot-government-to-take-place-within-week/",
-  "https://www.timesofisrael.com/liveblog_entry/residents-evacuated-after-a-suspicious-package-was-sent-to-a-uk-military-barracks/"
+  "https://www.timesofisrael.com/liveblog_entry/residents-evacuated-after-a-suspicious-package-was-sent-to-a-uk-military-barracks/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-eager-to-replace-mossad-shin-bet-heads-appointed-by-netanyahu-report/",
+  "https://www.timesofisrael.com/liveblog_entry/yashars-peretz-leaning-toward-voting-against-eisenkot-government-tropper-expected-to-decide-on-resignation-soon-report/"
  ],
  "maariv": [
   "1393456",
@@ -1860,7 +1862,8 @@
   "1396185",
   "1396201",
   "1396207",
-  "1396210"
+  "1396210",
+  "1396217"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -6727,9 +6730,11 @@
   "https://www.calcalist.co.il/world_news/article/sjlf4m4lql",
   "https://www.calcalist.co.il/conferences/article/r1pzqfng7e",
   "https://www.calcalist.co.il/conferences/article/sy3e4zvgql",
-  "https://www.calcalist.co.il/conferences/article/rjkcdmngxx"
+  "https://www.calcalist.co.il/conferences/article/rjkcdmngxx",
+  "https://www.calcalist.co.il/style/article/h1oi9gvgqe",
+  "https://www.calcalist.co.il/article/rj68ag4gxx"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
