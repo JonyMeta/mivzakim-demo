@@ -1275,7 +1275,8 @@
   "https://www.timesofisrael.com/liveblog_entry/yashars-peretz-leaning-toward-voting-against-eisenkot-government-tropper-expected-to-decide-on-resignation-soon-report/",
   "https://www.timesofisrael.com/liveblog_entry/bank-of-israel-chief-urges-next-government-to-work-against-imposition-of-sanctions/",
   "https://www.timesofisrael.com/liveblog_entry/democrats-joint-list-lawmakers-seek-repeal-of-nation-state-law-drawing-likud-rebuke/",
-  "https://www.timesofisrael.com/liveblog_entry/yashar-utj-draft-deal-said-to-grant-haredi-party-veto-on-religion-and-state-issues/"
+  "https://www.timesofisrael.com/liveblog_entry/yashar-utj-draft-deal-said-to-grant-haredi-party-veto-on-religion-and-state-issues/",
+  "https://www.timesofisrael.com/liveblog_entry/greece-and-bahrain-announce-un-group-of-friends-for-red-sea-freedom-of-navigation/"
  ],
  "maariv": [
   "1393456",
@@ -1881,7 +1882,8 @@
   "1396251",
   "1396248",
   "1396260",
-  "1396269"
+  "1396269",
+  "1396272"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -3030,7 +3032,9 @@
   "c7bdf4f649052a10VgnVCM100000830b320aRCRD",
   "9bfd90714a052a10VgnVCM200000650a10acRCRD",
   "02a320c9ca052a10VgnVCM100000830b320aRCRD",
-  "37a5012d0b052a10VgnVCM200000650a10acRCRD"
+  "37a5012d0b052a10VgnVCM200000650a10acRCRD",
+  "00cebeb7f7052a10VgnVCM100000830b320aRCRD",
+  "f1c2bcae41052a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -6836,7 +6840,7 @@
   "https://www.calcalist.co.il/calcalistech/article/h1v6h14exl",
   "https://www.calcalist.co.il/market/article/hy3k07eeql"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
