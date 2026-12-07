@@ -1291,7 +1291,8 @@
   "https://www.timesofisrael.com/liveblog_entry/breakaway-byachad-mk-says-she-received-threats-invoking-son-killed-on-october-7/",
   "https://www.timesofisrael.com/liveblog_entry/palestinian-authority-president-meets-syrian-leader-in-jordan/",
   "https://www.timesofisrael.com/liveblog_entry/yashar-declines-to-comment-on-whether-eisenkot-plans-to-replace-intel-chiefs/",
-  "https://www.timesofisrael.com/liveblog_entry/us-jewish-groups-back-asian-community-after-killing-of-chinese-immigrant-in-nyc-subway-attack/"
+  "https://www.timesofisrael.com/liveblog_entry/us-jewish-groups-back-asian-community-after-killing-of-chinese-immigrant-in-nyc-subway-attack/",
+  "https://www.timesofisrael.com/liveblog_entry/tanker-struck-by-unknown-projectile-within-hormuz-strait-says-monitor/"
  ],
  "maariv": [
   "1393456",
@@ -1910,7 +1911,10 @@
   "1396312",
   "1396315",
   "1396320",
-  "1396332"
+  "1396332",
+  "1396341",
+  "1396342",
+  "1396343"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -3085,7 +3089,8 @@
   "bb0da97c93152a10VgnVCM200000650a10acRCRD",
   "de5b06df52152a10VgnVCM100000830b320aRCRD",
   "c35c90714a052a10VgnVCM200000650a10acRCRD",
-  "88dea97c93152a10VgnVCM200000650a10acRCRD"
+  "88dea97c93152a10VgnVCM200000650a10acRCRD",
+  "e3a4a97c93152a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -3818,7 +3823,9 @@
   "https://www.haaretz.co.il/news/world/asia/2026-12-07/ty-article-magazine/.premium/000001a2-50f6-d1ea-abaa-dbffd2390000",
   "https://www.haaretz.co.il/gallery/media/2026-12-07/ty-article/.premium/000001a2-50f4-db98-adae-fff4ac340000",
   "https://www.haaretz.co.il/digital/podcast/2026-12-07/ty-article-podcast/000001a2-501b-d276-abae-dbdbc0d60000",
-  "https://www.haaretz.co.il/sport/other/2026-12-07/ty-article/000001a2-5067-dee8-a5be-f4ef16fb0000"
+  "https://www.haaretz.co.il/sport/other/2026-12-07/ty-article/000001a2-5067-dee8-a5be-f4ef16fb0000",
+  "https://www.haaretz.co.il/news/politics/2026-12-07/ty-article/.highlight/000001a2-5030-dee8-a5be-f4bc67210000",
+  "https://www.haaretz.co.il/news/weather/2026-12-07/ty-article/.premium/000001a2-5105-dd6d-adb6-7f7de07f0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -5703,7 +5710,8 @@
   "https://www.israelhayom.co.il/tech/animals/article/22016077",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22016194",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22016262",
-  "https://www.israelhayom.co.il/forreal/localy/article/21981122"
+  "https://www.israelhayom.co.il/forreal/localy/article/21981122",
+  "https://www.israelhayom.co.il/news/local/article/22016387"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -5999,7 +6007,9 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917412",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917415",
   "https://www.jpost.com/israel-news/defense-news/article-917409",
-  "https://www.jpost.com/israel-news/article-917419"
+  "https://www.jpost.com/israel-news/article-917419",
+  "https://www.jpost.com/israel-news/article-917421",
+  "https://www.jpost.com/israel-news/article-917422"
  ],
  "globes": [
   "1001565252",
@@ -6361,7 +6371,8 @@
   "1001566567",
   "1001566621",
   "1001566614",
-  "1001566563"
+  "1001566563",
+  "1001566624"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -6974,7 +6985,7 @@
   "https://www.calcalist.co.il/real-estate/article/sy0zoheexx",
   "https://www.calcalist.co.il/calcalistech/article/ry3nuuegmg"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -9668,7 +9679,18 @@
   "https://alquds.com/ar/community/5096",
   "https://alquds.com/ar/posts/283598",
   "https://alquds.com/ar/posts/283599",
-  "https://alquds.com/ar/posts/283600"
+  "https://alquds.com/ar/posts/283600",
+  "https://alquds.com/ar/posts/283611",
+  "https://alquds.com/ar/posts/283613",
+  "https://alquds.com/ar/posts/283614",
+  "https://alquds.com/ar/posts/283615",
+  "https://alquds.com/ar/posts/283617",
+  "https://alquds.com/ar/posts/283616",
+  "https://alquds.com/ar/posts/283618",
+  "https://alquds.com/ar/posts/283620",
+  "https://alquds.com/ar/posts/283621",
+  "https://alquds.com/ar/posts/283622",
+  "https://alquds.com/ar/posts/283623"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -11023,7 +11045,8 @@
   "https://www.wsj.com/world/middle-east/israeli-opposition-agrees-to-a-government-that-will-oust-netanyahu-3f531834",
   "https://www.wsj.com/world/middle-east/a-wartime-middle-east-is-learning-the-limits-of-american-power-f9f4feb5",
   "https://www.wsj.com/business/energy-oil/oil-prices-rebound-as-fresh-attacks-renew-middle-east-supply-concerns-21cd4ca3",
-  "https://www.wsj.com/economy/eurozone-economy-continues-resilient-streak-despite-headwinds-from-iran-war-70366eab"
+  "https://www.wsj.com/economy/eurozone-economy-continues-resilient-streak-despite-headwinds-from-iran-war-70366eab",
+  "https://www.wsj.com/world/middle-east/israeli-opposition-leader-gambles-on-a-high-stakes-vote-to-oust-netanyahu-0ea12245"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
@@ -11048,6 +11071,6 @@
   "https://www.washingtonpost.com/national-security/2026/12/07/iran-war-needs-independent-probe-similar-911-commission-senate-democrats-say/"
  ],
  "_racha": {
-  "Traducción: falló": 33
+  "Traducción: falló": 34
  }
 }
