@@ -3807,7 +3807,8 @@
   "https://www.haaretz.co.il/gallery/cinema/2026-12-07/ty-article/000001a2-50c0-de27-a7ee-d5c198f30000",
   "https://www.haaretz.co.il/news/world/america/2026-12-07/ty-article/.premium/000001a2-50ab-dee8-a5be-f4af81bb0000",
   "https://www.haaretz.co.il/travel/2026-12-07/ty-article/.premium/000001a2-4c2f-dec8-a3ff-efef0ea60000",
-  "https://www.haaretz.co.il/news/world/asia/2026-12-07/ty-article-magazine/.premium/000001a2-50f6-d1ea-abaa-dbffd2390000"
+  "https://www.haaretz.co.il/news/world/asia/2026-12-07/ty-article-magazine/.premium/000001a2-50f6-d1ea-abaa-dbffd2390000",
+  "https://www.haaretz.co.il/gallery/media/2026-12-07/ty-article/.premium/000001a2-50f4-db98-adae-fff4ac340000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -5682,7 +5683,11 @@
   "https://www.israelhayom.co.il/mumlazim/article/22016050",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22015998",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22016022",
-  "https://www.israelhayom.co.il/news/politics/article/22015472"
+  "https://www.israelhayom.co.il/news/politics/article/22015472",
+  "https://www.israelhayom.co.il/news/geopolitics/article/22016115",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22015939",
+  "https://www.israelhayom.co.il/food/recipes/article/21974354",
+  "https://www.israelhayom.co.il/forreal/localy/article/22015777"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -6338,7 +6343,8 @@
   "1001566558",
   "1001566567",
   "1001566621",
-  "1001566614"
+  "1001566614",
+  "1001566563"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -6950,7 +6956,7 @@
   "https://www.calcalist.co.il/local_news/article/hy68is4gxg",
   "https://www.calcalist.co.il/real-estate/article/sy0zoheexx"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -7369,7 +7375,8 @@
   "2026-12-07 15:22 דיווחים בתימן: סעודיה תקפה אתרים חות'יים בצנעא",
   "2026-12-07 15:27 גורמים ביהדות התורה: \"השאלה היא מתי ניכנס לממשלה ולא אם, מתקרבים לסיכומים סופיים\"",
   "2026-12-07 17:05 גבר בשנות ה-70 לחייו נחקר בחשד להסתה לאלימות ואיומים על ח\"כ יאיר גולן",
-  "2026-12-07 17:30 נציג ח\"כים מיהדות התורה במו\"מ על הגיוס: \"המתווה מעורפל ומקבע סנקציות\""
+  "2026-12-07 17:30 נציג ח\"כים מיהדות התורה במו\"מ על הגיוס: \"המתווה מעורפל ומקבע סנקציות\"",
+  "2026-12-07 17:45 תושב דימונה הורשע ברצח סוחר זהב פלסטיני בבאר שבע בשל ויכוח על עסקה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -9628,7 +9635,12 @@
   "https://alquds.com/ar/posts/283578",
   "https://alquds.com/ar/posts/283579",
   "https://alquds.com/ar/posts/283580",
-  "https://alquds.com/ar/posts/283584"
+  "https://alquds.com/ar/posts/283584",
+  "https://alquds.com/ar/community/5093",
+  "https://alquds.com/ar/posts/283585",
+  "https://alquds.com/ar/posts/283587",
+  "https://alquds.com/ar/posts/283588",
+  "https://alquds.com/ar/posts/283589"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -10999,6 +11011,6 @@
   "https://www.washingtonpost.com/national-security/2026/12/07/iran-war-needs-independent-probe-similar-911-commission-senate-democrats-say/"
  ],
  "_racha": {
-  "Traducción: falló": 23
+  "Traducción: falló": 24
  }
 }
