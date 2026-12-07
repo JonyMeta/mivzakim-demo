@@ -1808,7 +1808,8 @@
   "1396091",
   "1396094",
   "1396097",
-  "1396098"
+  "1396098",
+  "1396103"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -2896,7 +2897,11 @@
   "f1cc19dc44f42a10VgnVCM200000650a10acRCRD",
   "6086bc34a4f42a10VgnVCM100000830b320aRCRD",
   "117159f785f42a10VgnVCM200000650a10acRCRD",
-  "0c8559f785f42a10VgnVCM200000650a10acRCRD"
+  "0c8559f785f42a10VgnVCM200000650a10acRCRD",
+  "70e3102960d42a10VgnVCM200000650a10acRCRD",
+  "bf7459f785f42a10VgnVCM200000650a10acRCRD",
+  "d798374376f42a10VgnVCM200000650a10acRCRD",
+  "958c59f785f42a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -5329,7 +5334,10 @@
   "https://www.israelhayom.co.il/news/crime/article/22011524",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22011419",
   "https://www.israelhayom.co.il/news/local/article/22011538",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22011664"
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22011664",
+  "https://www.israelhayom.co.il/culture/stage/article/22011545",
+  "https://www.israelhayom.co.il/culture/tv/article/22011605",
+  "https://www.israelhayom.co.il/news/politics/article/22011701"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -6489,7 +6497,8 @@
   "https://www.calcalist.co.il/market/article/hkdortqgqx",
   "https://www.calcalist.co.il/world_news/article/syycwcmeme",
   "https://www.calcalist.co.il/market/article/rk2dc0xlxg",
-  "https://www.calcalist.co.il/article/hk635r7g7e"
+  "https://www.calcalist.co.il/article/hk635r7g7e",
+  "https://www.calcalist.co.il/article/h1j11y1exqg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -9948,7 +9957,8 @@
   "https://www.aljazeera.net/?t=1796620171",
   "https://www.aljazeera.net/?t=1796305739",
   "https://www.aljazeera.net/?t=1796624153",
-  "https://www.aljazeera.net/?t=1796623448"
+  "https://www.aljazeera.net/?t=1796623448",
+  "https://www.aljazeera.net/?t=1796625594"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
