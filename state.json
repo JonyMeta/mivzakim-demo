@@ -687,7 +687,8 @@
   "https://www.ynet.co.il/news/article/hyj11bdnxqx",
   "https://www.ynet.co.il/news/article/Sy1RsPNl7e",
   "https://www.ynet.co.il/news/article/skiql00nxxg",
-  "https://www.ynet.co.il/news/article/hycrsvvxqe"
+  "https://www.ynet.co.il/news/article/hycrsvvxqe",
+  "https://www.ynet.co.il/news/article/s1pwzkvxxl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5768,7 +5769,12 @@
   "https://www.israelhayom.co.il/news/politics/article/22016857",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22016783",
   "https://www.israelhayom.co.il/travel/israelisabroad/article/22016881",
-  "https://www.israelhayom.co.il/news/politics/article/22016837"
+  "https://www.israelhayom.co.il/news/politics/article/22016837",
+  "https://www.israelhayom.co.il/news/transportation/article/22016976",
+  "https://www.israelhayom.co.il/news/world-news/other/article/22016950",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22016984",
+  "https://www.israelhayom.co.il/news/defense/article/22016969",
+  "https://www.israelhayom.co.il/news/local/article/22017060"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -6070,7 +6076,8 @@
   "https://www.jpost.com/israel-news/article-917425",
   "https://www.jpost.com/israel-news/article-917428",
   "https://www.jpost.com/israel-news/crime-in-israel/article-917418",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917431"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917431",
+  "https://www.jpost.com/israel-news/article-917436"
  ],
  "globes": [
   "1001565252",
@@ -6439,7 +6446,8 @@
   "1001566572",
   "1001566576",
   "1001566574",
-  "1001566648"
+  "1001566648",
+  "1001566598"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -11202,7 +11210,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/07/iran-war-needs-independent-probe-similar-911-commission-senate-democrats-say/",
   "https://www.washingtonpost.com/world/2026/12/07/what-know-about-gadi-eisenkot-israels-likely-next-prime-minister/"
  ],
- "_racha": {
-  "N12: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
