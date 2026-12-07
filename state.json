@@ -1895,7 +1895,8 @@
   "1396288",
   "1396291",
   "1396294",
-  "1396300"
+  "1396300",
+  "1396304"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -5639,7 +5640,11 @@
   "https://www.israelhayom.co.il/news/article/22014896",
   "https://www.israelhayom.co.il/news/geopolitics/article/22015260",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22015352",
-  "https://www.israelhayom.co.il/news/politics/article/22015493"
+  "https://www.israelhayom.co.il/news/politics/article/22015493",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22015553",
+  "https://www.israelhayom.co.il/business/article/22015578",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22015376",
+  "https://www.israelhayom.co.il/lifestyle/design/article/22015426"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -9549,7 +9554,12 @@
   "https://alquds.com/ar/posts/283551",
   "https://alquds.com/ar/posts/283552",
   "https://alquds.com/ar/posts/283553",
-  "https://alquds.com/ar/posts/283556"
+  "https://alquds.com/ar/posts/283556",
+  "https://alquds.com/ar/posts/283557",
+  "https://alquds.com/ar/posts/283558",
+  "https://alquds.com/ar/posts/283559",
+  "https://alquds.com/ar/posts/283560",
+  "https://alquds.com/ar/posts/283561"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -10635,7 +10645,8 @@
   "https://www.aljazeera.net/?t=1796633411",
   "https://www.aljazeera.net/?t=1796648517",
   "https://www.aljazeera.net/?t=1796296623",
-  "https://www.aljazeera.net/?t=1796649631"
+  "https://www.aljazeera.net/?t=1796649631",
+  "https://www.aljazeera.net/?t=1796642411"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -10907,6 +10918,6 @@
   "https://www.washingtonpost.com/national-security/2026/12/07/iran-war-needs-independent-probe-similar-911-commission-senate-democrats-say/"
  ],
  "_racha": {
-  "Traducción: falló": 11
+  "Traducción: falló": 12
  }
 }
