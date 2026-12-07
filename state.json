@@ -3738,7 +3738,8 @@
   "https://www.haaretz.co.il/news/world/europe/2026-12-07/ty-article/000001a2-5011-dbb4-a5bf-f81b0a1b0000",
   "https://www.haaretz.co.il/gallery/galleryfriday/badculture/2026-12-07/ty-article-magazine/.highlight/000001a2-5023-dad1-a3a7-d36f5fac0000",
   "https://www.haaretz.co.il/digital/podcast/weekly/2026-12-07/ty-article-podcast/000001a2-5051-d725-aba3-dbdb5a2f0000",
-  "https://www.haaretz.co.il/talkback/2026-12-07/ty-article/.premium/000001a2-4c89-d276-abae-dfdb2f760000"
+  "https://www.haaretz.co.il/talkback/2026-12-07/ty-article/.premium/000001a2-4c89-d276-abae-dfdb2f760000",
+  "https://www.haaretz.co.il/news/security/2026-12-07/ty-article-magazine/000001a2-0238-d9ff-a7b6-93be6fee0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -5557,7 +5558,12 @@
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22014019",
   "https://www.israelhayom.co.il/travel/aviation/article/22013944",
   "https://www.israelhayom.co.il/news/local/article/22014238",
-  "https://www.israelhayom.co.il/business/consumers/article/22014214"
+  "https://www.israelhayom.co.il/business/consumers/article/22014214",
+  "https://www.israelhayom.co.il/health/article/22014047",
+  "https://www.israelhayom.co.il/food/food-news/article/22014164",
+  "https://www.israelhayom.co.il/business/real-estate/article/22014159",
+  "https://www.israelhayom.co.il/news/law/article/22014346",
+  "https://www.israelhayom.co.il/lifestyle/design/article/22013228"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -6791,7 +6797,7 @@
   "https://www.calcalist.co.il/local_news/article/s1mfym4lqx",
   "https://www.calcalist.co.il/local_news/article/sylh00mexxe"
  ],
- "_model": "gemini-3.6-flash",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -10452,7 +10458,12 @@
   "https://www.aljazeera.net/?t=1796640561",
   "https://www.aljazeera.net/?t=1796635763",
   "https://www.aljazeera.net/?t=1796642581",
-  "https://www.aljazeera.net/?t=1796637215"
+  "https://www.aljazeera.net/?t=1796637215",
+  "https://www.aljazeera.net/?t=1796641275",
+  "https://www.aljazeera.net/?t=1796645142",
+  "https://www.aljazeera.net/?t=1796639027",
+  "https://www.aljazeera.net/?t=1796639359",
+  "https://www.aljazeera.net/?t=1796642100"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -10604,7 +10615,8 @@
   "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html",
   "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
   "https://www.nytimes.com/2026/12/06/world/middleeast/who-gadi-eisenkot-israel.html",
-  "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-government-history-peres.html"
+  "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-government-history-peres.html",
+  "https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -10723,6 +10735,6 @@
   "https://www.washingtonpost.com/national-security/2026/12/07/iran-war-needs-independent-probe-similar-911-commission-senate-democrats-say/"
  ],
  "_racha": {
-  "Traducción: falló": 1
+  "Traducción: falló": 2
  }
 }
