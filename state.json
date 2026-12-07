@@ -653,7 +653,8 @@
   "https://www.ynet.co.il/news/article/b1e7oyvg7x",
   "https://www.ynet.co.il/news/article/s1rbzy4gqe",
   "https://www.ynet.co.il/news/article/byfkze4lxe",
-  "https://www.ynet.co.il/news/article/hjtbkeveme"
+  "https://www.ynet.co.il/news/article/hjtbkeveme",
+  "https://www.ynet.co.il/news/article/hjugveng7l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2940,7 +2941,8 @@
   "4caa2c1537f42a10VgnVCM200000650a10acRCRD",
   "fd6070a72af42a10VgnVCM100000830b320aRCRD",
   "96637f6789632a10VgnVCM100000830b320aRCRD",
-  "2b1452a07bf42a10VgnVCM100000830b320aRCRD"
+  "2b1452a07bf42a10VgnVCM100000830b320aRCRD",
+  "e15e41b4ebf42a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -6578,7 +6580,10 @@
   "https://www.calcalist.co.il/local_news/car/article/sknz2jexxl",
   "https://www.calcalist.co.il/conferences/article/bji8skegxg",
   "https://www.calcalist.co.il/local_news/article/rktms14lxl",
-  "https://www.calcalist.co.il/local_news/article/bk0027g4xmg"
+  "https://www.calcalist.co.il/local_news/article/bk0027g4xmg",
+  "https://www.calcalist.co.il/article/ry1o7gvgxx",
+  "https://www.calcalist.co.il/conferences/article/byhybgnexg",
+  "https://www.calcalist.co.il/style/article/rkunpgvlxx"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -6986,7 +6991,9 @@
   "2026-12-07 09:26 לאחר השבעת הממשלה: איזנקוט מעוניין למנות את האלוף במיל' ניצן אלון לראש המל\"ל",
   "2026-12-07 10:08 התקרית בגבול סוריה: פאץ' של דאעש נמצא על גופת אחד המחבלים",
   "2026-12-07 10:44 כ\"ץ נגד איזנקוט: \"מיהר להודיע 'עלה בידי' רק כדי למנוע תקיפה ישראלית-אמריקנית באיראן\"",
-  "2026-12-07 11:06 לאחר שהכריז \"עלה בידי\": איזנקוט עלה לקבר של בנו גל ביום השנה לנפילתו"
+  "2026-12-07 11:06 לאחר שהכריז \"עלה בידי\": איזנקוט עלה לקבר של בנו גל ביום השנה לנפילתו",
+  "2026-12-07 11:12 ב\"ישר\" משיבים לכ\"ץ: הוא משקר. איזנקוט הודיע לנתניהו וטראמפ כי יתמוך בפעולה צבאית באיראן",
+  "2026-12-07 11:13 מהפכה בשירותים החשאיים הגרמניים: היתר לפעולות אקטיביות בנוסח המוסד הישראלי"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -10198,7 +10205,8 @@
   "https://www.iranintl.com/en/202612053903",
   "https://www.iranintl.com/en/202612067614",
   "https://www.iranintl.com/en/202612072295",
-  "https://www.iranintl.com/en/202612074174"
+  "https://www.iranintl.com/en/202612074174",
+  "https://www.iranintl.com/en/202612070975"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
