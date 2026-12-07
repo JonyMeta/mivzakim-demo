@@ -663,7 +663,8 @@
   "https://www.ynet.co.il/news/article/byc0egnxmg",
   "https://www.ynet.co.il/news/article/r1ep11zvlxl",
   "https://www.ynet.co.il/news/article/b14lbgvgxe",
-  "https://www.ynet.co.il/news/article/sjjvrbelml"
+  "https://www.ynet.co.il/news/article/sjjvrbelml",
+  "https://www.ynet.co.il/news/article/s190ufexml"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5778,7 +5779,8 @@
   "https://www.jpost.com/israel-news/defense-news/article-917361",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917356",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917360",
-  "https://www.jpost.com/israel-news/crime-in-israel/article-917370"
+  "https://www.jpost.com/israel-news/crime-in-israel/article-917370",
+  "https://www.jpost.com/israel-news/article-917373"
  ],
  "globes": [
   "1001565252",
@@ -6703,7 +6705,10 @@
   "https://www.calcalist.co.il/local_news/article/hky1xfnlqg",
   "https://www.calcalist.co.il/article/bkfaezex7e",
   "https://www.calcalist.co.il/market/article/s1uynmnxme",
-  "https://www.calcalist.co.il/conferences/article/s1ybqzvl7e"
+  "https://www.calcalist.co.il/conferences/article/s1ybqzvl7e",
+  "https://www.calcalist.co.il/world_news/article/sjlf4m4lql",
+  "https://www.calcalist.co.il/conferences/article/r1pzqfng7e",
+  "https://www.calcalist.co.il/conferences/article/sy3e4zvgql"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -7837,7 +7842,8 @@
   "https://www.wattan.net/ar/news/503576.html",
   "https://www.wattan.net/ar/news/503578.html",
   "https://www.wattan.net/ar/news/503580.html",
-  "https://www.wattan.net/ar/news/503582.html"
+  "https://www.wattan.net/ar/news/503582.html",
+  "https://www.wattan.net/ar/news/503583.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -10305,7 +10311,8 @@
   "https://www.aljazeera.net/?t=1796474006",
   "https://www.aljazeera.net/?t=1796639769",
   "https://www.aljazeera.net/?t=1796636222",
-  "https://www.aljazeera.net/?t=1796591757"
+  "https://www.aljazeera.net/?t=1796591757",
+  "https://www.aljazeera.net/?t=1796636506"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -10455,7 +10462,8 @@
   "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
   "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
   "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html",
-  "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html"
+  "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
+  "https://www.nytimes.com/2026/12/06/world/middleeast/who-gadi-eisenkot-israel.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
