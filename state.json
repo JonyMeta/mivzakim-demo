@@ -1299,7 +1299,9 @@
   "https://www.timesofisrael.com/liveblog_entry/tanker-struck-by-unknown-projectile-within-hormuz-strait-says-monitor/",
   "https://www.timesofisrael.com/liveblog_entry/khan-younis-militia-commander-reveals-recent-visit-to-jerusalems-al-aqsa-mosque/",
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-urges-unity-against-israels-enemies-at-hanukkah-candle-lighting/",
-  "https://www.timesofisrael.com/liveblog_entry/gur-hasidic-leader-gives-utj-go-ahead-to-continue-coalition-talks/"
+  "https://www.timesofisrael.com/liveblog_entry/gur-hasidic-leader-gives-utj-go-ahead-to-continue-coalition-talks/",
+  "https://www.timesofisrael.com/liveblog_entry/jewish-columbia-students-spat-at-after-hanukkah-event-in-off-campus-incident/",
+  "https://www.timesofisrael.com/liveblog_entry/iran-says-four-oil-tankers-hit-mines-caught-fire-in-strait-of-hormuz/"
  ],
  "maariv": [
   "1393456",
@@ -6046,7 +6048,8 @@
   "https://www.jpost.com/israel-news/article-917422",
   "https://www.jpost.com/israel-news/article-917425",
   "https://www.jpost.com/israel-news/article-917428",
-  "https://www.jpost.com/israel-news/crime-in-israel/article-917418"
+  "https://www.jpost.com/israel-news/crime-in-israel/article-917418",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917431"
  ],
  "globes": [
   "1001565252",
@@ -7027,7 +7030,7 @@
   "https://www.calcalist.co.il/real-estate/article/sy0zoheexx",
   "https://www.calcalist.co.il/calcalistech/article/ry3nuuegmg"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
