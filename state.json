@@ -3164,7 +3164,8 @@
   "6f78365fa2252a10VgnVCM200000650a10acRCRD",
   "91fc852584252a10VgnVCM200000650a10acRCRD",
   "2156852584252a10VgnVCM200000650a10acRCRD",
-  "d3cd365fa2252a10VgnVCM200000650a10acRCRD"
+  "d3cd365fa2252a10VgnVCM200000650a10acRCRD",
+  "2ac51cca67252a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -5841,7 +5842,20 @@
   "https://www.israelhayom.co.il/business/article/22017410",
   "https://www.israelhayom.co.il/news/local/article/22017486",
   "https://www.israelhayom.co.il/culture/tv/article/22017468",
-  "https://www.israelhayom.co.il/news/local/article/22017585"
+  "https://www.israelhayom.co.il/news/local/article/22017585",
+  "https://www.israelhayom.co.il/horoscopes/aries/article/21992004",
+  "https://www.israelhayom.co.il/horoscopes/taurus/article/21992005",
+  "https://www.israelhayom.co.il/horoscopes/gemini/article/21992006",
+  "https://www.israelhayom.co.il/horoscopes/cancer/article/21992007",
+  "https://www.israelhayom.co.il/horoscopes/leo/article/21992008",
+  "https://www.israelhayom.co.il/horoscopes/virgo/article/21992009",
+  "https://www.israelhayom.co.il/horoscopes/libra/article/21992010",
+  "https://www.israelhayom.co.il/horoscopes/scorpio/article/21992011",
+  "https://www.israelhayom.co.il/horoscopes/sagittarius/article/21992012",
+  "https://www.israelhayom.co.il/horoscopes/capricorn/article/21992013",
+  "https://www.israelhayom.co.il/horoscopes/aquarius/article/21992014",
+  "https://www.israelhayom.co.il/horoscopes/pisces/article/21992015",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22017597"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -7134,7 +7148,7 @@
   "https://www.calcalist.co.il/world_news/article/hk3jyf4lxe",
   "https://www.calcalist.co.il/local_news/article/byqhziex7g"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -9933,7 +9947,11 @@
   "https://alquds.com/ar/posts/283719",
   "https://alquds.com/ar/posts/283720",
   "https://alquds.com/ar/posts/283722",
-  "https://alquds.com/ar/posts/283723"
+  "https://alquds.com/ar/posts/283723",
+  "https://alquds.com/ar/posts/283726",
+  "https://alquds.com/ar/posts/283727",
+  "https://alquds.com/ar/posts/283728",
+  "https://alquds.com/ar/posts/283732"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -11108,7 +11126,8 @@
   "https://www.aljazeera.net/?t=1796669751",
   "https://www.aljazeera.net/?t=1796672957",
   "https://www.aljazeera.net/?t=1796670334",
-  "https://www.aljazeera.net/?t=1796673035"
+  "https://www.aljazeera.net/?t=1796673035",
+  "https://www.aljazeera.net/?t=1796667471"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
