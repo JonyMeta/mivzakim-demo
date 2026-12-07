@@ -3017,7 +3017,8 @@
   "e77cbeb7f7052a10VgnVCM100000830b320aRCRD",
   "f74d77f835052a10VgnVCM100000830b320aRCRD",
   "40c297b794052a10VgnVCM100000830b320aRCRD",
-  "d02fbeb7f7052a10VgnVCM100000830b320aRCRD"
+  "d02fbeb7f7052a10VgnVCM100000830b320aRCRD",
+  "9014e42528052a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -6785,9 +6786,12 @@
   "https://www.calcalist.co.il/conferences/article/rjmyz7nlmx",
   "https://www.calcalist.co.il/market/article/hkiyxxegxe",
   "https://www.calcalist.co.il/market/article/hyst311neql",
-  "https://www.calcalist.co.il/world_news/article/rkq11vxegml"
+  "https://www.calcalist.co.il/world_news/article/rkq11vxegml",
+  "https://www.calcalist.co.il/local_news/article/r1jp9mvlml",
+  "https://www.calcalist.co.il/local_news/article/s1mfym4lqx",
+  "https://www.calcalist.co.il/local_news/article/sylh00mexxe"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.6-flash",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -7201,7 +7205,8 @@
   "2026-12-07 12:42 איזנקוט הודיע גם ליו\"ר הכנסת כי עלה בידו להרכיב ממשלה, הצבעה תתקיים בכנסת בתוך ימים",
   "2026-12-07 13:02 הרצוג: \"יש להמשיך לפעול להרחבת הממשלה, אני מודע לסערת הרגשות אצל חלק מהאזרחים\"",
   "2026-12-07 13:50 כ\"ץ: הצעתי לאיזנקוט רשת ביטחון אם הח\"כים הערבים יסירו את תמיכתם במקרה של תקיפה באיראן",
-  "2026-12-07 14:04 דיווח: הופסקו המגעים למיזוג טסלה ו-SpaceX"
+  "2026-12-07 14:04 דיווח: הופסקו המגעים למיזוג טסלה ו-SpaceX",
+  "2026-12-07 14:57 רופא מהנגב נאשם שביצע מעשים מגונים בחיילת: \"הציג את מעשיו כחלק מבדיקה רפואית\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -10717,5 +10722,7 @@
   "https://www.washingtonpost.com/world/2026/12/06/iran-ends-legal-limbo-women-who-use-motorcycles/",
   "https://www.washingtonpost.com/national-security/2026/12/07/iran-war-needs-independent-probe-similar-911-commission-senate-democrats-say/"
  ],
- "_racha": {}
+ "_racha": {
+  "Traducción: falló": 1
+ }
 }
