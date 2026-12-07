@@ -1266,7 +1266,8 @@
   "https://www.timesofisrael.com/liveblog_entry/knesset-speaker-says-vote-on-eisenkot-government-to-take-place-within-week/",
   "https://www.timesofisrael.com/liveblog_entry/residents-evacuated-after-a-suspicious-package-was-sent-to-a-uk-military-barracks/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-eager-to-replace-mossad-shin-bet-heads-appointed-by-netanyahu-report/",
-  "https://www.timesofisrael.com/liveblog_entry/yashars-peretz-leaning-toward-voting-against-eisenkot-government-tropper-expected-to-decide-on-resignation-soon-report/"
+  "https://www.timesofisrael.com/liveblog_entry/yashars-peretz-leaning-toward-voting-against-eisenkot-government-tropper-expected-to-decide-on-resignation-soon-report/",
+  "https://www.timesofisrael.com/liveblog_entry/bank-of-israel-chief-urges-next-government-to-work-against-imposition-of-sanctions/"
  ],
  "maariv": [
   "1393456",
@@ -5515,7 +5516,14 @@
   "https://www.israelhayom.co.il/health/article/22013287",
   "https://www.israelhayom.co.il/lifestyle/fashion/article/22013602",
   "https://www.israelhayom.co.il/food/food-news/article/22013372",
-  "https://www.israelhayom.co.il/news/world-news/article/22013307"
+  "https://www.israelhayom.co.il/news/world-news/article/22013307",
+  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22013633",
+  "https://www.israelhayom.co.il/news/local/article/22013799",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22013472",
+  "https://www.israelhayom.co.il/lifestyle/design/article/22013622",
+  "https://www.israelhayom.co.il/forreal/localy/article/22013470",
+  "https://www.israelhayom.co.il/news/world-news/article/22013763",
+  "https://www.israelhayom.co.il/forreal/global/article/22013809"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -5801,7 +5809,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917360",
   "https://www.jpost.com/israel-news/crime-in-israel/article-917370",
   "https://www.jpost.com/israel-news/article-917373",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917387"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917387",
+  "https://www.jpost.com/israel-news/article-917385"
  ],
  "globes": [
   "1001565252",
@@ -6155,7 +6164,8 @@
   "1001566540",
   "1001566544",
   "1001566545",
-  "1001566447"
+  "1001566447",
+  "1001566548"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -6732,9 +6742,12 @@
   "https://www.calcalist.co.il/conferences/article/sy3e4zvgql",
   "https://www.calcalist.co.il/conferences/article/rjkcdmngxx",
   "https://www.calcalist.co.il/style/article/h1oi9gvgqe",
-  "https://www.calcalist.co.il/article/rj68ag4gxx"
+  "https://www.calcalist.co.il/article/rj68ag4gxx",
+  "https://www.calcalist.co.il/market/article/syapam4gxl",
+  "https://www.calcalist.co.il/article/hjggjmnlme",
+  "https://www.calcalist.co.il/conferences/article/rjyx0mnx7l"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -7147,7 +7160,8 @@
   "2026-12-07 11:57 בכיר איראני: אין הבדל בין נתניהו לאיזנקוט, חילופי שלטון לא ישנו את מהות המדיניות בישראל",
   "2026-12-07 12:42 איזנקוט הודיע גם ליו\"ר הכנסת כי עלה בידו להרכיב ממשלה, הצבעה תתקיים בכנסת בתוך ימים",
   "2026-12-07 13:02 הרצוג: \"יש להמשיך לפעול להרחבת הממשלה, אני מודע לסערת הרגשות אצל חלק מהאזרחים\"",
-  "2026-12-07 13:50 כ\"ץ: הצעתי לאיזנקוט רשת ביטחון אם הח\"כים הערבים יסירו את תמיכתם במקרה של תקיפה באיראן"
+  "2026-12-07 13:50 כ\"ץ: הצעתי לאיזנקוט רשת ביטחון אם הח\"כים הערבים יסירו את תמיכתם במקרה של תקיפה באיראן",
+  "2026-12-07 14:04 דיווח: הופסקו המגעים למיזוג טסלה ו-SpaceX"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -7423,7 +7437,9 @@
   "https://www.sadanews.ps/articles/359598.html",
   "https://www.sadanews.ps/news/359602.html",
   "https://www.sadanews.ps/business/359606.html",
-  "https://www.sadanews.ps/business/359610.html"
+  "https://www.sadanews.ps/business/359610.html",
+  "https://www.sadanews.ps/news/359614.html",
+  "https://www.sadanews.ps/news/359618.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -9311,7 +9327,10 @@
   "https://alquds.com/ar/posts/283477",
   "https://alquds.com/ar/posts/283478",
   "https://alquds.com/ar/posts/283481",
-  "https://alquds.com/ar/posts/283482"
+  "https://alquds.com/ar/posts/283482",
+  "https://alquds.com/ar/posts/283485",
+  "https://alquds.com/ar/posts/283486",
+  "https://alquds.com/ar/posts/283487"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
