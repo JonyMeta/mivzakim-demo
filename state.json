@@ -1250,7 +1250,8 @@
   "https://www.timesofisrael.com/liveblog_entry/iran-urges-lebanese-state-and-hezbollah-to-work-together-against-israel/",
   "https://www.timesofisrael.com/liveblog_entry/katz-claims-eisenkot-rushed-to-declare-he-succeeded-in-forming-government-to-stave-off-israeli-us-attack-on-iran/",
   "https://www.timesofisrael.com/liveblog_entry/yashar-herzogs-office-deny-katzs-claim-eisenkot-rushed-formation-of-government-to-block-iran-strike/",
-  "https://www.timesofisrael.com/liveblog_entry/eisenkot-formally-notifies-knesset-speaker-he-has-formed-government-paving-way-for-swearing-in-within-a-week-report/"
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-formally-notifies-knesset-speaker-he-has-formed-government-paving-way-for-swearing-in-within-a-week-report/",
+  "https://www.timesofisrael.com/liveblog_entry/iran-it-makes-no-difference-to-us-who-becomes-israels-leader/"
  ],
  "maariv": [
   "1393456",
@@ -1842,7 +1843,8 @@
   "1396159",
   "1396167",
   "1396170",
-  "1396175"
+  "1396175",
+  "1396185"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -5460,7 +5462,9 @@
   "https://www.israelhayom.co.il/culture/internet-culture/article/22012943",
   "https://www.israelhayom.co.il/culture/tv/article/22012902",
   "https://www.israelhayom.co.il/culture/tv/article/22012301",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22012881"
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22012881",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22013062",
+  "https://www.israelhayom.co.il/news/politics/article/22013043"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -6657,7 +6661,7 @@
   "https://www.calcalistech.com/ctechnews/article/hjknv11exql",
   "https://www.calcalist.co.il/local_news/article/h1ouhwvxqe"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -9191,7 +9195,12 @@
   "https://alquds.com/ar/posts/283440",
   "https://alquds.com/ar/posts/283441",
   "https://alquds.com/ar/posts/283442",
-  "https://alquds.com/ar/posts/283443"
+  "https://alquds.com/ar/posts/283443",
+  "https://alquds.com/ar/posts/283446",
+  "https://alquds.com/ar/posts/283448",
+  "https://alquds.com/ar/posts/283449",
+  "https://alquds.com/ar/posts/283450",
+  "https://alquds.com/ar/posts/283451"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
