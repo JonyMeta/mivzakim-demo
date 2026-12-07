@@ -688,7 +688,8 @@
   "https://www.ynet.co.il/news/article/Sy1RsPNl7e",
   "https://www.ynet.co.il/news/article/skiql00nxxg",
   "https://www.ynet.co.il/news/article/hycrsvvxqe",
-  "https://www.ynet.co.il/news/article/s1pwzkvxxl"
+  "https://www.ynet.co.il/news/article/s1pwzkvxxl",
+  "https://www.ynet.co.il/news/article/bjznwt4l7g"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1307,7 +1308,8 @@
   "https://www.timesofisrael.com/liveblog_entry/iran-says-four-oil-tankers-hit-mines-caught-fire-in-strait-of-hormuz/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-meets-mk-weighing-vote-against-government-as-netanyahu-urges-lawmakers-opposition/",
   "https://www.timesofisrael.com/liveblog_entry/report-trump-refused-to-accept-phone-call-from-netanyahu-last-week/",
-  "https://www.timesofisrael.com/liveblog_entry/pas-abbas-says-board-of-peace-has-not-lifted-a-finger-regarding-gaza/"
+  "https://www.timesofisrael.com/liveblog_entry/pas-abbas-says-board-of-peace-has-not-lifted-a-finger-regarding-gaza/",
+  "https://www.timesofisrael.com/liveblog_entry/yashar-no-2-says-mks-who-oppose-minority-government-should-resign-defends-utj-deal/"
  ],
  "maariv": [
   "1393456",
@@ -1932,7 +1934,9 @@
   "1396343",
   "1396363",
   "1396388",
-  "1396393"
+  "1396393",
+  "1396397",
+  "1396399"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -3123,7 +3127,11 @@
   "cf52d56ecb152a10VgnVCM200000650a10acRCRD",
   "29cdb8ec2c152a10VgnVCM100000830b320aRCRD",
   "79adb8ec2c152a10VgnVCM100000830b320aRCRD",
-  "3d4ac68639152a10VgnVCM200000650a10acRCRD"
+  "3d4ac68639152a10VgnVCM200000650a10acRCRD",
+  "2c74e7687e152a10VgnVCM200000650a10acRCRD",
+  "2e75d56ecb152a10VgnVCM200000650a10acRCRD",
+  "e085e7687e152a10VgnVCM200000650a10acRCRD",
+  "ab002b27ca152a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -5775,7 +5783,10 @@
   "https://www.israelhayom.co.il/news/world-news/other/article/22016950",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22016984",
   "https://www.israelhayom.co.il/news/defense/article/22016969",
-  "https://www.israelhayom.co.il/news/local/article/22017060"
+  "https://www.israelhayom.co.il/news/local/article/22017060",
+  "https://www.israelhayom.co.il/news/politics/article/22017084",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22017138",
+  "https://www.israelhayom.co.il/culture/music/article/22016740"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -6078,7 +6089,8 @@
   "https://www.jpost.com/israel-news/article-917428",
   "https://www.jpost.com/israel-news/crime-in-israel/article-917418",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917431",
-  "https://www.jpost.com/israel-news/article-917436"
+  "https://www.jpost.com/israel-news/article-917436",
+  "https://www.jpost.com/israel-news/article-917441"
  ],
  "globes": [
   "1001565252",
@@ -7059,9 +7071,10 @@
   "https://www.calcalist.co.il/market/article/bjhg3sveqg",
   "https://www.calcalist.co.il/local_news/article/hy68is4gxg",
   "https://www.calcalist.co.il/real-estate/article/sy0zoheexx",
-  "https://www.calcalist.co.il/calcalistech/article/ry3nuuegmg"
+  "https://www.calcalist.co.il/calcalistech/article/ry3nuuegmg",
+  "https://www.calcalist.co.il/world_news/article/hk3jyf4lxe"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -7487,7 +7500,9 @@
   "2026-12-07 20:01 ברקע פרשת ההשפעה הזרה בבחירות: איזנקוט מתכנן להקים ועדה שתבחן את התנהלות ראש שב\"כ",
   "2026-12-07 20:01 חשיפת כאן חדשות: איזנקוט מתכנן להקים ועדה שתבחן את התנהלות ראש שב\"כ ביום הבחירות",
   "2026-12-07 20:16 פרסום ראשון: יהדות התורה קיבלה חוות דעת שמתווה הגיוס המוצע יעמוד במבחן בג\"ץ",
-  "2026-12-07 20:44 רגע לפני הבחירות: המשטרה עצרה את פרסום דוח הפשיעה השנתי"
+  "2026-12-07 20:44 רגע לפני הבחירות: המשטרה עצרה את פרסום דוח הפשיעה השנתי",
+  "2026-12-07 21:06 המסר של יהדות התורה לישר: נשיב על מתווה הפטור מגיוס עד יום חמישי",
+  "2026-12-07 21:15 גבר בן 58 נהרג בתאונת דרכים בצומת בצת בצפון, בנו נפצע באורח קשה וצעיר נוסף נפצע בינוני"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -8241,7 +8256,9 @@
   "https://www.wattan.net/ar/news/503609.html",
   "https://www.wattan.net/ar/news/503610.html",
   "https://www.wattan.net/ar/news/503611.html",
-  "https://www.wattan.net/ar/news/503612.html"
+  "https://www.wattan.net/ar/news/503612.html",
+  "https://www.wattan.net/ar/news/503615.html",
+  "https://www.wattan.net/ar/news/503616.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -9806,7 +9823,11 @@
   "https://alquds.com/ar/posts/283662",
   "https://alquds.com/ar/posts/283666",
   "https://alquds.com/ar/posts/283668",
-  "https://alquds.com/ar/posts/283673"
+  "https://alquds.com/ar/posts/283673",
+  "https://alquds.com/ar/posts/283674",
+  "https://alquds.com/ar/posts/283675",
+  "https://alquds.com/ar/posts/283676",
+  "https://alquds.com/ar/posts/283677"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -10935,7 +10956,13 @@
   "https://www.aljazeera.net/?t=1796659497",
   "https://www.aljazeera.net/?t=1796665032",
   "https://www.aljazeera.net/?t=1796657365",
-  "https://www.aljazeera.net/?t=1796650560"
+  "https://www.aljazeera.net/?t=1796650560",
+  "https://www.aljazeera.net/?t=1796660790",
+  "https://www.aljazeera.net/?t=1796665028",
+  "https://www.aljazeera.net/?t=1796645753",
+  "https://www.aljazeera.net/?t=1796642292",
+  "https://www.aljazeera.net/?t=1796665139",
+  "https://www.aljazeera.net/?t=1796579422"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -11039,7 +11066,8 @@
   "https://www.iranintl.com/en/202612074174",
   "https://www.iranintl.com/en/202612070975",
   "https://www.iranintl.com/en/202612073323",
-  "https://www.iranintl.com/en/202612077418"
+  "https://www.iranintl.com/en/202612077418",
+  "https://www.iranintl.com/en/202612073387"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
