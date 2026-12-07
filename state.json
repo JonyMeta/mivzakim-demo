@@ -1297,7 +1297,8 @@
   "https://www.timesofisrael.com/liveblog_entry/us-jewish-groups-back-asian-community-after-killing-of-chinese-immigrant-in-nyc-subway-attack/",
   "https://www.timesofisrael.com/liveblog_entry/tanker-struck-by-unknown-projectile-within-hormuz-strait-says-monitor/",
   "https://www.timesofisrael.com/liveblog_entry/khan-younis-militia-commander-reveals-recent-visit-to-jerusalems-al-aqsa-mosque/",
-  "https://www.timesofisrael.com/liveblog_entry/netanyahu-urges-unity-against-israels-enemies-at-hanukkah-candle-lighting/"
+  "https://www.timesofisrael.com/liveblog_entry/netanyahu-urges-unity-against-israels-enemies-at-hanukkah-candle-lighting/",
+  "https://www.timesofisrael.com/liveblog_entry/gur-hasidic-leader-gives-utj-go-ahead-to-continue-coalition-talks/"
  ],
  "maariv": [
   "1393456",
@@ -3099,7 +3100,9 @@
   "1121a97c93152a10VgnVCM200000650a10acRCRD",
   "40687d2586152a10VgnVCM200000650a10acRCRD",
   "6a1a7d2586152a10VgnVCM200000650a10acRCRD",
-  "07d8c42246152a10VgnVCM100000830b320aRCRD"
+  "07d8c42246152a10VgnVCM100000830b320aRCRD",
+  "f1727d2586152a10VgnVCM200000650a10acRCRD",
+  "4c307d2586152a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -6392,7 +6395,8 @@
   "1001566563",
   "1001566624",
   "1001566578",
-  "1001566625"
+  "1001566625",
+  "1001566572"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -7005,7 +7009,7 @@
   "https://www.calcalist.co.il/real-estate/article/sy0zoheexx",
   "https://www.calcalist.co.il/calcalistech/article/ry3nuuegmg"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -7426,7 +7430,8 @@
   "2026-12-07 17:05 גבר בשנות ה-70 לחייו נחקר בחשד להסתה לאלימות ואיומים על ח\"כ יאיר גולן",
   "2026-12-07 17:30 נציג ח\"כים מיהדות התורה במו\"מ על הגיוס: \"המתווה מעורפל ומקבע סנקציות\"",
   "2026-12-07 17:45 תושב דימונה הורשע ברצח סוחר זהב פלסטיני בבאר שבע בשל ויכוח על עסקה",
-  "2026-12-07 18:06 מסתמן: איזנקוט מתכנן להשביע את הממשלה בצהרי יום חמישי"
+  "2026-12-07 18:06 מסתמן: איזנקוט מתכנן להשביע את הממשלה בצהרי יום חמישי",
+  "2026-12-07 18:48 האדמו\"ר מגור אישר ליהדות התורה להתקדם במשא ומתן על מתווה הגיוס"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -9720,7 +9725,9 @@
   "https://alquds.com/ar/posts/283628",
   "https://alquds.com/ar/posts/283627",
   "https://alquds.com/ar/posts/283629",
-  "https://alquds.com/ar/posts/283630"
+  "https://alquds.com/ar/posts/283630",
+  "https://alquds.com/ar/posts/283635",
+  "https://alquds.com/ar/posts/283637"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -11102,7 +11109,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/07/iran-war-needs-independent-probe-similar-911-commission-senate-democrats-say/",
   "https://www.washingtonpost.com/world/2026/12/07/what-know-about-gadi-eisenkot-israels-likely-next-prime-minister/"
  ],
- "_racha": {
-  "Traducción: falló": 1
- }
+ "_racha": {}
 }
