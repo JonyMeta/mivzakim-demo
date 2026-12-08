@@ -7292,7 +7292,10 @@
   "https://www.calcalist.co.il/style/article/skqshs4xqe",
   "https://www.calcalist.co.il/market/article/sye8xzbemg",
   "https://www.calcalist.co.il/world_news/article/hkfcmv4g7l",
-  "https://www.calcalist.co.il/shopping/article/bkadf8nlqe"
+  "https://www.calcalist.co.il/shopping/article/bkadf8nlqe",
+  "https://www.calcalist.co.il/local_news/article/sjpit7bemx",
+  "https://www.calcalist.co.il/calcalistech/article/sklxrqsxml",
+  "https://www.calcalist.co.il/local_news/article/rkxileslme"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
@@ -7734,7 +7737,8 @@
   "2026-12-08 06:59 בת 61 נורתה למוות בשפרעם, המשטרה מנהלת סריקות אחר חשודים",
   "2026-12-08 07:36 חייל בן עשרים עוכב לחקירה בחשד שאיים ברשת על גדי איזנקוט",
   "2026-12-08 08:02 אדם אותר ללא רוח חיים סמוך לחוף בתל אביב",
-  "2026-12-08 08:29 פעוט כבן שנתיים אותר ברחוב בירושלים עם סימני היפותרמיה ופונה לבית החולים במצב בינוני"
+  "2026-12-08 08:29 פעוט כבן שנתיים אותר ברחוב בירושלים עם סימני היפותרמיה ופונה לבית החולים במצב בינוני",
+  "2026-12-08 09:19 הרב הירש הודיע: מתנגד לכניסה לממשלה - אך משאיר את ההחלטה לרב לנדו"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
