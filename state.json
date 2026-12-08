@@ -6515,7 +6515,9 @@
   "https://www.israelhayom.co.il/horoscopes/sagittarius/article/21992000",
   "https://www.israelhayom.co.il/horoscopes/aquarius/article/21992002",
   "https://www.israelhayom.co.il/horoscopes/capricorn/article/21992001",
-  "https://www.israelhayom.co.il/horoscopes/pisces/article/21992003"
+  "https://www.israelhayom.co.il/horoscopes/pisces/article/21992003",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22025089",
+  "https://www.israelhayom.co.il/weather/article/22025087"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -12656,7 +12658,9 @@
   "https://www.aljazeera.net/?t=1796756950",
   "https://www.aljazeera.net/?t=1796756415",
   "https://www.aljazeera.net/?t=1796762573",
-  "https://www.aljazeera.net/?t=1796759212"
+  "https://www.aljazeera.net/?t=1796759212",
+  "https://www.aljazeera.net/?t=1796759400",
+  "https://www.aljazeera.net/?t=1796757580"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -12970,7 +12974,5 @@
   "https://www.washingtonpost.com/world/2026/12/08/iranians-take-increasingly-dismal-view-their-leaders-economy-poll-shows/",
   "https://www.washingtonpost.com/national-security/2026/12/08/us-israeli-security-plan-likely-be-cut-pentagon-policy-bill/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
