@@ -1339,7 +1339,8 @@
   "https://www.timesofisrael.com/liveblog_entry/iran-will-lose-all-oil-income-by-end-of-the-month-us-treasury-secretary/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-visits-grave-of-his-son-gal-on-third-anniversary-of-his-death-fighting-in-gaza/",
   "https://www.timesofisrael.com/liveblog_entry/nadler-walks-back-genocide-charge-against-israel/",
-  "https://www.timesofisrael.com/liveblog_entry/woman-shot-to-death-in-shfaram/"
+  "https://www.timesofisrael.com/liveblog_entry/woman-shot-to-death-in-shfaram/",
+  "https://www.timesofisrael.com/liveblog_entry/jewish-astronaut-marks-hanukkah-with-spinning-space-dreidel/"
  ],
  "maariv": [
   "1393456",
@@ -1982,7 +1983,8 @@
   "1396448",
   "1396450",
   "1396452",
-  "1396455"
+  "1396455",
+  "1396462"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -3207,7 +3209,8 @@
   "20c7edd2ad352a10VgnVCM100000830b320aRCRD",
   "aceba9b820152a10VgnVCM200000650a10acRCRD",
   "7ccd8eb92b252a10VgnVCM200000650a10acRCRD",
-  "85556ab1c0452a10VgnVCM100000830b320aRCRD"
+  "85556ab1c0452a10VgnVCM100000830b320aRCRD",
+  "19973ce188252a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -7255,7 +7258,7 @@
   "https://www.calcalist.co.il/style/article/skqshs4xqe",
   "https://www.calcalist.co.il/market/article/sye8xzbemg"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -7989,7 +7992,9 @@
   "https://www.sadanews.ps/quick-video/359686.html",
   "https://www.sadanews.ps/news/359687.html",
   "https://www.sadanews.ps/business/359719.html",
-  "https://www.sadanews.ps/articles/359723.html"
+  "https://www.sadanews.ps/articles/359723.html",
+  "https://www.sadanews.ps/news/359731.html",
+  "https://www.sadanews.ps/news/359727.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -10116,7 +10121,8 @@
   "https://alquds.com/ar/posts/283799",
   "https://alquds.com/ar/posts/283800",
   "https://alquds.com/ar/posts/283802",
-  "https://alquds.com/ar/posts/283801"
+  "https://alquds.com/ar/posts/283801",
+  "https://alquds.com/ar/community/5105"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
