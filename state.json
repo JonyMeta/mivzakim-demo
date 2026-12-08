@@ -2049,7 +2049,10 @@
   "1396565",
   "1396570",
   "1396572",
-  "1396587"
+  "1396587",
+  "1396600",
+  "1396601",
+  "1396602"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -4131,7 +4134,8 @@
   "https://www.haaretz.co.il/gallery/opinion/2026-12-08/ty-article/.premium/000001a2-5070-dc54-a7e3-55fbe04d0000",
   "https://www.haaretz.co.il/news/world/america/2026-12-08/ty-article/.premium/000001a2-5542-d754-afef-f7de6bd80000",
   "https://www.haaretz.co.il/news/politics/2026-12-08/ty-article/.premium/000001a2-5507-d1ea-abaa-df7fb8510000",
-  "https://www.haaretz.co.il/news/politics/2026-12-08/ty-article/000001a2-5535-d3eb-a3af-55752f530000"
+  "https://www.haaretz.co.il/news/politics/2026-12-08/ty-article/000001a2-5535-d3eb-a3af-55752f530000",
+  "https://www.haaretz.co.il/sport/other/2026-12-08/ty-article-magazine/.premium/000001a2-517b-d276-abae-dbfb81c70000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -8329,7 +8333,9 @@
   "https://www.sadanews.ps/articles/359899.html",
   "https://www.sadanews.ps/news/359903.html",
   "https://www.sadanews.ps/news/359907.html",
-  "https://www.sadanews.ps/business/359918.html"
+  "https://www.sadanews.ps/business/359918.html",
+  "https://www.sadanews.ps/articles/359926.html",
+  "https://www.sadanews.ps/business/359930.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -10594,7 +10600,12 @@
   "https://alquds.com/ar/posts/283959",
   "https://alquds.com/ar/posts/283960",
   "https://alquds.com/ar/posts/283962",
-  "https://alquds.com/ar/posts/283963"
+  "https://alquds.com/ar/posts/283963",
+  "https://alquds.com/ar/posts/283965",
+  "https://alquds.com/ar/posts/283967",
+  "https://alquds.com/ar/posts/283969",
+  "https://alquds.com/ar/posts/283968",
+  "https://alquds.com/ar/posts/283971"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -11991,7 +12002,8 @@
   "https://www.iranintl.com/en/202612079957",
   "https://www.iranintl.com/en/202612080344",
   "https://www.iranintl.com/en/202612076009",
-  "https://www.iranintl.com/en/202612089101"
+  "https://www.iranintl.com/en/202612089101",
+  "https://www.iranintl.com/en/202612081912"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
