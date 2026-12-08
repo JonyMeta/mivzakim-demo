@@ -737,7 +737,9 @@
   "https://www.ynet.co.il/news/article/r1f0jwseqg",
   "https://www.ynet.co.il/news/article/BJinaPrxme",
   "https://www.ynet.co.il/news/article/hk72wwslqg",
-  "https://www.ynet.co.il/news/article/hyjrrorgmx"
+  "https://www.ynet.co.il/news/article/hyjrrorgmx",
+  "https://www.ynet.co.il/news/article/rjsb2dsl7g",
+  "https://www.ynet.co.il/news/article/ryvht00hx7e"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2057,7 +2059,8 @@
   "1396602",
   "1396603",
   "1396604",
-  "1396607"
+  "1396607",
+  "1396613"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -3350,7 +3353,11 @@
   "e98db7a3d9552a10VgnVCM100000830b320aRCRD",
   "9bc6499094552a10VgnVCM100000830b320aRCRD",
   "525d1cf50a552a10VgnVCM200000650a10acRCRD",
-  "f59f6df8ea552a10VgnVCM200000650a10acRCRD"
+  "f59f6df8ea552a10VgnVCM200000650a10acRCRD",
+  "4de0304caa552a10VgnVCM100000830b320aRCRD",
+  "8ca2304caa552a10VgnVCM100000830b320aRCRD",
+  "6d26304caa552a10VgnVCM100000830b320aRCRD",
+  "21a5304caa552a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -6196,7 +6203,15 @@
   "https://www.israelhayom.co.il/food/recipes/article/22008048",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22020879",
   "https://www.israelhayom.co.il/culture/tv/article/22020792",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22020299"
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22020299",
+  "https://www.israelhayom.co.il/news/transportation/article/22020626",
+  "https://www.israelhayom.co.il/business/article/22020553",
+  "https://www.israelhayom.co.il/sport/offside/article/22021123",
+  "https://www.israelhayom.co.il/food/food-news/article/22020834",
+  "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22020991",
+  "https://www.israelhayom.co.il/forreal/15_minutes/article/22021165",
+  "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22018550",
+  "https://www.israelhayom.co.il/business/consumers/article/22019552"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -6517,7 +6532,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917483",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917468",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917475",
-  "https://www.jpost.com/israel-news/crime-in-israel/article-917498"
+  "https://www.jpost.com/israel-news/crime-in-israel/article-917498",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917506"
  ],
  "globes": [
   "1001565252",
@@ -7576,7 +7592,8 @@
   "https://www.calcalist.co.il/article/syrlz00bgme",
   "https://www.calcalist.co.il/market/article/457gmmcbg",
   "https://www.calcalist.co.il/local_news/article/bjxm4ohgxg",
-  "https://www.calcalist.co.il/market/article/syhb2oreqx"
+  "https://www.calcalist.co.il/market/article/syhb2oreqx",
+  "https://www.calcalist.co.il/local_news/article/rk11iaube7e"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -8877,7 +8894,9 @@
   "https://www.wattan.net/ar/news/503671.html",
   "https://www.wattan.net/ar/news/503672.html",
   "https://www.wattan.net/ar/news/503675.html",
-  "https://www.wattan.net/ar/news/503677.html"
+  "https://www.wattan.net/ar/news/503677.html",
+  "https://www.wattan.net/ar/news/503679.html",
+  "https://www.wattan.net/ar/news/503680.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -10640,7 +10659,11 @@
   "https://alquds.com/ar/posts/283979",
   "https://alquds.com/ar/posts/283980",
   "https://alquds.com/ar/posts/283981",
-  "https://alquds.com/ar/posts/283982"
+  "https://alquds.com/ar/posts/283982",
+  "https://alquds.com/ar/posts/283988",
+  "https://alquds.com/ar/posts/283989",
+  "https://alquds.com/ar/posts/283990",
+  "https://alquds.com/ar/posts/283991"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -11932,7 +11955,17 @@
   "https://www.aljazeera.net/?t=1796712635",
   "https://www.aljazeera.net/?t=1795353742",
   "https://www.aljazeera.net/?t=1796720124",
-  "https://www.aljazeera.net/?t=1796717178"
+  "https://www.aljazeera.net/?t=1796717178",
+  "https://www.aljazeera.net/?t=1796728528",
+  "https://www.aljazeera.net/?t=1796205139",
+  "https://www.aljazeera.net/?t=1796732738",
+  "https://www.aljazeera.net/?t=1796726954",
+  "https://www.aljazeera.net/?t=1796707065",
+  "https://www.aljazeera.net/?t=1796652225",
+  "https://www.aljazeera.net/?t=1796733205",
+  "https://www.aljazeera.net/?t=1796637544",
+  "https://www.aljazeera.net/?t=1796722271",
+  "https://www.aljazeera.net/?t=1796724417"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -12231,7 +12264,5 @@
   "https://www.washingtonpost.com/world/2026/12/07/what-know-about-gadi-eisenkot-israels-likely-next-prime-minister/",
   "https://www.washingtonpost.com/world/2026/12/08/iranians-take-increasingly-dismal-view-their-leaders-economy-poll-shows/"
  ],
- "_racha": {
-  "Traducción: falló": 1
- }
+ "_racha": {}
 }
