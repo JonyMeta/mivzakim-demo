@@ -745,7 +745,8 @@
   "https://www.ynet.co.il/news/article/hjgftyhgxe",
   "https://www.ynet.co.il/news/article/byggdkslqx",
   "https://www.ynet.co.il/news/article/b12gnfbx7l",
-  "https://www.ynet.co.il/news/article/hjqdx9hxmg"
+  "https://www.ynet.co.il/news/article/hjqdx9hxmg",
+  "https://www.ynet.co.il/news/article/s1kqzcrl7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3390,7 +3391,9 @@
   "28413a107e552a10VgnVCM100000830b320aRCRD",
   "67741332bf552a10VgnVCM100000830b320aRCRD",
   "289a1c42df552a10VgnVCM200000650a10acRCRD",
-  "12af1c42df552a10VgnVCM200000650a10acRCRD"
+  "12af1c42df552a10VgnVCM200000650a10acRCRD",
+  "cc43abda60652a10VgnVCM200000650a10acRCRD",
+  "120fabda60652a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -4195,7 +4198,9 @@
   "https://www.haaretz.co.il/gallery/music/2026-12-08/ty-article/000001a2-559e-db60-a1ae-f79eb2310000",
   "https://www.haaretz.co.il/family/2026-12-08/ty-article/.premium/000001a2-54ff-db98-adae-ffffb4180000",
   "https://www.haaretz.co.il/opinions/2026-12-08/ty-article-opinion/.premium/000001a2-55dd-db63-a7bf-5dfd09b00000",
-  "https://www.haaretz.co.il/news/elections/2026-12-08/ty-article/.premium/000001a2-55cc-ddd5-afe6-5fde56860000"
+  "https://www.haaretz.co.il/news/elections/2026-12-08/ty-article/.premium/000001a2-55cc-ddd5-afe6-5fde56860000",
+  "https://www.haaretz.co.il/news/elections/2026-12-08/ty-article/000001a2-55cc-ddd5-afe6-5fde56860000",
+  "https://www.haaretz.co.il/news/politi/2026-12-08/ty-article/000001a2-5609-ddd5-afe6-5fdb8d770000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -6267,7 +6272,11 @@
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22021586",
   "https://www.israelhayom.co.il/travel/bizarre/article/22021338",
   "https://www.israelhayom.co.il/lifestyle/fashion/article/22021689",
-  "https://www.israelhayom.co.il/news/politics/article/22021692"
+  "https://www.israelhayom.co.il/news/politics/article/22021692",
+  "https://www.israelhayom.co.il/news/politics/article/22021930",
+  "https://www.israelhayom.co.il/culture/music/article/22021882",
+  "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22021713",
+  "https://www.israelhayom.co.il/culture/music/article/22021380"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -6591,7 +6600,9 @@
   "https://www.jpost.com/israel-news/crime-in-israel/article-917498",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917506",
   "https://www.jpost.com/israel-news/article-917507",
-  "https://www.jpost.com/israel-news/culture/article-917514"
+  "https://www.jpost.com/israel-news/culture/article-917514",
+  "https://www.jpost.com/israel-news/article-917517",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917518"
  ],
  "globes": [
   "1001565252",
@@ -7662,7 +7673,9 @@
   "https://www.calcalist.co.il/real-estate/article/syvauyheml",
   "https://www.calcalist.co.il/calcalistech/article/syom00fblqg",
   "https://www.calcalist.co.il/market/article/sjd9ckhxmx",
-  "https://www.calcalist.co.il/real-estate/article/bjktcyhgme"
+  "https://www.calcalist.co.il/real-estate/article/bjktcyhgme",
+  "https://www.calcalist.co.il/local_news/article/rjpnb5sxmx",
+  "https://www.calcalist.co.il/local_news/article/sy4kzqsgqx"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -8123,7 +8136,9 @@
   "2026-12-08 15:36 המלצה לרפורמה מקיפה במסים: ביטול הפטור ממע\"מ על פירות וירקות ובעיר אילת",
   "2026-12-08 16:00 חברי הכנסת טרופר ופרץ מישר לא יוכלו להתפטר לפני ההצבעה על הממשלה - אם תתקיים בחמישי",
   "2026-12-08 16:10 באמצעות מפתח: מבקר גרם נזק לציור בגלריה הלאומית לאומנות בבולוניה",
-  "2026-12-08 16:11 בעלי קניוני עופר החליטו: הקניון הגדול בפתח תקווה יהיה פתוח בשבת"
+  "2026-12-08 16:11 בעלי קניוני עופר החליטו: הקניון הגדול בפתח תקווה יהיה פתוח בשבת",
+  "2026-12-08 16:26 פורסם מתווה הגיוס של יהדות התורה - ללא יעדי גיוס או פיקוח ביומטרי על תלמידי ישיבות",
+  "2026-12-08 16:36 מועצת השלום: בזכות מעורבותנו נכנסו לעזה ציוד וחומרים לתיקון מאגר מי הנגר בשייח' רדואן"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -8454,7 +8469,8 @@
   "https://www.sadanews.ps/news/359942.html",
   "https://www.sadanews.ps/news/359960.html",
   "https://www.sadanews.ps/news/359964.html",
-  "https://www.sadanews.ps/articles/359968.html"
+  "https://www.sadanews.ps/articles/359968.html",
+  "https://www.sadanews.ps/news/359972.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -10777,7 +10793,21 @@
   "https://alquds.com/ar/posts/284027",
   "https://alquds.com/ar/posts/284028",
   "https://alquds.com/ar/posts/284032",
-  "https://alquds.com/ar/posts/284033"
+  "https://alquds.com/ar/posts/284033",
+  "https://alquds.com/ar/posts/284034",
+  "https://alquds.com/ar/posts/284035",
+  "https://alquds.com/ar/posts/284036",
+  "https://alquds.com/ar/posts/284044",
+  "https://alquds.com/ar/posts/284045",
+  "https://alquds.com/ar/posts/284046",
+  "https://alquds.com/ar/posts/284047",
+  "https://alquds.com/ar/posts/284048",
+  "https://alquds.com/ar/posts/284049",
+  "https://alquds.com/ar/posts/284050",
+  "https://alquds.com/ar/posts/284051",
+  "https://alquds.com/ar/posts/284052",
+  "https://alquds.com/ar/posts/284053",
+  "https://alquds.com/ar/posts/284054"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -12398,7 +12428,5 @@
   "https://www.washingtonpost.com/world/2026/12/07/what-know-about-gadi-eisenkot-israels-likely-next-prime-minister/",
   "https://www.washingtonpost.com/world/2026/12/08/iranians-take-increasingly-dismal-view-their-leaders-economy-poll-shows/"
  ],
- "_racha": {
-  "Traducción: falló": 4
- }
+ "_racha": {}
 }
