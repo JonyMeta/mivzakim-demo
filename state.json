@@ -729,7 +729,9 @@
   "https://www.ynet.co.il/news/article/sydoeube7l",
   "https://www.ynet.co.il/news/article/syofb8heqg",
   "https://www.ynet.co.il/news/article/skaspurg7l",
-  "https://www.ynet.co.il/news/article/bkc1s8blql"
+  "https://www.ynet.co.il/news/article/bkc1s8blql",
+  "https://www.ynet.co.il/news/article/b1spa8hg7l",
+  "https://www.ynet.co.il/news/article/s1pcxwhl7g"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2035,7 +2037,8 @@
   "1396554",
   "1396562",
   "1396565",
-  "1396570"
+  "1396570",
+  "1396572"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -4098,7 +4101,9 @@
   "https://www.haaretz.co.il/food/2026-12-08/ty-article-magazine/.premium/000001a2-5002-d276-abae-dbd3c42c0000",
   "https://www.haaretz.co.il/food/wine/2026-12-08/ty-article-magazine/.premium/000001a2-50b5-dee8-a5be-f4bd7c400000",
   "https://www.haaretz.co.il/news/world/europe/2026-12-08/ty-article/.premium/000001a2-54c0-dee8-a5be-f4ecf8e30000",
-  "https://www.haaretz.co.il/travel/paris/2026-12-08/ty-article-magazine/.premium/000001a2-5420-dfde-abb7-d7655a3e0000"
+  "https://www.haaretz.co.il/travel/paris/2026-12-08/ty-article-magazine/.premium/000001a2-5420-dfde-abb7-d7655a3e0000",
+  "https://www.haaretz.co.il/sport/basketball/2026-12-08/ty-article/000001a2-553b-de2c-a7f3-dd7f8fb20000",
+  "https://www.haaretz.co.il/gallery/2026-12-08/ty-article-magazine/.premium/000001a2-4658-d71d-a7e3-46dcf8960000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -7481,7 +7486,9 @@
   "https://www.calcalist.co.il/shopping/article/ry11mu8sxme",
   "https://www.calcalist.co.il/local_news/article/sjdt008hgml",
   "https://www.calcalist.co.il/calcalistech/article/bj11babrx7g",
-  "https://www.calcalist.co.il/local_news/article/bjyvs8reml"
+  "https://www.calcalist.co.il/local_news/article/bjyvs8reml",
+  "https://www.calcalist.co.il/article/hy00olsbxxl",
+  "https://www.calcalist.co.il/article/rkq1gamxqe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -7933,7 +7940,8 @@
   "2026-12-08 11:41 מקרובו של הרב לנדו בריאיון: נתניהו שלח לרב מכתב אתמול. הוא סירב לפתוח אותו",
   "2026-12-08 11:57 לא עלה בידו: הימין הקיצוני לא הצליח להקים ממשלה בגרמניה - תתקיים הצבעה נוספת",
   "2026-12-08 12:05 שליחים מטעם נתניהו מנסים לשכנע את הח\"כים המתנדנדים ביהדות התורה להתנגד לחבירה לאיזנקוט",
-  "2026-12-08 12:30 חלוקת התפקידים המסתמנת ליהדות התורה: יעקב אשר שר הפנים, גולקנופף שר הבינוי"
+  "2026-12-08 12:30 חלוקת התפקידים המסתמנת ליהדות התורה: יעקב אשר שר הפנים, גולקנופף שר הבינוי",
+  "2026-12-08 07:36 חייל בן 20 עוכב לחקירה בחשד שאיים ברשת על גדי איזנקוט"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -8251,7 +8259,8 @@
   "https://www.sadanews.ps/business/359851.html",
   "https://www.sadanews.ps/news/359855.html",
   "https://www.sadanews.ps/news/359859.html",
-  "https://www.sadanews.ps/business/359863.html"
+  "https://www.sadanews.ps/business/359863.html",
+  "https://www.sadanews.ps/news/359867.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -10479,7 +10488,8 @@
   "https://alquds.com/ar/posts/283919",
   "https://alquds.com/ar/posts/283921",
   "https://alquds.com/ar/posts/283923",
-  "https://alquds.com/ar/posts/283922"
+  "https://alquds.com/ar/posts/283922",
+  "https://alquds.com/ar/community/5112"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
