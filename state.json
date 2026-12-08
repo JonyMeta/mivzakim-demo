@@ -3398,7 +3398,8 @@
   "120fabda60652a10VgnVCM200000650a10acRCRD",
   "2fb8a31291652a10VgnVCM100000830b320aRCRD",
   "beea805731652a10VgnVCM200000650a10acRCRD",
-  "6eebabda60652a10VgnVCM200000650a10acRCRD"
+  "6eebabda60652a10VgnVCM200000650a10acRCRD",
+  "d94f1332bf552a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -6283,7 +6284,15 @@
   "https://www.israelhayom.co.il/news/politics/article/22021930",
   "https://www.israelhayom.co.il/culture/music/article/22021882",
   "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22021713",
-  "https://www.israelhayom.co.il/culture/music/article/22021380"
+  "https://www.israelhayom.co.il/culture/music/article/22021380",
+  "https://www.israelhayom.co.il/news/crime/article/22021994",
+  "https://www.israelhayom.co.il/forreal/global/article/22022015",
+  "https://www.israelhayom.co.il/culture/music/article/22022043",
+  "https://www.israelhayom.co.il/food/food-news/article/22020997",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22022299",
+  "https://www.israelhayom.co.il/news/world-news/other/article/22022151",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22022327",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22022373"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -8148,7 +8157,8 @@
   "2026-12-08 16:10 באמצעות מפתח: מבקר גרם נזק לציור בגלריה הלאומית לאומנות בבולוניה",
   "2026-12-08 16:11 בעלי קניוני עופר החליטו: הקניון הגדול בפתח תקווה יהיה פתוח בשבת",
   "2026-12-08 16:26 פורסם מתווה הגיוס של יהדות התורה - ללא יעדי גיוס או פיקוח ביומטרי על תלמידי ישיבות",
-  "2026-12-08 16:36 מועצת השלום: בזכות מעורבותנו נכנסו לעזה ציוד וחומרים לתיקון מאגר מי הנגר בשייח' רדואן"
+  "2026-12-08 16:36 מועצת השלום: בזכות מעורבותנו נכנסו לעזה ציוד וחומרים לתיקון מאגר מי הנגר בשייח' רדואן",
+  "2026-12-08 16:56 \"ישר\" על מתווה הפטור מגיוס שהודלף: מסמך שאנחנו לא מכירים"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -10822,7 +10832,9 @@
   "https://alquds.com/ar/posts/284059",
   "https://alquds.com/ar/posts/284060",
   "https://alquds.com/ar/posts/284061",
-  "https://alquds.com/ar/posts/284064"
+  "https://alquds.com/ar/posts/284064",
+  "https://alquds.com/ar/posts/284066",
+  "https://alquds.com/ar/posts/284067"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -12446,6 +12458,6 @@
   "https://www.washingtonpost.com/world/2026/12/08/iranians-take-increasingly-dismal-view-their-leaders-economy-poll-shows/"
  ],
  "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
+  "Traducción: falló": 1
  }
 }
