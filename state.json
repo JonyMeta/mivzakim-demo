@@ -747,7 +747,8 @@
   "https://www.ynet.co.il/news/article/b12gnfbx7l",
   "https://www.ynet.co.il/news/article/hjqdx9hxmg",
   "https://www.ynet.co.il/news/article/s1kqzcrl7x",
-  "https://www.ynet.co.il/news/article/s1b00p9remg"
+  "https://www.ynet.co.il/news/article/s1b00p9remg",
+  "https://www.ynet.co.il/news/article/bksjrcsg7e"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1408,7 +1409,8 @@
   "https://www.timesofisrael.com/liveblog_entry/lebanon-president-says-no-going-back-on-referring-hezbollah-explosives-case-to-judicial-body/",
   "https://www.timesofisrael.com/liveblog_entry/after-pipes-enter-gaza-to-improve-sanitation-board-of-peace-says-more-will-reach-civilians-when-hamas-disarms/",
   "https://www.timesofisrael.com/liveblog_entry/israeli-blockchain-startup-acquired-for-100-million-by-us-based-chainalysis-sources-say/",
-  "https://www.timesofisrael.com/liveblog_entry/at-rabin-square-families-of-oct-7-victims-ex-police-chief-warn-incitement-against-eisenkot-could-lead-to-disaster/"
+  "https://www.timesofisrael.com/liveblog_entry/at-rabin-square-families-of-oct-7-victims-ex-police-chief-warn-incitement-against-eisenkot-could-lead-to-disaster/",
+  "https://www.timesofisrael.com/liveblog_entry/us-sanctions-major-iranian-oil-export-network-it-says-operates-through-russian-nationals/"
  ],
  "maariv": [
   "1393456",
@@ -3407,7 +3409,9 @@
   "6eebabda60652a10VgnVCM200000650a10acRCRD",
   "d94f1332bf552a10VgnVCM100000830b320aRCRD",
   "e3ee13a862652a10VgnVCM100000830b320aRCRD",
-  "6341eefea2652a10VgnVCM200000650a10acRCRD"
+  "6341eefea2652a10VgnVCM200000650a10acRCRD",
+  "4c693a107e552a10VgnVCM100000830b320aRCRD",
+  "99d99a0683652a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -6301,7 +6305,12 @@
   "https://www.israelhayom.co.il/news/world-news/other/article/22022151",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22022327",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22022373",
-  "https://www.israelhayom.co.il/news/local/article/22022149"
+  "https://www.israelhayom.co.il/news/local/article/22022149",
+  "https://www.israelhayom.co.il/news/world-news/other/article/22022334",
+  "https://www.israelhayom.co.il/culture/films/article/22022332",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22022567",
+  "https://www.israelhayom.co.il/sport/other-sports/article/22020765",
+  "https://www.israelhayom.co.il/news/defense/article/22022642"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -6629,7 +6638,8 @@
   "https://www.jpost.com/israel-news/article-917517",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917518",
   "https://www.jpost.com/israel-news/article-917511",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917519"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917519",
+  "https://www.jpost.com/israel-news/sports/article-917474"
  ],
  "globes": [
   "1001565252",
@@ -7705,9 +7715,11 @@
   "https://www.calcalist.co.il/real-estate/article/bjktcyhgme",
   "https://www.calcalist.co.il/local_news/article/rjpnb5sxmx",
   "https://www.calcalist.co.il/local_news/article/sy4kzqsgqx",
-  "https://www.calcalist.co.il/local_news/article/b1t4pqblql"
+  "https://www.calcalist.co.il/local_news/article/b1t4pqblql",
+  "https://www.calcalist.co.il/local_news/article/hjbyr5hlmx",
+  "https://www.calcalist.co.il/calcalistech/article/rkab59bxml"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3-flash-preview",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -9035,7 +9047,8 @@
   "https://www.wattan.net/ar/news/503689.html",
   "https://www.wattan.net/ar/news/503690.html",
   "https://www.wattan.net/ar/news/503691.html",
-  "https://www.wattan.net/ar/news/503692.html"
+  "https://www.wattan.net/ar/news/503692.html",
+  "https://www.wattan.net/ar/news/503694.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -12485,6 +12498,6 @@
   "https://www.washingtonpost.com/world/2026/12/08/iranians-take-increasingly-dismal-view-their-leaders-economy-poll-shows/"
  ],
  "_racha": {
-  "Traducción: falló": 2
+  "Traducción: falló": 3
  }
 }
