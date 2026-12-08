@@ -3308,7 +3308,8 @@
   "bea3e3e2c0552a10VgnVCM100000830b320aRCRD",
   "e4cf7809f0552a10VgnVCM200000650a10acRCRD",
   "54d351c7e8452a10VgnVCM100000830b320aRCRD",
-  "2c8e9da252552a10VgnVCM200000650a10acRCRD"
+  "2c8e9da252552a10VgnVCM200000650a10acRCRD",
+  "d9f3ad4a52552a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -6114,7 +6115,11 @@
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22018743",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22019702",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22019735",
-  "https://www.israelhayom.co.il/business/consumers/article/22019640"
+  "https://www.israelhayom.co.il/business/consumers/article/22019640",
+  "https://www.israelhayom.co.il/culture/tv/article/22019819",
+  "https://www.israelhayom.co.il/news/local/article/22019509",
+  "https://www.israelhayom.co.il/news/politics/article/22019922",
+  "https://www.israelhayom.co.il/weather/article/22019879"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -7471,7 +7476,8 @@
   "https://www.calcalist.co.il/local_news/article/b1sorireme",
   "https://www.calcalist.co.il/local_news/car/article/hjfjdhseml",
   "https://www.calcalist.co.il/shopping/article/ry11mu8sxme",
-  "https://www.calcalist.co.il/local_news/article/sjdt008hgml"
+  "https://www.calcalist.co.il/local_news/article/sjdt008hgml",
+  "https://www.calcalist.co.il/calcalistech/article/bj11babrx7g"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -7922,7 +7928,8 @@
   "2026-12-08 11:41 גורמים ביהדות התורה: נושא הגיוס נפתר במו\"מ, הדיון בחינוך החרדי ובנושאי דת ומדינה ממשיך",
   "2026-12-08 11:41 מקרובו של הרב לנדו בריאיון: נתניהו שלח לרב מכתב אתמול. הוא סירב לפתוח אותו",
   "2026-12-08 11:57 לא עלה בידו: הימין הקיצוני לא הצליח להקים ממשלה בגרמניה - תתקיים הצבעה נוספת",
-  "2026-12-08 12:05 שליחים מטעם נתניהו מנסים לשכנע את הח\"כים המתנדנדים ביהדות התורה להתנגד לחבירה לאיזנקוט"
+  "2026-12-08 12:05 שליחים מטעם נתניהו מנסים לשכנע את הח\"כים המתנדנדים ביהדות התורה להתנגד לחבירה לאיזנקוט",
+  "2026-12-08 12:30 חלוקת התפקידים המסתמנת ליהדות התורה: יעקב אשר שר הפנים, גולקנופף שר הבינוי"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -8747,7 +8754,8 @@
   "https://www.wattan.net/ar/news/503655.html",
   "https://www.wattan.net/ar/news/503656.html",
   "https://www.wattan.net/ar/news/503659.html",
-  "https://www.wattan.net/ar/news/503662.html"
+  "https://www.wattan.net/ar/news/503662.html",
+  "https://www.wattan.net/ar/news/503663.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -10460,7 +10468,8 @@
   "https://alquds.com/ar/posts/283906",
   "https://alquds.com/ar/posts/283908",
   "https://alquds.com/ar/posts/283909",
-  "https://alquds.com/ar/posts/283911"
+  "https://alquds.com/ar/posts/283911",
+  "https://alquds.com/ar/posts/283913"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
