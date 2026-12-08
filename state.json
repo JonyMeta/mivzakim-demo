@@ -2133,7 +2133,8 @@
   "1396737",
   "1396742",
   "1396745",
-  "1396746"
+  "1396746",
+  "1396751"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -3479,7 +3480,9 @@
   "7851ef2540552a10VgnVCM200000650a10acRCRD",
   "dadd814e5d652a10VgnVCM200000650a10acRCRD",
   "19f9e258fe652a10VgnVCM200000650a10acRCRD",
-  "695aaa5e1f652a10VgnVCM100000830b320aRCRD"
+  "695aaa5e1f652a10VgnVCM100000830b320aRCRD",
+  "3132aa5e1f652a10VgnVCM100000830b320aRCRD",
+  "2122aa5e1f652a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -6428,7 +6431,12 @@
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22024085",
   "https://www.israelhayom.co.il/culture/tv/article/22023818",
   "https://www.israelhayom.co.il/news/politics/article/22024142",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22023922"
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22023922",
+  "https://www.israelhayom.co.il/news/politics/article/22024197",
+  "https://www.israelhayom.co.il/news/law/article/22024121",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22024276",
+  "https://www.israelhayom.co.il/news/politics/article/22024284",
+  "https://www.israelhayom.co.il/news/politics/article/22024279"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -7859,7 +7867,7 @@
   "https://www.calcalist.co.il/market/article/l4khvvdty",
   "https://www.calcalist.co.il/local_news/article/hymv3argme"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -9221,7 +9229,8 @@
   "https://www.wattan.net/ar/news/503703.html",
   "https://www.wattan.net/ar/news/503704.html",
   "https://www.wattan.net/ar/news/503705.html",
-  "https://www.wattan.net/ar/news/503706.html"
+  "https://www.wattan.net/ar/news/503706.html",
+  "https://www.wattan.net/ar/news/503707.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -11095,7 +11104,9 @@
   "https://alquds.com/ar/posts/284151",
   "https://alquds.com/ar/posts/284152",
   "https://alquds.com/ar/posts/284153",
-  "https://alquds.com/ar/posts/284154"
+  "https://alquds.com/ar/posts/284154",
+  "https://alquds.com/ar/posts/284159",
+  "https://alquds.com/ar/posts/284160"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
