@@ -7901,7 +7901,8 @@
   "https://www.calcalist.co.il/local_news/article/r1bfirrexg",
   "https://www.calcalist.co.il/local_news/article/rybiycre7l",
   "https://www.calcalist.co.il/local_news/article/hkwzrrrexg",
-  "https://www.calcalist.co.il/calcalistech/article/rjfw1118eml"
+  "https://www.calcalist.co.il/calcalistech/article/rjfw1118eml",
+  "https://www.calcalist.co.il/calcalistech/article/sj9v9nblxl"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -11160,7 +11161,8 @@
   "https://alquds.com/ar/posts/284179",
   "https://alquds.com/ar/posts/284180",
   "https://alquds.com/ar/posts/284181",
-  "https://alquds.com/ar/community/5126"
+  "https://alquds.com/ar/community/5126",
+  "https://alquds.com/ar/community/5127"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -12553,7 +12555,13 @@
   "https://www.aljazeera.net/?t=1796718418",
   "https://www.aljazeera.net/?t=1796752144",
   "https://www.aljazeera.net/?t=1796758924",
-  "https://www.aljazeera.net/?t=1796752317"
+  "https://www.aljazeera.net/?t=1796752317",
+  "https://www.aljazeera.net/?t=1796752270",
+  "https://www.aljazeera.net/?t=1796744915",
+  "https://www.aljazeera.net/?t=1796543899",
+  "https://www.aljazeera.net/?t=1796748490",
+  "https://www.aljazeera.net/?t=1796750205",
+  "https://www.aljazeera.net/?t=1796760161"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -12866,5 +12874,7 @@
   "https://www.washingtonpost.com/world/2026/12/08/iranians-take-increasingly-dismal-view-their-leaders-economy-poll-shows/",
   "https://www.washingtonpost.com/national-security/2026/12/08/us-israeli-security-plan-likely-be-cut-pentagon-policy-bill/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
