@@ -761,7 +761,8 @@
   "https://www.ynet.co.il/news/article/hyqd63rgmg",
   "https://www.ynet.co.il/news/article/rkxgq3reql",
   "https://www.ynet.co.il/news/article/r1om116sxxg",
-  "https://www.ynet.co.il/news/article/skgokasx7e"
+  "https://www.ynet.co.il/news/article/skgokasx7e",
+  "https://www.ynet.co.il/news/article/sy4bh6sgqx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1430,7 +1431,10 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-nine-palestinians-detained-after-reports-of-stone-throwing-at-israelis-in-the-west-bank/",
   "https://www.timesofisrael.com/liveblog_entry/jewish-volunteer-intervenes-as-nyc-council-member-assaulted-on-street-video-shows/",
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-urges-supporters-to-protest-against-government-of-destruction-outside-knesset-tomorrow-night/",
-  "https://www.timesofisrael.com/liveblog_entry/report-eisenkot-met-with-miriam-peretz-mother-of-yashar-mk-considering-voting-against-government/"
+  "https://www.timesofisrael.com/liveblog_entry/report-eisenkot-met-with-miriam-peretz-mother-of-yashar-mk-considering-voting-against-government/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-urges-israelis-to-unite-says-haredi-draft-deal-could-be-historic-breakthrough/",
+  "https://www.timesofisrael.com/liveblog_entry/report-utj-seeks-powerful-knesset-house-committee-chairmanship-in-coalition-talks/",
+  "https://www.timesofisrael.com/liveblog_entry/un-mum-after-albanese-accepts-amnesty-honor-despite-rules-barring-her-from-receiving-awards/"
  ],
  "maariv": [
   "1393456",
@@ -6411,7 +6415,9 @@
   "https://www.israelhayom.co.il/news/world-news/usa/article/22023804",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22023925",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22024085",
-  "https://www.israelhayom.co.il/culture/tv/article/22023818"
+  "https://www.israelhayom.co.il/culture/tv/article/22023818",
+  "https://www.israelhayom.co.il/news/politics/article/22024142",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22023922"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -6744,7 +6750,8 @@
   "https://www.jpost.com/israel-news/culture/article-917524",
   "https://www.jpost.com/israel-news/defense-news/article-917528",
   "https://www.jpost.com/israel-news/article-917537",
-  "https://www.jpost.com/israel-news/article-917531"
+  "https://www.jpost.com/israel-news/article-917531",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917541"
  ],
  "globes": [
   "1001565252",
@@ -7838,7 +7845,7 @@
   "https://www.calcalist.co.il/local_news/article/r1xvqaheql",
   "https://www.calcalist.co.il/local_news/article/ryw1d6sxxl"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -8314,7 +8321,8 @@
   "2026-12-08 19:58 איזנקוט נפגש עם מרים פרץ בניסיון לשכנע את בנה לתמוך בממשלה",
   "2026-12-08 20:09 תרגיל \"הפטור מגיוס\" של איזנקוט: לרבנים הוצגו הסכמות שונות מאלה שמכירים ראשי גוש השינוי",
   "2026-12-08 20:16 הסיוע לדרוזים בסוריה יתרחב - ויעבור מאחריות צה\"ל לרה\"מ",
-  "2026-12-08 20:19 איש הייטק עם רקע ביטחוני: המועמד האפשרי של איזנקוט לראשות שב\"כ אם זיני יודח"
+  "2026-12-08 20:19 איש הייטק עם רקע ביטחוני: המועמד האפשרי של איזנקוט לראשות שב\"כ אם זיני יודח",
+  "2026-12-08 20:30 רגע לפני השבעת הממשלה: חילי טרופר התפטר מהכנסת"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
