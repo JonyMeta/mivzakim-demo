@@ -714,7 +714,8 @@
   "https://www.ynet.co.il/news/article/rkkhnxrexe",
   "https://www.ynet.co.il/news/article/hk4wdvsgme",
   "https://www.ynet.co.il/news/article/r1qn9vslmx",
-  "https://www.ynet.co.il/news/article/rj9s6nblml"
+  "https://www.ynet.co.il/news/article/rj9s6nblml",
+  "https://www.ynet.co.il/news/article/h190jshemx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2006,7 +2007,9 @@
   "1396504",
   "1396508",
   "1396513",
-  "1396514"
+  "1396514",
+  "1396519",
+  "1396520"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -3254,7 +3257,8 @@
   "5c738eb92b252a10VgnVCM200000650a10acRCRD",
   "d99c07aa0b452a10VgnVCM200000650a10acRCRD",
   "31b850ae54452a10VgnVCM100000830b320aRCRD",
-  "b69ca7ee68252a10VgnVCM100000830b320aRCRD"
+  "b69ca7ee68252a10VgnVCM100000830b320aRCRD",
+  "f76475f15c452a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -7353,7 +7357,9 @@
   "https://www.calcalistech.com/ctechnews/article/hk66n4heml",
   "https://www.calcalist.co.il/style/article/h1w8zvhxml",
   "https://www.calcalist.co.il/local_news/article/skbaynsxmg",
-  "https://www.calcalist.co.il/local_news/article/rj77tvhemx"
+  "https://www.calcalist.co.il/local_news/article/rj77tvhemx",
+  "https://www.calcalist.co.il/market/article/r178o7rl7e",
+  "https://www.calcalist.co.il/local_news/car/article/rys3r4slqe"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -10292,7 +10298,10 @@
   "https://alquds.com/ar/posts/283865",
   "https://alquds.com/ar/posts/283866",
   "https://alquds.com/ar/posts/283867",
-  "https://alquds.com/ar/posts/283868"
+  "https://alquds.com/ar/posts/283868",
+  "https://alquds.com/ar/posts/283869",
+  "https://alquds.com/ar/posts/283872",
+  "https://alquds.com/ar/posts/283874"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
