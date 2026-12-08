@@ -5948,7 +5948,9 @@
   "https://www.israelhayom.co.il/sport/world-basketball/article/22018006",
   "https://www.israelhayom.co.il/news/local/article/22018090",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22018092",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22018136"
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22018136",
+  "https://www.israelhayom.co.il/news/politics/article/22018184",
+  "https://www.israelhayom.co.il/news/politics/article/22018182"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -7267,7 +7269,7 @@
   "https://www.calcalist.co.il/market/article/sye8xzbemg",
   "https://www.calcalist.co.il/world_news/article/hkfcmv4g7l"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -8006,7 +8008,9 @@
   "https://www.sadanews.ps/news/359727.html",
   "https://www.sadanews.ps/news/359735.html",
   "https://www.sadanews.ps/news/359739.html",
-  "https://www.sadanews.ps/news/359743.html"
+  "https://www.sadanews.ps/news/359743.html",
+  "https://www.sadanews.ps/news/359747.html",
+  "https://www.sadanews.ps/news/359751.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -10136,7 +10140,13 @@
   "https://alquds.com/ar/posts/283802",
   "https://alquds.com/ar/posts/283801",
   "https://alquds.com/ar/community/5105",
-  "https://alquds.com/ar/posts/283805"
+  "https://alquds.com/ar/posts/283805",
+  "https://alquds.com/ar/posts/283821",
+  "https://alquds.com/ar/posts/283823",
+  "https://alquds.com/ar/posts/283824",
+  "https://alquds.com/ar/posts/283822",
+  "https://alquds.com/ar/community/5106",
+  "https://alquds.com/ar/posts/283825"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
