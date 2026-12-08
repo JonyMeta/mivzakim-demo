@@ -767,7 +767,8 @@
   "https://www.ynet.co.il/news/article/ryjqpchgml",
   "https://www.ynet.co.il/news/article/sjz42argql",
   "https://www.ynet.co.il/news/article/rygwyk8eqg",
-  "https://www.ynet.co.il/news/article/bkxz2yueqg"
+  "https://www.ynet.co.il/news/article/bkxz2yueqg",
+  "https://www.ynet.co.il/news/article/ryigygixxg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3513,7 +3514,8 @@
   "faab05a8c4752a10VgnVCM100000830b320aRCRD",
   "3068aa5e1f652a10VgnVCM100000830b320aRCRD",
   "d7a6f8af34752a10VgnVCM200000650a10acRCRD",
-  "b670626f45752a10VgnVCM200000650a10acRCRD"
+  "b670626f45752a10VgnVCM200000650a10acRCRD",
+  "183d0f6ea6752a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -6483,7 +6485,10 @@
   "https://www.israelhayom.co.il/news/world-news/europe/article/22024569",
   "https://www.israelhayom.co.il/news/local/article/22024653",
   "https://www.israelhayom.co.il/news/politics/article/22024789",
-  "https://www.israelhayom.co.il/news/education/article/22024733"
+  "https://www.israelhayom.co.il/news/education/article/22024733",
+  "https://www.israelhayom.co.il/culture/tv/article/22024909",
+  "https://www.israelhayom.co.il/news/politics/article/22024919",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22020744"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -7919,7 +7924,8 @@
   "https://www.calcalist.co.il/local_news/article/rybiycre7l",
   "https://www.calcalist.co.il/local_news/article/hkwzrrrexg",
   "https://www.calcalist.co.il/calcalistech/article/rjfw1118eml",
-  "https://www.calcalist.co.il/calcalistech/article/sj9v9nblxl"
+  "https://www.calcalist.co.il/calcalistech/article/sj9v9nblxl",
+  "https://www.calcalist.co.il/world_news/article/hjyei1uemx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -11196,7 +11202,13 @@
   "https://alquds.com/ar/community/5132",
   "https://alquds.com/ar/posts/284193",
   "https://alquds.com/ar/posts/284194",
-  "https://alquds.com/ar/posts/284195"
+  "https://alquds.com/ar/posts/284195",
+  "https://alquds.com/ar/posts/284197",
+  "https://alquds.com/ar/posts/284199",
+  "https://alquds.com/ar/posts/284200",
+  "https://alquds.com/ar/posts/284201",
+  "https://alquds.com/ar/posts/284203",
+  "https://alquds.com/ar/posts/284204"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
