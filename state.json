@@ -1390,7 +1390,8 @@
   "https://www.timesofisrael.com/liveblog_entry/us-envoy-huckabee-says-israel-supporters-appalled-by-flaccid-response-to-settler-violence/",
   "https://www.timesofisrael.com/liveblog_entry/far-right-afd-candidate-wins-landmark-vote-to-lead-german-state/",
   "https://www.timesofisrael.com/liveblog_entry/four-hurt-in-houthi-drone-attack-on-saudi-gas-station/",
-  "https://www.timesofisrael.com/liveblog_entry/palestinian-leader-abbas-91-lightly-injured-in-unspecified-accident/"
+  "https://www.timesofisrael.com/liveblog_entry/palestinian-leader-abbas-91-lightly-injured-in-unspecified-accident/",
+  "https://www.timesofisrael.com/liveblog_entry/retail-chains-ace-beitili-to-close-for-shabbat-after-sale-to-haredi-investor/"
  ],
  "maariv": [
   "1393456",
@@ -3359,7 +3360,8 @@
   "8ca2304caa552a10VgnVCM100000830b320aRCRD",
   "6d26304caa552a10VgnVCM100000830b320aRCRD",
   "21a5304caa552a10VgnVCM100000830b320aRCRD",
-  "c3ab90a43c552a10VgnVCM100000830b320aRCRD"
+  "c3ab90a43c552a10VgnVCM100000830b320aRCRD",
+  "f09f90a43c552a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -6213,7 +6215,8 @@
   "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22020991",
   "https://www.israelhayom.co.il/forreal/15_minutes/article/22021165",
   "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22018550",
-  "https://www.israelhayom.co.il/business/consumers/article/22019552"
+  "https://www.israelhayom.co.il/business/consumers/article/22019552",
+  "https://www.israelhayom.co.il/culture/tv/article/22021094"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -7597,7 +7600,10 @@
   "https://www.calcalist.co.il/market/article/syhb2oreqx",
   "https://www.calcalist.co.il/local_news/article/rk11iaube7e",
   "https://www.calcalist.co.il/local_news/article/byyikkhlme",
-  "https://www.calcalist.co.il/local_news/article/s1vfu00rx7l"
+  "https://www.calcalist.co.il/local_news/article/s1vfu00rx7l",
+  "https://www.calcalist.co.il/local_news/article/b1bxi00rgme",
+  "https://www.calcalist.co.il/local_news/article/b1nxvusx7l",
+  "https://www.calcalist.co.il/local_news/article/rjdhouheqg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -8052,7 +8058,8 @@
   "2026-12-08 12:30 חלוקת התפקידים המסתמנת ליהדות התורה: יעקב אשר שר הפנים, גולקנופף שר הבינוי",
   "2026-12-08 07:36 חייל בן 20 עוכב לחקירה בחשד שאיים ברשת על גדי איזנקוט",
   "2026-12-08 13:35 לראשונה מאז 1945: הימין הקיצוני בגרמניה הצליח להקים ממשלה במחוז סקסוניה אנהלט",
-  "2026-12-08 14:00 הסייעות מחיפה שוחררו למעצר בית; השופט תקף: \"המשטרה עושה שימוש קיצוני בעבירת התעללות\""
+  "2026-12-08 14:00 הסייעות מחיפה שוחררו למעצר בית; השופט תקף: \"המשטרה עושה שימוש קיצוני בעבירת התעללות\"",
+  "2026-12-08 15:18 קנצלר גרמניה על הרוב ל-AfD במחוז סקסוניה-אנהלט: \"מבין את החששות, הדמוקרטיה שלנו חזקה\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -10668,7 +10675,12 @@
   "https://alquds.com/ar/posts/283988",
   "https://alquds.com/ar/posts/283989",
   "https://alquds.com/ar/posts/283990",
-  "https://alquds.com/ar/posts/283991"
+  "https://alquds.com/ar/posts/283991",
+  "https://alquds.com/ar/posts/283996",
+  "https://alquds.com/ar/posts/283997",
+  "https://alquds.com/ar/posts/283998",
+  "https://alquds.com/ar/posts/283999",
+  "https://alquds.com/ar/posts/284000"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
