@@ -2025,7 +2025,8 @@
   "1396519",
   "1396520",
   "1396542",
-  "1396549"
+  "1396549",
+  "1396554"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -3297,7 +3298,8 @@
   "b61b51c7e8452a10VgnVCM100000830b320aRCRD",
   "e3df5386a2352a10VgnVCM200000650a10acRCRD",
   "292fe3e2c0552a10VgnVCM100000830b320aRCRD",
-  "bea3e3e2c0552a10VgnVCM100000830b320aRCRD"
+  "bea3e3e2c0552a10VgnVCM100000830b320aRCRD",
+  "e4cf7809f0552a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -4082,7 +4084,8 @@
   "https://www.haaretz.co.il/news/weather/2026-12-08/ty-article/000001a2-54c5-d1ea-abaa-dffde3880000",
   "https://www.haaretz.co.il/food/2026-12-08/ty-article-magazine/.premium/000001a2-5002-d276-abae-dbd3c42c0000",
   "https://www.haaretz.co.il/food/wine/2026-12-08/ty-article-magazine/.premium/000001a2-50b5-dee8-a5be-f4bd7c400000",
-  "https://www.haaretz.co.il/news/world/europe/2026-12-08/ty-article/.premium/000001a2-54c0-dee8-a5be-f4ecf8e30000"
+  "https://www.haaretz.co.il/news/world/europe/2026-12-08/ty-article/.premium/000001a2-54c0-dee8-a5be-f4ecf8e30000",
+  "https://www.haaretz.co.il/travel/paris/2026-12-08/ty-article-magazine/.premium/000001a2-5420-dfde-abb7-d7655a3e0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -6086,7 +6089,19 @@
   "https://www.israelhayom.co.il/news/politics/article/22019096",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22019162",
   "https://www.israelhayom.co.il/culture/music/article/22019323",
-  "https://www.israelhayom.co.il/business/real-estate/article/22019353"
+  "https://www.israelhayom.co.il/business/real-estate/article/22019353",
+  "https://www.israelhayom.co.il/news/crime/article/22019242",
+  "https://www.israelhayom.co.il/forreal/global/article/22019320",
+  "https://www.israelhayom.co.il/business/real-estate/article/22019414",
+  "https://www.israelhayom.co.il/news/trending-online/article/22019164",
+  "https://www.israelhayom.co.il/culture/music/article/22019048",
+  "https://www.israelhayom.co.il/travel/travel-abroad/article/22019256",
+  "https://www.israelhayom.co.il/news/law/article/22018937",
+  "https://www.israelhayom.co.il/forreal/global/article/22019554",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22019589",
+  "https://www.israelhayom.co.il/news/local/article/22019471",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22019587",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22019258"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -7434,7 +7449,8 @@
   "https://www.calcalist.co.il/real-estate/article/hkghdhsxmx",
   "https://www.calcalist.co.il/style/article/syv9obhexl",
   "https://www.calcalistech.com/ctechnews/article/bjofjsrlqg",
-  "https://www.calcalist.co.il/article/hjvngssexe"
+  "https://www.calcalist.co.il/article/hjvngssexe",
+  "https://www.calcalist.co.il/article/sk7vbrbxmg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -10415,7 +10431,9 @@
   "https://alquds.com/ar/posts/283901",
   "https://alquds.com/ar/posts/283902",
   "https://alquds.com/ar/posts/283905",
-  "https://alquds.com/ar/posts/283906"
+  "https://alquds.com/ar/posts/283906",
+  "https://alquds.com/ar/posts/283908",
+  "https://alquds.com/ar/posts/283909"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -11664,7 +11682,12 @@
   "https://www.aljazeera.net/?t=1796556522",
   "https://www.aljazeera.net/?t=1796395844",
   "https://www.aljazeera.net/?t=1796721965",
-  "https://www.aljazeera.net/?t=1796716626"
+  "https://www.aljazeera.net/?t=1796716626",
+  "https://www.aljazeera.net/?t=1796720288",
+  "https://www.aljazeera.net/?t=1796565971",
+  "https://www.aljazeera.net/?p=10220597",
+  "https://www.aljazeera.net/?t=1796722352",
+  "https://www.aljazeera.net/?t=1796715217"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -11955,7 +11978,8 @@
   "https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/",
   "https://www.washingtonpost.com/world/2026/12/06/iran-ends-legal-limbo-women-who-use-motorcycles/",
   "https://www.washingtonpost.com/national-security/2026/12/07/iran-war-needs-independent-probe-similar-911-commission-senate-democrats-say/",
-  "https://www.washingtonpost.com/world/2026/12/07/what-know-about-gadi-eisenkot-israels-likely-next-prime-minister/"
+  "https://www.washingtonpost.com/world/2026/12/07/what-know-about-gadi-eisenkot-israels-likely-next-prime-minister/",
+  "https://www.washingtonpost.com/world/2026/12/08/iranians-take-increasingly-dismal-view-their-leaders-economy-poll-shows/"
  ],
  "_racha": {}
 }
