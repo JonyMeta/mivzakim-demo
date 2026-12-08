@@ -1405,7 +1405,9 @@
   "https://www.timesofisrael.com/liveblog_entry/progressive-rep-ocasio-cortez-announces-2028-senate-run-to-succeed-schumer/",
   "https://www.timesofisrael.com/liveblog_entry/afds-group-in-eu-parliament-hails-state-win-as-important-signal-for-rest-of-europe/",
   "https://www.timesofisrael.com/liveblog_entry/lebanon-president-says-no-going-back-on-referring-hezbollah-explosives-case-to-judicial-body/",
-  "https://www.timesofisrael.com/liveblog_entry/after-pipes-enter-gaza-to-improve-sanitation-board-of-peace-says-more-will-reach-civilians-when-hamas-disarms/"
+  "https://www.timesofisrael.com/liveblog_entry/after-pipes-enter-gaza-to-improve-sanitation-board-of-peace-says-more-will-reach-civilians-when-hamas-disarms/",
+  "https://www.timesofisrael.com/liveblog_entry/israeli-blockchain-startup-acquired-for-100-million-by-us-based-chainalysis-sources-say/",
+  "https://www.timesofisrael.com/liveblog_entry/at-rabin-square-families-of-oct-7-victims-ex-police-chief-warn-incitement-against-eisenkot-could-lead-to-disaster/"
  ],
  "maariv": [
   "1393456",
@@ -2081,7 +2083,9 @@
   "1396632",
   "1396648",
   "1396650",
-  "1396660"
+  "1396660",
+  "1396663",
+  "1396664"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -3399,7 +3403,8 @@
   "2fb8a31291652a10VgnVCM100000830b320aRCRD",
   "beea805731652a10VgnVCM200000650a10acRCRD",
   "6eebabda60652a10VgnVCM200000650a10acRCRD",
-  "d94f1332bf552a10VgnVCM100000830b320aRCRD"
+  "d94f1332bf552a10VgnVCM100000830b320aRCRD",
+  "e3ee13a862652a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -6618,7 +6623,8 @@
   "https://www.jpost.com/israel-news/article-917507",
   "https://www.jpost.com/israel-news/culture/article-917514",
   "https://www.jpost.com/israel-news/article-917517",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917518"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917518",
+  "https://www.jpost.com/israel-news/article-917511"
  ],
  "globes": [
   "1001565252",
@@ -8490,7 +8496,8 @@
   "https://www.sadanews.ps/news/359960.html",
   "https://www.sadanews.ps/news/359964.html",
   "https://www.sadanews.ps/articles/359968.html",
-  "https://www.sadanews.ps/news/359972.html"
+  "https://www.sadanews.ps/news/359972.html",
+  "https://www.sadanews.ps/news/359976.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -9014,7 +9021,10 @@
   "https://www.wattan.net/ar/news/503680.html",
   "https://www.wattan.net/ar/news/503682.html",
   "https://www.wattan.net/ar/news/503683.html",
-  "https://www.wattan.net/ar/news/503684.html"
+  "https://www.wattan.net/ar/news/503684.html",
+  "https://www.wattan.net/ar/news/503687.html",
+  "https://www.wattan.net/ar/news/503689.html",
+  "https://www.wattan.net/ar/news/503690.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -10834,7 +10844,10 @@
   "https://alquds.com/ar/posts/284061",
   "https://alquds.com/ar/posts/284064",
   "https://alquds.com/ar/posts/284066",
-  "https://alquds.com/ar/posts/284067"
+  "https://alquds.com/ar/posts/284067",
+  "https://alquds.com/ar/posts/284068",
+  "https://alquds.com/ar/posts/284070",
+  "https://alquds.com/ar/posts/284072"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -12457,7 +12470,5 @@
   "https://www.washingtonpost.com/world/2026/12/07/what-know-about-gadi-eisenkot-israels-likely-next-prime-minister/",
   "https://www.washingtonpost.com/world/2026/12/08/iranians-take-increasingly-dismal-view-their-leaders-economy-poll-shows/"
  ],
- "_racha": {
-  "Traducción: falló": 1
- }
+ "_racha": {}
 }
