@@ -7058,7 +7058,8 @@
   "1001566693",
   "1001566699",
   "1001566732",
-  "1001566731"
+  "1001566731",
+  "1001566750"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -7738,7 +7739,7 @@
   "https://www.calcalist.co.il/local_news/article/hy7twosexe",
   "https://www.calcalist.co.il/local_news/article/byfrwihlqe"
  ],
- "_model": "gemini-3-flash-preview",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
