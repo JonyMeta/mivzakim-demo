@@ -748,7 +748,8 @@
   "https://www.ynet.co.il/news/article/hjqdx9hxmg",
   "https://www.ynet.co.il/news/article/s1kqzcrl7x",
   "https://www.ynet.co.il/news/article/s1b00p9remg",
-  "https://www.ynet.co.il/news/article/bksjrcsg7e"
+  "https://www.ynet.co.il/news/article/bksjrcsg7e",
+  "https://www.ynet.co.il/news/article/ry9pf9sxxg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1410,7 +1411,8 @@
   "https://www.timesofisrael.com/liveblog_entry/after-pipes-enter-gaza-to-improve-sanitation-board-of-peace-says-more-will-reach-civilians-when-hamas-disarms/",
   "https://www.timesofisrael.com/liveblog_entry/israeli-blockchain-startup-acquired-for-100-million-by-us-based-chainalysis-sources-say/",
   "https://www.timesofisrael.com/liveblog_entry/at-rabin-square-families-of-oct-7-victims-ex-police-chief-warn-incitement-against-eisenkot-could-lead-to-disaster/",
-  "https://www.timesofisrael.com/liveblog_entry/us-sanctions-major-iranian-oil-export-network-it-says-operates-through-russian-nationals/"
+  "https://www.timesofisrael.com/liveblog_entry/us-sanctions-major-iranian-oil-export-network-it-says-operates-through-russian-nationals/",
+  "https://www.timesofisrael.com/liveblog_entry/settler-activists-cross-border-into-syria-are-returned-to-israel-by-idf-troops/"
  ],
  "maariv": [
   "1393456",
@@ -2089,7 +2091,9 @@
   "1396660",
   "1396663",
   "1396664",
-  "1396668"
+  "1396668",
+  "1396671",
+  "1396674"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -3411,7 +3415,8 @@
   "e3ee13a862652a10VgnVCM100000830b320aRCRD",
   "6341eefea2652a10VgnVCM200000650a10acRCRD",
   "4c693a107e552a10VgnVCM100000830b320aRCRD",
-  "99d99a0683652a10VgnVCM100000830b320aRCRD"
+  "99d99a0683652a10VgnVCM100000830b320aRCRD",
+  "3d559a0683652a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -6310,7 +6315,9 @@
   "https://www.israelhayom.co.il/culture/films/article/22022332",
   "https://www.israelhayom.co.il/tech/tech-news/article/22022567",
   "https://www.israelhayom.co.il/sport/other-sports/article/22020765",
-  "https://www.israelhayom.co.il/news/defense/article/22022642"
+  "https://www.israelhayom.co.il/news/defense/article/22022642",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22022698",
+  "https://www.israelhayom.co.il/news/education/article/22019450"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -7717,7 +7724,9 @@
   "https://www.calcalist.co.il/local_news/article/sy4kzqsgqx",
   "https://www.calcalist.co.il/local_news/article/b1t4pqblql",
   "https://www.calcalist.co.il/local_news/article/hjbyr5hlmx",
-  "https://www.calcalist.co.il/calcalistech/article/rkab59bxml"
+  "https://www.calcalist.co.il/calcalistech/article/rkab59bxml",
+  "https://www.calcalist.co.il/local_news/article/hy7twosexe",
+  "https://www.calcalist.co.il/local_news/article/byfrwihlqe"
  ],
  "_model": "gemini-3-flash-preview",
  "kan": [
@@ -8518,7 +8527,9 @@
   "https://www.sadanews.ps/news/359972.html",
   "https://www.sadanews.ps/news/359976.html",
   "https://www.sadanews.ps/business/359980.html",
-  "https://www.sadanews.ps/news/359984.html"
+  "https://www.sadanews.ps/news/359984.html",
+  "https://www.sadanews.ps/news/359988.html",
+  "https://www.sadanews.ps/news/359992.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -9048,7 +9059,8 @@
   "https://www.wattan.net/ar/news/503690.html",
   "https://www.wattan.net/ar/news/503691.html",
   "https://www.wattan.net/ar/news/503692.html",
-  "https://www.wattan.net/ar/news/503694.html"
+  "https://www.wattan.net/ar/news/503694.html",
+  "https://www.wattan.net/ar/news/503693.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -10871,7 +10883,11 @@
   "https://alquds.com/ar/posts/284067",
   "https://alquds.com/ar/posts/284068",
   "https://alquds.com/ar/posts/284070",
-  "https://alquds.com/ar/posts/284072"
+  "https://alquds.com/ar/posts/284072",
+  "https://alquds.com/ar/posts/284077",
+  "https://alquds.com/ar/posts/284079",
+  "https://alquds.com/ar/posts/284080",
+  "https://alquds.com/ar/posts/284081"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -12471,7 +12487,8 @@
   "https://www.wsj.com/business/energy-oil/oil-prices-slip-as-supply-surplus-concerns-outweigh-middle-east-shipping-risks-7cdc1dac",
   "https://www.wsj.com/finance/commodities-futures/oil-falls-crude-market-likely-remains-vulnerable-eb8d10cc",
   "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026/card/commodities-trader-trafigura-reaps-record-profits-amid-iran-war-xvvAyVaJkTXGttEg9aJB",
-  "https://www.wsj.com/world/middle-east/qatar-blames-iran-for-lng-tanker-attack-as-gulf-shipping-risks-mount-1369036b"
+  "https://www.wsj.com/world/middle-east/qatar-blames-iran-for-lng-tanker-attack-as-gulf-shipping-risks-mount-1369036b",
+  "https://www.wsj.com/world/middle-east/iran-will-soon-be-unable-to-sell-any-oil-because-of-blockade-u-s-officials-say-068b6884"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
@@ -12497,7 +12514,5 @@
   "https://www.washingtonpost.com/world/2026/12/07/what-know-about-gadi-eisenkot-israels-likely-next-prime-minister/",
   "https://www.washingtonpost.com/world/2026/12/08/iranians-take-increasingly-dismal-view-their-leaders-economy-poll-shows/"
  ],
- "_racha": {
-  "Traducción: falló": 3
- }
+ "_racha": {}
 }
