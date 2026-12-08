@@ -1392,7 +1392,8 @@
   "https://www.timesofisrael.com/liveblog_entry/far-right-afd-candidate-wins-landmark-vote-to-lead-german-state/",
   "https://www.timesofisrael.com/liveblog_entry/four-hurt-in-houthi-drone-attack-on-saudi-gas-station/",
   "https://www.timesofisrael.com/liveblog_entry/palestinian-leader-abbas-91-lightly-injured-in-unspecified-accident/",
-  "https://www.timesofisrael.com/liveblog_entry/retail-chains-ace-beitili-to-close-for-shabbat-after-sale-to-haredi-investor/"
+  "https://www.timesofisrael.com/liveblog_entry/retail-chains-ace-beitili-to-close-for-shabbat-after-sale-to-haredi-investor/",
+  "https://www.timesofisrael.com/liveblog_entry/german-jewish-leader-lashes-out-at-mainstream-parties-for-giving-far-right-afd-victory/"
  ],
  "maariv": [
   "1393456",
@@ -2063,7 +2064,8 @@
   "1396603",
   "1396604",
   "1396607",
-  "1396613"
+  "1396613",
+  "1396628"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -3362,7 +3364,8 @@
   "6d26304caa552a10VgnVCM100000830b320aRCRD",
   "21a5304caa552a10VgnVCM100000830b320aRCRD",
   "c3ab90a43c552a10VgnVCM100000830b320aRCRD",
-  "f09f90a43c552a10VgnVCM100000830b320aRCRD"
+  "f09f90a43c552a10VgnVCM100000830b320aRCRD",
+  "fb95d0626b552a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -4161,7 +4164,8 @@
   "https://www.haaretz.co.il/sport/opinions/2026-12-08/ty-article-magazine/.premium/000001a2-5474-db98-adae-ff74ca3f0000",
   "https://www.haaretz.co.il/news/politics/2026-12-08/ty-article/000001a2-5560-d754-afef-f7fe45820000",
   "https://www.haaretz.co.il/gallery/art/2026-12-08/ty-article-magazine/.premium/000001a2-51aa-dd72-a3a6-d9fb1ee90000",
-  "https://www.haaretz.co.il/news/law/2026-12-08/ty-article-magazine/.premium/000001a2-4b48-d1ea-abaa-cb7dbb510000"
+  "https://www.haaretz.co.il/news/law/2026-12-08/ty-article-magazine/.premium/000001a2-4b48-d1ea-abaa-cb7dbb510000",
+  "https://www.haaretz.co.il/food/2026-12-08/ty-article-magazine/.premium/000001a2-276a-dd41-a1fa-777baef90000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -7605,9 +7609,10 @@
   "https://www.calcalist.co.il/local_news/article/s1vfu00rx7l",
   "https://www.calcalist.co.il/local_news/article/b1bxi00rgme",
   "https://www.calcalist.co.il/local_news/article/b1nxvusx7l",
-  "https://www.calcalist.co.il/local_news/article/rjdhouheqg"
+  "https://www.calcalist.co.il/local_news/article/rjdhouheqg",
+  "https://www.calcalist.co.il/article/sjpkeyslml"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -8061,7 +8066,8 @@
   "2026-12-08 07:36 חייל בן 20 עוכב לחקירה בחשד שאיים ברשת על גדי איזנקוט",
   "2026-12-08 13:35 לראשונה מאז 1945: הימין הקיצוני בגרמניה הצליח להקים ממשלה במחוז סקסוניה אנהלט",
   "2026-12-08 14:00 הסייעות מחיפה שוחררו למעצר בית; השופט תקף: \"המשטרה עושה שימוש קיצוני בעבירת התעללות\"",
-  "2026-12-08 15:18 קנצלר גרמניה על הרוב ל-AfD במחוז סקסוניה-אנהלט: \"מבין את החששות, הדמוקרטיה שלנו חזקה\""
+  "2026-12-08 15:18 קנצלר גרמניה על הרוב ל-AfD במחוז סקסוניה-אנהלט: \"מבין את החששות, הדמוקרטיה שלנו חזקה\"",
+  "2026-12-08 15:26 שגריר האיחוד האירופי בישראל: \"מוטרדים ממעשי ההצתה של מתנחלים ישראלים נגד כנסיות בגדה\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
