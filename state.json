@@ -703,7 +703,8 @@
   "https://www.ynet.co.il/news/article/rjdtalrgxg",
   "https://www.ynet.co.il/news/article/b1iyxwhexx",
   "https://www.ynet.co.il/news/article/sjcyw11hl7g",
-  "https://www.ynet.co.il/news/article/r1svfzslqg"
+  "https://www.ynet.co.il/news/article/r1svfzslqg",
+  "https://www.ynet.co.il/news/article/h1eb0whlmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1972,7 +1973,9 @@
   "1396438",
   "1396439",
   "1396443",
-  "1396445"
+  "1396445",
+  "1396447",
+  "1396448"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -3958,7 +3961,8 @@
   "https://www.haaretz.co.il/news/elections/2026-12-08/ty-article/.premium/000001a2-514d-d1ea-abaa-db7db4010000",
   "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-08/ty-article/.premium/000001a2-51fc-dee8-a5be-f5fc9dd20000",
   "https://www.haaretz.co.il/news/politics/2026-12-08/ty-article/.premium/000001a2-51f3-d301-a1a6-51f390c10000",
-  "https://www.haaretz.co.il/sport/nba/2026-12-08/ty-article/000001a2-53ac-dee8-a5be-f7acdf5c0000"
+  "https://www.haaretz.co.il/sport/nba/2026-12-08/ty-article/000001a2-53ac-dee8-a5be-f7acdf5c0000",
+  "https://www.haaretz.co.il/blogs/fromthearchives/2026-12-08/ty-article/000001a2-4c61-d1ea-abaa-cf7decc60000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -6606,7 +6610,8 @@
   "1001566619",
   "1001566650",
   "1001566653",
-  "1001566654"
+  "1001566654",
+  "1001566643"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -7224,9 +7229,10 @@
   "https://www.calcalist.co.il/local_news/article/hjjhkd4lmg",
   "https://www.calcalist.co.il/local_news/article/bj113iwvg7l",
   "https://www.calcalist.co.il/local_news/article/hkzppd4xxx",
-  "https://www.calcalist.co.il/shopping/article/rkqv00uelmg"
+  "https://www.calcalist.co.il/shopping/article/rkqv00uelmg",
+  "https://www.calcalist.co.il/style/article/skqshs4xqe"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -8434,7 +8440,10 @@
   "https://www.wattan.net/ar/news/503624.html",
   "https://www.wattan.net/ar/news/503625.html",
   "https://www.wattan.net/ar/news/503626.html",
-  "https://www.wattan.net/ar/news/503627.html"
+  "https://www.wattan.net/ar/news/503627.html",
+  "https://www.wattan.net/ar/news/503628.html",
+  "https://www.wattan.net/ar/news/503629.html",
+  "https://www.wattan.net/ar/news/503630.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -10068,7 +10077,8 @@
   "https://alquds.com/ar/posts/283780",
   "https://alquds.com/ar/posts/283781",
   "https://alquds.com/ar/posts/283790",
-  "https://alquds.com/ar/posts/283795"
+  "https://alquds.com/ar/posts/283795",
+  "https://alquds.com/ar/posts/283796"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -11267,7 +11277,8 @@
   "https://www.aljazeera.net/?t=1796688029",
   "https://www.aljazeera.net/?t=1796669242",
   "https://www.aljazeera.net/?t=1796693953",
-  "https://www.aljazeera.net/?t=1796667251"
+  "https://www.aljazeera.net/?t=1796667251",
+  "https://www.aljazeera.net/?t=1796637283"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -11492,7 +11503,9 @@
   "https://www.cnn.com/2026/12/07/world/video/netanyahu-israel-prime-minister-new-government",
   "https://www.cnn.com/2026/12/07/tv/video/amanpour-israel-gadi-eisenkot-noa-landau",
   "https://www.cnn.com/2026/12/07/world/video/cncpm-friendly-fire-likely-downed-fighter-jet-near-strait-of-hormuz",
-  "https://www.cnn.com/2026/12/07/politics/concerns-about-us-iran-strategy"
+  "https://www.cnn.com/2026/12/07/politics/concerns-about-us-iran-strategy",
+  "https://www.cnn.com/2026/12/07/world/video/raffairford-cnn-investigates-hnk-digvid",
+  "https://www.cnn.com/2026/12/08/europe/mohammed-ali-al-hassani-fairford-terror-irgc-intl"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
@@ -11556,6 +11569,6 @@
   "https://www.washingtonpost.com/world/2026/12/07/what-know-about-gadi-eisenkot-israels-likely-next-prime-minister/"
  ],
  "_racha": {
-  "Traducción: falló": 1
+  "Israel Hayom: no pude leer la fuente": 1
  }
 }
