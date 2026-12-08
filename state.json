@@ -4009,7 +4009,8 @@
   "https://www.haaretz.co.il/news/law/2026-12-08/ty-article/000001a2-5416-d276-abae-dfd7e8d00000",
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-08/ty-article/000001a2-5469-dfde-abb7-d76d265b0000",
   "https://www.haaretz.co.il/news/politi/2026-12-08/ty-article/000001a2-547d-dfde-abb7-d77df9cb0000",
-  "https://www.haaretz.co.il/gallery/theater/2026-12-08/ty-article/.premium/000001a2-5453-dfde-abb7-d757a7870000"
+  "https://www.haaretz.co.il/gallery/theater/2026-12-08/ty-article/.premium/000001a2-5453-dfde-abb7-d757a7870000",
+  "https://www.haaretz.co.il/sport/world-soccer/2026-12-08/ty-article-magazine/.premium/000001a2-517d-dee8-a5be-f5fd33060000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -7310,9 +7311,10 @@
   "https://www.calcalist.co.il/local_news/article/r1ndfnrl7e",
   "https://www.calcalist.co.il/world_news/article/bjz9cqre7l",
   "https://www.calcalistech.com/ctechnews/article/hk66n4heml",
-  "https://www.calcalist.co.il/style/article/h1w8zvhxml"
+  "https://www.calcalist.co.il/style/article/h1w8zvhxml",
+  "https://www.calcalist.co.il/local_news/article/skbaynsxmg"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -7753,7 +7755,8 @@
   "2026-12-08 07:36 חייל בן עשרים עוכב לחקירה בחשד שאיים ברשת על גדי איזנקוט",
   "2026-12-08 08:02 אדם אותר ללא רוח חיים סמוך לחוף בתל אביב",
   "2026-12-08 08:29 פעוט כבן שנתיים אותר ברחוב בירושלים עם סימני היפותרמיה ופונה לבית החולים במצב בינוני",
-  "2026-12-08 09:19 הרב הירש הודיע: מתנגד לכניסה לממשלה - אך משאיר את ההחלטה לרב לנדו"
+  "2026-12-08 09:19 הרב הירש הודיע: מתנגד לכניסה לממשלה - אך משאיר את ההחלטה לרב לנדו",
+  "2026-12-08 09:41 ‏לאחר הודעת הרב הירש: הרב לנדו הורה ליו\"ר יהדות התורה להתקדם במו\"מ עם מפלגת ישר"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -8557,7 +8560,8 @@
   "https://www.wattan.net/ar/news/503640.html",
   "https://www.wattan.net/ar/news/503641.html",
   "https://www.wattan.net/ar/news/503642.html",
-  "https://www.wattan.net/ar/news/503643.html"
+  "https://www.wattan.net/ar/news/503643.html",
+  "https://www.wattan.net/ar/news/503644.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
