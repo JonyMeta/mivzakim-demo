@@ -756,7 +756,8 @@
   "https://www.ynet.co.il/news/article/hjn1g2rexe",
   "https://www.ynet.co.il/news/article/hjoy12hlxe",
   "https://www.ynet.co.il/news/article/s1ecv3bx7e",
-  "https://www.ynet.co.il/news/article/byuwi2seql"
+  "https://www.ynet.co.il/news/article/byuwi2seql",
+  "https://www.ynet.co.il/news/article/s1dhonhx7e"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2107,7 +2108,9 @@
   "1396671",
   "1396674",
   "1396692",
-  "1396702"
+  "1396702",
+  "1396712",
+  "1396714"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -3447,7 +3450,8 @@
   "a97c7f5fa8652a10VgnVCM200000650a10acRCRD",
   "7238157cc9652a10VgnVCM200000650a10acRCRD",
   "e128157cc9652a10VgnVCM200000650a10acRCRD",
-  "bf270eb019652a10VgnVCM100000830b320aRCRD"
+  "bf270eb019652a10VgnVCM100000830b320aRCRD",
+  "ab4aac49da652a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -7792,9 +7796,10 @@
   "https://www.calcalist.co.il/local_news/article/byfrwihlqe",
   "https://www.calcalist.co.il/world_news/article/hjm11dsheql",
   "https://www.calcalist.co.il/world_news/article/sjzwooslml",
-  "https://www.calcalist.co.il/local_news/article/s1hd112blml"
+  "https://www.calcalist.co.il/local_news/article/s1hd112blml",
+  "https://www.calcalist.co.il/world_news/article/sknrojhxql"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -8264,7 +8269,8 @@
   "2026-12-08 18:42 ח\"כ מישר: \"יש התחייבות שהרבנים יקראו למי שלא לומד להתגייס; מנסור עבאס? שותף לגיטימי\"",
   "2026-12-08 18:47 תשעה פלסטינים נעצרו בחשד שיידו אבנים לעבר אזרחים ישראלים בבקעת הירדן",
   "2026-12-08 18:58 נתניהו: ממשלת איזנקוט התגבשת היא ממשלת אסון לאומי",
-  "2026-12-08 18:58 נתניהו: ממשלת איזנקוט המתגבשת היא ממשלת אסון לאומי"
+  "2026-12-08 18:58 נתניהו: ממשלת איזנקוט המתגבשת היא ממשלת אסון לאומי",
+  "2026-12-08 19:28 איזנקוט: \"אני האחרון שייתן יד להחלשת צה\"ל, מתווה הגיוס יכול להוות פריצת דרך היסטורית\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
