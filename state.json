@@ -4326,7 +4326,8 @@
   "https://www.haaretz.co.il/opinions/2026-12-08/ty-article-opinion/.premium/000001a2-55f7-ddd5-afe6-5ff79da60000",
   "https://www.haaretz.co.il/news/politi/2026-12-08/ty-article/000001a2-524c-d276-abae-dbdf5e820000",
   "https://www.haaretz.co.il/news/politi/2026-12-08/ty-article/000001a2-5718-ddd5-afe6-5fdae3610000",
-  "https://www.haaretz.co.il/news/elections/2026-12-08/ty-article/000001a2-524c-d276-abae-dbdf5e820000"
+  "https://www.haaretz.co.il/news/elections/2026-12-08/ty-article/000001a2-524c-d276-abae-dbdf5e820000",
+  "https://www.haaretz.co.il/news/elections/2026-12-08/ty-article/000001a2-5718-ddd5-afe6-5fdae3610000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -7892,7 +7893,8 @@
   "https://www.calcalist.co.il/market/article/l4khvvdty",
   "https://www.calcalist.co.il/local_news/article/hymv3argme",
   "https://www.calcalist.co.il/local_news/article/r1bfirrexg",
-  "https://www.calcalist.co.il/local_news/article/rybiycre7l"
+  "https://www.calcalist.co.il/local_news/article/rybiycre7l",
+  "https://www.calcalist.co.il/local_news/article/hkwzrrrexg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -11145,7 +11147,11 @@
   "https://alquds.com/ar/community/5121",
   "https://alquds.com/ar/posts/284177",
   "https://alquds.com/ar/posts/284178",
-  "https://alquds.com/ar/community/5119"
+  "https://alquds.com/ar/community/5119",
+  "https://alquds.com/ar/community/5123",
+  "https://alquds.com/ar/posts/284179",
+  "https://alquds.com/ar/posts/284180",
+  "https://alquds.com/ar/posts/284181"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
