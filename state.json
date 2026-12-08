@@ -3264,7 +3264,9 @@
   "f76475f15c452a10VgnVCM200000650a10acRCRD",
   "44d6a6e63c452a10VgnVCM100000830b320aRCRD",
   "113d75f15c452a10VgnVCM200000650a10acRCRD",
-  "263a73ea1d452a10VgnVCM200000650a10acRCRD"
+  "263a73ea1d452a10VgnVCM200000650a10acRCRD",
+  "aa3b51c7e8452a10VgnVCM100000830b320aRCRD",
+  "8d4e2b5aad452a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -6030,7 +6032,15 @@
   "https://www.israelhayom.co.il/news/trending-online/article/22018576",
   "https://www.israelhayom.co.il/news/law/article/22018689",
   "https://www.israelhayom.co.il/news/crime/article/22018728",
-  "https://www.israelhayom.co.il/forreal/localy/article/22018651"
+  "https://www.israelhayom.co.il/forreal/localy/article/22018651",
+  "https://www.israelhayom.co.il/lifestyle/article/22018747",
+  "https://www.israelhayom.co.il/business/consumers/article/22018497",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22018881",
+  "https://www.israelhayom.co.il/news/education/article/22018639",
+  "https://www.israelhayom.co.il/forreal/localy/article/22018820",
+  "https://www.israelhayom.co.il/forreal/localy/article/22018904",
+  "https://www.israelhayom.co.il/news/defense/article/22018921",
+  "https://www.israelhayom.co.il/culture/tv/article/22018929"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -6734,7 +6744,8 @@
   "1001566662",
   "1001566661",
   "1001566663",
-  "1001566605"
+  "1001566605",
+  "1001566676"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -7368,7 +7379,8 @@
   "https://www.calcalist.co.il/local_news/article/rj77tvhemx",
   "https://www.calcalist.co.il/market/article/r178o7rl7e",
   "https://www.calcalist.co.il/local_news/car/article/rys3r4slqe",
-  "https://www.calcalist.co.il/conferences/article/fgfno3apq"
+  "https://www.calcalist.co.il/conferences/article/fgfno3apq",
+  "https://www.calcalist.co.il/shopping/article/byfllrsexx"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -10323,7 +10335,8 @@
   "https://alquds.com/ar/posts/283878",
   "https://alquds.com/ar/posts/283879",
   "https://alquds.com/ar/posts/283880",
-  "https://alquds.com/ar/community/5110"
+  "https://alquds.com/ar/community/5110",
+  "https://alquds.com/ar/community/5111"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -11564,7 +11577,8 @@
   "https://www.aljazeera.net/?t=1796711091",
   "https://www.aljazeera.net/?t=1796718846",
   "https://www.aljazeera.net/?t=1796671821",
-  "https://www.aljazeera.net/?t=1796719050"
+  "https://www.aljazeera.net/?t=1796719050",
+  "https://www.aljazeera.net/?t=1796719218"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
