@@ -3497,7 +3497,9 @@
   "2771b0a260752a10VgnVCM200000650a10acRCRD",
   "0b5b900521752a10VgnVCM100000830b320aRCRD",
   "6a51900521752a10VgnVCM100000830b320aRCRD",
-  "f924900521752a10VgnVCM100000830b320aRCRD"
+  "f924900521752a10VgnVCM100000830b320aRCRD",
+  "0f4f900521752a10VgnVCM100000830b320aRCRD",
+  "94f4aa5e1f652a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -7887,9 +7889,10 @@
   "https://www.calcalist.co.il/local_news/article/ryw1d6sxxl",
   "https://www.calcalist.co.il/market/article/l4khvvdty",
   "https://www.calcalist.co.il/local_news/article/hymv3argme",
-  "https://www.calcalist.co.il/local_news/article/r1bfirrexg"
+  "https://www.calcalist.co.il/local_news/article/r1bfirrexg",
+  "https://www.calcalist.co.il/local_news/article/rybiycre7l"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -12522,7 +12525,10 @@
   "https://www.aljazeera.net/?t=1796740804",
   "https://www.aljazeera.net/?t=1796743788",
   "https://www.aljazeera.net/?t=1796745160",
-  "https://www.aljazeera.net/?t=1796753430"
+  "https://www.aljazeera.net/?t=1796753430",
+  "https://www.aljazeera.net/?t=1796754637",
+  "https://www.aljazeera.net/?t=1796757842",
+  "https://www.aljazeera.net/?t=1796718418"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
