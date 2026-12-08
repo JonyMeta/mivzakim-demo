@@ -751,7 +751,8 @@
   "https://www.ynet.co.il/news/article/bksjrcsg7e",
   "https://www.ynet.co.il/news/article/ry9pf9sxxg",
   "https://www.ynet.co.il/news/article/skdmqssg7g",
-  "https://www.ynet.co.il/news/article/hyaiwohgqe"
+  "https://www.ynet.co.il/news/article/hyaiwohgqe",
+  "https://www.ynet.co.il/news/article/hyvy3ibxqg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7757,9 +7758,10 @@
   "https://www.calcalist.co.il/calcalistech/article/rkab59bxml",
   "https://www.calcalist.co.il/local_news/article/hy7twosexe",
   "https://www.calcalist.co.il/local_news/article/byfrwihlqe",
-  "https://www.calcalist.co.il/world_news/article/hjm11dsheql"
+  "https://www.calcalist.co.il/world_news/article/hjm11dsheql",
+  "https://www.calcalist.co.il/world_news/article/sjzwooslml"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -8223,7 +8225,8 @@
   "2026-12-08 16:36 מועצת השלום: בזכות מעורבותנו נכנסו לעזה ציוד וחומרים לתיקון מאגר מי הנגר בשייח' רדואן",
   "2026-12-08 16:56 \"ישר\" על מתווה הפטור מגיוס שהודלף: מסמך שאנחנו לא מכירים",
   "2026-12-08 17:13 כוח צה\"ל השיב ארצה אזרחים ישראלים שחצו את הגבול לשטח סוריה ברמת הגולן",
-  "2026-12-08 17:13 מספר ישראלים חצו את הגבול לסוריה, הוחזרו - והועברו לחקירה; צה\"ל: \"סכנה לביטחון הכוחות\""
+  "2026-12-08 17:13 מספר ישראלים חצו את הגבול לסוריה, הוחזרו - והועברו לחקירה; צה\"ל: \"סכנה לביטחון הכוחות\"",
+  "2026-12-08 18:24 החלוץ לשעבר של מכבי פ\"ת מרקו רקוניאץ' הוא הכדורגלן בהטרדה מינית של מעסה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -8560,7 +8563,8 @@
   "https://www.sadanews.ps/business/359980.html",
   "https://www.sadanews.ps/news/359984.html",
   "https://www.sadanews.ps/news/359988.html",
-  "https://www.sadanews.ps/news/359992.html"
+  "https://www.sadanews.ps/news/359992.html",
+  "https://www.sadanews.ps/business/359996.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -9096,7 +9100,8 @@
   "https://www.wattan.net/ar/news/503696.html",
   "https://www.wattan.net/ar/news/503697.html",
   "https://www.wattan.net/ar/news/503698.html",
-  "https://www.wattan.net/ar/news/503699.html"
+  "https://www.wattan.net/ar/news/503699.html",
+  "https://www.wattan.net/ar/news/503700.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -12274,7 +12279,11 @@
   "https://www.aljazeera.net/?t=1796729643",
   "https://www.aljazeera.net/?t=1796736401",
   "https://www.aljazeera.net/?t=1796735073",
-  "https://www.aljazeera.net/?t=1795599120"
+  "https://www.aljazeera.net/?t=1795599120",
+  "https://www.aljazeera.net/?t=1796736676",
+  "https://www.aljazeera.net/?t=1796725607",
+  "https://www.aljazeera.net/?t=1796566274",
+  "https://www.aljazeera.net/?t=1796674686"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
