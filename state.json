@@ -6632,7 +6632,8 @@
   "1001566653",
   "1001566654",
   "1001566643",
-  "1001566656"
+  "1001566656",
+  "1001566657"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -7254,7 +7255,7 @@
   "https://www.calcalist.co.il/style/article/skqshs4xqe",
   "https://www.calcalist.co.il/market/article/sye8xzbemg"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -7986,7 +7987,9 @@
   "https://www.sadanews.ps/news/359678.html",
   "https://www.sadanews.ps/news/359682.html",
   "https://www.sadanews.ps/quick-video/359686.html",
-  "https://www.sadanews.ps/news/359687.html"
+  "https://www.sadanews.ps/news/359687.html",
+  "https://www.sadanews.ps/business/359719.html",
+  "https://www.sadanews.ps/articles/359723.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -11312,7 +11315,9 @@
   "https://www.aljazeera.net/?t=1796693953",
   "https://www.aljazeera.net/?t=1796667251",
   "https://www.aljazeera.net/?t=1796637283",
-  "https://www.aljazeera.net/?t=1796704165"
+  "https://www.aljazeera.net/?t=1796704165",
+  "https://www.aljazeera.net/?t=1796657481",
+  "https://www.aljazeera.net/?t=1796706491"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -11602,5 +11607,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/07/iran-war-needs-independent-probe-similar-911-commission-senate-democrats-say/",
   "https://www.washingtonpost.com/world/2026/12/07/what-know-about-gadi-eisenkot-israels-likely-next-prime-minister/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
