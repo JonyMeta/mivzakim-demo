@@ -4206,7 +4206,8 @@
   "https://www.haaretz.co.il/news/elections/2026-12-08/ty-article/.premium/000001a2-55cc-ddd5-afe6-5fde56860000",
   "https://www.haaretz.co.il/news/elections/2026-12-08/ty-article/000001a2-55cc-ddd5-afe6-5fde56860000",
   "https://www.haaretz.co.il/news/politi/2026-12-08/ty-article/000001a2-5609-ddd5-afe6-5fdb8d770000",
-  "https://www.haaretz.co.il/gallery/cinema/cinemathoughts/2026-12-08/ty-article-magazine/.highlight/000001a2-511f-dee8-a5be-f5bf073e0000"
+  "https://www.haaretz.co.il/gallery/cinema/cinemathoughts/2026-12-08/ty-article-magazine/.highlight/000001a2-511f-dee8-a5be-f5bf073e0000",
+  "https://www.haaretz.co.il/news/politi/2026-12-08/ty-article/.premium/000001a2-5609-ddd5-afe6-5fdb8d770000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -7009,7 +7010,8 @@
   "1001566696",
   "1001566693",
   "1001566699",
-  "1001566732"
+  "1001566732",
+  "1001566731"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -10819,7 +10821,8 @@
   "https://alquds.com/ar/posts/284058",
   "https://alquds.com/ar/posts/284059",
   "https://alquds.com/ar/posts/284060",
-  "https://alquds.com/ar/posts/284061"
+  "https://alquds.com/ar/posts/284061",
+  "https://alquds.com/ar/posts/284064"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -12136,7 +12139,8 @@
   "https://www.aljazeera.net/?t=1796726312",
   "https://www.aljazeera.net/?t=1796675077",
   "https://www.aljazeera.net/?t=1795785152",
-  "https://www.aljazeera.net/?t=1796721703"
+  "https://www.aljazeera.net/?t=1796721703",
+  "https://www.aljazeera.net/?t=1796735650"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -12441,5 +12445,7 @@
   "https://www.washingtonpost.com/world/2026/12/07/what-know-about-gadi-eisenkot-israels-likely-next-prime-minister/",
   "https://www.washingtonpost.com/world/2026/12/08/iranians-take-increasingly-dismal-view-their-leaders-economy-poll-shows/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
