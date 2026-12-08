@@ -7086,7 +7086,8 @@
   "1001566699",
   "1001566732",
   "1001566731",
-  "1001566750"
+  "1001566750",
+  "1001566758"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -7768,7 +7769,7 @@
   "https://www.calcalist.co.il/world_news/article/hjm11dsheql",
   "https://www.calcalist.co.il/world_news/article/sjzwooslml"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -8235,7 +8236,8 @@
   "2026-12-08 17:13 מספר ישראלים חצו את הגבול לסוריה, הוחזרו - והועברו לחקירה; צה\"ל: \"סכנה לביטחון הכוחות\"",
   "2026-12-08 18:24 החלוץ לשעבר של מכבי פ\"ת מרקו רקוניאץ' הוא הכדורגלן בהטרדה מינית של מעסה",
   "2026-12-08 18:24 החלוץ לשעבר של מכבי פ\"ת מרקו רקוניאץ' הוא הכדורגלן שנחשד בהטרדה מינית של מעסה",
-  "2026-12-08 18:42 ח\"כ מישר: \"יש התחייבות שהרבנים יקראו למי שלא לומד להתגייס; מנסור עבאס? שותף לגיטימי\""
+  "2026-12-08 18:42 ח\"כ מישר: \"יש התחייבות שהרבנים יקראו למי שלא לומד להתגייס; מנסור עבאס? שותף לגיטימי\"",
+  "2026-12-08 18:47 תשעה פלסטינים נעצרו בחשד שיידו אבנים לעבר אזרחים ישראלים בבקעת הירדן"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -8573,7 +8575,8 @@
   "https://www.sadanews.ps/news/359984.html",
   "https://www.sadanews.ps/news/359988.html",
   "https://www.sadanews.ps/news/359992.html",
-  "https://www.sadanews.ps/business/359996.html"
+  "https://www.sadanews.ps/business/359996.html",
+  "https://www.sadanews.ps/news/360000.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -10957,7 +10960,8 @@
   "https://alquds.com/ar/posts/284102",
   "https://alquds.com/ar/posts/284104",
   "https://alquds.com/ar/posts/284103",
-  "https://alquds.com/ar/posts/284105"
+  "https://alquds.com/ar/posts/284105",
+  "https://alquds.com/ar/posts/284106"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
