@@ -790,7 +790,8 @@
   "https://www.ynet.co.il/news/article/bjggkklxqe",
   "https://www.ynet.co.il/news/article/bjepjkugme",
   "https://www.ynet.co.il/news/article/b1bdltlemx",
-  "https://www.ynet.co.il/news/article/rkis5kie7e"
+  "https://www.ynet.co.il/news/article/rkis5kie7e",
+  "https://www.ynet.co.il/news/article/byio2tuemg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -6649,7 +6650,13 @@
   "https://www.israelhayom.co.il/news/local/article/22025974",
   "https://www.israelhayom.co.il/sport/offside/article/22026184",
   "https://www.israelhayom.co.il/forreal/localy/article/22026295",
-  "https://www.israelhayom.co.il/business/consumers/article/22026297"
+  "https://www.israelhayom.co.il/business/consumers/article/22026297",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22026277",
+  "https://www.israelhayom.co.il/weather/article/22026323",
+  "https://www.israelhayom.co.il/lifestyle/faith-and-tradition/article/22026422",
+  "https://www.israelhayom.co.il/culture/tv/article/22026200",
+  "https://www.israelhayom.co.il/forreal/localy/article/22026327",
+  "https://www.israelhayom.co.il/news/politics/article/22026265"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -8128,7 +8135,8 @@
   "https://www.calcalist.co.il/world_news/article/b1najfigml",
   "https://www.calcalist.co.il/article/bkkgeyleqx",
   "https://www.calcalist.co.il/calcalistech/article/hj119vyllqe",
-  "https://www.calcalist.co.il/local_news/article/rymeyyiexg"
+  "https://www.calcalist.co.il/local_news/article/rymeyyiexg",
+  "https://www.calcalist.co.il/world_news/article/rkwa9t8e7x"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
