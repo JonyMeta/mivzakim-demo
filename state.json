@@ -2345,7 +2345,8 @@
   "1397060",
   "1397069",
   "1397070",
-  "1397072"
+  "1397072",
+  "1397078"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -7057,7 +7058,10 @@
   "https://www.israelhayom.co.il/culture/films/article/22032376",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22032459",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22032605",
-  "https://www.israelhayom.co.il/sport/offside/article/22032572"
+  "https://www.israelhayom.co.il/sport/offside/article/22032572",
+  "https://www.israelhayom.co.il/forreal/localy/article/22032635",
+  "https://www.israelhayom.co.il/news/politics/article/22032271",
+  "https://www.israelhayom.co.il/news/politics/article/22032555"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -8649,7 +8653,8 @@
   "https://www.calcalist.co.il/local_news/article/hjuac11wlqe",
   "https://www.calcalist.co.il/market/article/bjqhabpxql",
   "https://www.calcalist.co.il/market/article/sjwegmdgml",
-  "https://www.calcalist.co.il/local_news/article/bjku8zdgqg"
+  "https://www.calcalist.co.il/local_news/article/bjku8zdgqg",
+  "https://www.calcalist.co.il/local_news/article/sj006igvlxe"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -12332,7 +12337,9 @@
   "https://alquds.com/ar/posts/284561",
   "https://alquds.com/ar/posts/284562",
   "https://alquds.com/ar/posts/284563",
-  "https://alquds.com/ar/posts/284564"
+  "https://alquds.com/ar/posts/284564",
+  "https://alquds.com/ar/posts/284567",
+  "https://alquds.com/ar/posts/284568"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
