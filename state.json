@@ -6872,7 +6872,10 @@
   "https://www.israelhayom.co.il/news/politics/article/22029928",
   "https://www.israelhayom.co.il/news/crime/article/22030104",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22029819",
-  "https://www.israelhayom.co.il/magazine/shishabat/article/22028650"
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22028650",
+  "https://www.israelhayom.co.il/news/local/article/22029986",
+  "https://www.israelhayom.co.il/forreal/global/article/22030080",
+  "https://www.israelhayom.co.il/food/recipes/article/22022069"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -8416,9 +8419,11 @@
   "https://www.calcalist.co.il/local_news/article/hjaaq6iexg",
   "https://www.calcalist.co.il/local_news/article/bjydai8gmx",
   "https://www.calcalist.co.il/local_news/article/rjlsnc8l7l",
-  "https://www.calcalist.co.il/local_news/article/hyhyvc8gqg"
+  "https://www.calcalist.co.il/local_news/article/hyhyvc8gqg",
+  "https://www.calcalist.co.il/article/r1viwcueql",
+  "https://www.calcalist.co.il/local_news/article/ry2ti0llxl"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -13514,7 +13519,10 @@
   "https://www.aljazeera.net/?t=1796817453",
   "https://www.aljazeera.net/?t=1796819480",
   "https://www.aljazeera.net/?t=1796811069",
-  "https://www.aljazeera.net/?t=1796816664"
+  "https://www.aljazeera.net/?t=1796816664",
+  "https://www.aljazeera.net/?t=1796820958",
+  "https://www.aljazeera.net/?t=1796812994",
+  "https://www.aljazeera.net/?t=1796819643"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
