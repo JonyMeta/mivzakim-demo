@@ -8075,7 +8075,8 @@
   "https://www.calcalist.co.il/calcalistech/article/b1qozcrexg",
   "https://www.calcalist.co.il/local_news/article/syydiablxl",
   "https://www.calcalist.co.il/local_news/article/hysleyleqe",
-  "https://www.calcalist.co.il/market/article/g4botwf7u"
+  "https://www.calcalist.co.il/market/article/g4botwf7u",
+  "https://www.calcalist.co.il/market/article/p2ywkhpir"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -8919,7 +8920,8 @@
   "https://www.sadanews.ps/news/360073.html",
   "https://www.sadanews.ps/news/360069.html",
   "https://www.sadanews.ps/news/360077.html",
-  "https://www.sadanews.ps/news/360081.html"
+  "https://www.sadanews.ps/news/360081.html",
+  "https://www.sadanews.ps/news/360085.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -9477,7 +9479,8 @@
   "https://www.wattan.net/ar/news/503718.html",
   "https://www.wattan.net/ar/news/503719.html",
   "https://www.wattan.net/ar/news/503720.html",
-  "https://www.wattan.net/ar/news/503721.html"
+  "https://www.wattan.net/ar/news/503721.html",
+  "https://www.wattan.net/ar/news/503722.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -11437,7 +11440,8 @@
   "https://alquds.com/ar/posts/284311",
   "https://alquds.com/ar/posts/284312",
   "https://alquds.com/ar/posts/284315",
-  "https://alquds.com/ar/posts/284314"
+  "https://alquds.com/ar/posts/284314",
+  "https://alquds.com/ar/posts/284320"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -12881,7 +12885,12 @@
   "https://www.aljazeera.net/?t=1796793086",
   "https://www.aljazeera.net/?t=1796751250",
   "https://www.aljazeera.net/?t=1796791140",
-  "https://www.aljazeera.net/?t=1795110683"
+  "https://www.aljazeera.net/?t=1795110683",
+  "https://www.aljazeera.net/?t=1796668612",
+  "https://www.aljazeera.net/?t=1796796827",
+  "https://www.aljazeera.net/?t=1796653993",
+  "https://www.aljazeera.net/?t=1796724355",
+  "https://www.aljazeera.net/?t=1796797229"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
