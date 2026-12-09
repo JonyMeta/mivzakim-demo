@@ -817,7 +817,8 @@
   "https://www.ynet.co.il/news/article/rjunbcil7x",
   "https://www.ynet.co.il/news/article/r1500oaulxe",
   "https://www.ynet.co.il/news/article/hyfck08gxl",
-  "https://www.ynet.co.il/news/article/hkiuor8lxe"
+  "https://www.ynet.co.il/news/article/hkiuor8lxe",
+  "https://www.ynet.co.il/news/article/rkz5aaig7e"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4558,7 +4559,10 @@
   "https://www.haaretz.co.il/magazine/underthesun/2026-12-09/ty-article/.highlight/000001a2-5ab8-de2c-a7f3-dffc1e320000",
   "https://www.haaretz.co.il/magazine/the-edge/2026-12-09/ty-article/.highlight/000001a2-5ad9-d148-a9b7-dadbf2670000",
   "https://www.haaretz.co.il/magazine/2026-12-09/ty-article-magazine/.highlight/000001a2-5ac7-d148-a9b7-dadf6ab80000",
-  "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/.premium/000001a2-5ac8-ddd5-afe6-5bdad3b80000"
+  "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/.premium/000001a2-5ac8-ddd5-afe6-5bdad3b80000",
+  "https://www.haaretz.co.il/magazine/the-edge/2026-12-09/ty-article/.highlight/000001a2-5aed-d619-adb3-7fffc2010000",
+  "https://www.haaretz.co.il/gallery/cinema/2026-12-09/ty-article-magazine/.premium/000001a2-5acb-df7b-a9a7-fafb31550000",
+  "https://www.haaretz.co.il/family/2026-12-09/ty-article/.premium/000001a2-5abd-d619-adb3-7fbf3ce70000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -6886,7 +6890,10 @@
   "https://www.israelhayom.co.il/magazine/shishabat/article/22028650",
   "https://www.israelhayom.co.il/news/local/article/22029986",
   "https://www.israelhayom.co.il/forreal/global/article/22030080",
-  "https://www.israelhayom.co.il/food/recipes/article/22022069"
+  "https://www.israelhayom.co.il/food/recipes/article/22022069",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22029825",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22030287",
+  "https://www.israelhayom.co.il/news/politics/article/22030435"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -7244,7 +7251,9 @@
   "https://www.jpost.com/israel-news/article-917619",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917621",
   "https://www.jpost.com/israel-news/article-917623",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917626"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917626",
+  "https://www.jpost.com/israel-news/article-917636",
+  "https://www.jpost.com/israel-news/article-917628"
  ],
  "globes": [
   "1001565252",
@@ -8435,9 +8444,12 @@
   "https://www.calcalist.co.il/local_news/article/hyhyvc8gqg",
   "https://www.calcalist.co.il/article/r1viwcueql",
   "https://www.calcalist.co.il/local_news/article/ry2ti0llxl",
-  "https://www.calcalist.co.il/real-estate/article/rjzedhuxql"
+  "https://www.calcalist.co.il/real-estate/article/rjzedhuxql",
+  "https://www.calcalist.co.il/market/article/h1egfrulxe",
+  "https://www.calcalist.co.il/calcalistech/article/bj00ueaiexe",
+  "https://www.calcalist.co.il/article/rje3t08xxl"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.6-flash",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -9923,7 +9935,8 @@
   "https://www.wattan.net/ar/news/503760.html",
   "https://www.wattan.net/ar/news/503761.html",
   "https://www.wattan.net/ar/news/503762.html",
-  "https://www.wattan.net/ar/news/503763.html"
+  "https://www.wattan.net/ar/news/503763.html",
+  "https://www.wattan.net/ar/news/503764.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -12018,7 +12031,8 @@
   "https://alquds.com/ar/posts/284489",
   "https://alquds.com/ar/posts/284490",
   "https://alquds.com/ar/posts/284491",
-  "https://alquds.com/ar/posts/284492"
+  "https://alquds.com/ar/posts/284492",
+  "https://alquds.com/ar/posts/284499"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -13889,6 +13903,6 @@
   "https://www.washingtonpost.com/world/2026/12/09/israeli-right-political-vitriol-intensifies-loss-power-looms/"
  ],
  "_racha": {
-  "Traducción: falló": 1
+  "Traducción: falló": 2
  }
 }
