@@ -2290,7 +2290,8 @@
   "1396993",
   "1396992",
   "1397007",
-  "1397008"
+  "1397008",
+  "1397015"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -8474,7 +8475,7 @@
   "https://www.calcalist.co.il/market/article/bkgksrixxe",
   "https://www.calcalistech.com/ctechnews/article/c87gaph6v"
  ],
- "_model": "gemini-3.6-flash",
+ "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -13946,5 +13947,7 @@
   "https://www.washingtonpost.com/world/2026/12/09/israeli-right-political-vitriol-intensifies-loss-power-looms/",
   "https://www.washingtonpost.com/world/2026/12/09/ultra-orthodox-party-joins-eisenkots-coalition-day-before-vote-oust-netanyahu/"
  ],
- "_racha": {}
+ "_racha": {
+  "Traducción: falló": 1
+ }
 }
