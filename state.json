@@ -828,7 +828,8 @@
   "https://www.ynet.co.il/news/article/hjhlckdxmx",
   "https://www.ynet.co.il/news/article/bkcwn1pexe",
   "https://www.ynet.co.il/news/article/bk8upkweml",
-  "https://www.ynet.co.il/news/article/s1118lepl7l"
+  "https://www.ynet.co.il/news/article/s1118lepl7l",
+  "https://www.ynet.co.il/news/article/r1ngnlpxmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2311,7 +2312,8 @@
   "1397022",
   "1397032",
   "1397034",
-  "1397036"
+  "1397036",
+  "1397037"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -4604,7 +4606,9 @@
   "https://www.haaretz.co.il/news/world/europe/2026-12-09/ty-article/.premium/000001a2-5b32-df7b-a9a7-fb7a1a740000",
   "https://www.haaretz.co.il/magazine/ayelet-shani/2026-12-09/ty-article-magazine/.highlight/000001a2-5afe-d619-adb3-7ffedae30000",
   "https://www.haaretz.co.il/magazine/on-the-line/2026-12-09/ty-article/.highlight/000001a2-5ac0-d148-a9b7-dada83930000",
-  "https://www.haaretz.co.il/magazine/2026-12-09/ty-article-magazine/.highlight/000001a2-5b33-de2c-a7f3-df7f96600000"
+  "https://www.haaretz.co.il/magazine/2026-12-09/ty-article-magazine/.highlight/000001a2-5b33-de2c-a7f3-df7f96600000",
+  "https://www.haaretz.co.il/news/politi/2026-12-09/ty-article/.premium/000001a2-5aff-dae2-a9af-7effebd20000",
+  "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/.premium/000001a2-5b41-d619-adb3-7f5bd1470000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -8533,7 +8537,8 @@
   "https://www.calcalist.co.il/local_news/article/bkhek1plxx",
   "https://www.calcalist.co.il/market/article/ev9f4q3qz",
   "https://www.calcalist.co.il/market/article/kd4zoqqs7",
-  "https://www.calcalist.co.il/local_news/article/bkxf1lpx7l"
+  "https://www.calcalist.co.il/local_news/article/bkxf1lpx7l",
+  "https://www.calcalist.co.il/local_news/article/bjwmngpgxg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -12154,7 +12159,11 @@
   "https://alquds.com/ar/posts/284521",
   "https://alquds.com/ar/posts/284523",
   "https://alquds.com/ar/posts/284525",
-  "https://alquds.com/ar/community/5161"
+  "https://alquds.com/ar/community/5161",
+  "https://alquds.com/ar/community/5163",
+  "https://alquds.com/ar/posts/284528",
+  "https://alquds.com/ar/posts/284529",
+  "https://alquds.com/ar/community/5164"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
