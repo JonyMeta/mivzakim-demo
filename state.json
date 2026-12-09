@@ -4521,7 +4521,8 @@
   "https://www.haaretz.co.il/news/politics/2026-12-09/ty-article/000001a2-5a14-de2c-a7f3-df5ca6810000",
   "https://www.haaretz.co.il/science/biology/2026-12-09/ty-article-magazine/.premium/000001a2-5a33-ddd5-afe6-5bf309c90000",
   "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/000001a2-595a-de2c-a7f3-dd5e7a2e0000",
-  "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/.premium/000001a2-595a-de2c-a7f3-dd5e7a2e0000"
+  "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/.premium/000001a2-595a-de2c-a7f3-dd5e7a2e0000",
+  "https://www.haaretz.co.il/gallery/music/musicreview/2026-12-09/ty-article-review/.premium/000001a2-4fe4-d698-a5b3-5fe43a730000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -6823,7 +6824,12 @@
   "https://www.israelhayom.co.il/news/politics/article/22028985",
   "https://www.israelhayom.co.il/food/recipes/article/22028478",
   "https://www.israelhayom.co.il/forreal/localy/article/22028851",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22028222"
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22028222",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22029147",
+  "https://www.israelhayom.co.il/news/politics/article/22029254",
+  "https://www.israelhayom.co.il/news/trending-online/article/22029163",
+  "https://www.israelhayom.co.il/news/local/article/22028865",
+  "https://www.israelhayom.co.il/business/real-estate/article/22028283"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -8351,7 +8357,8 @@
   "https://www.calcalist.co.il/local_news/article/hyeea2ulxx",
   "https://www.calcalist.co.il/market/article/syf3zailxx",
   "https://www.calcalist.co.il/article/hy27l6ueme",
-  "https://www.calcalist.co.il/local_news/article/h1n003ul7e"
+  "https://www.calcalist.co.il/local_news/article/h1n003ul7e",
+  "https://www.calcalist.co.il/local_news/article/ryosvall7g"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -13389,7 +13396,10 @@
   "https://www.aljazeera.net/?t=1796808153",
   "https://www.aljazeera.net/?t=1796810885",
   "https://www.aljazeera.net/?t=1796797341",
-  "https://www.aljazeera.net/?t=1796808096"
+  "https://www.aljazeera.net/?t=1796808096",
+  "https://www.aljazeera.net/?t=1796810333",
+  "https://www.aljazeera.net/?t=1796557170",
+  "https://www.aljazeera.net/?t=1796810858"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -13721,7 +13731,8 @@
   "https://www.washingtonpost.com/national-security/2026/12/07/iran-war-needs-independent-probe-similar-911-commission-senate-democrats-say/",
   "https://www.washingtonpost.com/world/2026/12/07/what-know-about-gadi-eisenkot-israels-likely-next-prime-minister/",
   "https://www.washingtonpost.com/world/2026/12/08/iranians-take-increasingly-dismal-view-their-leaders-economy-poll-shows/",
-  "https://www.washingtonpost.com/national-security/2026/12/08/us-israeli-security-plan-likely-be-cut-pentagon-policy-bill/"
+  "https://www.washingtonpost.com/national-security/2026/12/08/us-israeli-security-plan-likely-be-cut-pentagon-policy-bill/",
+  "https://www.washingtonpost.com/world/2026/12/09/riyadh-landmark-kingdom-tower-damaged-houthi-attack/"
  ],
  "_racha": {}
 }
