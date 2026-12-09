@@ -806,7 +806,8 @@
   "https://www.ynet.co.il/news/article/rkmb33lg7g",
   "https://www.ynet.co.il/news/article/s1hejalexx",
   "https://www.ynet.co.il/news/article/rjyaxp8xxl",
-  "https://www.ynet.co.il/news/article/byzpz6lgme"
+  "https://www.ynet.co.il/news/article/byzpz6lgme",
+  "https://www.ynet.co.il/news/article/skgjzpuxxl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2248,7 +2249,8 @@
   "1396903",
   "1396912",
   "1396929",
-  "1396938"
+  "1396938",
+  "1396959"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -6813,7 +6815,12 @@
   "https://www.israelhayom.co.il/news/defense/article/22028748",
   "https://www.israelhayom.co.il/news/politics/article/22028963",
   "https://www.israelhayom.co.il/forreal/global/article/22028829",
-  "https://www.israelhayom.co.il/culture/tv/article/22028733"
+  "https://www.israelhayom.co.il/culture/tv/article/22028733",
+  "https://www.israelhayom.co.il/culture/films/article/22028906",
+  "https://www.israelhayom.co.il/news/politics/article/22028985",
+  "https://www.israelhayom.co.il/food/recipes/article/22028478",
+  "https://www.israelhayom.co.il/forreal/localy/article/22028851",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22028222"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -7170,7 +7177,8 @@
   "https://www.jpost.com/israel-news/article-917614",
   "https://www.jpost.com/israel-news/article-917619",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917621",
-  "https://www.jpost.com/israel-news/article-917623"
+  "https://www.jpost.com/israel-news/article-917623",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917626"
  ],
  "globes": [
   "1001565252",
@@ -8339,9 +8347,10 @@
   "https://www.calcalistech.com/ctechnews/article/g66dplg6b",
   "https://www.calcalist.co.il/local_news/article/hyeea2ulxx",
   "https://www.calcalist.co.il/market/article/syf3zailxx",
-  "https://www.calcalist.co.il/article/hy27l6ueme"
+  "https://www.calcalist.co.il/article/hy27l6ueme",
+  "https://www.calcalist.co.il/local_news/article/h1n003ul7e"
  ],
- "_model": "gemini-3.6-flash",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -11860,7 +11869,12 @@
   "https://alquds.com/ar/posts/284436",
   "https://alquds.com/ar/posts/284439",
   "https://alquds.com/ar/posts/284440",
-  "https://alquds.com/ar/posts/284441"
+  "https://alquds.com/ar/posts/284441",
+  "https://alquds.com/ar/posts/284443",
+  "https://alquds.com/ar/posts/284444",
+  "https://alquds.com/ar/posts/284446",
+  "https://alquds.com/ar/posts/284447",
+  "https://alquds.com/ar/posts/284448"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -13700,8 +13714,5 @@
   "https://www.washingtonpost.com/world/2026/12/08/iranians-take-increasingly-dismal-view-their-leaders-economy-poll-shows/",
   "https://www.washingtonpost.com/national-security/2026/12/08/us-israeli-security-plan-likely-be-cut-pentagon-policy-bill/"
  ],
- "_racha": {
-  "Jerusalem Post: no pude leer la fuente": 1,
-  "Traducción: falló": 2
- }
+ "_racha": {}
 }
