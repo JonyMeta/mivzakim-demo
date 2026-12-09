@@ -816,7 +816,8 @@
   "https://www.ynet.co.il/news/article/ry0v1alx7l",
   "https://www.ynet.co.il/news/article/rjunbcil7x",
   "https://www.ynet.co.il/news/article/r1500oaulxe",
-  "https://www.ynet.co.il/news/article/hyfck08gxl"
+  "https://www.ynet.co.il/news/article/hyfck08gxl",
+  "https://www.ynet.co.il/news/article/hkiuor8lxe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1539,7 +1540,9 @@
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-coalition-deal-vows-to-thwart-nuclear-iran-dismantle-hamas-strengthen-international-ties/",
   "https://www.timesofisrael.com/liveblog_entry/knesset-panel-again-extends-emergency-reservist-call-up-order-until-december-31/",
   "https://www.timesofisrael.com/liveblog_entry/utjs-stark-and-porush-did-not-sign-coalition-agreement-with-yashar-reports/",
-  "https://www.timesofisrael.com/liveblog_entry/top-iranian-security-official-attempts-to-disarm-hezbollah-will-fail/"
+  "https://www.timesofisrael.com/liveblog_entry/top-iranian-security-official-attempts-to-disarm-hezbollah-will-fail/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-government-pledges-five-year-plan-to-combat-crime-in-arab-society-strengthen-police-independence/",
+  "https://www.timesofisrael.com/liveblog_entry/yesh-atids-ben-barak-cohen-to-chair-key-knesset-defense-national-security-panels/"
  ],
  "maariv": [
   "1393456",
@@ -4554,7 +4557,8 @@
   "https://www.haaretz.co.il/news/world/middle-east/2026-12-09/ty-article/.premium/000001a2-5a66-dae2-a9af-7e6e7c510000",
   "https://www.haaretz.co.il/magazine/underthesun/2026-12-09/ty-article/.highlight/000001a2-5ab8-de2c-a7f3-dffc1e320000",
   "https://www.haaretz.co.il/magazine/the-edge/2026-12-09/ty-article/.highlight/000001a2-5ad9-d148-a9b7-dadbf2670000",
-  "https://www.haaretz.co.il/magazine/2026-12-09/ty-article-magazine/.highlight/000001a2-5ac7-d148-a9b7-dadf6ab80000"
+  "https://www.haaretz.co.il/magazine/2026-12-09/ty-article-magazine/.highlight/000001a2-5ac7-d148-a9b7-dadf6ab80000",
+  "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/.premium/000001a2-5ac8-ddd5-afe6-5bdad3b80000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -8433,7 +8437,7 @@
   "https://www.calcalist.co.il/local_news/article/ry2ti0llxl",
   "https://www.calcalist.co.il/real-estate/article/rjzedhuxql"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -13543,7 +13547,11 @@
   "https://www.aljazeera.net/?t=1796816664",
   "https://www.aljazeera.net/?t=1796820958",
   "https://www.aljazeera.net/?t=1796812994",
-  "https://www.aljazeera.net/?t=1796819643"
+  "https://www.aljazeera.net/?t=1796819643",
+  "https://www.aljazeera.net/?t=1796728404",
+  "https://www.aljazeera.net/?t=1796817093",
+  "https://www.aljazeera.net/?t=1796818291",
+  "https://www.aljazeera.net/?t=1796823284"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
