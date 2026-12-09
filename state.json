@@ -6829,7 +6829,13 @@
   "https://www.israelhayom.co.il/news/politics/article/22029254",
   "https://www.israelhayom.co.il/news/trending-online/article/22029163",
   "https://www.israelhayom.co.il/news/local/article/22028865",
-  "https://www.israelhayom.co.il/business/real-estate/article/22028283"
+  "https://www.israelhayom.co.il/business/real-estate/article/22028283",
+  "https://www.israelhayom.co.il/news/world-news/other/article/22028208",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22028735",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22029473",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22029413",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22029384",
+  "https://www.israelhayom.co.il/business/real-estate/article/22029487"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -8360,7 +8366,8 @@
   "https://www.calcalist.co.il/article/hy27l6ueme",
   "https://www.calcalist.co.il/local_news/article/h1n003ul7e",
   "https://www.calcalist.co.il/local_news/article/ryosvall7g",
-  "https://www.calcalist.co.il/local_news/article/rkhbma8xqe"
+  "https://www.calcalist.co.il/local_news/article/rkhbma8xqe",
+  "https://www.calcalist.co.il/world_news/article/syr2sailmx"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -11888,7 +11895,12 @@
   "https://alquds.com/ar/posts/284447",
   "https://alquds.com/ar/posts/284448",
   "https://alquds.com/ar/posts/284449",
-  "https://alquds.com/ar/posts/284450"
+  "https://alquds.com/ar/posts/284450",
+  "https://alquds.com/ar/posts/284455",
+  "https://alquds.com/ar/posts/284456",
+  "https://alquds.com/ar/posts/284457",
+  "https://alquds.com/ar/posts/284458",
+  "https://alquds.com/ar/posts/284459"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
