@@ -7297,7 +7297,8 @@
   "1001566808",
   "1001566774",
   "1001566780",
-  "1001566805"
+  "1001566805",
+  "1001566745"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -7989,7 +7990,17 @@
   "https://www.calcalist.co.il/local_news/article/hkwzrrrexg",
   "https://www.calcalist.co.il/calcalistech/article/rjfw1118eml",
   "https://www.calcalist.co.il/calcalistech/article/sj9v9nblxl",
-  "https://www.calcalist.co.il/world_news/article/hjyei1uemx"
+  "https://www.calcalist.co.il/world_news/article/hjyei1uemx",
+  "https://www.calcalist.co.il/market/article/bywab00remg",
+  "https://www.calcalist.co.il/market/article/ryv4xqhg7x",
+  "https://www.calcalist.co.il/style/article/r1l1uhsgmx",
+  "https://www.calcalist.co.il/style/article/bkfvbnsxxe",
+  "https://www.calcalist.co.il/market/article/bjn7u3bxxx",
+  "https://www.calcalist.co.il/market/article/rjgsvpbl7e",
+  "https://www.calcalist.co.il/world_news/article/syfgv6hxxg",
+  "https://www.calcalist.co.il/calcalistech/article/b1qozcrexg",
+  "https://www.calcalist.co.il/local_news/article/syydiablxl",
+  "https://www.calcalist.co.il/local_news/article/hysleyleqe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
