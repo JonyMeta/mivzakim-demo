@@ -800,7 +800,9 @@
   "https://www.ynet.co.il/news/article/h1ogtj8gxg",
   "https://www.ynet.co.il/news/article/skknbn8gxx",
   "https://www.ynet.co.il/news/article/rjznzniexe",
-  "https://www.ynet.co.il/news/article/rkpbh3uxxx"
+  "https://www.ynet.co.il/news/article/rkpbh3uxxx",
+  "https://www.ynet.co.il/news/article/rj9yihieqe",
+  "https://www.ynet.co.il/news/article/r1xrl2ixqx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1506,7 +1508,8 @@
   "https://www.timesofisrael.com/liveblog_entry/in-first-major-legislative-victory-eisenkots-bloc-repeals-key-component-of-judicial-overhaul/",
   "https://www.timesofisrael.com/liveblog_entry/uk-says-iranian-state-actors-likely-carried-out-july-cyberattack-that-disrupted-industrial-devices-worldwide/",
   "https://www.timesofisrael.com/liveblog_entry/utjs-porush-stark-may-withhold-support-for-eisenkot-government-amid-opposition-from-spiritual-leader-report/",
-  "https://www.timesofisrael.com/liveblog_entry/israel-lebanon-to-hold-military-to-military-talks-by-video-tomorrow/"
+  "https://www.timesofisrael.com/liveblog_entry/israel-lebanon-to-hold-military-to-military-talks-by-video-tomorrow/",
+  "https://www.timesofisrael.com/liveblog_entry/in-written-message-khamenei-says-israel-us-trying-to-sow-discord-among-iranians/"
  ],
  "maariv": [
   "1393456",
@@ -8306,7 +8309,8 @@
   "https://www.calcalist.co.il/market/article/skn9iolgme",
   "https://www.calcalist.co.il/article/skxkwn8x7l",
   "https://www.calcalist.co.il/market/article/s1rtgh8eml",
-  "https://www.calcalistech.com/ctechnews/article/wo2rzt9ts"
+  "https://www.calcalistech.com/ctechnews/article/wo2rzt9ts",
+  "https://www.calcalist.co.il/calcalistech/article/r1ycm3ugxg"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
@@ -9181,7 +9185,8 @@
   "https://www.sadanews.ps/news/360207.html",
   "https://www.sadanews.ps/news/360211.html",
   "https://www.sadanews.ps/news/360222.html",
-  "https://www.sadanews.ps/news/360226.html"
+  "https://www.sadanews.ps/news/360226.html",
+  "https://www.sadanews.ps/news/360230.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -11807,7 +11812,15 @@
   "https://alquds.com/ar/posts/284414",
   "https://alquds.com/ar/posts/284415",
   "https://alquds.com/ar/posts/284416",
-  "https://alquds.com/ar/posts/284417"
+  "https://alquds.com/ar/posts/284417",
+  "https://alquds.com/ar/posts/284419",
+  "https://alquds.com/ar/posts/284424",
+  "https://alquds.com/ar/posts/284423",
+  "https://alquds.com/ar/posts/284422",
+  "https://alquds.com/ar/posts/284426",
+  "https://alquds.com/ar/posts/284427",
+  "https://alquds.com/ar/posts/284428",
+  "https://alquds.com/ar/posts/284429"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
