@@ -1527,7 +1527,10 @@
   "https://www.timesofisrael.com/liveblog_entry/ahead-of-vote-on-new-government-tomorrow-yashar-submits-coalition-agreement-pledging-haredi-draft-exemption-legislation-state-commission-of-inquiry/",
   "https://www.timesofisrael.com/liveblog_entry/yashar-mk-shira-shapiro-to-be-named-minister-with-responsibility-for-oct-7-commemorations-reports/",
   "https://www.timesofisrael.com/liveblog_entry/coalition-agreement-eisenkot-government-pledges-state-inquiry-into-oct-7-examining-decade-preceding-massacre/",
-  "https://www.timesofisrael.com/liveblog_entry/eisenkot-bloc-vows-to-expand-idf-enlistment-while-protecting-full-time-torah-study/"
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-bloc-vows-to-expand-idf-enlistment-while-protecting-full-time-torah-study/",
+  "https://www.timesofisrael.com/liveblog_entry/testament-to-my-independence-uns-albanese-defends-accepting-amnesty-honor-despite-rule-barring-awards/",
+  "https://www.timesofisrael.com/liveblog_entry/hamas-took-over-unrwa-run-displacement-shelter-for-over-a-month-official-tells-new-york-times/",
+  "https://www.timesofisrael.com/liveblog_entry/in-major-breakthrough-eisenkots-yashar-inks-coalition-deal-with-utj-breaking-netanyahus-long-standing-political-bloc/"
  ],
  "maariv": [
   "1393456",
@@ -2261,7 +2264,8 @@
   "1396938",
   "1396959",
   "1396969",
-  "1396975"
+  "1396975",
+  "1396981"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -6846,7 +6850,16 @@
   "https://www.israelhayom.co.il/tech/tech-news/article/22029473",
   "https://www.israelhayom.co.il/lifestyle/fashion/article/22029413",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22029384",
-  "https://www.israelhayom.co.il/business/real-estate/article/22029487"
+  "https://www.israelhayom.co.il/business/real-estate/article/22029487",
+  "https://www.israelhayom.co.il/forreal/localy/article/22029492",
+  "https://www.israelhayom.co.il/news/politics/article/22029519",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22029353",
+  "https://www.israelhayom.co.il/food/recipes/article/22029118",
+  "https://www.israelhayom.co.il/forreal/localy/article/22029707",
+  "https://www.israelhayom.co.il/news/geopolitics/article/22029597",
+  "https://www.israelhayom.co.il/business/real-estate/article/22029759",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22029798",
+  "https://www.israelhayom.co.il/news/politics/article/22029928"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -8380,9 +8393,10 @@
   "https://www.calcalist.co.il/local_news/article/ryosvall7g",
   "https://www.calcalist.co.il/local_news/article/rkhbma8xqe",
   "https://www.calcalist.co.il/world_news/article/syr2sailmx",
-  "https://www.calcalist.co.il/local_news/article/skarwaulml"
+  "https://www.calcalist.co.il/local_news/article/skarwaulml",
+  "https://www.calcalist.co.il/local_news/article/sk9tpauxxx"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -8885,7 +8899,8 @@
   "2026-12-09 12:00 58 חודשי מאסר נגזרו על עדן דבס, בן 32 מרמת גן, שהורשע במגע עם סוכן חוץ",
   "2026-12-09 12:53 שעה לדד-ליין של איזנקוט: יהדות התורה ויתרה על הדרישה לקבל את ראשות ועדת הכנסת",
   "2026-12-09 13:42 קווי היסוד של ממשלת איזנקוט: ועדת חקירה ל-7 באוקטובר בתוך שבועיים וחוק גיוס בתוך 90 יום",
-  "2026-12-09 14:40 יהדות התורה וישר חתמו על הסכם קואליציוני"
+  "2026-12-09 14:40 יהדות התורה וישר חתמו על הסכם קואליציוני",
+  "2026-12-09 14:48 מסתמן: בנט צפוי להצביע נגד הקמת ממשלת איזנקוט"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -9261,7 +9276,8 @@
   "https://www.sadanews.ps/news/360230.html",
   "https://www.sadanews.ps/news/360234.html",
   "https://www.sadanews.ps/news/360238.html",
-  "https://www.sadanews.ps/news/360270.html"
+  "https://www.sadanews.ps/news/360270.html",
+  "https://www.sadanews.ps/articles/360274.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -9850,7 +9866,11 @@
   "https://www.wattan.net/ar/news/503751.html",
   "https://www.wattan.net/ar/news/503752.html",
   "https://www.wattan.net/ar/news/503756.html",
-  "https://www.wattan.net/ar/news/503757.html"
+  "https://www.wattan.net/ar/news/503757.html",
+  "https://www.wattan.net/ar/news/503758.html",
+  "https://www.wattan.net/ar/news/503759.html",
+  "https://www.wattan.net/ar/news/503760.html",
+  "https://www.wattan.net/ar/news/503761.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -11923,7 +11943,11 @@
   "https://alquds.com/ar/posts/284462",
   "https://alquds.com/ar/posts/284464",
   "https://alquds.com/ar/posts/284465",
-  "https://alquds.com/ar/posts/284466"
+  "https://alquds.com/ar/posts/284466",
+  "https://alquds.com/ar/posts/284469",
+  "https://alquds.com/ar/posts/284470",
+  "https://alquds.com/ar/posts/284471",
+  "https://alquds.com/ar/community/5154"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -13780,7 +13804,5 @@
   "https://www.washingtonpost.com/world/2026/12/09/riyadh-landmark-kingdom-tower-damaged-houthi-attack/",
   "https://www.washingtonpost.com/world/2026/12/09/israeli-right-political-vitriol-intensifies-loss-power-looms/"
  ],
- "_racha": {
-  "Traducción: falló": 1
- }
+ "_racha": {}
 }
