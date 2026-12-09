@@ -814,7 +814,8 @@
   "https://www.ynet.co.il/news/article/bjmi3pueml",
   "https://www.ynet.co.il/news/article/sj4u66lgmx",
   "https://www.ynet.co.il/news/article/ry0v1alx7l",
-  "https://www.ynet.co.il/news/article/rjunbcil7x"
+  "https://www.ynet.co.il/news/article/rjunbcil7x",
+  "https://www.ynet.co.il/news/article/r1500oaulxe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2272,7 +2273,8 @@
   "1396975",
   "1396981",
   "1396984",
-  "1396988"
+  "1396988",
+  "1396993"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -8423,7 +8425,7 @@
   "https://www.calcalist.co.il/article/r1viwcueql",
   "https://www.calcalist.co.il/local_news/article/ry2ti0llxl"
  ],
- "_model": "gemini-3.1-flash-lite-preview",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -8932,7 +8934,9 @@
   "2026-12-09 15:06 הח\"כים פרוש ושטארק מיהדות התורה: \"אין לנו אור ירוק מהרבנים לחתום\"",
   "2026-12-09 15:06 הח\"כים פרוש ושטארק מיהדות התורה לא חתמו על ההסכם הקואליציוני עם מפלגת ישר",
   "2026-12-09 15:00 גופת גבר במצב ריקבון אותרה בשירותים במרכז מסחרי בתל אביב",
-  "2026-12-09 15:06 הח\"כים פרוש ושטארק מיהדות התורה סירבו לחתום על ההסכם הקואליציוני עם מפלגת ישר"
+  "2026-12-09 15:06 הח\"כים פרוש ושטארק מיהדות התורה סירבו לחתום על ההסכם הקואליציוני עם מפלגת ישר",
+  "2026-12-09 15:00 גופת גבר כבן 30 אותרה בשירותים בקניון עזריאלי בתל אביב כשהיא במצב ריקבון מתקדם",
+  "2026-12-09 15:29 ח\"כ רם בן ברק ימונה ליו״ר ועדת החוץ והביטחון"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
