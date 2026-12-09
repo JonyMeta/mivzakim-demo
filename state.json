@@ -6540,7 +6540,8 @@
   "https://www.israelhayom.co.il/news/world-news/article/22025383",
   "https://www.israelhayom.co.il/news/world-news/article/22025427",
   "https://www.israelhayom.co.il/news/world-news/article/22025442",
-  "https://www.israelhayom.co.il/culture/tv/article/22021163"
+  "https://www.israelhayom.co.il/culture/tv/article/22021163",
+  "https://www.israelhayom.co.il/news/world-news/article/22025464"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -6880,7 +6881,8 @@
   "https://www.jpost.com/israel-news/article-917555",
   "https://www.jpost.com/israel-news/sports/article-917558",
   "https://www.jpost.com/israel-news/article-917560",
-  "https://www.jpost.com/israel-news/sports/article-917562"
+  "https://www.jpost.com/israel-news/sports/article-917562",
+  "https://www.jpost.com/israel-news/article-917563"
  ],
  "globes": [
   "1001565252",
@@ -7983,7 +7985,7 @@
   "https://www.calcalist.co.il/calcalistech/article/sj9v9nblxl",
   "https://www.calcalist.co.il/world_news/article/hjyei1uemx"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -11296,7 +11298,8 @@
   "https://alquds.com/ar/posts/284251",
   "https://alquds.com/ar/community/5133",
   "https://alquds.com/ar/posts/284259",
-  "https://alquds.com/ar/posts/284262"
+  "https://alquds.com/ar/posts/284262",
+  "https://alquds.com/ar/posts/284265"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -12844,7 +12847,8 @@
   "https://www.iranintl.com/en/202612081346",
   "https://www.iranintl.com/en/202612084679",
   "https://www.iranintl.com/en/202612086211",
-  "https://www.iranintl.com/en/202612080249"
+  "https://www.iranintl.com/en/202612080249",
+  "https://www.iranintl.com/en/202612096792"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
