@@ -810,7 +810,9 @@
   "https://www.ynet.co.il/news/article/skgjzpuxxl",
   "https://www.ynet.co.il/news/article/bktimallqx",
   "https://www.ynet.co.il/news/article/hyxs006lgxl",
-  "https://www.ynet.co.il/news/article/rj28oplxml"
+  "https://www.ynet.co.il/news/article/rj28oplxml",
+  "https://www.ynet.co.il/news/article/bjmi3pueml",
+  "https://www.ynet.co.il/news/article/sj4u66lgmx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2256,7 +2258,8 @@
   "1396929",
   "1396938",
   "1396959",
-  "1396969"
+  "1396969",
+  "1396975"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -8376,7 +8379,7 @@
   "https://www.calcalist.co.il/world_news/article/syr2sailmx",
   "https://www.calcalist.co.il/local_news/article/skarwaulml"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -8878,7 +8881,8 @@
   "2026-12-09 12:00 58 חודשי מאסר נגזרו על עדן עבס, בן 32 מרמת גן, שהורשע במגע עם סוכן חוץ",
   "2026-12-09 12:00 58 חודשי מאסר נגזרו על עדן דבס, בן 32 מרמת גן, שהורשע במגע עם סוכן חוץ",
   "2026-12-09 12:53 שעה לדד-ליין של איזנקוט: יהדות התורה ויתרה על הדרישה לקבל את ראשות ועדת הכנסת",
-  "2026-12-09 13:42 קווי היסוד של ממשלת איזנקוט: ועדת חקירה ל-7 באוקטובר בתוך שבועיים וחוק גיוס בתוך 90 יום"
+  "2026-12-09 13:42 קווי היסוד של ממשלת איזנקוט: ועדת חקירה ל-7 באוקטובר בתוך שבועיים וחוק גיוס בתוך 90 יום",
+  "2026-12-09 14:40 יהדות התורה וישר חתמו על הסכם קואליציוני"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -13428,7 +13432,14 @@
   "https://www.aljazeera.net/?t=1796810333",
   "https://www.aljazeera.net/?t=1796557170",
   "https://www.aljazeera.net/?t=1796810858",
-  "https://www.aljazeera.net/?t=1796205367"
+  "https://www.aljazeera.net/?t=1796205367",
+  "https://www.aljazeera.net/?t=1796814663",
+  "https://www.aljazeera.net/?t=1796812489",
+  "https://www.aljazeera.net/?t=1796819405",
+  "https://www.aljazeera.net/?t=1796812315",
+  "https://www.aljazeera.net/?t=1796816807",
+  "https://www.aljazeera.net/?t=1796817181",
+  "https://www.aljazeera.net/?t=1796817188"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
