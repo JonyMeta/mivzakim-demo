@@ -804,7 +804,9 @@
   "https://www.ynet.co.il/news/article/rj9yihieqe",
   "https://www.ynet.co.il/news/article/r1xrl2ixqx",
   "https://www.ynet.co.il/news/article/rkmb33lg7g",
-  "https://www.ynet.co.il/news/article/s1hejalexx"
+  "https://www.ynet.co.il/news/article/s1hejalexx",
+  "https://www.ynet.co.il/news/article/rjyaxp8xxl",
+  "https://www.ynet.co.il/news/article/byzpz6lgme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -6810,7 +6812,8 @@
   "https://www.israelhayom.co.il/forreal/localy/article/22028672",
   "https://www.israelhayom.co.il/news/defense/article/22028748",
   "https://www.israelhayom.co.il/news/politics/article/22028963",
-  "https://www.israelhayom.co.il/forreal/global/article/22028829"
+  "https://www.israelhayom.co.il/forreal/global/article/22028829",
+  "https://www.israelhayom.co.il/culture/tv/article/22028733"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -8334,9 +8337,11 @@
   "https://www.calcalist.co.il/calcalistech/article/r1ycm3ugxg",
   "https://www.calcalist.co.il/local_news/article/h16qsnue7g",
   "https://www.calcalistech.com/ctechnews/article/g66dplg6b",
-  "https://www.calcalist.co.il/local_news/article/hyeea2ulxx"
+  "https://www.calcalist.co.il/local_news/article/hyeea2ulxx",
+  "https://www.calcalist.co.il/market/article/syf3zailxx",
+  "https://www.calcalist.co.il/article/hy27l6ueme"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.6-flash",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -9799,7 +9804,8 @@
   "https://www.wattan.net/ar/news/503746.html",
   "https://www.wattan.net/ar/news/503748.html",
   "https://www.wattan.net/ar/news/503750.html",
-  "https://www.wattan.net/ar/news/503751.html"
+  "https://www.wattan.net/ar/news/503751.html",
+  "https://www.wattan.net/ar/news/503752.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -13542,7 +13548,8 @@
   "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
   "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
   "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
-  "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html"
+  "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
+  "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -13694,6 +13701,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/08/us-israeli-security-plan-likely-be-cut-pentagon-policy-bill/"
  ],
  "_racha": {
-  "Traducción: falló": 1
+  "Jerusalem Post: no pude leer la fuente": 1,
+  "Traducción: falló": 2
  }
 }
