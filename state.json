@@ -772,7 +772,8 @@
   "https://www.ynet.co.il/news/article/s1btfg8lxl",
   "https://www.ynet.co.il/news/article/sks00x11ix7l",
   "https://www.ynet.co.il/news/article/by3sumll7e",
-  "https://www.ynet.co.il/news/article/r1ffd78gxl"
+  "https://www.ynet.co.il/news/article/r1ffd78gxl",
+  "https://www.ynet.co.il/news/article/bkal4nixmx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1460,7 +1461,8 @@
   "https://www.timesofisrael.com/liveblog_entry/saudi-led-coalition-reports-damage-to-riyadh-tower-says-2-houthi-missiles-intercepted/",
   "https://www.timesofisrael.com/liveblog_entry/leaving-coalition-talks-utjs-goldknopf-says-deal-with-yashar-still-not-signed/",
   "https://www.timesofisrael.com/liveblog_entry/gop-led-senate-beats-back-effort-to-reject-trumps-nuclear-deal-with-saudi-arabia/",
-  "https://www.timesofisrael.com/liveblog_entry/saudi-prince-orders-immediate-repairs-to-riyadh-tower-damaged-in-houthi-attack/"
+  "https://www.timesofisrael.com/liveblog_entry/saudi-prince-orders-immediate-repairs-to-riyadh-tower-damaged-in-houthi-attack/",
+  "https://www.timesofisrael.com/liveblog_entry/saudi-arabia-reports-13-wounded-in-houthi-missile-strike-on-riyadh-tower/"
  ],
  "maariv": [
   "1393456",
@@ -7985,7 +7987,7 @@
   "https://www.calcalist.co.il/calcalistech/article/sj9v9nblxl",
   "https://www.calcalist.co.il/world_news/article/hjyei1uemx"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -11303,7 +11305,8 @@
   "https://alquds.com/ar/posts/284268",
   "https://alquds.com/ar/posts/284270",
   "https://alquds.com/ar/posts/284271",
-  "https://alquds.com/ar/posts/284269"
+  "https://alquds.com/ar/posts/284269",
+  "https://alquds.com/ar/posts/284274"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
