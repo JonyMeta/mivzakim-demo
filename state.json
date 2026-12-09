@@ -2338,7 +2338,8 @@
   "1397049",
   "1397052",
   "1397058",
-  "1397060"
+  "1397060",
+  "1397069"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -8622,7 +8623,9 @@
   "https://www.calcalist.co.il/local_news/article/sy8iuwvlxg",
   "https://www.calcalist.co.il/shopping/article/b1drozpgml",
   "https://www.calcalist.co.il/local_news/article/bypxywwxmx",
-  "https://www.calcalist.co.il/local_news/article/hjuac11wlqe"
+  "https://www.calcalist.co.il/local_news/article/hjuac11wlqe",
+  "https://www.calcalist.co.il/market/article/bjqhabpxql",
+  "https://www.calcalist.co.il/market/article/sjwegmdgml"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -9145,7 +9148,8 @@
   "2026-12-09 16:45 הישיבה להצבעה על ממשלת איזנקוט בכנסת נקבעה למחר ב-17:30",
   "2026-12-09 18:19 \"הניו יורק טיימס\": חמאס מבסס מחדש את שליטתו בעזה באמצעות סחיטה והשתלטות על מתקני או\"ם",
   "2026-12-09 18:21 היועמ\"שית במתקפה על ראש שב\"כ: \"נעשה ניסיון שיטתי להפוך את השירות הציבורי לנאמן לשלטון\"",
-  "2026-12-09 18:46 צה\"ל: חיסלנו אתמול שני מפקדים במודיעין הצבאי ובזרוע הצבאית של חמאס"
+  "2026-12-09 18:46 צה\"ל: חיסלנו אתמול שני מפקדים במודיעין הצבאי ובזרוע הצבאית של חמאס",
+  "2026-12-09 19:44 חלוקת התיקים המסתמנת במפלגת \"ישר\": ח\"כ שאול מרידור ימונה לשר הכלכלה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -10142,7 +10146,9 @@
   "https://www.wattan.net/ar/news/503778.html",
   "https://www.wattan.net/ar/news/503779.html",
   "https://www.wattan.net/ar/news/503780.html",
-  "https://www.wattan.net/ar/news/503781.html"
+  "https://www.wattan.net/ar/news/503781.html",
+  "https://www.wattan.net/ar/news/503782.html",
+  "https://www.wattan.net/ar/news/503783.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -13878,7 +13884,10 @@
   "https://www.aljazeera.net/?t=1796832463",
   "https://www.aljazeera.net/?t=1796815427",
   "https://www.aljazeera.net/?t=1796369178",
-  "https://www.aljazeera.net/?t=1796823376"
+  "https://www.aljazeera.net/?t=1796823376",
+  "https://www.aljazeera.net/?t=1796826927",
+  "https://www.aljazeera.net/?t=1796832484",
+  "https://www.aljazeera.net/?t=1796668647"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
