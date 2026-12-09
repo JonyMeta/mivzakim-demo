@@ -8399,9 +8399,10 @@
   "https://www.calcalist.co.il/local_news/article/rkhbma8xqe",
   "https://www.calcalist.co.il/world_news/article/syr2sailmx",
   "https://www.calcalist.co.il/local_news/article/skarwaulml",
-  "https://www.calcalist.co.il/local_news/article/sk9tpauxxx"
+  "https://www.calcalist.co.il/local_news/article/sk9tpauxxx",
+  "https://www.calcalist.co.il/local_news/article/b1nflrixqg"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -8907,7 +8908,8 @@
   "2026-12-09 14:40 יהדות התורה וישר חתמו על הסכם קואליציוני",
   "2026-12-09 14:48 מסתמן: בנט צפוי להצביע נגד הקמת ממשלת איזנקוט",
   "2026-12-09 15:00 גבר כבן 40 אותר ללא רוח חיים במרכז מסחרי בתל אביב",
-  "2026-12-09 15:06 הח\"כים פרוש ושטארק מיהדות התורה: \"אין לנו אור ירוק מהרבנים לחתום\""
+  "2026-12-09 15:06 הח\"כים פרוש ושטארק מיהדות התורה: \"אין לנו אור ירוק מהרבנים לחתום\"",
+  "2026-12-09 15:06 הח\"כים פרוש ושטארק מיהדות התורה לא חתמו על ההסכם הקואליציוני עם מפלגת ישר"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -9285,7 +9287,8 @@
   "https://www.sadanews.ps/news/360238.html",
   "https://www.sadanews.ps/news/360270.html",
   "https://www.sadanews.ps/articles/360274.html",
-  "https://www.sadanews.ps/news/360278.html"
+  "https://www.sadanews.ps/news/360278.html",
+  "https://www.sadanews.ps/news/360282.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -11957,7 +11960,13 @@
   "https://alquds.com/ar/posts/284470",
   "https://alquds.com/ar/posts/284471",
   "https://alquds.com/ar/community/5154",
-  "https://alquds.com/ar/community/5155"
+  "https://alquds.com/ar/community/5155",
+  "https://alquds.com/ar/posts/284474",
+  "https://alquds.com/ar/posts/284475",
+  "https://alquds.com/ar/posts/284476",
+  "https://alquds.com/ar/posts/284477",
+  "https://alquds.com/ar/posts/284478",
+  "https://alquds.com/ar/posts/284479"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -13478,7 +13487,8 @@
   "https://www.aljazeera.net/?t=1796812315",
   "https://www.aljazeera.net/?t=1796816807",
   "https://www.aljazeera.net/?t=1796817181",
-  "https://www.aljazeera.net/?t=1796817188"
+  "https://www.aljazeera.net/?t=1796817188",
+  "https://www.aljazeera.net/?t=1796818597"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
