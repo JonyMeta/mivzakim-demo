@@ -813,7 +813,8 @@
   "https://www.ynet.co.il/news/article/rj28oplxml",
   "https://www.ynet.co.il/news/article/bjmi3pueml",
   "https://www.ynet.co.il/news/article/sj4u66lgmx",
-  "https://www.ynet.co.il/news/article/ry0v1alx7l"
+  "https://www.ynet.co.il/news/article/ry0v1alx7l",
+  "https://www.ynet.co.il/news/article/rjunbcil7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1532,7 +1533,9 @@
   "https://www.timesofisrael.com/liveblog_entry/testament-to-my-independence-uns-albanese-defends-accepting-amnesty-honor-despite-rule-barring-awards/",
   "https://www.timesofisrael.com/liveblog_entry/hamas-took-over-unrwa-run-displacement-shelter-for-over-a-month-official-tells-new-york-times/",
   "https://www.timesofisrael.com/liveblog_entry/in-major-breakthrough-eisenkots-yashar-inks-coalition-deal-with-utj-breaking-netanyahus-long-standing-political-bloc/",
-  "https://www.timesofisrael.com/liveblog_entry/coalition-deal-pledges-immediate-work-on-constitutional-reform-to-formalize-relationship-between-government-branches/"
+  "https://www.timesofisrael.com/liveblog_entry/coalition-deal-pledges-immediate-work-on-constitutional-reform-to-formalize-relationship-between-government-branches/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-coalition-deal-vows-to-thwart-nuclear-iran-dismantle-hamas-strengthen-international-ties/",
+  "https://www.timesofisrael.com/liveblog_entry/knesset-panel-again-extends-emergency-reservist-call-up-order-until-december-31/"
  ],
  "maariv": [
   "1393456",
@@ -7664,7 +7667,9 @@
   "1001566868",
   "1001566869",
   "1001566874",
-  "1001566873"
+  "1001566873",
+  "1001566875",
+  "1001566879"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -8409,9 +8414,11 @@
   "https://www.calcalist.co.il/local_news/article/sjx4pt8exl",
   "https://www.calcalist.co.il/local_news/article/h1p1hpilxl",
   "https://www.calcalist.co.il/local_news/article/hjaaq6iexg",
-  "https://www.calcalist.co.il/local_news/article/bjydai8gmx"
+  "https://www.calcalist.co.il/local_news/article/bjydai8gmx",
+  "https://www.calcalist.co.il/local_news/article/rjlsnc8l7l",
+  "https://www.calcalist.co.il/local_news/article/hyhyvc8gqg"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -11977,7 +11984,11 @@
   "https://alquds.com/ar/posts/284476",
   "https://alquds.com/ar/posts/284477",
   "https://alquds.com/ar/posts/284478",
-  "https://alquds.com/ar/posts/284479"
+  "https://alquds.com/ar/posts/284479",
+  "https://alquds.com/ar/posts/284481",
+  "https://alquds.com/ar/posts/284482",
+  "https://alquds.com/ar/posts/284483",
+  "https://alquds.com/ar/posts/284484"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -13626,7 +13637,8 @@
   "https://www.iranintl.com/en/202612091119",
   "https://www.iranintl.com/en/202612099505",
   "https://www.iranintl.com/en/202612097194",
-  "https://www.iranintl.com/en/202612096613"
+  "https://www.iranintl.com/en/202612096613",
+  "https://www.iranintl.com/en/202612091472"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
