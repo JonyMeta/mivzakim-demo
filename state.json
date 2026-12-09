@@ -845,7 +845,8 @@
   "https://www.ynet.co.il/news/article/SywZDzvg7g",
   "https://www.ynet.co.il/news/article/sj2hmgdl7g",
   "https://www.ynet.co.il/news/article/bjlstfvxxe",
-  "https://www.ynet.co.il/news/article/r1atqfvxml"
+  "https://www.ynet.co.il/news/article/r1atqfvxml",
+  "https://www.ynet.co.il/news/article/rjjs0mpgme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7436,7 +7437,8 @@
   "https://www.jpost.com/israel-news/defense-news/article-917663",
   "https://www.jpost.com/israel-news/defense-news/article-917664",
   "https://www.jpost.com/israel-news/defense-news/article-917665",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917670"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917670",
+  "https://www.jpost.com/israel-news/culture/article-917667"
  ],
  "globes": [
   "1001565252",
@@ -7888,7 +7890,8 @@
   "1001566928",
   "1001566940",
   "1001566974",
-  "1001566946"
+  "1001566946",
+  "1001566919"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -8660,7 +8663,8 @@
   "https://www.calcalist.co.il/market/article/bjqhabpxql",
   "https://www.calcalist.co.il/market/article/sjwegmdgml",
   "https://www.calcalist.co.il/local_news/article/bjku8zdgqg",
-  "https://www.calcalist.co.il/local_news/article/sj006igvlxe"
+  "https://www.calcalist.co.il/local_news/article/sj006igvlxe",
+  "https://www.calcalist.co.il/local_news/article/b1slimde7x"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -9188,7 +9192,8 @@
   "2026-12-09 19:59 ח\"כ יוליה מלינובסקי מ\"ישראל ביתנו\" סירבה להצעת ליברמן להתמנות לתפקיד סגנית שר הכלכלה",
   "2026-12-09 20:03 ח\"כ אליסף פרץ הודיע לאיזנקוט שיצביע נגד הקמת הממשלה",
   "2026-12-09 20:11 נתניהו למפגיני הימין בירושלים: \"אנו עומדים בפני ימי סופה וסער, אנחנו רק מתחילים במאבק\"",
-  "2026-12-09 20:31 מזכיר המדינה האמריקני: \"מחויבים לפעול להסכמים בין ישראל לבין סוריה ולבנון\""
+  "2026-12-09 20:31 מזכיר המדינה האמריקני: \"מחויבים לפעול להסכמים בין ישראל לבין סוריה ולבנון\"",
+  "2026-12-09 20:38 איזנקוט נגד נתניהו: \"לא למד דבר, בחר גם הערב להגביר את השסע והשנאה בחברה הישראלית\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -10193,7 +10198,8 @@
   "https://www.wattan.net/ar/news/503784.html",
   "https://www.wattan.net/ar/news/503785.html",
   "https://www.wattan.net/ar/news/503786.html",
-  "https://www.wattan.net/ar/news/503788.html"
+  "https://www.wattan.net/ar/news/503788.html",
+  "https://www.wattan.net/ar/news/503789.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -13944,7 +13950,10 @@
   "https://www.aljazeera.net/?t=1796833044",
   "https://www.aljazeera.net/?t=1796836829",
   "https://www.aljazeera.net/?t=1796837699",
-  "https://www.aljazeera.net/?t=1796824224"
+  "https://www.aljazeera.net/?t=1796824224",
+  "https://www.aljazeera.net/?t=1796817974",
+  "https://www.aljazeera.net/?t=1796827831",
+  "https://www.aljazeera.net/?t=1796834006"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
