@@ -848,7 +848,9 @@
   "https://www.ynet.co.il/news/article/r1atqfvxml",
   "https://www.ynet.co.il/news/article/rjjs0mpgme",
   "https://www.ynet.co.il/news/article/b1z8lxvgqg",
-  "https://www.ynet.co.il/news/article/b1zcbqwg7e"
+  "https://www.ynet.co.il/news/article/b1zcbqwg7e",
+  "https://www.ynet.co.il/news/article/syf2mmdgxe",
+  "https://www.ynet.co.il/news/article/r1uwe7vexl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7074,7 +7076,11 @@
   "https://www.israelhayom.co.il/news/politics/article/22032271",
   "https://www.israelhayom.co.il/news/politics/article/22032555",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22032772",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22032770"
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22032770",
+  "https://www.israelhayom.co.il/news/geopolitics/article/22032978",
+  "https://www.israelhayom.co.il/sport/offside/article/22032944",
+  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22032781",
+  "https://www.israelhayom.co.il/news/politics/article/22033053"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -7445,7 +7451,8 @@
   "https://www.jpost.com/israel-news/defense-news/article-917664",
   "https://www.jpost.com/israel-news/defense-news/article-917665",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917670",
-  "https://www.jpost.com/israel-news/culture/article-917667"
+  "https://www.jpost.com/israel-news/culture/article-917667",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917669"
  ],
  "globes": [
   "1001565252",
@@ -7899,7 +7906,8 @@
   "1001566974",
   "1001566946",
   "1001566919",
-  "1001566977"
+  "1001566977",
+  "1001566722"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -8675,7 +8683,8 @@
   "https://www.calcalist.co.il/local_news/article/b1slimde7x",
   "https://www.calcalist.co.il/local_news/article/s1630mwlql",
   "https://www.calcalistech.com/ctechnews/article/jiqzj1dpm",
-  "https://www.calcalist.co.il/local_news/article/b1oaxmdxmx"
+  "https://www.calcalist.co.il/local_news/article/b1oaxmdxmx",
+  "https://www.calcalist.co.il/local_news/article/r1sug7pgql"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -9205,7 +9214,8 @@
   "2026-12-09 20:11 נתניהו למפגיני הימין בירושלים: \"אנו עומדים בפני ימי סופה וסער, אנחנו רק מתחילים במאבק\"",
   "2026-12-09 20:31 מזכיר המדינה האמריקני: \"מחויבים לפעול להסכמים בין ישראל לבין סוריה ולבנון\"",
   "2026-12-09 20:38 איזנקוט נגד נתניהו: \"לא למד דבר, בחר גם הערב להגביר את השסע והשנאה בחברה הישראלית\"",
-  "2026-12-09 20:52 היועמ\"שית הודיעה על סגירת התיקים נגד גלעד קריב, אלי כהן ומירי רגב"
+  "2026-12-09 20:52 היועמ\"שית הודיעה על סגירת התיקים נגד גלעד קריב, אלי כהן ומירי רגב",
+  "2026-12-09 20:58 מחשש לפיגועים: במערכת הביטחון העלו כוננות לקראת השבעת הממשלה החדשה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -12374,7 +12384,8 @@
   "https://alquds.com/ar/posts/284572",
   "https://alquds.com/ar/community/5166",
   "https://alquds.com/ar/posts/284576",
-  "https://alquds.com/ar/posts/284575"
+  "https://alquds.com/ar/posts/284575",
+  "https://alquds.com/ar/community/5167"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -13970,7 +13981,11 @@
   "https://www.aljazeera.net/?t=1796824224",
   "https://www.aljazeera.net/?t=1796817974",
   "https://www.aljazeera.net/?t=1796827831",
-  "https://www.aljazeera.net/?t=1796834006"
+  "https://www.aljazeera.net/?t=1796834006",
+  "https://www.aljazeera.net/?t=1796840362",
+  "https://www.aljazeera.net/?t=1796653480",
+  "https://www.aljazeera.net/?t=1796800326",
+  "https://www.aljazeera.net/?t=1796837685"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
