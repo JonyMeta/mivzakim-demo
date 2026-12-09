@@ -818,7 +818,8 @@
   "https://www.ynet.co.il/news/article/r1500oaulxe",
   "https://www.ynet.co.il/news/article/hyfck08gxl",
   "https://www.ynet.co.il/news/article/hkiuor8lxe",
-  "https://www.ynet.co.il/news/article/rkz5aaig7e"
+  "https://www.ynet.co.il/news/article/rkz5aaig7e",
+  "https://www.ynet.co.il/news/article/bjmon0lg7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1543,7 +1544,8 @@
   "https://www.timesofisrael.com/liveblog_entry/utjs-stark-and-porush-did-not-sign-coalition-agreement-with-yashar-reports/",
   "https://www.timesofisrael.com/liveblog_entry/top-iranian-security-official-attempts-to-disarm-hezbollah-will-fail/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-government-pledges-five-year-plan-to-combat-crime-in-arab-society-strengthen-police-independence/",
-  "https://www.timesofisrael.com/liveblog_entry/yesh-atids-ben-barak-cohen-to-chair-key-knesset-defense-national-security-panels/"
+  "https://www.timesofisrael.com/liveblog_entry/yesh-atids-ben-barak-cohen-to-chair-key-knesset-defense-national-security-panels/",
+  "https://www.timesofisrael.com/liveblog_entry/israel-prison-services-chief-a-ben-gvir-ally-says-he-wont-seek-to-extend-term/"
  ],
  "maariv": [
   "1393456",
@@ -4562,7 +4564,8 @@
   "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/.premium/000001a2-5ac8-ddd5-afe6-5bdad3b80000",
   "https://www.haaretz.co.il/magazine/the-edge/2026-12-09/ty-article/.highlight/000001a2-5aed-d619-adb3-7fffc2010000",
   "https://www.haaretz.co.il/gallery/cinema/2026-12-09/ty-article-magazine/.premium/000001a2-5acb-df7b-a9a7-fafb31550000",
-  "https://www.haaretz.co.il/family/2026-12-09/ty-article/.premium/000001a2-5abd-d619-adb3-7fbf3ce70000"
+  "https://www.haaretz.co.il/family/2026-12-09/ty-article/.premium/000001a2-5abd-d619-adb3-7fbf3ce70000",
+  "https://www.haaretz.co.il/news/elections/2026-12-08/ty-article/.premium/000001a2-5609-ddd5-afe6-5fdb8d770000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -6893,7 +6896,13 @@
   "https://www.israelhayom.co.il/food/recipes/article/22022069",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22029825",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22030287",
-  "https://www.israelhayom.co.il/news/politics/article/22030435"
+  "https://www.israelhayom.co.il/news/politics/article/22030435",
+  "https://www.israelhayom.co.il/news/politics/article/22030171",
+  "https://www.israelhayom.co.il/culture/films/article/22029664",
+  "https://www.israelhayom.co.il/lifestyle/wellness/article/22030146",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22030396",
+  "https://www.israelhayom.co.il/news/crime/article/22030264",
+  "https://www.israelhayom.co.il/news/law/article/22030428"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -8447,7 +8456,8 @@
   "https://www.calcalist.co.il/real-estate/article/rjzedhuxql",
   "https://www.calcalist.co.il/market/article/h1egfrulxe",
   "https://www.calcalist.co.il/calcalistech/article/bj00ueaiexe",
-  "https://www.calcalist.co.il/article/rje3t08xxl"
+  "https://www.calcalist.co.il/article/rje3t08xxl",
+  "https://www.calcalist.co.il/market/article/bkgksrixxe"
  ],
  "_model": "gemini-3.6-flash",
  "kan": [
@@ -12032,7 +12042,10 @@
   "https://alquds.com/ar/posts/284490",
   "https://alquds.com/ar/posts/284491",
   "https://alquds.com/ar/posts/284492",
-  "https://alquds.com/ar/posts/284499"
+  "https://alquds.com/ar/posts/284499",
+  "https://alquds.com/ar/posts/284496",
+  "https://alquds.com/ar/posts/284497",
+  "https://alquds.com/ar/posts/284498"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -13902,7 +13915,5 @@
   "https://www.washingtonpost.com/world/2026/12/09/riyadh-landmark-kingdom-tower-damaged-houthi-attack/",
   "https://www.washingtonpost.com/world/2026/12/09/israeli-right-political-vitriol-intensifies-loss-power-looms/"
  ],
- "_racha": {
-  "Traducción: falló": 2
- }
+ "_racha": {}
 }
