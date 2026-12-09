@@ -1493,7 +1493,8 @@
   "https://www.timesofisrael.com/liveblog_entry/iran-shuts-government-offices-businesses-to-conserve-fuel-as-war-strains-energy-supplies/",
   "https://www.timesofisrael.com/liveblog_entry/uk-police-charge-man-with-spying-on-foreign-office-staff-for-iran/",
   "https://www.timesofisrael.com/liveblog_entry/iran-fm-urges-easing-trade-across-iraq-border-amid-us-pressure-to-close-crossings/",
-  "https://www.timesofisrael.com/liveblog_entry/uk-summons-iranian-ambassador-after-dual-national-charged-with-spying-on-foreign-office-staff/"
+  "https://www.timesofisrael.com/liveblog_entry/uk-summons-iranian-ambassador-after-dual-national-charged-with-spying-on-foreign-office-staff/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-expected-to-ask-next-defense-minister-to-scrap-defense-ministry-position-held-by-smotrich-dismantle-settlements-administration/"
  ],
  "maariv": [
   "1393456",
@@ -2214,7 +2215,8 @@
   "1396846",
   "1396850",
   "1396866",
-  "1396871"
+  "1396871",
+  "1396874"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9007,7 +9009,9 @@
   "https://www.sadanews.ps/news/360101.html",
   "https://www.sadanews.ps/news/360105.html",
   "https://www.sadanews.ps/news/360123.html",
-  "https://www.sadanews.ps/news/360127.html"
+  "https://www.sadanews.ps/news/360127.html",
+  "https://www.sadanews.ps/news/360131.html",
+  "https://www.sadanews.ps/business/360135.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -9575,7 +9579,8 @@
   "https://www.wattan.net/ar/news/503728.html",
   "https://www.wattan.net/ar/news/503729.html",
   "https://www.wattan.net/ar/news/503730.html",
-  "https://www.wattan.net/ar/news/503731.html"
+  "https://www.wattan.net/ar/news/503731.html",
+  "https://www.wattan.net/ar/news/503732.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -11579,7 +11584,11 @@
   "https://alquds.com/ar/posts/284367",
   "https://alquds.com/ar/posts/284368",
   "https://alquds.com/ar/posts/284369",
-  "https://alquds.com/ar/posts/284370"
+  "https://alquds.com/ar/posts/284370",
+  "https://alquds.com/ar/posts/284375",
+  "https://alquds.com/ar/posts/284376",
+  "https://alquds.com/ar/posts/284377",
+  "https://alquds.com/ar/community/5146"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -13375,7 +13384,5 @@
   "https://www.washingtonpost.com/world/2026/12/08/iranians-take-increasingly-dismal-view-their-leaders-economy-poll-shows/",
   "https://www.washingtonpost.com/national-security/2026/12/08/us-israeli-security-plan-likely-be-cut-pentagon-policy-bill/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
