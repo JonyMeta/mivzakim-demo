@@ -786,7 +786,9 @@
   "https://www.ynet.co.il/news/article/bkptbuiexl",
   "https://www.ynet.co.il/news/article/bkdwkuiexx",
   "https://www.ynet.co.il/news/article/hy91sdlx7l",
-  "https://www.ynet.co.il/news/article/h1d8toigml"
+  "https://www.ynet.co.il/news/article/h1d8toigml",
+  "https://www.ynet.co.il/news/article/bjggkklxqe",
+  "https://www.ynet.co.il/news/article/bjepjkugme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1481,7 +1483,8 @@
   "https://www.timesofisrael.com/liveblog_entry/us-supreme-court-to-hear-arguments-in-case-of-ohio-jewish-prayer-group-stopped-by-zoning/",
   "https://www.timesofisrael.com/liveblog_entry/mount-hermon-ski-resort-set-to-open-amid-snowfall/",
   "https://www.timesofisrael.com/liveblog_entry/talks-between-yashar-utj-set-to-resume-eisenkot-reportedly-to-meet-with-reservists-amid-haredi-draft-concerns/",
-  "https://www.timesofisrael.com/liveblog_entry/clashes-in-lebanon-between-hezbollah-supporters-and-army-after-terror-group-calls-for-general-strike/"
+  "https://www.timesofisrael.com/liveblog_entry/clashes-in-lebanon-between-hezbollah-supporters-and-army-after-terror-group-calls-for-general-strike/",
+  "https://www.timesofisrael.com/liveblog_entry/knesset-vote-on-formation-of-eisenkot-government-set-for-tomorrow-at-2-p-m/"
  ],
  "maariv": [
   "1393456",
@@ -2197,7 +2200,8 @@
   "1396830",
   "1396831",
   "1396833",
-  "1396834"
+  "1396834",
+  "1396835"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -4428,7 +4432,9 @@
   "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/.premium/000001a2-5773-ddd5-afe6-5ff3c0690000",
   "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/000001a2-597c-dae2-a9af-7d7ee5d70000",
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-09/ty-article-magazine/.premium/000001a2-57cf-ddd5-afe6-5fdf7d400000",
-  "https://www.haaretz.co.il/news/world/middle-east/2026-12-09/ty-article/.premium/000001a2-5988-ddd5-afe6-5bda1e180000"
+  "https://www.haaretz.co.il/news/world/middle-east/2026-12-09/ty-article/.premium/000001a2-5988-ddd5-afe6-5bda1e180000",
+  "https://www.haaretz.co.il/haaretzabroad/2026-12-09/ty-article-magazine/.premium/000001a2-4b35-dbb4-a5bf-fb3f0f660000",
+  "https://www.haaretz.co.il/news/world/america/2026-12-09/ty-article/.premium/000001a2-595e-d337-a7a6-dd5f35a70000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -6621,7 +6627,8 @@
   "https://www.israelhayom.co.il/culture/tv/article/22025780",
   "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22025806",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22025969",
-  "https://www.israelhayom.co.il/news/education/article/22025932"
+  "https://www.israelhayom.co.il/news/education/article/22025932",
+  "https://www.israelhayom.co.il/culture/tv/article/22025939"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -6966,7 +6973,8 @@
   "https://www.jpost.com/israel-news/defense-news/article-917573",
   "https://www.jpost.com/israel-news/defense-news/article-917576",
   "https://www.jpost.com/israel-news/article-917578",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917580"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917580",
+  "https://www.jpost.com/israel-news/crime-in-israel/article-917583"
  ],
  "globes": [
   "1001565252",
@@ -8092,7 +8100,9 @@
   "https://www.calcalist.co.il/local_news/article/syydiablxl",
   "https://www.calcalist.co.il/local_news/article/hysleyleqe",
   "https://www.calcalist.co.il/market/article/g4botwf7u",
-  "https://www.calcalist.co.il/market/article/p2ywkhpir"
+  "https://www.calcalist.co.il/market/article/p2ywkhpir",
+  "https://www.calcalist.co.il/local_news/article/bytnjougxl",
+  "https://www.calcalist.co.il/article/bjkhyy8lml"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
