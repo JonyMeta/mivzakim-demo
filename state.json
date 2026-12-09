@@ -4501,7 +4501,8 @@
   "https://www.haaretz.co.il/food/sweets/2026-12-09/ty-article-magazine/0000017f-df28-d3ff-a7ff-ffa8015d0000",
   "https://www.haaretz.co.il/news/world/europe/2026-12-09/ty-article-magazine/.premium/000001a2-5a0e-d148-a9b7-da9e40fe0000",
   "https://www.haaretz.co.il/opinions/2026-12-09/ty-article-opinion/.premium/000001a2-5a3d-dae2-a9af-7e7f52320000",
-  "https://www.haaretz.co.il/news/politics/2026-12-09/ty-article/000001a2-5a14-de2c-a7f3-df5ca6810000"
+  "https://www.haaretz.co.il/news/politics/2026-12-09/ty-article/000001a2-5a14-de2c-a7f3-df5ca6810000",
+  "https://www.haaretz.co.il/science/biology/2026-12-09/ty-article-magazine/.premium/000001a2-5a33-ddd5-afe6-5bf309c90000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -6781,7 +6782,15 @@
   "https://www.israelhayom.co.il/news/world-news/usa/article/22028007",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22028166",
   "https://www.israelhayom.co.il/sport/offside/article/22028168",
-  "https://www.israelhayom.co.il/news/crime/article/22028203"
+  "https://www.israelhayom.co.il/news/crime/article/22028203",
+  "https://www.israelhayom.co.il/you-may-find-interesting/article/22028092",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22027965",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22028343",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22028105",
+  "https://www.israelhayom.co.il/forreal/localy/article/22028289",
+  "https://www.israelhayom.co.il/news/politics/article/22028016",
+  "https://www.israelhayom.co.il/maariv-lanoar/teen-magazine/article/22028329",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22028611"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -7566,7 +7575,8 @@
   "1001566852",
   "1001566857",
   "1001566854",
-  "1001566856"
+  "1001566856",
+  "1001566860"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -8295,7 +8305,7 @@
   "https://www.calcalist.co.il/article/skxkwn8x7l",
   "https://www.calcalist.co.il/market/article/s1rtgh8eml"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -9166,7 +9176,8 @@
   "https://www.sadanews.ps/news/360195.html",
   "https://www.sadanews.ps/news/360199.html",
   "https://www.sadanews.ps/news/360207.html",
-  "https://www.sadanews.ps/news/360211.html"
+  "https://www.sadanews.ps/news/360211.html",
+  "https://www.sadanews.ps/news/360222.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -13284,7 +13295,10 @@
   "https://www.aljazeera.net/?t=1796551898",
   "https://www.aljazeera.net/?t=1796805017",
   "https://www.aljazeera.net/?t=1796809898",
-  "https://www.aljazeera.net/?t=1796807118"
+  "https://www.aljazeera.net/?t=1796807118",
+  "https://www.aljazeera.net/?t=1796790772",
+  "https://www.aljazeera.net/?t=1796757228",
+  "https://www.aljazeera.net/?t=1796808538"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -13464,7 +13478,8 @@
   "https://www.nytimes.com/video/world/middleeast/100000011289970/israel-government-eisenkot-coalition.html",
   "https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html",
   "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
-  "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html"
+  "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
+  "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
