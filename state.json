@@ -2221,7 +2221,9 @@
   "1396871",
   "1396874",
   "1396877",
-  "1396889"
+  "1396889",
+  "1396898",
+  "1396899"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -4463,7 +4465,10 @@
   "https://www.haaretz.co.il/family/2026-12-09/ty-article-magazine/.premium/000001a2-2c7a-df92-a1ff-7dff34980000",
   "https://www.haaretz.co.il/news/world/america/2026-12-09/ty-article/.premium/000001a2-59af-d148-a9b7-dbbfe7ab0000",
   "https://www.haaretz.co.il/gallery/theater/stand-up/2026-12-09/ty-article-review/.premium/000001a2-3c34-d919-afbb-fcbf50860001",
-  "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/000001a2-59b4-d619-adb3-7dbe3e620000"
+  "https://www.haaretz.co.il/news/elections/2026-12-09/ty-article/000001a2-59b4-d619-adb3-7dbe3e620000",
+  "https://www.haaretz.co.il/literature/tarbut-sifrot/2026-12-09/ty-article-magazine/.premium/000001a2-57dd-d619-adb3-7fdf7f2d0000",
+  "https://www.haaretz.co.il/literature/chosen/2026-12-09/ty-article-magazine/.premium/000001a2-57c2-de2c-a7f3-dfdede5e0000",
+  "https://www.haaretz.co.il/literature/tarbut-sifrot/2026-12-09/ty-article-magazine/.premium/000001a2-57b6-de2c-a7f3-dffe9a390000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -7492,7 +7497,8 @@
   "1001566768",
   "1001566729",
   "1001566772",
-  "1001566849"
+  "1001566849",
+  "1001566850"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -8209,7 +8215,9 @@
   "https://www.calcalist.co.il/article/bysc7cll7g",
   "https://www.calcalist.co.il/local_news/article/hkgpecueqg",
   "https://www.calcalist.co.il/local_news/article/rkfhf5lg7g",
-  "https://www.calcalist.co.il/world_news/article/hy37vuilqg"
+  "https://www.calcalist.co.il/world_news/article/hy37vuilqg",
+  "https://www.calcalist.co.il/local_news/article/skjt00qllql",
+  "https://www.calcalist.co.il/article/sjebj98l7e"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -9643,7 +9651,9 @@
   "https://www.wattan.net/ar/news/503733.html",
   "https://www.wattan.net/ar/news/503734.html",
   "https://www.wattan.net/ar/news/503735.html",
-  "https://www.wattan.net/ar/news/503736.html"
+  "https://www.wattan.net/ar/news/503736.html",
+  "https://www.wattan.net/ar/news/503737.html",
+  "https://www.wattan.net/ar/news/503738.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -13131,7 +13141,11 @@
   "https://www.aljazeera.net/?t=1796803704",
   "https://www.aljazeera.net/?t=1796804577",
   "https://www.aljazeera.net/?t=1796797646",
-  "https://www.aljazeera.net/?t=1796802426"
+  "https://www.aljazeera.net/?t=1796802426",
+  "https://www.aljazeera.net/?t=1796803840",
+  "https://www.aljazeera.net/?t=1796802617",
+  "https://www.aljazeera.net/?t=1796805714",
+  "https://www.aljazeera.net/?t=1796804887"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -13460,7 +13474,5 @@
   "https://www.washingtonpost.com/world/2026/12/08/iranians-take-increasingly-dismal-view-their-leaders-economy-poll-shows/",
   "https://www.washingtonpost.com/national-security/2026/12/08/us-israeli-security-plan-likely-be-cut-pentagon-policy-bill/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
