@@ -803,7 +803,8 @@
   "https://www.ynet.co.il/news/article/rkpbh3uxxx",
   "https://www.ynet.co.il/news/article/rj9yihieqe",
   "https://www.ynet.co.il/news/article/r1xrl2ixqx",
-  "https://www.ynet.co.il/news/article/rkmb33lg7g"
+  "https://www.ynet.co.il/news/article/rkmb33lg7g",
+  "https://www.ynet.co.il/news/article/s1hejalexx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -8330,7 +8331,8 @@
   "https://www.calcalistech.com/ctechnews/article/wo2rzt9ts",
   "https://www.calcalist.co.il/calcalistech/article/r1ycm3ugxg",
   "https://www.calcalist.co.il/local_news/article/h16qsnue7g",
-  "https://www.calcalistech.com/ctechnews/article/g66dplg6b"
+  "https://www.calcalistech.com/ctechnews/article/g66dplg6b",
+  "https://www.calcalist.co.il/local_news/article/hyeea2ulxx"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -9208,7 +9210,8 @@
   "https://www.sadanews.ps/news/360222.html",
   "https://www.sadanews.ps/news/360226.html",
   "https://www.sadanews.ps/news/360230.html",
-  "https://www.sadanews.ps/news/360234.html"
+  "https://www.sadanews.ps/news/360234.html",
+  "https://www.sadanews.ps/news/360238.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -13349,7 +13352,10 @@
   "https://www.aljazeera.net/?t=1796809603",
   "https://www.aljazeera.net/?t=1796805255",
   "https://www.aljazeera.net/?t=1796811354",
-  "https://www.aljazeera.net/?t=1796814473"
+  "https://www.aljazeera.net/?t=1796814473",
+  "https://www.aljazeera.net/?t=1796813169",
+  "https://www.aljazeera.net/?t=1796803132",
+  "https://www.aljazeera.net/?t=1796809606"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -13530,7 +13536,8 @@
   "https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html",
   "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
   "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
-  "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html"
+  "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
+  "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
