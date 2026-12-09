@@ -4492,7 +4492,8 @@
   "https://www.haaretz.co.il/nature/2026-12-09/ty-article/.premium/000001a2-59df-dcd6-a1fb-d9ff115f0000",
   "https://www.haaretz.co.il/gallery/cinema/2026-12-09/ty-article-magazine/.premium/000001a1-df5a-dbd4-adb1-ff5b27140000",
   "https://www.haaretz.co.il/food/recipes/2026-12-09/ty-article-recipe/.premium/000001a2-555f-ddd5-afe6-5fdf810b0000",
-  "https://www.haaretz.co.il/news/politi/2026-12-09/ty-article/000001a2-59a2-dae2-a9af-7deaf7a50000"
+  "https://www.haaretz.co.il/news/politi/2026-12-09/ty-article/000001a2-59a2-dae2-a9af-7deaf7a50000",
+  "https://www.haaretz.co.il/2026-12-09/ty-article-magazine/.free/000001a2-5a1f-d148-a9b7-da9fabc20000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -8268,7 +8269,8 @@
   "https://www.calcalist.co.il/article/sjebj98l7e",
   "https://www.calcalist.co.il/local_news/article/hylplslemx",
   "https://www.calcalist.co.il/real-estate/article/bk2gzslexe",
-  "https://www.calcalist.co.il/local_news/article/bkp6ns8xxx"
+  "https://www.calcalist.co.il/local_news/article/bkp6ns8xxx",
+  "https://www.calcalist.co.il/calcalistech/article/sjh8b58xxl"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -8766,7 +8768,8 @@
   "2026-12-09 09:52 חשד לרצח בצפון: בן 53 מדיר חנא נורה למוות בעראבה",
   "2026-12-09 11:04 ברוב של 65: בוטל החוק לשינוי הרכב הוועדה לבחירות שופטים, בנט וטרופר נעדרו",
   "2026-12-09 11:39 ח\"כים פרוש ושטארק מיהדות התורה הצביעו עם נתניהו; בנט וטרופר נעדרו מהמליאה",
-  "2026-12-09 11:01 מפלגת ישר: גוש השינוי ממשיך לפעול בשיתוף פעולה לביטול חוקי ההפיכה המשטרית"
+  "2026-12-09 11:01 מפלגת ישר: גוש השינוי ממשיך לפעול בשיתוף פעולה לביטול חוקי ההפיכה המשטרית",
+  "2026-12-09 11:39 ח\"כים פרוש ושטארק מיהדות התורה הצביעו עם נתניהו"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -13224,7 +13227,19 @@
   "https://www.aljazeera.net/?t=1796802617",
   "https://www.aljazeera.net/?t=1796805714",
   "https://www.aljazeera.net/?t=1796804887",
-  "https://www.aljazeera.net/?t=1796805606"
+  "https://www.aljazeera.net/?t=1796805606",
+  "https://www.aljazeera.net/?t=1796801430",
+  "https://www.aljazeera.net/?t=1796800263",
+  "https://www.aljazeera.net/?t=1796804466",
+  "https://www.aljazeera.net/?t=1796622690",
+  "https://www.aljazeera.net/?t=1796804995",
+  "https://www.aljazeera.net/?t=1796807584",
+  "https://www.aljazeera.net/?t=1796727384",
+  "https://www.aljazeera.net/?t=1796804757",
+  "https://www.aljazeera.net/?t=1796551898",
+  "https://www.aljazeera.net/?t=1796805017",
+  "https://www.aljazeera.net/?t=1796809898",
+  "https://www.aljazeera.net/?t=1796807118"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
