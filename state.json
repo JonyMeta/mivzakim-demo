@@ -3902,7 +3902,9 @@
   "94569300d2f52a10VgnVCM200000650a10acRCRD",
   "8538534302f52a10VgnVCM100000830b320aRCRD",
   "7e679cad40c52a10VgnVCM200000650a10acRCRD",
-  "5f655dd564f52a10VgnVCM200000650a10acRCRD"
+  "5f655dd564f52a10VgnVCM200000650a10acRCRD",
+  "435f8791fee52a10VgnVCM200000650a10acRCRD",
+  "3078bbb770f52a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -7403,7 +7405,9 @@
   "https://www.israelhayom.co.il/business/real-estate/article/22035484",
   "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22035238",
   "https://www.israelhayom.co.il/news/geopolitics/article/22035384",
-  "https://www.israelhayom.co.il/tech/tech-news/article/22035370"
+  "https://www.israelhayom.co.il/tech/tech-news/article/22035370",
+  "https://www.israelhayom.co.il/business/real-estate/article/22035633",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22035647"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15037,6 +15041,6 @@
   "https://www.washingtonpost.com/world/2026/12/09/iran-declares-public-holiday-save-gas-thwart-flu-outbreak/"
  ],
  "_racha": {
-  "Traducción: falló": 4
+  "Traducción: falló": 5
  }
 }
