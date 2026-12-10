@@ -7718,7 +7718,10 @@
   "https://www.israelhayom.co.il/news/local/article/22040525",
   "https://www.israelhayom.co.il/sport/offside/article/22040614",
   "https://www.israelhayom.co.il/magazine/hashavua/article/22040482",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22040667"
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22040667",
+  "https://www.israelhayom.co.il/tech/animals/article/22035250",
+  "https://www.israelhayom.co.il/business/real-estate/article/22038106",
+  "https://www.israelhayom.co.il/mumlazim/article/22041057"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15736,6 +15739,6 @@
   "https://www.washingtonpost.com/world/2026/12/10/navi-pillay-receives-nobel-peace-prize-oslo/"
  ],
  "_racha": {
-  "Traducción: falló": 4
+  "Traducción: falló": 5
  }
 }
