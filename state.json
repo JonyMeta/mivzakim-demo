@@ -4869,7 +4869,8 @@
   "https://www.haaretz.co.il/magazine/flights/2026-12-10/ty-article-magazine/.highlight/000001a2-59f5-d619-adb3-7dffcb9f0000",
   "https://www.haaretz.co.il/food/2026-12-10/ty-article-magazine/.premium/000001a2-5ee1-d619-adb3-7ffb18a30000",
   "https://www.haaretz.co.il/blogs/vitakairys/2026-12-10/ty-article-magazine/000001a2-4f92-d1ea-abaa-cfff82230000",
-  "https://www.haaretz.co.il/wellbeing/health-blogs/psychology/amaliarosenblum/2026-12-10/ty-article-magazine/000001a2-4b0a-d1ea-abaa-cb7fe66d0000"
+  "https://www.haaretz.co.il/wellbeing/health-blogs/psychology/amaliarosenblum/2026-12-10/ty-article-magazine/000001a2-4b0a-d1ea-abaa-cb7fe66d0000",
+  "https://www.haaretz.co.il/gallery/television/lazy-eye/2026-12-10/ty-article-magazine/.highlight/000001a2-5a9a-dae2-a9af-7efad9fc0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -9028,7 +9029,8 @@
   "https://www.calcalist.co.il/article/s1h0ltigxx",
   "https://www.calcalist.co.il/calcalistech/article/sypeg0vxmx",
   "https://www.calcalist.co.il/local_news/article/hk00qsrweqg",
-  "https://www.calcalist.co.il/calcalistech/article/hjzr60wemg"
+  "https://www.calcalist.co.il/calcalistech/article/hjzr60wemg",
+  "https://www.calcalist.co.il/local_news/article/bktn111de7x"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -9577,7 +9579,8 @@
   "2026-12-10 08:15 דיווח: שלוחות פרו-איראניות מעורבות בניסיונות פיגוע נגד יעדים יהודיים ואמריקניים באירופה",
   "2026-12-10 08:28 נשיא קולומביה: הייתי יעד לניסיון התנקשות באמצעות רחפן",
   "2026-12-10 08:36 שר הכלכלה המיועד מרידור: \"לא הייתה אפשרות לממשלה בלי החרדים, עשינו פשרות\"",
-  "2026-12-10 09:40 טראמפ באירוע הדלקת נרות בבית הלבן: \"דיברתי עם איזנקוט, הוא איש טוב\""
+  "2026-12-10 09:40 טראמפ באירוע הדלקת נרות בבית הלבן: \"דיברתי עם איזנקוט, הוא איש טוב\"",
+  "2026-12-10 10:37 אולמרט: נתניהו הוא האיש השנוא ביותר בקהילה הבין-לאומית, מעמדו - כמו של סדאם חוסיין"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -10635,7 +10638,8 @@
   "https://www.wattan.net/ar/news/503812.html",
   "https://www.wattan.net/ar/news/503813.html",
   "https://www.wattan.net/ar/news/503814.html",
-  "https://www.wattan.net/ar/news/503815.html"
+  "https://www.wattan.net/ar/news/503815.html",
+  "https://www.wattan.net/ar/news/503816.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -14587,7 +14591,11 @@
   "https://www.aljazeera.net/?t=1796532792",
   "https://www.aljazeera.net/?t=1796885999",
   "https://www.aljazeera.net/?t=1796888384",
-  "https://www.aljazeera.net/?t=1796802143"
+  "https://www.aljazeera.net/?t=1796802143",
+  "https://www.aljazeera.net/?t=1796887067",
+  "https://www.aljazeera.net/?t=1796848216",
+  "https://www.aljazeera.net/?t=1796838539",
+  "https://www.aljazeera.net/?t=1796885906"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
