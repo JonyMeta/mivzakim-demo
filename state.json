@@ -894,7 +894,9 @@
   "https://www.ynet.co.il/news/article/s1nmpl00xxe",
   "https://www.ynet.co.il/news/article/hk9isxue7x",
   "https://www.ynet.co.il/news/article/hy001hg00lqe",
-  "https://www.ynet.co.il/news/article/bk8m6g00exg"
+  "https://www.ynet.co.il/news/article/bk8m6g00exg",
+  "https://www.ynet.co.il/news/article/bj11fcxug7e",
+  "https://www.ynet.co.il/news/article/hysscl00lmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1666,7 +1668,8 @@
   "https://www.timesofisrael.com/liveblog_entry/saar-condemns-assassination-attempt-against-colombias-president/",
   "https://www.timesofisrael.com/liveblog_entry/protest-outside-eisenkots-home-features-mock-terrorist-palestinian-flags/",
   "https://www.timesofisrael.com/liveblog_entry/knesset-session-to-approve-new-government-set-to-last-late-into-the-night/",
-  "https://www.timesofisrael.com/liveblog_entry/italys-meloni-urges-new-israeli-government-to-push-peace-talks-with-beirut-offers-support-for-lebanese-army/"
+  "https://www.timesofisrael.com/liveblog_entry/italys-meloni-urges-new-israeli-government-to-push-peace-talks-with-beirut-offers-support-for-lebanese-army/",
+  "https://www.timesofisrael.com/liveblog_entry/bennett-says-he-will-vote-against-eisenkot-government/"
  ],
  "maariv": [
   "1393456",
@@ -3929,7 +3932,9 @@
   "831b467406f52a10VgnVCM100000830b320aRCRD",
   "0374db3d7b952a10VgnVCM200000650a10acRCRD",
   "92a8ffd956f52a10VgnVCM200000650a10acRCRD",
-  "89c7a244a5f52a10VgnVCM200000650a10acRCRD"
+  "89c7a244a5f52a10VgnVCM200000650a10acRCRD",
+  "258cdaf047f52a10VgnVCM200000650a10acRCRD",
+  "de98070ff7f52a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -7456,7 +7461,11 @@
   "https://www.israelhayom.co.il/news/crime/article/22036268",
   "https://www.israelhayom.co.il/forreal/localy/article/22036277",
   "https://www.israelhayom.co.il/tech/tech-news/article/22035651",
-  "https://www.israelhayom.co.il/culture/music/article/22035610"
+  "https://www.israelhayom.co.il/culture/music/article/22035610",
+  "https://www.israelhayom.co.il/news/politics/article/22035390",
+  "https://www.israelhayom.co.il/forreal/localy/article/22035664",
+  "https://www.israelhayom.co.il/news/politics/article/22035856",
+  "https://www.israelhayom.co.il/sport/offside/article/22036404"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -8317,7 +8326,8 @@
   "1001566995",
   "1001566999",
   "1001566911",
-  "1001567003"
+  "1001567003",
+  "1001567005"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -9133,7 +9143,8 @@
   "https://www.calcalist.co.il/calcalistech/article/hjgdwgolql",
   "https://www.calcalist.co.il/article/sjqyieul7l",
   "https://www.calcalist.co.il/calcalistech/article/bkgwvg00lxl",
-  "https://www.calcalist.co.il/calcalistech/article/rjla9g00gmx"
+  "https://www.calcalist.co.il/calcalistech/article/rjla9g00gmx",
+  "https://www.calcalist.co.il/market/article/izzui2e97"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
@@ -9691,7 +9702,8 @@
   "2026-12-10 12:17 חטפו, תקפו ושדדו מטפלת סיעודית: כתב אישום הוגש נגד 6 תושבי הצפון",
   "2026-12-10 12:05 שני חשודים כבני 30 עוכבו לחקירה בחשד לביצוע ירי בקריית אונו, לא היו נפגעים בתקרית",
   "2026-12-10 12:15 משתמשים מדווחים על תקלות ב-ChatGPT, בחברה פועלים לתקן את השיבושים",
-  "2026-12-10 12:24 הקבינט המדיני-ביטחוני של הממשלה החדשה יכיל 8 שרים שרים בלבד"
+  "2026-12-10 12:24 הקבינט המדיני-ביטחוני של הממשלה החדשה יכיל 8 שרים שרים בלבד",
+  "2026-12-10 12:27 השירות המטאורולוגי הבריטי: 2027 צפויה \"כמעט בוודאות\" להיות החמה ביותר שנמדדה בעולם"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -10777,7 +10789,9 @@
   "https://www.wattan.net/ar/news/503830.html",
   "https://www.wattan.net/ar/news/503831.html",
   "https://www.wattan.net/ar/news/503833.html",
-  "https://www.wattan.net/ar/news/503832.html"
+  "https://www.wattan.net/ar/news/503832.html",
+  "https://www.wattan.net/ar/news/503834.html",
+  "https://www.wattan.net/ar/news/503835.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -13093,7 +13107,13 @@
   "https://alquds.com/ar/posts/284825",
   "https://alquds.com/ar/posts/284827",
   "https://alquds.com/ar/posts/284828",
-  "https://alquds.com/ar/posts/284829"
+  "https://alquds.com/ar/posts/284829",
+  "https://alquds.com/ar/posts/284830",
+  "https://alquds.com/ar/posts/284831",
+  "https://alquds.com/ar/posts/284832",
+  "https://alquds.com/ar/posts/284833",
+  "https://alquds.com/ar/posts/284834",
+  "https://alquds.com/ar/posts/284835"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -14785,7 +14805,8 @@
   "https://www.aljazeera.net/?t=1796896313",
   "https://www.aljazeera.net/?t=1796893400",
   "https://www.aljazeera.net/?t=1796893823",
-  "https://www.aljazeera.net/?t=1796893227"
+  "https://www.aljazeera.net/?t=1796893227",
+  "https://www.aljazeera.net/?t=1796888566"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -15150,8 +15171,5 @@
   "https://www.washingtonpost.com/world/2026/12/09/iran-declares-public-holiday-save-gas-thwart-flu-outbreak/",
   "https://www.washingtonpost.com/world/2026/12/10/israeli-parliament-expected-elevate-eisenkot-demote-netanyahu/"
  ],
- "_racha": {
-  "Globes: no pude leer la fuente": 7,
-  "Traducción: falló": 1
- }
+ "_racha": {}
 }
