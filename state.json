@@ -917,7 +917,8 @@
   "https://www.ynet.co.il/news/article/hyvej4oxmg",
   "https://www.ynet.co.il/news/article/rjcke4olxg",
   "https://www.ynet.co.il/news/article/Sy9jzNdxQe",
-  "https://www.ynet.co.il/news/article/hy50xvdgmx"
+  "https://www.ynet.co.il/news/article/hy50xvdgmx",
+  "https://www.ynet.co.il/news/article/Byk9LNulXl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2520,7 +2521,8 @@
   "1397344",
   "1397345",
   "1397369",
-  "1397373"
+  "1397373",
+  "1397375"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -4015,7 +4017,8 @@
   "67f35a8783062a10VgnVCM200000650a10acRCRD",
   "67ea23f634062a10VgnVCM200000650a10acRCRD",
   "769f23f634062a10VgnVCM200000650a10acRCRD",
-  "d6584a7eb4062a10VgnVCM100000830b320aRCRD"
+  "d6584a7eb4062a10VgnVCM100000830b320aRCRD",
+  "debfd3af05062a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -5032,7 +5035,8 @@
   "https://www.haaretz.co.il/travel/2026-12-10/ty-article-magazine/.premium/000001a2-5ef5-dae2-a9af-7eff77dd0000",
   "https://www.haaretz.co.il/sport/other/2026-12-10/ty-article-magazine/.premium/000001a2-5a1a-d148-a9b7-da9adf8a0000",
   "https://www.haaretz.co.il/news/elections/2026-12-10/ty-article-live/.premium/000001a2-5fdc-de2c-a7f3-dfdc33120000",
-  "https://www.haaretz.co.il/food/drinks/2026-12-10/ty-article-magazine/.premium/000001a2-5a3d-d148-a9b7-dabf4e480000"
+  "https://www.haaretz.co.il/food/drinks/2026-12-10/ty-article-magazine/.premium/000001a2-5a3d-d148-a9b7-dabf4e480000",
+  "https://www.haaretz.co.il/news/politi/2026-12-10/ty-article/000001a2-6057-dae2-a9af-6c7f780d0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -9356,9 +9360,11 @@
   "https://www.calcalist.co.il/market/article/sy411yxolmg",
   "https://www.calcalist.co.il/market/article/rkf8rxoxxe",
   "https://www.calcalist.co.il/market/article/hkmzf700xqx",
-  "https://www.calcalist.co.il/local_news/article/byj4jndlme"
+  "https://www.calcalist.co.il/local_news/article/byj4jndlme",
+  "https://www.calcalist.co.il/local_news/article/s1inqvdlmg",
+  "https://www.calcalist.co.il/calcalistech/article/bjvu7e00eqx"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -9929,7 +9935,9 @@
   "2026-12-10 15:45 מפגינים חרדים התאספו בחיפה עקב ניסיון מעצר עריק",
   "2026-12-10 16:13 ניר ברקת נגד נתניהו: \"תיקח אחריות, תתפטר מראשות הליכוד\"",
   "2026-12-10 15:57 איש השנה של מגזין \"טיים\": מנכ\"ל אנת'רופיק, דאריו אמודיי",
-  "2026-12-10 16:21 מהומה בישיבת הסיעה של הליכוד: ח\"כים צעקו על ברקת - שיצא מהחדר"
+  "2026-12-10 16:21 מהומה בישיבת הסיעה של הליכוד: ח\"כים צעקו על ברקת - שיצא מהחדר",
+  "2026-12-10 16:23 חבר הכנסת כמיל אבו רוקון לכאן חדשות: אצביע בעד",
+  "2026-12-10 16:24 טראמפ על איזנקוט: אני חושב שהוא יעשה עבודה טובה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -11058,7 +11066,8 @@
   "https://www.wattan.net/ar/news/503866.html",
   "https://www.wattan.net/ar/news/503867.html",
   "https://www.wattan.net/ar/news/503868.html",
-  "https://www.wattan.net/ar/news/503869.html"
+  "https://www.wattan.net/ar/news/503869.html",
+  "https://www.wattan.net/ar/news/503872.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -15211,7 +15220,10 @@
   "https://www.aljazeera.net/?t=1796739642",
   "https://www.aljazeera.net/?t=1796894415",
   "https://www.aljazeera.net/?t=1796910559",
-  "https://www.aljazeera.net/?t=1796902532"
+  "https://www.aljazeera.net/?t=1796902532",
+  "https://www.aljazeera.net/?t=1796896432",
+  "https://www.aljazeera.net/?t=1796908433",
+  "https://www.aljazeera.net/?t=1796899500"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
