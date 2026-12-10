@@ -2452,7 +2452,9 @@
   "1397183",
   "1397198",
   "1397209",
-  "1397212"
+  "1397212",
+  "1397232",
+  "1397233"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -7390,7 +7392,14 @@
   "https://www.israelhayom.co.il/travel/israelisabroad/article/22035234",
   "https://www.israelhayom.co.il/news/welfare/article/22035281",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22035400",
-  "https://www.israelhayom.co.il/magazine/shishabat/article/22023344"
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22023344",
+  "https://www.israelhayom.co.il/forreal/localy/article/22035427",
+  "https://www.israelhayom.co.il/news/local/article/22035459",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22035172",
+  "https://www.israelhayom.co.il/business/real-estate/article/22035484",
+  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22035238",
+  "https://www.israelhayom.co.il/news/geopolitics/article/22035384",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22035370"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -9055,7 +9064,8 @@
   "https://www.calcalist.co.il/local_news/article/hk00qsrweqg",
   "https://www.calcalist.co.il/calcalistech/article/hjzr60wemg",
   "https://www.calcalist.co.il/local_news/article/bktn111de7x",
-  "https://www.calcalist.co.il/local_news/article/b1hewjolqg"
+  "https://www.calcalist.co.il/local_news/article/b1hewjolqg",
+  "https://www.calcalist.co.il/world_news/article/b1911hjux7l"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
@@ -10019,7 +10029,9 @@
   "https://www.sadanews.ps/quick-video/360420.html",
   "https://www.sadanews.ps/news/360421.html",
   "https://www.sadanews.ps/business/360425.html",
-  "https://www.sadanews.ps/news/360429.html"
+  "https://www.sadanews.ps/news/360429.html",
+  "https://www.sadanews.ps/news/360447.html",
+  "https://www.sadanews.ps/news/360451.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -10675,7 +10687,9 @@
   "https://www.wattan.net/ar/news/503821.html",
   "https://www.wattan.net/ar/news/503822.html",
   "https://www.wattan.net/ar/news/503823.html",
-  "https://www.wattan.net/ar/news/503824.html"
+  "https://www.wattan.net/ar/news/503824.html",
+  "https://www.wattan.net/ar/news/503825.html",
+  "https://www.wattan.net/ar/news/503826.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -12962,7 +12976,8 @@
   "https://alquds.com/ar/community/5174",
   "https://alquds.com/ar/posts/284774",
   "https://alquds.com/ar/posts/284775",
-  "https://alquds.com/ar/posts/284776"
+  "https://alquds.com/ar/posts/284776",
+  "https://alquds.com/ar/posts/284779"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -14643,7 +14658,9 @@
   "https://www.aljazeera.net/?t=1796838539",
   "https://www.aljazeera.net/?t=1796885906",
   "https://www.aljazeera.net/?t=1796890887",
-  "https://www.aljazeera.net/?t=1796883708"
+  "https://www.aljazeera.net/?t=1796883708",
+  "https://www.aljazeera.net/?t=1796888516",
+  "https://www.aljazeera.net/?t=1796890722"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -15004,7 +15021,5 @@
   "https://www.washingtonpost.com/world/2026/12/09/ultra-orthodox-party-joins-eisenkots-coalition-day-before-vote-oust-netanyahu/",
   "https://www.washingtonpost.com/world/2026/12/09/iran-declares-public-holiday-save-gas-thwart-flu-outbreak/"
  ],
- "_racha": {
-  "Traducción: falló": 2
- }
+ "_racha": {}
 }
