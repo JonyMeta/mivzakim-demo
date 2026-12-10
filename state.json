@@ -2454,7 +2454,8 @@
   "1397209",
   "1397212",
   "1397232",
-  "1397233"
+  "1397233",
+  "1397239"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9070,7 +9071,7 @@
   "https://www.calcalist.co.il/local_news/article/b1hewjolqg",
   "https://www.calcalist.co.il/world_news/article/b1911hjux7l"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.6-flash",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -10034,7 +10035,8 @@
   "https://www.sadanews.ps/business/360425.html",
   "https://www.sadanews.ps/news/360429.html",
   "https://www.sadanews.ps/news/360447.html",
-  "https://www.sadanews.ps/news/360451.html"
+  "https://www.sadanews.ps/news/360451.html",
+  "https://www.sadanews.ps/news/360462.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -12982,7 +12984,9 @@
   "https://alquds.com/ar/posts/284774",
   "https://alquds.com/ar/posts/284775",
   "https://alquds.com/ar/posts/284776",
-  "https://alquds.com/ar/posts/284779"
+  "https://alquds.com/ar/posts/284779",
+  "https://alquds.com/ar/posts/284790",
+  "https://alquds.com/ar/posts/284791"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -15026,5 +15030,7 @@
   "https://www.washingtonpost.com/world/2026/12/09/ultra-orthodox-party-joins-eisenkots-coalition-day-before-vote-oust-netanyahu/",
   "https://www.washingtonpost.com/world/2026/12/09/iran-declares-public-holiday-save-gas-thwart-flu-outbreak/"
  ],
- "_racha": {}
+ "_racha": {
+  "Traducción: falló": 1
+ }
 }
