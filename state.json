@@ -904,7 +904,8 @@
   "https://www.ynet.co.il/news/article/r1maiz00gxl",
   "https://www.ynet.co.il/news/article/hycyzeog7g",
   "https://www.ynet.co.il/news/article/skcaobdemx",
-  "https://www.ynet.co.il/news/article/bkonaz00xql"
+  "https://www.ynet.co.il/news/article/bkonaz00xql",
+  "https://www.ynet.co.il/news/article/b17gzgol7e"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1680,7 +1681,9 @@
   "https://www.timesofisrael.com/liveblog_entry/bennett-says-he-will-vote-against-eisenkot-government/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-names-former-shin-bet-head-cohen-golan-to-powerful-security-cabinet/",
   "https://www.timesofisrael.com/liveblog_entry/judges-in-bild-leaked-documents-trial-quit-case-due-to-pending-retirement/",
-  "https://www.timesofisrael.com/liveblog_entry/three-gazans-reported-killed-in-storm-related-collapses/"
+  "https://www.timesofisrael.com/liveblog_entry/three-gazans-reported-killed-in-storm-related-collapses/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-looks-to-consolidate-support-among-final-undecideds-though-government-not-in-jeopardy/",
+  "https://www.timesofisrael.com/liveblog_entry/one-reported-killed-in-gaza-strike/"
  ],
  "maariv": [
   "1393456",
@@ -7913,7 +7916,8 @@
   "https://www.jpost.com/israel-news/article-917707",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917714",
   "https://www.jpost.com/israel-news/crime-in-israel/article-917722",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917737"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917737",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917762"
  ],
  "globes": [
   "1001565252",
@@ -9212,7 +9216,7 @@
   "https://www.calcalist.co.il/local_news/article/skiw00zugml",
   "https://www.calcalist.co.il/real-estate/article/rkrdszdxqg"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -9772,7 +9776,8 @@
   "2026-12-10 12:27 השירות המטאורולוגי הבריטי: 2027 צפויה \"כמעט בוודאות\" להיות החמה ביותר שנמדדה בעולם",
   "2026-12-10 12:52 כ\"ץ אמר שלא יחפוף את ליברמן: \"נחסך ממני הכורח לשבת עמו\"",
   "2026-12-10 12:24 שמונה חברים, מהם שתי נשים: פורסם הקבינט המדיני-ביטחוני של ממשלת איזנקוט",
-  "2026-12-10 13:41 לוחמים הודחו מלחימה וייכנסו לכלא לאחר שתקפו פלסטינים בבקעת הירדן"
+  "2026-12-10 13:41 לוחמים הודחו מלחימה וייכנסו לכלא לאחר שתקפו פלסטינים בבקעת הירדן",
+  "2026-12-10 13:55 ח\"כ כאמיל אבו רוקון ממפלגת ישר הודיע כי לא ישתתף בהצבעה על הקמת הממשלה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -10873,7 +10878,8 @@
   "https://www.wattan.net/ar/news/503844.html",
   "https://www.wattan.net/ar/news/503845.html",
   "https://www.wattan.net/ar/news/503846.html",
-  "https://www.wattan.net/ar/news/503848.html"
+  "https://www.wattan.net/ar/news/503848.html",
+  "https://www.wattan.net/ar/news/503850.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -13221,7 +13227,17 @@
   "https://alquds.com/ar/posts/284873",
   "https://alquds.com/ar/posts/284872",
   "https://alquds.com/ar/posts/284875",
-  "https://alquds.com/ar/posts/284876"
+  "https://alquds.com/ar/posts/284876",
+  "https://alquds.com/ar/posts/284880",
+  "https://alquds.com/ar/posts/284879",
+  "https://alquds.com/ar/posts/284881",
+  "https://alquds.com/ar/posts/284882",
+  "https://alquds.com/ar/posts/284883",
+  "https://alquds.com/ar/posts/284884",
+  "https://alquds.com/ar/posts/284885",
+  "https://alquds.com/ar/posts/284887",
+  "https://alquds.com/ar/posts/284888",
+  "https://alquds.com/ar/community/5181"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
