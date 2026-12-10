@@ -8006,7 +8006,8 @@
   "https://www.jpost.com/israel-news/article-917763",
   "https://www.jpost.com/israel-news/defense-news/article-917764",
   "https://www.jpost.com/israel-news/article-917767",
-  "https://www.jpost.com/israel-news/crime-in-israel/article-917770"
+  "https://www.jpost.com/israel-news/crime-in-israel/article-917770",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917784"
  ],
  "globes": [
   "1001565252",
@@ -9318,7 +9319,7 @@
   "https://www.calcalist.co.il/market/article/rkf8rxoxxe",
   "https://www.calcalist.co.il/market/article/hkmzf700xqx"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -9883,7 +9884,8 @@
   "2026-12-10 14:10 בניגוד להחלטת הקיבוצים: שר המורשת החליט על שימור בתי העדות בניר עוז ובכפר עזה",
   "2026-12-10 14:50 דיווחים ברצועת עזה: מספר הרוגים ופצועים מתקיפה מהאוויר לעבר רכב במחנה הפליטים ג'באליא",
   "2026-12-10 15:03 ח\"כ כמיל אבו רוקון הגיע לכנסת לאחר שהודיע שלא ישתתף בהצבעה. במפלגת ישר טוענים שיתמוך בה",
-  "2026-12-10 15:04 מטעם נתניהו ממשיכים להפעיל לחץ כבד על חברי הכנסת ה\"מתנדנדים\""
+  "2026-12-10 15:04 מטעם נתניהו ממשיכים להפעיל לחץ כבד על חברי הכנסת ה\"מתנדנדים\"",
+  "2026-12-10 15:45 המונים התאספו בחיפה עקב ניסיון מעצר עריק חרדי"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -10320,7 +10322,8 @@
   "https://www.sadanews.ps/news/360562.html",
   "https://www.sadanews.ps/business/360421.html",
   "https://www.sadanews.ps/business/360580.html",
-  "https://www.sadanews.ps/news/360584.html"
+  "https://www.sadanews.ps/news/360584.html",
+  "https://www.sadanews.ps/news/360588.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -15136,7 +15139,10 @@
   "https://www.aljazeera.net/?t=1796900425",
   "https://www.aljazeera.net/?t=1796901748",
   "https://www.aljazeera.net/?t=1796901186",
-  "https://www.aljazeera.net/?t=1796906929"
+  "https://www.aljazeera.net/?t=1796906929",
+  "https://www.aljazeera.net/?t=1796898558",
+  "https://www.aljazeera.net/?t=1796909854",
+  "https://www.aljazeera.net/?t=1796905667"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
