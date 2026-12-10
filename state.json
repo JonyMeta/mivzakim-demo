@@ -7473,7 +7473,16 @@
   "https://www.israelhayom.co.il/news/politics/article/22035390",
   "https://www.israelhayom.co.il/forreal/localy/article/22035664",
   "https://www.israelhayom.co.il/news/politics/article/22035856",
-  "https://www.israelhayom.co.il/sport/offside/article/22036404"
+  "https://www.israelhayom.co.il/sport/offside/article/22036404",
+  "https://www.israelhayom.co.il/food/food-news/article/22035952",
+  "https://www.israelhayom.co.il/business/real-estate/article/22035741",
+  "https://www.israelhayom.co.il/news/crime/article/22036558",
+  "https://www.israelhayom.co.il/culture/radio/article/22035858",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22036578",
+  "https://www.israelhayom.co.il/business/real-estate/article/22036687",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22036228",
+  "https://www.israelhayom.co.il/tech/space/article/22036377",
+  "https://www.israelhayom.co.il/forreal/localy/article/22036653"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -9156,7 +9165,7 @@
   "https://www.calcalist.co.il/market/article/izzui2e97",
   "https://www.calcalist.co.il/local_news/article/bydpploe7e"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -14824,7 +14833,10 @@
   "https://www.aljazeera.net/?t=1796893227",
   "https://www.aljazeera.net/?t=1796888566",
   "https://www.aljazeera.net/?t=1796894062",
-  "https://www.aljazeera.net/?t=1796896568"
+  "https://www.aljazeera.net/?t=1796896568",
+  "https://www.aljazeera.net/?p=10232959",
+  "https://www.aljazeera.net/?t=1796894568",
+  "https://www.aljazeera.net/?t=1796896825"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -15190,6 +15202,6 @@
   "https://www.washingtonpost.com/world/2026/12/10/israeli-parliament-expected-elevate-eisenkot-demote-netanyahu/"
  ],
  "_racha": {
-  "Traducción: falló": 1
+  "Traducción: falló": 2
  }
 }
