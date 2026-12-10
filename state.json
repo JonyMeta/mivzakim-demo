@@ -971,7 +971,8 @@
   "https://www.ynet.co.il/news/article/s1katwox7e",
   "https://www.ynet.co.il/news/article/hjmmxdogxl",
   "https://www.ynet.co.il/news/article/skxqgw00x7g",
-  "https://www.ynet.co.il/news/article/skzbzodlme"
+  "https://www.ynet.co.il/news/article/skzbzodlme",
+  "https://www.ynet.co.il/news/article/skjqxoulqe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1794,7 +1795,8 @@
   "https://www.timesofisrael.com/liveblog_entry/netanyahus-office-denies-he-is-sick-after-he-says-he-doesnt-know-how-much-time-he-has-left/",
   "https://www.timesofisrael.com/liveblog_entry/yisrael-beytenu-mk-vows-state-oct-7-inquiry-within-2-weeks-says-outgoing-leaders-should-have-committed-harakiri/",
   "https://www.timesofisrael.com/liveblog_entry/ben-gvir-claims-eisenkots-government-cut-off-from-jewish-values-denounces-reform-jews/",
-  "https://www.timesofisrael.com/liveblog_entry/barkat-we-cant-have-unity-government-because-opponents-dont-trust-netanyahu/"
+  "https://www.timesofisrael.com/liveblog_entry/barkat-we-cant-have-unity-government-because-opponents-dont-trust-netanyahu/",
+  "https://www.timesofisrael.com/liveblog_entry/national-security-minister-ben-gvir-leaves-hostile-message-for-successor-golan/"
  ],
  "maariv": [
   "1393456",
@@ -2634,7 +2636,8 @@
   "1397470",
   "1397474",
   "1397476",
-  "1397477"
+  "1397477",
+  "1397485"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -4159,7 +4162,8 @@
   "a6af1b3612162a10VgnVCM200000650a10acRCRD",
   "06351b3612162a10VgnVCM200000650a10acRCRD",
   "439ecf0912162a10VgnVCM100000830b320aRCRD",
-  "f395cf0912162a10VgnVCM100000830b320aRCRD"
+  "f395cf0912162a10VgnVCM100000830b320aRCRD",
+  "e488d4bf50062a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -11369,7 +11373,8 @@
   "https://www.wattan.net/ar/news/503879.html",
   "https://www.wattan.net/ar/news/503880.html",
   "https://www.wattan.net/ar/news/503881.html",
-  "https://www.wattan.net/ar/news/503882.html"
+  "https://www.wattan.net/ar/news/503882.html",
+  "https://www.wattan.net/ar/news/503883.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -15661,7 +15666,13 @@
   "https://www.aljazeera.net/?t=1796921227",
   "https://www.aljazeera.net/?t=1796918376",
   "https://www.aljazeera.net/?t=1796919827",
-  "https://www.aljazeera.net/?t=1796924002"
+  "https://www.aljazeera.net/?t=1796924002",
+  "https://www.aljazeera.net/?t=1796921270",
+  "https://www.aljazeera.net/?t=1796926779",
+  "https://www.aljazeera.net/?t=1796924036",
+  "https://www.aljazeera.net/?t=1796927992",
+  "https://www.aljazeera.net/?t=1796924731",
+  "https://www.aljazeera.net/?t=1796927776"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -16041,5 +16052,7 @@
   "https://www.washingtonpost.com/world/2026/12/10/israeli-parliament-expected-elevate-eisenkot-demote-netanyahu/",
   "https://www.washingtonpost.com/world/2026/12/10/navi-pillay-receives-nobel-peace-prize-oslo/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
