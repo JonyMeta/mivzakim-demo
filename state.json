@@ -919,7 +919,8 @@
   "https://www.ynet.co.il/news/article/Sy9jzNdxQe",
   "https://www.ynet.co.il/news/article/hy50xvdgmx",
   "https://www.ynet.co.il/news/article/Byk9LNulXl",
-  "https://www.ynet.co.il/news/article/h1tnveoexl"
+  "https://www.ynet.co.il/news/article/h1tnveoexl",
+  "https://www.ynet.co.il/news/article/ryryonuxmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1706,7 +1707,8 @@
   "https://www.timesofisrael.com/liveblog_entry/lebanese-pm-calls-off-cabinet-meeting-amid-fiery-pro-hezbollah-protests/",
   "https://www.timesofisrael.com/liveblog_entry/outgoing-minister-said-to-block-kibbutz-plans-to-dismantle-homes-bearing-witness-to-oct-7/",
   "https://www.timesofisrael.com/liveblog_entry/herzog-calls-troops-in-gaza-modern-day-maccabees-in-visit-to-strip/",
-  "https://www.timesofisrael.com/liveblog_entry/nobel-peace-laureate-pillay-condemns-disgraceful-us-russian-action-against-icc/"
+  "https://www.timesofisrael.com/liveblog_entry/nobel-peace-laureate-pillay-condemns-disgraceful-us-russian-action-against-icc/",
+  "https://www.timesofisrael.com/liveblog_entry/trump-eisenkot-will-do-a-great-job-ive-had-numerous-conversations-with-him/"
  ],
  "maariv": [
   "1393456",
@@ -2523,7 +2525,8 @@
   "1397345",
   "1397369",
   "1397373",
-  "1397375"
+  "1397375",
+  "1397381"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -4019,7 +4022,8 @@
   "67ea23f634062a10VgnVCM200000650a10acRCRD",
   "769f23f634062a10VgnVCM200000650a10acRCRD",
   "d6584a7eb4062a10VgnVCM100000830b320aRCRD",
-  "debfd3af05062a10VgnVCM200000650a10acRCRD"
+  "debfd3af05062a10VgnVCM200000650a10acRCRD",
+  "3d42114e90062a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -9373,7 +9377,7 @@
   "https://www.calcalist.co.il/local_news/article/s1inqvdlmg",
   "https://www.calcalist.co.il/calcalistech/article/bjvu7e00eqx"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.6-flash",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -9946,7 +9950,8 @@
   "2026-12-10 15:57 איש השנה של מגזין \"טיים\": מנכ\"ל אנת'רופיק, דאריו אמודיי",
   "2026-12-10 16:21 מהומה בישיבת הסיעה של הליכוד: ח\"כים צעקו על ברקת - שיצא מהחדר",
   "2026-12-10 16:23 חבר הכנסת כמיל אבו רוקון לכאן חדשות: אצביע בעד",
-  "2026-12-10 16:24 טראמפ על איזנקוט: אני חושב שהוא יעשה עבודה טובה"
+  "2026-12-10 16:24 טראמפ על איזנקוט: אני חושב שהוא יעשה עבודה טובה",
+  "2026-12-10 16:46 צה\"ל: מיירט שוגר לעבר מטרה אווירית חשודה שזוהתה במרחב דרום סוריה, לא הופעלו התרעות"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -13490,7 +13495,13 @@
   "https://alquds.com/ar/posts/284959",
   "https://alquds.com/ar/posts/284961",
   "https://alquds.com/ar/posts/284962",
-  "https://alquds.com/ar/community/5183"
+  "https://alquds.com/ar/community/5183",
+  "https://alquds.com/ar/posts/284965",
+  "https://alquds.com/ar/posts/284966",
+  "https://alquds.com/ar/posts/284967",
+  "https://alquds.com/ar/posts/284968",
+  "https://alquds.com/ar/posts/284970",
+  "https://alquds.com/ar/posts/284969"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -15613,6 +15624,6 @@
   "https://www.washingtonpost.com/world/2026/12/10/navi-pillay-receives-nobel-peace-prize-oslo/"
  ],
  "_racha": {
-  "Traducción: falló": 2
+  "Traducción: falló": 3
  }
 }
