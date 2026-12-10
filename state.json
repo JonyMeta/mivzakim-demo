@@ -871,7 +871,8 @@
   "https://www.ynet.co.il/news/article/bjle9uvgml",
   "https://www.ynet.co.il/news/article/ryhv49pxxe",
   "https://www.ynet.co.il/news/article/sjjabipxxg",
-  "https://www.ynet.co.il/news/article/h1v1sjwgxe"
+  "https://www.ynet.co.il/news/article/h1v1sjwgxe",
+  "https://www.ynet.co.il/news/article/b1zr1ndexl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2418,7 +2419,9 @@
   "1397154",
   "1397155",
   "1397156",
-  "1397157"
+  "1397157",
+  "1397159",
+  "1397160"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -7639,7 +7642,8 @@
   "https://www.jpost.com/israel-news/article-917689",
   "https://www.jpost.com/israel-news/defense-news/article-917691",
   "https://www.jpost.com/israel-news/article-917692",
-  "https://www.jpost.com/israel-news/article-917696"
+  "https://www.jpost.com/israel-news/article-917696",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917701"
  ],
  "globes": [
   "1001565252",
@@ -9829,7 +9833,8 @@
   "https://www.sadanews.ps/news/360326.html",
   "https://www.sadanews.ps/articles/360330.html",
   "https://www.sadanews.ps/news/360341.html",
-  "https://www.sadanews.ps/news/360345.html"
+  "https://www.sadanews.ps/news/360345.html",
+  "https://www.sadanews.ps/news/360349.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -14717,5 +14722,7 @@
   "https://www.washingtonpost.com/world/2026/12/09/ultra-orthodox-party-joins-eisenkots-coalition-day-before-vote-oust-netanyahu/",
   "https://www.washingtonpost.com/world/2026/12/09/iran-declares-public-holiday-save-gas-thwart-flu-outbreak/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
