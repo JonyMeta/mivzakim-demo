@@ -2484,7 +2484,8 @@
   "1397273",
   "1397279",
   "1397281",
-  "1397286"
+  "1397286",
+  "1397293"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -3949,7 +3950,8 @@
   "1246a68887f52a10VgnVCM100000830b320aRCRD",
   "854a173be0f52a10VgnVCM100000830b320aRCRD",
   "8322ffd956f52a10VgnVCM200000650a10acRCRD",
-  "5680f19289f52a10VgnVCM100000830b320aRCRD"
+  "5680f19289f52a10VgnVCM100000830b320aRCRD",
+  "fe4a08a993c52a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -7498,7 +7500,10 @@
   "https://www.israelhayom.co.il/tech/research/article/22036855",
   "https://www.israelhayom.co.il/food/recipes/article/21906072",
   "https://www.israelhayom.co.il/business/consumers/article/22036201",
-  "https://www.israelhayom.co.il/business/consumers/article/22036761"
+  "https://www.israelhayom.co.il/business/consumers/article/22036761",
+  "https://www.israelhayom.co.il/culture/tv/article/22036710",
+  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22037089",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22036923"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -10169,7 +10174,8 @@
   "https://www.sadanews.ps/news/360500.html",
   "https://www.sadanews.ps/news/360504.html",
   "https://www.sadanews.ps/news/360515.html",
-  "https://www.sadanews.ps/news/360519.html"
+  "https://www.sadanews.ps/news/360519.html",
+  "https://www.sadanews.ps/news/360523.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -15238,7 +15244,5 @@
   "https://www.washingtonpost.com/world/2026/12/09/iran-declares-public-holiday-save-gas-thwart-flu-outbreak/",
   "https://www.washingtonpost.com/world/2026/12/10/israeli-parliament-expected-elevate-eisenkot-demote-netanyahu/"
  ],
- "_racha": {
-  "Traducción: falló": 1
- }
+ "_racha": {}
 }
