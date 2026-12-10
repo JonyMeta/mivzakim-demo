@@ -3935,7 +3935,9 @@
   "92a8ffd956f52a10VgnVCM200000650a10acRCRD",
   "89c7a244a5f52a10VgnVCM200000650a10acRCRD",
   "258cdaf047f52a10VgnVCM200000650a10acRCRD",
-  "de98070ff7f52a10VgnVCM200000650a10acRCRD"
+  "de98070ff7f52a10VgnVCM200000650a10acRCRD",
+  "6126070ff7f52a10VgnVCM200000650a10acRCRD",
+  "b72c6c4768f52a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -8328,7 +8330,8 @@
   "1001566999",
   "1001566911",
   "1001567003",
-  "1001567005"
+  "1001567005",
+  "1001567007"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -9145,7 +9148,8 @@
   "https://www.calcalist.co.il/article/sjqyieul7l",
   "https://www.calcalist.co.il/calcalistech/article/bkgwvg00lxl",
   "https://www.calcalist.co.il/calcalistech/article/rjla9g00gmx",
-  "https://www.calcalist.co.il/market/article/izzui2e97"
+  "https://www.calcalist.co.il/market/article/izzui2e97",
+  "https://www.calcalist.co.il/local_news/article/bydpploe7e"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
@@ -10125,7 +10129,8 @@
   "https://www.sadanews.ps/articles/360470.html",
   "https://www.sadanews.ps/news/360474.html",
   "https://www.sadanews.ps/news/360492.html",
-  "https://www.sadanews.ps/news/360496.html"
+  "https://www.sadanews.ps/news/360496.html",
+  "https://www.sadanews.ps/news/360500.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -13114,7 +13119,10 @@
   "https://alquds.com/ar/posts/284832",
   "https://alquds.com/ar/posts/284833",
   "https://alquds.com/ar/posts/284834",
-  "https://alquds.com/ar/posts/284835"
+  "https://alquds.com/ar/posts/284835",
+  "https://alquds.com/ar/posts/284837",
+  "https://alquds.com/ar/posts/284838",
+  "https://alquds.com/ar/posts/284840"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -14807,7 +14815,9 @@
   "https://www.aljazeera.net/?t=1796893400",
   "https://www.aljazeera.net/?t=1796893823",
   "https://www.aljazeera.net/?t=1796893227",
-  "https://www.aljazeera.net/?t=1796888566"
+  "https://www.aljazeera.net/?t=1796888566",
+  "https://www.aljazeera.net/?t=1796894062",
+  "https://www.aljazeera.net/?t=1796896568"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
