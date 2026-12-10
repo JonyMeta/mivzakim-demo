@@ -7247,7 +7247,8 @@
   "https://www.israelhayom.co.il/opinions/article/22033804",
   "https://www.israelhayom.co.il/opinions/article/22033824",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22034058",
-  "https://www.israelhayom.co.il/opinions/article/22033847"
+  "https://www.israelhayom.co.il/opinions/article/22033847",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22034077"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -8093,7 +8094,8 @@
   "1001566952",
   "1001566950",
   "1001566954",
-  "1001566984"
+  "1001566984",
+  "1001566985"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -8882,7 +8884,8 @@
   "https://www.calcalist.co.il/world_news/article/h1ukmxplqg",
   "https://www.calcalist.co.il/calcalistech/article/sjpq007wemg",
   "https://www.calcalist.co.il/calcalistech/article/bkaj5xplme",
-  "https://www.calcalist.co.il/local_news/article/b1calxdlmg"
+  "https://www.calcalist.co.il/local_news/article/b1calxdlmg",
+  "https://www.calcalist.co.il/tv/article/hjkghzpl7g"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -10453,7 +10456,8 @@
   "https://www.wattan.net/ar/news/503800.html",
   "https://www.wattan.net/ar/news/503801.html",
   "https://www.wattan.net/ar/news/503802.html",
-  "https://www.wattan.net/ar/news/503803.html"
+  "https://www.wattan.net/ar/news/503803.html",
+  "https://www.wattan.net/ar/news/503804.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -12689,7 +12693,9 @@
   "https://alquds.com/ar/posts/284698",
   "https://alquds.com/ar/posts/284699",
   "https://alquds.com/ar/posts/284700",
-  "https://alquds.com/ar/posts/284701"
+  "https://alquds.com/ar/posts/284701",
+  "https://alquds.com/ar/posts/284702",
+  "https://alquds.com/ar/posts/284703"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -14535,7 +14541,8 @@
   "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
   "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
   "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
-  "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html"
+  "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
+  "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
