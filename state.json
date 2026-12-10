@@ -1641,7 +1641,8 @@
   "https://www.timesofisrael.com/liveblog_entry/trump-teases-us-attack-on-irans-pickaxe-mountain-nuclear-site-at-white-house-hanukkah-party/",
   "https://www.timesofisrael.com/liveblog_entry/days-before-war-with-iran-centcom-chief-warned-more-rigorous-planning-was-required-nyt/",
   "https://www.timesofisrael.com/liveblog_entry/in-first-global-average-temperatures-were-2-degrees-above-pre-industrial-levels-in-november-eu-climate-service-says/",
-  "https://www.timesofisrael.com/liveblog_entry/incoming-coalition-celebrates-dawn-of-a-new-day/"
+  "https://www.timesofisrael.com/liveblog_entry/incoming-coalition-celebrates-dawn-of-a-new-day/",
+  "https://www.timesofisrael.com/liveblog_entry/yashar-mks-defend-deal-with-utj-as-price-of-replacing-government/"
  ],
  "maariv": [
   "1393456",
@@ -3849,7 +3850,8 @@
   "1ff71b1521a52a10VgnVCM100000830b320aRCRD",
   "aa0e11ee88e52a10VgnVCM200000650a10acRCRD",
   "8a2511ee88e52a10VgnVCM200000650a10acRCRD",
-  "5d331505a9e52a10VgnVCM100000830b320aRCRD"
+  "5d331505a9e52a10VgnVCM100000830b320aRCRD",
+  "851d9ac6b2a52a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -4823,7 +4825,8 @@
   "https://www.haaretz.co.il/news/world/middle-east/2026-12-10/ty-article/.premium/000001a2-5d6f-d619-adb3-7d7ffe290000",
   "https://www.haaretz.co.il/gallery/galleryfriday/targeting/2026-12-10/ty-article-magazine/.highlight/000001a2-50b9-db98-adae-ffb98f150000",
   "https://www.haaretz.co.il/news/world/asia/2026-12-10/ty-article/.premium/000001a2-5c90-daf7-a9bb-7dd3d6580000",
-  "https://www.haaretz.co.il/food/restaurants-reviews/2026-12-10/ty-article-review/.highlight/000001a2-5619-ddd5-afe6-5fdbea670000"
+  "https://www.haaretz.co.il/food/restaurants-reviews/2026-12-10/ty-article-review/.highlight/000001a2-5619-ddd5-afe6-5fdbea670000",
+  "https://www.haaretz.co.il/news/politi/2026-12-10/ty-article/.premium/000001a2-5e7d-ddd5-afe6-5fffbee80000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -8140,7 +8143,9 @@
   "1001566950",
   "1001566954",
   "1001566984",
-  "1001566985"
+  "1001566985",
+  "1001566970",
+  "1001566930"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -8934,7 +8939,8 @@
   "https://www.calcalist.co.il/market/article/q953x55ok",
   "https://www.calcalist.co.il/style/article/r1psvhvg7g",
   "https://www.calcalist.co.il/market/article/b1visnvexg",
-  "https://www.calcalist.co.il/calcalistech/article/syxjx6plmx"
+  "https://www.calcalist.co.il/calcalistech/article/syxjx6plmx",
+  "https://www.calcalist.co.il/world_news/article/sygmms8lql"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -9481,7 +9487,8 @@
   "2026-12-10 07:45 השרה המיועדת פרקש-הכהן: \"לא נתנצל שעשינו הכול כדי להחליף את הממשלה\"",
   "2026-12-10 08:08 גורם ביטחוני מזהיר: ההסתה ברשתות מזכירה את האווירה שקדמה לרצח רבין",
   "2026-12-10 08:15 דיווח: שלוחות פרו-איראניות מעורבות בניסיונות פיגוע נגד יעדים יהודיים ואמריקניים באירופה",
-  "2026-12-10 08:28 נשיא קולומביה: הייתי יעד לניסיון התנקשות באמצעות רחפן"
+  "2026-12-10 08:28 נשיא קולומביה: הייתי יעד לניסיון התנקשות באמצעות רחפן",
+  "2026-12-10 08:36 שר הכלכלה המיועד מרידור: \"לא הייתה אפשרות לממשלה בלי החרדים, עשינו פשרות\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -10521,7 +10528,8 @@
   "https://www.wattan.net/ar/news/503805.html",
   "https://www.wattan.net/ar/news/503806.html",
   "https://www.wattan.net/ar/news/503807.html",
-  "https://www.wattan.net/ar/news/503808.html"
+  "https://www.wattan.net/ar/news/503808.html",
+  "https://www.wattan.net/ar/news/503809.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -14419,7 +14427,10 @@
   "https://www.aljazeera.net/?p=10231474",
   "https://www.aljazeera.net/?t=1796748838",
   "https://www.aljazeera.net/?t=1796812969",
-  "https://www.aljazeera.net/?t=1796881703"
+  "https://www.aljazeera.net/?t=1796881703",
+  "https://www.aljazeera.net/?t=1796185592",
+  "https://www.aljazeera.net/?t=1796872103",
+  "https://www.aljazeera.net/?t=1796878077"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
