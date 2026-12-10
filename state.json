@@ -910,7 +910,8 @@
   "https://www.ynet.co.il/news/article/h1x5ezoxqx",
   "https://www.ynet.co.il/news/article/b1wd5fuxql",
   "https://www.ynet.co.il/news/article/sksz2gdxqx",
-  "https://www.ynet.co.il/news/article/b11yxqdexl"
+  "https://www.ynet.co.il/news/article/b11yxqdexl",
+  "https://www.ynet.co.il/news/article/hj11bxdexl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3989,7 +3990,8 @@
   "63cd45ddaaf52a10VgnVCM200000650a10acRCRD",
   "a8ecf7e9aef52a10VgnVCM100000830b320aRCRD",
   "348238409ee52a10VgnVCM100000830b320aRCRD",
-  "8d3bd4bf50062a10VgnVCM200000650a10acRCRD"
+  "8d3bd4bf50062a10VgnVCM200000650a10acRCRD",
+  "7d8ecfd641062a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -9286,7 +9288,7 @@
   "https://www.calcalist.co.il/local_news/article/hyu1gbdxqg",
   "https://www.calcalist.co.il/market/article/sy411yxolmg"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.6-flash",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -10968,7 +10970,8 @@
   "https://www.wattan.net/ar/news/503858.html",
   "https://www.wattan.net/ar/news/503859.html",
   "https://www.wattan.net/ar/news/503861.html",
-  "https://www.wattan.net/ar/news/503862.html"
+  "https://www.wattan.net/ar/news/503862.html",
+  "https://www.wattan.net/ar/news/503864.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -15446,6 +15449,6 @@
   "https://www.washingtonpost.com/world/2026/12/10/israeli-parliament-expected-elevate-eisenkot-demote-netanyahu/"
  ],
  "_racha": {
-  "Traducción: falló": 1
+  "Traducción: falló": 2
  }
 }
