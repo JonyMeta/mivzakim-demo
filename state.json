@@ -1711,7 +1711,9 @@
   "https://www.timesofisrael.com/liveblog_entry/herzog-calls-troops-in-gaza-modern-day-maccabees-in-visit-to-strip/",
   "https://www.timesofisrael.com/liveblog_entry/nobel-peace-laureate-pillay-condemns-disgraceful-us-russian-action-against-icc/",
   "https://www.timesofisrael.com/liveblog_entry/trump-eisenkot-will-do-a-great-job-ive-had-numerous-conversations-with-him/",
-  "https://www.timesofisrael.com/liveblog_entry/likud-mk-nir-barkat-tells-netanyahu-take-responsibility-and-resign-reports/"
+  "https://www.timesofisrael.com/liveblog_entry/likud-mk-nir-barkat-tells-netanyahu-take-responsibility-and-resign-reports/",
+  "https://www.timesofisrael.com/liveblog_entry/four-arrested-over-protest-outside-eisenkots-house-police/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-says-it-launched-interceptor-missile-at-suspicious-target-over-syria/"
  ],
  "maariv": [
   "1393456",
@@ -7668,7 +7670,13 @@
   "https://www.israelhayom.co.il/business/article/22039233",
   "https://www.israelhayom.co.il/news/politics/article/22039612",
   "https://www.israelhayom.co.il/food/restaurant-reviews/article/22023859",
-  "https://www.israelhayom.co.il/mumlazim/article/22039898"
+  "https://www.israelhayom.co.il/mumlazim/article/22039898",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22038314",
+  "https://www.israelhayom.co.il/mumlazim/article/22040267",
+  "https://www.israelhayom.co.il/news/law/article/22039854",
+  "https://www.israelhayom.co.il/business/real-estate/article/22038995",
+  "https://www.israelhayom.co.il/news/politics/article/22040051",
+  "https://www.israelhayom.co.il/sport/opinions-sport/article/22040031"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -9383,7 +9391,7 @@
   "https://www.calcalist.co.il/local_news/article/s1inqvdlmg",
   "https://www.calcalist.co.il/calcalistech/article/bjvu7e00eqx"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.5-flash",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -15261,7 +15269,13 @@
   "https://www.aljazeera.net/?t=1796908433",
   "https://www.aljazeera.net/?t=1796899500",
   "https://www.aljazeera.net/?t=1796910440",
-  "https://www.aljazeera.net/?t=1796910064"
+  "https://www.aljazeera.net/?t=1796910064",
+  "https://www.aljazeera.net/?t=1796913018",
+  "https://www.aljazeera.net/?t=1796572225",
+  "https://www.aljazeera.net/?t=1796912762",
+  "https://www.aljazeera.net/?t=1796893285",
+  "https://www.aljazeera.net/?t=1796908901",
+  "https://www.aljazeera.net/?t=1796908879"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -15636,6 +15650,6 @@
   "https://www.washingtonpost.com/world/2026/12/10/navi-pillay-receives-nobel-peace-prize-oslo/"
  ],
  "_racha": {
-  "Traducción: falló": 2
+  "Traducción: falló": 3
  }
 }
