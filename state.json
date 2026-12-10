@@ -965,7 +965,8 @@
   "https://www.ynet.co.il/news/article/s1soipue7e",
   "https://www.ynet.co.il/news/article/hkckpdoeql",
   "https://www.ynet.co.il/news/article/b1l1qw00gml",
-  "https://www.ynet.co.il/news/article/h1yh5ddgml"
+  "https://www.ynet.co.il/news/article/h1yh5ddgml",
+  "https://www.ynet.co.il/news/article/s18njdoexg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1784,7 +1785,8 @@
   "https://www.timesofisrael.com/liveblog_entry/raams-abbas-says-party-will-back-eisenkot-spars-with-far-right-mk-over-jewish-values/",
   "https://www.timesofisrael.com/liveblog_entry/joint-list-chief-slams-netanyahu-criticizes-eisenkot-governments-guidelines-vows-to-be-third-bloc/",
   "https://www.timesofisrael.com/liveblog_entry/apparently-acknowledging-imminent-defeat-netanyahu-walks-to-opposition-leaders-office-as-lapid-clears-out-his-things/",
-  "https://www.timesofisrael.com/liveblog_entry/netanyahu-i-will-work-daily-to-topple-this-evil-and-dangerous-government/"
+  "https://www.timesofisrael.com/liveblog_entry/netanyahu-i-will-work-daily-to-topple-this-evil-and-dangerous-government/",
+  "https://www.timesofisrael.com/liveblog_entry/netanyahus-office-denies-he-is-sick-after-he-says-he-doesnt-know-how-much-time-he-has-left/"
  ],
  "maariv": [
   "1393456",
@@ -2620,7 +2622,8 @@
   "1397427",
   "1397428",
   "1397459",
-  "1397463"
+  "1397463",
+  "1397470"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -4142,7 +4145,9 @@
   "699042ae21162a10VgnVCM100000830b320aRCRD",
   "19e8cf0912162a10VgnVCM100000830b320aRCRD",
   "84101b3612162a10VgnVCM200000650a10acRCRD",
-  "a6af1b3612162a10VgnVCM200000650a10acRCRD"
+  "a6af1b3612162a10VgnVCM200000650a10acRCRD",
+  "06351b3612162a10VgnVCM200000650a10acRCRD",
+  "439ecf0912162a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -7852,7 +7857,9 @@
   "https://www.israelhayom.co.il/culture/internet-culture/article/22041872",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22041683",
   "https://www.israelhayom.co.il/magazine/hashavua/article/22037285",
-  "https://www.israelhayom.co.il/lifestyle/beauty/article/22041934"
+  "https://www.israelhayom.co.il/lifestyle/beauty/article/22041934",
+  "https://www.israelhayom.co.il/business/article/22041989",
+  "https://www.israelhayom.co.il/magazine/hashavua/article/22041264"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -9592,7 +9599,7 @@
   "https://www.calcalist.co.il/market/article/by7fuiuxme",
   "https://www.calcalist.co.il/local_news/article/hycavlolqe"
  ],
- "_model": "gemini-3.1-flash-lite-preview",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -15620,7 +15627,10 @@
   "https://www.aljazeera.net/?t=1796920848",
   "https://www.aljazeera.net/?t=1796913579",
   "https://www.aljazeera.net/?t=1796742031",
-  "https://www.aljazeera.net/?t=1783873034"
+  "https://www.aljazeera.net/?t=1783873034",
+  "https://www.aljazeera.net/?t=1796914673",
+  "https://www.aljazeera.net/?t=1796921227",
+  "https://www.aljazeera.net/?t=1796918376"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -15823,7 +15833,8 @@
   "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/a-daunting-challenge-for-eisenkot-is-repairing-ties-with-the-united-states",
   "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-compromises-on-ultra-orthodox-military-service-in-coalition-deal",
   "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/israel-new-government-coalition-who",
-  "https://www.nytimes.com/2026/12/10/world/middleeast/lawmaker-from-netanyahus-party-calls-on-him-to-resign.html"
+  "https://www.nytimes.com/2026/12/10/world/middleeast/lawmaker-from-netanyahus-party-calls-on-him-to-resign.html",
+  "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/read-gadi-eisenkots-speech-to-israels-parliament"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
