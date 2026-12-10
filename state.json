@@ -9633,7 +9633,7 @@
   "https://www.calcalist.co.il/market/article/by7fuiuxme",
   "https://www.calcalist.co.il/local_news/article/hycavlolqe"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -11387,7 +11387,8 @@
   "https://www.wattan.net/ar/news/503881.html",
   "https://www.wattan.net/ar/news/503882.html",
   "https://www.wattan.net/ar/news/503883.html",
-  "https://www.wattan.net/ar/news/503884.html"
+  "https://www.wattan.net/ar/news/503884.html",
+  "https://www.wattan.net/ar/news/503885.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -13887,7 +13888,11 @@
   "https://alquds.com/ar/posts/285081",
   "https://alquds.com/ar/posts/285083",
   "https://alquds.com/ar/posts/285085",
-  "https://alquds.com/ar/posts/285084"
+  "https://alquds.com/ar/posts/285084",
+  "https://alquds.com/ar/posts/285086",
+  "https://alquds.com/ar/posts/285087",
+  "https://alquds.com/ar/posts/285088",
+  "https://alquds.com/ar/community/5187"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
