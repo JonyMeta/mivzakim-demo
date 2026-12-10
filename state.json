@@ -7741,7 +7741,8 @@
   "https://www.israelhayom.co.il/culture/tv/article/22039709",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22040836",
   "https://www.israelhayom.co.il/magazine/hashavua/article/22040618",
-  "https://www.israelhayom.co.il/business/consumers/article/22027626"
+  "https://www.israelhayom.co.il/business/consumers/article/22027626",
+  "https://www.israelhayom.co.il/sport/offside/article/22040938"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13628,7 +13629,12 @@
   "https://alquds.com/ar/posts/284994",
   "https://alquds.com/ar/posts/284996",
   "https://alquds.com/ar/posts/284995",
-  "https://alquds.com/ar/posts/284998"
+  "https://alquds.com/ar/posts/284998",
+  "https://alquds.com/ar/posts/284999",
+  "https://alquds.com/ar/posts/285000",
+  "https://alquds.com/ar/posts/285001",
+  "https://alquds.com/ar/posts/285002",
+  "https://alquds.com/ar/posts/285003"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -15394,7 +15400,11 @@
   "https://www.aljazeera.net/?t=1796905078",
   "https://www.aljazeera.net/?t=1796912834",
   "https://www.aljazeera.net/?t=1796899615",
-  "https://www.aljazeera.net/?t=1796916600"
+  "https://www.aljazeera.net/?t=1796916600",
+  "https://www.aljazeera.net/?t=1796913659",
+  "https://www.aljazeera.net/?t=1796914208",
+  "https://www.aljazeera.net/?t=1796908772",
+  "https://www.aljazeera.net/?t=1796915420"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -15770,6 +15780,6 @@
   "https://www.washingtonpost.com/world/2026/12/10/navi-pillay-receives-nobel-peace-prize-oslo/"
  ],
  "_racha": {
-  "Traducción: falló": 8
+  "Traducción: falló": 9
  }
 }
