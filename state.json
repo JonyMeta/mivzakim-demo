@@ -4001,7 +4001,8 @@
   "f034930a0ef52a10VgnVCM100000830b320aRCRD",
   "3a549b6b9df52a10VgnVCM200000650a10acRCRD",
   "3ba8b68a71062a10VgnVCM100000830b320aRCRD",
-  "22843a71bc952a10VgnVCM200000650a10acRCRD"
+  "22843a71bc952a10VgnVCM200000650a10acRCRD",
+  "7aa724a162062a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -9314,7 +9315,8 @@
   "https://www.calcalist.co.il/local_news/article/bjmv2gulxg",
   "https://www.calcalist.co.il/local_news/article/hyu1gbdxqg",
   "https://www.calcalist.co.il/market/article/sy411yxolmg",
-  "https://www.calcalist.co.il/market/article/rkf8rxoxxe"
+  "https://www.calcalist.co.il/market/article/rkf8rxoxxe",
+  "https://www.calcalist.co.il/market/article/hkmzf700xqx"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -11004,7 +11006,9 @@
   "https://www.wattan.net/ar/news/503861.html",
   "https://www.wattan.net/ar/news/503862.html",
   "https://www.wattan.net/ar/news/503864.html",
-  "https://www.wattan.net/ar/news/503865.html"
+  "https://www.wattan.net/ar/news/503865.html",
+  "https://www.wattan.net/ar/news/503866.html",
+  "https://www.wattan.net/ar/news/503867.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -13394,7 +13398,12 @@
   "https://alquds.com/ar/posts/284932",
   "https://alquds.com/ar/posts/284934",
   "https://alquds.com/ar/posts/284935",
-  "https://alquds.com/ar/posts/284936"
+  "https://alquds.com/ar/posts/284936",
+  "https://alquds.com/ar/posts/284937",
+  "https://alquds.com/ar/posts/284938",
+  "https://alquds.com/ar/posts/284939",
+  "https://alquds.com/ar/posts/284940",
+  "https://alquds.com/ar/posts/284941"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -15262,7 +15271,8 @@
   "https://www.iranintl.com/en/202612105918",
   "https://www.iranintl.com/en/202612107463",
   "https://www.iranintl.com/en/202612091481",
-  "https://www.iranintl.com/en/202612102525"
+  "https://www.iranintl.com/en/202612102525",
+  "https://www.iranintl.com/en/202612102545"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -15325,7 +15335,8 @@
   "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
   "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
   "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/heres-the-latest",
-  "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/a-daunting-challenge-for-eisenkot-is-repairing-ties-with-the-united-states"
+  "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/a-daunting-challenge-for-eisenkot-is-repairing-ties-with-the-united-states",
+  "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-compromises-on-ultra-orthodox-military-service-in-coalition-deal"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
