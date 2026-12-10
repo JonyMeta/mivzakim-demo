@@ -1004,7 +1004,8 @@
   "https://www.ynet.co.il/news/article/hyai85olxg",
   "https://www.ynet.co.il/news/article/b1gbu5oeqx",
   "https://www.ynet.co.il/news/article/rk1mk5uxme",
-  "https://www.ynet.co.il/news/article/b100yqfogqg"
+  "https://www.ynet.co.il/news/article/b100yqfogqg",
+  "https://www.ynet.co.il/news/article/rkzeq5ogml"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1847,7 +1848,8 @@
   "https://www.timesofisrael.com/liveblog_entry/european-leaders-congratulate-eisenkot-macron-expresses-hope-for-new-chapter-in-israel-ties/",
   "https://www.timesofisrael.com/liveblog_entry/senior-democrat-congratulates-eisenkot-urges-him-to-curb-west-bank-violence-settlement-expansion-aid-gazans/",
   "https://www.timesofisrael.com/liveblog_entry/an-opportunity-to-strengthen-israeli-society-us-jewish-groups-congratulate-eisenkot/",
-  "https://www.timesofisrael.com/liveblog_entry/iran-threatens-ships-that-dock-in-israel-will-be-banned-from-hormuz-for-two-years/"
+  "https://www.timesofisrael.com/liveblog_entry/iran-threatens-ships-that-dock-in-israel-will-be-banned-from-hormuz-for-two-years/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-immediately-after-being-sworn-in-its-an-evening-of-hope-i-feel-a-very-heavy-responsibility/"
  ],
  "maariv": [
   "1393456",
@@ -2711,7 +2713,8 @@
   "1397545",
   "1397547",
   "1397549",
-  "1397550"
+  "1397550",
+  "1397551"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -7987,7 +7990,8 @@
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22041818",
   "https://www.israelhayom.co.il/news/world-news/other/article/22042692",
   "https://www.israelhayom.co.il/news/world-news/other/article/22042871",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22042911"
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22042911",
+  "https://www.israelhayom.co.il/business/article/22042928"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -8398,7 +8402,8 @@
   "https://www.jpost.com/israel-news/sports/article-917778",
   "https://www.jpost.com/israel-news/article-917798",
   "https://www.jpost.com/israel-news/defense-news/article-917782",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917822"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917822",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917831"
  ],
  "globes": [
   "1001565252",
@@ -9732,7 +9737,8 @@
   "https://www.calcalist.co.il/calcalistech/article/bypnouuxme",
   "https://www.calcalist.co.il/world_news/article/rkx0duugqg",
   "https://www.calcalist.co.il/local_news/article/h1ndwudxxg",
-  "https://www.calcalist.co.il/world_news/article/hkpieqdexe"
+  "https://www.calcalist.co.il/world_news/article/hkpieqdexe",
+  "https://www.calcalist.co.il/local_news/article/syj4p9olqx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -15869,7 +15875,12 @@
   "https://www.aljazeera.net/?t=1796926253",
   "https://www.aljazeera.net/?t=1796934191",
   "https://www.aljazeera.net/?t=1796935093",
-  "https://www.aljazeera.net/?t=1796935850"
+  "https://www.aljazeera.net/?t=1796935850",
+  "https://www.aljazeera.net/?t=1796935014",
+  "https://www.aljazeera.net/?t=1796922150",
+  "https://www.aljazeera.net/?t=1796928927",
+  "https://www.aljazeera.net/?t=1796937115",
+  "https://www.aljazeera.net/?t=1796932602"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -16007,7 +16018,8 @@
   "https://www.iranintl.com/en/202612102525",
   "https://www.iranintl.com/en/202612102545",
   "https://www.iranintl.com/en/202612105573",
-  "https://www.iranintl.com/en/202612108367"
+  "https://www.iranintl.com/en/202612108367",
+  "https://www.iranintl.com/en/202612100793"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
