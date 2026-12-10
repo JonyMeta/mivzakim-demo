@@ -891,7 +891,10 @@
   "https://www.ynet.co.il/news/article/syu87jugmx",
   "https://www.ynet.co.il/news/article/rk0mledgxl",
   "https://www.ynet.co.il/news/article/HyqwQgdeXe",
-  "https://www.ynet.co.il/news/article/s1nmpl00xxe"
+  "https://www.ynet.co.il/news/article/s1nmpl00xxe",
+  "https://www.ynet.co.il/news/article/hk9isxue7x",
+  "https://www.ynet.co.il/news/article/hy001hg00lqe",
+  "https://www.ynet.co.il/news/article/bk8m6g00exg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1661,7 +1664,9 @@
   "https://www.timesofisrael.com/liveblog_entry/former-hostages-families-tell-eisenkot-to-establish-inquiry-by-next-week-report/",
   "https://www.timesofisrael.com/liveblog_entry/utj-denies-shas-claim-haredim-losing-control-of-citizenship-decisions-though-official-filing-slightly-muddled/",
   "https://www.timesofisrael.com/liveblog_entry/saar-condemns-assassination-attempt-against-colombias-president/",
-  "https://www.timesofisrael.com/liveblog_entry/protest-outside-eisenkots-home-features-mock-terrorist-palestinian-flags/"
+  "https://www.timesofisrael.com/liveblog_entry/protest-outside-eisenkots-home-features-mock-terrorist-palestinian-flags/",
+  "https://www.timesofisrael.com/liveblog_entry/knesset-session-to-approve-new-government-set-to-last-late-into-the-night/",
+  "https://www.timesofisrael.com/liveblog_entry/italys-meloni-urges-new-israeli-government-to-push-peace-talks-with-beirut-offers-support-for-lebanese-army/"
  ],
  "maariv": [
   "1393456",
@@ -2464,7 +2469,10 @@
   "1397249",
   "1397250",
   "1397264",
-  "1397265"
+  "1397265",
+  "1397268",
+  "1397271",
+  "1397273"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -4913,7 +4921,9 @@
   "https://www.haaretz.co.il/sport/nba/2026-12-10/ty-article/.premium/000001a2-5f31-de2c-a7f3-df7dfca50000",
   "https://www.haaretz.co.il/blogs/yoav-mathov/2026-12-10/ty-article/000001a2-50b5-d276-abae-dbf79c0a0000",
   "https://www.haaretz.co.il/gallery/galleryfriday/2026-12-10/ty-article-magazine/.premium/000001a2-5a27-d148-a9b7-dabfdb3c0000",
-  "https://www.haaretz.co.il/food/dining/2026-12-10/ty-article-magazine/.highlight/000001a2-5b1a-de2c-a7f3-df5e12e60000"
+  "https://www.haaretz.co.il/food/dining/2026-12-10/ty-article-magazine/.highlight/000001a2-5b1a-de2c-a7f3-df5e12e60000",
+  "https://www.haaretz.co.il/sport/american-sport/2026-12-10/ty-article-magazine/.premium/000001a2-5ab1-d575-a5aa-7ab1e8b60000",
+  "https://www.haaretz.co.il/news/world/america/2026-12-10/ty-article/.premium/000001a2-5f4b-ddd5-afe6-5fdb3b8d0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -7439,7 +7449,14 @@
   "https://www.israelhayom.co.il/magazine/shishabat/article/22032187",
   "https://www.israelhayom.co.il/forreal/localy/article/22036003",
   "https://www.israelhayom.co.il/culture/films/article/22035492",
-  "https://www.israelhayom.co.il/news/politics/article/22036038"
+  "https://www.israelhayom.co.il/news/politics/article/22036038",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22036153",
+  "https://www.israelhayom.co.il/news/politics/article/22035836",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22036062",
+  "https://www.israelhayom.co.il/news/crime/article/22036268",
+  "https://www.israelhayom.co.il/forreal/localy/article/22036277",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22035651",
+  "https://www.israelhayom.co.il/culture/music/article/22035610"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -9114,9 +9131,11 @@
   "https://www.calcalist.co.il/style/article/rymfsy00x7l",
   "https://www.calcalist.co.il/world_news/article/sjykgloxme",
   "https://www.calcalist.co.il/calcalistech/article/hjgdwgolql",
-  "https://www.calcalist.co.il/article/sjqyieul7l"
+  "https://www.calcalist.co.il/article/sjqyieul7l",
+  "https://www.calcalist.co.il/calcalistech/article/bkgwvg00lxl",
+  "https://www.calcalist.co.il/calcalistech/article/rjla9g00gmx"
  ],
- "_model": "gemini-3-flash-preview",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -9669,7 +9688,10 @@
   "2026-12-10 11:38 ר\"מ איטליה מלוני: \"אנחנו מוכנים לארח שוב את שיחות המו\"מ בין ישראל ללבנון\"",
   "2026-12-10 11:41 בנט הודיע שיצביע נגד ממשלת איזנקוט: \"אינני בקואליציה, אך גם לא אהיה אופוזיציה אוטומטית\"",
   "2026-12-10 12:04 אתר החרמון: החל ממחר, הכניסה תתאפשר ברכישת כרטיסים מראש בלבד",
-  "2026-12-10 12:17 חטפו, תקפו ושדדו מטפלת סיעודית: כתב אישום הוגש נגד 6 תושבי הצפון"
+  "2026-12-10 12:17 חטפו, תקפו ושדדו מטפלת סיעודית: כתב אישום הוגש נגד 6 תושבי הצפון",
+  "2026-12-10 12:05 שני חשודים כבני 30 עוכבו לחקירה בחשד לביצוע ירי בקריית אונו, לא היו נפגעים בתקרית",
+  "2026-12-10 12:15 משתמשים מדווחים על תקלות ב-ChatGPT, בחברה פועלים לתקן את השיבושים",
+  "2026-12-10 12:24 הקבינט המדיני-ביטחוני של הממשלה החדשה יכיל 8 שרים שרים בלבד"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -10088,7 +10110,9 @@
   "https://www.sadanews.ps/news/360462.html",
   "https://www.sadanews.ps/articles/360466.html",
   "https://www.sadanews.ps/articles/360470.html",
-  "https://www.sadanews.ps/news/360474.html"
+  "https://www.sadanews.ps/news/360474.html",
+  "https://www.sadanews.ps/news/360492.html",
+  "https://www.sadanews.ps/news/360496.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -10752,7 +10776,8 @@
   "https://www.wattan.net/ar/news/503829.html",
   "https://www.wattan.net/ar/news/503830.html",
   "https://www.wattan.net/ar/news/503831.html",
-  "https://www.wattan.net/ar/news/503833.html"
+  "https://www.wattan.net/ar/news/503833.html",
+  "https://www.wattan.net/ar/news/503832.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -13064,7 +13089,11 @@
   "https://alquds.com/ar/posts/284819",
   "https://alquds.com/ar/posts/284820",
   "https://alquds.com/ar/posts/284821",
-  "https://alquds.com/ar/posts/284824"
+  "https://alquds.com/ar/posts/284824",
+  "https://alquds.com/ar/posts/284825",
+  "https://alquds.com/ar/posts/284827",
+  "https://alquds.com/ar/posts/284828",
+  "https://alquds.com/ar/posts/284829"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -14752,7 +14781,11 @@
   "https://www.aljazeera.net/?t=1796884113",
   "https://www.aljazeera.net/?t=1796892616",
   "https://www.aljazeera.net/?t=1796886397",
-  "https://www.aljazeera.net/?t=1796894749"
+  "https://www.aljazeera.net/?t=1796894749",
+  "https://www.aljazeera.net/?t=1796896313",
+  "https://www.aljazeera.net/?t=1796893400",
+  "https://www.aljazeera.net/?t=1796893823",
+  "https://www.aljazeera.net/?t=1796893227"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -15118,7 +15151,6 @@
   "https://www.washingtonpost.com/world/2026/12/10/israeli-parliament-expected-elevate-eisenkot-demote-netanyahu/"
  ],
  "_racha": {
-  "Globes: no pude leer la fuente": 5,
-  "Traducción: falló": 2
+  "Globes: no pude leer la fuente": 6
  }
 }
