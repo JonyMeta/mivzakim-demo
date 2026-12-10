@@ -3857,7 +3857,8 @@
   "72acf376d4a52a10VgnVCM200000650a10acRCRD",
   "2a316e976be52a10VgnVCM100000830b320aRCRD",
   "6bffcb56aae52a10VgnVCM100000830b320aRCRD",
-  "cad76e976be52a10VgnVCM100000830b320aRCRD"
+  "cad76e976be52a10VgnVCM100000830b320aRCRD",
+  "616d697b0ce52a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -8954,7 +8955,13 @@
   "https://www.calcalist.co.il/style/article/r1psvhvg7g",
   "https://www.calcalist.co.il/market/article/b1visnvexg",
   "https://www.calcalist.co.il/calcalistech/article/syxjx6plmx",
-  "https://www.calcalist.co.il/world_news/article/sygmms8lql"
+  "https://www.calcalist.co.il/world_news/article/sygmms8lql",
+  "https://www.calcalist.co.il/magazine/article/ps83pglxh",
+  "https://www.calcalist.co.il/magazine/article/qyiipqim9",
+  "https://www.calcalist.co.il/magazine/article/bvwzm4qso",
+  "https://www.calcalist.co.il/magazine/article/723xknp7a",
+  "https://www.calcalist.co.il/magazine/article/v6xftrch0",
+  "https://www.calcalist.co.il/magazine/article/pq92jrrmg"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -12798,7 +12805,8 @@
   "https://alquds.com/ar/posts/284718",
   "https://alquds.com/ar/posts/284720",
   "https://alquds.com/ar/posts/284721",
-  "https://alquds.com/ar/posts/284722"
+  "https://alquds.com/ar/posts/284722",
+  "https://alquds.com/ar/posts/284723"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
