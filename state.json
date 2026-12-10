@@ -2463,7 +2463,8 @@
   "1397239",
   "1397249",
   "1397250",
-  "1397264"
+  "1397264",
+  "1397265"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9112,7 +9113,8 @@
   "https://www.calcalist.co.il/market/article/6ue8zwau5",
   "https://www.calcalist.co.il/style/article/rymfsy00x7l",
   "https://www.calcalist.co.il/world_news/article/sjykgloxme",
-  "https://www.calcalist.co.il/calcalistech/article/hjgdwgolql"
+  "https://www.calcalist.co.il/calcalistech/article/hjgdwgolql",
+  "https://www.calcalist.co.il/article/sjqyieul7l"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
@@ -13059,7 +13061,8 @@
   "https://alquds.com/ar/posts/284818",
   "https://alquds.com/ar/posts/284819",
   "https://alquds.com/ar/posts/284820",
-  "https://alquds.com/ar/posts/284821"
+  "https://alquds.com/ar/posts/284821",
+  "https://alquds.com/ar/posts/284824"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -15112,6 +15115,6 @@
   "https://www.washingtonpost.com/world/2026/12/10/israeli-parliament-expected-elevate-eisenkot-demote-netanyahu/"
  ],
  "_racha": {
-  "Globes: no pude leer la fuente": 2
+  "Globes: no pude leer la fuente": 3
  }
 }
