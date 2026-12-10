@@ -1713,7 +1713,8 @@
   "https://www.timesofisrael.com/liveblog_entry/trump-eisenkot-will-do-a-great-job-ive-had-numerous-conversations-with-him/",
   "https://www.timesofisrael.com/liveblog_entry/likud-mk-nir-barkat-tells-netanyahu-take-responsibility-and-resign-reports/",
   "https://www.timesofisrael.com/liveblog_entry/four-arrested-over-protest-outside-eisenkots-house-police/",
-  "https://www.timesofisrael.com/liveblog_entry/idf-says-it-launched-interceptor-missile-at-suspicious-target-over-syria/"
+  "https://www.timesofisrael.com/liveblog_entry/idf-says-it-launched-interceptor-missile-at-suspicious-target-over-syria/",
+  "https://www.timesofisrael.com/liveblog_entry/several-outgoing-ministers-reportedly-refuse-to-hold-handover-ceremonies-with-illegitimate-successors/"
  ],
  "maariv": [
   "1393456",
@@ -4029,7 +4030,8 @@
   "d6584a7eb4062a10VgnVCM100000830b320aRCRD",
   "debfd3af05062a10VgnVCM200000650a10acRCRD",
   "3d42114e90062a10VgnVCM100000830b320aRCRD",
-  "cf613dd556062a10VgnVCM100000830b320aRCRD"
+  "cf613dd556062a10VgnVCM100000830b320aRCRD",
+  "6203a01fcdf52a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -7676,7 +7678,8 @@
   "https://www.israelhayom.co.il/news/law/article/22039854",
   "https://www.israelhayom.co.il/business/real-estate/article/22038995",
   "https://www.israelhayom.co.il/news/politics/article/22040051",
-  "https://www.israelhayom.co.il/sport/opinions-sport/article/22040031"
+  "https://www.israelhayom.co.il/sport/opinions-sport/article/22040031",
+  "https://www.israelhayom.co.il/news/law/article/22040240"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -8075,7 +8078,9 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917784",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917785",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917792",
-  "https://www.jpost.com/israel-news/article-917793"
+  "https://www.jpost.com/israel-news/article-917793",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917789",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917786"
  ],
  "globes": [
   "1001565252",
@@ -9389,9 +9394,11 @@
   "https://www.calcalist.co.il/market/article/hkmzf700xqx",
   "https://www.calcalist.co.il/local_news/article/byj4jndlme",
   "https://www.calcalist.co.il/local_news/article/s1inqvdlmg",
-  "https://www.calcalist.co.il/calcalistech/article/bjvu7e00eqx"
+  "https://www.calcalist.co.il/calcalistech/article/bjvu7e00eqx",
+  "https://www.calcalist.co.il/local_news/article/byteyeue7x",
+  "https://www.calcalist.co.il/local_news/article/sktdex00lme"
  ],
- "_model": "gemini-3.5-flash",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -10405,7 +10412,9 @@
   "https://www.sadanews.ps/news/360584.html",
   "https://www.sadanews.ps/news/360588.html",
   "https://www.sadanews.ps/news/360592.html",
-  "https://www.sadanews.ps/news/360603.html"
+  "https://www.sadanews.ps/news/360603.html",
+  "https://www.sadanews.ps/news/360607.html",
+  "https://www.sadanews.ps/business/360611.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -13519,7 +13528,11 @@
   "https://alquds.com/ar/posts/284968",
   "https://alquds.com/ar/posts/284970",
   "https://alquds.com/ar/posts/284969",
-  "https://alquds.com/ar/posts/284964"
+  "https://alquds.com/ar/posts/284964",
+  "https://alquds.com/ar/posts/284974",
+  "https://alquds.com/ar/posts/284976",
+  "https://alquds.com/ar/posts/284977",
+  "https://alquds.com/ar/posts/284978"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -15475,7 +15488,8 @@
   "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
   "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/heres-the-latest",
   "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/a-daunting-challenge-for-eisenkot-is-repairing-ties-with-the-united-states",
-  "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-compromises-on-ultra-orthodox-military-service-in-coalition-deal"
+  "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-compromises-on-ultra-orthodox-military-service-in-coalition-deal",
+  "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/israel-new-government-coalition-who"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -15649,7 +15663,5 @@
   "https://www.washingtonpost.com/world/2026/12/10/israeli-parliament-expected-elevate-eisenkot-demote-netanyahu/",
   "https://www.washingtonpost.com/world/2026/12/10/navi-pillay-receives-nobel-peace-prize-oslo/"
  ],
- "_racha": {
-  "Traducción: falló": 3
- }
+ "_racha": {}
 }
