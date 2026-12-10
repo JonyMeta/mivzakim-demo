@@ -926,7 +926,8 @@
   "https://www.ynet.co.il/news/article/rkwhfrdexg",
   "https://www.ynet.co.il/news/article/rknhmsdlxl",
   "https://www.ynet.co.il/news/article/b1gtxsueml",
-  "https://www.ynet.co.il/news/article/bj5meboxmx"
+  "https://www.ynet.co.il/news/article/bj5meboxmx",
+  "https://www.ynet.co.il/news/article/s1fllh00lxl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2541,7 +2542,8 @@
   "1397381",
   "1397395",
   "1397401",
-  "1397402"
+  "1397402",
+  "1397404"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -4043,7 +4045,9 @@
   "6203a01fcdf52a10VgnVCM100000830b320aRCRD",
   "f803b68a71062a10VgnVCM100000830b320aRCRD",
   "b9cb0051b6062a10VgnVCM200000650a10acRCRD",
-  "753a62bc19062a10VgnVCM100000830b320aRCRD"
+  "753a62bc19062a10VgnVCM100000830b320aRCRD",
+  "6b0e62bc19062a10VgnVCM100000830b320aRCRD",
+  "568abb5b59062a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -8588,7 +8592,8 @@
   "1001567013",
   "1001560906",
   "1001567017",
-  "1001567027"
+  "1001567027",
+  "1001567024"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -9428,7 +9433,7 @@
   "https://www.calcalist.co.il/local_news/article/sktdex00lme",
   "https://www.calcalist.co.il/market/article/tx4ei29zn"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -10005,7 +10010,8 @@
   "2026-12-10 16:46 צה\"ל: מיירט שוגר לעבר מטרה אווירית חשודה שזוהתה במרחב דרום סוריה, לא הופעלו התרעות",
   "2026-12-10 17:20 בישראל בודקים אם המטרה החשודה שזוהתה בדרום סוריה היא כטב\"ם ששוגר מאיראן",
   "2026-12-10 17:23 בנט: אני לא בקואליציה אבל גם לא אוטומטית באופוזיציה, אצביע על כל עניין לגופו",
-  "2026-12-10 17:30 נתניהו לפני הכניסה להצבעה: אני פה להילחם"
+  "2026-12-10 17:30 נתניהו לפני הכניסה להצבעה: אני פה להילחם",
+  "2026-12-10 17:35 המליאה מתכנסת כעת להצבעת אמון בממשלת איזנקוט"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -15336,7 +15342,8 @@
   "https://www.aljazeera.net/?t=1796912762",
   "https://www.aljazeera.net/?t=1796893285",
   "https://www.aljazeera.net/?t=1796908901",
-  "https://www.aljazeera.net/?t=1796908879"
+  "https://www.aljazeera.net/?t=1796908879",
+  "https://www.aljazeera.net/?t=1796915518"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
