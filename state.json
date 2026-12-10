@@ -914,7 +914,9 @@
   "https://www.ynet.co.il/news/article/hj11bxdexl",
   "https://www.ynet.co.il/news/article/bk3n4qdl7e",
   "https://www.ynet.co.il/news/article/r1w1axul7e",
-  "https://www.ynet.co.il/news/article/hyvej4oxmg"
+  "https://www.ynet.co.il/news/article/hyvej4oxmg",
+  "https://www.ynet.co.il/news/article/rjcke4olxg",
+  "https://www.ynet.co.il/news/article/Sy9jzNdxQe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1700,7 +1702,8 @@
   "https://www.timesofisrael.com/liveblog_entry/six-family-members-charged-with-kidnapping-attacking-nurse-for-money/",
   "https://www.timesofisrael.com/liveblog_entry/lebanese-pm-calls-off-cabinet-meeting-amid-fiery-pro-hezbollah-protests/",
   "https://www.timesofisrael.com/liveblog_entry/outgoing-minister-said-to-block-kibbutz-plans-to-dismantle-homes-bearing-witness-to-oct-7/",
-  "https://www.timesofisrael.com/liveblog_entry/herzog-calls-troops-in-gaza-modern-day-maccabees-in-visit-to-strip/"
+  "https://www.timesofisrael.com/liveblog_entry/herzog-calls-troops-in-gaza-modern-day-maccabees-in-visit-to-strip/",
+  "https://www.timesofisrael.com/liveblog_entry/nobel-peace-laureate-pillay-condemns-disgraceful-us-russian-action-against-icc/"
  ],
  "maariv": [
   "1393456",
@@ -2514,7 +2517,8 @@
   "1397299",
   "1397321",
   "1397344",
-  "1397345"
+  "1397345",
+  "1397369"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -4006,7 +4010,9 @@
   "22843a71bc952a10VgnVCM200000650a10acRCRD",
   "7aa724a162062a10VgnVCM200000650a10acRCRD",
   "5a65e2e482062a10VgnVCM100000830b320aRCRD",
-  "67f35a8783062a10VgnVCM200000650a10acRCRD"
+  "67f35a8783062a10VgnVCM200000650a10acRCRD",
+  "67ea23f634062a10VgnVCM200000650a10acRCRD",
+  "769f23f634062a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -8027,7 +8033,8 @@
   "https://www.jpost.com/israel-news/defense-news/article-917764",
   "https://www.jpost.com/israel-news/article-917767",
   "https://www.jpost.com/israel-news/crime-in-israel/article-917770",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917784"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917784",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917785"
  ],
  "globes": [
   "1001565252",
@@ -9337,9 +9344,10 @@
   "https://www.calcalist.co.il/local_news/article/hyu1gbdxqg",
   "https://www.calcalist.co.il/market/article/sy411yxolmg",
   "https://www.calcalist.co.il/market/article/rkf8rxoxxe",
-  "https://www.calcalist.co.il/market/article/hkmzf700xqx"
+  "https://www.calcalist.co.il/market/article/hkmzf700xqx",
+  "https://www.calcalist.co.il/local_news/article/byj4jndlme"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -9906,7 +9914,9 @@
   "2026-12-10 15:03 ח\"כ כמיל אבו רוקון הגיע לכנסת לאחר שהודיע שלא ישתתף בהצבעה. במפלגת ישר טוענים שיתמוך בה",
   "2026-12-10 15:04 מטעם נתניהו ממשיכים להפעיל לחץ כבד על חברי הכנסת ה\"מתנדנדים\"",
   "2026-12-10 15:45 המונים התאספו בחיפה עקב ניסיון מעצר עריק חרדי",
-  "2026-12-10 15:57 מנכ\"ל אנת'רופיק, דאריו אמודיי, נבחר לאיש השנה של מגזין \"טיים\" לשנת 2026"
+  "2026-12-10 15:57 מנכ\"ל אנת'רופיק, דאריו אמודיי, נבחר לאיש השנה של מגזין \"טיים\" לשנת 2026",
+  "2026-12-10 15:45 מפגינים חרדים התאספו בחיפה עקב ניסיון מעצר עריק",
+  "2026-12-10 16:13 ניר ברקת נגד נתניהו: \"תיקח אחריות, תתפטר מראשות הליכוד\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -15174,7 +15184,13 @@
   "https://www.aljazeera.net/?t=1796906929",
   "https://www.aljazeera.net/?t=1796898558",
   "https://www.aljazeera.net/?t=1796909854",
-  "https://www.aljazeera.net/?t=1796905667"
+  "https://www.aljazeera.net/?t=1796905667",
+  "https://www.aljazeera.net/?t=1796905680",
+  "https://www.aljazeera.net/?t=1796898976",
+  "https://www.aljazeera.net/?t=1796901161",
+  "https://www.aljazeera.net/?t=1796904035",
+  "https://www.aljazeera.net/?t=1796899374",
+  "https://www.aljazeera.net/?t=1796739642"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -15459,7 +15475,8 @@
   "https://www.cnn.com/2026/12/09/world/video/vote-tomorrow-could-unseat-israels-netanyahu-after-years-in-power-the-lead-jake-tapper",
   "https://www.cnn.com/2026/12/09/middleeast/netanyahu-eisenkot-knesset-confidence-vote-latam-intl",
   "https://www.cnn.com/2026/12/10/politics/f-16-loss-friendly-fire-risks-crowded-skies-hormuz",
-  "https://www.cnn.com/2026/12/10/world/live-news/israel-knesset-parliament-vote-netanyahu-eisenkot-live"
+  "https://www.cnn.com/2026/12/10/world/live-news/israel-knesset-parliament-vote-netanyahu-eisenkot-live",
+  "https://www.cnn.com/2026/12/10/middleeast/grand-theft-auto-6-gta-iraq-ban-intl"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
@@ -15546,7 +15563,5 @@
   "https://www.washingtonpost.com/world/2026/12/09/iran-declares-public-holiday-save-gas-thwart-flu-outbreak/",
   "https://www.washingtonpost.com/world/2026/12/10/israeli-parliament-expected-elevate-eisenkot-demote-netanyahu/"
  ],
- "_racha": {
-  "Traducción: falló": 1
- }
+ "_racha": {}
 }
