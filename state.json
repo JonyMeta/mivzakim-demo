@@ -3987,7 +3987,8 @@
   "40b3b2a6def52a10VgnVCM200000650a10acRCRD",
   "63cd45ddaaf52a10VgnVCM200000650a10acRCRD",
   "a8ecf7e9aef52a10VgnVCM100000830b320aRCRD",
-  "348238409ee52a10VgnVCM100000830b320aRCRD"
+  "348238409ee52a10VgnVCM100000830b320aRCRD",
+  "8d3bd4bf50062a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -7576,7 +7577,10 @@
   "https://www.israelhayom.co.il/business/real-estate/article/22038107",
   "https://www.israelhayom.co.il/culture/music/article/22037803",
   "https://www.israelhayom.co.il/business/real-estate/article/22038212",
-  "https://www.israelhayom.co.il/business/real-estate/article/22038232"
+  "https://www.israelhayom.co.il/business/real-estate/article/22038232",
+  "https://www.israelhayom.co.il/food/food-news/article/22037572",
+  "https://www.israelhayom.co.il/culture/tv/article/22038261",
+  "https://www.israelhayom.co.il/news/politics/article/22037800"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -9277,9 +9281,10 @@
   "https://www.calcalist.co.il/local_news/article/r1yg0gdgxe",
   "https://www.calcalist.co.il/local_news/article/hjsl6gdeqe",
   "https://www.calcalist.co.il/local_news/article/bjmv2gulxg",
-  "https://www.calcalist.co.il/local_news/article/hyu1gbdxqg"
+  "https://www.calcalist.co.il/local_news/article/hyu1gbdxqg",
+  "https://www.calcalist.co.il/market/article/sy411yxolmg"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -10276,7 +10281,8 @@
   "https://www.sadanews.ps/articles/360550.html",
   "https://www.sadanews.ps/news/360554.html",
   "https://www.sadanews.ps/news/360558.html",
-  "https://www.sadanews.ps/news/360562.html"
+  "https://www.sadanews.ps/news/360562.html",
+  "https://www.sadanews.ps/business/360421.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -10959,7 +10965,8 @@
   "https://www.wattan.net/ar/news/503856.html",
   "https://www.wattan.net/ar/news/503858.html",
   "https://www.wattan.net/ar/news/503859.html",
-  "https://www.wattan.net/ar/news/503861.html"
+  "https://www.wattan.net/ar/news/503861.html",
+  "https://www.wattan.net/ar/news/503862.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -13338,7 +13345,11 @@
   "https://alquds.com/ar/posts/284914",
   "https://alquds.com/ar/posts/284915",
   "https://alquds.com/ar/community/5182",
-  "https://alquds.com/ar/posts/284916"
+  "https://alquds.com/ar/posts/284916",
+  "https://alquds.com/ar/posts/284921",
+  "https://alquds.com/ar/posts/284920",
+  "https://alquds.com/ar/posts/284919",
+  "https://alquds.com/ar/posts/284922"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -15063,7 +15074,8 @@
   "https://www.aljazeera.net/?t=1796894573",
   "https://www.aljazeera.net/?t=1796891783",
   "https://www.aljazeera.net/?t=1796899352",
-  "https://www.aljazeera.net/?t=1796899872"
+  "https://www.aljazeera.net/?t=1796899872",
+  "https://www.aljazeera.net/?t=1796565239"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -15431,7 +15443,5 @@
   "https://www.washingtonpost.com/world/2026/12/09/iran-declares-public-holiday-save-gas-thwart-flu-outbreak/",
   "https://www.washingtonpost.com/world/2026/12/10/israeli-parliament-expected-elevate-eisenkot-demote-netanyahu/"
  ],
- "_racha": {
-  "Traducción: falló": 1
- }
+ "_racha": {}
 }
