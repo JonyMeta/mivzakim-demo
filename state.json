@@ -927,7 +927,10 @@
   "https://www.ynet.co.il/news/article/rknhmsdlxl",
   "https://www.ynet.co.il/news/article/b1gtxsueml",
   "https://www.ynet.co.il/news/article/bj5meboxmx",
-  "https://www.ynet.co.il/news/article/s1fllh00lxl"
+  "https://www.ynet.co.il/news/article/s1fllh00lxl",
+  "https://www.ynet.co.il/news/article/rkmf8ruxql",
+  "https://www.ynet.co.il/news/article/bjr4phuexl",
+  "https://www.ynet.co.il/news/article/rkdpthoe7g"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1721,7 +1724,9 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-says-it-launched-interceptor-missile-at-suspicious-target-over-syria/",
   "https://www.timesofisrael.com/liveblog_entry/several-outgoing-ministers-reportedly-refuse-to-hold-handover-ceremonies-with-illegitimate-successors/",
   "https://www.timesofisrael.com/liveblog_entry/watch-knesset-convenes-for-vote-on-swearing-in-gadi-eisenkot-led-government-ousting-netanyahu/",
-  "https://www.timesofisrael.com/liveblog_entry/kamil-abu-rukun-member-of-eisenkots-yashar-party-says-hell-vote-for-government/"
+  "https://www.timesofisrael.com/liveblog_entry/kamil-abu-rukun-member-of-eisenkots-yashar-party-says-hell-vote-for-government/",
+  "https://www.timesofisrael.com/liveblog_entry/bennett-claims-hes-not-automatically-in-opposition-despite-vowing-to-vote-against-eisenkot-government/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-opens-knesset-vote-on-his-government-amid-loud-heckling-from-outgoing-coalition/"
  ],
  "maariv": [
   "1393456",
@@ -2543,7 +2548,8 @@
   "1397395",
   "1397401",
   "1397402",
-  "1397404"
+  "1397404",
+  "1397410"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9433,7 +9439,7 @@
   "https://www.calcalist.co.il/local_news/article/sktdex00lme",
   "https://www.calcalist.co.il/market/article/tx4ei29zn"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.5-flash",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -10011,7 +10017,9 @@
   "2026-12-10 17:20 בישראל בודקים אם המטרה החשודה שזוהתה בדרום סוריה היא כטב\"ם ששוגר מאיראן",
   "2026-12-10 17:23 בנט: אני לא בקואליציה אבל גם לא אוטומטית באופוזיציה, אצביע על כל עניין לגופו",
   "2026-12-10 17:30 נתניהו לפני הכניסה להצבעה: אני פה להילחם",
-  "2026-12-10 17:35 המליאה מתכנסת כעת להצבעת אמון בממשלת איזנקוט"
+  "2026-12-10 17:35 המליאה מתכנסת כעת להצבעת אמון בממשלת איזנקוט",
+  "2026-12-10 17:42 איזנקוט במליאה: \"קורא לכל הצעירים והצעירות להתגייס. מבטיח שצהל יגדל\"",
+  "2026-12-10 17:51 איזנקוט: המדינה תקים בשבועות הקרובים ועדת חקירה ממלכתית לחקר אירועי 7 באוקטובר ע\"פ חוק"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -15343,7 +15351,16 @@
   "https://www.aljazeera.net/?t=1796893285",
   "https://www.aljazeera.net/?t=1796908901",
   "https://www.aljazeera.net/?t=1796908879",
-  "https://www.aljazeera.net/?t=1796915518"
+  "https://www.aljazeera.net/?t=1796915518",
+  "https://www.aljazeera.net/?t=1796914625",
+  "https://www.aljazeera.net/?t=1796907914",
+  "https://www.aljazeera.net/?t=1796908684",
+  "https://www.aljazeera.net/?t=1796913640",
+  "https://www.aljazeera.net/?t=1796905856",
+  "https://www.aljazeera.net/?t=1796905078",
+  "https://www.aljazeera.net/?t=1796912834",
+  "https://www.aljazeera.net/?t=1796899615",
+  "https://www.aljazeera.net/?t=1796916600"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -15719,6 +15736,6 @@
   "https://www.washingtonpost.com/world/2026/12/10/navi-pillay-receives-nobel-peace-prize-oslo/"
  ],
  "_racha": {
-  "Traducción: falló": 2
+  "Traducción: falló": 3
  }
 }
