@@ -938,7 +938,8 @@
   "https://www.ynet.co.il/news/article/hkdrohoeqe",
   "https://www.ynet.co.il/news/article/r1gwos00lxe",
   "https://www.ynet.co.il/news/article/by2soh00xme",
-  "https://www.ynet.co.il/news/article/rydm6bolqx"
+  "https://www.ynet.co.il/news/article/rydm6bolqx",
+  "https://www.ynet.co.il/news/article/rjle3hugqg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1735,7 +1736,9 @@
   "https://www.timesofisrael.com/liveblog_entry/kamil-abu-rukun-member-of-eisenkots-yashar-party-says-hell-vote-for-government/",
   "https://www.timesofisrael.com/liveblog_entry/bennett-claims-hes-not-automatically-in-opposition-despite-vowing-to-vote-against-eisenkot-government/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-opens-knesset-vote-on-his-government-amid-loud-heckling-from-outgoing-coalition/",
-  "https://www.timesofisrael.com/liveblog_entry/outgoing-finance-minister-says-he-deducted-another-100-million-from-pa-tax-revenues/"
+  "https://www.timesofisrael.com/liveblog_entry/outgoing-finance-minister-says-he-deducted-another-100-million-from-pa-tax-revenues/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-vows-to-establish-oct-7-state-commission-of-inquiry-increase-idf-enlistment-amid-heckling-from-outgoing-coalition/",
+  "https://www.timesofisrael.com/liveblog_entry/likud-mks-ejected-from-knesset-plenum-for-heckling-during-eisenkots-speech/"
  ],
  "maariv": [
   "1393456",
@@ -2560,7 +2563,8 @@
   "1397404",
   "1397410",
   "1397408",
-  "1397416"
+  "1397416",
+  "1397415"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -7742,7 +7746,10 @@
   "https://www.israelhayom.co.il/sport/world-soccer/article/22040836",
   "https://www.israelhayom.co.il/magazine/hashavua/article/22040618",
   "https://www.israelhayom.co.il/business/consumers/article/22027626",
-  "https://www.israelhayom.co.il/sport/offside/article/22040938"
+  "https://www.israelhayom.co.il/sport/offside/article/22040938",
+  "https://www.israelhayom.co.il/news/municipal/article/22041008",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22040936",
+  "https://www.israelhayom.co.il/tech/article/22040767"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13634,7 +13641,8 @@
   "https://alquds.com/ar/posts/285000",
   "https://alquds.com/ar/posts/285001",
   "https://alquds.com/ar/posts/285002",
-  "https://alquds.com/ar/posts/285003"
+  "https://alquds.com/ar/posts/285003",
+  "https://alquds.com/ar/posts/285004"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -15780,6 +15788,6 @@
   "https://www.washingtonpost.com/world/2026/12/10/navi-pillay-receives-nobel-peace-prize-oslo/"
  ],
  "_racha": {
-  "Traducción: falló": 9
+  "Traducción: falló": 10
  }
 }
