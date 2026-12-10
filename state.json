@@ -945,7 +945,9 @@
   "https://www.ynet.co.il/news/article/bjn60sdg7x",
   "https://www.ynet.co.il/news/article/s1pl1uolxe",
   "https://www.ynet.co.il/news/article/bj61gloeqe",
-  "https://www.ynet.co.il/news/article/rktsllulxe"
+  "https://www.ynet.co.il/news/article/rktsllulxe",
+  "https://www.ynet.co.il/news/article/b1yozlugmg",
+  "https://www.ynet.co.il/news/article/hkt0wudgqx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1747,7 +1749,10 @@
   "https://www.timesofisrael.com/liveblog_entry/likud-mks-ejected-from-knesset-plenum-for-heckling-during-eisenkots-speech/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-hails-trump-as-true-friend-of-israel-vows-to-rehabilitate-frayed-ties-with-us-expand-regional-peace/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-concludes-speech-netanyahu-takes-podium-before-vote-on-his-ouster/",
-  "https://www.timesofisrael.com/liveblog_entry/eisenkot-to-arab-citizens-the-attack-on-you-is-an-attack-on-the-values-of-the-declaration-of-independence/"
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-to-arab-citizens-the-attack-on-you-is-an-attack-on-the-values-of-the-declaration-of-independence/",
+  "https://www.timesofisrael.com/liveblog_entry/invoking-fallen-son-gal-eisenkot-calls-for-unity-vows-to-take-responsibility-and-steer-israel-in-new-direction/",
+  "https://www.timesofisrael.com/liveblog_entry/netanyahu-i-will-establish-the-next-government-after-eisenkot/",
+  "https://www.timesofisrael.com/liveblog_entry/pa-president-we-will-work-with-any-israeli-government-that-ends-war-and-settlement-activity/"
  ],
  "maariv": [
   "1393456",
@@ -2576,7 +2581,11 @@
   "1397415",
   "1397419",
   "1397421",
-  "1397430"
+  "1397430",
+  "1397424",
+  "1397425",
+  "1397426",
+  "1397427"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -7770,7 +7779,8 @@
   "https://www.israelhayom.co.il/culture/internet-culture/article/22040647",
   "https://www.israelhayom.co.il/lifestyle/fashion/article/22040896",
   "https://www.israelhayom.co.il/sport/other-sports/article/22038948",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22041211"
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22041211",
+  "https://www.israelhayom.co.il/magazine/hashavua/article/22040923"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -9493,7 +9503,7 @@
   "https://www.calcalist.co.il/market/article/tx4ei29zn",
   "https://www.calcalist.co.il/local_news/article/rkjy0sugql"
  ],
- "_model": "gemini-3-flash-preview",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -10079,7 +10089,9 @@
   "2026-12-10 17:58 איזנקוט: \"נשים סוף לעידן הג'ובים, נפתח עידן של מצוינות ומקצועיות\"",
   "2026-12-10 18:04 חברי הכנסת פרוש ושטארק מיהדות התורה לא הוצגו כחלק מהממשלה בנאומו של איזנקוט",
   "2026-12-10 18:17 נתניהו בנאומו במליאה: אתמוך בפעולות באיראן \"בכל מקום בו אשב\"",
-  "2026-12-10 18:20 נתניהו: \"זאת ממשלה של שקר וגניבת דעת\", יאיר גולן יצא מהמליאה"
+  "2026-12-10 18:20 נתניהו: \"זאת ממשלה של שקר וגניבת דעת\", יאיר גולן יצא מהמליאה",
+  "2026-12-10 18:23 ח\"כ יאיא פינק ממפלגת הדמוקרטים הוצא ממליאת הכנסת בזמן נאום נתניהו",
+  "2026-12-10 18:28 נתניהו תוקף את ממשלת איזנקוט: אתם נותנים לאחים המוסלמים להשתלט על המדינה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -15821,6 +15833,6 @@
   "https://www.washingtonpost.com/world/2026/12/10/navi-pillay-receives-nobel-peace-prize-oslo/"
  ],
  "_racha": {
-  "Traducción: falló": 13
+  "Traducción: falló": 14
  }
 }
