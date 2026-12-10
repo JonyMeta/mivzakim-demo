@@ -922,7 +922,11 @@
   "https://www.ynet.co.il/news/article/h1tnveoexl",
   "https://www.ynet.co.il/news/article/ryryonuxmg",
   "https://www.ynet.co.il/news/article/s113wvog7x",
-  "https://www.ynet.co.il/news/article/bj4yq400eqx"
+  "https://www.ynet.co.il/news/article/bj4yq400eqx",
+  "https://www.ynet.co.il/news/article/rkwhfrdexg",
+  "https://www.ynet.co.il/news/article/rknhmsdlxl",
+  "https://www.ynet.co.il/news/article/b1gtxsueml",
+  "https://www.ynet.co.il/news/article/bj5meboxmx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2532,7 +2536,8 @@
   "1397369",
   "1397373",
   "1397375",
-  "1397381"
+  "1397381",
+  "1397395"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -5051,7 +5056,9 @@
   "https://www.haaretz.co.il/food/drinks/2026-12-10/ty-article-magazine/.premium/000001a2-5a3d-d148-a9b7-dabf4e480000",
   "https://www.haaretz.co.il/news/politi/2026-12-10/ty-article/000001a2-6057-dae2-a9af-6c7f780d0000",
   "https://www.haaretz.co.il/news/world/europe/2026-12-10/ty-article/.premium/000001a2-603b-de2c-a7f3-fd7f00fe0000",
-  "https://www.haaretz.co.il/news/elections/2026-12-10/ty-article/.premium/000001a2-5f52-d148-a9b7-dfda3e9d0000"
+  "https://www.haaretz.co.il/news/elections/2026-12-10/ty-article/.premium/000001a2-5f52-d148-a9b7-dfda3e9d0000",
+  "https://www.haaretz.co.il/news/world/europe/2026-12-10/ty-article/.premium/000001a2-606a-ddd5-afe6-7bfa71060000",
+  "https://www.haaretz.co.il/opinions/2026-12-10/ty-article-opinion/.premium/000001a2-5fdb-d148-a9b7-dfdb624f0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -9404,7 +9411,8 @@
   "https://www.calcalist.co.il/local_news/article/s1inqvdlmg",
   "https://www.calcalist.co.il/calcalistech/article/bjvu7e00eqx",
   "https://www.calcalist.co.il/local_news/article/byteyeue7x",
-  "https://www.calcalist.co.il/local_news/article/sktdex00lme"
+  "https://www.calcalist.co.il/local_news/article/sktdex00lme",
+  "https://www.calcalist.co.il/market/article/tx4ei29zn"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -9980,7 +9988,9 @@
   "2026-12-10 16:21 מהומה בישיבת הסיעה של הליכוד: ח\"כים צעקו על ברקת - שיצא מהחדר",
   "2026-12-10 16:23 חבר הכנסת כמיל אבו רוקון לכאן חדשות: אצביע בעד",
   "2026-12-10 16:24 טראמפ על איזנקוט: אני חושב שהוא יעשה עבודה טובה",
-  "2026-12-10 16:46 צה\"ל: מיירט שוגר לעבר מטרה אווירית חשודה שזוהתה במרחב דרום סוריה, לא הופעלו התרעות"
+  "2026-12-10 16:46 צה\"ל: מיירט שוגר לעבר מטרה אווירית חשודה שזוהתה במרחב דרום סוריה, לא הופעלו התרעות",
+  "2026-12-10 17:20 בישראל בודקים אם המטרה החשודה שזוהתה בדרום סוריה היא כטב\"ם ששוגר מאיראן",
+  "2026-12-10 17:23 בנט: אני לא בקואליציה אבל גם לא אוטומטית באופוזיציה, אצביע על כל עניין לגופו"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -10422,7 +10432,8 @@
   "https://www.sadanews.ps/news/360592.html",
   "https://www.sadanews.ps/news/360603.html",
   "https://www.sadanews.ps/news/360607.html",
-  "https://www.sadanews.ps/business/360611.html"
+  "https://www.sadanews.ps/business/360611.html",
+  "https://www.sadanews.ps/news/360615.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -13544,7 +13555,15 @@
   "https://alquds.com/ar/posts/284979",
   "https://alquds.com/ar/posts/284980",
   "https://alquds.com/ar/posts/284981",
-  "https://alquds.com/ar/posts/284982"
+  "https://alquds.com/ar/posts/284982",
+  "https://alquds.com/ar/posts/284983",
+  "https://alquds.com/ar/posts/284984",
+  "https://alquds.com/ar/posts/284985",
+  "https://alquds.com/ar/posts/284987",
+  "https://alquds.com/ar/posts/284986",
+  "https://alquds.com/ar/posts/284988",
+  "https://alquds.com/ar/posts/284990",
+  "https://alquds.com/ar/posts/284991"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -15675,7 +15694,5 @@
   "https://www.washingtonpost.com/world/2026/12/10/israeli-parliament-expected-elevate-eisenkot-demote-netanyahu/",
   "https://www.washingtonpost.com/world/2026/12/10/navi-pillay-receives-nobel-peace-prize-oslo/"
  ],
- "_racha": {
-  "Traducción: falló": 2
- }
+ "_racha": {}
 }
