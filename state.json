@@ -869,7 +869,8 @@
   "https://www.ynet.co.il/news/article/sk9j6pdeqx",
   "https://www.ynet.co.il/news/article/h1c4cvde7g",
   "https://www.ynet.co.il/news/article/bjle9uvgml",
-  "https://www.ynet.co.il/news/article/ryhv49pxxe"
+  "https://www.ynet.co.il/news/article/ryhv49pxxe",
+  "https://www.ynet.co.il/news/article/sjjabipxxg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -8846,7 +8847,15 @@
   "https://www.calcalist.co.il/market/article/zzt9msr29",
   "https://www.calcalist.co.il/local_news/article/hyhvq7wg7l",
   "https://www.calcalist.co.il/local_news/article/b12k1vdexg",
-  "https://www.calcalist.co.il/local_news/article/h111ednpgxe"
+  "https://www.calcalist.co.il/local_news/article/h111ednpgxe",
+  "https://www.calcalist.co.il/market/article/6c1muycse",
+  "https://www.calcalist.co.il/local_news/article/hkaulqdexg",
+  "https://www.calcalist.co.il/market/article/g9hb41kyj",
+  "https://www.calcalist.co.il/world_news/article/b1qa47vlqx",
+  "https://www.calcalist.co.il/world_news/article/h1ukmxplqg",
+  "https://www.calcalist.co.il/calcalistech/article/sjpq007wemg",
+  "https://www.calcalist.co.il/calcalistech/article/bkaj5xplme",
+  "https://www.calcalist.co.il/local_news/article/b1calxdlmg"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -12641,7 +12650,11 @@
   "https://alquds.com/ar/posts/284679",
   "https://alquds.com/ar/posts/284680",
   "https://alquds.com/ar/community/5171",
-  "https://alquds.com/ar/posts/284685"
+  "https://alquds.com/ar/posts/284685",
+  "https://alquds.com/ar/posts/284689",
+  "https://alquds.com/ar/posts/284694",
+  "https://alquds.com/ar/posts/284693",
+  "https://alquds.com/ar/posts/284695"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -14292,7 +14305,8 @@
   "https://www.aljazeera.net/?t=1796857167",
   "https://www.aljazeera.net/?t=1796856633",
   "https://www.aljazeera.net/?t=1796859998",
-  "https://www.aljazeera.net/?t=1796866011"
+  "https://www.aljazeera.net/?t=1796866011",
+  "https://www.aljazeera.net/?t=1796838899"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
