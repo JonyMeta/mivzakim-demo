@@ -930,7 +930,15 @@
   "https://www.ynet.co.il/news/article/s1fllh00lxl",
   "https://www.ynet.co.il/news/article/rkmf8ruxql",
   "https://www.ynet.co.il/news/article/bjr4phuexl",
-  "https://www.ynet.co.il/news/article/rkdpthoe7g"
+  "https://www.ynet.co.il/news/article/rkdpthoe7g",
+  "https://www.ynet.co.il/news/article/rybf00hol7x",
+  "https://www.ynet.co.il/news/article/rjvbtsoemx",
+  "https://www.ynet.co.il/news/article/sklkksugxl",
+  "https://www.ynet.co.il/news/article/bkqp9hulxl",
+  "https://www.ynet.co.il/news/article/hkdrohoeqe",
+  "https://www.ynet.co.il/news/article/r1gwos00lxe",
+  "https://www.ynet.co.il/news/article/by2soh00xme",
+  "https://www.ynet.co.il/news/article/rydm6bolqx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1726,7 +1734,8 @@
   "https://www.timesofisrael.com/liveblog_entry/watch-knesset-convenes-for-vote-on-swearing-in-gadi-eisenkot-led-government-ousting-netanyahu/",
   "https://www.timesofisrael.com/liveblog_entry/kamil-abu-rukun-member-of-eisenkots-yashar-party-says-hell-vote-for-government/",
   "https://www.timesofisrael.com/liveblog_entry/bennett-claims-hes-not-automatically-in-opposition-despite-vowing-to-vote-against-eisenkot-government/",
-  "https://www.timesofisrael.com/liveblog_entry/eisenkot-opens-knesset-vote-on-his-government-amid-loud-heckling-from-outgoing-coalition/"
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-opens-knesset-vote-on-his-government-amid-loud-heckling-from-outgoing-coalition/",
+  "https://www.timesofisrael.com/liveblog_entry/outgoing-finance-minister-says-he-deducted-another-100-million-from-pa-tax-revenues/"
  ],
  "maariv": [
   "1393456",
@@ -2549,7 +2558,9 @@
   "1397401",
   "1397402",
   "1397404",
-  "1397410"
+  "1397410",
+  "1397408",
+  "1397416"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -4053,7 +4064,10 @@
   "b9cb0051b6062a10VgnVCM200000650a10acRCRD",
   "753a62bc19062a10VgnVCM100000830b320aRCRD",
   "6b0e62bc19062a10VgnVCM100000830b320aRCRD",
-  "568abb5b59062a10VgnVCM200000650a10acRCRD"
+  "568abb5b59062a10VgnVCM200000650a10acRCRD",
+  "dae2bb5b59062a10VgnVCM200000650a10acRCRD",
+  "5262bb5b59062a10VgnVCM200000650a10acRCRD",
+  "38503e645a062a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -7721,7 +7735,13 @@
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22040667",
   "https://www.israelhayom.co.il/tech/animals/article/22035250",
   "https://www.israelhayom.co.il/business/real-estate/article/22038106",
-  "https://www.israelhayom.co.il/mumlazim/article/22041057"
+  "https://www.israelhayom.co.il/mumlazim/article/22041057",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22040637",
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22036780",
+  "https://www.israelhayom.co.il/culture/tv/article/22039709",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22040836",
+  "https://www.israelhayom.co.il/magazine/hashavua/article/22040618",
+  "https://www.israelhayom.co.il/business/consumers/article/22027626"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -9442,7 +9462,7 @@
   "https://www.calcalist.co.il/local_news/article/sktdex00lme",
   "https://www.calcalist.co.il/market/article/tx4ei29zn"
  ],
- "_model": "gemini-3.5-flash",
+ "_model": "gemini-3-flash-preview",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -10022,7 +10042,11 @@
   "2026-12-10 17:30 נתניהו לפני הכניסה להצבעה: אני פה להילחם",
   "2026-12-10 17:35 המליאה מתכנסת כעת להצבעת אמון בממשלת איזנקוט",
   "2026-12-10 17:42 איזנקוט במליאה: \"קורא לכל הצעירים והצעירות להתגייס. מבטיח שצהל יגדל\"",
-  "2026-12-10 17:51 איזנקוט: המדינה תקים בשבועות הקרובים ועדת חקירה ממלכתית לחקר אירועי 7 באוקטובר ע\"פ חוק"
+  "2026-12-10 17:51 איזנקוט: המדינה תקים בשבועות הקרובים ועדת חקירה ממלכתית לחקר אירועי 7 באוקטובר ע\"פ חוק",
+  "2026-12-10 17:49 איזנקוט למתנגדי הממשלה: \"אני יודע שחלקכם חוששים. אני לעולם לא אזלזל בפחדים שלכם\"",
+  "2026-12-10 17:54 איזנקוט בפנייה לחברה הערבית: הממשלה תפעל כדי שתוכלו לבנות חיים טובים",
+  "2026-12-10 17:58 איזנקוט: \"נשים סוף לעידן הג'ובים, נפתח עידן של מצוינות ומקצועיות\"",
+  "2026-12-10 18:04 חברי הכנסת פרוש ושטארק מיהדות התורה לא הוצגו כחלק מהממשלה בנאומו של איזנקוט"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -11161,7 +11185,8 @@
   "https://www.wattan.net/ar/news/503874.html",
   "https://www.wattan.net/ar/news/503875.html",
   "https://www.wattan.net/ar/news/503876.html",
-  "https://www.wattan.net/ar/news/503877.html"
+  "https://www.wattan.net/ar/news/503877.html",
+  "https://www.wattan.net/ar/news/503878.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -13597,7 +13622,13 @@
   "https://alquds.com/ar/posts/284986",
   "https://alquds.com/ar/posts/284988",
   "https://alquds.com/ar/posts/284990",
-  "https://alquds.com/ar/posts/284991"
+  "https://alquds.com/ar/posts/284991",
+  "https://alquds.com/ar/posts/284992",
+  "https://alquds.com/ar/posts/284993",
+  "https://alquds.com/ar/posts/284994",
+  "https://alquds.com/ar/posts/284996",
+  "https://alquds.com/ar/posts/284995",
+  "https://alquds.com/ar/posts/284998"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -15739,6 +15770,6 @@
   "https://www.washingtonpost.com/world/2026/12/10/navi-pillay-receives-nobel-peace-prize-oslo/"
  ],
  "_racha": {
-  "Traducción: falló": 5
+  "Traducción: falló": 6
  }
 }
