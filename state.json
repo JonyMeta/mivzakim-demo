@@ -5050,7 +5050,8 @@
   "https://www.haaretz.co.il/news/elections/2026-12-10/ty-article-live/.premium/000001a2-5fdc-de2c-a7f3-dfdc33120000",
   "https://www.haaretz.co.il/food/drinks/2026-12-10/ty-article-magazine/.premium/000001a2-5a3d-d148-a9b7-dabf4e480000",
   "https://www.haaretz.co.il/news/politi/2026-12-10/ty-article/000001a2-6057-dae2-a9af-6c7f780d0000",
-  "https://www.haaretz.co.il/news/world/europe/2026-12-10/ty-article/.premium/000001a2-603b-de2c-a7f3-fd7f00fe0000"
+  "https://www.haaretz.co.il/news/world/europe/2026-12-10/ty-article/.premium/000001a2-603b-de2c-a7f3-fd7f00fe0000",
+  "https://www.haaretz.co.il/news/elections/2026-12-10/ty-article/.premium/000001a2-5f52-d148-a9b7-dfda3e9d0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -7679,7 +7680,14 @@
   "https://www.israelhayom.co.il/business/real-estate/article/22038995",
   "https://www.israelhayom.co.il/news/politics/article/22040051",
   "https://www.israelhayom.co.il/sport/opinions-sport/article/22040031",
-  "https://www.israelhayom.co.il/news/law/article/22040240"
+  "https://www.israelhayom.co.il/news/law/article/22040240",
+  "https://www.israelhayom.co.il/mumlazim/article/22040340",
+  "https://www.israelhayom.co.il/mumlazim/article/22040277",
+  "https://www.israelhayom.co.il/forreal/localy/article/22040200",
+  "https://www.israelhayom.co.il/news/law/article/22040359",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22040249",
+  "https://www.israelhayom.co.il/sport/other-sports/article/22038950",
+  "https://www.israelhayom.co.il/culture/tv/article/22040244"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -9398,7 +9406,7 @@
   "https://www.calcalist.co.il/local_news/article/byteyeue7x",
   "https://www.calcalist.co.il/local_news/article/sktdex00lme"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -13532,7 +13540,11 @@
   "https://alquds.com/ar/posts/284974",
   "https://alquds.com/ar/posts/284976",
   "https://alquds.com/ar/posts/284977",
-  "https://alquds.com/ar/posts/284978"
+  "https://alquds.com/ar/posts/284978",
+  "https://alquds.com/ar/posts/284979",
+  "https://alquds.com/ar/posts/284980",
+  "https://alquds.com/ar/posts/284981",
+  "https://alquds.com/ar/posts/284982"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -15664,6 +15676,6 @@
   "https://www.washingtonpost.com/world/2026/12/10/navi-pillay-receives-nobel-peace-prize-oslo/"
  ],
  "_racha": {
-  "Traducción: falló": 1
+  "Traducción: falló": 2
  }
 }
