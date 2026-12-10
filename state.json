@@ -918,7 +918,8 @@
   "https://www.ynet.co.il/news/article/rjcke4olxg",
   "https://www.ynet.co.il/news/article/Sy9jzNdxQe",
   "https://www.ynet.co.il/news/article/hy50xvdgmx",
-  "https://www.ynet.co.il/news/article/Byk9LNulXl"
+  "https://www.ynet.co.il/news/article/Byk9LNulXl",
+  "https://www.ynet.co.il/news/article/h1tnveoexl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7651,7 +7652,14 @@
   "https://www.israelhayom.co.il/tech/archaeology/article/22039163",
   "https://www.israelhayom.co.il/news/local/article/22039365",
   "https://www.israelhayom.co.il/news/local/article/22039575",
-  "https://www.israelhayom.co.il/forreal/localy/article/22039384"
+  "https://www.israelhayom.co.il/forreal/localy/article/22039384",
+  "https://www.israelhayom.co.il/magazine/hashavua/article/22038541",
+  "https://www.israelhayom.co.il/news/politics/article/22039590",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22039465",
+  "https://www.israelhayom.co.il/business/article/22039233",
+  "https://www.israelhayom.co.il/news/politics/article/22039612",
+  "https://www.israelhayom.co.il/food/restaurant-reviews/article/22023859",
+  "https://www.israelhayom.co.il/mumlazim/article/22039898"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -8048,7 +8056,8 @@
   "https://www.jpost.com/israel-news/article-917767",
   "https://www.jpost.com/israel-news/crime-in-israel/article-917770",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917784",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917785"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917785",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917792"
  ],
  "globes": [
   "1001565252",
@@ -9364,7 +9373,7 @@
   "https://www.calcalist.co.il/local_news/article/s1inqvdlmg",
   "https://www.calcalist.co.il/calcalistech/article/bjvu7e00eqx"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -11067,7 +11076,8 @@
   "https://www.wattan.net/ar/news/503867.html",
   "https://www.wattan.net/ar/news/503868.html",
   "https://www.wattan.net/ar/news/503869.html",
-  "https://www.wattan.net/ar/news/503872.html"
+  "https://www.wattan.net/ar/news/503872.html",
+  "https://www.wattan.net/ar/news/503873.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -13475,7 +13485,12 @@
   "https://alquds.com/ar/posts/284955",
   "https://alquds.com/ar/posts/284954",
   "https://alquds.com/ar/posts/284956",
-  "https://alquds.com/ar/posts/284957"
+  "https://alquds.com/ar/posts/284957",
+  "https://alquds.com/ar/posts/284958",
+  "https://alquds.com/ar/posts/284959",
+  "https://alquds.com/ar/posts/284961",
+  "https://alquds.com/ar/posts/284962",
+  "https://alquds.com/ar/community/5183"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -15594,7 +15609,8 @@
   "https://www.washingtonpost.com/world/2026/12/09/israeli-right-political-vitriol-intensifies-loss-power-looms/",
   "https://www.washingtonpost.com/world/2026/12/09/ultra-orthodox-party-joins-eisenkots-coalition-day-before-vote-oust-netanyahu/",
   "https://www.washingtonpost.com/world/2026/12/09/iran-declares-public-holiday-save-gas-thwart-flu-outbreak/",
-  "https://www.washingtonpost.com/world/2026/12/10/israeli-parliament-expected-elevate-eisenkot-demote-netanyahu/"
+  "https://www.washingtonpost.com/world/2026/12/10/israeli-parliament-expected-elevate-eisenkot-demote-netanyahu/",
+  "https://www.washingtonpost.com/world/2026/12/10/navi-pillay-receives-nobel-peace-prize-oslo/"
  ],
  "_racha": {}
 }
