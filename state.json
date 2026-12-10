@@ -890,7 +890,8 @@
   "https://www.ynet.co.il/news/article/b1rb5koexl",
   "https://www.ynet.co.il/news/article/syu87jugmx",
   "https://www.ynet.co.il/news/article/rk0mledgxl",
-  "https://www.ynet.co.il/news/article/HyqwQgdeXe"
+  "https://www.ynet.co.il/news/article/HyqwQgdeXe",
+  "https://www.ynet.co.il/news/article/s1nmpl00xxe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2461,7 +2462,8 @@
   "1397233",
   "1397239",
   "1397249",
-  "1397250"
+  "1397250",
+  "1397264"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -3915,7 +3917,10 @@
   "e4f7495c83f52a10VgnVCM200000650a10acRCRD",
   "4cc796ed64f52a10VgnVCM100000830b320aRCRD",
   "9b903009f4f52a10VgnVCM100000830b320aRCRD",
-  "831b467406f52a10VgnVCM100000830b320aRCRD"
+  "831b467406f52a10VgnVCM100000830b320aRCRD",
+  "0374db3d7b952a10VgnVCM200000650a10acRCRD",
+  "92a8ffd956f52a10VgnVCM200000650a10acRCRD",
+  "89c7a244a5f52a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -7426,7 +7431,14 @@
   "https://www.israelhayom.co.il/culture/tv/article/22035263",
   "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22035666",
   "https://www.israelhayom.co.il/news/trending-online/article/22035236",
-  "https://www.israelhayom.co.il/forreal/localy/article/22035724"
+  "https://www.israelhayom.co.il/forreal/localy/article/22035724",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22035767",
+  "https://www.israelhayom.co.il/news/politics/article/22035796",
+  "https://www.israelhayom.co.il/business/article/22034703",
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22032187",
+  "https://www.israelhayom.co.il/forreal/localy/article/22036003",
+  "https://www.israelhayom.co.il/culture/films/article/22035492",
+  "https://www.israelhayom.co.il/news/politics/article/22036038"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -9653,7 +9665,8 @@
   "2026-12-10 10:37 אולמרט: נתניהו הוא האיש השנוא ביותר בקהילה הבין-לאומית, מעמדו - כמו של סדאם חוסיין",
   "2026-12-10 11:07 9 מדינות באירופה שאינן חברות האיחוד יאמצו את עיצומיו נגד חמאס והג'יהאד האיסלאמי",
   "2026-12-10 11:38 ר\"מ איטליה מלוני: \"אנחנו מוכנים לארח שוב את שיחות המו\"מ בין ישראל ללבנון\"",
-  "2026-12-10 11:41 בנט הודיע שיצביע נגד ממשלת איזנקוט: \"אינני בקואליציה, אך גם לא אהיה אופוזיציה אוטומטית\""
+  "2026-12-10 11:41 בנט הודיע שיצביע נגד ממשלת איזנקוט: \"אינני בקואליציה, אך גם לא אהיה אופוזיציה אוטומטית\"",
+  "2026-12-10 12:04 אתר החרמון: החל ממחר, הכניסה תתאפשר ברכישת כרטיסים מראש בלבד"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -15095,9 +15108,10 @@
   "https://www.washingtonpost.com/world/2026/12/09/riyadh-landmark-kingdom-tower-damaged-houthi-attack/",
   "https://www.washingtonpost.com/world/2026/12/09/israeli-right-political-vitriol-intensifies-loss-power-looms/",
   "https://www.washingtonpost.com/world/2026/12/09/ultra-orthodox-party-joins-eisenkots-coalition-day-before-vote-oust-netanyahu/",
-  "https://www.washingtonpost.com/world/2026/12/09/iran-declares-public-holiday-save-gas-thwart-flu-outbreak/"
+  "https://www.washingtonpost.com/world/2026/12/09/iran-declares-public-holiday-save-gas-thwart-flu-outbreak/",
+  "https://www.washingtonpost.com/world/2026/12/10/israeli-parliament-expected-elevate-eisenkot-demote-netanyahu/"
  ],
  "_racha": {
-  "Globes: no pude leer la fuente": 1
+  "Globes: no pude leer la fuente": 2
  }
 }
