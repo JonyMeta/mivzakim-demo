@@ -1928,7 +1928,8 @@
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-tells-supporters-to-attend-protest-saturday-night-to-save-our-country/",
   "https://www.timesofisrael.com/liveblog_entry/defense-ministry-director-general-tenders-resignation-as-liberman-enters-office/",
   "https://www.timesofisrael.com/liveblog_entry/shares-on-tel-aviv-stock-exchange-drop-after-eisenkot-sworn-in-and-wall-street-shares-slid/",
-  "https://www.timesofisrael.com/liveblog_entry/cogat-several-attempts-to-smuggle-contraband-into-gaza-thwarted-this-week/"
+  "https://www.timesofisrael.com/liveblog_entry/cogat-several-attempts-to-smuggle-contraband-into-gaza-thwarted-this-week/",
+  "https://www.timesofisrael.com/liveblog_entry/spains-likely-new-pm-congratulates-eisenkot-hopes-to-begin-new-chapter-after-years-of-souring-ties/"
  ],
  "maariv": [
   "1393456",
@@ -10021,9 +10022,10 @@
   "https://www.calcalist.co.il/shopping/article/ryonkeyeqg",
   "https://www.calcalist.co.il/local_news/article/s1f2cmyg7e",
   "https://www.calcalist.co.il/local_news/article/sy8jyntl7g",
-  "https://www.calcalist.co.il/local_news/article/sygwontxqg"
+  "https://www.calcalist.co.il/local_news/article/sygwontxqg",
+  "https://www.calcalist.co.il/local_news/article/sjk2cvklme"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -14472,7 +14474,12 @@
   "https://alquds.com/ar/posts/285281",
   "https://alquds.com/ar/posts/285282",
   "https://alquds.com/ar/posts/285285",
-  "https://alquds.com/ar/posts/285286"
+  "https://alquds.com/ar/posts/285286",
+  "https://alquds.com/ar/posts/285288",
+  "https://alquds.com/ar/posts/285289",
+  "https://alquds.com/ar/posts/285290",
+  "https://alquds.com/ar/posts/285291",
+  "https://alquds.com/ar/posts/285293"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -16764,7 +16771,8 @@
   "https://www.washingtonpost.com/world/2026/12/10/navi-pillay-receives-nobel-peace-prize-oslo/",
   "https://www.washingtonpost.com/world/2026/12/10/uk-police-end-probe-4-men-arrested-suspected-iran-terror-plot/",
   "https://www.washingtonpost.com/world/2026/12/10/netanyahu-leaves-an-israel-more-powerful-more-isolated-more-divided/",
-  "https://www.washingtonpost.com/national-security/2026/12/10/iranian-attack-that-killed-us-troops-left-more-wounded-than-previously-known/"
+  "https://www.washingtonpost.com/national-security/2026/12/10/iranian-attack-that-killed-us-troops-left-more-wounded-than-previously-known/",
+  "https://www.washingtonpost.com/world/2026/12/11/israels-next-government-will-look-nothing-like-netanyahus/"
  ],
  "_racha": {}
 }
