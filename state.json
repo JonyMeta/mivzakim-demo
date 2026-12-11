@@ -1935,7 +1935,10 @@
   "https://www.timesofisrael.com/liveblog_entry/cogat-several-attempts-to-smuggle-contraband-into-gaza-thwarted-this-week/",
   "https://www.timesofisrael.com/liveblog_entry/spains-likely-new-pm-congratulates-eisenkot-hopes-to-begin-new-chapter-after-years-of-souring-ties/",
   "https://www.timesofisrael.com/liveblog_entry/iran-declares-public-holiday-on-saturday-to-save-limited-energy/",
-  "https://www.timesofisrael.com/liveblog_entry/putin-sends-written-congratulations-to-eisenkot/"
+  "https://www.timesofisrael.com/liveblog_entry/putin-sends-written-congratulations-to-eisenkot/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-to-begin-large-scale-drill-in-northern-israel-southern-lebanon-on-sunday/",
+  "https://www.timesofisrael.com/liveblog_entry/irgc-says-two-oil-tankers-hit-naval-mines-in-strait-of-hormuz-sparking-fires/",
+  "https://www.timesofisrael.com/liveblog_entry/board-of-peace-envoy-mladenov-we-need-persistence-common-sense-to-reach-lasting-peace-in-region/"
  ],
  "maariv": [
   "1393456",
@@ -10060,7 +10063,7 @@
   "https://www.calcalist.co.il/local_news/article/sjk2cvklme",
   "https://www.calcalist.co.il/local_news/article/ry3sgbfx7l"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -10694,7 +10697,8 @@
   "2026-12-11 10:02 הארי ומייגן, מקרון ומייסד OpenAI: נחשפו דרכונים של משפחת המלוכה ומנהיגים ברחבי העולם",
   "2026-12-11 10:18 יום לאחר השבעת השר החדש: מנכ\"ל משרד הביטחון הודיע לליברמן כי יסיים את תפקידו",
   "2026-12-11 11:08 עם כניסת לירן אבישר בן-חורין לאוצר: משרדו של בעלה מסיים התקשרות עם שלושה לקוחות",
-  "2026-12-11 11:52 הקרמלין הודיע שפוטין בירך את איזנקוט: \"מקווים שההיבטים החיוביים ביחסים עם ישראל יימשכו\""
+  "2026-12-11 11:52 הקרמלין הודיע שפוטין בירך את איזנקוט: \"מקווים שההיבטים החיוביים ביחסים עם ישראל יימשכו\"",
+  "2026-12-11 12:29 שר המשפטים פורר שוחח עם נשיא העליון עמית: \"הביעו את רצונם לקיים קשרי עבודה פוריים\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -16401,7 +16405,10 @@
   "https://www.aljazeera.net/?t=1796973452",
   "https://www.aljazeera.net/?t=1796971317",
   "https://www.aljazeera.net/?t=1796928211",
-  "https://www.aljazeera.net/?t=1796978738"
+  "https://www.aljazeera.net/?t=1796978738",
+  "https://www.aljazeera.net/?t=1796977451",
+  "https://www.aljazeera.net/?t=1796973998",
+  "https://www.aljazeera.net/?t=1796978108"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
