@@ -8824,7 +8824,8 @@
   "https://www.jpost.com/israel-news/defense-news/article-917871",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917873",
   "https://www.jpost.com/israel-news/crime-in-israel/article-917872",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917870"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917870",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917877"
  ],
  "globes": [
   "1001565252",
@@ -10208,7 +10209,7 @@
   "https://www.calcalist.co.il/local_news/article/rjyxadtgqx",
   "https://www.calcalist.co.il/local_news/article/sk48poteme"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -10858,7 +10859,8 @@
   "2026-12-11 16:08 הכנסיה הרוסית בירושלים הושחתה, המשטרה פתחה בחקירה",
   "2026-12-11 16:22 לשכת נתניהו על פגישת החפיפה: נאמר לאיזקוט כי יקבל גיבוי אם יתקוף באיראן",
   "2026-12-11 16:28 אחרי שתקף את בן גביר וסמוטריץ' והושב ארצה: לפיד הורה להחזיר את השגריר הישראלי להולנד",
-  "2026-12-11 16:41 דיווח בעזה: 5 הרוגים בתקיפות צה\"ל משעות הבוקר"
+  "2026-12-11 16:41 דיווח בעזה: 5 הרוגים בתקיפות צה\"ל משעות הבוקר",
+  "2026-12-11 16:58 דיווח ברצועה: פצוע בתקיפת צה\"ל במרכז העיר עזה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -16727,7 +16729,11 @@
   "https://www.aljazeera.net/?t=1796991428",
   "https://www.aljazeera.net/?t=1796790158",
   "https://www.aljazeera.net/?t=1796970380",
-  "https://www.aljazeera.net/?t=1796646082"
+  "https://www.aljazeera.net/?t=1796646082",
+  "https://www.aljazeera.net/?t=1796972569",
+  "https://www.aljazeera.net/?t=1796995500",
+  "https://www.aljazeera.net/?t=1796995708",
+  "https://www.aljazeera.net/?t=1796986553"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
