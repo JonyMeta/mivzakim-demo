@@ -1051,7 +1051,8 @@
   "https://www.ynet.co.il/news/article/rjnpy4klqe",
   "https://www.ynet.co.il/news/article/rjv2jntlme",
   "https://www.ynet.co.il/news/article/hjgztekgxl",
-  "https://www.ynet.co.il/news/article/bykcbrfxqe"
+  "https://www.ynet.co.il/news/article/bykcbrfxqe",
+  "https://www.ynet.co.il/news/article/S1J4urKxml"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1930,7 +1931,8 @@
   "https://www.timesofisrael.com/liveblog_entry/defense-ministry-director-general-tenders-resignation-as-liberman-enters-office/",
   "https://www.timesofisrael.com/liveblog_entry/shares-on-tel-aviv-stock-exchange-drop-after-eisenkot-sworn-in-and-wall-street-shares-slid/",
   "https://www.timesofisrael.com/liveblog_entry/cogat-several-attempts-to-smuggle-contraband-into-gaza-thwarted-this-week/",
-  "https://www.timesofisrael.com/liveblog_entry/spains-likely-new-pm-congratulates-eisenkot-hopes-to-begin-new-chapter-after-years-of-souring-ties/"
+  "https://www.timesofisrael.com/liveblog_entry/spains-likely-new-pm-congratulates-eisenkot-hopes-to-begin-new-chapter-after-years-of-souring-ties/",
+  "https://www.timesofisrael.com/liveblog_entry/iran-declares-public-holiday-on-saturday-to-save-limited-energy/"
  ],
  "maariv": [
   "1393456",
@@ -2821,7 +2823,8 @@
   "1397613",
   "1397624",
   "1397626",
-  "1397629"
+  "1397629",
+  "1397634"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -4415,7 +4418,10 @@
   "91d091b826462a10VgnVCM100000830b320aRCRD",
   "16c6252416462a10VgnVCM200000650a10acRCRD",
   "21b291b826462a10VgnVCM100000830b320aRCRD",
-  "77b6252416462a10VgnVCM200000650a10acRCRD"
+  "77b6252416462a10VgnVCM200000650a10acRCRD",
+  "2acc8e93c3462a10VgnVCM200000650a10acRCRD",
+  "fc7eb970a7462a10VgnVCM200000650a10acRCRD",
+  "64578e93c3462a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -8248,7 +8254,14 @@
   "https://www.israelhayom.co.il/forreal/localy/article/22044313",
   "https://www.israelhayom.co.il/culture/tv/article/22044408",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22044246",
-  "https://www.israelhayom.co.il/news/local/article/22044510"
+  "https://www.israelhayom.co.il/news/local/article/22044510",
+  "https://www.israelhayom.co.il/sport/opinions-sport/article/22044467",
+  "https://www.israelhayom.co.il/news/politics/article/22044604",
+  "https://www.israelhayom.co.il/news/local/article/22044629",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22044576",
+  "https://www.israelhayom.co.il/travel/travel-in-israel/article/22044707",
+  "https://www.israelhayom.co.il/forreal/15_minutes/article/22044610",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22044698"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -9169,7 +9182,8 @@
   "1001567138",
   "1001567096",
   "1001567139",
-  "1001567140"
+  "1001567140",
+  "1001567080"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -10034,7 +10048,8 @@
   "https://www.calcalist.co.il/local_news/article/s1f2cmyg7e",
   "https://www.calcalist.co.il/local_news/article/sy8jyntl7g",
   "https://www.calcalist.co.il/local_news/article/sygwontxqg",
-  "https://www.calcalist.co.il/local_news/article/sjk2cvklme"
+  "https://www.calcalist.co.il/local_news/article/sjk2cvklme",
+  "https://www.calcalist.co.il/local_news/article/ry3sgbfx7l"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
@@ -10669,7 +10684,8 @@
   "2026-12-11 09:13 דיווח: מרקו רוביו עשוי לפרוש מתפקידו בתחילת השנה כדי לפתוח בקמפיין לבחירות לנשיאות",
   "2026-12-11 10:02 הארי ומייגן, מקרון ומייסד OpenAI: נחשפו דרכונים של משפחת המלוכה ומנהיגים ברחבי העולם",
   "2026-12-11 10:18 יום לאחר השבעת השר החדש: מנכ\"ל משרד הביטחון הודיע לליברמן כי יסיים את תפקידו",
-  "2026-12-11 11:08 עם כניסת לירן אבישר בן-חורין לאוצר: משרדו של בעלה מסיים התקשרות עם שלושה לקוחות"
+  "2026-12-11 11:08 עם כניסת לירן אבישר בן-חורין לאוצר: משרדו של בעלה מסיים התקשרות עם שלושה לקוחות",
+  "2026-12-11 11:52 הקרמלין הודיע שפוטין בירך את איזנקוט: \"מקווים שההיבטים החיוביים ביחסים עם ישראל יימשכו\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -11871,7 +11887,8 @@
   "https://www.wattan.net/ar/news/503905.html",
   "https://www.wattan.net/ar/news/503906.html",
   "https://www.wattan.net/ar/news/503907.html",
-  "https://www.wattan.net/ar/news/503908.html"
+  "https://www.wattan.net/ar/news/503908.html",
+  "https://www.wattan.net/ar/news/503909.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -14496,7 +14513,8 @@
   "https://alquds.com/ar/posts/285302",
   "https://alquds.com/ar/posts/285303",
   "https://alquds.com/ar/posts/285304",
-  "https://alquds.com/ar/posts/285305"
+  "https://alquds.com/ar/posts/285305",
+  "https://alquds.com/ar/posts/285308"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -16594,7 +16612,9 @@
   "https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html",
   "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-hopes-to-heal-israel-his-opponents-seem-bent-on-sowing-division",
   "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/congressional-democrats-greet-the-new-israeli-government-with-measured-hope-and-silence",
-  "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html"
+  "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
+  "https://www.nytimes.com/2026/12/10/world/middleeast/here-are-some-of-the-challenges-eisenkots-minority-government-will-face.html",
+  "https://www.nytimes.com/2026/12/11/arts/music/punk-50th-anniversary.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -16792,7 +16812,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/10/iranian-attack-that-killed-us-troops-left-more-wounded-than-previously-known/",
   "https://www.washingtonpost.com/world/2026/12/11/israels-next-government-will-look-nothing-like-netanyahus/"
  ],
- "_racha": {
-  "Traducción: falló": 2
- }
+ "_racha": {}
 }
