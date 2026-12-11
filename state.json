@@ -1086,7 +1086,8 @@
   "https://www.ynet.co.il/news/article/rks3wyfgxx",
   "https://www.ynet.co.il/news/article/rjvfxqtg7l",
   "https://www.ynet.co.il/news/article/h1nne9te7x",
-  "https://www.ynet.co.il/news/article/hk11tdcygml"
+  "https://www.ynet.co.il/news/article/hk11tdcygml",
+  "https://www.ynet.co.il/news/article/rjkgqqyemg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -8423,7 +8424,8 @@
   "https://www.israelhayom.co.il/sport/world-basketball/article/22046015",
   "https://www.israelhayom.co.il/forreal/localy/article/22045906",
   "https://www.israelhayom.co.il/news/geopolitics/article/22045950",
-  "https://www.israelhayom.co.il/news/local/article/22046094"
+  "https://www.israelhayom.co.il/news/local/article/22046094",
+  "https://www.israelhayom.co.il/tech/space/article/22045818"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -10236,7 +10238,7 @@
   "https://www.calcalist.co.il/local_news/article/sk48poteme",
   "https://www.calcalist.co.il/calcalistech/article/s1xxs5kg7x"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -11377,7 +11379,8 @@
   "https://www.sadanews.ps/news/360820.html",
   "https://www.sadanews.ps/news/360838.html",
   "https://www.sadanews.ps/news/360842.html",
-  "https://www.sadanews.ps/articles/360846.html"
+  "https://www.sadanews.ps/articles/360846.html",
+  "https://www.sadanews.ps/news/360871.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -12121,7 +12124,8 @@
   "https://www.wattan.net/ar/news/503922.html",
   "https://www.wattan.net/ar/news/503923.html",
   "https://www.wattan.net/ar/news/503924.html",
-  "https://www.wattan.net/ar/news/503925.html"
+  "https://www.wattan.net/ar/news/503925.html",
+  "https://www.wattan.net/ar/news/503926.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -14850,7 +14854,8 @@
   "https://alquds.com/ar/posts/285460",
   "https://alquds.com/ar/posts/285462",
   "https://alquds.com/ar/posts/285463",
-  "https://alquds.com/ar/posts/285465"
+  "https://alquds.com/ar/posts/285465",
+  "https://alquds.com/ar/posts/285469"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
