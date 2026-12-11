@@ -1038,7 +1038,9 @@
   "https://www.ynet.co.il/news/article/bjyuhzkexx",
   "https://www.ynet.co.il/news/article/s1gv11mkg7l",
   "https://www.ynet.co.il/news/article/ryjsz7fe7e",
-  "https://www.ynet.co.il/news/article/byvhlmtlqx"
+  "https://www.ynet.co.il/news/article/byvhlmtlqx",
+  "https://www.ynet.co.il/news/article/s1uz3qygxe",
+  "https://www.ynet.co.il/news/article/byc9oxkxmx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5436,7 +5438,8 @@
   "https://www.haaretz.co.il/news/picofweek/2026-12-11/ty-article-magazine/.premium/000001a2-601c-ddd5-afe6-7bdea5630000",
   "https://www.haaretz.co.il/sport/nba/2026-12-11/ty-article/000001a2-63b3-dae2-a9af-6ffba9200000",
   "https://www.haaretz.co.il/news/politi/2026-12-11/ty-article/000001a2-63e5-d148-a9b7-e3ffb8be0000",
-  "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-11/ty-article/.highlight/000001a2-63ab-d13c-a9e6-6bff01fb0000"
+  "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-11/ty-article/.highlight/000001a2-63ab-d13c-a9e6-6bff01fb0000",
+  "https://www.haaretz.co.il/sport/nba/2026-12-11/ty-article/000001a2-63dd-ddd5-afe6-7bdfa73f0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -9962,7 +9965,8 @@
   "https://www.calcalist.co.il/market/article/hk11fzxfxml",
   "https://www.calcalist.co.il/local_news/article/bkyhzxtl7e",
   "https://www.calcalist.co.il/local_news/article/byddhxkx7l",
-  "https://www.calcalist.co.il/market/article/e4mylyaeg"
+  "https://www.calcalist.co.il/market/article/e4mylyaeg",
+  "https://www.calcalist.co.il/calcalistech/article/rkmzqmfgmx"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
