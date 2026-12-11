@@ -4523,7 +4523,8 @@
   "04e36c5a06562a10VgnVCM100000830b320aRCRD",
   "3e108c9057562a10VgnVCM100000830b320aRCRD",
   "050e9b74c8562a10VgnVCM200000650a10acRCRD",
-  "b778f12fd9562a10VgnVCM200000650a10acRCRD"
+  "b778f12fd9562a10VgnVCM200000650a10acRCRD",
+  "9ed6f12fd9562a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -8405,7 +8406,11 @@
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22043158",
   "https://www.israelhayom.co.il/news/politics/article/22045822",
   "https://www.israelhayom.co.il/tech/space/article/22045741",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22045861"
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22045861",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22046015",
+  "https://www.israelhayom.co.il/forreal/localy/article/22045906",
+  "https://www.israelhayom.co.il/news/geopolitics/article/22045950",
+  "https://www.israelhayom.co.il/news/local/article/22046094"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -10217,7 +10222,7 @@
   "https://www.calcalist.co.il/local_news/article/rjyxadtgqx",
   "https://www.calcalist.co.il/local_news/article/sk48poteme"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -10870,7 +10875,10 @@
   "2026-12-11 16:41 דיווח בעזה: 5 הרוגים בתקיפות צה\"ל משעות הבוקר",
   "2026-12-11 16:58 דיווח ברצועה: פצוע בתקיפת צה\"ל במרכז העיר עזה",
   "2026-12-11 16:22 לשכת נתניהו על פגישת החפיפה: נאמר לאיזנקוט כי יקבל גיבוי אם יתקוף באיראן",
-  "2026-12-11 17:15 2 פצועים, במצב אנוש וקשה, בהתנגשות רכב ואופנוע בכביש 4"
+  "2026-12-11 17:15 2 פצועים, במצב אנוש וקשה, בהתנגשות רכב ואופנוע בכביש 4",
+  "2026-12-11 17:15 שני פצועים, במצב אנוש וקשה, בהתנגשות רכב ואופנוע בכביש 4",
+  "2026-12-11 17:32 משרד החוץ נערך ביקור שרת החוץ האירופית קאלאס בשבוע הבא",
+  "2026-12-11 17:33 צעיר בן 24 נפצע קשה בהתהפכות טרקטורון בגליל התחתון"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -17189,7 +17197,5 @@
   "https://www.washingtonpost.com/world/2026/12/11/israels-next-government-will-look-nothing-like-netanyahus/",
   "https://www.washingtonpost.com/world/2026/12/11/israels-new-prime-minister-challenge-is-just-beginning/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
