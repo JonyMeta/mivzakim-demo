@@ -1048,7 +1048,8 @@
   "https://www.ynet.co.il/news/article/b14wv4kg7e",
   "https://www.ynet.co.il/news/article/bym2vvygmg",
   "https://www.ynet.co.il/news/article/hjjxyvygme",
-  "https://www.ynet.co.il/news/article/rjnpy4klqe"
+  "https://www.ynet.co.il/news/article/rjnpy4klqe",
+  "https://www.ynet.co.il/news/article/rjv2jntlme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4400,7 +4401,9 @@
   "034764fa92462a10VgnVCM200000650a10acRCRD",
   "2b5d8e93c3462a10VgnVCM200000650a10acRCRD",
   "5f94a20cc2462a10VgnVCM100000830b320aRCRD",
-  "36c877c525462a10VgnVCM200000650a10acRCRD"
+  "36c877c525462a10VgnVCM200000650a10acRCRD",
+  "517e77c525462a10VgnVCM200000650a10acRCRD",
+  "ccdbb9c274462a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -5462,7 +5465,9 @@
   "https://www.haaretz.co.il/news/politi/2026-12-11/ty-article/000001a2-63e5-d148-a9b7-e3ffb8be0000",
   "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-11/ty-article/.highlight/000001a2-63ab-d13c-a9e6-6bff01fb0000",
   "https://www.haaretz.co.il/sport/nba/2026-12-11/ty-article/000001a2-63dd-ddd5-afe6-7bdfa73f0000",
-  "https://www.haaretz.co.il/news/politi/2026-12-11/ty-article/.premium/000001a2-6356-ddd5-afe6-7bd69d800000"
+  "https://www.haaretz.co.il/news/politi/2026-12-11/ty-article/.premium/000001a2-6356-ddd5-afe6-7bd69d800000",
+  "https://www.haaretz.co.il/gallery/music/musicreview/2026-12-11/ty-article/.premium/000001a2-642c-d89d-afba-77fe6e220000",
+  "https://www.haaretz.co.il/digital/podcast/2026-12-11/ty-article-podcast/000001a2-5ee6-ddd5-afe6-5ff6550a0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -10009,7 +10014,8 @@
   "https://www.calcalist.co.il/market/article/e4mylyaeg",
   "https://www.calcalist.co.il/calcalistech/article/rkmzqmfgmx",
   "https://www.calcalist.co.il/shopping/article/ryonkeyeqg",
-  "https://www.calcalist.co.il/local_news/article/s1f2cmyg7e"
+  "https://www.calcalist.co.il/local_news/article/s1f2cmyg7e",
+  "https://www.calcalist.co.il/local_news/article/sy8jyntl7g"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -10643,7 +10649,8 @@
   "2026-12-11 09:06 לאחר שנכנס ללשכת שר הביטחון: ליברמן נפגש עם הרמטכ\"ל זמיר",
   "2026-12-11 09:13 דיווח: מרקו רוביו עשוי לפרוש מתפקידו בתחילת השנה כדי לפתוח בקמפיין לבחירות לנשיאות",
   "2026-12-11 10:02 הארי ומייגן, מקרון ומייסד OpenAI: נחשפו דרכונים של משפחת המלוכה ומנהיגים ברחבי העולם",
-  "2026-12-11 10:18 יום לאחר השבעת השר החדש: מנכ\"ל משרד הביטחון הודיע לליברמן כי יסיים את תפקידו"
+  "2026-12-11 10:18 יום לאחר השבעת השר החדש: מנכ\"ל משרד הביטחון הודיע לליברמן כי יסיים את תפקידו",
+  "2026-12-11 11:08 עם כניסת לירן אבישר בן-חורין לאוצר: משרדו של בעלה מסיים התקשרות עם שלושה לקוחות"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -14455,7 +14462,11 @@
   "https://alquds.com/ar/posts/285275",
   "https://alquds.com/ar/posts/285276",
   "https://alquds.com/ar/posts/285277",
-  "https://alquds.com/ar/posts/285278"
+  "https://alquds.com/ar/posts/285278",
+  "https://alquds.com/ar/posts/285281",
+  "https://alquds.com/ar/posts/285282",
+  "https://alquds.com/ar/posts/285285",
+  "https://alquds.com/ar/posts/285286"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -16323,7 +16334,9 @@
   "https://www.aljazeera.net/?t=1796971950",
   "https://www.aljazeera.net/?t=1796975501",
   "https://www.aljazeera.net/?t=1796801824",
-  "https://www.aljazeera.net/?t=1796977056"
+  "https://www.aljazeera.net/?t=1796977056",
+  "https://www.aljazeera.net/?t=1796977392",
+  "https://www.aljazeera.net/?t=1796973156"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
