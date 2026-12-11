@@ -1040,7 +1040,10 @@
   "https://www.ynet.co.il/news/article/ryjsz7fe7e",
   "https://www.ynet.co.il/news/article/byvhlmtlqx",
   "https://www.ynet.co.il/news/article/s1uz3qygxe",
-  "https://www.ynet.co.il/news/article/byc9oxkxmx"
+  "https://www.ynet.co.il/news/article/byc9oxkxmx",
+  "https://www.ynet.co.il/news/article/hj600tqkg7e",
+  "https://www.ynet.co.il/news/article/b18dlvkx7g",
+  "https://www.ynet.co.il/news/article/rkvz1nkeml"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4382,7 +4385,9 @@
   "3b2ddb8cdfe52a10VgnVCM100000830b320aRCRD",
   "58ee3e75e0462a10VgnVCM200000650a10acRCRD",
   "b12a768e31462a10VgnVCM100000830b320aRCRD",
-  "68cd768e31462a10VgnVCM100000830b320aRCRD"
+  "68cd768e31462a10VgnVCM100000830b320aRCRD",
+  "cb2d64fa92462a10VgnVCM200000650a10acRCRD",
+  "d3cf64fa92462a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -9979,7 +9984,8 @@
   "https://www.calcalist.co.il/local_news/article/bkyhzxtl7e",
   "https://www.calcalist.co.il/local_news/article/byddhxkx7l",
   "https://www.calcalist.co.il/market/article/e4mylyaeg",
-  "https://www.calcalist.co.il/calcalistech/article/rkmzqmfgmx"
+  "https://www.calcalist.co.il/calcalistech/article/rkmzqmfgmx",
+  "https://www.calcalist.co.il/shopping/article/ryonkeyeqg"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -14411,7 +14417,11 @@
   "https://alquds.com/ar/posts/285258",
   "https://alquds.com/ar/posts/285259",
   "https://alquds.com/ar/posts/285262",
-  "https://alquds.com/ar/posts/285261"
+  "https://alquds.com/ar/posts/285261",
+  "https://alquds.com/ar/posts/285265",
+  "https://alquds.com/ar/posts/285267",
+  "https://alquds.com/ar/posts/285269",
+  "https://alquds.com/ar/posts/285271"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
