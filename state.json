@@ -1906,7 +1906,8 @@
   "https://www.timesofisrael.com/liveblog_entry/cypriot-foreign-minister-congratulates-lapid-looks-forward-to-open-and-constructive-dialogue/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-visits-western-wall-overnight/",
   "https://www.timesofisrael.com/liveblog_entry/idf-razes-home-of-palestinian-terrorist-behind-west-bank-car-ramming-attack/",
-  "https://www.timesofisrael.com/liveblog_entry/liberman-meets-with-idf-chief-for-first-meeting-as-defense-minister/"
+  "https://www.timesofisrael.com/liveblog_entry/liberman-meets-with-idf-chief-for-first-meeting-as-defense-minister/",
+  "https://www.timesofisrael.com/liveblog_entry/congratulating-eisenkot-us-embassy-says-it-looks-forward-to-moving-ahead-with-trumps-gaza-plan/"
  ],
  "maariv": [
   "1393456",
@@ -2790,7 +2791,9 @@
   "1397591",
   "1397593",
   "1397595",
-  "1397597"
+  "1397597",
+  "1397598",
+  "1397600"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -4360,7 +4363,8 @@
   "dda9ebc22d362a10VgnVCM100000830b320aRCRD",
   "1af1ebc22d362a10VgnVCM100000830b320aRCRD",
   "69f4ebc22d362a10VgnVCM100000830b320aRCRD",
-  "2506ebc22d362a10VgnVCM100000830b320aRCRD"
+  "2506ebc22d362a10VgnVCM100000830b320aRCRD",
+  "0357c301e1b52a10VgnVCM200000650a10acRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -8581,7 +8585,8 @@
   "https://www.jpost.com/israel-news/article-917834",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917837",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917838",
-  "https://www.jpost.com/israel-news/article-917847"
+  "https://www.jpost.com/israel-news/article-917847",
+  "https://www.jpost.com/israel-news/defense-news/article-917850"
  ],
  "globes": [
   "1001565252",
@@ -9931,7 +9936,8 @@
   "https://www.calcalist.co.il/calcalistech/article/rjzstxdgml",
   "https://www.calcalist.co.il/local_news/car/article/symx8vrx7g",
   "https://www.calcalist.co.il/local_news/article/b1zuolulxx",
-  "https://www.calcalist.co.il/market/article/hjr6mzylml"
+  "https://www.calcalist.co.il/market/article/hjr6mzylml",
+  "https://www.calcalist.co.il/market/article/hk11fzxfxml"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -11027,7 +11033,10 @@
   "https://www.sadanews.ps/news/360726.html",
   "https://www.sadanews.ps/news/360730.html",
   "https://www.sadanews.ps/news/360734.html",
-  "https://www.sadanews.ps/news/360738.html"
+  "https://www.sadanews.ps/news/360738.html",
+  "https://www.sadanews.ps/news/360742.html",
+  "https://www.sadanews.ps/news/360746.html",
+  "https://www.sadanews.ps/news/360750.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -11747,7 +11756,8 @@
   "https://www.wattan.net/ar/news/503898.html",
   "https://www.wattan.net/ar/news/503899.html",
   "https://www.wattan.net/ar/news/503900.html",
-  "https://www.wattan.net/ar/news/503901.html"
+  "https://www.wattan.net/ar/news/503901.html",
+  "https://www.wattan.net/ar/news/503902.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -14338,7 +14348,8 @@
   "https://alquds.com/ar/posts/285246",
   "https://alquds.com/ar/posts/285248",
   "https://alquds.com/ar/posts/285249",
-  "https://alquds.com/ar/posts/285250"
+  "https://alquds.com/ar/posts/285250",
+  "https://alquds.com/ar/community/5200"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
