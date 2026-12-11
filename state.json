@@ -9985,7 +9985,8 @@
   "https://www.calcalist.co.il/local_news/article/byddhxkx7l",
   "https://www.calcalist.co.il/market/article/e4mylyaeg",
   "https://www.calcalist.co.il/calcalistech/article/rkmzqmfgmx",
-  "https://www.calcalist.co.il/shopping/article/ryonkeyeqg"
+  "https://www.calcalist.co.il/shopping/article/ryonkeyeqg",
+  "https://www.calcalist.co.il/local_news/article/s1f2cmyg7e"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -10618,7 +10619,8 @@
   "2026-12-11 08:55 איזנקוט ביקר בכותל לאחר ההשבעה: \"החובה שלנו היא להביא אחדות בעם\"",
   "2026-12-11 09:06 לאחר שנכנס ללשכת שר הביטחון: ליברמן נפגש עם הרמטכ\"ל זמיר",
   "2026-12-11 09:13 דיווח: מרקו רוביו עשוי לפרוש מתפקידו בתחילת השנה כדי לפתוח בקמפיין לבחירות לנשיאות",
-  "2026-12-11 10:02 הארי ומייגן, מקרון ומייסד OpenAI: נחשפו דרכונים של משפחת המלוכה ומנהיגים ברחבי העולם"
+  "2026-12-11 10:02 הארי ומייגן, מקרון ומייסד OpenAI: נחשפו דרכונים של משפחת המלוכה ומנהיגים ברחבי העולם",
+  "2026-12-11 10:18 יום לאחר השבעת השר החדש: מנכ\"ל משרד הביטחון הודיע לליברמן כי יסיים את תפקידו"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -16286,7 +16288,9 @@
   "https://www.aljazeera.net/?t=1796963656",
   "https://www.aljazeera.net/?t=1796969788",
   "https://www.aljazeera.net/?t=1796961795",
-  "https://www.aljazeera.net/?t=1796971950"
+  "https://www.aljazeera.net/?t=1796971950",
+  "https://www.aljazeera.net/?t=1796975501",
+  "https://www.aljazeera.net/?t=1796801824"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
