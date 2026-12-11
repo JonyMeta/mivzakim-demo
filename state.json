@@ -4378,7 +4378,9 @@
   "052aa07f20462a10VgnVCM100000830b320aRCRD",
   "274aa07f20462a10VgnVCM100000830b320aRCRD",
   "3b2ddb8cdfe52a10VgnVCM100000830b320aRCRD",
-  "58ee3e75e0462a10VgnVCM200000650a10acRCRD"
+  "58ee3e75e0462a10VgnVCM200000650a10acRCRD",
+  "b12a768e31462a10VgnVCM100000830b320aRCRD",
+  "68cd768e31462a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -8190,7 +8192,12 @@
   "https://www.israelhayom.co.il/business/article/22043957",
   "https://www.israelhayom.co.il/lifestyle/article/22043979",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22043907",
-  "https://www.israelhayom.co.il/sport/offside/article/22044066"
+  "https://www.israelhayom.co.il/sport/offside/article/22044066",
+  "https://www.israelhayom.co.il/news/world-news/other/article/22043868",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22044117",
+  "https://www.israelhayom.co.il/forreal/localy/article/22044092",
+  "https://www.israelhayom.co.il/sport/opinions-sport/article/22043887",
+  "https://www.israelhayom.co.il/news/trending-online/article/22044137"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -9106,7 +9113,9 @@
   "1001567135",
   "1001567136",
   "1001567134",
-  "1001567137"
+  "1001567137",
+  "1001567138",
+  "1001567096"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -11070,7 +11079,8 @@
   "https://www.sadanews.ps/news/360754.html",
   "https://www.sadanews.ps/news/360758.html",
   "https://www.sadanews.ps/articles/360762.html",
-  "https://www.sadanews.ps/news/360766.html"
+  "https://www.sadanews.ps/news/360766.html",
+  "https://www.sadanews.ps/news/360777.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -11791,7 +11801,11 @@
   "https://www.wattan.net/ar/news/503899.html",
   "https://www.wattan.net/ar/news/503900.html",
   "https://www.wattan.net/ar/news/503901.html",
-  "https://www.wattan.net/ar/news/503902.html"
+  "https://www.wattan.net/ar/news/503902.html",
+  "https://www.wattan.net/ar/news/503903.html",
+  "https://www.wattan.net/ar/news/503904.html",
+  "https://www.wattan.net/ar/news/503905.html",
+  "https://www.wattan.net/ar/news/503906.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
