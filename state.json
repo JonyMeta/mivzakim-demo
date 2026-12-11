@@ -8564,7 +8564,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917832",
   "https://www.jpost.com/israel-news/article-917834",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917837",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917838"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917838",
+  "https://www.jpost.com/israel-news/article-917847"
  ],
  "globes": [
   "1001565252",
@@ -16173,7 +16174,11 @@
   "https://www.aljazeera.net/?t=1796962951",
   "https://www.aljazeera.net/?t=1796964090",
   "https://www.aljazeera.net/?t=1796966202",
-  "https://www.aljazeera.net/?t=1796966257"
+  "https://www.aljazeera.net/?t=1796966257",
+  "https://www.aljazeera.net/?t=1796966109",
+  "https://www.aljazeera.net/?t=1796966608",
+  "https://www.aljazeera.net/?t=1796907070",
+  "https://www.aljazeera.net/?t=1796942156"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -16595,5 +16600,7 @@
   "https://www.washingtonpost.com/world/2026/12/10/netanyahu-leaves-an-israel-more-powerful-more-isolated-more-divided/",
   "https://www.washingtonpost.com/national-security/2026/12/10/iranian-attack-that-killed-us-troops-left-more-wounded-than-previously-known/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
