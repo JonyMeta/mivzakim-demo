@@ -10215,7 +10215,7 @@
   "https://www.calcalist.co.il/local_news/article/rjyxadtgqx",
   "https://www.calcalist.co.il/local_news/article/sk48poteme"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -10866,7 +10866,8 @@
   "2026-12-11 16:22 לשכת נתניהו על פגישת החפיפה: נאמר לאיזקוט כי יקבל גיבוי אם יתקוף באיראן",
   "2026-12-11 16:28 אחרי שתקף את בן גביר וסמוטריץ' והושב ארצה: לפיד הורה להחזיר את השגריר הישראלי להולנד",
   "2026-12-11 16:41 דיווח בעזה: 5 הרוגים בתקיפות צה\"ל משעות הבוקר",
-  "2026-12-11 16:58 דיווח ברצועה: פצוע בתקיפת צה\"ל במרכז העיר עזה"
+  "2026-12-11 16:58 דיווח ברצועה: פצוע בתקיפת צה\"ל במרכז העיר עזה",
+  "2026-12-11 16:22 לשכת נתניהו על פגישת החפיפה: נאמר לאיזנקוט כי יקבל גיבוי אם יתקוף באיראן"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -11348,7 +11349,8 @@
   "https://www.sadanews.ps/news/360816.html",
   "https://www.sadanews.ps/news/360820.html",
   "https://www.sadanews.ps/news/360838.html",
-  "https://www.sadanews.ps/news/360842.html"
+  "https://www.sadanews.ps/news/360842.html",
+  "https://www.sadanews.ps/articles/360846.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -16742,7 +16744,10 @@
   "https://www.aljazeera.net/?t=1796972569",
   "https://www.aljazeera.net/?t=1796995500",
   "https://www.aljazeera.net/?t=1796995708",
-  "https://www.aljazeera.net/?t=1796986553"
+  "https://www.aljazeera.net/?t=1796986553",
+  "https://www.aljazeera.net/?t=1796994598",
+  "https://www.aljazeera.net/?t=1797000271",
+  "https://www.aljazeera.net/?t=1796823607"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
