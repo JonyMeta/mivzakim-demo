@@ -1064,7 +1064,8 @@
   "https://www.ynet.co.il/news/article/hjokpuyexl",
   "https://www.ynet.co.il/news/article/rkpvevygxe",
   "https://www.ynet.co.il/news/article/byuumvtgqe",
-  "https://www.ynet.co.il/news/article/HJ8aHPYgXl"
+  "https://www.ynet.co.il/news/article/HJ8aHPYgXl",
+  "https://www.ynet.co.il/news/article/HkPkcwFxXl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -1953,7 +1954,9 @@
   "https://www.timesofisrael.com/liveblog_entry/public-security-min-golan-meets-with-heads-of-police-prison-and-fire-services/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-appoints-legal-expert-yarden-ben-yosef-as-cabinet-secretary/",
   "https://www.timesofisrael.com/liveblog_entry/palestinian-shot-dead-after-allegedly-trying-to-snatch-soldiers-gun/",
-  "https://www.timesofisrael.com/liveblog_entry/eisenkot-appoints-insurance-company-ceo-kobi-haber-as-director-general-of-the-prime-ministers-office/"
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-appoints-insurance-company-ceo-kobi-haber-as-director-general-of-the-prime-ministers-office/",
+  "https://www.timesofisrael.com/liveblog_entry/liberman-meets-with-zamir-idfs-top-lawyer-on-conscription-law-ex-air-force-chief-appointed-to-draft-bill/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-netanyahu-begin-handover-meeting/"
  ],
  "maariv": [
   "1393456",
@@ -8325,7 +8328,8 @@
   "https://www.israelhayom.co.il/news/world-news/article/22045083",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22044965",
   "https://www.israelhayom.co.il/lifestyle/fashion/article/22045217",
-  "https://www.israelhayom.co.il/sport/offside/article/22045219"
+  "https://www.israelhayom.co.il/sport/offside/article/22045219",
+  "https://www.israelhayom.co.il/sport/other-sports/article/22045341"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -8747,7 +8751,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917848",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917854",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917818",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917865"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917865",
+  "https://www.jpost.com/israel-news/article-917866"
  ],
  "globes": [
   "1001565252",
@@ -10123,7 +10128,8 @@
   "https://www.calcalist.co.il/local_news/article/hkzrblfexg",
   "https://www.calcalist.co.il/local_news/article/sysz00ukexg",
   "https://www.calcalist.co.il/local_news/article/rjuqviyexx",
-  "https://www.calcalist.co.il/local_news/article/bj11xnuyxmg"
+  "https://www.calcalist.co.il/local_news/article/bj11xnuyxmg",
+  "https://www.calcalist.co.il/local_news/article/sjg7bwygxg"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
@@ -14638,7 +14644,13 @@
   "https://alquds.com/ar/posts/285354",
   "https://alquds.com/ar/posts/285356",
   "https://alquds.com/ar/posts/285361",
-  "https://alquds.com/ar/posts/285362"
+  "https://alquds.com/ar/posts/285362",
+  "https://alquds.com/ar/posts/285363",
+  "https://alquds.com/ar/posts/285364",
+  "https://alquds.com/ar/posts/285365",
+  "https://alquds.com/ar/posts/285366",
+  "https://alquds.com/ar/posts/285367",
+  "https://alquds.com/ar/posts/285368"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
