@@ -1933,7 +1933,8 @@
   "https://www.timesofisrael.com/liveblog_entry/shares-on-tel-aviv-stock-exchange-drop-after-eisenkot-sworn-in-and-wall-street-shares-slid/",
   "https://www.timesofisrael.com/liveblog_entry/cogat-several-attempts-to-smuggle-contraband-into-gaza-thwarted-this-week/",
   "https://www.timesofisrael.com/liveblog_entry/spains-likely-new-pm-congratulates-eisenkot-hopes-to-begin-new-chapter-after-years-of-souring-ties/",
-  "https://www.timesofisrael.com/liveblog_entry/iran-declares-public-holiday-on-saturday-to-save-limited-energy/"
+  "https://www.timesofisrael.com/liveblog_entry/iran-declares-public-holiday-on-saturday-to-save-limited-energy/",
+  "https://www.timesofisrael.com/liveblog_entry/putin-sends-written-congratulations-to-eisenkot/"
  ],
  "maariv": [
   "1393456",
@@ -5490,7 +5491,8 @@
   "https://www.haaretz.co.il/digital/podcast/2026-12-11/ty-article-podcast/000001a2-5ee6-ddd5-afe6-5ff6550a0000",
   "https://www.haaretz.co.il/sport/nba/2026-12-11/ty-article/000001a2-646b-d619-adb3-7d7b3bad0000",
   "https://www.haaretz.co.il/gallery/cinema/movie-reviews/2026-12-11/ty-article-review/.premium/000001a2-6454-db67-a1eb-efff7c9a0000",
-  "https://www.haaretz.co.il/news/politics/2026-12-11/ty-article/.premium/000001a2-6432-d619-adb3-7d3a5acf0000"
+  "https://www.haaretz.co.il/news/politics/2026-12-11/ty-article/.premium/000001a2-6432-d619-adb3-7d3a5acf0000",
+  "https://www.haaretz.co.il/sport/uzi-dan/2026-12-11/ty-article-magazine/.premium/000001a2-6008-ddd5-afe6-7bda32030000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -8263,7 +8265,10 @@
   "https://www.israelhayom.co.il/travel/tourism-news/article/22044576",
   "https://www.israelhayom.co.il/travel/travel-in-israel/article/22044707",
   "https://www.israelhayom.co.il/forreal/15_minutes/article/22044610",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22044698"
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22044698",
+  "https://www.israelhayom.co.il/tech/animals/article/22044804",
+  "https://www.israelhayom.co.il/news/politics/article/22044734",
+  "https://www.israelhayom.co.il/business/article/22044846"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -10053,7 +10058,7 @@
   "https://www.calcalist.co.il/local_news/article/sjk2cvklme",
   "https://www.calcalist.co.il/local_news/article/ry3sgbfx7l"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -14516,7 +14521,9 @@
   "https://alquds.com/ar/posts/285303",
   "https://alquds.com/ar/posts/285304",
   "https://alquds.com/ar/posts/285305",
-  "https://alquds.com/ar/posts/285308"
+  "https://alquds.com/ar/posts/285308",
+  "https://alquds.com/ar/posts/285312",
+  "https://alquds.com/ar/posts/285313"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -16621,7 +16628,8 @@
   "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/congressional-democrats-greet-the-new-israeli-government-with-measured-hope-and-silence",
   "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
   "https://www.nytimes.com/2026/12/10/world/middleeast/here-are-some-of-the-challenges-eisenkots-minority-government-will-face.html",
-  "https://www.nytimes.com/2026/12/11/arts/music/punk-50th-anniversary.html"
+  "https://www.nytimes.com/2026/12/11/arts/music/punk-50th-anniversary.html",
+  "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
