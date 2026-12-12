@@ -2068,7 +2068,8 @@
   "https://www.timesofisrael.com/liveblog_entry/hundreds-said-wounded-in-huge-blast-at-serbian-explosives-factory/",
   "https://www.timesofisrael.com/liveblog_entry/israeli-strikes-in-khan-younis-gaza-city-reportedly-kill-four-people-no-comment-from-idf/",
   "https://www.timesofisrael.com/liveblog_entry/idf-says-basketball-player-killed-in-gaza-strike-yesterday-was-commander-in-islamic-jihad/",
-  "https://www.timesofisrael.com/liveblog_entry/catalan-separatist-leader-puigdemont-returns-to-spain-after-nine-years-in-exile/"
+  "https://www.timesofisrael.com/liveblog_entry/catalan-separatist-leader-puigdemont-returns-to-spain-after-nine-years-in-exile/",
+  "https://www.timesofisrael.com/liveblog_entry/lapid-says-he-spoke-with-serbian-fm-offered-assistance-after-defense-facility-blast-wounds-hundreds/"
  ],
  "maariv": [
   "1393456",
@@ -3018,7 +3019,8 @@
   "1397813",
   "1397814",
   "1397818",
-  "1397819"
+  "1397819",
+  "1397821"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -8660,7 +8662,11 @@
   "https://www.israelhayom.co.il/culture/tv/article/22047460",
   "https://www.israelhayom.co.il/news/local/article/22047446",
   "https://www.israelhayom.co.il/news/defense/article/22047518",
-  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22047507"
+  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22047507",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22047553",
+  "https://www.israelhayom.co.il/tech/animals/article/22047601",
+  "https://www.israelhayom.co.il/news/local/article/22047471",
+  "https://www.israelhayom.co.il/travel/article/22047637"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -10508,7 +10514,8 @@
   "https://www.calcalist.co.il/market/article/bjhbav9gml",
   "https://www.calcalist.co.il/world_news/article/h1n5vpqg7e",
   "https://www.calcalist.co.il/calcalistech/article/syow4oce7x",
-  "https://www.calcalist.co.il/market/article/hkb9zy5gmg"
+  "https://www.calcalist.co.il/market/article/hkb9zy5gmg",
+  "https://www.calcalist.co.il/world_news/article/hyupk5qgqx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
