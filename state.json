@@ -1138,7 +1138,8 @@
   "https://www.ynet.co.il/news/article/bybuotcl7l",
   "https://www.ynet.co.il/news/article/bjrhoa5xql",
   "https://www.ynet.co.il/news/article/b1ogb05gxe",
-  "https://www.ynet.co.il/news/article/hynmwacgql"
+  "https://www.ynet.co.il/news/article/hynmwacgql",
+  "https://www.ynet.co.il/news/article/sjylirclxl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5862,7 +5863,8 @@
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-12/ty-article-magazine/.premium/000001a2-6751-d148-a9b7-e7dbdc8f0000",
   "https://www.haaretz.co.il/news/world/europe/2026-12-12/ty-article/.premium/000001a2-6930-d4c5-a9aa-eb73c0490000",
   "https://www.haaretz.co.il/sport/other/2026-12-12/ty-article-magazine/.premium/000001a2-6a3d-d4c5-a9aa-ea7fefaa0000",
-  "https://www.haaretz.co.il/news/picoftheday/2026-12-12/ty-article-magazine/000001a2-6a79-d54c-aff7-eff9e78f0000"
+  "https://www.haaretz.co.il/news/picoftheday/2026-12-12/ty-article-magazine/000001a2-6a79-d54c-aff7-eff9e78f0000",
+  "https://www.haaretz.co.il/news/world/america/2026-12-12/ty-article/.premium/000001a2-6a72-dd45-abf3-ef7fbf690000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -10613,7 +10615,8 @@
   "https://www.calcalist.co.il/world_news/article/hyupk5qgqx",
   "https://www.calcalist.co.il/world_news/article/r12dxnceme",
   "https://www.calcalist.co.il/style/article/h199s65e7e",
-  "https://www.calcalist.co.il/local_news/article/skclsp5xmg"
+  "https://www.calcalist.co.il/local_news/article/skclsp5xmg",
+  "https://www.calcalist.co.il/local_news/article/bj9ndc5e7e"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -15567,7 +15570,8 @@
   "https://alquds.com/ar/posts/285780",
   "https://alquds.com/ar/posts/285783",
   "https://alquds.com/ar/community/5229",
-  "https://alquds.com/ar/posts/285786"
+  "https://alquds.com/ar/posts/285786",
+  "https://alquds.com/ar/community/5231"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -17666,7 +17670,8 @@
   "https://www.aljazeera.net/?t=1797081841",
   "https://www.aljazeera.net/?t=1797082571",
   "https://www.aljazeera.net/?t=1797084512",
-  "https://www.aljazeera.net/?t=1797079453"
+  "https://www.aljazeera.net/?t=1797079453",
+  "https://www.aljazeera.net/?p=10243792"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -18125,5 +18130,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/11/military-issues-then-abruptly-rescinds-wartime-order-restricting-uniform-wear/",
   "https://www.washingtonpost.com/world/interactive/2026/12/11/10-headlines-that-defined-stormy-four-years-under-netanyahu/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
