@@ -5775,7 +5775,8 @@
   "https://www.haaretz.co.il/sport/basketball/2026-12-11/ty-article/000001a2-6703-d770-afb7-e72fad8a0000",
   "https://www.haaretz.co.il/news/dailynews/2026-12-12/ty-article-live/000001a2-672a-d619-adb3-7f3aa6040000",
   "https://www.haaretz.co.il/news/world/middle-east/2026-12-12/ty-article/.premium/000001a2-684a-d6f3-aff7-7eefa7ab0000",
-  "https://www.haaretz.co.il/sport/nba/2026-12-12/ty-article/000001a2-6852-d54c-aff7-efd251b70000"
+  "https://www.haaretz.co.il/sport/nba/2026-12-12/ty-article/000001a2-6852-d54c-aff7-efd251b70000",
+  "https://www.haaretz.co.il/news/world/europe/2026-12-11/ty-article/.premium/000001a2-6587-d148-a9b7-e79fec7f0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -17309,7 +17310,12 @@
   "https://www.aljazeera.net/?t=1797055450",
   "https://www.aljazeera.net/?t=1797050294",
   "https://www.aljazeera.net/?t=1797049686",
-  "https://www.aljazeera.net/?t=1797053059"
+  "https://www.aljazeera.net/?t=1797053059",
+  "https://www.aljazeera.net/?t=1797057937",
+  "https://www.aljazeera.net/?t=1796536076",
+  "https://www.aljazeera.net/?t=1795955953",
+  "https://www.aljazeera.net/?t=1797054668",
+  "https://www.aljazeera.net/?t=1797053826"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -17762,5 +17768,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/11/military-issues-then-abruptly-rescinds-wartime-order-restricting-uniform-wear/",
   "https://www.washingtonpost.com/world/interactive/2026/12/11/10-headlines-that-defined-stormy-four-years-under-netanyahu/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
