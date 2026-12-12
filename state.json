@@ -3045,7 +3045,8 @@
   "1397843",
   "1397846",
   "1397848",
-  "1397850"
+  "1397850",
+  "1397852"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10585,7 +10586,8 @@
   "https://www.calcalist.co.il/market/article/hkb9zy5gmg",
   "https://www.calcalist.co.il/world_news/article/hyupk5qgqx",
   "https://www.calcalist.co.il/world_news/article/r12dxnceme",
-  "https://www.calcalist.co.il/style/article/h199s65e7e"
+  "https://www.calcalist.co.il/style/article/h199s65e7e",
+  "https://www.calcalist.co.il/local_news/article/skclsp5xmg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -15516,7 +15518,9 @@
   "https://alquds.com/ar/posts/285758",
   "https://alquds.com/ar/posts/285759",
   "https://alquds.com/ar/posts/285761",
-  "https://alquds.com/ar/posts/285762"
+  "https://alquds.com/ar/posts/285762",
+  "https://alquds.com/ar/posts/285767",
+  "https://alquds.com/ar/posts/285768"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
