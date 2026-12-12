@@ -1172,7 +1172,9 @@
   "https://www.ynet.co.il/news/article/sj8vlqjlqx",
   "https://www.ynet.co.il/news/article/hy8lvxilml",
   "https://www.ynet.co.il/news/article/sj09dmog7e",
-  "https://www.ynet.co.il/news/article/hj9r5qolxg"
+  "https://www.ynet.co.il/news/article/hj9r5qolxg",
+  "https://www.ynet.co.il/news/article/ry6a9xslqx",
+  "https://www.ynet.co.il/news/article/bytvsmieqe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2146,7 +2148,8 @@
   "https://www.timesofisrael.com/liveblog_entry/protesters-against-eisenkot-government-block-ayalon-highway-in-tel-aviv/",
   "https://www.timesofisrael.com/liveblog_entry/ben-gvir-protest-against-government-must-include-disturbing-public-order-levin-we-will-bring-you-down/",
   "https://www.timesofisrael.com/liveblog_entry/3-arrested-as-hundreds-of-right-wing-protesters-block-ayalon-highway-in-tel-aviv/",
-  "https://www.timesofisrael.com/liveblog_entry/golan-says-chants-of-death-to-arabs-at-right-wing-protests-constitute-a-red-line/"
+  "https://www.timesofisrael.com/liveblog_entry/golan-says-chants-of-death-to-arabs-at-right-wing-protests-constitute-a-red-line/",
+  "https://www.timesofisrael.com/liveblog_entry/police-deploy-water-cannon-to-disperse-right-wing-protesters-blocking-highway/"
  ],
  "maariv": [
   "1393456",
@@ -3128,7 +3131,9 @@
   "1397943",
   "1397951",
   "1397954",
-  "1397958"
+  "1397958",
+  "1397963",
+  "1397964"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10834,7 +10839,8 @@
   "https://www.calcalist.co.il/local_news/article/r160011wjgqg",
   "https://www.calcalist.co.il/local_news/article/sjrgwwieml",
   "https://www.calcalistech.com/ctechnews/article/h11m611seqx",
-  "https://www.calcalist.co.il/local_news/article/rjhjkmie7l"
+  "https://www.calcalist.co.il/local_news/article/rjhjkmie7l",
+  "https://www.calcalistech.com/ctechnews/article/sk8scxiexe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -12904,7 +12910,6 @@
   "https://www.wattan.net/ar/news/504017.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/281190",
   "https://alquds.com/ar/posts/281192",
   "https://alquds.com/ar/posts/281193",
   "https://alquds.com/ar/posts/281194",
@@ -15903,7 +15908,8 @@
   "https://alquds.com/ar/posts/285892",
   "https://alquds.com/ar/posts/285893",
   "https://alquds.com/ar/posts/285894",
-  "https://alquds.com/ar/posts/285895"
+  "https://alquds.com/ar/posts/285895",
+  "https://alquds.com/ar/posts/285897"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
