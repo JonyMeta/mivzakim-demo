@@ -1184,7 +1184,8 @@
   "https://www.ynet.co.il/news/article/sjwnk4slxg",
   "https://www.ynet.co.il/news/article/by1yoejeqx",
   "https://www.ynet.co.il/news/article/hycg34ieme",
-  "https://www.ynet.co.il/news/article/h1r1avseme"
+  "https://www.ynet.co.il/news/article/h1r1avseme",
+  "https://www.ynet.co.il/news/article/rjcfanoeml"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -8994,7 +8995,8 @@
   "https://www.israelhayom.co.il/news/world-news/usa/article/22050722",
   "https://www.israelhayom.co.il/culture/films/article/22050726",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22050409",
-  "https://www.israelhayom.co.il/culture/tv/article/22050797"
+  "https://www.israelhayom.co.il/culture/tv/article/22050797",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22050879"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -12958,8 +12960,6 @@
   "https://www.wattan.net/ar/news/504021.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/281212",
-  "https://alquds.com/ar/posts/281213",
   "https://alquds.com/ar/posts/281215",
   "https://alquds.com/ar/posts/281216",
   "https://alquds.com/ar/posts/281217",
@@ -15957,7 +15957,9 @@
   "https://alquds.com/ar/posts/285914",
   "https://alquds.com/ar/posts/285915",
   "https://alquds.com/ar/posts/285919",
-  "https://alquds.com/ar/posts/285920"
+  "https://alquds.com/ar/posts/285920",
+  "https://alquds.com/ar/posts/285922",
+  "https://alquds.com/ar/posts/285921"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -18591,7 +18593,5 @@
   "https://www.washingtonpost.com/world/2026/12/12/ron-prosor-tapped-new-israeli-ambassador-us-by-gadi-eisenkot/",
   "https://www.washingtonpost.com/world/2026/12/12/israelis-take-streets-after-election-eisenkot-support-protest/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
