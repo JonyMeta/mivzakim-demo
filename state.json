@@ -1166,7 +1166,8 @@
   "https://www.ynet.co.il/news/article/ryywpwoeqg",
   "https://www.ynet.co.il/news/article/hyr00g7sxxe",
   "https://www.ynet.co.il/news/article/h13q117sg7x",
-  "https://www.ynet.co.il/news/article/hkf00gqsgmg"
+  "https://www.ynet.co.il/news/article/hkf00gqsgmg",
+  "https://www.ynet.co.il/news/article/bjw6nqil7g"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2138,7 +2139,8 @@
   "https://www.timesofisrael.com/liveblog_entry/king-of-morocco-hopes-for-new-day-in-israel-ties-to-turn-the-page-on-former-government/",
   "https://www.timesofisrael.com/liveblog_entry/hundreds-protest-against-government-with-terrorists-blocks-away-from-pro-eisenkot-rally/",
   "https://www.timesofisrael.com/liveblog_entry/protesters-against-eisenkot-government-block-ayalon-highway-in-tel-aviv/",
-  "https://www.timesofisrael.com/liveblog_entry/ben-gvir-protest-against-government-must-include-disturbing-public-order-levin-we-will-bring-you-down/"
+  "https://www.timesofisrael.com/liveblog_entry/ben-gvir-protest-against-government-must-include-disturbing-public-order-levin-we-will-bring-you-down/",
+  "https://www.timesofisrael.com/liveblog_entry/3-arrested-as-hundreds-of-right-wing-protesters-block-ayalon-highway-in-tel-aviv/"
  ],
  "maariv": [
   "1393456",
@@ -5979,7 +5981,8 @@
   "https://www.haaretz.co.il/opinions/2026-12-12/ty-article-opinion/.premium/000001a2-60d9-dc15-a3fb-fcfb0cf50000",
   "https://www.haaretz.co.il/news/world/america/2026-12-12/ty-article/.premium/000001a2-6b45-dd45-abf3-ef6d8cc00000",
   "https://www.haaretz.co.il/news/security/2026-12-12/ty-article/.premium/000001a2-6af7-d963-abef-eaff15b60000",
-  "https://www.haaretz.co.il/news/politics/2026-12-12/ty-article/000001a2-6b5b-d6f3-aff7-7fff52bb0000"
+  "https://www.haaretz.co.il/news/politics/2026-12-12/ty-article/000001a2-6b5b-d6f3-aff7-7fff52bb0000",
+  "https://www.haaretz.co.il/sport/basketball/2026-12-12/ty-article/000001a2-6bbf-d0aa-a1ef-6bbf15140000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21954098",
@@ -18483,5 +18486,7 @@
   "https://www.washingtonpost.com/world/interactive/2026/12/11/10-headlines-that-defined-stormy-four-years-under-netanyahu/",
   "https://www.washingtonpost.com/world/2026/12/12/holidays-declared-iran-amount-public-sector-shutdown-under-us-pressure/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
