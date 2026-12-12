@@ -3085,7 +3085,8 @@
   "1397893",
   "1397894",
   "1397899",
-  "1397906"
+  "1397906",
+  "1397908"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -4807,7 +4808,8 @@
   "4d49b8b0e2b62a10VgnVCM100000830b320aRCRD",
   "4689b8b0e2b62a10VgnVCM100000830b320aRCRD",
   "bd4ab8b0e2b62a10VgnVCM100000830b320aRCRD",
-  "f71104a1bda62a10VgnVCM100000830b320aRCRD"
+  "f71104a1bda62a10VgnVCM100000830b320aRCRD",
+  "9e93b8b0e2b62a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -9294,7 +9296,8 @@
   "https://www.jpost.com/israel-news/defense-news/article-917932",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917937",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917939",
-  "https://www.jpost.com/israel-news/article-917943"
+  "https://www.jpost.com/israel-news/article-917943",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917947"
  ],
  "globes": [
   "1001565252",
@@ -10714,9 +10717,10 @@
   "https://www.calcalist.co.il/local_news/article/bj9ndc5e7e",
   "https://www.calcalist.co.il/local_news/article/hjlgqjsxmx",
   "https://www.calcalist.co.il/local_news/article/rkeuhksx7l",
-  "https://www.calcalist.co.il/market/article/r1jzen0eixqx"
+  "https://www.calcalist.co.il/market/article/r1jzen0eixqx",
+  "https://www.calcalist.co.il/local_news/article/r160011wjgqg"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -15717,7 +15721,13 @@
   "https://alquds.com/ar/posts/285842",
   "https://alquds.com/ar/posts/285843",
   "https://alquds.com/ar/posts/285844",
-  "https://alquds.com/ar/posts/285845"
+  "https://alquds.com/ar/posts/285845",
+  "https://alquds.com/ar/posts/285847",
+  "https://alquds.com/ar/posts/285848",
+  "https://alquds.com/ar/posts/285849",
+  "https://alquds.com/ar/posts/285850",
+  "https://alquds.com/ar/posts/285851",
+  "https://alquds.com/ar/posts/285852"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -17835,7 +17845,14 @@
   "https://www.aljazeera.net/?t=1797088170",
   "https://www.aljazeera.net/?t=1796924355",
   "https://www.aljazeera.net/?t=1797092445",
-  "https://www.aljazeera.net/?t=1796877581"
+  "https://www.aljazeera.net/?t=1796877581",
+  "https://www.aljazeera.net/?t=1797088691",
+  "https://www.aljazeera.net/?t=1797077256",
+  "https://www.aljazeera.net/?t=1797094137",
+  "https://www.aljazeera.net/?t=1797077469",
+  "https://www.aljazeera.net/?t=1797093167",
+  "https://www.aljazeera.net/?t=1797074005",
+  "https://www.aljazeera.net/?t=1797088827"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -18296,5 +18313,7 @@
   "https://www.washingtonpost.com/world/interactive/2026/12/11/10-headlines-that-defined-stormy-four-years-under-netanyahu/",
   "https://www.washingtonpost.com/world/2026/12/12/holidays-declared-iran-amount-public-sector-shutdown-under-us-pressure/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
