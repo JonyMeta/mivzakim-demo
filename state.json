@@ -3021,7 +3021,8 @@
   "1397814",
   "1397818",
   "1397819",
-  "1397821"
+  "1397821",
+  "1397827"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -4707,7 +4708,8 @@
   "9ca0296877962a10VgnVCM200000650a10acRCRD",
   "0dbe5dae78962a10VgnVCM100000830b320aRCRD",
   "5f6b5d2209962a10VgnVCM200000650a10acRCRD",
-  "be2ff472a2762a10VgnVCM100000830b320aRCRD"
+  "be2ff472a2762a10VgnVCM100000830b320aRCRD",
+  "b979d5dd8b962a10VgnVCM100000830b320aRCRD"
  ],
  "haaretz": [
   "https://www.haaretz.co.il/sport/world-soccer/2026-11-28/ty-article-magazine/.premium/000001a2-1990-d809-adef-7bfc1d440000",
@@ -17438,7 +17440,9 @@
   "https://www.aljazeera.net/?t=1797063703",
   "https://www.aljazeera.net/?t=1797062741",
   "https://www.aljazeera.net/?t=1797062804",
-  "https://www.aljazeera.net/?t=1796556003"
+  "https://www.aljazeera.net/?t=1796556003",
+  "https://www.aljazeera.net/?t=1796987990",
+  "https://www.aljazeera.net/?t=1797061972"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -17895,7 +17899,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/11/military-issues-then-abruptly-rescinds-wartime-order-restricting-uniform-wear/",
   "https://www.washingtonpost.com/world/interactive/2026/12/11/10-headlines-that-defined-stormy-four-years-under-netanyahu/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
