@@ -10647,7 +10647,7 @@
   "https://www.calcalist.co.il/local_news/article/skclsp5xmg",
   "https://www.calcalist.co.il/local_news/article/bj9ndc5e7e"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -12676,7 +12676,10 @@
   "https://www.wattan.net/ar/news/503991.html",
   "https://www.wattan.net/ar/news/503993.html",
   "https://www.wattan.net/ar/news/503994.html",
-  "https://www.wattan.net/ar/news/503995.html"
+  "https://www.wattan.net/ar/news/503995.html",
+  "https://www.wattan.net/ar/news/503996.html",
+  "https://www.wattan.net/ar/news/503997.html",
+  "https://www.wattan.net/ar/news/503998.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281187",
@@ -15611,7 +15614,12 @@
   "https://alquds.com/ar/posts/285790",
   "https://alquds.com/ar/posts/285791",
   "https://alquds.com/ar/posts/285792",
-  "https://alquds.com/ar/posts/285798"
+  "https://alquds.com/ar/posts/285798",
+  "https://alquds.com/ar/posts/285800",
+  "https://alquds.com/ar/posts/285801",
+  "https://alquds.com/ar/posts/285802",
+  "https://alquds.com/ar/posts/285803",
+  "https://alquds.com/ar/posts/285804"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -18173,7 +18181,8 @@
   "https://www.washingtonpost.com/world/2026/12/11/israels-next-government-will-look-nothing-like-netanyahus/",
   "https://www.washingtonpost.com/world/2026/12/11/israels-new-prime-minister-challenge-is-just-beginning/",
   "https://www.washingtonpost.com/national-security/2026/12/11/military-issues-then-abruptly-rescinds-wartime-order-restricting-uniform-wear/",
-  "https://www.washingtonpost.com/world/interactive/2026/12/11/10-headlines-that-defined-stormy-four-years-under-netanyahu/"
+  "https://www.washingtonpost.com/world/interactive/2026/12/11/10-headlines-that-defined-stormy-four-years-under-netanyahu/",
+  "https://www.washingtonpost.com/world/2026/12/12/holidays-declared-iran-amount-public-sector-shutdown-under-us-pressure/"
  ],
  "_racha": {}
 }
