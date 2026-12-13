@@ -6368,7 +6368,6 @@
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-13/ty-article/000001a2-7128-d7a0-a3ae-71e92c200000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/local/article/21963096",
   "https://www.israelhayom.co.il/travel/tourism-news/article/21962767",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/21963065",
   "https://www.israelhayom.co.il/sport/world-basketball/article/21962844",
@@ -9367,7 +9366,8 @@
   "https://www.israelhayom.co.il/forreal/localy/article/22058082",
   "https://www.israelhayom.co.il/news/politics/article/22058267",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22058139",
-  "https://www.israelhayom.co.il/health/article/22058319"
+  "https://www.israelhayom.co.il/health/article/22058319",
+  "https://www.israelhayom.co.il/news/local/article/22058371"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -11403,7 +11403,8 @@
   "https://www.calcalist.co.il/local_news/article/rkm2jp3eml",
   "https://www.calcalist.co.il/local_news/article/hylj7u3x7g",
   "https://www.calcalist.co.il/calcalistech/article/h1yp7dnxmx",
-  "https://www.calcalist.co.il/local_news/article/b1kvh00hxql"
+  "https://www.calcalist.co.il/local_news/article/b1kvh00hxql",
+  "https://www.calcalist.co.il/local_news/article/b1c5lfhlmg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -12161,7 +12162,8 @@
   "2026-12-13 22:15 מפגיני ימין התאספו בצומת קפלן וניסו לחסום את איילון, 16 נעצרו",
   "2026-12-13 22:46 גורם ביטחוני: ילד נפצע מיידוי אבנים של פורעים יהודים על רכב סמוך למעבר תאנים",
   "2026-12-13 22:46 גורם ביטחוני: ילד נפצע מיידוי אבנים של פורעים יהודים על רכב סמוך למעבר תאנים בשומרון",
-  "2026-12-13 23:06 אישה כבת 70 נספתה בשריפה בבניין מגורים בפתח תקווה"
+  "2026-12-13 23:06 אישה כבת 70 נספתה בשריפה בבניין מגורים בפתח תקווה",
+  "2026-12-13 23:14 המטוס הראשון של חברת התעופה הישראלית החדשה TUS.IL נחת בנתב\"ג"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -12752,7 +12754,8 @@
   "https://www.sadanews.ps/news/361462.html",
   "https://www.sadanews.ps/news/361466.html",
   "https://www.sadanews.ps/news/361474.html",
-  "https://www.sadanews.ps/news/361478.html"
+  "https://www.sadanews.ps/news/361478.html",
+  "https://www.sadanews.ps/news/361482.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -13666,7 +13669,6 @@
   "https://www.wattan.net/ar/news/504112.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/281684",
   "https://alquds.com/ar/posts/281685",
   "https://alquds.com/ar/posts/281693",
   "https://alquds.com/ar/posts/281695",
@@ -16665,7 +16667,8 @@
   "https://alquds.com/ar/posts/286359",
   "https://alquds.com/ar/posts/286360",
   "https://alquds.com/ar/posts/286362",
-  "https://alquds.com/ar/posts/286363"
+  "https://alquds.com/ar/posts/286363",
+  "https://alquds.com/ar/community/5261"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -19507,5 +19510,7 @@
   "https://www.washingtonpost.com/world/2026/12/13/netanyahu-now-ex-prime-minister-rallies-supporters-against-israels-new-leader/",
   "https://www.washingtonpost.com/world/2026/12/13/new-israeli-leader-gadi-eisenkot-set-meet-trump-mar-a-lago-next-week/"
  ],
- "_racha": {}
+ "_racha": {
+  "Jerusalem Post: no pude leer la fuente": 1
+ }
 }
