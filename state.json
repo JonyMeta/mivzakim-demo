@@ -1215,7 +1215,8 @@
   "https://www.ynet.co.il/news/article/hkaykcslxl",
   "https://www.ynet.co.il/news/article/ryl0000rsexx",
   "https://www.ynet.co.il/news/article/bjp05csgqg",
-  "https://www.ynet.co.il/news/article/rkhqncigxx"
+  "https://www.ynet.co.il/news/article/rkhqncigxx",
+  "https://www.ynet.co.il/news/article/h1lzy13xql"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2212,7 +2213,8 @@
   "https://www.timesofisrael.com/liveblog_entry/abbas-adviser-pa-ready-to-discuss-security-understandings-with-new-israeli-government/",
   "https://www.timesofisrael.com/liveblog_entry/small-group-of-right-wing-activists-protests-at-home-of-raams-abbas/",
   "https://www.timesofisrael.com/liveblog_entry/30-released-after-arrest-at-right-wing-protest-2-remain-in-custody/",
-  "https://www.timesofisrael.com/liveblog_entry/delays-at-land-border-crossings-haifa-airport-amid-labor-action-by-tax-authority-workers/"
+  "https://www.timesofisrael.com/liveblog_entry/delays-at-land-border-crossings-haifa-airport-amid-labor-action-by-tax-authority-workers/",
+  "https://www.timesofisrael.com/liveblog_entry/foreign-press-association-calls-on-new-government-to-lift-ban-on-reporters-entering-gaza-independently/"
  ],
  "maariv": [
   "1393456",
@@ -6125,7 +6127,8 @@
   "https://www.haaretz.co.il/news/world/europe/2026-12-13/ty-article/000001a2-6e41-de6e-a7a2-ff4f13ba0000",
   "https://www.haaretz.co.il/blogs/midatova/2026-12-13/ty-article-magazine/000001a2-6b20-d4c5-a9aa-eb635f130000",
   "https://www.haaretz.co.il/sport/other/2026-12-13/ty-article-magazine/.premium/000001a2-6e45-de6e-a7a2-ff4fd7ed0000",
-  "https://www.haaretz.co.il/food/2026-12-13/ty-article-magazine/.premium/000001a2-69e2-d4c5-a9aa-ebe3fd430000"
+  "https://www.haaretz.co.il/food/2026-12-13/ty-article-magazine/.premium/000001a2-69e2-d4c5-a9aa-ebe3fd430000",
+  "https://www.haaretz.co.il/food/2026-12-13/ty-article/.premium/000001a2-6af4-d963-abef-eafde94e0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/world-news/other/article/21957114",
@@ -11059,7 +11062,8 @@
   "https://www.calcalist.co.il/local_news/article/r122waoexl",
   "https://www.calcalist.co.il/local_news/article/r1fwhcsxqx",
   "https://www.calcalist.co.il/article/sjifb7neqg",
-  "https://www.calcalist.co.il/local_news/article/rksp3csxml"
+  "https://www.calcalist.co.il/local_news/article/rksp3csxml",
+  "https://www.calcalist.co.il/local_news/car/article/hjyc60ogxx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -13198,10 +13202,11 @@
   "https://www.wattan.net/ar/news/504046.html",
   "https://www.wattan.net/ar/news/504047.html",
   "https://www.wattan.net/ar/news/504048.html",
-  "https://www.wattan.net/ar/news/504049.html"
+  "https://www.wattan.net/ar/news/504049.html",
+  "https://www.wattan.net/ar/news/504050.html",
+  "https://www.wattan.net/ar/news/504051.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/281359",
   "https://alquds.com/ar/posts/281361",
   "https://alquds.com/ar/posts/281360",
   "https://alquds.com/ar/posts/281362",
@@ -16200,7 +16205,8 @@
   "https://alquds.com/ar/posts/286069",
   "https://alquds.com/ar/posts/286070",
   "https://alquds.com/ar/posts/286071",
-  "https://alquds.com/ar/posts/286072"
+  "https://alquds.com/ar/posts/286072",
+  "https://alquds.com/ar/community/5246"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
