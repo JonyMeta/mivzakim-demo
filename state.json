@@ -13674,11 +13674,10 @@
   "https://www.wattan.net/ar/news/504111.html",
   "https://www.wattan.net/ar/news/504112.html",
   "https://www.wattan.net/ar/news/504113.html",
-  "https://www.wattan.net/ar/news/504114.html"
+  "https://www.wattan.net/ar/news/504114.html",
+  "https://www.wattan.net/ar/news/504115.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/281704",
-  "https://alquds.com/ar/posts/281705",
   "https://alquds.com/ar/posts/281706",
   "https://alquds.com/ar/posts/281708",
   "https://alquds.com/ar/posts/281707",
@@ -16676,7 +16675,9 @@
   "https://alquds.com/ar/posts/286369",
   "https://alquds.com/ar/posts/286370",
   "https://alquds.com/ar/posts/286371",
-  "https://alquds.com/ar/posts/286372"
+  "https://alquds.com/ar/posts/286372",
+  "https://alquds.com/ar/posts/286375",
+  "https://alquds.com/ar/community/5263"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -19521,5 +19522,7 @@
   "https://www.washingtonpost.com/world/2026/12/13/netanyahu-now-ex-prime-minister-rallies-supporters-against-israels-new-leader/",
   "https://www.washingtonpost.com/world/2026/12/13/new-israeli-leader-gadi-eisenkot-set-meet-trump-mar-a-lago-next-week/"
  ],
- "_racha": {}
+ "_racha": {
+  "Jerusalem Post: no pude leer la fuente": 1
+ }
 }
