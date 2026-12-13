@@ -1201,7 +1201,8 @@
   "https://www.ynet.co.il/news/article/byvbysogqx",
   "https://www.ynet.co.il/news/article/h1knpsjeqg",
   "https://www.ynet.co.il/news/article/s15y7nsl7g",
-  "https://www.ynet.co.il/news/article/hyy1v3jgmg"
+  "https://www.ynet.co.il/news/article/hyy1v3jgmg",
+  "https://www.ynet.co.il/news/article/bykuw2ixxg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -10101,7 +10102,8 @@
   "1001566704",
   "1001567160",
   "1001567159",
-  "1001567164"
+  "1001567164",
+  "1001567165"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -12262,7 +12264,9 @@
   "https://www.sadanews.ps/business/361196.html",
   "https://www.sadanews.ps/news/361218.html",
   "https://www.sadanews.ps/news/361214.html",
-  "https://www.sadanews.ps/news/361222.html"
+  "https://www.sadanews.ps/news/361222.html",
+  "https://www.sadanews.ps/articles/361227.html",
+  "https://www.sadanews.ps/articles/361226.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -18771,5 +18775,7 @@
   "https://www.washingtonpost.com/world/2026/12/12/ron-prosor-tapped-new-israeli-ambassador-us-by-gadi-eisenkot/",
   "https://www.washingtonpost.com/world/2026/12/12/israelis-take-streets-after-election-eisenkot-support-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
