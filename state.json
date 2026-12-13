@@ -3384,7 +3384,8 @@
   "1398333",
   "1398348",
   "1398350",
-  "1398355"
+  "1398355",
+  "1398360"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -6353,9 +6354,6 @@
   "https://www.haaretz.co.il/sport/basketball/2026-12-13/ty-article/000001a2-70b1-d7a0-a3ae-70f91cea0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/21962546",
-  "https://www.israelhayom.co.il/culture/films/article/21962437",
-  "https://www.israelhayom.co.il/travel/aviation/article/21962712",
   "https://www.israelhayom.co.il/news/crime/article/21962746",
   "https://www.israelhayom.co.il/news/local/article/21962818",
   "https://www.israelhayom.co.il/forreal/top_secret/article/21962808",
@@ -9352,7 +9350,10 @@
   "https://www.israelhayom.co.il/news/local/article/22057932",
   "https://www.israelhayom.co.il/sport/other-sports/article/22057646",
   "https://www.israelhayom.co.il/news/politics/article/22057913",
-  "https://www.israelhayom.co.il/news/local/article/22057987"
+  "https://www.israelhayom.co.il/news/local/article/22057987",
+  "https://www.israelhayom.co.il/travel/aviation/article/22057925",
+  "https://www.israelhayom.co.il/news/defense/article/22057947",
+  "https://www.israelhayom.co.il/opinions/article/22057970"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -12139,7 +12140,8 @@
   "2026-12-13 20:39 מסתמן: פגישת רה\"מ איזנקוט עם הנשיא טראמפ בארה\"ב - ביום שלישי הבא",
   "2026-12-13 21:05 הסקר הראשון אחרי השבעת ממשלת איזנקוט: 57% לא חושבים שתכהן 4 שנים",
   "2026-12-13 21:23 חמאס טוען: ממשלת איזנקוט גרועה יותר מקודמתה",
-  "2026-12-13 21:56 המסר של דרעי לרבני ש\"ס: אם נכנס עכשיו לממשלה - נמחק"
+  "2026-12-13 21:56 המסר של דרעי לרבני ש\"ס: אם נכנס עכשיו לממשלה - נמחק",
+  "2026-12-13 22:15 מפגיני ימין התאספו בצומת קפלן וניסו לחסום את איילון, 16 נעצרו"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -13642,8 +13644,6 @@
   "https://www.wattan.net/ar/news/504111.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/281646",
-  "https://alquds.com/ar/posts/281648",
   "https://alquds.com/ar/posts/281649",
   "https://alquds.com/ar/posts/281651",
   "https://alquds.com/ar/posts/281652",
@@ -16641,7 +16641,9 @@
   "https://alquds.com/ar/posts/286324",
   "https://alquds.com/ar/posts/286325",
   "https://alquds.com/ar/posts/286326",
-  "https://alquds.com/ar/posts/286327"
+  "https://alquds.com/ar/posts/286327",
+  "https://alquds.com/ar/posts/286332",
+  "https://alquds.com/ar/posts/286333"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -18982,7 +18984,11 @@
   "https://www.aljazeera.net/?t=1797189140",
   "https://www.aljazeera.net/?t=1797187319",
   "https://www.aljazeera.net/?t=1797161140",
-  "https://www.aljazeera.net/?t=1797189843"
+  "https://www.aljazeera.net/?t=1797189843",
+  "https://www.aljazeera.net/?t=1797185921",
+  "https://www.aljazeera.net/?t=1797189263",
+  "https://www.aljazeera.net/?t=1797155753",
+  "https://www.aljazeera.net/?t=1797185680"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
