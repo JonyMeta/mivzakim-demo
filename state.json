@@ -3200,7 +3200,8 @@
   "1397989",
   "1397990",
   "1397999",
-  "1398012"
+  "1398012",
+  "1398046"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -6106,11 +6107,6 @@
   "https://www.haaretz.co.il/news/world/africa/2026-12-13/ty-article-magazine/.premium/000001a2-6bd3-d7da-a1e7-6bd7ccaf0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/music/article/21956344",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/21955826",
-  "https://www.israelhayom.co.il/forreal/localy/article/21956309",
-  "https://www.israelhayom.co.il/lifestyle/beauty/article/21955781",
-  "https://www.israelhayom.co.il/sport/offside/article/21953731",
   "https://www.israelhayom.co.il/food/food-news/article/21955762",
   "https://www.israelhayom.co.il/news/crime/article/21956388",
   "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/21956505",
@@ -9105,7 +9101,12 @@
   "https://www.israelhayom.co.il/news/world-news/usa/article/22051389",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22051424",
   "https://www.israelhayom.co.il/culture/tv/article/22051540",
-  "https://www.israelhayom.co.il/news/politics/article/22051603"
+  "https://www.israelhayom.co.il/news/politics/article/22051603",
+  "https://www.israelhayom.co.il/sport/opinions-sport/article/22051558",
+  "https://www.israelhayom.co.il/maariv-lanoar/teen-magazine/article/22051610",
+  "https://www.israelhayom.co.il/news/local/article/22051628",
+  "https://www.israelhayom.co.il/culture/tv/article/22051578",
+  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22051580"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13143,8 +13144,6 @@
   "https://www.wattan.net/ar/news/504036.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/281327",
-  "https://alquds.com/ar/posts/281328",
   "https://alquds.com/ar/posts/281329",
   "https://alquds.com/ar/posts/281330",
   "https://alquds.com/ar/posts/281331",
@@ -16142,7 +16141,9 @@
   "https://alquds.com/ar/posts/286030",
   "https://alquds.com/ar/posts/286031",
   "https://alquds.com/ar/posts/286032",
-  "https://alquds.com/ar/posts/286033"
+  "https://alquds.com/ar/posts/286033",
+  "https://alquds.com/ar/posts/286037",
+  "https://alquds.com/ar/posts/286038"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
