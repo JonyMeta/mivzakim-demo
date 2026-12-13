@@ -9688,7 +9688,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918008",
   "https://www.jpost.com/israel-news/crime-in-israel/article-918010",
   "https://www.jpost.com/israel-news/article-918012",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918013"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918013",
+  "https://www.jpost.com/israel-news/article-918009"
  ],
  "globes": [
   "1001565252",
@@ -11177,7 +11178,12 @@
   "https://www.calcalist.co.il/real-estate/article/hk6wgwnxxg",
   "https://www.calcalist.co.il/calcalistech/article/hyftybnlqe",
   "https://www.calcalist.co.il/local_news/article/s1mr7z2l7e",
-  "https://www.calcalist.co.il/local_news/article/sjqhrzneqx"
+  "https://www.calcalist.co.il/local_news/article/sjqhrzneqx",
+  "https://www.calcalist.co.il/local_news/article/hyurgghexx",
+  "https://www.calcalist.co.il/local_news/article/bjtclzhlxx",
+  "https://www.calcalist.co.il/local_news/article/r1bawg2gme",
+  "https://www.calcalist.co.il/local_news/article/bjpneg2gqe",
+  "https://www.calcalist.co.il/local_news/article/skcmzm2lml"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -11901,7 +11907,8 @@
   "2026-12-13 13:29 שרת האוצר הנכנסת לירן אבישר בן-חורין: \"ישראל נפרדת מחזון ספרטה\"",
   "2026-12-13 13:38 הנהג שהותקף בהפגנת הימין בתל אביב: \"הם צעקו 'ערבים באוטו', ראיתי את המוות\"",
   "2026-12-13 14:17 ח\"כ מירב כהן קוראת להכניס את רע\"מ לממשלה: אפשר למצוא איתם מכנה משותף",
-  "2026-12-13 14:32 יאיר גולן: \"המשטרה תפעל בנחישות מול תקיפת שוטרים ועיתונאים\""
+  "2026-12-13 14:32 יאיר גולן: \"המשטרה תפעל בנחישות מול תקיפת שוטרים ועיתונאים\"",
+  "2026-12-13 14:36 שר החוץ לפיד: \"נחזיר את השגריר הספרדי לישראל - מדיניות החרמות מסתיימת\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -13361,7 +13368,8 @@
   "https://www.wattan.net/ar/news/504072.html",
   "https://www.wattan.net/ar/news/504073.html",
   "https://www.wattan.net/ar/news/504074.html",
-  "https://www.wattan.net/ar/news/504075.html"
+  "https://www.wattan.net/ar/news/504075.html",
+  "https://www.wattan.net/ar/news/504078.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281482",
@@ -19102,7 +19110,5 @@
   "https://www.washingtonpost.com/world/2026/12/12/ron-prosor-tapped-new-israeli-ambassador-us-by-gadi-eisenkot/",
   "https://www.washingtonpost.com/world/2026/12/12/israelis-take-streets-after-election-eisenkot-support-protest/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
