@@ -11014,7 +11014,8 @@
   "https://www.calcalist.co.il/world_news/article/bkvfsljeme",
   "https://www.calcalist.co.il/market/article/h1yi7gogxe",
   "https://www.calcalist.co.il/market/article/sj2dhmox7x",
-  "https://www.calcalist.co.il/style/article/b1hxexje7x"
+  "https://www.calcalist.co.il/style/article/b1hxexje7x",
+  "https://www.calcalist.co.il/shopping/article/skl3c3jgxe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -12274,7 +12275,8 @@
   "https://www.sadanews.ps/news/361234.html",
   "https://www.sadanews.ps/news/361238.html",
   "https://www.sadanews.ps/news/361242.html",
-  "https://www.sadanews.ps/news/361250.html"
+  "https://www.sadanews.ps/news/361250.html",
+  "https://www.sadanews.ps/news/361257.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -13120,15 +13122,6 @@
   "https://www.wattan.net/ar/news/504030.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/281315",
-  "https://alquds.com/ar/posts/281316",
-  "https://alquds.com/ar/community/4959",
-  "https://alquds.com/ar/community/4960",
-  "https://alquds.com/ar/posts/281319",
-  "https://alquds.com/ar/posts/281320",
-  "https://alquds.com/ar/posts/281321",
-  "https://alquds.com/ar/posts/281322",
-  "https://alquds.com/ar/posts/281323",
   "https://alquds.com/ar/posts/281326",
   "https://alquds.com/ar/posts/281325",
   "https://alquds.com/ar/posts/281327",
@@ -16119,7 +16112,16 @@
   "https://alquds.com/ar/posts/286016",
   "https://alquds.com/ar/posts/286017",
   "https://alquds.com/ar/posts/286018",
-  "https://alquds.com/ar/posts/286019"
+  "https://alquds.com/ar/posts/286019",
+  "https://alquds.com/ar/posts/286020",
+  "https://alquds.com/ar/posts/286021",
+  "https://alquds.com/ar/posts/286022",
+  "https://alquds.com/ar/posts/286023",
+  "https://alquds.com/ar/posts/286027",
+  "https://alquds.com/ar/posts/286028",
+  "https://alquds.com/ar/posts/286029",
+  "https://alquds.com/ar/posts/286030",
+  "https://alquds.com/ar/posts/286031"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
