@@ -1242,7 +1242,8 @@
   "https://www.ynet.co.il/news/article/skgcrw3gqx",
   "https://www.ynet.co.il/news/article/ry8b9113e7x",
   "https://www.ynet.co.il/news/article/byvihbngxg",
-  "https://www.ynet.co.il/news/article/skger11heql"
+  "https://www.ynet.co.il/news/article/skger11heql",
+  "https://www.ynet.co.il/news/article/rJGdQz3lQe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2255,7 +2256,8 @@
   "https://www.timesofisrael.com/liveblog_entry/lapid-israel-will-not-hesitate-to-confront-enemies-will-honor-trumps-gaza-plan/",
   "https://www.timesofisrael.com/liveblog_entry/lapid-says-he-hopes-to-restore-ties-with-spain-and-ireland-israel-will-answer-questions-about-actions-of-its-previous-government/",
   "https://www.timesofisrael.com/liveblog_entry/lapid-says-palestinian-state-not-feasible-in-the-coming-years-but-calls-for-cautious-progress/",
-  "https://www.timesofisrael.com/liveblog_entry/jerusalem-council-members-ask-shin-bet-to-examine-if-security-can-be-relaxed-on-netanyahus-street/"
+  "https://www.timesofisrael.com/liveblog_entry/jerusalem-council-members-ask-shin-bet-to-examine-if-security-can-be-relaxed-on-netanyahus-street/",
+  "https://www.timesofisrael.com/liveblog_entry/golan-police-will-defend-right-to-protest-attacks-on-officers-and-journalists-wont-be-tolerated/"
  ],
  "maariv": [
   "1393456",
@@ -6207,7 +6209,8 @@
   "https://www.haaretz.co.il/news/politics/2026-12-13/ty-article/.premium/000001a2-6eb9-d7a0-a3ae-6ef9ba410000",
   "https://www.haaretz.co.il/news/politi/2026-12-13/ty-article/000001a2-6f3e-d313-adbb-6fbec1d30000",
   "https://www.haaretz.co.il/news/world/asia/2026-12-13/ty-article-magazine/.premium/000001a2-6ed3-d6dd-a9a7-7fdb2fd30000",
-  "https://www.haaretz.co.il/news/politi/2026-12-13/ty-article/000001a2-6f62-d7a0-a3ae-6feb246a0000"
+  "https://www.haaretz.co.il/news/politi/2026-12-13/ty-article/000001a2-6f62-d7a0-a3ae-6feb246a0000",
+  "https://www.haaretz.co.il/news/2026-12-13/ty-article/000001a2-6f6f-de6e-a7a2-ff6f8c140000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/politics/article/21959875",
@@ -12474,7 +12477,9 @@
   "https://www.sadanews.ps/news/361398.html",
   "https://www.sadanews.ps/news/361402.html",
   "https://www.sadanews.ps/articles/361406.html",
-  "https://www.sadanews.ps/news/361410.html"
+  "https://www.sadanews.ps/news/361410.html",
+  "https://www.sadanews.ps/news/361418.html",
+  "https://www.sadanews.ps/news/361422.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -13359,7 +13364,6 @@
   "https://www.wattan.net/ar/news/504075.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/281480",
   "https://alquds.com/ar/posts/281482",
   "https://alquds.com/ar/posts/281481",
   "https://alquds.com/ar/posts/281484",
@@ -16358,7 +16362,8 @@
   "https://alquds.com/ar/posts/286165",
   "https://alquds.com/ar/posts/286167",
   "https://alquds.com/ar/posts/286166",
-  "https://alquds.com/ar/posts/286169"
+  "https://alquds.com/ar/posts/286169",
+  "https://alquds.com/ar/posts/286173"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -18618,7 +18623,11 @@
   "https://www.aljazeera.net/?t=1796533807",
   "https://www.aljazeera.net/?t=1797155783",
   "https://www.aljazeera.net/?t=1796811263",
-  "https://www.aljazeera.net/?t=1797152364"
+  "https://www.aljazeera.net/?t=1797152364",
+  "https://www.aljazeera.net/?t=1797164232",
+  "https://www.aljazeera.net/?t=1796963867",
+  "https://www.aljazeera.net/?t=1797160163",
+  "https://www.aljazeera.net/?t=1797159997"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -19093,5 +19102,7 @@
   "https://www.washingtonpost.com/world/2026/12/12/ron-prosor-tapped-new-israeli-ambassador-us-by-gadi-eisenkot/",
   "https://www.washingtonpost.com/world/2026/12/12/israelis-take-streets-after-election-eisenkot-support-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
