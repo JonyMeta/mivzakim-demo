@@ -6369,8 +6369,6 @@
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-13/ty-article/000001a2-7128-d7a0-a3ae-71e92c200000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/travel/tourism-news/article/21962767",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/21963065",
   "https://www.israelhayom.co.il/sport/world-basketball/article/21962844",
   "https://www.israelhayom.co.il/culture/music/article/21963151",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/21963205",
@@ -9368,7 +9366,9 @@
   "https://www.israelhayom.co.il/news/politics/article/22058267",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22058139",
   "https://www.israelhayom.co.il/health/article/22058319",
-  "https://www.israelhayom.co.il/news/local/article/22058371"
+  "https://www.israelhayom.co.il/news/local/article/22058371",
+  "https://www.israelhayom.co.il/news/politics/article/22058334",
+  "https://www.israelhayom.co.il/news/politics/article/22058391"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -19513,7 +19513,5 @@
   "https://www.washingtonpost.com/world/2026/12/13/netanyahu-now-ex-prime-minister-rallies-supporters-against-israels-new-leader/",
   "https://www.washingtonpost.com/world/2026/12/13/new-israeli-leader-gadi-eisenkot-set-meet-trump-mar-a-lago-next-week/"
  ],
- "_racha": {
-  "Jerusalem Post: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
