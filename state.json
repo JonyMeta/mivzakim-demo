@@ -1265,7 +1265,8 @@
   "https://www.ynet.co.il/news/article/b10t043lqe",
   "https://www.ynet.co.il/news/article/bybhkhhgxl",
   "https://www.ynet.co.il/news/article/hjodqb3xml",
-  "https://www.ynet.co.il/news/article/bkrdkb3g7g"
+  "https://www.ynet.co.il/news/article/bkrdkb3g7g",
+  "https://www.ynet.co.il/news/article/bjxk5shxmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -11299,7 +11300,8 @@
   "https://www.calcalist.co.il/local_news/article/bkqm043gmg",
   "https://www.calcalist.co.il/local_news/article/sjux943eqg",
   "https://www.calcalist.co.il/local_news/article/rk8svs3exl",
-  "https://www.calcalist.co.il/local_news/article/rk004qrhxqe"
+  "https://www.calcalist.co.il/local_news/article/rk004qrhxqe",
+  "https://www.calcalist.co.il/shopping/article/bkzjir3xqe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -12039,7 +12041,8 @@
   "2026-12-13 17:52 נענתה להזמנת לפיד: שרת החוץ של האיחוד האירופי קאלאס תגיע לישראל בשלישי",
   "2026-12-13 17:58 ליברמן נפגש עם ראש הוועדה לגיבוש חוק הגיוס: מבקש שתגבש מתווה מוסכם תוך כ-60 יום",
   "2026-12-13 18:14 לפיד שוחח עם שר החוץ הירדני",
-  "2026-12-13 18:35 רה\"מ איזנקוט שוחח עם נשיאת הנציבות האירופית, אורסולה פון דר ליין"
+  "2026-12-13 18:35 רה\"מ איזנקוט שוחח עם נשיאת הנציבות האירופית, אורסולה פון דר ליין",
+  "2026-12-13 18:35 רה\"מ איזנקוט הזמין את נשיאת הנציבות האירופית, אורסולה פון דר ליין, לביקור בישראל"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -13525,11 +13528,6 @@
   "https://www.wattan.net/ar/news/504098.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/281567",
-  "https://alquds.com/ar/posts/281568",
-  "https://alquds.com/ar/posts/281570",
-  "https://alquds.com/ar/posts/281571",
-  "https://alquds.com/ar/posts/281572",
   "https://alquds.com/ar/posts/281573",
   "https://alquds.com/ar/community/4968",
   "https://alquds.com/ar/posts/281578",
@@ -16524,7 +16522,12 @@
   "https://alquds.com/ar/posts/286240",
   "https://alquds.com/ar/posts/286241",
   "https://alquds.com/ar/posts/286242",
-  "https://alquds.com/ar/posts/286243"
+  "https://alquds.com/ar/posts/286243",
+  "https://alquds.com/ar/posts/286249",
+  "https://alquds.com/ar/posts/286250",
+  "https://alquds.com/ar/posts/286251",
+  "https://alquds.com/ar/posts/286252",
+  "https://alquds.com/ar/posts/286254"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -18828,7 +18831,8 @@
   "https://www.aljazeera.net/?t=1797171438",
   "https://www.aljazeera.net/?t=1797157764",
   "https://www.aljazeera.net/?t=1797178594",
-  "https://www.aljazeera.net/?t=1797173046"
+  "https://www.aljazeera.net/?t=1797173046",
+  "https://www.aljazeera.net/?t=1797099050"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
