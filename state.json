@@ -1258,7 +1258,8 @@
   "https://www.ynet.co.il/news/article/b1ipgn3gxx",
   "https://www.ynet.co.il/news/article/sy111enhgxe",
   "https://www.ynet.co.il/news/article/sydz0q2xmg",
-  "https://www.ynet.co.il/news/article/syduvvhxml"
+  "https://www.ynet.co.il/news/article/syduvvhxml",
+  "https://www.ynet.co.il/news/article/bj3k9vnx7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -10307,7 +10308,9 @@
   "1001567212",
   "1001567216",
   "1001567196",
-  "1001567214"
+  "1001567214",
+  "1001567276",
+  "1001567275"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -11262,7 +11265,8 @@
   "https://www.calcalist.co.il/market/article/hjcnr12xxx",
   "https://www.calcalist.co.il/local_news/article/sjrrp7neqg",
   "https://www.calcalist.co.il/local_news/article/r1bgtmhe7e",
-  "https://www.calcalistech.com/ctechnews/article/20nyj5u48"
+  "https://www.calcalistech.com/ctechnews/article/20nyj5u48",
+  "https://www.calcalist.co.il/market/article/s12fnvnxmx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -13475,7 +13479,8 @@
   "https://www.wattan.net/ar/news/504089.html",
   "https://www.wattan.net/ar/news/504091.html",
   "https://www.wattan.net/ar/news/504092.html",
-  "https://www.wattan.net/ar/news/504093.html"
+  "https://www.wattan.net/ar/news/504093.html",
+  "https://www.wattan.net/ar/news/504095.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281537",
@@ -18767,7 +18772,8 @@
   "https://www.aljazeera.net/?t=1797170855",
   "https://www.aljazeera.net/?t=1797168476",
   "https://www.aljazeera.net/?t=1797169591",
-  "https://www.aljazeera.net/?t=1797172392"
+  "https://www.aljazeera.net/?t=1797172392",
+  "https://www.aljazeera.net/?t=1797154098"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -19247,5 +19253,7 @@
   "https://www.washingtonpost.com/world/2026/12/12/ron-prosor-tapped-new-israeli-ambassador-us-by-gadi-eisenkot/",
   "https://www.washingtonpost.com/world/2026/12/12/israelis-take-streets-after-election-eisenkot-support-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
