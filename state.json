@@ -1220,7 +1220,8 @@
   "https://www.ynet.co.il/news/article/rjmkgjneqe",
   "https://www.ynet.co.il/news/article/bjgubyngmg",
   "https://www.ynet.co.il/news/article/bypqvjnxxx",
-  "https://www.ynet.co.il/news/article/sjmheriexl"
+  "https://www.ynet.co.il/news/article/sjmheriexl",
+  "https://www.ynet.co.il/news/article/s1fpiy3lqx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2220,7 +2221,9 @@
   "https://www.timesofisrael.com/liveblog_entry/delays-at-land-border-crossings-haifa-airport-amid-labor-action-by-tax-authority-workers/",
   "https://www.timesofisrael.com/liveblog_entry/foreign-press-association-calls-on-new-government-to-lift-ban-on-reporters-entering-gaza-independently/",
   "https://www.timesofisrael.com/liveblog_entry/iran-says-3-tankers-hit-naval-mines-in-strait-of-hormuz-us-military-drone-lost/",
-  "https://www.timesofisrael.com/liveblog_entry/3-more-ministers-relinquish-knesset-seats-to-make-way-for-party-colleagues/"
+  "https://www.timesofisrael.com/liveblog_entry/3-more-ministers-relinquish-knesset-seats-to-make-way-for-party-colleagues/",
+  "https://www.timesofisrael.com/liveblog_entry/shin-bet-says-it-uncovered-major-gun-smuggling-ring-involving-idf-soldiers-syrians/",
+  "https://www.timesofisrael.com/liveblog_entry/authorities-cut-gas-supply-to-irans-largest-shopping-mall-amid-shortages/"
  ],
  "maariv": [
   "1393456",
@@ -3225,7 +3228,8 @@
   "1398046",
   "1398077",
   "1398083",
-  "1398096"
+  "1398096",
+  "1398109"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -6137,7 +6141,9 @@
   "https://www.haaretz.co.il/food/2026-12-13/ty-article-magazine/.premium/000001a2-69e2-d4c5-a9aa-ebe3fd430000",
   "https://www.haaretz.co.il/food/2026-12-13/ty-article/.premium/000001a2-6af4-d963-abef-eafde94e0000",
   "https://www.haaretz.co.il/gallery/xword/2026-12-13/ty-article/000001a2-6ea7-d313-adbb-6faf9cf70000",
-  "https://www.haaretz.co.il/news/politi/2026-12-13/ty-article/000001a2-6ea9-d6e4-a3e3-6ebbaddc0000"
+  "https://www.haaretz.co.il/news/politi/2026-12-13/ty-article/000001a2-6ea9-d6e4-a3e3-6ebbaddc0000",
+  "https://www.haaretz.co.il/news/politics/2026-12-13/ty-article/000001a2-6e6f-d313-adbb-6fef14200000",
+  "https://www.haaretz.co.il/news/world/asia/2026-12-13/ty-article/000001a2-6e90-daf6-a1ab-6e9a5d150000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/politics/article/21957691",
@@ -10151,7 +10157,8 @@
   "1001567159",
   "1001567164",
   "1001567165",
-  "1001567171"
+  "1001567171",
+  "1001567179"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -11073,7 +11080,9 @@
   "https://www.calcalist.co.il/article/sjifb7neqg",
   "https://www.calcalist.co.il/local_news/article/rksp3csxml",
   "https://www.calcalist.co.il/local_news/car/article/hjyc60ogxx",
-  "https://www.calcalist.co.il/local_news/article/bj1akk3gql"
+  "https://www.calcalist.co.il/local_news/article/bj1akk3gql",
+  "https://www.calcalist.co.il/local_news/article/hktnv1neql",
+  "https://www.calcalistech.com/ctechnews/article/w33u447um"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -11789,7 +11798,8 @@
   "2026-12-13 08:51 מקורב לאבו מאזן: הרשות מוכנה להתחיל במגעים להסכמות ביטחוניות עם ממשלת איזנקוט",
   "2026-12-13 09:36 עקב עיצומים במכס: עיכובים במעברי הגבול היבשתיים מירדן וממצרים",
   "2026-12-13 10:39 איתן נעדר במדריד כבר שבועיים, בתו קוראת לעזרה: \"אנחנו לא רואים שום מאמצים\"",
-  "2026-12-13 11:04 החל מ-1 בינואר: מחיר המים יעלה ב-5.8%"
+  "2026-12-13 11:04 החל מ-1 בינואר: מחיר המים יעלה ב-5.8%",
+  "2026-12-13 11:30 פרשה חריגה בצה\"ל: אנשי קבע ומילואים חשודים בהברחות נשק גדולות מסוריה לישראל"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -13219,10 +13229,10 @@
   "https://www.wattan.net/ar/news/504051.html",
   "https://www.wattan.net/ar/news/504052.html",
   "https://www.wattan.net/ar/news/504053.html",
-  "https://www.wattan.net/ar/news/504054.html"
+  "https://www.wattan.net/ar/news/504054.html",
+  "https://www.wattan.net/ar/news/504055.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/281370",
   "https://alquds.com/ar/posts/281381",
   "https://alquds.com/ar/posts/281380",
   "https://alquds.com/ar/posts/281383",
@@ -16221,7 +16231,8 @@
   "https://alquds.com/ar/posts/286080",
   "https://alquds.com/ar/posts/286079",
   "https://alquds.com/ar/posts/286081",
-  "https://alquds.com/ar/posts/286082"
+  "https://alquds.com/ar/posts/286082",
+  "https://alquds.com/ar/posts/286084"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
