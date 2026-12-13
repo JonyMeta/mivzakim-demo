@@ -10970,7 +10970,10 @@
   "https://www.calcalist.co.il/local_news/article/hyodv1sgml",
   "https://www.calcalist.co.il/local_news/article/hjph4xixqg",
   "https://www.calcalist.co.il/local_news/article/s1eozxsl7l",
-  "https://www.calcalist.co.il/local_news/article/hykfz1jeml"
+  "https://www.calcalist.co.il/local_news/article/hykfz1jeml",
+  "https://www.calcalist.co.il/local_news/article/hk6gyxse7x",
+  "https://www.calcalist.co.il/calcalistech/article/bjeznwolml",
+  "https://www.calcalist.co.il/market/article/hjny6wslxx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -18496,7 +18499,8 @@
   "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html",
   "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
   "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
-  "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html"
+  "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
+  "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
