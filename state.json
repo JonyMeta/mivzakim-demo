@@ -3280,7 +3280,8 @@
   "1398169",
   "1398177",
   "1398180",
-  "1398186"
+  "1398186",
+  "1398195"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9689,7 +9690,8 @@
   "https://www.jpost.com/israel-news/crime-in-israel/article-918010",
   "https://www.jpost.com/israel-news/article-918012",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918013",
-  "https://www.jpost.com/israel-news/article-918009"
+  "https://www.jpost.com/israel-news/article-918009",
+  "https://www.jpost.com/israel-news/article-918014"
  ],
  "globes": [
   "1001565252",
@@ -11183,7 +11185,9 @@
   "https://www.calcalist.co.il/local_news/article/bjtclzhlxx",
   "https://www.calcalist.co.il/local_news/article/r1bawg2gme",
   "https://www.calcalist.co.il/local_news/article/bjpneg2gqe",
-  "https://www.calcalist.co.il/local_news/article/skcmzm2lml"
+  "https://www.calcalist.co.il/local_news/article/skcmzm2lml",
+  "https://www.calcalist.co.il/local_news/article/bysr8xnxxx",
+  "https://www.calcalist.co.il/local_news/car/article/h197vb2lxe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -18635,7 +18639,10 @@
   "https://www.aljazeera.net/?t=1797164232",
   "https://www.aljazeera.net/?t=1796963867",
   "https://www.aljazeera.net/?t=1797160163",
-  "https://www.aljazeera.net/?t=1797159997"
+  "https://www.aljazeera.net/?t=1797159997",
+  "https://www.aljazeera.net/?t=1797160224",
+  "https://www.aljazeera.net/?t=1797163450",
+  "https://www.aljazeera.net/?t=1797161090"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
