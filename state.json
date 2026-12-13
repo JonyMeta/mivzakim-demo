@@ -2274,7 +2274,8 @@
   "https://www.timesofisrael.com/liveblog_entry/egyptian-fm-hails-lapid-for-decrying-palestinian-suffering-in-gaza-calling-settler-violence-terrorism/",
   "https://www.timesofisrael.com/liveblog_entry/pro-hezbollah-protesters-rally-against-lebanese-government-for-13th-day/",
   "https://www.timesofisrael.com/liveblog_entry/irelands-fm-lapids-desire-to-reopen-dublin-embassy-is-opportunity-for-different-path/",
-  "https://www.timesofisrael.com/liveblog_entry/syrian-security-force-member-killed-in-operation-against-islamic-state-in-aleppo/"
+  "https://www.timesofisrael.com/liveblog_entry/syrian-security-force-member-killed-in-operation-against-islamic-state-in-aleppo/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-says-it-is-weighing-next-steps-for-military-secretary-dismissed-by-eisenkot/"
  ],
  "maariv": [
   "1393456",
@@ -11237,7 +11238,8 @@
   "https://www.calcalist.co.il/article/sjrxfqhgql",
   "https://www.calcalist.co.il/local_news/article/hkqjfmhgqe",
   "https://www.calcalist.co.il/market/article/hjcnr12xxx",
-  "https://www.calcalist.co.il/local_news/article/sjrrp7neqg"
+  "https://www.calcalist.co.il/local_news/article/sjrrp7neqg",
+  "https://www.calcalist.co.il/local_news/article/r1bgtmhe7e"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -13445,14 +13447,10 @@
   "https://www.wattan.net/ar/news/504087.html",
   "https://www.wattan.net/ar/news/504088.html",
   "https://www.wattan.net/ar/news/504089.html",
-  "https://www.wattan.net/ar/news/504091.html"
+  "https://www.wattan.net/ar/news/504091.html",
+  "https://www.wattan.net/ar/news/504092.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/281516",
-  "https://alquds.com/ar/posts/281517",
-  "https://alquds.com/ar/posts/281520",
-  "https://alquds.com/ar/posts/281522",
-  "https://alquds.com/ar/posts/281524",
   "https://alquds.com/ar/posts/281526",
   "https://alquds.com/ar/posts/281527",
   "https://alquds.com/ar/posts/281529",
@@ -16447,7 +16445,12 @@
   "https://alquds.com/ar/posts/286200",
   "https://alquds.com/ar/posts/286201",
   "https://alquds.com/ar/posts/286203",
-  "https://alquds.com/ar/posts/286202"
+  "https://alquds.com/ar/posts/286202",
+  "https://alquds.com/ar/posts/286207",
+  "https://alquds.com/ar/posts/286208",
+  "https://alquds.com/ar/posts/286209",
+  "https://alquds.com/ar/posts/286210",
+  "https://alquds.com/ar/posts/286211"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
