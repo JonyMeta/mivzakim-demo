@@ -1282,7 +1282,8 @@
   "https://www.ynet.co.il/news/article/sybm4v2g7g",
   "https://www.ynet.co.il/news/article/hjdttd3g7l",
   "https://www.ynet.co.il/news/article/syfiowhxqg",
-  "https://www.ynet.co.il/news/article/bye9iw3lml"
+  "https://www.ynet.co.il/news/article/bye9iw3lml",
+  "https://www.ynet.co.il/news/article/r1r3g00hxql"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2327,7 +2328,8 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-chief-says-he-emphasized-the-need-for-more-troops-to-liberman/",
   "https://www.timesofisrael.com/liveblog_entry/idf-says-it-held-joint-naval-drill-with-greece-last-week/",
   "https://www.timesofisrael.com/liveblog_entry/hearings-in-netanyahus-corruption-trial-canceled-again-for-this-week/",
-  "https://www.timesofisrael.com/liveblog_entry/defense-officials-suspect-drone-shot-down-last-week-over-syria-was-fired-by-iran/"
+  "https://www.timesofisrael.com/liveblog_entry/defense-officials-suspect-drone-shot-down-last-week-over-syria-was-fired-by-iran/",
+  "https://www.timesofisrael.com/liveblog_entry/9-arrested-as-settlers-attacked-security-forces-demolishing-west-bank-outposts/"
  ],
  "maariv": [
   "1393456",
@@ -10410,7 +10412,8 @@
   "1001567267",
   "1001567283",
   "1001567254",
-  "1001567306"
+  "1001567306",
+  "1001567307"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -11377,7 +11380,8 @@
   "https://www.calcalist.co.il/local_news/article/sk11z1uhexe",
   "https://www.calcalistech.com/ctechnews/article/paovfvm5s",
   "https://www.calcalist.co.il/local_news/article/rkm2jp3eml",
-  "https://www.calcalist.co.il/local_news/article/hylj7u3x7g"
+  "https://www.calcalist.co.il/local_news/article/hylj7u3x7g",
+  "https://www.calcalist.co.il/calcalistech/article/h1yp7dnxmx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -12715,7 +12719,8 @@
   "https://www.sadanews.ps/news/361454.html",
   "https://www.sadanews.ps/videos/361455.html",
   "https://www.sadanews.ps/news/361462.html",
-  "https://www.sadanews.ps/news/361466.html"
+  "https://www.sadanews.ps/news/361466.html",
+  "https://www.sadanews.ps/news/361474.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -13627,13 +13632,6 @@
   "https://www.wattan.net/ar/news/504110.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/281639",
-  "https://alquds.com/ar/posts/281640",
-  "https://alquds.com/ar/community/4973",
-  "https://alquds.com/ar/posts/281641",
-  "https://alquds.com/ar/posts/281642",
-  "https://alquds.com/ar/posts/281643",
-  "https://alquds.com/ar/posts/281644",
   "https://alquds.com/ar/posts/281646",
   "https://alquds.com/ar/posts/281648",
   "https://alquds.com/ar/posts/281649",
@@ -16626,7 +16624,14 @@
   "https://alquds.com/ar/posts/286317",
   "https://alquds.com/ar/posts/286318",
   "https://alquds.com/ar/posts/286319",
-  "https://alquds.com/ar/posts/286320"
+  "https://alquds.com/ar/posts/286320",
+  "https://alquds.com/ar/posts/286321",
+  "https://alquds.com/ar/posts/286322",
+  "https://alquds.com/ar/posts/286323",
+  "https://alquds.com/ar/posts/286324",
+  "https://alquds.com/ar/posts/286325",
+  "https://alquds.com/ar/posts/286326",
+  "https://alquds.com/ar/posts/286327"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
