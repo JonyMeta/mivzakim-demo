@@ -3250,7 +3250,8 @@
   "1398126",
   "1398128",
   "1398130",
-  "1398135"
+  "1398135",
+  "1398137"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9642,7 +9643,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917987",
   "https://www.jpost.com/israel-news/article-917998",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918001",
-  "https://www.jpost.com/israel-news/article-918000"
+  "https://www.jpost.com/israel-news/article-918000",
+  "https://www.jpost.com/israel-news/defense-news/article-918004"
  ],
  "globes": [
   "1001565252",
@@ -11118,7 +11120,8 @@
   "https://www.calcalist.co.il/local_news/article/hyvrbk2gxg",
   "https://www.calcalist.co.il/real-estate/article/hjyopjneql",
   "https://www.calcalist.co.il/conferences/article/h1w0n3ig7g",
-  "https://www.calcalist.co.il/local_news/article/s1uipk2xmg"
+  "https://www.calcalist.co.il/local_news/article/s1uipk2xmg",
+  "https://www.calcalist.co.il/local_news/article/hyzn312emx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -12405,7 +12408,8 @@
   "https://www.sadanews.ps/news/361325.html",
   "https://www.sadanews.ps/news/361342.html",
   "https://www.sadanews.ps/news/361353.html",
-  "https://www.sadanews.ps/business/361357.html"
+  "https://www.sadanews.ps/business/361357.html",
+  "https://www.sadanews.ps/news/361382.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -13279,7 +13283,9 @@
   "https://www.wattan.net/ar/news/504058.html",
   "https://www.wattan.net/ar/news/504059.html",
   "https://www.wattan.net/ar/news/504060.html",
-  "https://www.wattan.net/ar/news/504065.html"
+  "https://www.wattan.net/ar/news/504065.html",
+  "https://www.wattan.net/ar/news/504068.html",
+  "https://www.wattan.net/ar/news/504069.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281429",
@@ -18517,7 +18523,9 @@
   "https://www.aljazeera.net/?t=1797147627",
   "https://www.aljazeera.net/?t=1797145030",
   "https://www.aljazeera.net/?p=10247335",
-  "https://www.aljazeera.net/?t=1797146734"
+  "https://www.aljazeera.net/?t=1797146734",
+  "https://www.aljazeera.net/?t=1797155798",
+  "https://www.aljazeera.net/?t=1797157097"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
