@@ -11015,7 +11015,8 @@
   "https://www.calcalist.co.il/market/article/h1yi7gogxe",
   "https://www.calcalist.co.il/market/article/sj2dhmox7x",
   "https://www.calcalist.co.il/style/article/b1hxexje7x",
-  "https://www.calcalist.co.il/shopping/article/skl3c3jgxe"
+  "https://www.calcalist.co.il/shopping/article/skl3c3jgxe",
+  "https://www.calcalist.co.il/local_news/article/syhbcnigmg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -11726,7 +11727,9 @@
   "2026-12-13 02:33 נתיבי איילון נפתחו לתנועה בשני הכיוונים לאחר הפגנת מתנגדי הממשלה, 30 מפגינים נעצרו",
   "2026-12-13 07:12 לא רק החזרת המעצרים המנהליים: הממשלה מתכננת לגבש תכנית מקיפה להתמודדות עם הטרור היהודי",
   "2026-12-13 07:28 מפקדי גולני קוראים לשמר את מרחב האבטחה בלבנון: \"הפסקת האש עלולה להתהפך בכל רגע\"",
-  "2026-12-13 00:49 יו\"ר יהדות התורה יעקב אשר במסר לאיזנקוט: \"אם יהיו הפרות - לא נמתין, נפרוש מהממשלה\""
+  "2026-12-13 00:49 יו\"ר יהדות התורה יעקב אשר במסר לאיזנקוט: \"אם יהיו הפרות - לא נמתין, נפרוש מהממשלה\"",
+  "2026-12-13 08:49 יו\"ר יהדות התורה בביקורת על המשטרה: \"ראינו מראות קשים בהפגנה אמש\"",
+  "2026-12-13 08:51 מקורב לאבו מאזן: הרשות מוכנה להתחיל במגעים להסכמות ביטחוניות עם ממשלת איזנקוט"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -12276,7 +12279,8 @@
   "https://www.sadanews.ps/news/361238.html",
   "https://www.sadanews.ps/news/361242.html",
   "https://www.sadanews.ps/news/361250.html",
-  "https://www.sadanews.ps/news/361257.html"
+  "https://www.sadanews.ps/news/361257.html",
+  "https://www.sadanews.ps/news/361261.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -13119,7 +13123,10 @@
   "https://www.wattan.net/ar/news/504027.html",
   "https://www.wattan.net/ar/news/504028.html",
   "https://www.wattan.net/ar/news/504029.html",
-  "https://www.wattan.net/ar/news/504030.html"
+  "https://www.wattan.net/ar/news/504030.html",
+  "https://www.wattan.net/ar/news/504031.html",
+  "https://www.wattan.net/ar/news/504032.html",
+  "https://www.wattan.net/ar/news/504033.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281326",
@@ -18318,7 +18325,8 @@
   "https://www.aljazeera.net/?t=1797135681",
   "https://www.aljazeera.net/?t=1797135629",
   "https://www.aljazeera.net/?t=1797139118",
-  "https://www.aljazeera.net/?t=1797142216"
+  "https://www.aljazeera.net/?t=1797142216",
+  "https://www.aljazeera.net/?t=1797101549"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
