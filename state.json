@@ -1243,7 +1243,8 @@
   "https://www.ynet.co.il/news/article/ry8b9113e7x",
   "https://www.ynet.co.il/news/article/byvihbngxg",
   "https://www.ynet.co.il/news/article/skger11heql",
-  "https://www.ynet.co.il/news/article/rJGdQz3lQe"
+  "https://www.ynet.co.il/news/article/rJGdQz3lQe",
+  "https://www.ynet.co.il/news/article/sjpsmfhgxg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -6214,10 +6215,6 @@
   "https://www.haaretz.co.il/news/2026-12-13/ty-article/000001a2-6f6f-de6e-a7a2-ff6f8c140000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/21959875",
-  "https://www.israelhayom.co.il/sport/article/21959820",
-  "https://www.israelhayom.co.il/forreal/localy/article/21959897",
-  "https://www.israelhayom.co.il/mumlazim/article/21960015",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/21960008",
   "https://www.israelhayom.co.il/news/politics/article/21960034",
   "https://www.israelhayom.co.il/news/politics/article/21960053",
@@ -9213,7 +9210,11 @@
   "https://www.israelhayom.co.il/news/local/article/22054204",
   "https://www.israelhayom.co.il/news/world-news/other/article/22053773",
   "https://www.israelhayom.co.il/news/local/article/22054365",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22054430"
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22054430",
+  "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22054406",
+  "https://www.israelhayom.co.il/news/politics/article/22054562",
+  "https://www.israelhayom.co.il/news/local/article/22054501",
+  "https://www.israelhayom.co.il/forreal/localy/article/22054537"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -11912,7 +11913,8 @@
   "2026-12-13 13:38 הנהג שהותקף בהפגנת הימין בתל אביב: \"הם צעקו 'ערבים באוטו', ראיתי את המוות\"",
   "2026-12-13 14:17 ח\"כ מירב כהן קוראת להכניס את רע\"מ לממשלה: אפשר למצוא איתם מכנה משותף",
   "2026-12-13 14:32 יאיר גולן: \"המשטרה תפעל בנחישות מול תקיפת שוטרים ועיתונאים\"",
-  "2026-12-13 14:36 שר החוץ לפיד: \"נחזיר את השגריר הספרדי לישראל - מדיניות החרמות מסתיימת\""
+  "2026-12-13 14:36 שר החוץ לפיד: \"נחזיר את השגריר הספרדי לישראל - מדיניות החרמות מסתיימת\"",
+  "2026-12-13 14:55 ‏ראש הממשלה איזנקוט החליט למנות את תת-אלוף אמיר פרחי למזכירו הצבאי"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -13376,10 +13378,6 @@
   "https://www.wattan.net/ar/news/504078.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/281482",
-  "https://alquds.com/ar/posts/281481",
-  "https://alquds.com/ar/posts/281484",
-  "https://alquds.com/ar/posts/281483",
   "https://alquds.com/ar/posts/281485",
   "https://alquds.com/ar/posts/281487",
   "https://alquds.com/ar/posts/281490",
@@ -16375,7 +16373,11 @@
   "https://alquds.com/ar/posts/286167",
   "https://alquds.com/ar/posts/286166",
   "https://alquds.com/ar/posts/286169",
-  "https://alquds.com/ar/posts/286173"
+  "https://alquds.com/ar/posts/286173",
+  "https://alquds.com/ar/posts/286174",
+  "https://alquds.com/ar/posts/286175",
+  "https://alquds.com/ar/posts/286176",
+  "https://alquds.com/ar/community/5254"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
