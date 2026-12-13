@@ -6218,7 +6218,8 @@
   "https://www.haaretz.co.il/news/politi/2026-12-13/ty-article/000001a2-6f62-d7a0-a3ae-6feb246a0000",
   "https://www.haaretz.co.il/news/2026-12-13/ty-article/000001a2-6f6f-de6e-a7a2-ff6f8c140000",
   "https://www.haaretz.co.il/news/politics/2026-12-13/ty-article/000001a2-6f6f-de6e-a7a2-ff6f8c140000",
-  "https://www.haaretz.co.il/news/magazine/2026-12-13/ty-article-magazine/.premium/000001a2-6e45-d7a0-a3ae-6eeda8310000"
+  "https://www.haaretz.co.il/news/magazine/2026-12-13/ty-article-magazine/.premium/000001a2-6e45-d7a0-a3ae-6eeda8310000",
+  "https://www.haaretz.co.il/gallery/music/2026-12-13/ty-article-magazine/.premium/000001a2-5534-d224-afbb-5ffd48110000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/politics/article/21960032",
@@ -11196,7 +11197,8 @@
   "https://www.calcalist.co.il/local_news/article/bysr8xnxxx",
   "https://www.calcalist.co.il/local_news/car/article/h197vb2lxe",
   "https://www.calcalistech.com/ctechnews/article/23pb7ghi0",
-  "https://www.calcalist.co.il/local_news/article/ryi3vf3g7g"
+  "https://www.calcalist.co.il/local_news/article/ryi3vf3g7g",
+  "https://www.calcalist.co.il/local_news/article/sykn5fhe7x"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -18655,7 +18657,12 @@
   "https://www.aljazeera.net/?t=1797160224",
   "https://www.aljazeera.net/?t=1797163450",
   "https://www.aljazeera.net/?t=1797161090",
-  "https://www.aljazeera.net/?t=1797165999"
+  "https://www.aljazeera.net/?t=1797165999",
+  "https://www.aljazeera.net/?t=1797166495",
+  "https://www.aljazeera.net/?t=1797159797",
+  "https://www.aljazeera.net/?t=1797155197",
+  "https://www.aljazeera.net/?t=1797161637",
+  "https://www.aljazeera.net/?t=1797168092"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
