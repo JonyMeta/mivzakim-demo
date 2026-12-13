@@ -6128,17 +6128,6 @@
   "https://www.haaretz.co.il/food/2026-12-13/ty-article-magazine/.premium/000001a2-69e2-d4c5-a9aa-ebe3fd430000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/business/real-estate/article/21955970",
-  "https://www.israelhayom.co.il/travel/travel-in-israel/article/21955616",
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/21957102",
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/21955921",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/21956934",
-  "https://www.israelhayom.co.il/forreal/localy/article/21957048",
-  "https://www.israelhayom.co.il/forreal/localy/article/21957280",
-  "https://www.israelhayom.co.il/forreal/paparazzi/article/21957262",
-  "https://www.israelhayom.co.il/health/article/21957128",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/21957130",
-  "https://www.israelhayom.co.il/travel/aviation/article/21957062",
   "https://www.israelhayom.co.il/news/world-news/other/article/21957114",
   "https://www.israelhayom.co.il/forreal/localy/article/21957532",
   "https://www.israelhayom.co.il/travel/article/21957494",
@@ -9127,7 +9116,18 @@
   "https://www.israelhayom.co.il/culture/music/article/22051844",
   "https://www.israelhayom.co.il/tech/tech-news/article/22051676",
   "https://www.israelhayom.co.il/news/crime/article/22051952",
-  "https://www.israelhayom.co.il/forreal/localy/article/22051907"
+  "https://www.israelhayom.co.il/forreal/localy/article/22051907",
+  "https://www.israelhayom.co.il/news/world-news/other/article/22051763",
+  "https://www.israelhayom.co.il/news/politics/article/22052190",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22052061",
+  "https://www.israelhayom.co.il/news/local/article/22052250",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22052206",
+  "https://www.israelhayom.co.il/culture/tv/article/22052081",
+  "https://www.israelhayom.co.il/news/politics/article/22052160",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22052382",
+  "https://www.israelhayom.co.il/forreal/localy/article/22052175",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22052297",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22052334"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -11774,7 +11774,8 @@
   "2026-12-13 08:49 יו\"ר יהדות התורה בביקורת על המשטרה: \"ראינו מראות קשים בהפגנה אמש\"",
   "2026-12-13 08:51 מקורב לאבו מאזן: הרשות מוכנה להתחיל במגעים להסכמות ביטחוניות עם ממשלת איזנקוט",
   "2026-12-13 09:36 עקב עיצומים במכס: עיכובים במעברי הגבול היבשתיים מירדן וממצרים",
-  "2026-12-13 10:39 איתן נעדר במדריד כבר שבועיים, בתו קוראת לעזרה: \"אנחנו לא רואים שום מאמצים\""
+  "2026-12-13 10:39 איתן נעדר במדריד כבר שבועיים, בתו קוראת לעזרה: \"אנחנו לא רואים שום מאמצים\"",
+  "2026-12-13 11:04 החל מ-1 בינואר: מחיר המים יעלה ב-5.8%"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -13196,14 +13197,10 @@
   "https://www.wattan.net/ar/news/504045.html",
   "https://www.wattan.net/ar/news/504046.html",
   "https://www.wattan.net/ar/news/504047.html",
-  "https://www.wattan.net/ar/news/504048.html"
+  "https://www.wattan.net/ar/news/504048.html",
+  "https://www.wattan.net/ar/news/504049.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/281351",
-  "https://alquds.com/ar/posts/281352",
-  "https://alquds.com/ar/posts/281354",
-  "https://alquds.com/ar/posts/281355",
-  "https://alquds.com/ar/posts/281356",
   "https://alquds.com/ar/posts/281359",
   "https://alquds.com/ar/posts/281361",
   "https://alquds.com/ar/posts/281360",
@@ -16198,7 +16195,12 @@
   "https://alquds.com/ar/posts/286063",
   "https://alquds.com/ar/posts/286064",
   "https://alquds.com/ar/posts/286066",
-  "https://alquds.com/ar/posts/286067"
+  "https://alquds.com/ar/posts/286067",
+  "https://alquds.com/ar/posts/286068",
+  "https://alquds.com/ar/posts/286069",
+  "https://alquds.com/ar/posts/286070",
+  "https://alquds.com/ar/posts/286071",
+  "https://alquds.com/ar/posts/286072"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
