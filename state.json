@@ -1231,7 +1231,9 @@
   "https://www.ynet.co.il/news/article/skg2qgngql",
   "https://www.ynet.co.il/news/article/b1kkmg3xqg",
   "https://www.ynet.co.il/news/article/rjzfvgnemx",
-  "https://www.ynet.co.il/news/article/hkwrlx2xxe"
+  "https://www.ynet.co.il/news/article/hkwrlx2xxe",
+  "https://www.ynet.co.il/news/article/bju8j112emx",
+  "https://www.ynet.co.il/news/article/bkf4l113eml"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2238,7 +2240,9 @@
   "https://www.timesofisrael.com/liveblog_entry/rahat-man-arrested-in-gaza-with-drugs-he-smuggled-into-strip-police/",
   "https://www.timesofisrael.com/liveblog_entry/union-chief-orders-state-employees-to-return-to-regular-work-after-action-at-border-crossings-haifa-airport/",
   "https://www.timesofisrael.com/liveblog_entry/ginzburg-says-he-intends-to-narrow-the-gap-in-healthcare-between-center-of-country-and-periphery/",
-  "https://www.timesofisrael.com/liveblog_entry/former-fm-at-handover-ceremony-there-must-never-be-a-palestinian-state-uks-miliband-is-hostile-and-not-a-partner/"
+  "https://www.timesofisrael.com/liveblog_entry/former-fm-at-handover-ceremony-there-must-never-be-a-palestinian-state-uks-miliband-is-hostile-and-not-a-partner/",
+  "https://www.timesofisrael.com/liveblog_entry/lapid-suffering-of-gazans-doesnt-make-israel-any-safer-those-who-attack-palestinians-in-west-bank-are-terrorists/",
+  "https://www.timesofisrael.com/liveblog_entry/lapid-says-israels-diplomacy-was-mishandled-after-oct-7-all-that-ends-today/"
  ],
  "maariv": [
   "1393456",
@@ -3254,7 +3258,8 @@
   "1398128",
   "1398130",
   "1398135",
-  "1398137"
+  "1398137",
+  "1398151"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -6178,7 +6183,8 @@
   "https://www.haaretz.co.il/news/politi/2026-12-13/ty-article/.premium/000001a2-6ef6-d6e4-a3e3-6effe6120000",
   "https://www.haaretz.co.il/news/politi/2026-12-13/ty-article/000001a2-6ef6-d6e4-a3e3-6effe6120000",
   "https://www.haaretz.co.il/news/politics/2026-12-13/ty-article/000001a2-6eb9-d7a0-a3ae-6ef9ba410000",
-  "https://www.haaretz.co.il/food/soups/2026-12-13/ty-article-magazine/0000018c-2ec0-df3f-a58c-fefba7ae0000"
+  "https://www.haaretz.co.il/food/soups/2026-12-13/ty-article-magazine/0000018c-2ec0-df3f-a58c-fefba7ae0000",
+  "https://www.haaretz.co.il/sport/magazine/sport/2026-12-13/ty-article/000001a2-6f01-daf6-a1ab-6f8bd62a0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/culture/internet-culture/article/21958949",
@@ -11133,7 +11139,8 @@
   "https://www.calcalist.co.il/local_news/article/s1uipk2xmg",
   "https://www.calcalist.co.il/local_news/article/hyzn312emx",
   "https://www.calcalist.co.il/conferences/article/sjrdaaigql",
-  "https://www.calcalist.co.il/conferences/article/rymtc6ie7l"
+  "https://www.calcalist.co.il/conferences/article/rymtc6ie7l",
+  "https://www.calcalist.co.il/local_news/article/rjgreb3lml"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -13307,7 +13314,6 @@
   "https://www.wattan.net/ar/news/504072.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/281440",
   "https://alquds.com/ar/posts/281444",
   "https://alquds.com/ar/posts/281445",
   "https://alquds.com/ar/posts/281448",
@@ -16306,7 +16312,8 @@
   "https://alquds.com/ar/posts/286141",
   "https://alquds.com/ar/posts/286144",
   "https://alquds.com/ar/posts/286145",
-  "https://alquds.com/ar/posts/286146"
+  "https://alquds.com/ar/posts/286146",
+  "https://alquds.com/ar/community/5252"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
