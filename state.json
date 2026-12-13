@@ -13680,8 +13680,6 @@
   "https://www.wattan.net/ar/news/504116.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/281706",
-  "https://alquds.com/ar/posts/281708",
   "https://alquds.com/ar/posts/281707",
   "https://alquds.com/ar/posts/281709",
   "https://alquds.com/ar/posts/281710",
@@ -16679,7 +16677,9 @@
   "https://alquds.com/ar/posts/286371",
   "https://alquds.com/ar/posts/286372",
   "https://alquds.com/ar/posts/286375",
-  "https://alquds.com/ar/community/5263"
+  "https://alquds.com/ar/community/5263",
+  "https://alquds.com/ar/posts/286377",
+  "https://alquds.com/ar/posts/286379"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -19039,7 +19039,10 @@
   "https://www.aljazeera.net/?t=1797190979",
   "https://www.aljazeera.net/?t=1797196450",
   "https://www.aljazeera.net/?t=1797109030",
-  "https://www.aljazeera.net/?t=1797197221"
+  "https://www.aljazeera.net/?t=1797197221",
+  "https://www.aljazeera.net/?t=1797197798",
+  "https://www.aljazeera.net/?t=1797195706",
+  "https://www.aljazeera.net/?t=1797197087"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -19526,7 +19529,5 @@
   "https://www.washingtonpost.com/world/2026/12/13/netanyahu-now-ex-prime-minister-rallies-supporters-against-israels-new-leader/",
   "https://www.washingtonpost.com/world/2026/12/13/new-israeli-leader-gadi-eisenkot-set-meet-trump-mar-a-lago-next-week/"
  ],
- "_racha": {
-  "Jerusalem Post: no pude leer la fuente": 3
- }
+ "_racha": {}
 }
