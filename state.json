@@ -2342,7 +2342,8 @@
   "https://www.timesofisrael.com/liveblog_entry/trump-reportedly-invited-eisenkot-to-g20-summit-this-week-but-pm-said-it-was-too-soon/",
   "https://www.timesofisrael.com/liveblog_entry/2-reported-dead-in-israeli-strike-in-jabalia-area-of-northern-gaza/",
   "https://www.timesofisrael.com/liveblog_entry/lapid-speaks-to-ukraines-sybiha-stresses-support-for-countrys-territorial-integrity/",
-  "https://www.timesofisrael.com/liveblog_entry/iran-claims-mines-hit-five-tankers-in-strait-of-hormuz-us-denies-any-ships-hit/"
+  "https://www.timesofisrael.com/liveblog_entry/iran-claims-mines-hit-five-tankers-in-strait-of-hormuz-us-denies-any-ships-hit/",
+  "https://www.timesofisrael.com/liveblog_entry/lapid-meets-board-of-peace-representative-in-jerusalem/"
  ],
  "maariv": [
   "1393456",
@@ -13667,17 +13668,10 @@
   "https://www.wattan.net/ar/news/504109.html",
   "https://www.wattan.net/ar/news/504110.html",
   "https://www.wattan.net/ar/news/504111.html",
-  "https://www.wattan.net/ar/news/504112.html"
+  "https://www.wattan.net/ar/news/504112.html",
+  "https://www.wattan.net/ar/news/504113.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/281685",
-  "https://alquds.com/ar/posts/281693",
-  "https://alquds.com/ar/posts/281695",
-  "https://alquds.com/ar/posts/281696",
-  "https://alquds.com/ar/posts/281697",
-  "https://alquds.com/ar/posts/281699",
-  "https://alquds.com/ar/posts/281702",
-  "https://alquds.com/ar/posts/281703",
   "https://alquds.com/ar/posts/281704",
   "https://alquds.com/ar/posts/281705",
   "https://alquds.com/ar/posts/281706",
@@ -16669,7 +16663,15 @@
   "https://alquds.com/ar/posts/286360",
   "https://alquds.com/ar/posts/286362",
   "https://alquds.com/ar/posts/286363",
-  "https://alquds.com/ar/community/5261"
+  "https://alquds.com/ar/community/5261",
+  "https://alquds.com/ar/community/5262",
+  "https://alquds.com/ar/posts/286366",
+  "https://alquds.com/ar/posts/286367",
+  "https://alquds.com/ar/posts/286368",
+  "https://alquds.com/ar/posts/286369",
+  "https://alquds.com/ar/posts/286370",
+  "https://alquds.com/ar/posts/286371",
+  "https://alquds.com/ar/posts/286372"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -19513,5 +19515,7 @@
   "https://www.washingtonpost.com/world/2026/12/13/netanyahu-now-ex-prime-minister-rallies-supporters-against-israels-new-leader/",
   "https://www.washingtonpost.com/world/2026/12/13/new-israeli-leader-gadi-eisenkot-set-meet-trump-mar-a-lago-next-week/"
  ],
- "_racha": {}
+ "_racha": {
+  "Jerusalem Post: no pude leer la fuente": 1
+ }
 }
