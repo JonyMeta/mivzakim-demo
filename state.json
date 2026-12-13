@@ -2237,7 +2237,8 @@
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-says-cabinet-to-approve-october-7-state-commission-of-inquiry-tomorrow/",
   "https://www.timesofisrael.com/liveblog_entry/rahat-man-arrested-in-gaza-with-drugs-he-smuggled-into-strip-police/",
   "https://www.timesofisrael.com/liveblog_entry/union-chief-orders-state-employees-to-return-to-regular-work-after-action-at-border-crossings-haifa-airport/",
-  "https://www.timesofisrael.com/liveblog_entry/ginzburg-says-he-intends-to-narrow-the-gap-in-healthcare-between-center-of-country-and-periphery/"
+  "https://www.timesofisrael.com/liveblog_entry/ginzburg-says-he-intends-to-narrow-the-gap-in-healthcare-between-center-of-country-and-periphery/",
+  "https://www.timesofisrael.com/liveblog_entry/former-fm-at-handover-ceremony-there-must-never-be-a-palestinian-state-uks-miliband-is-hostile-and-not-a-partner/"
  ],
  "maariv": [
   "1393456",
@@ -6179,9 +6180,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-13/ty-article/000001a2-6eb9-d7a0-a3ae-6ef9ba410000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/food/recipes/article/21958610",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/21958327",
-  "https://www.israelhayom.co.il/news/law/article/21958681",
   "https://www.israelhayom.co.il/culture/internet-culture/article/21958949",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/21957490",
   "https://www.israelhayom.co.il/travel/tourism-news/article/21958918",
@@ -9178,7 +9176,10 @@
   "https://www.israelhayom.co.il/tech/tech-news/article/22051685",
   "https://www.israelhayom.co.il/news/local/article/22053443",
   "https://www.israelhayom.co.il/news/geopolitics/article/22053014",
-  "https://www.israelhayom.co.il/food/food-news/article/22052835"
+  "https://www.israelhayom.co.il/food/food-news/article/22052835",
+  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22053561",
+  "https://www.israelhayom.co.il/news/geopolitics/article/22053572",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22053479"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -9649,7 +9650,8 @@
   "https://www.jpost.com/israel-news/article-917998",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918001",
   "https://www.jpost.com/israel-news/article-918000",
-  "https://www.jpost.com/israel-news/defense-news/article-918004"
+  "https://www.jpost.com/israel-news/defense-news/article-918004",
+  "https://www.jpost.com/israel-news/article-918006"
  ],
  "globes": [
   "1001565252",
@@ -10197,7 +10199,8 @@
   "1001567171",
   "1001567179",
   "1001567180",
-  "1001567178"
+  "1001567178",
+  "1001567185"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -13299,9 +13302,6 @@
   "https://www.wattan.net/ar/news/504071.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/281434",
-  "https://alquds.com/ar/posts/281435",
-  "https://alquds.com/ar/posts/281439",
   "https://alquds.com/ar/posts/281440",
   "https://alquds.com/ar/posts/281444",
   "https://alquds.com/ar/posts/281445",
@@ -16298,7 +16298,10 @@
   "https://alquds.com/ar/posts/286138",
   "https://alquds.com/ar/posts/286139",
   "https://alquds.com/ar/posts/286140",
-  "https://alquds.com/ar/posts/286141"
+  "https://alquds.com/ar/posts/286141",
+  "https://alquds.com/ar/posts/286144",
+  "https://alquds.com/ar/posts/286145",
+  "https://alquds.com/ar/posts/286146"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -18538,7 +18541,10 @@
   "https://www.aljazeera.net/?t=1797155798",
   "https://www.aljazeera.net/?t=1797157097",
   "https://www.aljazeera.net/?t=1797157336",
-  "https://www.aljazeera.net/?t=1797154739"
+  "https://www.aljazeera.net/?t=1797154739",
+  "https://www.aljazeera.net/?t=1797146568",
+  "https://www.aljazeera.net/?t=1797148922",
+  "https://www.aljazeera.net/?t=1797155215"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
