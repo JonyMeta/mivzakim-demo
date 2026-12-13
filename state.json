@@ -10071,7 +10071,8 @@
   "1001567033",
   "1001567066",
   "1001566700",
-  "1001566704"
+  "1001566704",
+  "1001567160"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -10974,7 +10975,11 @@
   "https://www.calcalist.co.il/local_news/article/hykfz1jeml",
   "https://www.calcalist.co.il/local_news/article/hk6gyxse7x",
   "https://www.calcalist.co.il/calcalistech/article/bjeznwolml",
-  "https://www.calcalist.co.il/market/article/hjny6wslxx"
+  "https://www.calcalist.co.il/market/article/hjny6wslxx",
+  "https://www.calcalist.co.il/world_news/article/bkvfsljeme",
+  "https://www.calcalist.co.il/market/article/h1yi7gogxe",
+  "https://www.calcalist.co.il/market/article/sj2dhmox7x",
+  "https://www.calcalist.co.il/style/article/b1hxexje7x"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
