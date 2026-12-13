@@ -11376,7 +11376,8 @@
   "https://www.calcalist.co.il/local_news/article/bjikeuhe7e",
   "https://www.calcalist.co.il/local_news/article/sk11z1uhexe",
   "https://www.calcalistech.com/ctechnews/article/paovfvm5s",
-  "https://www.calcalist.co.il/local_news/article/rkm2jp3eml"
+  "https://www.calcalist.co.il/local_news/article/rkm2jp3eml",
+  "https://www.calcalist.co.il/local_news/article/hylj7u3x7g"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -13622,7 +13623,8 @@
   "https://www.wattan.net/ar/news/504106.html",
   "https://www.wattan.net/ar/news/504107.html",
   "https://www.wattan.net/ar/news/504108.html",
-  "https://www.wattan.net/ar/news/504109.html"
+  "https://www.wattan.net/ar/news/504109.html",
+  "https://www.wattan.net/ar/news/504110.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281639",
@@ -18961,7 +18963,10 @@
   "https://www.aljazeera.net/?t=1797187604",
   "https://www.aljazeera.net/?t=1797179373",
   "https://www.aljazeera.net/?t=1797188485",
-  "https://www.aljazeera.net/?t=1797184844"
+  "https://www.aljazeera.net/?t=1797184844",
+  "https://www.aljazeera.net/?t=1797189140",
+  "https://www.aljazeera.net/?t=1797187319",
+  "https://www.aljazeera.net/?t=1797161140"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -19338,7 +19343,8 @@
   "https://www.cnn.com/2026/12/11/politics/trump-israel-eisenkot-netanyahu",
   "https://www.cnn.com/2026/12/12/middleeast/israel-hostages-square-eisenkot-celebrations-latam-intl",
   "https://www.cnn.com/2026/12/13/middleeast/israel-foreign-minister-gaza-intl",
-  "https://www.cnn.com/2026/12/13/politics/eisenkot-to-meet-with-trump-at-mar-a-lago"
+  "https://www.cnn.com/2026/12/13/politics/eisenkot-to-meet-with-trump-at-mar-a-lago",
+  "https://www.cnn.com/2026/12/13/politics/eisenkot-trump-mar-a-lago"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
