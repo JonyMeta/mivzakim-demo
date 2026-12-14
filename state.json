@@ -10202,7 +10202,8 @@
   "https://www.jpost.com/israel-news/article-918182",
   "https://www.jpost.com/israel-news/article-918174",
   "https://www.jpost.com/israel-news/article-918183",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918186"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918186",
+  "https://www.jpost.com/israel-news/article-918187"
  ],
  "globes": [
   "1001565252",
@@ -12661,7 +12662,8 @@
   "2026-12-14 18:37 דיווח: סעודיה תרכוש 48 מטוסי F-35 ב-24.3 מיליארד דולרים",
   "2026-12-14 18:49 ליברמן: שוחחתי עם סטיב וויטקוף וסיכמנו להיפגש בהקדם",
   "2026-12-14 18:37 דיווח בארה\"ב: סעודיה תרכוש 48 מטוסי F-35 ב-24.3 מיליארד דולרים",
-  "2026-12-14 19:48 הרב לנדו על הצטרפות יהדות התורה לממשלה: \"היו שיקולים טובים ומבוססים\""
+  "2026-12-14 19:48 הרב לנדו על הצטרפות יהדות התורה לממשלה: \"היו שיקולים טובים ומבוססים\"",
+  "2026-12-14 20:11 מסתמן: נשיאת העליון בדימוס אסתר חיות תתבקש לעמוד בראש ועדת החקירה הממלכתית"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -19802,7 +19804,11 @@
   "https://www.aljazeera.net/?t=1797267929",
   "https://www.aljazeera.net/?t=1797261510",
   "https://www.aljazeera.net/?t=1797265892",
-  "https://www.aljazeera.net/?t=1797262372"
+  "https://www.aljazeera.net/?t=1797262372",
+  "https://www.aljazeera.net/?t=1797243710",
+  "https://www.aljazeera.net/?t=1797268024",
+  "https://www.aljazeera.net/?t=1797264892",
+  "https://www.aljazeera.net/?t=1797262743"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -20262,7 +20268,8 @@
   "https://www.wsj.com/world/europe/ifo-cuts-german-growth-forecasts-as-iran-war-fuels-inflation-d5c2bf1c",
   "https://www.wsj.com/business/shipping-giant-hapag-lloyd-revises-offer-for-israeli-carrier-zim-deb8c872",
   "https://www.wsj.com/business/energy-oil/saudi-crude-output-falls-in-november-amid-escalating-attacks-451f865e",
-  "https://www.wsj.com/world/middle-east/israels-new-government-moves-quickly-to-break-with-netanyahu-9b05576c"
+  "https://www.wsj.com/world/middle-east/israels-new-government-moves-quickly-to-break-with-netanyahu-9b05576c",
+  "https://www.wsj.com/opinion/iraq-surge-has-lessons-for-iran-war-35feb68d"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
@@ -20309,7 +20316,5 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
