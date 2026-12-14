@@ -1403,7 +1403,8 @@
   "https://www.ynet.co.il/news/article/r1iuhp6xql",
   "https://www.ynet.co.il/news/article/s1royctl7x",
   "https://www.ynet.co.il/news/article/b1ybcatxxe",
-  "https://www.ynet.co.il/news/article/by000vctgxx"
+  "https://www.ynet.co.il/news/article/by000vctgxx",
+  "https://www.ynet.co.il/news/article/sj10dape7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -6710,12 +6711,10 @@
   "https://www.haaretz.co.il/news/world/europe/2026-12-14/ty-article/.premium/000001a2-75e5-d3bd-a1fb-fdeda65c0000",
   "https://www.haaretz.co.il/news/politics/2026-12-14/ty-article/.premium/000001a2-761a-df23-afba-7efec4620000",
   "https://www.haaretz.co.il/news/world/america/2026-12-14/ty-article/.premium/000001a2-75d3-d417-a5fe-f5dbd2680000",
-  "https://www.haaretz.co.il/sport/israel-soccer/2026-12-14/ty-article/000001a2-763a-df23-afba-7efef2390000"
+  "https://www.haaretz.co.il/sport/israel-soccer/2026-12-14/ty-article/000001a2-763a-df23-afba-7efef2390000",
+  "https://www.haaretz.co.il/sport/israel-soccer/2026-12-14/ty-article/000001a2-7651-d28b-abf3-76d11e650000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/internet-culture/article/21970889",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/21970997",
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/21971015",
   "https://www.israelhayom.co.il/news/world-news/europe/article/21970667",
   "https://www.israelhayom.co.il/news/politics/article/21970773",
   "https://www.israelhayom.co.il/news/defense/article/21971108",
@@ -9712,7 +9711,10 @@
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22066092",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22066210",
   "https://www.israelhayom.co.il/lifestyle/fashion/article/22066117",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22066296"
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22066296",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22066383",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22066395",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22066432"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -14373,7 +14375,6 @@
   "https://www.wattan.net/ar/news/504218.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/282159",
   "https://alquds.com/ar/posts/282167",
   "https://alquds.com/ar/posts/282168",
   "https://alquds.com/ar/posts/282170",
@@ -17372,7 +17373,8 @@
   "https://alquds.com/ar/community/5292",
   "https://alquds.com/ar/posts/286841",
   "https://alquds.com/ar/posts/286840",
-  "https://alquds.com/ar/posts/286842"
+  "https://alquds.com/ar/posts/286842",
+  "https://alquds.com/ar/community/5293"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -20444,7 +20446,5 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
