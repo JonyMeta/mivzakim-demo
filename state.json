@@ -2438,7 +2438,8 @@
   "https://www.timesofisrael.com/liveblog_entry/october-7-commission-of-inquiry-to-investigate-2014-2026-including-decisions-on-hostage-deals-will-publish-interim-findings-within-a-year/",
   "https://www.timesofisrael.com/liveblog_entry/bereaved-families-welcome-oct-7-state-inquiry-spare-others-this-unbearable-pain/",
   "https://www.timesofisrael.com/liveblog_entry/eus-kallas-sees-positive-signs-from-new-government-on-gaza-settler-violence-ahead-of-israel-visit/",
-  "https://www.timesofisrael.com/liveblog_entry/yisrael-beytenu-mk-talia-lankri-to-head-knesset-panel-tasked-with-advancing-haredi-draft-legislation/"
+  "https://www.timesofisrael.com/liveblog_entry/yisrael-beytenu-mk-talia-lankri-to-head-knesset-panel-tasked-with-advancing-haredi-draft-legislation/",
+  "https://www.timesofisrael.com/liveblog_entry/economy-minister-shaul-meridor-israel-intends-to-mend-its-international-image-trade-ties/"
  ],
  "maariv": [
   "1393456",
@@ -6549,10 +6550,6 @@
   "https://www.haaretz.co.il/gallery/opinion/2026-12-14/ty-article/.premium/000001a2-7419-dfbc-abab-fcbf98bd0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/21967528",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/21967617",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/21967335",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/21967766",
   "https://www.israelhayom.co.il/sport/world-soccer/article/21967781",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/21967703",
   "https://www.israelhayom.co.il/news/local/article/21967997",
@@ -9548,7 +9545,11 @@
   "https://www.israelhayom.co.il/tech/article/22061534",
   "https://www.israelhayom.co.il/news/politics/article/22061647",
   "https://www.israelhayom.co.il/food/recommendations/article/22061366",
-  "https://www.israelhayom.co.il/lifestyle/wellness/article/22061589"
+  "https://www.israelhayom.co.il/lifestyle/wellness/article/22061589",
+  "https://www.israelhayom.co.il/business/real-estate/article/22061674",
+  "https://www.israelhayom.co.il/news/politics/article/22062005",
+  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22062026",
+  "https://www.israelhayom.co.il/news/world-news/other/article/22061525"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -10655,7 +10656,8 @@
   "1001567172",
   "1001567201",
   "1001567345",
-  "1001567344"
+  "1001567344",
+  "1001567347"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -11673,7 +11675,9 @@
   "https://www.calcalist.co.il/local_news/article/hjizm8agml",
   "https://www.calcalist.co.il/market/article/ic22c8p1p",
   "https://www.calcalist.co.il/market/article/x8voellt6",
-  "https://www.calcalist.co.il/calcalistech/article/hkogye6lxe"
+  "https://www.calcalist.co.il/calcalistech/article/hkogye6lxe",
+  "https://www.calcalistech.com/ctechnews/article/bp81vwjnm",
+  "https://www.calcalist.co.il/local_news/article/byyoci6e7x"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -14035,7 +14039,6 @@
   "https://www.wattan.net/ar/news/504165.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/281878",
   "https://alquds.com/ar/posts/281879",
   "https://alquds.com/ar/posts/281881",
   "https://alquds.com/ar/posts/281882",
@@ -17034,7 +17037,8 @@
   "https://alquds.com/ar/posts/286589",
   "https://alquds.com/ar/posts/286591",
   "https://alquds.com/ar/posts/286592",
-  "https://alquds.com/ar/posts/286593"
+  "https://alquds.com/ar/posts/286593",
+  "https://alquds.com/ar/posts/286594"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
