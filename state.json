@@ -6387,7 +6387,6 @@
   "https://www.haaretz.co.il/news/dailynews/2026-12-14/ty-article-live/000001a2-717f-d6e4-a3e3-71ff5e830000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/travel/aviation/article/21963918",
   "https://www.israelhayom.co.il/business/consumers/article/21963822",
   "https://www.israelhayom.co.il/lifestyle/design/article/21963836",
   "https://www.israelhayom.co.il/news/politics/article/21963939",
@@ -9386,7 +9385,8 @@
   "https://www.israelhayom.co.il/news/world-news/usa/article/22058567",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22058584",
   "https://www.israelhayom.co.il/culture/tv/article/22055724",
-  "https://www.israelhayom.co.il/weather/article/22058575"
+  "https://www.israelhayom.co.il/weather/article/22058575",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22058617"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -9887,7 +9887,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918072",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918071",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918076",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918079"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918079",
+  "https://www.jpost.com/israel-news/article-918081"
  ],
  "globes": [
   "1001565252",
@@ -19564,7 +19565,5 @@
   "https://www.washingtonpost.com/world/2026/12/13/netanyahu-now-ex-prime-minister-rallies-supporters-against-israels-new-leader/",
   "https://www.washingtonpost.com/world/2026/12/13/new-israeli-leader-gadi-eisenkot-set-meet-trump-mar-a-lago-next-week/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
