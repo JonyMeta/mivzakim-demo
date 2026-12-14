@@ -11485,7 +11485,8 @@
   "https://www.calcalist.co.il/style/article/rydl7enxmg",
   "https://www.calcalist.co.il/market/article/6fzwlbjmd",
   "https://www.calcalist.co.il/local_news/article/r1vxjo2lxx",
-  "https://www.calcalist.co.il/market/article/sktufxpxml"
+  "https://www.calcalist.co.il/market/article/sktufxpxml",
+  "https://www.calcalist.co.il/calcalistech/article/s1heag6emg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -13768,7 +13769,8 @@
   "https://www.wattan.net/ar/news/504121.html",
   "https://www.wattan.net/ar/news/504122.html",
   "https://www.wattan.net/ar/news/504123.html",
-  "https://www.wattan.net/ar/news/504124.html"
+  "https://www.wattan.net/ar/news/504124.html",
+  "https://www.wattan.net/ar/news/504125.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281746",
