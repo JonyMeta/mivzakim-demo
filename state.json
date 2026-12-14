@@ -1326,7 +1326,8 @@
   "https://www.ynet.co.il/news/article/bjkw8mpxmg",
   "https://www.ynet.co.il/news/article/b157umaxml",
   "https://www.ynet.co.il/news/article/bjjzuq6xxl",
-  "https://www.ynet.co.il/news/article/hyldsmtxme"
+  "https://www.ynet.co.il/news/article/hyldsmtxme",
+  "https://www.ynet.co.il/news/article/rjjpnx6lxl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2399,7 +2400,8 @@
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-before-cabinet-vote-on-oct-7-inquiry-today-we-are-taking-responsibility/",
   "https://www.timesofisrael.com/liveblog_entry/reports-settlers-vandalize-palestinian-car-in-northern-west-bank/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-holds-first-meeting-with-attorney-general/",
-  "https://www.timesofisrael.com/liveblog_entry/eisenkot-says-oct-7-inquiry-will-probe-failures-dating-back-to-2014-including-his-tenure-as-idf-chief/"
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-says-oct-7-inquiry-will-probe-failures-dating-back-to-2014-including-his-tenure-as-idf-chief/",
+  "https://www.timesofisrael.com/liveblog_entry/trump-floats-daughter-ivanka-as-un-ambassador-she-declines/"
  ],
  "maariv": [
   "1393456",
@@ -11560,7 +11562,8 @@
   "https://www.calcalist.co.il/article/skbq2g6e7x",
   "https://www.calcalistech.com/ctechnews/article/ye77l91o3",
   "https://www.calcalist.co.il/real-estate/article/sjrssqpx7x",
-  "https://www.calcalist.co.il/world_news/article/sjclv7ae7x"
+  "https://www.calcalist.co.il/world_news/article/sjclv7ae7x",
+  "https://www.calcalist.co.il/local_news/car/article/rkfbyqax7e"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -12944,7 +12947,8 @@
   "https://www.sadanews.ps/business/361556.html",
   "https://www.sadanews.ps/news/361560.html",
   "https://www.sadanews.ps/news/361564.html",
-  "https://www.sadanews.ps/news/361568.html"
+  "https://www.sadanews.ps/news/361568.html",
+  "https://www.sadanews.ps/news/361572.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -13882,14 +13886,10 @@
   "https://www.wattan.net/ar/news/504137.html",
   "https://www.wattan.net/ar/news/504138.html",
   "https://www.wattan.net/ar/news/504139.html",
-  "https://www.wattan.net/ar/news/504140.html"
+  "https://www.wattan.net/ar/news/504140.html",
+  "https://www.wattan.net/ar/news/504141.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/281807",
-  "https://alquds.com/ar/posts/281806",
-  "https://alquds.com/ar/posts/281810",
-  "https://alquds.com/ar/posts/281811",
-  "https://alquds.com/ar/posts/281812",
   "https://alquds.com/ar/posts/281813",
   "https://alquds.com/ar/posts/281815",
   "https://alquds.com/ar/posts/281821",
@@ -16884,7 +16884,12 @@
   "https://alquds.com/ar/posts/286502",
   "https://alquds.com/ar/posts/286503",
   "https://alquds.com/ar/community/5273",
-  "https://alquds.com/ar/posts/286510"
+  "https://alquds.com/ar/posts/286510",
+  "https://alquds.com/ar/posts/286512",
+  "https://alquds.com/ar/posts/286511",
+  "https://alquds.com/ar/posts/286513",
+  "https://alquds.com/ar/posts/286515",
+  "https://alquds.com/ar/posts/286516"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -19300,7 +19305,8 @@
   "https://www.aljazeera.net/?t=1797232959",
   "https://www.aljazeera.net/?t=1797150375",
   "https://www.aljazeera.net/?t=1797154121",
-  "https://www.aljazeera.net/?t=1797201892"
+  "https://www.aljazeera.net/?t=1797201892",
+  "https://www.aljazeera.net/?t=1797160251"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
