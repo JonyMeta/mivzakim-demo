@@ -2423,7 +2423,10 @@
   "https://www.timesofisrael.com/liveblog_entry/cabinet-approves-appointments-of-7-deputy-ministers-including-two-druze-mks/",
   "https://www.timesofisrael.com/liveblog_entry/southern-communities-welcome-oct-7-inquiry-a-step-that-should-have-been-taken-long-ago/",
   "https://www.timesofisrael.com/liveblog_entry/transportation-minister-terner-relinquishes-knesset-seat-making-way-for-northern-activist-nissan-zeevi/",
-  "https://www.timesofisrael.com/liveblog_entry/kibbutz-nir-oz-welcomes-long-overdue-oct-7-inquiry-we-still-carry-the-pain-of-the-catastrophe/"
+  "https://www.timesofisrael.com/liveblog_entry/kibbutz-nir-oz-welcomes-long-overdue-oct-7-inquiry-we-still-carry-the-pain-of-the-catastrophe/",
+  "https://www.timesofisrael.com/liveblog_entry/yashars-folkman-no-plan-to-declare-peretz-sharabi-as-defectors-but-well-see-how-things-develop/",
+  "https://www.timesofisrael.com/liveblog_entry/herzog-welcomes-oct-7-inquiry-says-will-consult-with-supreme-court-chief-in-coming-days/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-says-3-hamas-terrorists-killed-in-weekend-strikes-participated-in-oct-7-onslaught/"
  ],
  "maariv": [
   "1393456",
@@ -3506,7 +3509,8 @@
   "1398512",
   "1398530",
   "1398536",
-  "1398543"
+  "1398543",
+  "1398546"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10616,7 +10620,8 @@
   "1001567326",
   "1001567327",
   "1001567223",
-  "1001567246"
+  "1001567246",
+  "1001567338"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -11622,7 +11627,8 @@
   "https://www.calcalist.co.il/conferences/article/rj2jpzhx7g",
   "https://www.calcalist.co.il/calcalistech/article/s1ca4stlxe",
   "https://www.calcalist.co.il/calcalistech/article/syrwietlmg",
-  "https://www.calcalist.co.il/local_news/article/s1cvlb6xql"
+  "https://www.calcalist.co.il/local_news/article/s1cvlb6xql",
+  "https://www.calcalist.co.il/article/hk0uih6gxx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -13971,7 +13977,8 @@
   "https://www.wattan.net/ar/news/504148.html",
   "https://www.wattan.net/ar/news/504149.html",
   "https://www.wattan.net/ar/news/504150.html",
-  "https://www.wattan.net/ar/news/504151.html"
+  "https://www.wattan.net/ar/news/504151.html",
+  "https://www.wattan.net/ar/news/504153.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281845",
@@ -19405,7 +19412,13 @@
   "https://www.aljazeera.net/?t=1797241183",
   "https://www.aljazeera.net/?t=1797242063",
   "https://www.aljazeera.net/?t=1797241035",
-  "https://www.aljazeera.net/?t=1797241918"
+  "https://www.aljazeera.net/?t=1797241918",
+  "https://www.aljazeera.net/?t=1797169389",
+  "https://www.aljazeera.net/?t=1797195242",
+  "https://www.aljazeera.net/?t=1797235486",
+  "https://www.aljazeera.net/?t=1797235786",
+  "https://www.aljazeera.net/?t=1797238049",
+  "https://www.aljazeera.net/?t=1797237997"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -19855,7 +19868,8 @@
   "https://www.wsj.com/world/middle-east/see-how-the-gulfs-shimmering-skyscrapers-became-a-big-point-of-vulnerability-6150a4cf",
   "https://www.wsj.com/world/middle-east/violent-protest-in-israel-signals-coming-challenge-for-new-government-7a184a68",
   "https://www.wsj.com/world/middle-east/trump-is-preparing-to-host-new-israeli-leader-at-mar-a-lago-next-week-7fddd9f1",
-  "https://www.wsj.com/world/iran-uk-airbase-attack-plan-872c1b6c"
+  "https://www.wsj.com/world/iran-uk-airbase-attack-plan-872c1b6c",
+  "https://www.wsj.com/world/europe/ifo-cuts-german-growth-forecasts-as-iran-war-fuels-inflation-d5c2bf1c"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
