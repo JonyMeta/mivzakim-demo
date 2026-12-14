@@ -6416,10 +6416,6 @@
   "https://www.haaretz.co.il/news/magazine/2026-12-14/ty-article-magazine/.premium/000001a2-500c-d1ea-abaa-db7d41990000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/music/article/21963962",
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/21964067",
-  "https://www.israelhayom.co.il/business/real-estate/article/21964126",
-  "https://www.israelhayom.co.il/news/welfare/article/21963744",
   "https://www.israelhayom.co.il/news/crime/article/21963569",
   "https://www.israelhayom.co.il/business/consumers/article/21963886",
   "https://www.israelhayom.co.il/culture/article/21963860",
@@ -9415,7 +9411,11 @@
   "https://www.israelhayom.co.il/news/law/article/22057675",
   "https://www.israelhayom.co.il/news/defense/article/22058640",
   "https://www.israelhayom.co.il/news/crime/article/22058705",
-  "https://www.israelhayom.co.il/travel/aviation/article/22056187"
+  "https://www.israelhayom.co.il/travel/aviation/article/22056187",
+  "https://www.israelhayom.co.il/forreal/paparazzi/article/22058741",
+  "https://www.israelhayom.co.il/forreal/global/article/22058783",
+  "https://www.israelhayom.co.il/news/politics/article/22058796",
+  "https://www.israelhayom.co.il/food/food-news/article/22055383"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13754,10 +13754,11 @@
   "https://www.wattan.net/ar/news/504118.html",
   "https://www.wattan.net/ar/news/504119.html",
   "https://www.wattan.net/ar/news/504120.html",
-  "https://www.wattan.net/ar/news/504121.html"
+  "https://www.wattan.net/ar/news/504121.html",
+  "https://www.wattan.net/ar/news/504122.html",
+  "https://www.wattan.net/ar/news/504123.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/281745",
   "https://alquds.com/ar/posts/281746",
   "https://alquds.com/ar/posts/281747",
   "https://alquds.com/ar/community/4985",
@@ -16756,7 +16757,8 @@
   "https://alquds.com/ar/posts/286436",
   "https://alquds.com/ar/posts/286439",
   "https://alquds.com/ar/posts/286440",
-  "https://alquds.com/ar/posts/286443"
+  "https://alquds.com/ar/posts/286443",
+  "https://alquds.com/ar/posts/286447"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
