@@ -10041,7 +10041,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918119",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918107",
   "https://www.jpost.com/israel-news/article-918123",
-  "https://www.jpost.com/israel-news/defense-news/article-918121"
+  "https://www.jpost.com/israel-news/defense-news/article-918121",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918131"
  ],
  "globes": [
   "1001565252",
@@ -11638,7 +11639,8 @@
   "https://www.calcalist.co.il/article/hk0uih6gxx",
   "https://www.calcalist.co.il/conferences/article/r1wckr3x7x",
   "https://www.calcalist.co.il/conferences/article/h1j11dr2lqe",
-  "https://www.calcalist.co.il/local_news/article/sjbz9h6gqg"
+  "https://www.calcalist.co.il/local_news/article/sjbz9h6gqg",
+  "https://www.calcalist.co.il/shopping/article/p8592qm2j"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19429,7 +19431,13 @@
   "https://www.aljazeera.net/?t=1797235486",
   "https://www.aljazeera.net/?t=1797235786",
   "https://www.aljazeera.net/?t=1797238049",
-  "https://www.aljazeera.net/?t=1797237997"
+  "https://www.aljazeera.net/?t=1797237997",
+  "https://www.aljazeera.net/?t=1797224728",
+  "https://www.aljazeera.net/?t=1797153061",
+  "https://www.aljazeera.net/?t=1797240480",
+  "https://www.aljazeera.net/?t=1797245695",
+  "https://www.aljazeera.net/?t=1797241121",
+  "https://www.aljazeera.net/?t=1797239712"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
