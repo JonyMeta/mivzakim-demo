@@ -1348,7 +1348,8 @@
   "https://www.ynet.co.il/news/article/skaoob6exl",
   "https://www.ynet.co.il/news/article/by600ih6gxl",
   "https://www.ynet.co.il/news/article/sjpecsag7g",
-  "https://www.ynet.co.il/news/article/hjtdv8texg"
+  "https://www.ynet.co.il/news/article/hjtdv8texg",
+  "https://www.ynet.co.il/news/article/byovu8tlqe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -6538,7 +6539,8 @@
   "https://www.haaretz.co.il/food/10-recipes/2026-12-14/ty-article-magazine/0000018b-31d0-d1bc-a58b-79f745100000",
   "https://www.haaretz.co.il/gallery/media/2026-12-14/ty-article-magazine/.premium/000001a2-5be8-d608-adea-fbfd447b0000",
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-14/ty-article-magazine/.premium/000001a2-70ca-de6e-a7a2-ffcec5dd0000",
-  "https://www.haaretz.co.il/news/world/asia/2026-12-14/ty-article-magazine/.premium/000001a2-740e-d04e-adbf-751fe7500000"
+  "https://www.haaretz.co.il/news/world/asia/2026-12-14/ty-article-magazine/.premium/000001a2-740e-d04e-adbf-751fe7500000",
+  "https://www.haaretz.co.il/gallery/trip/2026-12-14/ty-article-magazine/.premium/000001a2-65ac-d3b7-a5ba-7dbd88cc0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/education/article/21967154",
@@ -10645,7 +10647,8 @@
   "1001567338",
   "1001567339",
   "1001567172",
-  "1001567201"
+  "1001567201",
+  "1001567345"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -11661,7 +11664,8 @@
   "https://www.calcalist.co.il/style/article/hkmepetxxe",
   "https://www.calcalist.co.il/style/article/h1sntwtgxx",
   "https://www.calcalist.co.il/local_news/article/hjizm8agml",
-  "https://www.calcalist.co.il/market/article/ic22c8p1p"
+  "https://www.calcalist.co.il/market/article/ic22c8p1p",
+  "https://www.calcalist.co.il/market/article/x8voellt6"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -13065,7 +13069,8 @@
   "https://www.sadanews.ps/business/361600.html",
   "https://www.sadanews.ps/news/361605.html",
   "https://www.sadanews.ps/news/361612.html",
-  "https://www.sadanews.ps/videos/361616.html"
+  "https://www.sadanews.ps/videos/361616.html",
+  "https://www.sadanews.ps/articles/361620.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -19465,7 +19470,9 @@
   "https://www.aljazeera.net/?t=1797235987",
   "https://www.aljazeera.net/?t=1797245120",
   "https://www.aljazeera.net/?t=1797242499",
-  "https://www.aljazeera.net/?t=1797239204"
+  "https://www.aljazeera.net/?t=1797239204",
+  "https://www.aljazeera.net/?t=1797241013",
+  "https://www.aljazeera.net/?t=1797241395"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -19963,7 +19970,5 @@
   "https://www.washingtonpost.com/world/2026/12/13/netanyahu-now-ex-prime-minister-rallies-supporters-against-israels-new-leader/",
   "https://www.washingtonpost.com/world/2026/12/13/new-israeli-leader-gadi-eisenkot-set-meet-trump-mar-a-lago-next-week/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
