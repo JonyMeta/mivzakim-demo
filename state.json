@@ -1395,7 +1395,8 @@
   "https://www.ynet.co.il/news/article/hylrrnteqx",
   "https://www.ynet.co.il/news/article/s1y11ea6lxl",
   "https://www.ynet.co.il/news/article/sjp5xp6gxe",
-  "https://www.ynet.co.il/news/article/bkezmpae7x"
+  "https://www.ynet.co.il/news/article/bkezmpae7x",
+  "https://www.ynet.co.il/news/article/BJmDvppgml"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3644,7 +3645,8 @@
   "1398698",
   "1398708",
   "1398731",
-  "1398734"
+  "1398734",
+  "1398738"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10843,7 +10845,8 @@
   "1001567469",
   "1001567426",
   "1001567475",
-  "1001567477"
+  "1001567477",
+  "1001567476"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -11891,7 +11894,8 @@
   "https://www.calcalistech.com/ctechnews/article/nc5lofp32",
   "https://www.calcalist.co.il/world_news/article/hycsuhpgqx",
   "https://www.calcalist.co.il/local_news/article/h1h4ay6xqx",
-  "https://www.calcalistech.com/ctechnews/article/27fi6rua9"
+  "https://www.calcalistech.com/ctechnews/article/27fi6rua9",
+  "https://www.calcalist.co.il/world_news/article/hyxg0spe7g"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -12696,7 +12700,8 @@
   "2026-12-14 19:48 הרב לנדו על הצטרפות יהדות התורה לממשלה: \"היו שיקולים טובים ומבוססים\"",
   "2026-12-14 20:11 מסתמן: נשיאת העליון בדימוס אסתר חיות תתבקש לעמוד בראש ועדת החקירה הממלכתית",
   "2026-12-14 20:20 החל מהחודש הבא: משחקי היורוליג חוזרים לישראל",
-  "2026-12-14 21:03 לראשונה: נציגי צה\"ל נפגשו עם אנשי הממשל הטכנוקרטי שאמור להחליף את חמאס"
+  "2026-12-14 21:03 לראשונה: נציגי צה\"ל נפגשו עם אנשי הממשל הטכנוקרטי שאמור להחליף את חמאס",
+  "2026-12-14 21:47 שש שנים לאחר נרמול היחסים: מרוקו תשלח לראשונה שגרירה לישראל"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -14334,8 +14339,6 @@
   "https://www.wattan.net/ar/news/504213.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5003",
-  "https://alquds.com/ar/posts/282113",
   "https://alquds.com/ar/posts/282117",
   "https://alquds.com/ar/posts/282118",
   "https://alquds.com/ar/posts/282119",
@@ -17333,7 +17336,9 @@
   "https://alquds.com/ar/posts/286803",
   "https://alquds.com/ar/posts/286809",
   "https://alquds.com/ar/posts/286810",
-  "https://alquds.com/ar/community/5290"
+  "https://alquds.com/ar/community/5290",
+  "https://alquds.com/ar/posts/286811",
+  "https://alquds.com/ar/posts/286813"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
