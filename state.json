@@ -3587,7 +3587,8 @@
   "1398645",
   "1398647",
   "1398650",
-  "1398656"
+  "1398656",
+  "1398662"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10743,7 +10744,8 @@
   "1001567389",
   "1001567384",
   "1001567419",
-  "1001567420"
+  "1001567420",
+  "1001567425"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -11780,7 +11782,8 @@
   "https://www.calcalist.co.il/local_news/article/sykav00pxmx",
   "https://www.calcalist.co.il/real-estate/article/skqct00teml",
   "https://www.calcalist.co.il/local_news/article/r1twxytl7l",
-  "https://www.calcalist.co.il/local_news/article/h1r11xftx7g"
+  "https://www.calcalist.co.il/local_news/article/h1r11xftx7g",
+  "https://www.calcalist.co.il/shopping/article/syvboytlme"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -12573,7 +12576,9 @@
   "2026-12-14 15:33 חייל בהכשרה בחטיבת החשמונאים במצב קשה לאחר שהתמוטט במהלך מסע. המשטרה הצבאית פתחה בחקירה",
   "2026-12-14 15:52 שר החוץ של צרפת יגיע לביקור בישראל ביום רביעי וייפגש עם שר החוץ לפיד",
   "2026-12-14 15:54 שרת האוצר לירן אבישר בן חורין התפטרה מהכנסת, במקומה ייכנס כחבר כנסת ולדימיר בליאק",
-  "2026-12-14 16:50 רצח בניהו רזי: בית המשפט העליון דחה את הערעור, אגם צרפי ושילת חוטה ישוחררו למעצר בית"
+  "2026-12-14 16:50 רצח בניהו רזי: בית המשפט העליון דחה את הערעור, אגם צרפי ושילת חוטה ישוחררו למעצר בית",
+  "2026-12-14 15:52 שר החוץ של צרפת יגיע לביקור בישראל ביום רביעי ויפגש עם שר החוץ לפיד",
+  "2026-12-14 15:54 שרת האוצר לירן אבישר בן חורין התפטרה מהכנסת, במקומה יכנס כחבר כנסת ולדימיר בליאק"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -14163,10 +14168,10 @@
   "https://www.wattan.net/ar/news/504179.html",
   "https://www.wattan.net/ar/news/504180.html",
   "https://www.wattan.net/ar/news/504181.html",
-  "https://www.wattan.net/ar/news/504182.html"
+  "https://www.wattan.net/ar/news/504182.html",
+  "https://www.wattan.net/ar/news/504183.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/281987",
   "https://alquds.com/ar/posts/281988",
   "https://alquds.com/ar/posts/281990",
   "https://alquds.com/ar/posts/281993",
@@ -17165,7 +17170,8 @@
   "https://alquds.com/ar/posts/286694",
   "https://alquds.com/ar/posts/286695",
   "https://alquds.com/ar/community/5282",
-  "https://alquds.com/ar/community/5283"
+  "https://alquds.com/ar/community/5283",
+  "https://alquds.com/ar/community/5284"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
