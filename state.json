@@ -2517,7 +2517,8 @@
   "https://www.timesofisrael.com/liveblog_entry/utjs-rabbi-lando-says-his-considerations-whether-to-join-coalition-were-well-founded/",
   "https://www.timesofisrael.com/liveblog_entry/ex-shin-bet-chief-says-netanyahus-conduct-before-oct-7-was-unreasonable/",
   "https://www.timesofisrael.com/liveblog_entry/top-vatican-cardinal-holds-call-with-iranian-president-urges-dialogue-for-peace/",
-  "https://www.timesofisrael.com/liveblog_entry/abbas-demands-raam-join-government-warns-outside-support-wont-last-forever-report/"
+  "https://www.timesofisrael.com/liveblog_entry/abbas-demands-raam-join-government-warns-outside-support-wont-last-forever-report/",
+  "https://www.timesofisrael.com/liveblog_entry/report-us-working-to-build-ties-with-liberman-israel-jordan-explore-improving-relations/"
  ],
  "maariv": [
   "1393456",
@@ -3640,7 +3641,8 @@
   "1398696",
   "1398698",
   "1398708",
-  "1398731"
+  "1398731",
+  "1398734"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -6689,7 +6691,6 @@
   "https://www.haaretz.co.il/news/world/europe/2026-12-14/ty-article/.premium/000001a2-75e5-d3bd-a1fb-fdeda65c0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/defense/article/21970555",
   "https://www.israelhayom.co.il/tech/apps/article/21969976",
   "https://www.israelhayom.co.il/forreal/localy/article/21970392",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/21970586",
@@ -9688,7 +9689,8 @@
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22065466",
   "https://www.israelhayom.co.il/sport/sports-economics/article/22061379",
   "https://www.israelhayom.co.il/news/politics/article/22065860",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22065977"
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22065977",
+  "https://www.israelhayom.co.il/news/geopolitics/article/22065830"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -11885,7 +11887,8 @@
   "https://www.calcalist.co.il/world_news/article/hybgespl7g",
   "https://www.calcalistech.com/ctechnews/article/nc5lofp32",
   "https://www.calcalist.co.il/world_news/article/hycsuhpgqx",
-  "https://www.calcalist.co.il/local_news/article/h1h4ay6xqx"
+  "https://www.calcalist.co.il/local_news/article/h1h4ay6xqx",
+  "https://www.calcalistech.com/ctechnews/article/27fi6rua9"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -14321,11 +14324,12 @@
   "https://www.wattan.net/ar/news/504206.html",
   "https://www.wattan.net/ar/news/504207.html",
   "https://www.wattan.net/ar/news/504208.html",
-  "https://www.wattan.net/ar/news/504209.html"
+  "https://www.wattan.net/ar/news/504209.html",
+  "https://www.wattan.net/ar/news/504210.html",
+  "https://www.wattan.net/ar/news/504211.html",
+  "https://www.wattan.net/ar/news/504212.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/282110",
-  "https://alquds.com/ar/posts/282111",
   "https://alquds.com/ar/posts/282112",
   "https://alquds.com/ar/community/5003",
   "https://alquds.com/ar/posts/282113",
@@ -17323,7 +17327,9 @@
   "https://alquds.com/ar/posts/286797",
   "https://alquds.com/ar/posts/286796",
   "https://alquds.com/ar/community/5289",
-  "https://alquds.com/ar/posts/286803"
+  "https://alquds.com/ar/posts/286803",
+  "https://alquds.com/ar/posts/286809",
+  "https://alquds.com/ar/posts/286810"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -19860,7 +19866,10 @@
   "https://www.aljazeera.net/?t=1797236191",
   "https://www.aljazeera.net/?t=1797263007",
   "https://www.aljazeera.net/?t=1796734743",
-  "https://www.aljazeera.net/?t=1797271982"
+  "https://www.aljazeera.net/?t=1797271982",
+  "https://www.aljazeera.net/?t=1797256521",
+  "https://www.aljazeera.net/?t=1797265906",
+  "https://www.aljazeera.net/?t=1797270916"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -20035,7 +20044,8 @@
   "https://www.iranintl.com/en/202612147131",
   "https://www.iranintl.com/en/202612141717",
   "https://www.iranintl.com/en/202612144805",
-  "https://www.iranintl.com/en/202612147252"
+  "https://www.iranintl.com/en/202612147252",
+  "https://exclusive.iranintl.com/hormuz-internet-cables-en"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
