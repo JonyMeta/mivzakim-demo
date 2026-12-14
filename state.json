@@ -1316,7 +1316,9 @@
   "https://www.ynet.co.il/news/article/hjpenzpg7g",
   "https://www.ynet.co.il/news/article/hy9ehfaxxl",
   "https://www.ynet.co.il/news/article/sjvsjz6g7e",
-  "https://www.ynet.co.il/news/article/rycbjxpl7l"
+  "https://www.ynet.co.il/news/article/rycbjxpl7l",
+  "https://www.ynet.co.il/news/article/sk4nex6eqg",
+  "https://www.ynet.co.il/news/article/hyd1111qalxl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2385,7 +2387,8 @@
   "https://www.timesofisrael.com/liveblog_entry/outages-hit-whatsapp-instagram-other-meta-platforms/",
   "https://www.timesofisrael.com/liveblog_entry/dangerous-escalation-kuwait-slams-iranian-drone-attack/",
   "https://www.timesofisrael.com/liveblog_entry/bereaved-families-former-hostages-express-relief-as-oct-7-probe-set-to-be-approved-able-to-breathe-a-little/",
-  "https://www.timesofisrael.com/liveblog_entry/idf-says-80000-tons-of-olives-harvested-amid-west-bank-settler-attacks-during-recent-season/"
+  "https://www.timesofisrael.com/liveblog_entry/idf-says-80000-tons-of-olives-harvested-amid-west-bank-settler-attacks-during-recent-season/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-before-cabinet-vote-on-oct-7-inquiry-today-we-are-taking-responsibility/"
  ],
  "maariv": [
   "1393456",
@@ -3454,7 +3457,8 @@
   "1398407",
   "1398422",
   "1398430",
-  "1398431"
+  "1398431",
+  "1398453"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9962,7 +9966,8 @@
   "https://www.jpost.com/israel-news/defense-news/article-918074",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918086",
   "https://www.jpost.com/israel-news/defense-news/article-918088",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918093"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918093",
+  "https://www.jpost.com/israel-news/defense-news/article-918103"
  ],
  "globes": [
   "1001565252",
@@ -11527,7 +11532,9 @@
   "https://www.calcalist.co.il/local_news/car/article/hjeyl116xxx",
   "https://www.calcalist.co.il/real-estate/article/byo4fthlqx",
   "https://www.calcalist.co.il/article/ryimwmtxmx",
-  "https://www.calcalist.co.il/style/article/h1unfgal7x"
+  "https://www.calcalist.co.il/style/article/h1unfgal7x",
+  "https://www.calcalist.co.il/local_news/article/sknqngae7e",
+  "https://www.calcalist.co.il/calcalistech/article/sk7mamtg7l"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -12908,7 +12915,8 @@
   "https://www.sadanews.ps/news/361533.html",
   "https://www.sadanews.ps/news/361544.html",
   "https://www.sadanews.ps/news/361552.html",
-  "https://www.sadanews.ps/business/361556.html"
+  "https://www.sadanews.ps/business/361556.html",
+  "https://www.sadanews.ps/news/361560.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -13844,7 +13852,6 @@
   "https://www.wattan.net/ar/news/504135.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/281792",
   "https://alquds.com/ar/posts/281793",
   "https://alquds.com/ar/posts/281796",
   "https://alquds.com/ar/posts/281795",
@@ -16843,7 +16850,8 @@
   "https://alquds.com/ar/posts/286477",
   "https://alquds.com/ar/posts/286478",
   "https://alquds.com/ar/posts/286479",
-  "https://alquds.com/ar/posts/286482"
+  "https://alquds.com/ar/posts/286482",
+  "https://alquds.com/ar/community/5272"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -19248,7 +19256,9 @@
   "https://www.aljazeera.net/?t=1797230003",
   "https://www.aljazeera.net/?t=1797153469",
   "https://www.aljazeera.net/?t=1797232095",
-  "https://www.aljazeera.net/?t=1797231270"
+  "https://www.aljazeera.net/?t=1797231270",
+  "https://www.aljazeera.net/?t=1797229569",
+  "https://www.aljazeera.net/?t=1797229544"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
