@@ -1297,7 +1297,10 @@
   "https://www.ynet.co.il/news/article/s1p0e0nlxx",
   "https://www.ynet.co.il/news/article/b12krc3eme",
   "https://www.ynet.co.il/news/article/bj11flytg7e",
-  "https://www.ynet.co.il/news/article/h1hj5ytxml"
+  "https://www.ynet.co.il/news/article/h1hj5ytxml",
+  "https://www.ynet.co.il/news/article/sj0h00lpgmg",
+  "https://www.ynet.co.il/news/article/bkfy5epg7x",
+  "https://www.ynet.co.il/news/article/skpfieaxml"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3421,7 +3424,9 @@
   "1398394",
   "1398395",
   "1398396",
-  "1398397"
+  "1398397",
+  "1398406",
+  "1398407"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -6417,8 +6422,6 @@
   "https://www.haaretz.co.il/blogs/itamarzohar/2026-12-14/ty-article/000001a2-6a8a-d4c5-a9aa-eaeb86640000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/crime/article/21963569",
-  "https://www.israelhayom.co.il/business/consumers/article/21963886",
   "https://www.israelhayom.co.il/culture/article/21963860",
   "https://www.israelhayom.co.il/tech/archaeology/article/21964095",
   "https://www.israelhayom.co.il/food/recommendations/article/21963972",
@@ -9416,7 +9419,9 @@
   "https://www.israelhayom.co.il/forreal/paparazzi/article/22058741",
   "https://www.israelhayom.co.il/forreal/global/article/22058783",
   "https://www.israelhayom.co.il/news/politics/article/22058796",
-  "https://www.israelhayom.co.il/food/food-news/article/22055383"
+  "https://www.israelhayom.co.il/food/food-news/article/22055383",
+  "https://www.israelhayom.co.il/food/recipes/article/22031125",
+  "https://www.israelhayom.co.il/sport/article/22058836"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -11477,7 +11482,8 @@
   "https://www.calcalist.co.il/market/article/syh64f3l7x",
   "https://www.calcalist.co.il/style/article/rydl7enxmg",
   "https://www.calcalist.co.il/market/article/6fzwlbjmd",
-  "https://www.calcalist.co.il/local_news/article/r1vxjo2lxx"
+  "https://www.calcalist.co.il/local_news/article/r1vxjo2lxx",
+  "https://www.calcalist.co.il/market/article/sktufxpxml"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
