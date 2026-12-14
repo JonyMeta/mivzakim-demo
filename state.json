@@ -1362,7 +1362,8 @@
   "https://www.ynet.co.il/news/article/sksnxuaxqe",
   "https://www.ynet.co.il/news/article/bkn00kdpx7x",
   "https://www.ynet.co.il/news/article/byr9ouplqx",
-  "https://www.ynet.co.il/news/article/r1eurdtxxl"
+  "https://www.ynet.co.il/news/article/r1eurdtxxl",
+  "https://www.ynet.co.il/news/article/rJNwxFplXe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -10124,7 +10125,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918151",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918152",
   "https://www.jpost.com/israel-news/article-918154",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918156"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918156",
+  "https://www.jpost.com/israel-news/article-918163"
  ],
  "globes": [
   "1001565252",
@@ -11759,9 +11761,10 @@
   "https://www.calcalist.co.il/real-estate/article/sy3h2vaeqe",
   "https://www.calcalist.co.il/market/article/rki11mo6xxe",
   "https://www.calcalist.co.il/real-estate/article/bj00aqdtxql",
-  "https://www.calcalist.co.il/local_news/article/sykav00pxmx"
+  "https://www.calcalist.co.il/local_news/article/sykav00pxmx",
+  "https://www.calcalist.co.il/real-estate/article/skqct00teml"
  ],
- "_model": "gemini-3.1-flash-lite-preview",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -14137,7 +14140,8 @@
   "https://www.wattan.net/ar/news/504175.html",
   "https://www.wattan.net/ar/news/504177.html",
   "https://www.wattan.net/ar/news/504178.html",
-  "https://www.wattan.net/ar/news/504179.html"
+  "https://www.wattan.net/ar/news/504179.html",
+  "https://www.wattan.net/ar/news/504180.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281950",
