@@ -6559,10 +6559,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-14/ty-article/.premium/000001a2-73fc-d04e-adbf-73ffaba00000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/21968019",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/21968015",
-  "https://www.israelhayom.co.il/news/local/article/21968120",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/21968036",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/21968147",
   "https://www.israelhayom.co.il/culture/films/article/21968113",
   "https://www.israelhayom.co.il/sport/opinions-sport/article/21968280",
@@ -9558,7 +9554,11 @@
   "https://www.israelhayom.co.il/news/world-news/other/article/22061525",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22062068",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22062246",
-  "https://www.israelhayom.co.il/business/article/22062198"
+  "https://www.israelhayom.co.il/business/article/22062198",
+  "https://www.israelhayom.co.il/news/law/article/22061664",
+  "https://www.israelhayom.co.il/food/recommendations/article/22062070",
+  "https://www.israelhayom.co.il/culture/music/article/22062472",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22062322"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -10669,7 +10669,9 @@
   "1001567345",
   "1001567344",
   "1001567347",
-  "1001567343"
+  "1001567343",
+  "1001567235",
+  "1001567359"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -14055,17 +14057,10 @@
   "https://www.wattan.net/ar/news/504162.html",
   "https://www.wattan.net/ar/news/504163.html",
   "https://www.wattan.net/ar/news/504164.html",
-  "https://www.wattan.net/ar/news/504165.html"
+  "https://www.wattan.net/ar/news/504165.html",
+  "https://www.wattan.net/ar/news/504170.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/281895",
-  "https://alquds.com/ar/posts/281896",
-  "https://alquds.com/ar/posts/281900",
-  "https://alquds.com/ar/posts/281901",
-  "https://alquds.com/ar/posts/281903",
-  "https://alquds.com/ar/posts/281902",
-  "https://alquds.com/ar/posts/281906",
-  "https://alquds.com/ar/posts/281907",
   "https://alquds.com/ar/posts/281909",
   "https://alquds.com/ar/posts/281912",
   "https://alquds.com/ar/posts/281911",
@@ -17057,7 +17052,15 @@
   "https://alquds.com/ar/posts/286603",
   "https://alquds.com/ar/posts/286606",
   "https://alquds.com/ar/posts/286608",
-  "https://alquds.com/ar/posts/286609"
+  "https://alquds.com/ar/posts/286609",
+  "https://alquds.com/ar/posts/286618",
+  "https://alquds.com/ar/posts/286619",
+  "https://alquds.com/ar/posts/286621",
+  "https://alquds.com/ar/posts/286620",
+  "https://alquds.com/ar/posts/286622",
+  "https://alquds.com/ar/posts/286623",
+  "https://alquds.com/ar/posts/286626",
+  "https://alquds.com/ar/posts/286627"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -19520,7 +19523,12 @@
   "https://www.aljazeera.net/?t=1797234889",
   "https://www.aljazeera.net/?t=1797247376",
   "https://www.aljazeera.net/?t=1797239477",
-  "https://www.aljazeera.net/?t=1797247741"
+  "https://www.aljazeera.net/?t=1797247741",
+  "https://www.aljazeera.net/?t=1797152365",
+  "https://www.aljazeera.net/?t=1797247491",
+  "https://www.aljazeera.net/?t=1797239229",
+  "https://www.aljazeera.net/?t=1797247176",
+  "https://www.aljazeera.net/?t=1797246796"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -20018,7 +20026,8 @@
   "https://www.washingtonpost.com/world/2026/12/12/israelis-take-streets-after-election-eisenkot-support-protest/",
   "https://www.washingtonpost.com/world/2026/12/13/netanyahu-now-ex-prime-minister-rallies-supporters-against-israels-new-leader/",
   "https://www.washingtonpost.com/world/2026/12/13/new-israeli-leader-gadi-eisenkot-set-meet-trump-mar-a-lago-next-week/",
-  "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/"
+  "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
+  "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
  "_racha": {}
 }
