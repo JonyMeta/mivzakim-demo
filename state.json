@@ -1301,7 +1301,8 @@
   "https://www.ynet.co.il/news/article/sj0h00lpgmg",
   "https://www.ynet.co.il/news/article/bkfy5epg7x",
   "https://www.ynet.co.il/news/article/skpfieaxml",
-  "https://www.ynet.co.il/news/article/sy6qgzpgxe"
+  "https://www.ynet.co.il/news/article/sy6qgzpgxe",
+  "https://www.ynet.co.il/news/article/bj600bwag7e"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -6427,9 +6428,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-14/ty-article/000001a2-730c-de6e-a7a2-ff4e52af0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/article/21963860",
-  "https://www.israelhayom.co.il/tech/archaeology/article/21964095",
-  "https://www.israelhayom.co.il/food/recommendations/article/21963972",
   "https://www.israelhayom.co.il/news/politics/article/21961467",
   "https://www.israelhayom.co.il/culture/art/article/21964230",
   "https://www.israelhayom.co.il/news/local/article/21964161",
@@ -9426,7 +9424,10 @@
   "https://www.israelhayom.co.il/news/politics/article/22058796",
   "https://www.israelhayom.co.il/food/food-news/article/22055383",
   "https://www.israelhayom.co.il/food/recipes/article/22031125",
-  "https://www.israelhayom.co.il/sport/article/22058836"
+  "https://www.israelhayom.co.il/sport/article/22058836",
+  "https://www.israelhayom.co.il/desk-technology/article/22058883",
+  "https://www.israelhayom.co.il/maariv-lanoar/interviews/article/22058752",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22058881"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -12260,7 +12261,8 @@
   "2026-12-14 06:00 חשד לרצח: 2 גברים נורו למוות בכפר קרע",
   "2026-12-14 06:00 חשד לרצח: שני גברים נורו למוות בכפר קרע",
   "2026-12-14 07:27 תקלה נרחבת במטא: משתמשים מדווחים על שיבושים בוואטסאפ, בפייסבוק ובאינסטגרם",
-  "2026-12-14 07:44 רעידת האדמה בסין: מספר ההרוגים עלה ל-61"
+  "2026-12-14 07:44 רעידת האדמה בסין: מספר ההרוגים עלה ל-61",
+  "2026-12-14 07:57 רופא שנחשד בפגיעה מינית בחיילת המשיך לעבוד במרפאה במשך שנה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -12853,7 +12855,8 @@
   "https://www.sadanews.ps/news/361474.html",
   "https://www.sadanews.ps/news/361478.html",
   "https://www.sadanews.ps/news/361482.html",
-  "https://www.sadanews.ps/news/361490.html"
+  "https://www.sadanews.ps/news/361490.html",
+  "https://www.sadanews.ps/business/361494.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -13779,15 +13782,10 @@
   "https://www.wattan.net/ar/news/504124.html",
   "https://www.wattan.net/ar/news/504125.html",
   "https://www.wattan.net/ar/news/504126.html",
-  "https://www.wattan.net/ar/news/504127.html"
+  "https://www.wattan.net/ar/news/504127.html",
+  "https://www.wattan.net/ar/news/504128.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/281746",
-  "https://alquds.com/ar/posts/281747",
-  "https://alquds.com/ar/community/4985",
-  "https://alquds.com/ar/posts/281750",
-  "https://alquds.com/ar/posts/281752",
-  "https://alquds.com/ar/posts/281753",
   "https://alquds.com/ar/community/4987",
   "https://alquds.com/ar/posts/281755",
   "https://alquds.com/ar/posts/281760",
@@ -16781,7 +16779,13 @@
   "https://alquds.com/ar/posts/286439",
   "https://alquds.com/ar/posts/286440",
   "https://alquds.com/ar/posts/286443",
-  "https://alquds.com/ar/posts/286447"
+  "https://alquds.com/ar/posts/286447",
+  "https://alquds.com/ar/posts/286448",
+  "https://alquds.com/ar/posts/286449",
+  "https://alquds.com/ar/posts/286451",
+  "https://alquds.com/ar/posts/286453",
+  "https://alquds.com/ar/posts/286452",
+  "https://alquds.com/ar/posts/286454"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -19165,7 +19169,8 @@
   "https://www.aljazeera.net/?t=1797185995",
   "https://www.aljazeera.net/?t=1797221185",
   "https://www.aljazeera.net/?t=1796993221",
-  "https://www.aljazeera.net/?t=1797147712"
+  "https://www.aljazeera.net/?t=1797147712",
+  "https://www.aljazeera.net/?t=1797225911"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
