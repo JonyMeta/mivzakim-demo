@@ -1359,7 +1359,8 @@
   "https://www.ynet.co.il/news/article/skyimopemx",
   "https://www.ynet.co.il/news/article/sju2qu6gqg",
   "https://www.ynet.co.il/news/article/b1robupgmx",
-  "https://www.ynet.co.il/news/article/sksnxuaxqe"
+  "https://www.ynet.co.il/news/article/sksnxuaxqe",
+  "https://www.ynet.co.il/news/article/bkn00kdpx7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2460,7 +2461,8 @@
   "https://www.timesofisrael.com/liveblog_entry/italy-to-lead-military-component-of-new-eu-mission-in-lebanon-offers-to-host-renewed-talks-with-israel/",
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-decries-state-commission-of-inquiry-as-political-whitewash-claims-government-will-censor-social-media/",
   "https://www.timesofisrael.com/liveblog_entry/joint-list-chief-links-attacks-on-arab-israelis-at-right-wing-protest-to-netanyahus-rhetoric/",
-  "https://www.timesofisrael.com/liveblog_entry/hotovely-steps-down-as-public-diplomacy-chief/"
+  "https://www.timesofisrael.com/liveblog_entry/hotovely-steps-down-as-public-diplomacy-chief/",
+  "https://www.timesofisrael.com/liveblog_entry/golan-meets-family-of-missing-girl-haymanut-kasau-vows-to-make-search-top-priority/"
  ],
  "maariv": [
   "1393456",
@@ -6590,11 +6592,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-14/ty-article/.highlight/000001a2-747b-df23-afba-7eff63a80000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/horoscopes/virgo/article/21950211",
-  "https://www.israelhayom.co.il/horoscopes/libra/article/21950212",
-  "https://www.israelhayom.co.il/horoscopes/scorpio/article/21950213",
-  "https://www.israelhayom.co.il/horoscopes/sagittarius/article/21950214",
-  "https://www.israelhayom.co.il/horoscopes/capricorn/article/21950215",
   "https://www.israelhayom.co.il/horoscopes/aquarius/article/21950216",
   "https://www.israelhayom.co.il/horoscopes/pisces/article/21950217",
   "https://www.israelhayom.co.il/news/politics/article/21968716",
@@ -9589,7 +9586,12 @@
   "https://www.israelhayom.co.il/travel/tourism-news/article/22062882",
   "https://www.israelhayom.co.il/business/real-estate/article/22062906",
   "https://www.israelhayom.co.il/culture/films/article/22062831",
-  "https://www.israelhayom.co.il/news/law/article/22002893"
+  "https://www.israelhayom.co.il/news/law/article/22002893",
+  "https://www.israelhayom.co.il/news/defense/article/22063110",
+  "https://www.israelhayom.co.il/food/recommendations/article/22062991",
+  "https://www.israelhayom.co.il/sport/offside/article/22062867",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22063177",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22063232"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -11744,7 +11746,8 @@
   "https://www.calcalist.co.il/local_news/article/r1jk9p6l7g",
   "https://www.calcalist.co.il/real-estate/article/sy3h2vaeqe",
   "https://www.calcalist.co.il/market/article/rki11mo6xxe",
-  "https://www.calcalist.co.il/real-estate/article/bj00aqdtxql"
+  "https://www.calcalist.co.il/real-estate/article/bj00aqdtxql",
+  "https://www.calcalist.co.il/local_news/article/sykav00pxmx"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -14125,7 +14128,6 @@
   "https://www.wattan.net/ar/news/504179.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/281938",
   "https://alquds.com/ar/posts/281942",
   "https://alquds.com/ar/posts/281944",
   "https://alquds.com/ar/posts/281945",
@@ -17124,7 +17126,8 @@
   "https://alquds.com/ar/posts/286652",
   "https://alquds.com/ar/posts/286653",
   "https://alquds.com/ar/posts/286654",
-  "https://alquds.com/ar/posts/286655"
+  "https://alquds.com/ar/posts/286655",
+  "https://alquds.com/ar/posts/286658"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -19603,7 +19606,10 @@
   "https://www.aljazeera.net/?t=1797247165",
   "https://www.aljazeera.net/?t=1797254560",
   "https://www.aljazeera.net/?t=1797254554",
-  "https://www.aljazeera.net/?t=1797236310"
+  "https://www.aljazeera.net/?t=1797236310",
+  "https://www.aljazeera.net/?t=1797241364",
+  "https://www.aljazeera.net/?t=1797256316",
+  "https://www.aljazeera.net/?t=1797256312"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
