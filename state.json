@@ -1330,7 +1330,8 @@
   "https://www.ynet.co.il/news/article/rjjpnx6lxl",
   "https://www.ynet.co.il/news/article/bk3d6mtxmx",
   "https://www.ynet.co.il/news/article/hybbxvpemx",
-  "https://www.ynet.co.il/news/article/hkn81146gxg"
+  "https://www.ynet.co.il/news/article/hkn81146gxg",
+  "https://www.ynet.co.il/news/article/HJ600rE6lXl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3479,7 +3480,9 @@
   "1398455",
   "1398466",
   "1398484",
-  "1398488"
+  "1398488",
+  "1398495",
+  "1398498"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11574,7 +11577,8 @@
   "https://www.calcalistech.com/ctechnews/article/ye77l91o3",
   "https://www.calcalist.co.il/real-estate/article/sjrssqpx7x",
   "https://www.calcalist.co.il/world_news/article/sjclv7ae7x",
-  "https://www.calcalist.co.il/local_news/car/article/rkfbyqax7e"
+  "https://www.calcalist.co.il/local_news/car/article/rkfbyqax7e",
+  "https://www.calcalist.co.il/local_news/article/sj5nze6xql"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19823,5 +19827,7 @@
   "https://www.washingtonpost.com/world/2026/12/13/netanyahu-now-ex-prime-minister-rallies-supporters-against-israels-new-leader/",
   "https://www.washingtonpost.com/world/2026/12/13/new-israeli-leader-gadi-eisenkot-set-meet-trump-mar-a-lago-next-week/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
