@@ -1303,7 +1303,8 @@
   "https://www.ynet.co.il/news/article/skpfieaxml",
   "https://www.ynet.co.il/news/article/sy6qgzpgxe",
   "https://www.ynet.co.il/news/article/bj600bwag7e",
-  "https://www.ynet.co.il/news/article/hkpn311tlqe"
+  "https://www.ynet.co.il/news/article/hkpn311tlqe",
+  "https://www.ynet.co.il/news/article/rjps0zagxl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3434,7 +3435,8 @@
   "1398396",
   "1398397",
   "1398406",
-  "1398407"
+  "1398407",
+  "1398422"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -6428,7 +6430,8 @@
   "https://www.haaretz.co.il/sport/nba/2026-12-14/ty-article/000001a2-729a-d313-adbb-7bbaed6f0000",
   "https://www.haaretz.co.il/news/magazine/2026-12-14/ty-article-magazine/.premium/000001a2-500c-d1ea-abaa-db7d41990000",
   "https://www.haaretz.co.il/blogs/itamarzohar/2026-12-14/ty-article/000001a2-6a8a-d4c5-a9aa-eaeb86640000",
-  "https://www.haaretz.co.il/news/politics/2026-12-14/ty-article/000001a2-730c-de6e-a7a2-ff4e52af0000"
+  "https://www.haaretz.co.il/news/politics/2026-12-14/ty-article/000001a2-730c-de6e-a7a2-ff4e52af0000",
+  "https://www.haaretz.co.il/news/world/asia/2026-12-14/ty-article/.premium/000001a2-725f-d6e4-a3e3-72df278b0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/local/article/21964161",
@@ -11497,7 +11500,8 @@
   "https://www.calcalist.co.il/local_news/article/r1vxjo2lxx",
   "https://www.calcalist.co.il/market/article/sktufxpxml",
   "https://www.calcalist.co.il/calcalistech/article/s1heag6emg",
-  "https://www.calcalist.co.il/local_news/car/article/hjeyl116xxx"
+  "https://www.calcalist.co.il/local_news/car/article/hjeyl116xxx",
+  "https://www.calcalist.co.il/real-estate/article/byo4fthlqx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -12270,7 +12274,8 @@
   "2026-12-14 07:57 רופא שנחשד בפגיעה מינית בחיילת המשיך לעבוד במרפאה במשך שנה",
   "2026-12-14 08:11 טראמפ: הסיכויים להרחבת הסכמי אברהם טובים יותר תחת ההנהגה החדשה בישראל*",
   "2026-12-14 08:15 לקראת אישורה בממשלה: ועדת החקירה הממלכתית ל-7.10 צפויה לעלות כ-36 מיליון שקלים בשנה",
-  "2026-12-14 08:11 טראמפ: הסיכויים להרחבת הסכמי אברהם טובים יותר תחת ההנהגה החדשה בישראל"
+  "2026-12-14 08:11 טראמפ: הסיכויים להרחבת הסכמי אברהם טובים יותר תחת ההנהגה החדשה בישראל",
+  "2026-12-14 08:38 מד\"א: גבר כבן 70 נפצע קשה מפגיעת רכב בירושלים"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -13799,8 +13804,6 @@
   "https://www.wattan.net/ar/news/504130.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/281760",
-  "https://alquds.com/ar/posts/281759",
   "https://alquds.com/ar/posts/281761",
   "https://alquds.com/ar/posts/281765",
   "https://alquds.com/ar/posts/281766",
@@ -16798,7 +16801,9 @@
   "https://alquds.com/ar/posts/286452",
   "https://alquds.com/ar/posts/286454",
   "https://alquds.com/ar/posts/286457",
-  "https://alquds.com/ar/community/5269"
+  "https://alquds.com/ar/community/5269",
+  "https://alquds.com/ar/posts/286458",
+  "https://alquds.com/ar/posts/286460"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
