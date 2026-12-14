@@ -6697,11 +6697,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-14/ty-article/.premium/000001a2-761a-df23-afba-7efec4620000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/tech/apps/article/21969976",
-  "https://www.israelhayom.co.il/forreal/localy/article/21970392",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/21970586",
-  "https://www.israelhayom.co.il/news/crime/article/21970804",
-  "https://www.israelhayom.co.il/news/local/article/21970876",
   "https://www.israelhayom.co.il/forreal/localy/article/21970628",
   "https://www.israelhayom.co.il/maariv-lanoar/interviews/article/21970711",
   "https://www.israelhayom.co.il/tech/space/article/21969980",
@@ -9696,7 +9691,12 @@
   "https://www.israelhayom.co.il/sport/sports-economics/article/22061379",
   "https://www.israelhayom.co.il/news/politics/article/22065860",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22065977",
-  "https://www.israelhayom.co.il/news/geopolitics/article/22065830"
+  "https://www.israelhayom.co.il/news/geopolitics/article/22065830",
+  "https://www.israelhayom.co.il/news/world-news/other/article/22066011",
+  "https://www.israelhayom.co.il/culture/tv/article/22065997",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22066085",
+  "https://www.israelhayom.co.il/news/world-news/article/22066070",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22066092"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -11898,7 +11898,8 @@
   "https://www.calcalist.co.il/world_news/article/hycsuhpgqx",
   "https://www.calcalist.co.il/local_news/article/h1h4ay6xqx",
   "https://www.calcalistech.com/ctechnews/article/27fi6rua9",
-  "https://www.calcalist.co.il/world_news/article/hyxg0spe7g"
+  "https://www.calcalist.co.il/world_news/article/hyxg0spe7g",
+  "https://www.calcalist.co.il/local_news/article/hkpukptgxe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -14340,19 +14341,11 @@
   "https://www.wattan.net/ar/news/504211.html",
   "https://www.wattan.net/ar/news/504212.html",
   "https://www.wattan.net/ar/news/504213.html",
-  "https://www.wattan.net/ar/news/504214.html"
+  "https://www.wattan.net/ar/news/504214.html",
+  "https://www.wattan.net/ar/news/504215.html",
+  "https://www.wattan.net/ar/news/504216.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/282117",
-  "https://alquds.com/ar/posts/282118",
-  "https://alquds.com/ar/posts/282119",
-  "https://alquds.com/ar/posts/282120",
-  "https://alquds.com/ar/posts/282121",
-  "https://alquds.com/ar/posts/282122",
-  "https://alquds.com/ar/posts/282123",
-  "https://alquds.com/ar/posts/282126",
-  "https://alquds.com/ar/posts/282127",
-  "https://alquds.com/ar/posts/282128",
   "https://alquds.com/ar/posts/282129",
   "https://alquds.com/ar/posts/282131",
   "https://alquds.com/ar/posts/282132",
@@ -17342,7 +17335,17 @@
   "https://alquds.com/ar/posts/286810",
   "https://alquds.com/ar/community/5290",
   "https://alquds.com/ar/posts/286811",
-  "https://alquds.com/ar/posts/286813"
+  "https://alquds.com/ar/posts/286813",
+  "https://alquds.com/ar/posts/286816",
+  "https://alquds.com/ar/posts/286817",
+  "https://alquds.com/ar/posts/286818",
+  "https://alquds.com/ar/posts/286819",
+  "https://alquds.com/ar/posts/286820",
+  "https://alquds.com/ar/posts/286821",
+  "https://alquds.com/ar/posts/286822",
+  "https://alquds.com/ar/posts/286823",
+  "https://alquds.com/ar/posts/286824",
+  "https://alquds.com/ar/posts/286825"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -19887,7 +19890,10 @@
   "https://www.aljazeera.net/?t=1797272066",
   "https://www.aljazeera.net/?t=1797272341",
   "https://www.aljazeera.net/?t=1797246055",
-  "https://www.aljazeera.net/?t=1797275581"
+  "https://www.aljazeera.net/?t=1797275581",
+  "https://www.aljazeera.net/?t=1797274306",
+  "https://www.aljazeera.net/?t=1797269946",
+  "https://www.aljazeera.net/?t=1797268252"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -20279,7 +20285,8 @@
   "https://www.cnn.com/2026/12/14/middleeast/eisenkot-establishes-commission-october-7-intl",
   "https://www.cnn.com/2026/12/14/world/video/iran-attacks-ships-hormuz-intensify-us-corridor-digvid-invs",
   "https://www.cnn.com/world/middleeast/camel-milk-on-every-shelf-al-ain-spc",
-  "https://www.cnn.com/2026/12/14/world/video/iran-us-hormuz-satellite-tanker-qiblawi-pkg-ctw-121410aseg1-cnni-world-fast"
+  "https://www.cnn.com/2026/12/14/world/video/iran-us-hormuz-satellite-tanker-qiblawi-pkg-ctw-121410aseg1-cnni-world-fast",
+  "https://www.cnn.com/2026/12/14/world/video/israel-eisenkot-inquiry-tibon-live-121412pseg1-cnni-world-fast"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
