@@ -6506,8 +6506,6 @@
   "https://www.haaretz.co.il/food/2026-12-14/ty-article-magazine/.premium/000001a2-6e69-de6e-a7a2-ff6f04480000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/localy/article/21965891",
-  "https://www.israelhayom.co.il/tech/research/article/21965960",
   "https://www.israelhayom.co.il/news/defense/article/21965715",
   "https://www.israelhayom.co.il/news/law/article/21965993",
   "https://www.israelhayom.co.il/news/crime/article/21966206",
@@ -9505,7 +9503,9 @@
   "https://www.israelhayom.co.il/food/food-news/article/22060359",
   "https://www.israelhayom.co.il/news/defense/article/22060659",
   "https://www.israelhayom.co.il/culture/tv/article/22060597",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22060669"
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22060669",
+  "https://www.israelhayom.co.il/news/world-news/other/article/22060513",
+  "https://www.israelhayom.co.il/news/politics/article/22059895"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13949,7 +13949,6 @@
   "https://www.wattan.net/ar/news/504148.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/281839",
   "https://alquds.com/ar/posts/281840",
   "https://alquds.com/ar/posts/281841",
   "https://alquds.com/ar/posts/281842",
@@ -16948,7 +16947,8 @@
   "https://alquds.com/ar/posts/286540",
   "https://alquds.com/ar/posts/286541",
   "https://alquds.com/ar/posts/286542",
-  "https://alquds.com/ar/posts/286544"
+  "https://alquds.com/ar/posts/286544",
+  "https://alquds.com/ar/posts/286548"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -19377,7 +19377,10 @@
   "https://www.aljazeera.net/?t=1797234195",
   "https://www.aljazeera.net/?t=1797230747",
   "https://www.aljazeera.net/?t=1797239543",
-  "https://www.aljazeera.net/?t=1797241183"
+  "https://www.aljazeera.net/?t=1797241183",
+  "https://www.aljazeera.net/?t=1797242063",
+  "https://www.aljazeera.net/?t=1797241035",
+  "https://www.aljazeera.net/?t=1797241918"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
