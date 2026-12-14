@@ -6450,9 +6450,6 @@
   "https://www.haaretz.co.il/gallery/literature/2026-12-14/ty-article/.premium/000001a2-7350-dbc8-adf2-7379a9580000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/business/real-estate/article/21964588",
-  "https://www.israelhayom.co.il/forreal/global/article/21964543",
-  "https://www.israelhayom.co.il/tech/tech-news/article/21964687",
   "https://www.israelhayom.co.il/travel/tourism-news/article/21964490",
   "https://www.israelhayom.co.il/food/article/21964807",
   "https://www.israelhayom.co.il/sport/world-soccer/article/21964399",
@@ -9449,7 +9446,10 @@
   "https://www.israelhayom.co.il/news/world-news/other/article/22058982",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22059100",
   "https://www.israelhayom.co.il/forreal/localy/article/22052840",
-  "https://www.israelhayom.co.il/culture/tv/article/22052445"
+  "https://www.israelhayom.co.il/culture/tv/article/22052445",
+  "https://www.israelhayom.co.il/news/law/article/22059006",
+  "https://www.israelhayom.co.il/news/politics/article/22053490",
+  "https://www.israelhayom.co.il/culture/stage/article/22059180"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -10533,7 +10533,8 @@
   "1001567281",
   "1001567313",
   "1001567315",
-  "1001567271"
+  "1001567271",
+  "1001567317"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -11519,7 +11520,8 @@
   "https://www.calcalist.co.il/calcalistech/article/s1heag6emg",
   "https://www.calcalist.co.il/local_news/car/article/hjeyl116xxx",
   "https://www.calcalist.co.il/real-estate/article/byo4fthlqx",
-  "https://www.calcalist.co.il/article/ryimwmtxmx"
+  "https://www.calcalist.co.il/article/ryimwmtxmx",
+  "https://www.calcalist.co.il/style/article/h1unfgal7x"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -13829,10 +13831,6 @@
   "https://www.wattan.net/ar/news/504134.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/281783",
-  "https://alquds.com/ar/posts/281782",
-  "https://alquds.com/ar/community/4988",
-  "https://alquds.com/ar/posts/281784",
   "https://alquds.com/ar/posts/281791",
   "https://alquds.com/ar/posts/281792",
   "https://alquds.com/ar/posts/281793",
@@ -16828,7 +16826,11 @@
   "https://alquds.com/ar/posts/286472",
   "https://alquds.com/ar/posts/286473",
   "https://alquds.com/ar/posts/286474",
-  "https://alquds.com/ar/posts/286475"
+  "https://alquds.com/ar/posts/286475",
+  "https://alquds.com/ar/posts/286476",
+  "https://alquds.com/ar/posts/286477",
+  "https://alquds.com/ar/posts/286478",
+  "https://alquds.com/ar/posts/286479"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
