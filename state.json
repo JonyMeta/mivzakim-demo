@@ -1296,7 +1296,8 @@
   "https://www.ynet.co.il/news/article/bken46nlqx",
   "https://www.ynet.co.il/news/article/s1p0e0nlxx",
   "https://www.ynet.co.il/news/article/b12krc3eme",
-  "https://www.ynet.co.il/news/article/bj11flytg7e"
+  "https://www.ynet.co.il/news/article/bj11flytg7e",
+  "https://www.ynet.co.il/news/article/h1hj5ytxml"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -6391,11 +6392,25 @@
   "https://www.haaretz.co.il/opinions/editorial-articles/2026-12-14/ty-article-opinion/000001a2-708e-d313-adbb-79ae254b0000",
   "https://www.haaretz.co.il/opinions/caricatures/2026-12-14/ty-article-opinion/000001a2-70c8-d7a0-a3ae-70e9d8820000",
   "https://www.haaretz.co.il/news/dailynews/2026-12-14/ty-article-live/000001a2-717f-d6e4-a3e3-71ff5e830000",
-  "https://www.haaretz.co.il/news/world/asia/2026-12-14/ty-article/000001a2-725f-d6e4-a3e3-72df278b0000"
+  "https://www.haaretz.co.il/news/world/asia/2026-12-14/ty-article/000001a2-725f-d6e4-a3e3-72df278b0000",
+  "https://www.haaretz.co.il/opinions/2026-12-14/ty-article-opinion/.premium/000001a2-708b-daf6-a1ab-728b687c0000",
+  "https://www.haaretz.co.il/opinions/2026-12-14/ty-article-opinion/.premium/000001a2-705e-d7a0-a3ae-70ffb3430000",
+  "https://www.haaretz.co.il/opinions/2026-12-14/ty-article-opinion/.highlight/000001a2-709b-d313-adbb-79bb371f0000",
+  "https://www.haaretz.co.il/opinions/2026-12-14/ty-article-opinion/.premium/000001a2-6f5b-d313-adbb-6ffb5ecd0000",
+  "https://www.haaretz.co.il/food/street-food-review/2026-12-14/ty-article-review/.highlight/000001a2-7128-daf6-a1ab-73aa85bc0000",
+  "https://www.haaretz.co.il/health/2026-12-14/ty-article-magazine/.premium/000001a2-4afd-dd1f-a9a3-cfff907c0000",
+  "https://www.haaretz.co.il/gallery/literature/2026-12-14/ty-article-magazine/.premium/000001a2-606a-d662-a9be-edfe21160000",
+  "https://www.haaretz.co.il/family/modernlove/2026-12-14/ty-article-magazine/.premium/000001a2-6035-d337-a7a6-e57521410000",
+  "https://www.haaretz.co.il/gallery/television/guide/2026-12-14/ty-article/.premium/000001a2-6f66-de69-a5fb-7f6771ce0000",
+  "https://www.haaretz.co.il/haaretzabroad/2026-12-14/ty-article-magazine/.premium/000001a2-6f20-d6e4-a3e3-6fbb0d0e0000",
+  "https://www.haaretz.co.il/news/magazine/2026-12-14/ty-article-magazine/.premium/000001a2-5b5f-d148-a9b7-dbdf630a0000",
+  "https://www.haaretz.co.il/news/politics/2026-12-14/ty-article/000001a2-710e-de6e-a7a2-ff4ecf630000",
+  "https://www.haaretz.co.il/news/security/2026-12-14/ty-article-magazine/.premium/000001a2-6017-de2c-a7f3-fd5f49080000",
+  "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-14/ty-article/.highlight/000001a2-70e0-daf6-a1ab-72ea8b450000",
+  "https://www.haaretz.co.il/science/archeology/2026-12-14/ty-article/000001a2-6fcb-de6e-a7a2-ffcf97510000",
+  "https://www.haaretz.co.il/news/law/2026-12-14/ty-article/000001a2-72b5-d6e4-a3e3-72bf27140000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/lifestyle/article/21962531",
-  "https://www.israelhayom.co.il/desk-news/article/21963814",
   "https://www.israelhayom.co.il/culture/films/article/21963359",
   "https://www.israelhayom.co.il/culture/music/article/21963962",
   "https://www.israelhayom.co.il/lifestyle/fashion/article/21964067",
@@ -9393,7 +9408,9 @@
   "https://www.israelhayom.co.il/news/world-news/usa/article/22058617",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22058624",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22058663",
-  "https://www.israelhayom.co.il/news/law/article/22057675"
+  "https://www.israelhayom.co.il/news/law/article/22057675",
+  "https://www.israelhayom.co.il/news/defense/article/22058640",
+  "https://www.israelhayom.co.il/news/crime/article/22058705"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -10468,7 +10485,8 @@
   "1001567307",
   "1001567250",
   "1001567225",
-  "1001567260"
+  "1001567260",
+  "1001567227"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -11438,7 +11456,16 @@
   "https://www.calcalist.co.il/local_news/article/hylj7u3x7g",
   "https://www.calcalist.co.il/calcalistech/article/h1yp7dnxmx",
   "https://www.calcalist.co.il/local_news/article/b1kvh00hxql",
-  "https://www.calcalist.co.il/local_news/article/b1c5lfhlmg"
+  "https://www.calcalist.co.il/local_news/article/b1c5lfhlmg",
+  "https://www.calcalist.co.il/local_news/article/byl3hh2x7e",
+  "https://www.calcalist.co.il/world_news/article/s1xniihlqx",
+  "https://www.calcalist.co.il/local_news/article/bkyh9v2xqg",
+  "https://www.calcalist.co.il/local_news/article/skzmaphgqx",
+  "https://www.calcalist.co.il/local_news/article/s15eqdheql",
+  "https://www.calcalist.co.il/local_news/article/byo4fthlqx",
+  "https://www.calcalist.co.il/market/article/b1zh7kngxg",
+  "https://www.calcalist.co.il/market/article/syh64f3l7x",
+  "https://www.calcalist.co.il/style/article/rydl7enxmg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -12203,7 +12230,8 @@
   "2026-12-14 03:02 טראמפ ב-G20: ייתכן שנצא לתקיפה באיראן. הגישה של איזנקוט בנושא דומה לזו של נתניהו",
   "2026-12-14 03:07 טראמפ לצד שר החוץ הסעודי: מקווה שסעודיה תצטרף להסכמי אברהם בקרוב",
   "2026-12-14 04:46 כוויית: מערכות ההגנה האוויריות במדינה הופעלו נגד מתקפת כטב\"ם",
-  "2026-12-14 05:57 גבר נפצע אנוש באירוע ירי בכפר קרע, המשטרה פתחה בחקירה"
+  "2026-12-14 05:57 גבר נפצע אנוש באירוע ירי בכפר קרע, המשטרה פתחה בחקירה",
+  "2026-12-14 06:00 חשד לרצח: 2 גברים נורו למוות בכפר קרע"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
