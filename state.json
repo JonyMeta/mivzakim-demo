@@ -3576,7 +3576,8 @@
   "1398634",
   "1398636",
   "1398638",
-  "1398641"
+  "1398641",
+  "1398644"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11764,7 +11765,7 @@
   "https://www.calcalist.co.il/local_news/article/sykav00pxmx",
   "https://www.calcalist.co.il/real-estate/article/skqct00teml"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -14144,8 +14145,6 @@
   "https://www.wattan.net/ar/news/504180.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/281950",
-  "https://alquds.com/ar/posts/281952",
   "https://alquds.com/ar/posts/281954",
   "https://alquds.com/ar/posts/281956",
   "https://alquds.com/ar/posts/281957",
@@ -17143,7 +17142,9 @@
   "https://alquds.com/ar/posts/286661",
   "https://alquds.com/ar/posts/286662",
   "https://alquds.com/ar/posts/286664",
-  "https://alquds.com/ar/posts/286665"
+  "https://alquds.com/ar/posts/286665",
+  "https://alquds.com/ar/posts/286668",
+  "https://alquds.com/ar/posts/286670"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -19625,7 +19626,11 @@
   "https://www.aljazeera.net/?t=1797236310",
   "https://www.aljazeera.net/?t=1797241364",
   "https://www.aljazeera.net/?t=1797256316",
-  "https://www.aljazeera.net/?t=1797256312"
+  "https://www.aljazeera.net/?t=1797256312",
+  "https://www.aljazeera.net/?t=1797250326",
+  "https://www.aljazeera.net/?t=1796646405",
+  "https://www.aljazeera.net/?t=1797250814",
+  "https://www.aljazeera.net/?t=1797234773"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
