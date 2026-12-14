@@ -1338,7 +1338,9 @@
   "https://www.ynet.co.il/news/article/byllhvtexg",
   "https://www.ynet.co.il/news/article/rk1102vtlqg",
   "https://www.ynet.co.il/news/article/ryuaybpxmx",
-  "https://www.ynet.co.il/news/article/r1ikqbteql"
+  "https://www.ynet.co.il/news/article/r1ikqbteql",
+  "https://www.ynet.co.il/news/article/b100unbpxml",
+  "https://www.ynet.co.il/news/article/hyfuvbte7g"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3499,7 +3501,8 @@
   "1398507",
   "1398511",
   "1398512",
-  "1398530"
+  "1398530",
+  "1398536"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -6507,14 +6510,10 @@
   "https://www.haaretz.co.il/news/politi/2026-12-14/ty-article/000001a2-738e-de6e-a7a2-ffce5a3c0000",
   "https://www.haaretz.co.il/opinions/2026-12-14/ty-article-opinion/.premium/000001a2-7345-de6e-a7a2-ff4fcb990000",
   "https://www.haaretz.co.il/news/politi/2026-12-14/ty-article/000001a2-73a4-d6e4-a3e3-73bf9d520000",
-  "https://www.haaretz.co.il/food/2026-12-14/ty-article-magazine/.premium/000001a2-6e69-de6e-a7a2-ff6f04480000"
+  "https://www.haaretz.co.il/food/2026-12-14/ty-article-magazine/.premium/000001a2-6e69-de6e-a7a2-ff6f04480000",
+  "https://www.haaretz.co.il/health/2026-12-14/ty-article/.premium/000001a2-6f7b-daf6-a1ab-6ffb5da10000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/defense/article/21965715",
-  "https://www.israelhayom.co.il/news/law/article/21965993",
-  "https://www.israelhayom.co.il/news/crime/article/21966206",
-  "https://www.israelhayom.co.il/news/law/article/21965831",
-  "https://www.israelhayom.co.il/news/defense/article/21966410",
   "https://www.israelhayom.co.il/sport/world-basketball/article/21966415",
   "https://www.israelhayom.co.il/news/defense/article/21966351",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/21966515",
@@ -9509,7 +9508,12 @@
   "https://www.israelhayom.co.il/culture/tv/article/22060597",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22060669",
   "https://www.israelhayom.co.il/news/world-news/other/article/22060513",
-  "https://www.israelhayom.co.il/news/politics/article/22059895"
+  "https://www.israelhayom.co.il/news/politics/article/22059895",
+  "https://www.israelhayom.co.il/health/article/22059997",
+  "https://www.israelhayom.co.il/forreal/localy/article/22060870",
+  "https://www.israelhayom.co.il/tech/research/article/22060411",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22060818",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22060872"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -12392,7 +12396,8 @@
   "2026-12-14 11:05 הממשלה אישרה את הצעת איזנקוט למינוי 7 סגני שרים, ח\"כ מלינובסקי ויתרה על המינוי",
   "2026-12-14 11:14 דיווח: האיחוד האירופי הסכים על חבילת הסנקציות ה-22 נגד רוסיה",
   "2026-12-14 11:19 איוונקה טראמפ דחתה את הצעת הנשיא למנות אותה לשגרירה באו\"ם",
-  "2026-12-14 11:27 הממשלה אישרה הקמת ועדת חקירה ממלכתית לטבח 7 באוקטובר"
+  "2026-12-14 11:27 הממשלה אישרה הקמת ועדת חקירה ממלכתית לטבח 7 באוקטובר",
+  "2026-12-14 12:03 החשד לפגע וברח בירושלים: נעצר הנהג החשוד, קטין תושב העיר"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -13955,9 +13960,6 @@
   "https://www.wattan.net/ar/news/504148.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/281840",
-  "https://alquds.com/ar/posts/281841",
-  "https://alquds.com/ar/posts/281842",
   "https://alquds.com/ar/posts/281843",
   "https://alquds.com/ar/posts/281844",
   "https://alquds.com/ar/posts/281845",
@@ -16954,7 +16956,10 @@
   "https://alquds.com/ar/posts/286541",
   "https://alquds.com/ar/posts/286542",
   "https://alquds.com/ar/posts/286544",
-  "https://alquds.com/ar/posts/286548"
+  "https://alquds.com/ar/posts/286548",
+  "https://alquds.com/ar/posts/286552",
+  "https://alquds.com/ar/posts/286553",
+  "https://alquds.com/ar/posts/286554"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
