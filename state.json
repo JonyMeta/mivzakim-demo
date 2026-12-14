@@ -1386,7 +1386,9 @@
   "https://www.ynet.co.il/news/article/sylhootlqe",
   "https://www.ynet.co.il/news/article/s1qk6o6exl",
   "https://www.ynet.co.il/news/article/bkwtaiteqe",
-  "https://www.ynet.co.il/news/article/r1wdxn6gme"
+  "https://www.ynet.co.il/news/article/r1wdxn6gme",
+  "https://www.ynet.co.il/news/article/s1sd72pxxl",
+  "https://www.ynet.co.il/news/article/hjfrsh6eme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -6675,8 +6677,6 @@
   "https://www.haaretz.co.il/news/politi/2026-12-14/ty-article/.premium/000001a2-74fa-df23-afba-7efec6ae0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/offside/article/21970003",
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/21970245",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/21970127",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/21970327",
   "https://www.israelhayom.co.il/news/defense/article/21970333",
@@ -9674,7 +9674,9 @@
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22065455",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22063940",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22065353",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22065436"
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22065436",
+  "https://www.israelhayom.co.il/culture/stage/article/22064947",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22065587"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -10207,7 +10209,8 @@
   "https://www.jpost.com/israel-news/article-918183",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918186",
   "https://www.jpost.com/israel-news/article-918187",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918189"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918189",
+  "https://www.jpost.com/israel-news/article-918184"
  ],
  "globes": [
   "1001565252",
@@ -13308,7 +13311,8 @@
   "https://www.sadanews.ps/news/361706.html",
   "https://www.sadanews.ps/news/361710.html",
   "https://www.sadanews.ps/articles/361714.html",
-  "https://www.sadanews.ps/business/361718.html"
+  "https://www.sadanews.ps/business/361718.html",
+  "https://www.sadanews.ps/news/361722.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -14294,8 +14298,6 @@
   "https://www.wattan.net/ar/news/504201.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/282100",
-  "https://alquds.com/ar/posts/282102",
   "https://alquds.com/ar/community/4999",
   "https://alquds.com/ar/community/5000",
   "https://alquds.com/ar/posts/282106",
@@ -17293,7 +17295,9 @@
   "https://alquds.com/ar/posts/286788",
   "https://alquds.com/ar/posts/286790",
   "https://alquds.com/ar/posts/286789",
-  "https://alquds.com/ar/community/5288"
+  "https://alquds.com/ar/community/5288",
+  "https://alquds.com/ar/posts/286791",
+  "https://alquds.com/ar/posts/286792"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
