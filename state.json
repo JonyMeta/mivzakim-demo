@@ -2366,7 +2366,8 @@
   "https://www.timesofisrael.com/liveblog_entry/terner-tells-transportation-ministry-director-general-a-regev-confidant-that-shes-firing-him/",
   "https://www.timesofisrael.com/liveblog_entry/on-1st-anniversary-of-bondi-terror-attack-lapid-calls-for-zero-tolerance-for-antisemitism/",
   "https://www.timesofisrael.com/liveblog_entry/amid-ai-fears-merriam-webster-declares-agency-its-word-of-the-year/",
-  "https://www.timesofisrael.com/liveblog_entry/cabinet-set-to-meet-and-approve-october-7-state-commission-of-inquiry/"
+  "https://www.timesofisrael.com/liveblog_entry/cabinet-set-to-meet-and-approve-october-7-state-commission-of-inquiry/",
+  "https://www.timesofisrael.com/liveblog_entry/2-men-shot-and-killed-in-kafr-qana/"
  ],
  "maariv": [
   "1393456",
@@ -6429,7 +6430,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-14/ty-article/000001a2-730c-de6e-a7a2-ff4e52af0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/21961467",
   "https://www.israelhayom.co.il/culture/art/article/21964230",
   "https://www.israelhayom.co.il/news/local/article/21964161",
   "https://www.israelhayom.co.il/news/world-news/europe/article/21964327",
@@ -9428,7 +9428,8 @@
   "https://www.israelhayom.co.il/sport/article/22058836",
   "https://www.israelhayom.co.il/desk-technology/article/22058883",
   "https://www.israelhayom.co.il/maariv-lanoar/interviews/article/22058752",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22058881"
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22058881",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22058891"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -11493,7 +11494,8 @@
   "https://www.calcalist.co.il/market/article/6fzwlbjmd",
   "https://www.calcalist.co.il/local_news/article/r1vxjo2lxx",
   "https://www.calcalist.co.il/market/article/sktufxpxml",
-  "https://www.calcalist.co.il/calcalistech/article/s1heag6emg"
+  "https://www.calcalist.co.il/calcalistech/article/s1heag6emg",
+  "https://www.calcalist.co.il/local_news/car/article/hjeyl116xxx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -12263,7 +12265,9 @@
   "2026-12-14 06:00 חשד לרצח: שני גברים נורו למוות בכפר קרע",
   "2026-12-14 07:27 תקלה נרחבת במטא: משתמשים מדווחים על שיבושים בוואטסאפ, בפייסבוק ובאינסטגרם",
   "2026-12-14 07:44 רעידת האדמה בסין: מספר ההרוגים עלה ל-61",
-  "2026-12-14 07:57 רופא שנחשד בפגיעה מינית בחיילת המשיך לעבוד במרפאה במשך שנה"
+  "2026-12-14 07:57 רופא שנחשד בפגיעה מינית בחיילת המשיך לעבוד במרפאה במשך שנה",
+  "2026-12-14 08:11 טראמפ: הסיכויים להרחבת הסכמי אברהם טובים יותר תחת ההנהגה החדשה בישראל*",
+  "2026-12-14 08:15 לקראת אישורה בממשלה: ועדת החקירה הממלכתית ל-7.10 צפויה לעלות כ-36 מיליון שקלים בשנה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -12859,7 +12863,8 @@
   "https://www.sadanews.ps/news/361490.html",
   "https://www.sadanews.ps/business/361494.html",
   "https://www.sadanews.ps/news/361498.html",
-  "https://www.sadanews.ps/news/361503.html"
+  "https://www.sadanews.ps/news/361503.html",
+  "https://www.sadanews.ps/news/361517.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -13786,7 +13791,8 @@
   "https://www.wattan.net/ar/news/504125.html",
   "https://www.wattan.net/ar/news/504126.html",
   "https://www.wattan.net/ar/news/504127.html",
-  "https://www.wattan.net/ar/news/504128.html"
+  "https://www.wattan.net/ar/news/504128.html",
+  "https://www.wattan.net/ar/news/504130.html"
  ],
  "alquds": [
   "https://alquds.com/ar/community/4987",
@@ -19173,7 +19179,10 @@
   "https://www.aljazeera.net/?t=1797221185",
   "https://www.aljazeera.net/?t=1796993221",
   "https://www.aljazeera.net/?t=1797147712",
-  "https://www.aljazeera.net/?t=1797225911"
+  "https://www.aljazeera.net/?t=1797225911",
+  "https://www.aljazeera.net/?t=1797222585",
+  "https://www.aljazeera.net/?t=1797222507",
+  "https://www.aljazeera.net/?t=1797221705"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
