@@ -2502,7 +2502,8 @@
   "https://www.timesofisrael.com/liveblog_entry/liberman-discusses-iran-gaza-and-region-with-us-envoy-steve-witkoff/",
   "https://www.timesofisrael.com/liveblog_entry/bodyguard-to-hamas-chief-sinwar-killed-in-israeli-airstrike-in-gaza-says-idf/",
   "https://www.timesofisrael.com/liveblog_entry/saudi-crown-prince-tells-g20-leaders-they-must-help-secure-strait-of-hormuz/",
-  "https://www.timesofisrael.com/liveblog_entry/idf-says-restoration-of-west-bank-monastery-attacked-by-settlers-is-complete/"
+  "https://www.timesofisrael.com/liveblog_entry/idf-says-restoration-of-west-bank-monastery-attacked-by-settlers-is-complete/",
+  "https://www.timesofisrael.com/liveblog_entry/zamir-says-idf-is-not-involved-in-political-game-focused-solely-on-israels-security/"
  ],
  "maariv": [
   "1393456",
@@ -6660,7 +6661,15 @@
   "https://www.haaretz.co.il/news/world/middle-east/2026-12-14/ty-article/.premium/000001a2-757b-d2a0-a7f3-7fff4d420000",
   "https://www.haaretz.co.il/digital/daily/2026-12-14/ty-article/.premium/000001a2-7562-de8a-abe2-7d72bad70000",
   "https://www.haaretz.co.il/news/weather/2026-12-14/ty-article/.premium/000001a2-7512-d69b-ada3-fdd21b950000",
-  "https://www.haaretz.co.il/news/politi/2026-12-14/ty-article/.premium/000001a2-74b1-df23-afba-7efd851d0000"
+  "https://www.haaretz.co.il/news/politi/2026-12-14/ty-article/.premium/000001a2-74b1-df23-afba-7efd851d0000",
+  "https://www.haaretz.co.il/opinions/letters/2026-12-14/ty-article-opinion/.premium/000001a2-73a4-d313-adbb-7bac3b9e0000",
+  "https://www.haaretz.co.il/opinions/letters/2026-12-14/ty-article-opinion/.premium/000001a2-743e-df23-afba-7efedd520000",
+  "https://www.haaretz.co.il/opinions/2026-12-14/ty-article-opinion/.premium/000001a2-755b-d28b-abf3-77dbb2450000",
+  "https://www.haaretz.co.il/opinions/2026-12-14/ty-article-opinion/.premium/000001a2-7575-d04e-adbf-757fa70a0000",
+  "https://www.haaretz.co.il/opinions/2026-12-14/ty-article-opinion/.premium/000001a2-74b4-d28b-abf3-76f47ec10000",
+  "https://www.haaretz.co.il/opinions/2026-12-14/ty-article-opinion/.premium/000001a2-74d5-d2a0-a7f3-7ff591190000",
+  "https://www.haaretz.co.il/opinions/2026-12-14/ty-article-opinion/.premium/000001a2-74e9-d2a0-a7f3-7fed327b0000",
+  "https://www.haaretz.co.il/news/politi/2026-12-14/ty-article/.premium/000001a2-74fa-df23-afba-7efec6ae0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/weather/article/21969916",
@@ -10805,7 +10814,8 @@
   "1001567458",
   "1001567414",
   "1001567394",
-  "1001567464"
+  "1001567464",
+  "1001567469"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -20299,5 +20309,7 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
