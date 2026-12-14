@@ -1372,7 +1372,8 @@
   "https://www.ynet.co.il/news/article/rjprrkpgxx",
   "https://www.ynet.co.il/news/article/s1yltkal7e",
   "https://www.ynet.co.il/news/article/by01xq6lqg",
-  "https://www.ynet.co.il/news/article/s1bvmqpexl"
+  "https://www.ynet.co.il/news/article/s1bvmqpexl",
+  "https://www.ynet.co.il/news/article/sjafd96xmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -10156,7 +10157,9 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918156",
   "https://www.jpost.com/israel-news/article-918163",
   "https://www.jpost.com/israel-news/article-918171",
-  "https://www.jpost.com/israel-news/article-918160"
+  "https://www.jpost.com/israel-news/article-918160",
+  "https://www.jpost.com/israel-news/crime-in-israel/article-918178",
+  "https://www.jpost.com/israel-news/article-918176"
  ],
  "globes": [
   "1001565252",
@@ -10764,7 +10767,9 @@
   "1001567419",
   "1001567420",
   "1001567425",
-  "1001567351"
+  "1001567351",
+  "1001567458",
+  "1001567414"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -19708,7 +19713,8 @@
   "https://www.aljazeera.net/?t=1797260556",
   "https://www.aljazeera.net/?t=1797263010",
   "https://www.aljazeera.net/?t=1797258498",
-  "https://www.aljazeera.net/?t=1797160865"
+  "https://www.aljazeera.net/?t=1797160865",
+  "https://www.aljazeera.net/?t=1797254657"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -20212,5 +20218,7 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
