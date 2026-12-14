@@ -2528,7 +2528,8 @@
   "https://www.timesofisrael.com/liveblog_entry/report-us-working-to-build-ties-with-liberman-israel-jordan-explore-improving-relations/",
   "https://www.timesofisrael.com/liveblog_entry/haredi-protesters-block-jerusalem-light-rail-are-dispersed-by-cops/",
   "https://www.timesofisrael.com/liveblog_entry/morocco-appoints-countrys-first-ever-ambassador-to-israel/",
-  "https://www.timesofisrael.com/liveblog_entry/abbas-calls-for-dialogue-with-political-right-in-response-to-netanyahu-incitement/"
+  "https://www.timesofisrael.com/liveblog_entry/abbas-calls-for-dialogue-with-political-right-in-response-to-netanyahu-incitement/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-herzog-thank-moroccos-king-for-appointing-ambassador-to-israel/"
  ],
  "maariv": [
   "1393456",
@@ -11916,7 +11917,8 @@
   "https://www.calcalistech.com/ctechnews/article/27fi6rua9",
   "https://www.calcalist.co.il/world_news/article/hyxg0spe7g",
   "https://www.calcalist.co.il/local_news/article/hkpukptgxe",
-  "https://www.calcalist.co.il/calcalistech/article/bjchqaagmx"
+  "https://www.calcalist.co.il/calcalistech/article/bjchqaagmx",
+  "https://www.calcalist.co.il/world_news/article/byybnvmragxl"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -14366,9 +14368,6 @@
   "https://www.wattan.net/ar/news/504218.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/282152",
-  "https://alquds.com/ar/posts/282153",
-  "https://alquds.com/ar/posts/282154",
   "https://alquds.com/ar/posts/282155",
   "https://alquds.com/ar/posts/282156",
   "https://alquds.com/ar/posts/282158",
@@ -17365,7 +17364,10 @@
   "https://alquds.com/ar/posts/286832",
   "https://alquds.com/ar/posts/286833",
   "https://alquds.com/ar/posts/286834",
-  "https://alquds.com/ar/posts/286835"
+  "https://alquds.com/ar/posts/286835",
+  "https://alquds.com/ar/posts/286836",
+  "https://alquds.com/ar/posts/286837",
+  "https://alquds.com/ar/community/5292"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
