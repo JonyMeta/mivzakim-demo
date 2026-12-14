@@ -11578,7 +11578,8 @@
   "https://www.calcalist.co.il/real-estate/article/sjrssqpx7x",
   "https://www.calcalist.co.il/world_news/article/sjclv7ae7x",
   "https://www.calcalist.co.il/local_news/car/article/rkfbyqax7e",
-  "https://www.calcalist.co.il/local_news/article/sj5nze6xql"
+  "https://www.calcalist.co.il/local_news/article/sj5nze6xql",
+  "https://www.calcalist.co.il/local_news/article/sjp2fxteml"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -12358,7 +12359,9 @@
   "2026-12-14 09:52 חשד לפגע וברח בירושלים: נקבע מותו של הגבר בן ה-70 שנפצע בתאונה בשדרות שז\"ר",
   "2026-12-14 10:49 150 פלסטינים נעצרו: כוחות הביטחון החלו במבצע לקראת יום ייסוד חמאס שחל היום",
   "2026-12-14 11:05 הממשלה אישרה את הצעת איזנקוט למינוי 7 סגני שרים, ח\"כ מלינובסקי ויתרה על המינוי",
-  "2026-12-14 11:14 דיווח: האיחוד האירופי הסכים על חבילת הסנקציות ה-22 נגד רוסיה"
+  "2026-12-14 11:14 דיווח: האיחוד האירופי הסכים על חבילת הסנקציות ה-22 נגד רוסיה",
+  "2026-12-14 11:19 איוונקה טראמפ דחתה את הצעת הנשיא למנות אותה לשגרירה באו\"ם",
+  "2026-12-14 11:27 הממשלה אישרה הקמת ועדת חקירה ממלכתית לטבח 7 באוקטובר"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -19717,7 +19720,8 @@
   "https://www.cnn.com/2026/12/12/middleeast/israel-hostages-square-eisenkot-celebrations-latam-intl",
   "https://www.cnn.com/2026/12/13/middleeast/israel-foreign-minister-gaza-intl",
   "https://www.cnn.com/2026/12/13/politics/eisenkot-to-meet-with-trump-at-mar-a-lago",
-  "https://www.cnn.com/2026/12/13/politics/eisenkot-trump-mar-a-lago"
+  "https://www.cnn.com/2026/12/13/politics/eisenkot-trump-mar-a-lago",
+  "https://www.cnn.com/2026/12/14/middleeast/eisenkot-establishes-commission-october-7-intl"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
@@ -19827,7 +19831,5 @@
   "https://www.washingtonpost.com/world/2026/12/13/netanyahu-now-ex-prime-minister-rallies-supporters-against-israels-new-leader/",
   "https://www.washingtonpost.com/world/2026/12/13/new-israeli-leader-gadi-eisenkot-set-meet-trump-mar-a-lago-next-week/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
