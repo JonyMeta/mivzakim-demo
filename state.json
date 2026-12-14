@@ -1353,7 +1353,9 @@
   "https://www.ynet.co.il/news/article/rkz71wagql",
   "https://www.ynet.co.il/news/article/rkgk4vpexe",
   "https://www.ynet.co.il/news/article/bjfacwtg7x",
-  "https://www.ynet.co.il/news/article/rket6ptlqg"
+  "https://www.ynet.co.il/news/article/rket6ptlqg",
+  "https://www.ynet.co.il/news/article/hkx0lu6e7g",
+  "https://www.ynet.co.il/news/article/rjagfdpeqg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2449,7 +2451,8 @@
   "https://www.timesofisrael.com/liveblog_entry/ministers-said-to-request-war-of-revival-the-netanyahu-era-name-for-the-conflict-be-changed/",
   "https://www.timesofisrael.com/liveblog_entry/ben-barak-pindrus-tapped-to-chair-powerful-knesset-foreign-affairs-and-defense-finance-panels/",
   "https://www.timesofisrael.com/liveblog_entry/talik-gvili-likud-mk-and-bereaved-mother-slams-establishment-of-oct-7-state-commission-of-inquiry/",
-  "https://www.timesofisrael.com/liveblog_entry/ben-gvir-accuses-eisenkot-of-hiding-recent-iranian-attempts-to-attack-israel/"
+  "https://www.timesofisrael.com/liveblog_entry/ben-gvir-accuses-eisenkot-of-hiding-recent-iranian-attempts-to-attack-israel/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-combat-soldier-in-serious-condition-after-collapsing-last-night/"
  ],
  "maariv": [
   "1393456",
@@ -3551,7 +3554,8 @@
   "1398611",
   "1398612",
   "1398613",
-  "1398614"
+  "1398614",
+  "1398619"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10093,7 +10097,8 @@
   "https://www.jpost.com/israel-news/crime-in-israel/article-918145",
   "https://www.jpost.com/israel-news/defense-news/article-918147",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918151",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918152"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918152",
+  "https://www.jpost.com/israel-news/article-918154"
  ],
  "globes": [
   "1001565252",
@@ -11720,7 +11725,8 @@
   "https://www.calcalist.co.il/local_news/article/rkixgpalqe",
   "https://www.calcalist.co.il/local_news/article/bjmbzdpexg",
   "https://www.calcalist.co.il/local_news/article/h1s3udaxxg",
-  "https://www.calcalist.co.il/local_news/article/r1jk9p6l7g"
+  "https://www.calcalist.co.il/local_news/article/r1jk9p6l7g",
+  "https://www.calcalist.co.il/real-estate/article/sy3h2vaeqe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -12508,7 +12514,9 @@
   "2026-12-14 12:58 אישום: ראש ענף ברשות המסים פתח תביעות כוזבות לקבלת פיצויים שנגרמו לכאורה בפעולות איבה",
   "2026-12-14 12:58 בכיר ברשות המסים פתח תביעות כוזבות לקבלת פיצויים על נזקים שנגרמו לכאורה בפעולות איבה",
   "2026-12-14 14:22 בנט תוקף את מינוי פינדרוס ליו\"ר ועדת הכספים: \"העניקו לו שליטה על הארנק הלאומי\"",
-  "2026-12-14 14:51 קולומביה: לפחות 13 הרוגים במתקפה של ארגון חמוש בדרום-מערב המדינה"
+  "2026-12-14 14:51 קולומביה: לפחות 13 הרוגים במתקפה של ארגון חמוש בדרום-מערב המדינה",
+  "2026-12-14 15:26 נתניהו נגד ועדת חקירה ממלכתית: \"מחזה ראווה, ועדת טיוח פוליטית שתוצאותיה ידועות מראש\"",
+  "2026-12-14 15:33 חייל בהכשרה בחטיבת החשמונאים במצב קשה לאחר שהתמוטט במהלך מסע. המשטרה הצבאית פתחה בחקירה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -14092,7 +14100,8 @@
   "https://www.wattan.net/ar/news/504173.html",
   "https://www.wattan.net/ar/news/504174.html",
   "https://www.wattan.net/ar/news/504175.html",
-  "https://www.wattan.net/ar/news/504177.html"
+  "https://www.wattan.net/ar/news/504177.html",
+  "https://www.wattan.net/ar/news/504178.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281925",
@@ -19957,7 +19966,8 @@
   "https://www.cnn.com/2026/12/13/politics/eisenkot-to-meet-with-trump-at-mar-a-lago",
   "https://www.cnn.com/2026/12/13/politics/eisenkot-trump-mar-a-lago",
   "https://www.cnn.com/2026/12/14/middleeast/eisenkot-establishes-commission-october-7-intl",
-  "https://www.cnn.com/2026/12/14/world/video/iran-attacks-ships-hormuz-intensify-us-corridor-digvid-invs"
+  "https://www.cnn.com/2026/12/14/world/video/iran-attacks-ships-hormuz-intensify-us-corridor-digvid-invs",
+  "https://www.cnn.com/world/middleeast/camel-milk-on-every-shelf-al-ain-spc"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
