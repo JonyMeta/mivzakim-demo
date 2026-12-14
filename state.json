@@ -3517,7 +3517,9 @@
   "1398543",
   "1398546",
   "1398548",
-  "1398550"
+  "1398550",
+  "1398555",
+  "1398557"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -6531,10 +6533,6 @@
   "https://www.haaretz.co.il/gallery/media/2026-12-14/ty-article-magazine/.premium/000001a2-5be8-d608-adea-fbfd447b0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/travel/aviation/article/21966186",
-  "https://www.israelhayom.co.il/news/trending-online/article/21966667",
-  "https://www.israelhayom.co.il/news/local/article/21966736",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/21967058",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/21966579",
   "https://www.israelhayom.co.il/tech/tech-news/article/21966276",
   "https://www.israelhayom.co.il/sport/world-soccer/article/21967007",
@@ -9530,7 +9528,11 @@
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22061116",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22060071",
   "https://www.israelhayom.co.il/business/real-estate/article/22060614",
-  "https://www.israelhayom.co.il/lifestyle/article/22061308"
+  "https://www.israelhayom.co.il/lifestyle/article/22061308",
+  "https://www.israelhayom.co.il/culture/music/article/22061315",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22061148",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22061355",
+  "https://www.israelhayom.co.il/sport/offside/article/22061441"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -19440,7 +19442,11 @@
   "https://www.aljazeera.net/?t=1797240480",
   "https://www.aljazeera.net/?t=1797245695",
   "https://www.aljazeera.net/?t=1797241121",
-  "https://www.aljazeera.net/?t=1797239712"
+  "https://www.aljazeera.net/?t=1797239712",
+  "https://www.aljazeera.net/?t=1797235987",
+  "https://www.aljazeera.net/?t=1797245120",
+  "https://www.aljazeera.net/?t=1797242499",
+  "https://www.aljazeera.net/?t=1797239204"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -19706,7 +19712,8 @@
   "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html",
   "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html",
   "https://www.nytimes.com/video/world/middleeast/100000011301234/yemen-war-aden-mother-saudi-arabia-houthis.html",
-  "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html"
+  "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
+  "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
