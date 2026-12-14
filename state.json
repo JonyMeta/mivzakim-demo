@@ -6682,14 +6682,6 @@
   "https://www.haaretz.co.il/sport/basketball/2026-12-14/ty-article/000001a2-75ca-df23-afba-7ffefa400000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/21970127",
-  "https://www.israelhayom.co.il/lifestyle/relationship/article/21970327",
-  "https://www.israelhayom.co.il/news/defense/article/21970333",
-  "https://www.israelhayom.co.il/culture/music/article/21970406",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/21969803",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/21969848",
-  "https://www.israelhayom.co.il/culture/films/article/21970086",
-  "https://www.israelhayom.co.il/sport/offside/article/21970243",
   "https://www.israelhayom.co.il/sport/offside/article/21970608",
   "https://www.israelhayom.co.il/health/article/21970190",
   "https://www.israelhayom.co.il/sport/world-soccer/article/21970600",
@@ -9681,7 +9673,15 @@
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22065353",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22065436",
   "https://www.israelhayom.co.il/culture/stage/article/22064947",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22065587"
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22065587",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22065644",
+  "https://www.israelhayom.co.il/opinions/article/22065117",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22065604",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22065698",
+  "https://www.israelhayom.co.il/forreal/localy/article/22065660",
+  "https://www.israelhayom.co.il/opinions/article/22065718",
+  "https://www.israelhayom.co.il/news/politics/article/22065706",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22065466"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -11876,7 +11876,8 @@
   "https://www.calcalist.co.il/shopping/article/byosrqplmg",
   "https://www.calcalist.co.il/world_news/article/hybgespl7g",
   "https://www.calcalistech.com/ctechnews/article/nc5lofp32",
-  "https://www.calcalist.co.il/world_news/article/hycsuhpgqx"
+  "https://www.calcalist.co.il/world_news/article/hycsuhpgqx",
+  "https://www.calcalist.co.il/local_news/article/h1h4ay6xqx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -12680,7 +12681,8 @@
   "2026-12-14 18:37 דיווח בארה\"ב: סעודיה תרכוש 48 מטוסי F-35 ב-24.3 מיליארד דולרים",
   "2026-12-14 19:48 הרב לנדו על הצטרפות יהדות התורה לממשלה: \"היו שיקולים טובים ומבוססים\"",
   "2026-12-14 20:11 מסתמן: נשיאת העליון בדימוס אסתר חיות תתבקש לעמוד בראש ועדת החקירה הממלכתית",
-  "2026-12-14 20:20 החל מהחודש הבא: משחקי היורוליג חוזרים לישראל"
+  "2026-12-14 20:20 החל מהחודש הבא: משחקי היורוליג חוזרים לישראל",
+  "2026-12-14 21:03 לראשונה: נציגי צה\"ל נפגשו עם אנשי הממשל הטכנוקרטי שאמור להחליף את חמאס"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -14306,7 +14308,9 @@
   "https://www.wattan.net/ar/news/504201.html",
   "https://www.wattan.net/ar/news/504202.html",
   "https://www.wattan.net/ar/news/504203.html",
-  "https://www.wattan.net/ar/news/504204.html"
+  "https://www.wattan.net/ar/news/504204.html",
+  "https://www.wattan.net/ar/news/504205.html",
+  "https://www.wattan.net/ar/news/504206.html"
  ],
  "alquds": [
   "https://alquds.com/ar/community/5000",
@@ -19837,7 +19841,15 @@
   "https://www.aljazeera.net/?t=1797263995",
   "https://www.aljazeera.net/?t=1797263823",
   "https://www.aljazeera.net/?t=1797261841",
-  "https://www.aljazeera.net/?t=1797269763"
+  "https://www.aljazeera.net/?t=1797269763",
+  "https://www.aljazeera.net/?t=1797271004",
+  "https://www.aljazeera.net/?t=1797262382",
+  "https://www.aljazeera.net/?t=1797263289",
+  "https://www.aljazeera.net/?t=1797271972",
+  "https://www.aljazeera.net/?t=1797236191",
+  "https://www.aljazeera.net/?t=1797263007",
+  "https://www.aljazeera.net/?t=1796734743",
+  "https://www.aljazeera.net/?t=1797271982"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
