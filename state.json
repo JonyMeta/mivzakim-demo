@@ -1351,7 +1351,8 @@
   "https://www.ynet.co.il/news/article/hjtdv8texg",
   "https://www.ynet.co.il/news/article/byovu8tlqe",
   "https://www.ynet.co.il/news/article/rkz71wagql",
-  "https://www.ynet.co.il/news/article/rkgk4vpexe"
+  "https://www.ynet.co.il/news/article/rkgk4vpexe",
+  "https://www.ynet.co.il/news/article/bjfacwtg7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2445,7 +2446,8 @@
   "https://www.timesofisrael.com/liveblog_entry/qatar-condemns-iranian-drone-attack-on-kuwait-as-dangerous-escalation/",
   "https://www.timesofisrael.com/liveblog_entry/lebanons-central-bank-head-warns-hezbollah-protests-could-affect-economic-stability/",
   "https://www.timesofisrael.com/liveblog_entry/ministers-said-to-request-war-of-revival-the-netanyahu-era-name-for-the-conflict-be-changed/",
-  "https://www.timesofisrael.com/liveblog_entry/ben-barak-pindrus-tapped-to-chair-powerful-knesset-foreign-affairs-and-defense-finance-panels/"
+  "https://www.timesofisrael.com/liveblog_entry/ben-barak-pindrus-tapped-to-chair-powerful-knesset-foreign-affairs-and-defense-finance-panels/",
+  "https://www.timesofisrael.com/liveblog_entry/talik-gvili-likud-mk-and-bereaved-mother-slams-establishment-of-oct-7-state-commission-of-inquiry/"
  ],
  "maariv": [
   "1393456",
@@ -3539,7 +3541,8 @@
   "1398573",
   "1398578",
   "1398581",
-  "1398589"
+  "1398589",
+  "1398603"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -6561,10 +6564,6 @@
   "https://www.haaretz.co.il/sport/israel-soccer/2026-12-14/ty-article/000001a2-7499-df23-afba-7efda3b50000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/21968147",
-  "https://www.israelhayom.co.il/culture/films/article/21968113",
-  "https://www.israelhayom.co.il/sport/opinions-sport/article/21968280",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/21968215",
   "https://www.israelhayom.co.il/news/politics/article/21968347",
   "https://www.israelhayom.co.il/news/local/article/21968442",
   "https://www.israelhayom.co.il/news/politics/article/21968494",
@@ -9560,7 +9559,11 @@
   "https://www.israelhayom.co.il/news/law/article/22061664",
   "https://www.israelhayom.co.il/food/recommendations/article/22062070",
   "https://www.israelhayom.co.il/culture/music/article/22062472",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22062322"
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22062322",
+  "https://www.israelhayom.co.il/news/local/article/22062482",
+  "https://www.israelhayom.co.il/news/trending-online/article/22061596",
+  "https://www.israelhayom.co.il/culture/tv/article/22061269",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22062545"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -11702,7 +11705,8 @@
   "https://www.calcalist.co.il/local_news/article/byjyqvag7l",
   "https://www.calcalist.co.il/local_news/article/hk7depplme",
   "https://www.calcalist.co.il/local_news/article/rkixgpalqe",
-  "https://www.calcalist.co.il/local_news/article/bjmbzdpexg"
+  "https://www.calcalist.co.il/local_news/article/bjmbzdpexg",
+  "https://www.calcalist.co.il/local_news/article/h1s3udaxxg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -14067,7 +14071,9 @@
   "https://www.wattan.net/ar/news/504163.html",
   "https://www.wattan.net/ar/news/504164.html",
   "https://www.wattan.net/ar/news/504165.html",
-  "https://www.wattan.net/ar/news/504170.html"
+  "https://www.wattan.net/ar/news/504170.html",
+  "https://www.wattan.net/ar/news/504171.html",
+  "https://www.wattan.net/ar/news/504172.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/281909",
