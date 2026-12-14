@@ -2442,7 +2442,8 @@
   "https://www.timesofisrael.com/liveblog_entry/yisrael-beytenu-mk-talia-lankri-to-head-knesset-panel-tasked-with-advancing-haredi-draft-legislation/",
   "https://www.timesofisrael.com/liveblog_entry/economy-minister-shaul-meridor-israel-intends-to-mend-its-international-image-trade-ties/",
   "https://www.timesofisrael.com/liveblog_entry/qatar-condemns-iranian-drone-attack-on-kuwait-as-dangerous-escalation/",
-  "https://www.timesofisrael.com/liveblog_entry/lebanons-central-bank-head-warns-hezbollah-protests-could-affect-economic-stability/"
+  "https://www.timesofisrael.com/liveblog_entry/lebanons-central-bank-head-warns-hezbollah-protests-could-affect-economic-stability/",
+  "https://www.timesofisrael.com/liveblog_entry/ministers-said-to-request-war-of-revival-the-netanyahu-era-name-for-the-conflict-be-changed/"
  ],
  "maariv": [
   "1393456",
@@ -6552,7 +6553,8 @@
   "https://www.haaretz.co.il/news/world/asia/2026-12-14/ty-article-magazine/.premium/000001a2-740e-d04e-adbf-751fe7500000",
   "https://www.haaretz.co.il/gallery/trip/2026-12-14/ty-article-magazine/.premium/000001a2-65ac-d3b7-a5ba-7dbd88cc0000",
   "https://www.haaretz.co.il/gallery/opinion/2026-12-14/ty-article/.premium/000001a2-7419-dfbc-abab-fcbf98bd0000",
-  "https://www.haaretz.co.il/news/politics/2026-12-14/ty-article/000001a2-7476-d04e-adbf-757faa4c0000"
+  "https://www.haaretz.co.il/news/politics/2026-12-14/ty-article/000001a2-7476-d04e-adbf-757faa4c0000",
+  "https://www.haaretz.co.il/gallery/gallery-news/2026-12-14/ty-article/.premium/000001a2-7479-dfbc-abab-fcff71b20000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/politics/article/21968019",
@@ -10071,7 +10073,8 @@
   "https://www.jpost.com/israel-news/defense-news/article-918121",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918131",
   "https://www.jpost.com/israel-news/article-918134",
-  "https://www.jpost.com/israel-news/crime-in-israel/article-918145"
+  "https://www.jpost.com/israel-news/crime-in-israel/article-918145",
+  "https://www.jpost.com/israel-news/defense-news/article-918147"
  ],
  "globes": [
   "1001565252",
@@ -11686,7 +11689,8 @@
   "https://www.calcalistech.com/ctechnews/article/bp81vwjnm",
   "https://www.calcalist.co.il/local_news/article/byyoci6e7x",
   "https://www.calcalist.co.il/calcalistech/article/hjwq98aemg",
-  "https://www.calcalist.co.il/calcalistech/article/bj7w1dtxqe"
+  "https://www.calcalist.co.il/calcalistech/article/bj7w1dtxqe",
+  "https://www.calcalist.co.il/local_news/article/sjybjlgwtgqg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -14050,8 +14054,6 @@
   "https://www.wattan.net/ar/news/504165.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/281889",
-  "https://alquds.com/ar/posts/281894",
   "https://alquds.com/ar/posts/281895",
   "https://alquds.com/ar/posts/281896",
   "https://alquds.com/ar/posts/281900",
@@ -17049,7 +17051,9 @@
   "https://alquds.com/ar/posts/286600",
   "https://alquds.com/ar/posts/286602",
   "https://alquds.com/ar/posts/286603",
-  "https://alquds.com/ar/posts/286606"
+  "https://alquds.com/ar/posts/286606",
+  "https://alquds.com/ar/posts/286608",
+  "https://alquds.com/ar/posts/286609"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
