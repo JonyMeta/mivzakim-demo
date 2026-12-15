@@ -3738,7 +3738,8 @@
   "1398813",
   "1398815",
   "1398816",
-  "1398823"
+  "1398823",
+  "1398837"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -12081,7 +12082,9 @@
   "https://www.calcalist.co.il/local_news/article/h1311tvclql",
   "https://www.calcalist.co.il/market/article/l9s0d8ua7",
   "https://www.calcalist.co.il/local_news/car/article/hkvgrdrg7l",
-  "https://www.calcalist.co.il/shopping/article/b1twawrx7l"
+  "https://www.calcalist.co.il/shopping/article/b1twawrx7l",
+  "https://www.calcalist.co.il/real-estate/article/syibgu0lxl",
+  "https://www.calcalist.co.il/world_news/article/sjsxbuclxe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -12902,7 +12905,8 @@
   "2026-12-15 08:30 רימון עשן הושלך לעבר בניין מגורים בזיכרון יעקב, אישה ושוטר נפצעו ולפי החשד הרקע פלילי",
   "2026-12-15 07:16 בצעד חריג: ועדת החקירה הממלכתית תבקש חומרים שאסף מבקר המדינה על טבח 7.10 וניהול המלחמה",
   "2026-12-15 08:50 תקרית על הקרקע: טיסת אל על מניו יורק לתל אביב בוטלה לאחר שהמטוס פגע במטוס אחר",
-  "2026-12-15 09:48 בן 19 מלוד נעצר בחשד לתקיפת שוטר בהפגנה במוצאי שבת בתל אביב"
+  "2026-12-15 09:48 בן 19 מלוד נעצר בחשד לתקיפת שוטר בהפגנה במוצאי שבת בתל אביב",
+  "2026-12-15 09:53 הרצוג ונשיא העליון עמית דנו על ועדת החקירה הממלכתית: \"חשוב שתבטא מגוון רחב של השקפות\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -14586,8 +14590,6 @@
   "https://www.wattan.net/ar/news/504237.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/282287",
-  "https://alquds.com/ar/posts/282288",
   "https://alquds.com/ar/posts/282289",
   "https://alquds.com/ar/posts/282290",
   "https://alquds.com/ar/posts/282291",
@@ -17585,7 +17587,9 @@
   "https://alquds.com/ar/posts/527604",
   "https://alquds.com/ar/posts/527605",
   "https://alquds.com/ar/posts/527607",
-  "https://alquds.com/ar/posts/527606"
+  "https://alquds.com/ar/posts/527606",
+  "https://alquds.com/ar/posts/527609",
+  "https://alquds.com/ar/posts/527610"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
