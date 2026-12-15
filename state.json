@@ -2658,7 +2658,8 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-says-libermans-ousted-military-secretary-to-stay-in-role-until-his-new-position-is-determined/",
   "https://www.timesofisrael.com/liveblog_entry/us-businessman-marc-rowan-to-receive-genesis-prize-a-pillar-of-the-american-jewish-community/",
   "https://www.timesofisrael.com/liveblog_entry/after-israel-visit-eu-foreign-policy-chief-meets-pa-vice-president-in-ramallah/",
-  "https://www.timesofisrael.com/liveblog_entry/idf-searching-qalqilya-after-gunfire-reported-from-west-bank-city-toward-israeli-security-barrier/"
+  "https://www.timesofisrael.com/liveblog_entry/idf-searching-qalqilya-after-gunfire-reported-from-west-bank-city-toward-israeli-security-barrier/",
+  "https://www.timesofisrael.com/liveblog_entry/visiting-ramallah-eu-top-diplomat-warns-delay-in-palestinian-election-will-impact-future-aid/"
  ],
  "maariv": [
   "1393456",
@@ -12341,9 +12342,10 @@
   "https://www.calcalist.co.il/local_news/car/article/r1y67cax7x",
   "https://www.calcalist.co.il/local_news/article/ryikuccgmx",
   "https://www.calcalist.co.il/real-estate/article/hkfmiaalxg",
-  "https://www.calcalist.co.il/local_news/article/bkbn80aemx"
+  "https://www.calcalist.co.il/local_news/article/bkbn80aemx",
+  "https://www.calcalist.co.il/calcalistech/article/syfd3ccl7g"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -14940,10 +14942,10 @@
   "https://www.wattan.net/ar/news/504294.html",
   "https://www.wattan.net/ar/news/504295.html",
   "https://www.wattan.net/ar/news/504296.html",
-  "https://www.wattan.net/ar/news/504297.html"
+  "https://www.wattan.net/ar/news/504297.html",
+  "https://www.wattan.net/ar/news/504298.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/282525",
   "https://alquds.com/ar/posts/282528",
   "https://alquds.com/ar/posts/282529",
   "https://alquds.com/ar/posts/282530",
@@ -17942,7 +17944,8 @@
   "https://alquds.com/ar/posts/527819",
   "https://alquds.com/ar/posts/527820",
   "https://alquds.com/ar/posts/527821",
-  "https://alquds.com/ar/posts/527822"
+  "https://alquds.com/ar/posts/527822",
+  "https://alquds.com/ar/posts/527825"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
