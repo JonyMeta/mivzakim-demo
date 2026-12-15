@@ -6886,7 +6886,8 @@
   "https://www.haaretz.co.il/gallery/art/2026-12-15/ty-article-magazine/.premium/000001a2-739c-dbc8-adf2-73bddf660000",
   "https://www.haaretz.co.il/news/world/asia/2026-12-15/ty-article-magazine/.premium/000001a2-7919-d2a0-a7f3-7bbd73ce0000",
   "https://www.haaretz.co.il/food/2026-12-15/ty-article-magazine/.premium/000001a2-7535-d04e-adbf-753fdd1e0000",
-  "https://www.haaretz.co.il/food/service/2026-12-15/ty-article-recipe/000001a2-74bb-d28b-abf3-76fbefcc0000"
+  "https://www.haaretz.co.il/food/service/2026-12-15/ty-article-recipe/000001a2-74bb-d28b-abf3-76fbefcc0000",
+  "https://www.haaretz.co.il/gallery/2026-12-15/ty-article-magazine/.premium/000001a2-787a-d61b-a7ef-fa7b237a0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/travel/tourism-news/article/21975193",
@@ -10448,7 +10449,8 @@
   "https://www.jpost.com/israel-news/crime-in-israel/article-918248",
   "https://www.jpost.com/israel-news/culture/article-918252",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918256",
-  "https://www.jpost.com/israel-news/article-918265"
+  "https://www.jpost.com/israel-news/article-918265",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918261"
  ],
  "globes": [
   "1001565252",
@@ -12188,7 +12190,8 @@
   "https://www.calcalistech.com/ctechnews/article/v25or1d0j",
   "https://www.calcalist.co.il/conferences/article/rk9ub56gxx",
   "https://www.calcalist.co.il/conferences/article/bk4hmqpg7g",
-  "https://www.calcalistech.com/ctechnews/article/mko7g1mlo"
+  "https://www.calcalistech.com/ctechnews/article/mko7g1mlo",
+  "https://www.calcalist.co.il/style/article/rjnfzqrgxg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -14736,7 +14739,6 @@
   "https://www.wattan.net/ar/news/504266.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/282383",
   "https://alquds.com/ar/posts/282382",
   "https://alquds.com/ar/posts/282384",
   "https://alquds.com/ar/posts/282386",
@@ -17735,7 +17737,8 @@
   "https://alquds.com/ar/posts/527681",
   "https://alquds.com/ar/posts/527680",
   "https://alquds.com/ar/posts/527683",
-  "https://alquds.com/ar/posts/527682"
+  "https://alquds.com/ar/posts/527682",
+  "https://alquds.com/ar/posts/527685"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -20909,6 +20912,6 @@
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
  "_racha": {
-  "Globes: no pude leer la fuente": 1
+  "Globes: no pude leer la fuente": 2
  }
 }
