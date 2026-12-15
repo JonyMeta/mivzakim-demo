@@ -6863,7 +6863,11 @@
   "https://www.haaretz.co.il/news/world/europe/2026-12-15/ty-article-magazine/.premium/000001a2-74e9-d28b-abf3-76f9a9b70000",
   "https://www.haaretz.co.il/news/politics/2026-12-15/ty-article/000001a2-78e3-d3e4-adb3-fdeb9ebd0000",
   "https://www.haaretz.co.il/gallery/music/2026-12-15/ty-article/.premium/000001a2-78ed-d61b-a7ef-faff57d80000",
-  "https://www.haaretz.co.il/news/law/2026-12-15/ty-article/.premium/000001a2-78d4-d3e4-adb3-fddddcf70000"
+  "https://www.haaretz.co.il/news/law/2026-12-15/ty-article/.premium/000001a2-78d4-d3e4-adb3-fddddcf70000",
+  "https://www.haaretz.co.il/news/politics/2026-12-15/ty-article/.premium/000001a2-78e3-d3e4-adb3-fdeb9ebd0000",
+  "https://www.haaretz.co.il/gallery/television/2026-12-15/ty-article-magazine/.premium/000001a2-73c6-d546-adbb-f3fef7f60000",
+  "https://www.haaretz.co.il/gallery/galleryfriday/badculture/2026-12-15/ty-article-magazine/.highlight/000001a2-78fc-d3e4-adb3-fdfdb8670000",
+  "https://www.haaretz.co.il/sport/other/2026-12-15/ty-article/000001a2-7923-df23-afba-7bffc75b0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/21970241",
@@ -12152,7 +12156,9 @@
   "https://www.calcalist.co.il/article/r1o1woagxg",
   "https://www.calcalist.co.il/calcalistech/article/bjpfetaeqg",
   "https://www.calcalist.co.il/calcalistech/article/skmxgkagqe",
-  "https://www.calcalist.co.il/conferences/article/bkf2tprlxe"
+  "https://www.calcalist.co.il/conferences/article/bkf2tprlxe",
+  "https://www.calcalist.co.il/style/article/rydypfag7g",
+  "https://www.calcalist.co.il/local_news/article/bjb3lyrl7l"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -14691,8 +14697,6 @@
   "https://www.wattan.net/ar/news/504255.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/282356",
-  "https://alquds.com/ar/posts/282357",
   "https://alquds.com/ar/posts/282359",
   "https://alquds.com/ar/posts/282360",
   "https://alquds.com/ar/posts/282361",
@@ -17690,7 +17694,9 @@
   "https://alquds.com/ar/posts/527656",
   "https://alquds.com/ar/posts/527659",
   "https://alquds.com/ar/posts/527657",
-  "https://alquds.com/ar/community/5313"
+  "https://alquds.com/ar/community/5313",
+  "https://alquds.com/ar/posts/527660",
+  "https://alquds.com/ar/posts/527662"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -20325,7 +20331,10 @@
   "https://www.aljazeera.net/?t=1797320346",
   "https://www.aljazeera.net/?t=1797319202",
   "https://www.aljazeera.net/?t=1797322895",
-  "https://www.aljazeera.net/?t=1797317587"
+  "https://www.aljazeera.net/?t=1797317587",
+  "https://www.aljazeera.net/?p=10258454",
+  "https://www.aljazeera.net/?t=1797155788",
+  "https://www.aljazeera.net/?t=1797318118"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -20599,7 +20608,8 @@
   "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html",
   "https://www.nytimes.com/video/world/middleeast/100000011301234/yemen-war-aden-mother-saudi-arabia-houthis.html",
   "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
-  "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html"
+  "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+  "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
