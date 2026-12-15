@@ -12439,7 +12439,8 @@
   "https://www.calcalistech.com/ctechnews/article/wthrzws8o",
   "https://www.calcalist.co.il/market/article/hk7iszk11qx",
   "https://www.calcalist.co.il/market/article/hjuhszy11xg",
-  "https://www.calcalist.co.il/world_news/article/r1pbj1kbxe"
+  "https://www.calcalist.co.il/world_news/article/r1pbj1kbxe",
+  "https://www.calcalist.co.il/world_news/article/rygwvxkw7l"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -15093,7 +15094,6 @@
   "https://www.wattan.net/ar/news/504320.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/282610",
   "https://alquds.com/ar/posts/282611",
   "https://alquds.com/ar/posts/282612",
   "https://alquds.com/ar/posts/282613",
@@ -18092,7 +18092,8 @@
   "https://alquds.com/ar/posts/527921",
   "https://alquds.com/ar/posts/527922",
   "https://alquds.com/ar/posts/527923",
-  "https://alquds.com/ar/posts/527924"
+  "https://alquds.com/ar/posts/527924",
+  "https://alquds.com/ar/posts/527928"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -20858,7 +20859,8 @@
   "https://www.aljazeera.net/?t=1797357814",
   "https://www.aljazeera.net/?t=1797360641",
   "https://www.aljazeera.net/?t=1797349439",
-  "https://www.aljazeera.net/?t=1797365336"
+  "https://www.aljazeera.net/?t=1797365336",
+  "https://www.aljazeera.net/?t=1797360848"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -21395,7 +21397,5 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
