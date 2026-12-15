@@ -1455,7 +1455,8 @@
   "https://www.ynet.co.il/news/article/syoeikremg",
   "https://www.ynet.co.il/news/article/rjsu2yrl7g",
   "https://www.ynet.co.il/news/article/hyn7pkrxmg",
-  "https://www.ynet.co.il/news/article/by8tr90gql"
+  "https://www.ynet.co.il/news/article/by8tr90gql",
+  "https://www.ynet.co.il/news/article/syego5agxg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3780,7 +3781,8 @@
   "1398892",
   "1398899",
   "1398917",
-  "1398924"
+  "1398924",
+  "1398925"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -6876,7 +6878,8 @@
   "https://www.haaretz.co.il/sport/other/2026-12-15/ty-article/000001a2-7923-df23-afba-7bffc75b0000",
   "https://www.haaretz.co.il/gallery/art/2026-12-15/ty-article-magazine/.premium/000001a2-739c-dbc8-adf2-73bddf660000",
   "https://www.haaretz.co.il/news/world/asia/2026-12-15/ty-article-magazine/.premium/000001a2-7919-d2a0-a7f3-7bbd73ce0000",
-  "https://www.haaretz.co.il/food/2026-12-15/ty-article-magazine/.premium/000001a2-7535-d04e-adbf-753fdd1e0000"
+  "https://www.haaretz.co.il/food/2026-12-15/ty-article-magazine/.premium/000001a2-7535-d04e-adbf-753fdd1e0000",
+  "https://www.haaretz.co.il/food/service/2026-12-15/ty-article-recipe/000001a2-74bb-d28b-abf3-76fbefcc0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/food/recipes/article/21974816",
@@ -14711,9 +14714,6 @@
   "https://www.wattan.net/ar/news/504255.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/282365",
-  "https://alquds.com/ar/posts/282366",
-  "https://alquds.com/ar/posts/282367",
   "https://alquds.com/ar/posts/282369",
   "https://alquds.com/ar/posts/282370",
   "https://alquds.com/ar/posts/282372",
@@ -17710,7 +17710,10 @@
   "https://alquds.com/ar/posts/527662",
   "https://alquds.com/ar/posts/527664",
   "https://alquds.com/ar/posts/527663",
-  "https://alquds.com/ar/posts/527665"
+  "https://alquds.com/ar/posts/527665",
+  "https://alquds.com/ar/posts/527672",
+  "https://alquds.com/ar/posts/527673",
+  "https://alquds.com/ar/posts/527675"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -20351,7 +20354,9 @@
   "https://www.aljazeera.net/?t=1797318118",
   "https://www.aljazeera.net/?t=1797284178",
   "https://www.aljazeera.net/?t=1797328468",
-  "https://www.aljazeera.net/?t=1797322692"
+  "https://www.aljazeera.net/?t=1797322692",
+  "https://www.aljazeera.net/?t=1796295310",
+  "https://www.aljazeera.net/?t=1797323649"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -20755,7 +20760,9 @@
   "https://www.cnn.com/2026/12/14/middleeast/syria-arrests-isis-figure-pilot-burned-alive-latam-intl",
   "https://www.cnn.com/2026/12/14/politics/doj-alien-terrorist-court-iraq",
   "https://www.cnn.com/world/video/netanyahu-protests-israel",
-  "https://www.cnn.com/2026/12/15/world/video/isis-member-arrested-leila-gharagozlou-live-121503aseg1-cnni-world-fast"
+  "https://www.cnn.com/2026/12/15/world/video/isis-member-arrested-leila-gharagozlou-live-121503aseg1-cnni-world-fast",
+  "https://www.cnn.com/world/middleeast/gulf-economic-crisis-un-under-secretary-general-spc",
+  "https://www.cnn.com/world/middleeast/kai-fu-lee-ai-doha-forum-spc"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
