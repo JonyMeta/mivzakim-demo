@@ -3706,7 +3706,10 @@
   "1398775",
   "1398779",
   "1398782",
-  "1398787"
+  "1398787",
+  "1398788",
+  "1398789",
+  "1398790"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -6777,9 +6780,6 @@
   "https://www.haaretz.co.il/sport/nba/2026-12-15/ty-article/000001a2-77e2-d2a0-a7f3-7fe6c4210000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/health/article/21971899",
-  "https://www.israelhayom.co.il/lifestyle/relationship/article/21972001",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/21971786",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/21972045",
   "https://www.israelhayom.co.il/tech/tech-news/article/21970553",
   "https://www.israelhayom.co.il/culture/films/article/21971372",
@@ -9776,7 +9776,10 @@
   "https://www.israelhayom.co.il/forreal/paparazzi/article/22067025",
   "https://www.israelhayom.co.il/news/welfare/article/22065570",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22063649",
-  "https://www.israelhayom.co.il/forreal/global/article/22067052"
+  "https://www.israelhayom.co.il/forreal/global/article/22067052",
+  "https://www.israelhayom.co.il/food/restaurant-reviews/article/22061800",
+  "https://www.israelhayom.co.il/food/recipes/article/22036475",
+  "https://www.israelhayom.co.il/opinions/article/22067131"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -14481,7 +14484,8 @@
   "https://www.wattan.net/ar/news/504220.html",
   "https://www.wattan.net/ar/news/504221.html",
   "https://www.wattan.net/ar/news/504222.html",
-  "https://www.wattan.net/ar/news/504223.html"
+  "https://www.wattan.net/ar/news/504223.html",
+  "https://www.wattan.net/ar/news/504224.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/282240",
