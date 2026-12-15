@@ -6889,18 +6889,6 @@
   "https://www.haaretz.co.il/food/service/2026-12-15/ty-article-recipe/000001a2-74bb-d28b-abf3-76fbefcc0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/food/recipes/article/21974816",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/21974295",
-  "https://www.israelhayom.co.il/travel/aviation/article/21974978",
-  "https://www.israelhayom.co.il/news/local/article/21974906",
-  "https://www.israelhayom.co.il/news/local/article/21975018",
-  "https://www.israelhayom.co.il/culture/radio/article/21975035",
-  "https://www.israelhayom.co.il/forreal/localy/article/21974858",
-  "https://www.israelhayom.co.il/tech/tech-news/article/21970272",
-  "https://www.israelhayom.co.il/forreal/localy/article/21973434",
-  "https://www.israelhayom.co.il/news/crime/article/21975292",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/21975380",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/21975186",
   "https://www.israelhayom.co.il/travel/tourism-news/article/21975193",
   "https://www.israelhayom.co.il/news/local/article/21974804",
   "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/21975350",
@@ -9888,7 +9876,19 @@
   "https://www.israelhayom.co.il/tech/tech-news/article/22069312",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22068565",
   "https://www.israelhayom.co.il/news/geopolitics/article/22069255",
-  "https://www.israelhayom.co.il/travel/aviation/article/22069278"
+  "https://www.israelhayom.co.il/travel/aviation/article/22069278",
+  "https://www.israelhayom.co.il/tech/animals/article/22069454",
+  "https://www.israelhayom.co.il/lifestyle/design/article/22069263",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22069121",
+  "https://www.israelhayom.co.il/forreal/localy/article/22069304",
+  "https://www.israelhayom.co.il/culture/music/article/22069411",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22069654",
+  "https://www.israelhayom.co.il/culture/music/article/22069678",
+  "https://www.israelhayom.co.il/news/article/22068771",
+  "https://www.israelhayom.co.il/news/environment/article/22069510",
+  "https://www.israelhayom.co.il/news/politics/article/22069641",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22069794",
+  "https://www.israelhayom.co.il/forreal/localy/article/22069652"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -12185,9 +12185,12 @@
   "https://www.calcalist.co.il/local_news/article/bjb3lyrl7l",
   "https://www.calcalist.co.il/market/article/k5v1vr4ty",
   "https://www.calcalist.co.il/local_news/article/by0gl50lqe",
-  "https://www.calcalistech.com/ctechnews/article/v25or1d0j"
+  "https://www.calcalistech.com/ctechnews/article/v25or1d0j",
+  "https://www.calcalist.co.il/conferences/article/rk9ub56gxx",
+  "https://www.calcalist.co.il/conferences/article/bk4hmqpg7g",
+  "https://www.calcalistech.com/ctechnews/article/mko7g1mlo"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -13019,7 +13022,8 @@
   "2026-12-15 10:38 שר המשפטים הנכנס פורר: מערכת המשפט זקוקה לרפורמה - אבל למען האזרח ולא למען הממשלה",
   "2026-12-15 11:52 צה\"ל: פלסטיני המזוהה עם חמאס התמוטט לאחר שנעצר בשכם, האירוע מתוחקר",
   "2026-12-15 12:49 בעקבות פגיעת מנוף: מרפסת קרסה בבית שמש, פצוע קשה מאוד במקום",
-  "2026-12-15 12:49 אחרי איזנקוט: גם שר הביטחון ליברמן הדיח את מזכירו הצבאי"
+  "2026-12-15 12:49 אחרי איזנקוט: גם שר הביטחון ליברמן הדיח את מזכירו הצבאי",
+  "2026-12-15 12:25 שורד השבי אור לוי על הקמת ועדת החקירה: 3 שנים מאוחר מדי, היה מי שרצה להעלים את הנתונים"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -13690,7 +13694,8 @@
   "https://www.sadanews.ps/news/361906.html",
   "https://www.sadanews.ps/business/361910.html",
   "https://www.sadanews.ps/news/361914.html",
-  "https://www.sadanews.ps/news/361925.html"
+  "https://www.sadanews.ps/news/361925.html",
+  "https://www.sadanews.ps/news/361929.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -20903,5 +20908,7 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {}
+ "_racha": {
+  "Globes: no pude leer la fuente": 1
+ }
 }
