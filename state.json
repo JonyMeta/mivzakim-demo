@@ -3866,7 +3866,8 @@
   "1399059",
   "1399060",
   "1399068",
-  "1399070"
+  "1399070",
+  "1399083"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -6994,10 +6995,6 @@
   "https://www.haaretz.co.il/news/world/europe/2026-12-15/ty-article/.premium/000001a2-7a7a-d739-a1af-fb7b05b30000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/internet-culture/article/21978432",
-  "https://www.israelhayom.co.il/weather/article/21978418",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/21978296",
-  "https://www.israelhayom.co.il/tech/tech-news/article/21978533",
   "https://www.israelhayom.co.il/sport/world-basketball/article/21978521",
   "https://www.israelhayom.co.il/desk-technology/article/21978519",
   "https://www.israelhayom.co.il/culture/tv/article/21978489",
@@ -9993,7 +9990,11 @@
   "https://www.israelhayom.co.il/business/article/22072858",
   "https://www.israelhayom.co.il/news/law/article/22073111",
   "https://www.israelhayom.co.il/lifestyle/beauty/article/22073113",
-  "https://www.israelhayom.co.il/business/article/22073194"
+  "https://www.israelhayom.co.il/business/article/22073194",
+  "https://www.israelhayom.co.il/lifestyle/beauty/article/22073127",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22073109",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22073225",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22073292"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -12366,7 +12367,8 @@
   "https://www.calcalist.co.il/real-estate/article/hkfmiaalxg",
   "https://www.calcalist.co.il/local_news/article/bkbn80aemx",
   "https://www.calcalist.co.il/calcalistech/article/syfd3ccl7g",
-  "https://www.calcalist.co.il/local_news/article/s1odxcclxx"
+  "https://www.calcalist.co.il/local_news/article/s1odxcclxx",
+  "https://www.calcalist.co.il/world_news/article/rkoezkjbme"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -21228,7 +21230,5 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
