@@ -6756,7 +6756,19 @@
   "https://www.haaretz.co.il/opinions/editorial-articles/2026-12-15/ty-article-opinion/000001a2-758f-d2a0-a7f3-7faf2a8f0000",
   "https://www.haaretz.co.il/opinions/caricatures/2026-12-15/ty-article-opinion/000001a2-7600-d2a0-a7f3-7fa473cd0000",
   "https://www.haaretz.co.il/news/dailynews/2026-12-15/ty-article-live/000001a2-7694-d28b-abf3-76d46fd10000",
-  "https://www.haaretz.co.il/news/local/2026-12-15/ty-article/000001a2-76ad-d28b-abf3-76fd9da70000"
+  "https://www.haaretz.co.il/news/local/2026-12-15/ty-article/000001a2-76ad-d28b-abf3-76fd9da70000",
+  "https://www.haaretz.co.il/health/nutrition/2026-12-15/ty-article/.premium/000001a2-4b2c-d1ea-abaa-cb7d1e3d0000",
+  "https://www.haaretz.co.il/opinions/2026-12-15/ty-article-opinion/.premium/000001a2-75a6-d04e-adbf-75bf6e2c0000",
+  "https://www.haaretz.co.il/opinions/2026-12-15/ty-article-opinion/.premium/000001a2-742b-d2a0-a7f3-7fafcd6a0000",
+  "https://www.haaretz.co.il/opinions/2026-12-15/ty-article-opinion/.highlight/000001a2-759b-d2a0-a7f3-7fbfaaad0000",
+  "https://www.haaretz.co.il/gallery/television/guide/2026-12-15/ty-article/.premium/000001a2-7473-d69b-ada3-fdf34e7a0005",
+  "https://www.haaretz.co.il/news/politi/2026-12-15/ty-article/.premium/000001a2-7547-df23-afba-7fff82200000",
+  "https://www.haaretz.co.il/news/politics/2026-12-15/ty-article-magazine/.premium/000001a2-7596-d04e-adbf-759f131c0000",
+  "https://www.haaretz.co.il/news/education/2026-12-15/ty-article/.premium/000001a2-74c5-d04e-adbf-75dfc2050000",
+  "https://www.haaretz.co.il/news/world/middle-east/2026-12-15/ty-article/.premium/000001a2-762e-df23-afba-7efe9bd20000",
+  "https://www.haaretz.co.il/news/magazine/2026-12-15/ty-article-magazine/.premium/000001a2-6eec-de6e-a7a2-ffeed8e20000",
+  "https://www.haaretz.co.il/news/politi/2026-12-15/ty-article-magazine/.premium/000001a2-7544-df23-afba-7ffc54370000",
+  "https://www.haaretz.co.il/science/2026-12-15/ty-article/.premium/000001a2-761a-de8a-abe2-7e1a84e50000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/forreal/localy/article/21971875",
@@ -10308,7 +10320,8 @@
   "https://www.jpost.com/israel-news/culture/article-918212",
   "https://www.jpost.com/israel-news/culture/article-918213",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918215",
-  "https://www.jpost.com/israel-news/article-918218"
+  "https://www.jpost.com/israel-news/article-918218",
+  "https://www.jpost.com/israel-news/article-918216"
  ],
  "globes": [
   "1001565252",
@@ -10927,7 +10940,10 @@
   "1001567477",
   "1001567476",
   "1001567423",
-  "1001567444"
+  "1001567444",
+  "1001567408",
+  "1001567438",
+  "1001567448"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -11980,7 +11996,10 @@
   "https://www.calcalist.co.il/local_news/article/hkpukptgxe",
   "https://www.calcalist.co.il/calcalistech/article/bjchqaagmx",
   "https://www.calcalist.co.il/world_news/article/byybnvmragxl",
-  "https://www.calcalist.co.il/market/article/syhknaagql"
+  "https://www.calcalist.co.il/market/article/syhknaagql",
+  "https://www.calcalist.co.il/local_news/article/sydztcalqe",
+  "https://www.calcalist.co.il/market/article/r1zc5otx7e",
+  "https://www.calcalist.co.il/shopping/article/hjnqvs6xqx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -20553,6 +20572,7 @@
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
  "_racha": {
-  "Al-Quds: no pude leer la fuente": 4
+  "Israel Hayom: no pude leer la fuente": 1,
+  "Al-Quds: no pude leer la fuente": 5
  }
 }
