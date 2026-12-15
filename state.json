@@ -1442,7 +1442,9 @@
   "https://www.ynet.co.il/news/article/bkbr700rxxe",
   "https://www.ynet.co.il/news/article/rk617d0emx",
   "https://www.ynet.co.il/news/article/r1uvd000eql",
-  "https://www.ynet.co.il/news/article/s111gku0gqx"
+  "https://www.ynet.co.il/news/article/s111gku0gqx",
+  "https://www.ynet.co.il/news/article/syklc000x7x",
+  "https://www.ynet.co.il/news/article/hk2112oaxxl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2592,7 +2594,8 @@
   "https://www.timesofisrael.com/liveblog_entry/three-reported-injured-in-jfk-plane-collision/",
   "https://www.timesofisrael.com/liveblog_entry/more-laws-repealing-previous-governments-moves-coming-minister-says/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-sacks-scandal-plagued-netanyahu-aide-braverman-from-pms-office/",
-  "https://www.timesofisrael.com/liveblog_entry/pa-says-man-killed-after-beating-by-israeli-troops-in-nablus-camp/"
+  "https://www.timesofisrael.com/liveblog_entry/pa-says-man-killed-after-beating-by-israeli-troops-in-nablus-camp/",
+  "https://www.timesofisrael.com/liveblog_entry/el-al-confirms-plane-backed-into-delta-aircraft-grounding-flight-to-tel-aviv/"
  ],
  "maariv": [
   "1393456",
@@ -3745,7 +3748,8 @@
   "1398841",
   "1398842",
   "1398851",
-  "1398852"
+  "1398852",
+  "1398856"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -6825,7 +6829,8 @@
   "https://www.haaretz.co.il/news/politics/2026-12-15/ty-article/.premium/000001a2-78b7-d04e-adbf-79bf51960000",
   "https://www.haaretz.co.il/news/law/2026-12-15/ty-article/.premium/000001a2-789a-d04e-adbf-799bb2de0000",
   "https://www.haaretz.co.il/news/world/america/2026-12-15/ty-article/.premium/000001a2-78aa-d2a0-a7f3-7bae51050000",
-  "https://www.haaretz.co.il/family/2026-12-15/ty-article/.premium/000001a2-6f3c-daf6-a1ab-6fbe3bec0000"
+  "https://www.haaretz.co.il/family/2026-12-15/ty-article/.premium/000001a2-6f3c-daf6-a1ab-6fbe3bec0000",
+  "https://www.haaretz.co.il/news/law/2026-12-15/ty-article/000001a2-78d4-d3e4-adb3-fddddcf70000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/lifestyle/design/article/21972616",
@@ -12103,7 +12108,7 @@
   "https://www.calcalist.co.il/local_news/article/r1wjl00ceqx",
   "https://www.calcalist.co.il/style/article/bjlcvorxxl"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -14611,7 +14616,8 @@
   "https://www.wattan.net/ar/news/504235.html",
   "https://www.wattan.net/ar/news/504236.html",
   "https://www.wattan.net/ar/news/504237.html",
-  "https://www.wattan.net/ar/news/504239.html"
+  "https://www.wattan.net/ar/news/504239.html",
+  "https://www.wattan.net/ar/news/504240.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/282298",
