@@ -1496,7 +1496,8 @@
   "https://www.ynet.co.il/news/article/rkb6hm1bqe",
   "https://www.ynet.co.il/news/article/s1bsvqyzqx",
   "https://www.ynet.co.il/news/article/sjdui7kw7x",
-  "https://www.ynet.co.il/news/article/h1p8a7ywmx"
+  "https://www.ynet.co.il/news/article/h1p8a7ywmx",
+  "https://www.ynet.co.il/news/article/hj4bynjbxx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7047,7 +7048,9 @@
   "https://www.haaretz.co.il/news/politics/2026-12-15/ty-article/000001a2-7b53-df23-afba-7bff17880000",
   "https://www.haaretz.co.il/news/world/america/2026-12-15/ty-article/.premium/000001a2-7b69-d61b-a7ef-fb7b99700000",
   "https://www.haaretz.co.il/sport/basketball/2026-12-15/ty-article/000001a2-7b96-df23-afba-7bfe606e0000",
-  "https://www.haaretz.co.il/sport/world-soccer/2026-12-15/ty-article/000001a2-7b8e-df23-afba-7bfeac090000"
+  "https://www.haaretz.co.il/sport/world-soccer/2026-12-15/ty-article/000001a2-7b8e-df23-afba-7bfeac090000",
+  "https://www.haaretz.co.il/opinions/caricatures/2026-12-16/ty-article-opinion/000001a2-7b11-d2a0-a7f3-7bb5e6650000",
+  "https://www.haaretz.co.il/opinions/editorial-articles/2026-12-16/ty-article-opinion/000001a2-7afa-d04e-adbf-7bfbb7680000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/travel/tourism-news/article/21979971",
@@ -21433,5 +21436,7 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
