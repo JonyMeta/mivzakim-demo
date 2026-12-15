@@ -1468,7 +1468,8 @@
   "https://www.ynet.co.il/news/article/syg1l2aexl",
   "https://www.ynet.co.il/news/article/bkkowh0eqg",
   "https://www.ynet.co.il/news/article/hjhu9naexe",
-  "https://www.ynet.co.il/news/article/sjwdohcgxe"
+  "https://www.ynet.co.il/news/article/sjwdohcgxe",
+  "https://www.ynet.co.il/news/article/skcon30l7g"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3814,7 +3815,8 @@
   "1398966",
   "1398969",
   "1398971",
-  "1398973"
+  "1398973",
+  "1398996"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -6926,9 +6928,6 @@
   "https://www.haaretz.co.il/food/2026-12-15/ty-article-magazine/.premium/000001a2-7936-d3e4-adb3-fdff3e820000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/local/article/21976731",
-  "https://www.israelhayom.co.il/sport/other-sports/article/21976491",
-  "https://www.israelhayom.co.il/tech/space/article/21976724",
   "https://www.israelhayom.co.il/news/local/article/21976843",
   "https://www.israelhayom.co.il/news/local/article/21976906",
   "https://www.israelhayom.co.il/sport/world-basketball/article/21976926",
@@ -9925,7 +9924,10 @@
   "https://www.israelhayom.co.il/culture/tv/article/22070149",
   "https://www.israelhayom.co.il/news/local/article/22070775",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22070687",
-  "https://www.israelhayom.co.il/magazine/shishabat/article/22065280"
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22065280",
+  "https://www.israelhayom.co.il/sport/offside/article/22070818",
+  "https://www.israelhayom.co.il/travel/aviation/article/22070764",
+  "https://www.israelhayom.co.il/culture/music/article/22070865"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -10493,7 +10495,8 @@
   "https://www.jpost.com/israel-news/article-918250",
   "https://www.jpost.com/israel-news/defense-news/article-918278",
   "https://www.jpost.com/israel-news/crime-in-israel/article-918279",
-  "https://www.jpost.com/israel-news/article-918282"
+  "https://www.jpost.com/israel-news/article-918282",
+  "https://www.jpost.com/israel-news/sports/article-918285"
  ],
  "globes": [
   "1001565252",
@@ -12250,7 +12253,8 @@
   "https://www.calcalist.co.il/local_news/article/hyxvg3ae7l",
   "https://www.calcalist.co.il/local_news/article/s195cicx7x",
   "https://www.calcalist.co.il/style/article/sjmg92rl7x",
-  "https://www.calcalist.co.il/local_news/article/hjh0530eml"
+  "https://www.calcalist.co.il/local_news/article/hjh0530eml",
+  "https://www.calcalist.co.il/calcalistech/article/sk1xlwrxml"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -13092,7 +13096,8 @@
   "2026-12-15 14:02 בן 14 במצב בינוני לאחר שנדקר בקטטה בבית ספר בלוד, החשוד בדקירה נעצר",
   "2026-12-15 14:02 בן 14 נפצע בינוני מדקירה בקטטה בבית ספר בלוד, חשוד נעצר",
   "2026-12-15 14:26 שני חשודים בשנות ה-20 לחייהם יואשמו בעבירות מין והתעללות בקטין מאז שהיה בן 3 ועד גיל 11",
-  "2026-12-15 14:50 ח\"כ אלי כהן מהליכוד לכאן חדשות ברשת ב': אם יקראו לי לוועדת החקירה - אגיע"
+  "2026-12-15 14:50 ח\"כ אלי כהן מהליכוד לכאן חדשות ברשת ב': אם יקראו לי לוועדת החקירה - אגיע",
+  "2026-12-15 15:16 הליכוד לא צפוי להחרים את ועדת החקירה הממלכתית, נתניהו עשוי לדרוש שעדותו תועבר בשידור חי"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -20493,7 +20498,8 @@
   "https://www.aljazeera.net/?t=1797324886",
   "https://www.aljazeera.net/?t=1797337446",
   "https://www.aljazeera.net/?t=1797309969",
-  "https://www.aljazeera.net/?t=1797333612"
+  "https://www.aljazeera.net/?t=1797333612",
+  "https://www.aljazeera.net/?t=1797337236"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
