@@ -1430,7 +1430,9 @@
   "https://www.ynet.co.il/news/article/sygwh40e7x",
   "https://www.ynet.co.il/news/article/h1fsssreqe",
   "https://www.ynet.co.il/news/article/ryy7wuaeqx",
-  "https://www.ynet.co.il/news/article/h1ll9lcl7g"
+  "https://www.ynet.co.il/news/article/h1ll9lcl7g",
+  "https://www.ynet.co.il/news/article/byaf08axxl",
+  "https://www.ynet.co.il/news/article/rjuvc8ax7l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -10971,7 +10973,8 @@
   "1001567487",
   "1001567474",
   "1001566706",
-  "1001567434"
+  "1001567434",
+  "1001567412"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -12037,7 +12040,8 @@
   "https://www.calcalist.co.il/style/article/rjh6pdal7g",
   "https://www.calcalist.co.il/local_news/article/s1yhjbrgqx",
   "https://www.calcalist.co.il/calcalistech/article/bjsvj8agql",
-  "https://www.calcalist.co.il/calcalistech/article/sjmhv80lml"
+  "https://www.calcalist.co.il/calcalistech/article/sjmhv80lml",
+  "https://www.calcalist.co.il/calcalistech/article/hkmlaureqg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -13502,7 +13506,8 @@
   "https://www.sadanews.ps/business/361753.html",
   "https://www.sadanews.ps/news/361757.html",
   "https://www.sadanews.ps/news/361761.html",
-  "https://www.sadanews.ps/news/361765.html"
+  "https://www.sadanews.ps/news/361765.html",
+  "https://www.sadanews.ps/news/361769.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -14514,7 +14519,9 @@
   "https://www.wattan.net/ar/news/504227.html",
   "https://www.wattan.net/ar/news/504228.html",
   "https://www.wattan.net/ar/news/504229.html",
-  "https://www.wattan.net/ar/news/504230.html"
+  "https://www.wattan.net/ar/news/504230.html",
+  "https://www.wattan.net/ar/news/504231.html",
+  "https://www.wattan.net/ar/news/504232.html"
  ],
  "alquds": [
   "https://alquds.com/ar/community/5017",
@@ -20115,7 +20122,10 @@
   "https://www.aljazeera.net/?t=1797309564",
   "https://www.aljazeera.net/?t=1797310189",
   "https://www.aljazeera.net/?t=1797314004",
-  "https://www.aljazeera.net/?t=1797310709"
+  "https://www.aljazeera.net/?t=1797310709",
+  "https://www.aljazeera.net/?t=1797313773",
+  "https://www.aljazeera.net/?t=1796822720",
+  "https://www.aljazeera.net/?t=1797238795"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
