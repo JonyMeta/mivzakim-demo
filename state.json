@@ -1459,7 +1459,8 @@
   "https://www.ynet.co.il/news/article/syego5agxg",
   "https://www.ynet.co.il/news/article/rysff50gqg",
   "https://www.ynet.co.il/news/article/h1c7950exx",
-  "https://www.ynet.co.il/news/article/r1n11jqcg7l"
+  "https://www.ynet.co.il/news/article/r1n11jqcg7l",
+  "https://www.ynet.co.il/news/article/hkppq9reqg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2619,7 +2620,8 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-probing-death-of-detained-nablus-hamas-suspect-following-sudden-collapse/",
   "https://www.timesofisrael.com/liveblog_entry/kallas-says-eu-and-israel-can-have-a-new-start-welcomes-shift-from-extremist-policies/",
   "https://www.timesofisrael.com/liveblog_entry/knesset-speaker-top-judge-discuss-need-for-broad-public-trust-in-october-7-inquiry/",
-  "https://www.timesofisrael.com/liveblog_entry/new-treasury-chief-meets-central-bank-head-to-talk-fiscal-cooperation/"
+  "https://www.timesofisrael.com/liveblog_entry/new-treasury-chief-meets-central-bank-head-to-talk-fiscal-cooperation/",
+  "https://www.timesofisrael.com/liveblog_entry/extradited-mob-boss-hiya-set-to-be-indicted-for-attempted-hit-on-gangland-nemesis/"
  ],
  "maariv": [
   "1393456",
@@ -3786,7 +3788,8 @@
   "1398917",
   "1398924",
   "1398925",
-  "1398933"
+  "1398933",
+  "1398934"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10444,7 +10447,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918245",
   "https://www.jpost.com/israel-news/crime-in-israel/article-918248",
   "https://www.jpost.com/israel-news/culture/article-918252",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918256"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918256",
+  "https://www.jpost.com/israel-news/article-918265"
  ],
  "globes": [
   "1001565252",
@@ -11089,7 +11093,8 @@
   "1001567510",
   "1001567513",
   "1001567392",
-  "1001567509"
+  "1001567509",
+  "1001567517"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -12182,7 +12187,7 @@
   "https://www.calcalist.co.il/local_news/article/by0gl50lqe",
   "https://www.calcalistech.com/ctechnews/article/v25or1d0j"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -13012,7 +13017,9 @@
   "2026-12-15 11:18 לפיד לשרת החוץ של האיחוד האירופי: מי שחושב שישראל מדינת אפרטהייד - בוא לבקר אותנו",
   "2026-12-15 11:19 שרת החוץ של האיחוד האירופי קאלאס ללפיד: \"יש הזדמנות לפתוח שלב חדש ביחסים\"",
   "2026-12-15 10:38 שר המשפטים הנכנס פורר: מערכת המשפט זקוקה לרפורמה - אבל למען האזרח ולא למען הממשלה",
-  "2026-12-15 11:52 צה\"ל: פלסטיני המזוהה עם חמאס התמוטט לאחר שנעצר בשכם, האירוע מתוחקר"
+  "2026-12-15 11:52 צה\"ל: פלסטיני המזוהה עם חמאס התמוטט לאחר שנעצר בשכם, האירוע מתוחקר",
+  "2026-12-15 12:49 בעקבות פגיעת מנוף: מרפסת קרסה בבית שמש, פצוע קשה מאוד במקום",
+  "2026-12-15 12:49 אחרי איזנקוט: גם שר הביטחון ליברמן הדיח את מזכירו הצבאי"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -14719,7 +14726,9 @@
   "https://www.wattan.net/ar/news/504254.html",
   "https://www.wattan.net/ar/news/504255.html",
   "https://www.wattan.net/ar/news/504263.html",
-  "https://www.wattan.net/ar/news/504264.html"
+  "https://www.wattan.net/ar/news/504264.html",
+  "https://www.wattan.net/ar/news/504265.html",
+  "https://www.wattan.net/ar/news/504266.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/282383",
