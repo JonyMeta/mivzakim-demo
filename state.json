@@ -1460,7 +1460,8 @@
   "https://www.ynet.co.il/news/article/rysff50gqg",
   "https://www.ynet.co.il/news/article/h1c7950exx",
   "https://www.ynet.co.il/news/article/r1n11jqcg7l",
-  "https://www.ynet.co.il/news/article/hkppq9reqg"
+  "https://www.ynet.co.il/news/article/hkppq9reqg",
+  "https://www.ynet.co.il/news/article/sjrpksclmx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2621,7 +2622,8 @@
   "https://www.timesofisrael.com/liveblog_entry/kallas-says-eu-and-israel-can-have-a-new-start-welcomes-shift-from-extremist-policies/",
   "https://www.timesofisrael.com/liveblog_entry/knesset-speaker-top-judge-discuss-need-for-broad-public-trust-in-october-7-inquiry/",
   "https://www.timesofisrael.com/liveblog_entry/new-treasury-chief-meets-central-bank-head-to-talk-fiscal-cooperation/",
-  "https://www.timesofisrael.com/liveblog_entry/extradited-mob-boss-hiya-set-to-be-indicted-for-attempted-hit-on-gangland-nemesis/"
+  "https://www.timesofisrael.com/liveblog_entry/extradited-mob-boss-hiya-set-to-be-indicted-for-attempted-hit-on-gangland-nemesis/",
+  "https://www.timesofisrael.com/liveblog_entry/one-injured-in-beit-shemesh-balcony-collapse/"
  ],
  "maariv": [
   "1393456",
@@ -3789,7 +3791,8 @@
   "1398924",
   "1398925",
   "1398933",
-  "1398934"
+  "1398934",
+  "1398942"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11096,7 +11099,8 @@
   "1001567513",
   "1001567392",
   "1001567509",
-  "1001567517"
+  "1001567517",
+  "1001567520"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -12191,7 +12195,8 @@
   "https://www.calcalist.co.il/conferences/article/rk9ub56gxx",
   "https://www.calcalist.co.il/conferences/article/bk4hmqpg7g",
   "https://www.calcalistech.com/ctechnews/article/mko7g1mlo",
-  "https://www.calcalist.co.il/style/article/rjnfzqrgxg"
+  "https://www.calcalist.co.il/style/article/rjnfzqrgxg",
+  "https://www.calcalist.co.il/market/article/hkfmys0g7x"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -20381,7 +20386,9 @@
   "https://www.aljazeera.net/?t=1797328468",
   "https://www.aljazeera.net/?t=1797322692",
   "https://www.aljazeera.net/?t=1796295310",
-  "https://www.aljazeera.net/?t=1797323649"
+  "https://www.aljazeera.net/?t=1797323649",
+  "https://www.aljazeera.net/?t=1797329330",
+  "https://www.aljazeera.net/?t=1797324092"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -20911,7 +20918,5 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {
-  "Globes: no pude leer la fuente": 2
- }
+ "_racha": {}
 }
