@@ -7044,8 +7044,6 @@
   "https://www.haaretz.co.il/news/world/america/2026-12-15/ty-article/.premium/000001a2-7b69-d61b-a7ef-fb7b99700000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/offside/article/21978793",
-  "https://www.israelhayom.co.il/forreal/localy/article/21976636",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/21979503",
   "https://www.israelhayom.co.il/news/law/article/21979570",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/21979338",
@@ -10043,7 +10041,9 @@
   "https://www.israelhayom.co.il/news/politics/article/21896674",
   "https://www.israelhayom.co.il/health/article/22074864",
   "https://www.israelhayom.co.il/news/geopolitics/article/21896673",
-  "https://www.israelhayom.co.il/forreal/15_minutes/article/22074873"
+  "https://www.israelhayom.co.il/forreal/15_minutes/article/22074873",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22072717",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22074648"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -21413,5 +21413,7 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
