@@ -7046,9 +7046,6 @@
   "https://www.haaretz.co.il/news/world/america/2026-12-15/ty-article/.premium/000001a2-7b69-d61b-a7ef-fb7b99700000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/lifestyle/relationship/article/21979503",
-  "https://www.israelhayom.co.il/news/law/article/21979570",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/21979338",
   "https://www.israelhayom.co.il/culture/tv/article/21979556",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/21979690",
   "https://www.israelhayom.co.il/lifestyle/fashion/article/21979861",
@@ -10045,7 +10042,10 @@
   "https://www.israelhayom.co.il/news/geopolitics/article/21896673",
   "https://www.israelhayom.co.il/forreal/15_minutes/article/22074873",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22072717",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22074648"
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22074648",
+  "https://www.israelhayom.co.il/news/education/article/22074940",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22075121",
+  "https://www.israelhayom.co.il/horoscopes/aries/article/22039962"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -20878,7 +20878,12 @@
   "https://www.aljazeera.net/?t=1797250933",
   "https://www.aljazeera.net/?t=1797352412",
   "https://www.aljazeera.net/?t=1797363192",
-  "https://www.aljazeera.net/?t=1797365341"
+  "https://www.aljazeera.net/?t=1797365341",
+  "https://www.aljazeera.net/?t=1797365289",
+  "https://www.aljazeera.net/?t=1797363449",
+  "https://www.aljazeera.net/?t=1797364420",
+  "https://www.aljazeera.net/?t=1797364442",
+  "https://www.aljazeera.net/?t=1797354360"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
