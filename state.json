@@ -2662,7 +2662,8 @@
   "https://www.timesofisrael.com/liveblog_entry/visiting-ramallah-eu-top-diplomat-warns-delay-in-palestinian-election-will-impact-future-aid/",
   "https://www.timesofisrael.com/liveblog_entry/uae-ambassador-meets-knesset-speaker-series-of-ministers-in-jerusalem/",
   "https://www.timesofisrael.com/liveblog_entry/russias-deputy-fm-discusses-developing-bilateral-ties-with-israeli-ambassador/",
-  "https://www.timesofisrael.com/liveblog_entry/trump-ill-likely-meet-great-warrior-eisenkot-next-week-he-will-not-allow-iran-to-have-a-nuclear-weapon/"
+  "https://www.timesofisrael.com/liveblog_entry/trump-ill-likely-meet-great-warrior-eisenkot-next-week-he-will-not-allow-iran-to-have-a-nuclear-weapon/",
+  "https://www.timesofisrael.com/liveblog_entry/your-f-35s-are-all-set-to-go-trump-tells-erdogan-reiterating-imminent-deal/"
  ],
  "maariv": [
   "1393456",
@@ -3857,7 +3858,9 @@
   "1399055",
   "1399058",
   "1399059",
-  "1399060"
+  "1399060",
+  "1399068",
+  "1399070"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11224,7 +11227,8 @@
   "1001567546",
   "1001567598",
   "1001567544",
-  "1001567550"
+  "1001567550",
+  "1001567653"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -12348,7 +12352,8 @@
   "https://www.calcalist.co.il/local_news/article/ryikuccgmx",
   "https://www.calcalist.co.il/real-estate/article/hkfmiaalxg",
   "https://www.calcalist.co.il/local_news/article/bkbn80aemx",
-  "https://www.calcalist.co.il/calcalistech/article/syfd3ccl7g"
+  "https://www.calcalist.co.il/calcalistech/article/syfd3ccl7g",
+  "https://www.calcalist.co.il/local_news/article/s1odxcclxx"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -21196,7 +21201,5 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
