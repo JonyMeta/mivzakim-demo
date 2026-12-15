@@ -2558,7 +2558,9 @@
   "https://www.timesofisrael.com/liveblog_entry/first-responders-rescue-6-people-from-burning-jerusalem-high-rise-unclear-how-many-still-trapped/",
   "https://www.timesofisrael.com/liveblog_entry/medics-say-70-year-old-woman-in-critical-condition-after-being-rescued-from-jerusalem-building-fire/",
   "https://www.timesofisrael.com/liveblog_entry/turkey-pleased-with-progressed-on-f-35-sale-erdogan-tells-trump/",
-  "https://www.timesofisrael.com/liveblog_entry/mda-says-man-in-serious-condition-after-inhaling-smoke-in-jerusalem-high-rise-blaze/"
+  "https://www.timesofisrael.com/liveblog_entry/mda-says-man-in-serious-condition-after-inhaling-smoke-in-jerusalem-high-rise-blaze/",
+  "https://www.timesofisrael.com/liveblog_entry/fire-service-says-blaze-at-jerusalem-high-rise-now-under-control-53-people-rescued/",
+  "https://www.timesofisrael.com/liveblog_entry/saudi-led-coalition-says-it-downed-houthi-missile-launched-toward-riyadh-2/"
  ],
  "maariv": [
   "1393456",
@@ -14425,7 +14427,6 @@
   "https://www.wattan.net/ar/news/504220.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/282217",
   "https://alquds.com/ar/posts/282218",
   "https://alquds.com/ar/posts/282219",
   "https://alquds.com/ar/posts/282220",
@@ -17424,7 +17425,8 @@
   "https://alquds.com/ar/posts/286884",
   "https://alquds.com/ar/posts/286885",
   "https://alquds.com/ar/posts/286886",
-  "https://alquds.com/ar/posts/286887"
+  "https://alquds.com/ar/posts/286887",
+  "https://alquds.com/ar/posts/286892"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -20522,5 +20524,7 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
