@@ -1466,7 +1466,8 @@
   "https://www.ynet.co.il/news/article/r1pnborexg",
   "https://www.ynet.co.il/news/article/bjri3sremg",
   "https://www.ynet.co.il/news/article/syg1l2aexl",
-  "https://www.ynet.co.il/news/article/bkkowh0eqg"
+  "https://www.ynet.co.il/news/article/bkkowh0eqg",
+  "https://www.ynet.co.il/news/article/hjhu9naexe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -6922,11 +6923,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-15/ty-article/.premium/000001a2-7956-de8a-abe2-795664c40000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/lifestyle/design/article/21976552",
-  "https://www.israelhayom.co.il/tech/how-to/article/21976578",
-  "https://www.israelhayom.co.il/news/politics/article/21976541",
-  "https://www.israelhayom.co.il/culture/tv/article/21976687",
-  "https://www.israelhayom.co.il/news/politics/article/21976664",
   "https://www.israelhayom.co.il/news/local/article/21976731",
   "https://www.israelhayom.co.il/sport/other-sports/article/21976491",
   "https://www.israelhayom.co.il/tech/space/article/21976724",
@@ -9921,7 +9917,12 @@
   "https://www.israelhayom.co.il/culture/tv/article/22070520",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22064375",
   "https://www.israelhayom.co.il/business/real-estate/article/22069284",
-  "https://www.israelhayom.co.il/food/recommendations/article/22061238"
+  "https://www.israelhayom.co.il/food/recommendations/article/22061238",
+  "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22059776",
+  "https://www.israelhayom.co.il/culture/tv/article/22070149",
+  "https://www.israelhayom.co.il/news/local/article/22070775",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22070687",
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22065280"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13085,7 +13086,8 @@
   "2026-12-15 13:53 שר התרבות קריב ביטל את טקס פרסי הקולנוע שיזם קודמו",
   "2026-12-15 14:02 בן 14 במצב בינוני לאחר שנדקר בקטטה בבית ספר בלוד, החשוד בדקירה נעצר",
   "2026-12-15 14:02 בן 14 נפצע בינוני מדקירה בקטטה בבית ספר בלוד, חשוד נעצר",
-  "2026-12-15 14:26 שני חשודים בשנות ה-20 לחייהם יואשמו בעבירות מין והתעללות בקטין מאז שהיה בן 3 ועד גיל 11"
+  "2026-12-15 14:26 שני חשודים בשנות ה-20 לחייהם יואשמו בעבירות מין והתעללות בקטין מאז שהיה בן 3 ועד גיל 11",
+  "2026-12-15 14:50 ח\"כ אלי כהן מהליכוד לכאן חדשות ברשת ב': אם יקראו לי לוועדת החקירה - אגיע"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -13761,7 +13763,8 @@
   "https://www.sadanews.ps/business/361947.html",
   "https://www.sadanews.ps/news/361951.html",
   "https://www.sadanews.ps/business/361969.html",
-  "https://www.sadanews.ps/news/361994.html"
+  "https://www.sadanews.ps/news/361994.html",
+  "https://www.sadanews.ps/news/362019.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -20478,7 +20481,9 @@
   "https://www.aljazeera.net/?t=1797333192",
   "https://www.aljazeera.net/?t=1797336457",
   "https://www.aljazeera.net/?t=1796305599",
-  "https://www.aljazeera.net/?t=1797334271"
+  "https://www.aljazeera.net/?t=1797334271",
+  "https://www.aljazeera.net/?t=1797324886",
+  "https://www.aljazeera.net/?t=1797337446"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -21009,7 +21014,5 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
