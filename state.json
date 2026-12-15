@@ -1462,7 +1462,8 @@
   "https://www.ynet.co.il/news/article/r1n11jqcg7l",
   "https://www.ynet.co.il/news/article/hkppq9reqg",
   "https://www.ynet.co.il/news/article/sjrpksclmx",
-  "https://www.ynet.co.il/news/article/sjqclsaxmg"
+  "https://www.ynet.co.il/news/article/sjqclsaxmg",
+  "https://www.ynet.co.il/news/article/r1pnborexg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3800,7 +3801,8 @@
   "1398946",
   "1398948",
   "1398951",
-  "1398955"
+  "1398955",
+  "1398963"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -6904,10 +6906,6 @@
   "https://www.haaretz.co.il/food/10-recipes/2026-12-15/ty-article-magazine/00000195-1059-d020-abbd-3a5d41990000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/21975573",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/21975809",
-  "https://www.israelhayom.co.il/news/geopolitics/article/21975772",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/21975657",
   "https://www.israelhayom.co.il/news/defense/article/21975812",
   "https://www.israelhayom.co.il/lifestyle/fashion/article/21975852",
   "https://www.israelhayom.co.il/culture/films/article/21975956",
@@ -9903,7 +9901,11 @@
   "https://www.israelhayom.co.il/magazine/shishabat/article/22069095",
   "https://www.israelhayom.co.il/culture/music/article/22069432",
   "https://www.israelhayom.co.il/tech/tech-news/article/22067947",
-  "https://www.israelhayom.co.il/culture/tv/article/22069698"
+  "https://www.israelhayom.co.il/culture/tv/article/22069698",
+  "https://www.israelhayom.co.il/news/defense/article/22070151",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22070168",
+  "https://www.israelhayom.co.il/culture/films/article/22070276",
+  "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22069806"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13050,7 +13052,9 @@
   "2026-12-15 11:52 צה\"ל: פלסטיני המזוהה עם חמאס התמוטט לאחר שנעצר בשכם, האירוע מתוחקר",
   "2026-12-15 12:49 בעקבות פגיעת מנוף: מרפסת קרסה בבית שמש, פצוע קשה מאוד במקום",
   "2026-12-15 12:49 אחרי איזנקוט: גם שר הביטחון ליברמן הדיח את מזכירו הצבאי",
-  "2026-12-15 12:25 שורד השבי אור לוי על הקמת ועדת החקירה: 3 שנים מאוחר מדי, היה מי שרצה להעלים את הנתונים"
+  "2026-12-15 12:25 שורד השבי אור לוי על הקמת ועדת החקירה: 3 שנים מאוחר מדי, היה מי שרצה להעלים את הנתונים",
+  "2026-12-15 13:44 שר התרבות קריב ביטל את טקס פרסי הקולנוע שיזם קודמו",
+  "2026-12-15 13:55 בעקבות הפגנה: כביש 4 נחסם לתנועה סמוך לגשר בר אילן"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -13724,7 +13728,8 @@
   "https://www.sadanews.ps/news/361925.html",
   "https://www.sadanews.ps/news/361929.html",
   "https://www.sadanews.ps/business/361947.html",
-  "https://www.sadanews.ps/news/361951.html"
+  "https://www.sadanews.ps/news/361951.html",
+  "https://www.sadanews.ps/business/361969.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -14768,7 +14773,8 @@
   "https://www.wattan.net/ar/news/504269.html",
   "https://www.wattan.net/ar/news/504270.html",
   "https://www.wattan.net/ar/news/504271.html",
-  "https://www.wattan.net/ar/news/504272.html"
+  "https://www.wattan.net/ar/news/504272.html",
+  "https://www.wattan.net/ar/news/504273.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/282401",
@@ -20955,6 +20961,6 @@
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
  "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
+  "Calcalist: no pude leer la fuente": 1
  }
 }
