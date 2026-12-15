@@ -1433,7 +1433,8 @@
   "https://www.ynet.co.il/news/article/h1ll9lcl7g",
   "https://www.ynet.co.il/news/article/byaf08axxl",
   "https://www.ynet.co.il/news/article/rjuvc8ax7l",
-  "https://www.ynet.co.il/news/article/hknijw0lme"
+  "https://www.ynet.co.il/news/article/hknijw0lme",
+  "https://www.ynet.co.il/news/article/s1urrvcxqe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -6792,16 +6793,10 @@
   "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-15/ty-article/.premium/000001a2-7610-de8a-abe2-7e10c7650000",
   "https://www.haaretz.co.il/sport/nba/2026-12-15/ty-article/000001a2-77e2-d2a0-a7f3-7fe6c4210000",
   "https://www.haaretz.co.il/food/2026-12-15/ty-article-magazine/.premium/000001a2-7803-de8a-abe2-7813d58f0000",
-  "https://www.haaretz.co.il/gallery/music/musicreview/2026-12-15/ty-article-review/.premium/000001a2-5a67-dcd2-a3ee-fa6fe3c50000"
+  "https://www.haaretz.co.il/gallery/music/musicreview/2026-12-15/ty-article-review/.premium/000001a2-5a67-dcd2-a3ee-fa6fe3c50000",
+  "https://www.haaretz.co.il/news/politics/2026-12-15/ty-article/000001a2-7874-d2a0-a7f3-7bf4d0f80000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/food/recommendations/article/21938353",
-  "https://www.israelhayom.co.il/news/local/article/21972265",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/21971941",
-  "https://www.israelhayom.co.il/business/article/21971999",
-  "https://www.israelhayom.co.il/lifestyle/relationship/article/21972401",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/21972147",
-  "https://www.israelhayom.co.il/sport/offside/article/21970457",
   "https://www.israelhayom.co.il/tech/article/21972403",
   "https://www.israelhayom.co.il/travel/aviation/article/21972420",
   "https://www.israelhayom.co.il/lifestyle/mysticism/article/21972451",
@@ -9794,7 +9789,14 @@
   "https://www.israelhayom.co.il/news/politics/article/22067114",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22067322",
   "https://www.israelhayom.co.il/news/welfare/article/22040189",
-  "https://www.israelhayom.co.il/sport/article/22067358"
+  "https://www.israelhayom.co.il/sport/article/22067358",
+  "https://www.israelhayom.co.il/news/local/article/22067384",
+  "https://www.israelhayom.co.il/travel/aviation/article/22067464",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22067381",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22067484",
+  "https://www.israelhayom.co.il/culture/tv/article/22067491",
+  "https://www.israelhayom.co.il/forreal/localy/article/22067446",
+  "https://www.israelhayom.co.il/news/local/article/22067431"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -12049,7 +12051,8 @@
   "https://www.calcalist.co.il/local_news/article/s1yhjbrgqx",
   "https://www.calcalist.co.il/calcalistech/article/bjsvj8agql",
   "https://www.calcalist.co.il/calcalistech/article/sjmhv80lml",
-  "https://www.calcalist.co.il/calcalistech/article/hkmlaureqg"
+  "https://www.calcalist.co.il/calcalistech/article/hkmlaureqg",
+  "https://www.calcalist.co.il/article/ryd24wrg7g"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -12867,7 +12870,8 @@
   "2026-12-15 07:56 קריב על התנגדות חלק מהמשפחות השכולות לוועדת חקירה: \"יש לנהוג ברגישות, אבל זה חוק מוסרי\"",
   "2026-12-15 07:25 בכיר איראני מאיים: \"נתקוף בסיסים שמהם ימריאו מטוסים אמריקניים או ישראליים לתקוף בשטחנו\"",
   "2026-12-15 08:07 מכלית בריטית נפגעה במצר הורמוז, לא דווח על נפגעים",
-  "2026-12-15 08:30 רימון עשן הושלך לעבר בניין מגורים בזיכרון יעקב, אישה ושוטר נפצעו ולפי החשד הרקע פלילי"
+  "2026-12-15 08:30 רימון עשן הושלך לעבר בניין מגורים בזיכרון יעקב, אישה ושוטר נפצעו ולפי החשד הרקע פלילי",
+  "2026-12-15 07:16 בצעד חריג: ועדת החקירה הממלכתית תבקש חומרים שאסף מבקר המדינה על טבח 7.10 וניהול המלחמה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -13520,7 +13524,8 @@
   "https://www.sadanews.ps/news/361773.html",
   "https://www.sadanews.ps/news/361777.html",
   "https://www.sadanews.ps/news/361795.html",
-  "https://www.sadanews.ps/news/361803.html"
+  "https://www.sadanews.ps/news/361803.html",
+  "https://www.sadanews.ps/business/361807.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
