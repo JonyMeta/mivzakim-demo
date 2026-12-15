@@ -3744,7 +3744,8 @@
   "1398837",
   "1398841",
   "1398842",
-  "1398851"
+  "1398851",
+  "1398852"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -6827,12 +6828,6 @@
   "https://www.haaretz.co.il/family/2026-12-15/ty-article/.premium/000001a2-6f3c-daf6-a1ab-6fbe3bec0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/offside/article/21973234",
-  "https://www.israelhayom.co.il/food/food-news/article/21972334",
-  "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/21973250",
-  "https://www.israelhayom.co.il/forreal/localy/article/21973163",
-  "https://www.israelhayom.co.il/news/defense/article/21973279",
-  "https://www.israelhayom.co.il/business/real-estate/article/21973343",
   "https://www.israelhayom.co.il/lifestyle/design/article/21972616",
   "https://www.israelhayom.co.il/tech/tech-news/article/21970357",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/21973460",
@@ -9826,7 +9821,13 @@
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22067567",
   "https://www.israelhayom.co.il/news/geopolitics/article/22068045",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22068061",
-  "https://www.israelhayom.co.il/sport/opinions-sport/article/22067788"
+  "https://www.israelhayom.co.il/sport/opinions-sport/article/22067788",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22068120",
+  "https://www.israelhayom.co.il/news/politics/article/22067982",
+  "https://www.israelhayom.co.il/news/politics/article/22068174",
+  "https://www.israelhayom.co.il/culture/music/article/22068073",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22067953",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22068098"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -10382,7 +10383,8 @@
   "https://www.jpost.com/israel-news/article-918223",
   "https://www.jpost.com/israel-news/sports/article-918233",
   "https://www.jpost.com/israel-news/article-918235",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918245"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918245",
+  "https://www.jpost.com/israel-news/crime-in-israel/article-918248"
  ],
  "globes": [
   "1001565252",
@@ -12098,7 +12100,8 @@
   "https://www.calcalist.co.il/real-estate/article/syibgu0lxl",
   "https://www.calcalist.co.il/world_news/article/sjsxbuclxe",
   "https://www.calcalist.co.il/local_news/article/skxqg00axxl",
-  "https://www.calcalist.co.il/local_news/article/r1wjl00ceqx"
+  "https://www.calcalist.co.il/local_news/article/r1wjl00ceqx",
+  "https://www.calcalist.co.il/style/article/bjlcvorxxl"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -12921,7 +12924,9 @@
   "2026-12-15 08:50 תקרית על הקרקע: טיסת אל על מניו יורק לתל אביב בוטלה לאחר שהמטוס פגע במטוס אחר",
   "2026-12-15 09:48 בן 19 מלוד נעצר בחשד לתקיפת שוטר בהפגנה במוצאי שבת בתל אביב",
   "2026-12-15 09:53 הרצוג ונשיא העליון עמית דנו על ועדת החקירה הממלכתית: \"חשוב שתבטא מגוון רחב של השקפות\"",
-  "2026-12-15 10:20 תושב קריית ים נעצר בחשד שדקר את כלב השכן, הסיבה: חשב שאכל את החתול שלו"
+  "2026-12-15 10:20 תושב קריית ים נעצר בחשד שדקר את כלב השכן, הסיבה: חשב שאכל את החתול שלו",
+  "2026-12-15 09:53 הרצוג ונשיא העליון עמית דנו בוועדת החקירה הממלכתית: \"חשוב שתבטא מגוון רחב של השקפות\"",
+  "2026-12-15 10:23 השריפה במגדל העיר בירושלים: נבדק חשד להצתה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -14605,7 +14610,8 @@
   "https://www.wattan.net/ar/news/504234.html",
   "https://www.wattan.net/ar/news/504235.html",
   "https://www.wattan.net/ar/news/504236.html",
-  "https://www.wattan.net/ar/news/504237.html"
+  "https://www.wattan.net/ar/news/504237.html",
+  "https://www.wattan.net/ar/news/504239.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/282298",
