@@ -6755,7 +6755,6 @@
   "https://www.haaretz.co.il/news/local/2026-12-15/ty-article/000001a2-76ad-d28b-abf3-76fd9da70000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/21971703",
   "https://www.israelhayom.co.il/culture/music/article/21971708",
   "https://www.israelhayom.co.il/news/transportation/article/21971645",
   "https://www.israelhayom.co.il/forreal/localy/article/21971875",
@@ -9754,7 +9753,8 @@
   "https://www.israelhayom.co.il/news/world-news/usa/article/22066873",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22066900",
   "https://www.israelhayom.co.il/news/world-news/other/article/22066907",
-  "https://www.israelhayom.co.il/news/local/article/22066924"
+  "https://www.israelhayom.co.il/news/local/article/22066924",
+  "https://www.israelhayom.co.il/news/law/article/22066938"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -14434,10 +14434,6 @@
   "https://www.wattan.net/ar/news/504220.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/282227",
-  "https://alquds.com/ar/posts/282226",
-  "https://alquds.com/ar/posts/282228",
-  "https://alquds.com/ar/posts/282229",
   "https://alquds.com/ar/posts/282230",
   "https://alquds.com/ar/posts/282234",
   "https://alquds.com/ar/posts/282233",
@@ -17433,7 +17429,11 @@
   "https://alquds.com/ar/posts/286898",
   "https://alquds.com/ar/posts/286899",
   "https://alquds.com/ar/posts/286900",
-  "https://alquds.com/ar/posts/286904"
+  "https://alquds.com/ar/posts/286904",
+  "https://alquds.com/ar/posts/286907",
+  "https://alquds.com/ar/posts/286909",
+  "https://alquds.com/ar/posts/286911",
+  "https://alquds.com/ar/posts/286912"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -20539,7 +20539,5 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
