@@ -3822,7 +3822,8 @@
   "1398996",
   "1399001",
   "1399002",
-  "1399005"
+  "1399005",
+  "1399007"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -6934,7 +6935,8 @@
   "https://www.haaretz.co.il/food/2026-12-15/ty-article-magazine/.premium/000001a2-7936-d3e4-adb3-fdff3e820000",
   "https://www.haaretz.co.il/news/politics/2026-12-15/ty-article/.premium/000001a2-79a6-df23-afba-7bfedc3a0000",
   "https://www.haaretz.co.il/digital/podcast/weekly/2026-12-15/ty-article-podcast/000001a2-79a7-d04e-adbf-79bff1710000",
-  "https://www.haaretz.co.il/news/world/asia/2026-12-15/ty-article-magazine/.premium/000001a2-73de-d546-adbb-f3fe60600000"
+  "https://www.haaretz.co.il/news/world/asia/2026-12-15/ty-article-magazine/.premium/000001a2-73de-d546-adbb-f3fe60600000",
+  "https://www.haaretz.co.il/news/politics/2026-12-15/ty-article/.premium/000001a2-795f-df23-afba-7bff814b0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/travel/travel-abroad/article/21977078",
@@ -12274,7 +12276,9 @@
   "https://www.calcalist.co.il/local_news/article/ry11pbh0gxg",
   "https://www.calcalist.co.il/local_news/article/hyy54h0exx",
   "https://www.calcalist.co.il/local_news/article/skl97hae7l",
-  "https://www.calcalist.co.il/local_news/article/byen12agxe"
+  "https://www.calcalist.co.il/local_news/article/byen12agxe",
+  "https://www.calcalist.co.il/calcalistech/article/sjzmai0gqg",
+  "https://www.calcalist.co.il/market/article/hkhmz60e7x"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -13117,7 +13121,8 @@
   "2026-12-15 14:02 בן 14 נפצע בינוני מדקירה בקטטה בבית ספר בלוד, חשוד נעצר",
   "2026-12-15 14:26 שני חשודים בשנות ה-20 לחייהם יואשמו בעבירות מין והתעללות בקטין מאז שהיה בן 3 ועד גיל 11",
   "2026-12-15 14:50 ח\"כ אלי כהן מהליכוד לכאן חדשות ברשת ב': אם יקראו לי לוועדת החקירה - אגיע",
-  "2026-12-15 15:16 הליכוד לא צפוי להחרים את ועדת החקירה הממלכתית, נתניהו עשוי לדרוש שעדותו תועבר בשידור חי"
+  "2026-12-15 15:16 הליכוד לא צפוי להחרים את ועדת החקירה הממלכתית, נתניהו עשוי לדרוש שעדותו תועבר בשידור חי",
+  "2026-12-15 15:47 חמישה לוחמי צה\"ל יואשמו בביזה ובהתעללות בפלסטינים ביהודה ושומרון"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -14847,7 +14852,8 @@
   "https://www.wattan.net/ar/news/504277.html",
   "https://www.wattan.net/ar/news/504280.html",
   "https://www.wattan.net/ar/news/504281.html",
-  "https://www.wattan.net/ar/news/504282.html"
+  "https://www.wattan.net/ar/news/504282.html",
+  "https://www.wattan.net/ar/news/504283.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/282456",
