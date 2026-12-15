@@ -1436,7 +1436,9 @@
   "https://www.ynet.co.il/news/article/hknijw0lme",
   "https://www.ynet.co.il/news/article/s1urrvcxqe",
   "https://www.ynet.co.il/news/article/h1p0uwaxmg",
-  "https://www.ynet.co.il/news/article/hkb4qwae7x"
+  "https://www.ynet.co.il/news/article/hkb4qwae7x",
+  "https://www.ynet.co.il/news/article/rk2l0waxme",
+  "https://www.ynet.co.il/news/article/rkjxjd0xqe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2583,7 +2585,8 @@
   "https://www.timesofisrael.com/liveblog_entry/in-first-report-finds-over-3-million-israelis-living-in-poverty/",
   "https://www.timesofisrael.com/liveblog_entry/reports-claim-israeli-strike-in-southern-lebanon/",
   "https://www.timesofisrael.com/liveblog_entry/el-al-delta-planes-said-to-collide-on-jfk-tarmac-no-injuries-reported/",
-  "https://www.timesofisrael.com/liveblog_entry/three-reported-injured-in-jfk-plane-collision/"
+  "https://www.timesofisrael.com/liveblog_entry/three-reported-injured-in-jfk-plane-collision/",
+  "https://www.timesofisrael.com/liveblog_entry/more-laws-repealing-previous-governments-moves-coming-minister-says/"
  ],
  "maariv": [
   "1393456",
@@ -6803,7 +6806,9 @@
   "https://www.haaretz.co.il/food/2026-12-15/ty-article-magazine/.premium/000001a2-7803-de8a-abe2-7813d58f0000",
   "https://www.haaretz.co.il/gallery/music/musicreview/2026-12-15/ty-article-review/.premium/000001a2-5a67-dcd2-a3ee-fa6fe3c50000",
   "https://www.haaretz.co.il/news/politics/2026-12-15/ty-article/000001a2-7874-d2a0-a7f3-7bf4d0f80000",
-  "https://www.haaretz.co.il/news/politics/2026-12-15/ty-article/.premium/000001a2-75ad-de8a-abe2-7dbd7b2a0000"
+  "https://www.haaretz.co.il/news/politics/2026-12-15/ty-article/.premium/000001a2-75ad-de8a-abe2-7dbd7b2a0000",
+  "https://www.haaretz.co.il/news/politi/2026-12-15/ty-article/.highlight/000001a2-7819-d3e4-adb3-fdd940fb0000",
+  "https://www.haaretz.co.il/blogs/fromthearchives/2026-12-15/ty-article/000001a2-75d1-d2a0-a7f3-7ff5de0f0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/politics/article/21972583",
@@ -12068,7 +12073,8 @@
   "https://www.calcalist.co.il/article/hy75dwcl7l",
   "https://www.calcalist.co.il/local_news/article/h1311tvclql",
   "https://www.calcalist.co.il/market/article/l9s0d8ua7",
-  "https://www.calcalist.co.il/local_news/car/article/hkvgrdrg7l"
+  "https://www.calcalist.co.il/local_news/car/article/hkvgrdrg7l",
+  "https://www.calcalist.co.il/shopping/article/b1twawrx7l"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
