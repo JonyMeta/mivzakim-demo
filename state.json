@@ -1473,7 +1473,9 @@
   "https://www.ynet.co.il/news/article/r1acepalxx",
   "https://www.ynet.co.il/news/article/r1bmiaagxl",
   "https://www.ynet.co.il/news/article/hjd9bcaeme",
-  "https://www.ynet.co.il/news/article/rjnlqc0l7e"
+  "https://www.ynet.co.il/news/article/rjnlqc0l7e",
+  "https://www.ynet.co.il/news/article/r1mmhaaxqe",
+  "https://www.ynet.co.il/news/article/r12ELRAg7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2645,7 +2647,10 @@
   "https://www.timesofisrael.com/liveblog_entry/central-bank-boss-says-hiking-defense-budget-may-require-25-sales-tax/",
   "https://www.timesofisrael.com/liveblog_entry/pindrus-ben-barak-elected-to-head-powerful-knesset-panels/",
   "https://www.timesofisrael.com/liveblog_entry/police-shin-bet-question-63-in-east-jerusalem-in-bid-to-thwart-hamas-founding-anniversary-celebrations/",
-  "https://www.timesofisrael.com/liveblog_entry/reports-settlers-torch-entrance-to-home-spray-graffiti-in-southern-west-bank/"
+  "https://www.timesofisrael.com/liveblog_entry/reports-settlers-torch-entrance-to-home-spray-graffiti-in-southern-west-bank/",
+  "https://www.timesofisrael.com/liveblog_entry/new-culture-minister-scraps-film-award-created-by-his-predecessor-to-protest-pro-palestinian-ophirs/",
+  "https://www.timesofisrael.com/liveblog_entry/ahead-of-christmas-heads-of-jerusalem-churches-lament-death-and-destruction-in-region-laud-movement-away-from-warfare/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-lapid-meet-to-discuss-security-challenges-foreign-policy-priorities/"
  ],
  "maariv": [
   "1393456",
@@ -6951,13 +6956,6 @@
   "https://www.haaretz.co.il/sport/israel-soccer/2026-12-15/ty-article/000001a2-7a1d-de8a-abe2-7a1d066e0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/horoscopes/sagittarius/article/21950202",
-  "https://www.israelhayom.co.il/horoscopes/capricorn/article/21950203",
-  "https://www.israelhayom.co.il/horoscopes/aquarius/article/21950204",
-  "https://www.israelhayom.co.il/horoscopes/pisces/article/21950205",
-  "https://www.israelhayom.co.il/news/crime/article/21977762",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/21977769",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/21977781",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/21977856",
   "https://www.israelhayom.co.il/culture/tv/article/21973466",
   "https://www.israelhayom.co.il/weather/article/21977864",
@@ -9950,7 +9948,14 @@
   "https://www.israelhayom.co.il/travel/tourism-news/article/22071675",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22071059",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22071216",
-  "https://www.israelhayom.co.il/food/recommendations/article/22062687"
+  "https://www.israelhayom.co.il/food/recommendations/article/22062687",
+  "https://www.israelhayom.co.il/health/article/22069806",
+  "https://www.israelhayom.co.il/news/law/article/22002887",
+  "https://www.israelhayom.co.il/culture/music/article/22071746",
+  "https://www.israelhayom.co.il/news/world-news/article/22071991",
+  "https://www.israelhayom.co.il/business/article/22071917",
+  "https://www.israelhayom.co.il/news/trending-online/article/22071985",
+  "https://www.israelhayom.co.il/news/politics/article/22072064"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -10524,7 +10529,8 @@
   "https://www.jpost.com/israel-news/crime-in-israel/article-918253",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918299",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918300",
-  "https://www.jpost.com/israel-news/culture/article-918301"
+  "https://www.jpost.com/israel-news/culture/article-918301",
+  "https://www.jpost.com/israel-news/article-918306"
  ],
  "globes": [
   "1001565252",
@@ -12302,7 +12308,8 @@
   "https://www.calcalist.co.il/market/article/h18mba0gmx",
   "https://www.calcalist.co.il/world_news/article/rjbqdh0lql",
   "https://www.calcalist.co.il/calcalistech/article/r1p6dtrl7l",
-  "https://www.calcalist.co.il/calcalistech/article/hy011cpcl7e"
+  "https://www.calcalist.co.il/calcalistech/article/hy011cpcl7e",
+  "https://www.calcalist.co.il/local_news/car/article/r1y67cax7x"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -20591,7 +20598,8 @@
   "https://www.aljazeera.net/?t=1797339559",
   "https://www.aljazeera.net/?t=1797340498",
   "https://www.aljazeera.net/?t=1797336763",
-  "https://www.aljazeera.net/?t=1797342047"
+  "https://www.aljazeera.net/?t=1797342047",
+  "https://www.aljazeera.net/?t=1797345649"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
