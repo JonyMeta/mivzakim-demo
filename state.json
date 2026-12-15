@@ -7020,8 +7020,6 @@
   "https://www.haaretz.co.il/news/world/america/2026-12-15/ty-article-magazine/.premium/000001a2-7a99-d3bd-a1fb-fe9daa540000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/crime/article/21979221",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/21979066",
   "https://www.israelhayom.co.il/news/trending-online/article/21978966",
   "https://www.israelhayom.co.il/culture/music/article/21979047",
   "https://www.israelhayom.co.il/forreal/localy/article/21979289",
@@ -10019,7 +10017,9 @@
   "https://www.israelhayom.co.il/travel/aviation/article/22074038",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22073892",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22074339",
-  "https://www.israelhayom.co.il/forreal/localy/article/22074019"
+  "https://www.israelhayom.co.il/forreal/localy/article/22074019",
+  "https://www.israelhayom.co.il/business/article/22074324",
+  "https://www.israelhayom.co.il/forreal/localy/article/22074436"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13285,7 +13285,8 @@
   "2026-12-15 21:04 הסרט הישראלי \"עצמאות\" של הבמאי משה רוזנטל לא יתמודד על פרס הסרט הזר בטקס האוסקר",
   "2026-12-15 21:14 \"עצמאות\" של משה רוזנטל מחוץ למרוץ לאוסקר - \"נז\"א\" בפנים",
   "2026-12-15 21:17 מכבי תל אביב בכדורסל הובסה 77:93 בידי זאלג'יריס קובנה במסגרת היורוליג",
-  "2026-12-15 21:20 בשבוע הבא: שרי החוץ של צרפת וקפריסין צפויים להגיע לישראל כאורחיו של מקבילם לפיד"
+  "2026-12-15 21:20 בשבוע הבא: שרי החוץ של צרפת וקפריסין צפויים להגיע לישראל כאורחיו של מקבילם לפיד",
+  "2026-12-15 21:04 הסרט הישראלי \"עצמאות\" של הבמאי משה רוזנטל לא יתמודד באוסקר, נז\"א עלה לשלב הבא"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -21353,5 +21354,7 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
