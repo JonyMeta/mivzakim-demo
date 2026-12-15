@@ -3805,7 +3805,9 @@
   "1398955",
   "1398963",
   "1398966",
-  "1398969"
+  "1398969",
+  "1398971",
+  "1398973"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -6908,14 +6910,10 @@
   "https://www.haaretz.co.il/gallery/music/2026-12-15/ty-article/000001a2-78d4-d3bd-a1fb-fcdd872a0000",
   "https://www.haaretz.co.il/food/10-recipes/2026-12-15/ty-article-magazine/00000195-1059-d020-abbd-3a5d41990000",
   "https://www.haaretz.co.il/news/world/africa/2026-12-15/ty-article/.premium/000001a2-796a-d3e4-adb3-fdeb5cae0000",
-  "https://www.haaretz.co.il/gallery/cinema/2026-12-15/ty-article/000001a2-798c-dfbc-abab-f9bea00f0000"
+  "https://www.haaretz.co.il/gallery/cinema/2026-12-15/ty-article/000001a2-798c-dfbc-abab-f9bea00f0000",
+  "https://www.haaretz.co.il/news/politics/2026-12-15/ty-article/.premium/000001a2-7990-d04e-adbf-799bb3400000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/defense/article/21975812",
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/21975852",
-  "https://www.israelhayom.co.il/culture/films/article/21975956",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/21976029",
-  "https://www.israelhayom.co.il/news/politics/article/21976236",
   "https://www.israelhayom.co.il/sport/world-basketball/article/21976212",
   "https://www.israelhayom.co.il/news/local/article/21976348",
   "https://www.israelhayom.co.il/forreal/global/article/21976194",
@@ -9910,7 +9908,12 @@
   "https://www.israelhayom.co.il/news/defense/article/22070151",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22070168",
   "https://www.israelhayom.co.il/culture/films/article/22070276",
-  "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22069806"
+  "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22069806",
+  "https://www.israelhayom.co.il/news/crime/article/22070143",
+  "https://www.israelhayom.co.il/sport/offside/article/22070307",
+  "https://www.israelhayom.co.il/culture/music/article/22070359",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22070452",
+  "https://www.israelhayom.co.il/news/local/article/22070492"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13066,7 +13069,8 @@
   "2026-12-15 13:44 שר התרבות קריב ביטל את טקס פרסי הקולנוע שיזם קודמו",
   "2026-12-15 13:55 בעקבות הפגנה: כביש 4 נחסם לתנועה סמוך לגשר בר אילן",
   "2026-12-15 13:53 שר התרבות קריב ביטל את טקס פרסי הקולנוע שיזם קודמו",
-  "2026-12-15 14:02 בן 14 במצב בינוני לאחר שנדקר בקטטה בבית ספר בלוד, החשוד בדקירה נעצר"
+  "2026-12-15 14:02 בן 14 במצב בינוני לאחר שנדקר בקטטה בבית ספר בלוד, החשוד בדקירה נעצר",
+  "2026-12-15 14:02 בן 14 נפצע בינוני מדקירה בקטטה בבית ספר בלוד, חשוד נעצר"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -20442,7 +20446,13 @@
   "https://www.aljazeera.net/?t=1797327311",
   "https://www.aljazeera.net/?t=1797334376",
   "https://www.aljazeera.net/?t=1797332564",
-  "https://www.aljazeera.net/?t=1797325114"
+  "https://www.aljazeera.net/?t=1797325114",
+  "https://www.aljazeera.net/?t=1797333126",
+  "https://www.aljazeera.net/?t=1797327783",
+  "https://www.aljazeera.net/?t=1797331192",
+  "https://www.aljazeera.net/?t=1797332093",
+  "https://www.aljazeera.net/?t=1797326891",
+  "https://www.aljazeera.net/?t=1797322984"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
