@@ -10568,7 +10568,8 @@
   "https://www.jpost.com/israel-news/article-918307",
   "https://www.jpost.com/israel-news/sports/article-918311",
   "https://www.jpost.com/israel-news/article-918312",
-  "https://www.jpost.com/israel-news/defense-news/article-918313"
+  "https://www.jpost.com/israel-news/defense-news/article-918313",
+  "https://www.jpost.com/israel-news/defense-news/article-918317"
  ],
  "globes": [
   "1001565252",
@@ -13900,7 +13901,8 @@
   "https://www.sadanews.ps/news/362100.html",
   "https://www.sadanews.ps/business/362104.html",
   "https://www.sadanews.ps/news/362108.html",
-  "https://www.sadanews.ps/news/362119.html"
+  "https://www.sadanews.ps/news/362119.html",
+  "https://www.sadanews.ps/business/362137.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -14971,7 +14973,6 @@
   "https://www.wattan.net/ar/news/504301.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/282536",
   "https://alquds.com/ar/posts/282541",
   "https://alquds.com/ar/posts/282544",
   "https://alquds.com/ar/posts/282547",
@@ -17970,7 +17971,8 @@
   "https://alquds.com/ar/posts/527833",
   "https://alquds.com/ar/posts/527834",
   "https://alquds.com/ar/posts/527835",
-  "https://alquds.com/ar/posts/527836"
+  "https://alquds.com/ar/posts/527836",
+  "https://alquds.com/ar/posts/527837"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -21218,5 +21220,7 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
