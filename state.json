@@ -12254,7 +12254,9 @@
   "https://www.calcalist.co.il/local_news/article/s195cicx7x",
   "https://www.calcalist.co.il/style/article/sjmg92rl7x",
   "https://www.calcalist.co.il/local_news/article/hjh0530eml",
-  "https://www.calcalist.co.il/calcalistech/article/sk1xlwrxml"
+  "https://www.calcalist.co.il/calcalistech/article/sk1xlwrxml",
+  "https://www.calcalist.co.il/market/article/bjchc20xmg",
+  "https://www.calcalist.co.il/local_news/article/hkj6t3rlqx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -14827,16 +14829,6 @@
   "https://www.wattan.net/ar/news/504281.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/282428",
-  "https://alquds.com/ar/posts/282427",
-  "https://alquds.com/ar/posts/282429",
-  "https://alquds.com/ar/posts/282430",
-  "https://alquds.com/ar/posts/282431",
-  "https://alquds.com/ar/community/5025",
-  "https://alquds.com/ar/posts/282435",
-  "https://alquds.com/ar/posts/282436",
-  "https://alquds.com/ar/posts/282437",
-  "https://alquds.com/ar/posts/282439",
   "https://alquds.com/ar/posts/282438",
   "https://alquds.com/ar/posts/282440",
   "https://alquds.com/ar/posts/282444",
@@ -17826,7 +17818,17 @@
   "https://alquds.com/ar/posts/527730",
   "https://alquds.com/ar/posts/527732",
   "https://alquds.com/ar/community/5317",
-  "https://alquds.com/ar/posts/527737"
+  "https://alquds.com/ar/posts/527737",
+  "https://alquds.com/ar/posts/527740",
+  "https://alquds.com/ar/posts/527741",
+  "https://alquds.com/ar/posts/527742",
+  "https://alquds.com/ar/posts/527743",
+  "https://alquds.com/ar/posts/527744",
+  "https://alquds.com/ar/posts/527745",
+  "https://alquds.com/ar/posts/527747",
+  "https://alquds.com/ar/posts/527746",
+  "https://alquds.com/ar/posts/527748",
+  "https://alquds.com/ar/posts/527749"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
