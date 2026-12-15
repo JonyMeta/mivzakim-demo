@@ -1476,7 +1476,8 @@
   "https://www.ynet.co.il/news/article/rjnlqc0l7e",
   "https://www.ynet.co.il/news/article/r1mmhaaxqe",
   "https://www.ynet.co.il/news/article/r12ELRAg7x",
-  "https://www.ynet.co.il/news/article/hyleca0e7l"
+  "https://www.ynet.co.il/news/article/hyleca0e7l",
+  "https://www.ynet.co.il/news/article/hyfdtr0lqg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -6962,7 +6963,9 @@
   "https://www.haaretz.co.il/news/education/2026-12-15/ty-article/.premium/000001a2-78bc-de8a-abe2-78bcd0d90000",
   "https://www.haaretz.co.il/sport/israel-soccer/2026-12-15/ty-article/000001a2-7a1d-de8a-abe2-7a1d066e0000",
   "https://www.haaretz.co.il/sport/basketball/2026-12-15/ty-article-magazine/.premium/000001a2-79f6-d2a0-a7f3-7bf603f10000",
-  "https://www.haaretz.co.il/digital/daily/2026-12-15/ty-article/.premium/000001a2-79c6-df23-afba-7bfe992f0000"
+  "https://www.haaretz.co.il/digital/daily/2026-12-15/ty-article/.premium/000001a2-79c6-df23-afba-7bfe992f0000",
+  "https://www.haaretz.co.il/news/world/europe/2026-12-15/ty-article/.premium/000001a2-7a0a-d3bd-a1fb-fe8fe72a0000",
+  "https://www.haaretz.co.il/news/weather/2026-12-15/ty-article/.premium/000001a2-7a16-d2a0-a7f3-7bb63ffd0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/defense/article/21978019",
@@ -12325,7 +12328,7 @@
   "https://www.calcalist.co.il/real-estate/article/hkfmiaalxg",
   "https://www.calcalist.co.il/local_news/article/bkbn80aemx"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -13172,7 +13175,8 @@
   "2026-12-15 16:42 ראשי רשויות בעוטף לרה\"מ: רוצים להבין מה התנאים לפירוז חמאס; לא נוכל להיות צופים מהצד",
   "2026-12-15 16:51 זעם ביוון: קשישה פונתה מדירתה אחרי 48 שנה בעקבות רכישה של איש עסקים ישראלי",
   "2026-12-15 17:03 צה\"ל: הרמטכ\"ל לא המליץ על הדחת מזכירים צבאיים; תא\"ל איברהים ישרת בתפקיד עד דיון שיבוצים",
-  "2026-12-15 17:23 טראמפ לארדואן בפסגת G20: מטוסי ה-F-35 ו-F-16 שלך אושרו ויועברו בהקדם"
+  "2026-12-15 17:23 טראמפ לארדואן בפסגת G20: מטוסי ה-F-35 ו-F-16 שלך אושרו ויועברו בהקדם",
+  "2026-12-15 17:34 בעקבות תלונות על תופעות בעיכול אצל תינוקות: משרד הבריאות בודק את השינויים במטרנה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -13855,7 +13859,8 @@
   "https://www.sadanews.ps/business/362084.html",
   "https://www.sadanews.ps/news/362092.html",
   "https://www.sadanews.ps/news/362096.html",
-  "https://www.sadanews.ps/news/362100.html"
+  "https://www.sadanews.ps/news/362100.html",
+  "https://www.sadanews.ps/business/362104.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -14920,20 +14925,6 @@
   "https://www.wattan.net/ar/news/504295.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/282504",
-  "https://alquds.com/ar/posts/282505",
-  "https://alquds.com/ar/posts/282506",
-  "https://alquds.com/ar/posts/282507",
-  "https://alquds.com/ar/community/5030",
-  "https://alquds.com/ar/posts/282508",
-  "https://alquds.com/ar/posts/282511",
-  "https://alquds.com/ar/posts/282512",
-  "https://alquds.com/ar/posts/282513",
-  "https://alquds.com/ar/posts/282514",
-  "https://alquds.com/ar/posts/282515",
-  "https://alquds.com/ar/posts/282520",
-  "https://alquds.com/ar/posts/282522",
-  "https://alquds.com/ar/posts/282523",
   "https://alquds.com/ar/posts/282524",
   "https://alquds.com/ar/posts/282525",
   "https://alquds.com/ar/posts/282528",
@@ -17919,7 +17910,21 @@
   "https://alquds.com/ar/posts/527802",
   "https://alquds.com/ar/posts/527803",
   "https://alquds.com/ar/posts/527804",
-  "https://alquds.com/ar/community/5321"
+  "https://alquds.com/ar/community/5321",
+  "https://alquds.com/ar/posts/527805",
+  "https://alquds.com/ar/posts/527806",
+  "https://alquds.com/ar/posts/527807",
+  "https://alquds.com/ar/posts/527808",
+  "https://alquds.com/ar/posts/527810",
+  "https://alquds.com/ar/posts/527811",
+  "https://alquds.com/ar/posts/527812",
+  "https://alquds.com/ar/posts/527814",
+  "https://alquds.com/ar/posts/527815",
+  "https://alquds.com/ar/posts/527817",
+  "https://alquds.com/ar/posts/527816",
+  "https://alquds.com/ar/posts/527819",
+  "https://alquds.com/ar/posts/527820",
+  "https://alquds.com/ar/posts/527821"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
