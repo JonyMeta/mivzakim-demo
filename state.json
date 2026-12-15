@@ -1478,7 +1478,8 @@
   "https://www.ynet.co.il/news/article/r12ELRAg7x",
   "https://www.ynet.co.il/news/article/hyleca0e7l",
   "https://www.ynet.co.il/news/article/hyfdtr0lqg",
-  "https://www.ynet.co.il/news/article/b100p1jkzqe"
+  "https://www.ynet.co.il/news/article/b100p1jkzqe",
+  "https://www.ynet.co.il/news/article/hjv11byyzql"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2656,7 +2657,8 @@
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-lapid-meet-to-discuss-security-challenges-foreign-policy-priorities/",
   "https://www.timesofisrael.com/liveblog_entry/idf-says-libermans-ousted-military-secretary-to-stay-in-role-until-his-new-position-is-determined/",
   "https://www.timesofisrael.com/liveblog_entry/us-businessman-marc-rowan-to-receive-genesis-prize-a-pillar-of-the-american-jewish-community/",
-  "https://www.timesofisrael.com/liveblog_entry/after-israel-visit-eu-foreign-policy-chief-meets-pa-vice-president-in-ramallah/"
+  "https://www.timesofisrael.com/liveblog_entry/after-israel-visit-eu-foreign-policy-chief-meets-pa-vice-president-in-ramallah/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-searching-qalqilya-after-gunfire-reported-from-west-bank-city-toward-israeli-security-barrier/"
  ],
  "maariv": [
   "1393456",
@@ -3850,7 +3852,8 @@
   "1399049",
   "1399055",
   "1399058",
-  "1399059"
+  "1399059",
+  "1399060"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10552,7 +10555,8 @@
   "https://www.jpost.com/israel-news/article-918306",
   "https://www.jpost.com/israel-news/article-918307",
   "https://www.jpost.com/israel-news/sports/article-918311",
-  "https://www.jpost.com/israel-news/article-918312"
+  "https://www.jpost.com/israel-news/article-918312",
+  "https://www.jpost.com/israel-news/defense-news/article-918313"
  ],
  "globes": [
   "1001565252",
@@ -11213,7 +11217,8 @@
   "1001567545",
   "1001567552",
   "1001567546",
-  "1001567598"
+  "1001567598",
+  "1001567544"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -14933,7 +14938,9 @@
   "https://www.wattan.net/ar/news/504292.html",
   "https://www.wattan.net/ar/news/504293.html",
   "https://www.wattan.net/ar/news/504294.html",
-  "https://www.wattan.net/ar/news/504295.html"
+  "https://www.wattan.net/ar/news/504295.html",
+  "https://www.wattan.net/ar/news/504296.html",
+  "https://www.wattan.net/ar/news/504297.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/282525",
@@ -21168,7 +21175,5 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
