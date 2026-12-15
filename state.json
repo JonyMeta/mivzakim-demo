@@ -6854,10 +6854,6 @@
   "https://www.haaretz.co.il/gallery/music/2026-12-15/ty-article/.premium/000001a2-78ed-d61b-a7ef-faff57d80000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/mumlazim/article/21974482",
-  "https://www.israelhayom.co.il/mumlazim/article/21974478",
-  "https://www.israelhayom.co.il/mumlazim/article/21974471",
-  "https://www.israelhayom.co.il/news/education/article/21974114",
   "https://www.israelhayom.co.il/news/world-news/usa/article/21974327",
   "https://www.israelhayom.co.il/news/crime/article/21974238",
   "https://www.israelhayom.co.il/mumlazim/article/21974493",
@@ -9853,7 +9849,11 @@
   "https://www.israelhayom.co.il/travel/travel-in-israel/article/22068451",
   "https://www.israelhayom.co.il/tech/apps/article/22067941",
   "https://www.israelhayom.co.il/news/politics/article/22068723",
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/22068663"
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22068663",
+  "https://www.israelhayom.co.il/news/defense/article/22068745",
+  "https://www.israelhayom.co.il/forreal/localy/article/22068764",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22068861",
+  "https://www.israelhayom.co.il/culture/music/article/22068799"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -11050,7 +11050,9 @@
   "1001567472",
   "1001567493",
   "1001567497",
-  "1001567498"
+  "1001567498",
+  "1001567507",
+  "1001567505"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -12134,7 +12136,8 @@
   "https://www.calcalist.co.il/market/article/sjslporgmg",
   "https://www.calcalist.co.il/local_news/car/article/syuxqdcemg",
   "https://www.calcalist.co.il/article/r1o1woagxg",
-  "https://www.calcalist.co.il/calcalistech/article/bjpfetaeqg"
+  "https://www.calcalist.co.il/calcalistech/article/bjpfetaeqg",
+  "https://www.calcalist.co.il/calcalistech/article/skmxgkagqe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -12964,7 +12967,8 @@
   "2026-12-15 10:38 שר המשפטים הנכנס: מערכת המשפט זקוקה לרפורמה - אבל למען האזרח ולא למען הממשלה",
   "2026-12-15 11:09 שרת התחבורה הנכנסת טרנר: \"ישראל לא יכולה להיות ספרטה. בטיחות בדרכים - משימה לאומית\"",
   "2026-12-15 11:18 לפיד לשרת החוץ של האיחוד האירופי: מי שחושב שישראל מדינת אפרטהייד - בוא לבקר אותנו",
-  "2026-12-15 11:19 שרת החוץ של האיחוד האירופי קאלאס ללפיד: \"יש הזדמנות לפתוח שלב חדש ביחסים\""
+  "2026-12-15 11:19 שרת החוץ של האיחוד האירופי קאלאס ללפיד: \"יש הזדמנות לפתוח שלב חדש ביחסים\"",
+  "2026-12-15 10:38 שר המשפטים הנכנס פורר: מערכת המשפט זקוקה לרפורמה - אבל למען האזרח ולא למען הממשלה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -14656,7 +14660,10 @@
   "https://www.wattan.net/ar/news/504243.html",
   "https://www.wattan.net/ar/news/504244.html",
   "https://www.wattan.net/ar/news/504245.html",
-  "https://www.wattan.net/ar/news/504246.html"
+  "https://www.wattan.net/ar/news/504246.html",
+  "https://www.wattan.net/ar/news/504247.html",
+  "https://www.wattan.net/ar/news/504248.html",
+  "https://www.wattan.net/ar/news/504249.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/282338",
