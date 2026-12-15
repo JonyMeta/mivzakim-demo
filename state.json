@@ -3730,7 +3730,8 @@
   "1398807",
   "1398813",
   "1398815",
-  "1398816"
+  "1398816",
+  "1398823"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -6805,7 +6806,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-15/ty-article/.premium/000001a2-75ad-de8a-abe2-7dbd7b2a0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/localy/article/21972471",
   "https://www.israelhayom.co.il/news/politics/article/21972583",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/21972629",
   "https://www.israelhayom.co.il/culture/films/article/21972234",
@@ -9804,7 +9804,8 @@
   "https://www.israelhayom.co.il/news/politics/article/22067476",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22067621",
   "https://www.israelhayom.co.il/culture/tv/article/22067579",
-  "https://www.israelhayom.co.il/news/local/article/22067627"
+  "https://www.israelhayom.co.il/news/local/article/22067627",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22067716"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -10992,7 +10993,8 @@
   "1001567434",
   "1001567412",
   "1001567490",
-  "1001567491"
+  "1001567491",
+  "1001567488"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -20699,7 +20701,5 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
