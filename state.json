@@ -1477,7 +1477,8 @@
   "https://www.ynet.co.il/news/article/r1mmhaaxqe",
   "https://www.ynet.co.il/news/article/r12ELRAg7x",
   "https://www.ynet.co.il/news/article/hyleca0e7l",
-  "https://www.ynet.co.il/news/article/hyfdtr0lqg"
+  "https://www.ynet.co.il/news/article/hyfdtr0lqg",
+  "https://www.ynet.co.il/news/article/b100p1jkzqe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3847,7 +3848,9 @@
   "1399043",
   "1399047",
   "1399049",
-  "1399055"
+  "1399055",
+  "1399058",
+  "1399059"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -6968,7 +6971,8 @@
   "https://www.haaretz.co.il/sport/basketball/2026-12-15/ty-article-magazine/.premium/000001a2-79f6-d2a0-a7f3-7bf603f10000",
   "https://www.haaretz.co.il/digital/daily/2026-12-15/ty-article/.premium/000001a2-79c6-df23-afba-7bfe992f0000",
   "https://www.haaretz.co.il/news/world/europe/2026-12-15/ty-article/.premium/000001a2-7a0a-d3bd-a1fb-fe8fe72a0000",
-  "https://www.haaretz.co.il/news/weather/2026-12-15/ty-article/.premium/000001a2-7a16-d2a0-a7f3-7bb63ffd0000"
+  "https://www.haaretz.co.il/news/weather/2026-12-15/ty-article/.premium/000001a2-7a16-d2a0-a7f3-7bb63ffd0000",
+  "https://www.haaretz.co.il/news/world/america/2026-12-15/ty-article/000001a2-7a5d-de8a-abe2-7a5d9aad0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/defense/article/21978019",
@@ -10546,7 +10550,9 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918300",
   "https://www.jpost.com/israel-news/culture/article-918301",
   "https://www.jpost.com/israel-news/article-918306",
-  "https://www.jpost.com/israel-news/article-918307"
+  "https://www.jpost.com/israel-news/article-918307",
+  "https://www.jpost.com/israel-news/sports/article-918311",
+  "https://www.jpost.com/israel-news/article-918312"
  ],
  "globes": [
   "1001565252",
@@ -11206,7 +11212,8 @@
   "1001567537",
   "1001567545",
   "1001567552",
-  "1001567546"
+  "1001567546",
+  "1001567598"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -13179,7 +13186,8 @@
   "2026-12-15 16:51 זעם ביוון: קשישה פונתה מדירתה אחרי 48 שנה בעקבות רכישה של איש עסקים ישראלי",
   "2026-12-15 17:03 צה\"ל: הרמטכ\"ל לא המליץ על הדחת מזכירים צבאיים; תא\"ל איברהים ישרת בתפקיד עד דיון שיבוצים",
   "2026-12-15 17:23 טראמפ לארדואן בפסגת G20: מטוסי ה-F-35 ו-F-16 שלך אושרו ויועברו בהקדם",
-  "2026-12-15 17:34 בעקבות תלונות על תופעות בעיכול אצל תינוקות: משרד הבריאות בודק את השינויים במטרנה"
+  "2026-12-15 17:34 בעקבות תלונות על תופעות בעיכול אצל תינוקות: משרד הבריאות בודק את השינויים במטרנה",
+  "2026-12-15 17:44 טראמפ: אגיע להחלטה בעניין איראן בפגישה עם איזנקוט. אני חושב שנסתדר מצוין"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -21160,5 +21168,7 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
