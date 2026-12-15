@@ -6892,7 +6892,8 @@
   "https://www.haaretz.co.il/food/2026-12-15/ty-article-magazine/.premium/000001a2-7535-d04e-adbf-753fdd1e0000",
   "https://www.haaretz.co.il/food/service/2026-12-15/ty-article-recipe/000001a2-74bb-d28b-abf3-76fbefcc0000",
   "https://www.haaretz.co.il/gallery/2026-12-15/ty-article-magazine/.premium/000001a2-787a-d61b-a7ef-fa7b237a0000",
-  "https://www.haaretz.co.il/sport/israel-soccer/2026-12-15/ty-article-magazine/.premium/000001a2-7938-d04e-adbf-793b4a3f0000"
+  "https://www.haaretz.co.il/sport/israel-soccer/2026-12-15/ty-article-magazine/.premium/000001a2-7938-d04e-adbf-793b4a3f0000",
+  "https://www.haaretz.co.il/gallery/music/2026-12-15/ty-article/000001a2-78d4-d3bd-a1fb-fcdd872a0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/forreal/localy/article/21975557",
@@ -12203,7 +12204,7 @@
   "https://www.calcalist.co.il/style/article/rjnfzqrgxg",
   "https://www.calcalist.co.il/market/article/hkfmys0g7x"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -14752,7 +14753,9 @@
   "https://www.wattan.net/ar/news/504267.html",
   "https://www.wattan.net/ar/news/504268.html",
   "https://www.wattan.net/ar/news/504269.html",
-  "https://www.wattan.net/ar/news/504270.html"
+  "https://www.wattan.net/ar/news/504270.html",
+  "https://www.wattan.net/ar/news/504271.html",
+  "https://www.wattan.net/ar/news/504272.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/282387",
