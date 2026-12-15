@@ -1435,7 +1435,8 @@
   "https://www.ynet.co.il/news/article/rjuvc8ax7l",
   "https://www.ynet.co.il/news/article/hknijw0lme",
   "https://www.ynet.co.il/news/article/s1urrvcxqe",
-  "https://www.ynet.co.il/news/article/h1p0uwaxmg"
+  "https://www.ynet.co.il/news/article/h1p0uwaxmg",
+  "https://www.ynet.co.il/news/article/hkb4qwae7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2581,7 +2582,8 @@
   "https://www.timesofisrael.com/liveblog_entry/rescue-service-updates-jerusalem-fire-toll-to-28-injured/",
   "https://www.timesofisrael.com/liveblog_entry/in-first-report-finds-over-3-million-israelis-living-in-poverty/",
   "https://www.timesofisrael.com/liveblog_entry/reports-claim-israeli-strike-in-southern-lebanon/",
-  "https://www.timesofisrael.com/liveblog_entry/el-al-delta-planes-said-to-collide-on-jfk-tarmac-no-injuries-reported/"
+  "https://www.timesofisrael.com/liveblog_entry/el-al-delta-planes-said-to-collide-on-jfk-tarmac-no-injuries-reported/",
+  "https://www.timesofisrael.com/liveblog_entry/three-reported-injured-in-jfk-plane-collision/"
  ],
  "maariv": [
   "1393456",
@@ -12061,7 +12063,9 @@
   "https://www.calcalist.co.il/article/ryd24wrg7g",
   "https://www.calcalist.co.il/local_news/article/byaxbvcxxx",
   "https://www.calcalist.co.il/article/bkb7wvcxxe",
-  "https://www.calcalist.co.il/article/hy75dwcl7l"
+  "https://www.calcalist.co.il/article/hy75dwcl7l",
+  "https://www.calcalist.co.il/local_news/article/h1311tvclql",
+  "https://www.calcalist.co.il/market/article/l9s0d8ua7"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -14559,8 +14563,6 @@
   "https://www.wattan.net/ar/news/504236.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/282277",
-  "https://alquds.com/ar/posts/282276",
   "https://alquds.com/ar/posts/282279",
   "https://alquds.com/ar/community/5019",
   "https://alquds.com/ar/posts/282283",
@@ -17558,7 +17560,9 @@
   "https://alquds.com/ar/posts/527561",
   "https://alquds.com/ar/posts/527562",
   "https://alquds.com/ar/posts/527563",
-  "https://alquds.com/ar/posts/527568"
+  "https://alquds.com/ar/posts/527568",
+  "https://alquds.com/ar/posts/527571",
+  "https://alquds.com/ar/posts/527572"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -20695,5 +20699,7 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
