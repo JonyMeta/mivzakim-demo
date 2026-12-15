@@ -6774,8 +6774,6 @@
   "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-15/ty-article/.premium/000001a2-7610-de8a-abe2-7e10c7650000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/films/article/21971382",
-  "https://www.israelhayom.co.il/tech/tech-news/article/21971585",
   "https://www.israelhayom.co.il/health/article/21971899",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/21972001",
   "https://www.israelhayom.co.il/sport/world-soccer/article/21971786",
@@ -9773,7 +9771,9 @@
   "https://www.israelhayom.co.il/news/politics/article/22066990",
   "https://www.israelhayom.co.il/news/local/article/22067012",
   "https://www.israelhayom.co.il/forreal/paparazzi/article/22067025",
-  "https://www.israelhayom.co.il/news/welfare/article/22065570"
+  "https://www.israelhayom.co.il/news/welfare/article/22065570",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22063649",
+  "https://www.israelhayom.co.il/forreal/global/article/22067052"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -10324,7 +10324,8 @@
   "https://www.jpost.com/israel-news/culture/article-918213",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918215",
   "https://www.jpost.com/israel-news/article-918218",
-  "https://www.jpost.com/israel-news/article-918216"
+  "https://www.jpost.com/israel-news/article-918216",
+  "https://www.jpost.com/israel-news/article-918220"
  ],
  "globes": [
   "1001565252",
@@ -14464,7 +14465,8 @@
   "https://www.wattan.net/ar/news/504217.html",
   "https://www.wattan.net/ar/news/504218.html",
   "https://www.wattan.net/ar/news/504219.html",
-  "https://www.wattan.net/ar/news/504220.html"
+  "https://www.wattan.net/ar/news/504220.html",
+  "https://www.wattan.net/ar/news/504221.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/282237",
@@ -20580,6 +20582,6 @@
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
  "_racha": {
-  "Al-Quds: no pude leer la fuente": 7
+  "Al-Quds: no pude leer la fuente": 8
  }
 }
