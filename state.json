@@ -12008,7 +12008,8 @@
   "https://www.calcalist.co.il/market/article/r1zc5otx7e",
   "https://www.calcalist.co.il/shopping/article/hjnqvs6xqx",
   "https://www.calcalist.co.il/local_news/article/b1clt96xqx",
-  "https://www.calcalist.co.il/calcalistech/article/sjzw956e7g"
+  "https://www.calcalist.co.il/calcalistech/article/sjzw956e7g",
+  "https://www.calcalist.co.il/local_news/article/hklnjs6lqe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -12821,7 +12822,8 @@
   "2026-12-15 01:56 השרפה בירושלים: שניים נפגעו קשה משאיפת עשן; חולצו מעל 40 לכודים",
   "2026-12-15 02:10 לוחמי כיבוי האש השיגו שליטה מלאה בשרפה בירושלים: 53 לכודים חולצו, בהם שניים במצב קשה",
   "2026-12-15 02:35 הקואליציה בהובלת סעודיה: יירטנו טיל בליסטי ששוגר על ידי החות'ים בתימן לעבר ריאד",
-  "2026-12-15 05:34 הכנסת אישרה בקריאה שנייה ושלישית את ביטול החוק לפיצול תפקיד היועמ\"ש"
+  "2026-12-15 05:34 הכנסת אישרה בקריאה שנייה ושלישית את ביטול החוק לפיצול תפקיד היועמ\"ש",
+  "2026-12-15 06:00 דוח: יותר מ-3 מיליון עניים בישראל, זינוק של 53% במספר הילדים שחיים באי-ביטחון תזונתי"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -20058,7 +20060,8 @@
   "https://www.aljazeera.net/?t=1797294472",
   "https://www.aljazeera.net/?t=1797292917",
   "https://www.aljazeera.net/?t=1797303009",
-  "https://www.aljazeera.net/?t=1797303338"
+  "https://www.aljazeera.net/?t=1797303338",
+  "https://www.aljazeera.net/?t=1797307007"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -20582,6 +20585,6 @@
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
  "_racha": {
-  "Al-Quds: no pude leer la fuente": 8
+  "Al-Quds: no pude leer la fuente": 9
  }
 }
