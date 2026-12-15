@@ -1425,7 +1425,9 @@
   "https://www.ynet.co.il/news/article/hyov3zrxxx",
   "https://www.ynet.co.il/news/article/hjkl6gcxml",
   "https://www.ynet.co.il/news/article/ryvbo7cl7g",
-  "https://www.ynet.co.il/news/article/h1lrj4rg7e"
+  "https://www.ynet.co.il/news/article/h1lrj4rg7e",
+  "https://www.ynet.co.il/news/article/hjoa3nae7e",
+  "https://www.ynet.co.il/news/article/sygwh40e7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -12003,7 +12005,9 @@
   "https://www.calcalist.co.il/market/article/syhknaagql",
   "https://www.calcalist.co.il/local_news/article/sydztcalqe",
   "https://www.calcalist.co.il/market/article/r1zc5otx7e",
-  "https://www.calcalist.co.il/shopping/article/hjnqvs6xqx"
+  "https://www.calcalist.co.il/shopping/article/hjnqvs6xqx",
+  "https://www.calcalist.co.il/local_news/article/b1clt96xqx",
+  "https://www.calcalist.co.il/calcalistech/article/sjzw956e7g"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -20576,7 +20580,6 @@
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
  "_racha": {
-  "Calcalist: no pude leer la fuente": 1,
-  "Al-Quds: no pude leer la fuente": 6
+  "Al-Quds: no pude leer la fuente": 7
  }
 }
