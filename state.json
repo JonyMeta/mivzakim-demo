@@ -6768,12 +6768,10 @@
   "https://www.haaretz.co.il/news/world/middle-east/2026-12-15/ty-article/.premium/000001a2-762e-df23-afba-7efe9bd20000",
   "https://www.haaretz.co.il/news/magazine/2026-12-15/ty-article-magazine/.premium/000001a2-6eec-de6e-a7a2-ffeed8e20000",
   "https://www.haaretz.co.il/news/politi/2026-12-15/ty-article-magazine/.premium/000001a2-7544-df23-afba-7ffc54370000",
-  "https://www.haaretz.co.il/science/2026-12-15/ty-article/.premium/000001a2-761a-de8a-abe2-7e1a84e50000"
+  "https://www.haaretz.co.il/science/2026-12-15/ty-article/.premium/000001a2-761a-de8a-abe2-7e1a84e50000",
+  "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-15/ty-article/.premium/000001a2-7610-de8a-abe2-7e10c7650000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/localy/article/21971875",
-  "https://www.israelhayom.co.il/lifestyle/design/article/21971840",
-  "https://www.israelhayom.co.il/forreal/paparazzi/article/21971757",
   "https://www.israelhayom.co.il/culture/films/article/21971382",
   "https://www.israelhayom.co.il/tech/tech-news/article/21971585",
   "https://www.israelhayom.co.il/health/article/21971899",
@@ -9770,7 +9768,10 @@
   "https://www.israelhayom.co.il/news/local/article/22066924",
   "https://www.israelhayom.co.il/news/law/article/22066938",
   "https://www.israelhayom.co.il/news/local/article/22066968",
-  "https://www.israelhayom.co.il/news/politics/article/22066990"
+  "https://www.israelhayom.co.il/news/politics/article/22066990",
+  "https://www.israelhayom.co.il/news/local/article/22067012",
+  "https://www.israelhayom.co.il/forreal/paparazzi/article/22067025",
+  "https://www.israelhayom.co.il/news/welfare/article/22065570"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -10943,7 +10944,10 @@
   "1001567444",
   "1001567408",
   "1001567438",
-  "1001567448"
+  "1001567448",
+  "1001567402",
+  "1001567442",
+  "1001567406"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -20572,7 +20576,7 @@
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
  "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1,
-  "Al-Quds: no pude leer la fuente": 5
+  "Calcalist: no pude leer la fuente": 1,
+  "Al-Quds: no pude leer la fuente": 6
  }
 }
