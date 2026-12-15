@@ -3874,7 +3874,8 @@
   "1399068",
   "1399070",
   "1399083",
-  "1399092"
+  "1399092",
+  "1399099"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -7004,7 +7005,8 @@
   "https://www.haaretz.co.il/opinions/2026-12-15/ty-article-opinion/.premium/000001a2-7a3f-d2a0-a7f3-7bbf00d40000",
   "https://www.haaretz.co.il/opinions/letters/2026-12-15/ty-article-opinion/.premium/000001a2-798c-d04e-adbf-799f34a20000",
   "https://www.haaretz.co.il/opinions/orly/2026-12-15/ty-article-opinion/.premium/000001a2-7a9f-d2a0-a7f3-7bbfd5640000",
-  "https://www.haaretz.co.il/opinions/letters/2026-12-15/ty-article-opinion/.premium/000001a2-7978-d2a0-a7f3-7bfc0af10000"
+  "https://www.haaretz.co.il/opinions/letters/2026-12-15/ty-article-opinion/.premium/000001a2-7978-d2a0-a7f3-7bfc0af10000",
+  "https://www.haaretz.co.il/news/politi/2026-12-15/ty-article/.premium/000001a2-7a45-d04e-adbf-7b5fcae00000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/lifestyle/fashion/article/21978753",
@@ -10593,7 +10595,8 @@
   "https://www.jpost.com/israel-news/defense-news/article-918315",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918316",
   "https://www.jpost.com/israel-news/culture/article-918324",
-  "https://www.jpost.com/israel-news/culture/article-918326"
+  "https://www.jpost.com/israel-news/culture/article-918326",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918327"
  ],
  "globes": [
   "1001565252",
@@ -20755,7 +20758,11 @@
   "https://www.aljazeera.net/?t=1797336761",
   "https://www.aljazeera.net/?t=1797340719",
   "https://www.aljazeera.net/?t=1797350883",
-  "https://www.aljazeera.net/?t=1797341210"
+  "https://www.aljazeera.net/?t=1797341210",
+  "https://www.aljazeera.net/?t=1797351402",
+  "https://www.aljazeera.net/?t=1797354884",
+  "https://www.aljazeera.net/?t=1797347573",
+  "https://www.aljazeera.net/?t=1797356450"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -21289,5 +21296,7 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
