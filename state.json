@@ -6785,9 +6785,6 @@
   "https://www.haaretz.co.il/sport/nba/2026-12-15/ty-article/000001a2-77e2-d2a0-a7f3-7fe6c4210000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/21972090",
-  "https://www.israelhayom.co.il/forreal/localy/article/21972141",
-  "https://www.israelhayom.co.il/business/real-estate/article/21967123",
   "https://www.israelhayom.co.il/news/world-news/article/21971833",
   "https://www.israelhayom.co.il/culture/art/article/21971336",
   "https://www.israelhayom.co.il/food/food-news/article/21972005",
@@ -9784,7 +9781,10 @@
   "https://www.israelhayom.co.il/opinions/article/22067131",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22067155",
   "https://www.israelhayom.co.il/opinions/article/22067166",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22067214"
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22067214",
+  "https://www.israelhayom.co.il/maariv-lanoar/teen-magazine/article/22067216",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22067225",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22067265"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -12844,7 +12844,8 @@
   "2026-12-15 02:10 לוחמי כיבוי האש השיגו שליטה מלאה בשרפה בירושלים: 53 לכודים חולצו, בהם שניים במצב קשה",
   "2026-12-15 02:35 הקואליציה בהובלת סעודיה: יירטנו טיל בליסטי ששוגר על ידי החות'ים בתימן לעבר ריאד",
   "2026-12-15 05:34 הכנסת אישרה בקריאה שנייה ושלישית את ביטול החוק לפיצול תפקיד היועמ\"ש",
-  "2026-12-15 06:00 דוח: יותר מ-3 מיליון עניים בישראל, זינוק של 53% במספר הילדים שחיים באי-ביטחון תזונתי"
+  "2026-12-15 06:00 דוח: יותר מ-3 מיליון עניים בישראל, זינוק של 53% במספר הילדים שחיים באי-ביטחון תזונתי",
+  "2026-12-15 07:56 קריב על התנגדות חלק מהמשפחות השכולות לוועדת חקירה: \"יש לנהוג ברגישות, אבל זה חוק מוסרי\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -14498,7 +14499,9 @@
   "https://www.wattan.net/ar/news/504225.html",
   "https://www.wattan.net/ar/news/504226.html",
   "https://www.wattan.net/ar/news/504227.html",
-  "https://www.wattan.net/ar/news/504228.html"
+  "https://www.wattan.net/ar/news/504228.html",
+  "https://www.wattan.net/ar/news/504229.html",
+  "https://www.wattan.net/ar/news/504230.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/282242",
