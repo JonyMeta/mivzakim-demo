@@ -7009,9 +7009,6 @@
   "https://www.haaretz.co.il/news/politi/2026-12-15/ty-article/.premium/000001a2-7a45-d04e-adbf-7b5fcae00000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/21978753",
-  "https://www.israelhayom.co.il/news/law/article/21978697",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/21978579",
   "https://www.israelhayom.co.il/forreal/localy/article/21978797",
   "https://www.israelhayom.co.il/sport/world-soccer/article/21978710",
   "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/21978808",
@@ -10008,7 +10005,10 @@
   "https://www.israelhayom.co.il/forreal/localy/article/22073146",
   "https://www.israelhayom.co.il/sport/other-sports/article/22073294",
   "https://www.israelhayom.co.il/news/crime/article/22073646",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22073794"
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22073794",
+  "https://www.israelhayom.co.il/weather/article/22072272",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22073727",
+  "https://www.israelhayom.co.il/forreal/localy/article/22073865"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -10596,7 +10596,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918316",
   "https://www.jpost.com/israel-news/culture/article-918324",
   "https://www.jpost.com/israel-news/culture/article-918326",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918327"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918327",
+  "https://www.jpost.com/israel-news/crime-in-israel/article-918277"
  ],
  "globes": [
   "1001565252",
@@ -13944,7 +13945,8 @@
   "https://www.sadanews.ps/business/362137.html",
   "https://www.sadanews.ps/business/362141.html",
   "https://www.sadanews.ps/news/362145.html",
-  "https://www.sadanews.ps/news/362156.html"
+  "https://www.sadanews.ps/news/362156.html",
+  "https://www.sadanews.ps/news/362160.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -15024,9 +15026,6 @@
   "https://www.wattan.net/ar/news/504309.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/282570",
-  "https://alquds.com/ar/posts/282577",
-  "https://alquds.com/ar/community/5034",
   "https://alquds.com/ar/community/5037",
   "https://alquds.com/ar/posts/282581",
   "https://alquds.com/ar/posts/282583",
@@ -18023,7 +18022,10 @@
   "https://alquds.com/ar/posts/527876",
   "https://alquds.com/ar/posts/527877",
   "https://alquds.com/ar/community/5322",
-  "https://alquds.com/ar/posts/527878"
+  "https://alquds.com/ar/posts/527878",
+  "https://alquds.com/ar/posts/527882",
+  "https://alquds.com/ar/posts/527883",
+  "https://alquds.com/ar/posts/527884"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -21296,7 +21298,5 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
