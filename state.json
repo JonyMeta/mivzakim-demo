@@ -3802,7 +3802,8 @@
   "1398948",
   "1398951",
   "1398955",
-  "1398963"
+  "1398963",
+  "1398966"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -6903,7 +6904,9 @@
   "https://www.haaretz.co.il/gallery/2026-12-15/ty-article-magazine/.premium/000001a2-787a-d61b-a7ef-fa7b237a0000",
   "https://www.haaretz.co.il/sport/israel-soccer/2026-12-15/ty-article-magazine/.premium/000001a2-7938-d04e-adbf-793b4a3f0000",
   "https://www.haaretz.co.il/gallery/music/2026-12-15/ty-article/000001a2-78d4-d3bd-a1fb-fcdd872a0000",
-  "https://www.haaretz.co.il/food/10-recipes/2026-12-15/ty-article-magazine/00000195-1059-d020-abbd-3a5d41990000"
+  "https://www.haaretz.co.il/food/10-recipes/2026-12-15/ty-article-magazine/00000195-1059-d020-abbd-3a5d41990000",
+  "https://www.haaretz.co.il/news/world/africa/2026-12-15/ty-article/.premium/000001a2-796a-d3e4-adb3-fdeb5cae0000",
+  "https://www.haaretz.co.il/gallery/cinema/2026-12-15/ty-article/000001a2-798c-dfbc-abab-f9bea00f0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/defense/article/21975812",
@@ -11120,7 +11123,8 @@
   "1001567520",
   "1001567516",
   "1001567381",
-  "1001567523"
+  "1001567523",
+  "1001567399"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -12217,7 +12221,9 @@
   "https://www.calcalistech.com/ctechnews/article/mko7g1mlo",
   "https://www.calcalist.co.il/style/article/rjnfzqrgxg",
   "https://www.calcalist.co.il/market/article/hkfmys0g7x",
-  "https://www.calcalist.co.il/local_news/article/hyexnsrxqe"
+  "https://www.calcalist.co.il/local_news/article/hyexnsrxqe",
+  "https://www.calcalist.co.il/real-estate/article/bkcp00yrgqg",
+  "https://www.calcalist.co.il/article/bk11ciore7g"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -13054,7 +13060,9 @@
   "2026-12-15 12:49 אחרי איזנקוט: גם שר הביטחון ליברמן הדיח את מזכירו הצבאי",
   "2026-12-15 12:25 שורד השבי אור לוי על הקמת ועדת החקירה: 3 שנים מאוחר מדי, היה מי שרצה להעלים את הנתונים",
   "2026-12-15 13:44 שר התרבות קריב ביטל את טקס פרסי הקולנוע שיזם קודמו",
-  "2026-12-15 13:55 בעקבות הפגנה: כביש 4 נחסם לתנועה סמוך לגשר בר אילן"
+  "2026-12-15 13:55 בעקבות הפגנה: כביש 4 נחסם לתנועה סמוך לגשר בר אילן",
+  "2026-12-15 13:53 שר התרבות קריב ביטל את טקס פרסי הקולנוע שיזם קודמו",
+  "2026-12-15 14:02 בן 14 במצב בינוני לאחר שנדקר בקטטה בבית ספר בלוד, החשוד בדקירה נעצר"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -14777,11 +14785,6 @@
   "https://www.wattan.net/ar/news/504273.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/282401",
-  "https://alquds.com/ar/posts/282402",
-  "https://alquds.com/ar/posts/282404",
-  "https://alquds.com/ar/posts/282403",
-  "https://alquds.com/ar/posts/282405",
   "https://alquds.com/ar/posts/282406",
   "https://alquds.com/ar/posts/282409",
   "https://alquds.com/ar/posts/282410",
@@ -17776,7 +17779,12 @@
   "https://alquds.com/ar/posts/527704",
   "https://alquds.com/ar/posts/527705",
   "https://alquds.com/ar/posts/527706",
-  "https://alquds.com/ar/posts/527707"
+  "https://alquds.com/ar/posts/527707",
+  "https://alquds.com/ar/posts/527708",
+  "https://alquds.com/ar/posts/527709",
+  "https://alquds.com/ar/posts/527710",
+  "https://alquds.com/ar/posts/527711",
+  "https://alquds.com/ar/posts/527712"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -20913,7 +20921,8 @@
   "https://www.wsj.com/politics/national-security/general-atomics-to-reopen-reaper-drone-production-after-u-s-losses-in-iran-war-35a4ea2e",
   "https://www.wsj.com/world/middle-east/the-12-hours-of-terror-aboard-a-tanker-attacked-twice-by-iran-ee44d9a3",
   "https://www.wsj.com/business/energy-oil/oil-slips-as-global-surplus-prospects-outweigh-hormuz-risks-e8965a3d",
-  "https://www.wsj.com/articles/the-12-hours-of-terror-on-a-tanker-struck-in-the-strait-of-hormuz-5a38dd58"
+  "https://www.wsj.com/articles/the-12-hours-of-terror-on-a-tanker-struck-in-the-strait-of-hormuz-5a38dd58",
+  "https://www.wsj.com/logistics-report/hapag-lloyds-revised-offer-for-zim-aims-to-ease-israeli-concerns-b0113d9f"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
@@ -20960,7 +20969,5 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
