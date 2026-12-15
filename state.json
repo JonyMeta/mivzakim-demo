@@ -3881,7 +3881,9 @@
   "1399083",
   "1399092",
   "1399099",
-  "1399114"
+  "1399114",
+  "1399115",
+  "1399116"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10608,7 +10610,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918327",
   "https://www.jpost.com/israel-news/crime-in-israel/article-918277",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918328",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918319"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918319",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918331"
  ],
  "globes": [
   "1001565252",
@@ -12415,7 +12418,8 @@
   "https://www.calcalist.co.il/market/article/r1gbwxkzql",
   "https://www.calcalist.co.il/local_news/article/s176eejz7g",
   "https://www.calcalistech.com/ctechnews/article/wthrzws8o",
-  "https://www.calcalist.co.il/market/article/hk7iszk11qx"
+  "https://www.calcalist.co.il/market/article/hk7iszk11qx",
+  "https://www.calcalist.co.il/market/article/hjuhszy11xg"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -13280,7 +13284,8 @@
   "2026-12-15 21:04 נשיא העליון מתלבט: איסוף החומרים לוועדת החקירה מחדש - או הסתמכות על צה\"ל והמבקר",
   "2026-12-15 21:04 הסרט הישראלי \"עצמאות\" של הבמאי משה רוזנטל לא יתמודד על פרס הסרט הזר בטקס האוסקר",
   "2026-12-15 21:14 \"עצמאות\" של משה רוזנטל מחוץ למרוץ לאוסקר - \"נז\"א\" בפנים",
-  "2026-12-15 21:17 מכבי תל אביב בכדורסל הובסה 77:93 בידי זאלג'יריס קובנה במסגרת היורוליג"
+  "2026-12-15 21:17 מכבי תל אביב בכדורסל הובסה 77:93 בידי זאלג'יריס קובנה במסגרת היורוליג",
+  "2026-12-15 21:20 בשבוע הבא: שרי החוץ של צרפת וקפריסין צפויים להגיע לישראל כאורחיו של מקבילם לפיד"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -15058,7 +15063,6 @@
   "https://www.wattan.net/ar/news/504316.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/282599",
   "https://alquds.com/ar/posts/282600",
   "https://alquds.com/ar/posts/282602",
   "https://alquds.com/ar/posts/282601",
@@ -18057,7 +18061,8 @@
   "https://alquds.com/ar/posts/527896",
   "https://alquds.com/ar/posts/527897",
   "https://alquds.com/ar/posts/527898",
-  "https://alquds.com/ar/community/5324"
+  "https://alquds.com/ar/community/5324",
+  "https://alquds.com/ar/posts/527907"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -20806,7 +20811,12 @@
   "https://www.aljazeera.net/?t=1797353961",
   "https://www.aljazeera.net/?t=1797344987",
   "https://www.aljazeera.net/?t=1797325071",
-  "https://www.aljazeera.net/?t=1797321904"
+  "https://www.aljazeera.net/?t=1797321904",
+  "https://www.aljazeera.net/?t=1797354181",
+  "https://www.aljazeera.net/?t=1797358623",
+  "https://www.aljazeera.net/?t=1797353633",
+  "https://www.aljazeera.net/?t=1797356360",
+  "https://www.aljazeera.net/?t=1797356716"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
