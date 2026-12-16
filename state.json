@@ -4052,7 +4052,8 @@
   "1399393",
   "1399399",
   "1399402",
-  "1399403"
+  "1399403",
+  "1399408"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11620,7 +11621,8 @@
   "1001567749",
   "1001567579",
   "1001567762",
-  "1001567756"
+  "1001567756",
+  "1001567769"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -12815,7 +12817,9 @@
   "https://www.calcalist.co.il/local_news/article/sjgypze117l",
   "https://www.calcalist.co.il/local_news/article/sjybfmlwml",
   "https://www.calcalist.co.il/article/bjwnn7ebqg",
-  "https://www.calcalist.co.il/market/article/ddy84b6u1"
+  "https://www.calcalist.co.il/market/article/ddy84b6u1",
+  "https://www.calcalist.co.il/local_news/article/skgyoql11mg",
+  "https://www.calcalist.co.il/calcalistech/article/b1zekqx117e"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -13731,7 +13735,8 @@
   "2026-12-16 16:21 ניו זילנד לתושבים: שמרו מזון, נייר טואלט וכסף מזומן אם תהיה מתקפת סייבר",
   "2026-12-16 16:35 חיילי או\"ם בסוריה נפצעו באורח קשה ואנוש מירי בשוגג של צה\"ל באזור החרמון",
   "2026-12-16 16:45 צה\"ל מאשר: \"פגז ארטילרי פגע בשוגג במתקן של האו\"ם. נסיבות האירוע יתוחקרו באופן מיידי\"",
-  "2026-12-16 16:50 לפחות שני חיילי או\"ם בסוריה נהרגו בעקבות הירי בשוגג של צה\"ל"
+  "2026-12-16 16:50 לפחות שני חיילי או\"ם בסוריה נהרגו בעקבות הירי בשוגג של צה\"ל",
+  "2026-12-16 17:23 הרמטכ\"ל על התקרית החריגה בדרום סוריה: אירוע חמור, הנחתי לתחקר אותו בהקדם"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -15604,10 +15609,10 @@
   "https://www.wattan.net/ar/news/504394.html",
   "https://www.wattan.net/ar/news/504395.html",
   "https://www.wattan.net/ar/news/504396.html",
-  "https://www.wattan.net/ar/news/504397.html"
+  "https://www.wattan.net/ar/news/504397.html",
+  "https://www.wattan.net/ar/news/504398.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283089",
   "https://alquds.com/ar/posts/283090",
   "https://alquds.com/ar/posts/283093",
   "https://alquds.com/ar/posts/283094",
@@ -18606,7 +18611,8 @@
   "https://alquds.com/ar/posts/528366",
   "https://alquds.com/ar/posts/528367",
   "https://alquds.com/ar/posts/528371",
-  "https://alquds.com/ar/posts/528372"
+  "https://alquds.com/ar/posts/528372",
+  "https://alquds.com/ar/posts/528373"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
