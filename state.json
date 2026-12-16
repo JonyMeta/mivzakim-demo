@@ -4026,7 +4026,8 @@
   "1399349",
   "1399351",
   "1399354",
-  "1399363"
+  "1399363",
+  "1399371"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -12765,7 +12766,8 @@
   "https://www.calcalist.co.il/local_news/article/rjmgqbxwxx",
   "https://www.calcalist.co.il/local_news/article/byshdbe11mg",
   "https://www.calcalist.co.il/local_news/article/bkdtvjew7x",
-  "https://www.calcalist.co.il/calcalistech/article/rjn89bxb7g"
+  "https://www.calcalist.co.il/calcalistech/article/rjn89bxb7g",
+  "https://www.calcalist.co.il/local_news/article/s1f0h11g11qx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -14399,7 +14401,8 @@
   "https://www.sadanews.ps/articles/362284.html",
   "https://www.sadanews.ps/news/362288.html",
   "https://www.sadanews.ps/news/362299.html",
-  "https://www.sadanews.ps/news/362303.html"
+  "https://www.sadanews.ps/news/362303.html",
+  "https://www.sadanews.ps/business/362307.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -15535,17 +15538,10 @@
   "https://www.wattan.net/ar/news/504380.html",
   "https://www.wattan.net/ar/news/504381.html",
   "https://www.wattan.net/ar/news/504383.html",
-  "https://www.wattan.net/ar/news/504384.html"
+  "https://www.wattan.net/ar/news/504384.html",
+  "https://www.wattan.net/ar/news/504385.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5067",
-  "https://alquds.com/ar/posts/283049",
-  "https://alquds.com/ar/posts/283051",
-  "https://alquds.com/ar/posts/283050",
-  "https://alquds.com/ar/posts/283052",
-  "https://alquds.com/ar/posts/283053",
-  "https://alquds.com/ar/posts/283054",
-  "https://alquds.com/ar/posts/283055",
   "https://alquds.com/ar/posts/283056",
   "https://alquds.com/ar/posts/283058",
   "https://alquds.com/ar/posts/283059",
@@ -18537,7 +18533,15 @@
   "https://alquds.com/ar/posts/528309",
   "https://alquds.com/ar/posts/528310",
   "https://alquds.com/ar/posts/528311",
-  "https://alquds.com/ar/posts/528317"
+  "https://alquds.com/ar/posts/528317",
+  "https://alquds.com/ar/posts/528319",
+  "https://alquds.com/ar/posts/528322",
+  "https://alquds.com/ar/posts/528323",
+  "https://alquds.com/ar/posts/528324",
+  "https://alquds.com/ar/posts/528325",
+  "https://alquds.com/ar/posts/528326",
+  "https://alquds.com/ar/posts/528327",
+  "https://alquds.com/ar/posts/528328"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
