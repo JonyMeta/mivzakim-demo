@@ -7388,9 +7388,6 @@
   "https://www.haaretz.co.il/news/law/2026-12-16/ty-article/.premium/000001a2-8068-d2a0-a7f3-9bec6c860000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/21988125",
-  "https://www.israelhayom.co.il/news/world-news/other/article/21988540",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/21988596",
   "https://www.israelhayom.co.il/news/politics/article/21988598",
   "https://www.israelhayom.co.il/tech/tech-news/article/21987701",
   "https://www.israelhayom.co.il/news/welfare/article/21988432",
@@ -10387,7 +10384,10 @@
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22083686",
   "https://www.israelhayom.co.il/culture/tv/article/22083712",
   "https://www.israelhayom.co.il/culture/music/article/22083800",
-  "https://www.israelhayom.co.il/news/local/article/22083554"
+  "https://www.israelhayom.co.il/news/local/article/22083554",
+  "https://www.israelhayom.co.il/news/local/article/22083851",
+  "https://www.israelhayom.co.il/culture/stage/article/22083926",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22083945"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -14630,7 +14630,8 @@
   "https://www.sadanews.ps/news/362405.html",
   "https://www.sadanews.ps/news/362409.html",
   "https://www.sadanews.ps/news/362413.html",
-  "https://www.sadanews.ps/videos/362417.html"
+  "https://www.sadanews.ps/videos/362417.html",
+  "https://www.sadanews.ps/news/362428.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -15796,9 +15797,6 @@
   "https://www.wattan.net/ar/news/504416.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283246",
-  "https://alquds.com/ar/posts/283247",
-  "https://alquds.com/ar/posts/283255",
   "https://alquds.com/ar/posts/283254",
   "https://alquds.com/ar/posts/283257",
   "https://alquds.com/ar/posts/283258",
@@ -18795,7 +18793,10 @@
   "https://alquds.com/ar/posts/528492",
   "https://alquds.com/ar/posts/528493",
   "https://alquds.com/ar/posts/528494",
-  "https://alquds.com/ar/posts/528498"
+  "https://alquds.com/ar/posts/528498",
+  "https://alquds.com/ar/posts/528500",
+  "https://alquds.com/ar/posts/528501",
+  "https://alquds.com/ar/posts/528502"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -22347,7 +22348,5 @@
   "https://www.washingtonpost.com/world/2026/12/16/israeli-military-says-it-inadvertently-struck-un-facility-syria/",
   "https://www.washingtonpost.com/national-security/2026/12/16/top-generals-promotion-is-derailed-by-senate-amid-iran-war-fallout-officials-say/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
