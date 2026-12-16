@@ -11422,7 +11422,8 @@
   "1001567691",
   "1001567620",
   "1001567451",
-  "1001567694"
+  "1001567694",
+  "1001567698"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -13464,7 +13465,8 @@
   "2026-12-16 09:07 דני אבדיה קלע 25 נקודות, אך פורטלנד טרייל בלייזרס הפסידה 120:111 לדנבר נאגטס ב-NBA",
   "2026-12-16 09:09 איראן: מכלית נפט עלתה באש כשפגעה במוקש ימי סמוך למצר הורמוז",
   "2026-12-16 09:21 בית הדין לתחרות הוציא צו זמני נגד הטלת מגבלות על שימוש בסוכני בינה מלאכותית בוואטסאפ",
-  "2026-12-16 09:43 השר גולן בעקבות תקיפת ערבים אמש בהפגנת הימין בי-ם: אקיים דיון דחוף הערב עם המפכ\"ל"
+  "2026-12-16 09:43 השר גולן בעקבות תקיפת ערבים אמש בהפגנת הימין בי-ם: אקיים דיון דחוף הערב עם המפכ\"ל",
+  "2026-12-16 09:33 האלימות בהפגנת הימין בי-ם: המשטרה הקימה צוות חקירה מיוחד, 4 חשודים נעצרו"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -15279,11 +15281,10 @@
   "https://www.wattan.net/ar/news/504339.html",
   "https://www.wattan.net/ar/news/504340.html",
   "https://www.wattan.net/ar/news/504341.html",
-  "https://www.wattan.net/ar/news/504342.html"
+  "https://www.wattan.net/ar/news/504342.html",
+  "https://www.wattan.net/ar/news/504343.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/282815",
-  "https://alquds.com/ar/posts/282816",
   "https://alquds.com/ar/posts/282818",
   "https://alquds.com/ar/posts/282819",
   "https://alquds.com/ar/posts/282821",
@@ -18281,7 +18282,9 @@
   "https://alquds.com/ar/posts/528116",
   "https://alquds.com/ar/community/5332",
   "https://alquds.com/ar/posts/528121",
-  "https://alquds.com/ar/posts/528122"
+  "https://alquds.com/ar/posts/528122",
+  "https://alquds.com/ar/posts/528123",
+  "https://alquds.com/ar/posts/528124"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -21105,7 +21108,10 @@
   "https://www.aljazeera.net/?t=1797226300",
   "https://www.aljazeera.net/?t=1797395682",
   "https://www.aljazeera.net/?t=1797406315",
-  "https://www.aljazeera.net/?t=1797345949"
+  "https://www.aljazeera.net/?t=1797345949",
+  "https://www.aljazeera.net/?t=1797398932",
+  "https://www.aljazeera.net/?t=1797397686",
+  "https://www.aljazeera.net/?t=1797403316"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -21648,7 +21654,5 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {
-  "Globes: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
