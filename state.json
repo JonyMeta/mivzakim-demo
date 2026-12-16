@@ -11685,7 +11685,8 @@
   "1001567776",
   "1001567847",
   "1001567780",
-  "1001567813"
+  "1001567813",
+  "1001567849"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -15703,7 +15704,8 @@
   "https://www.wattan.net/ar/news/504402.html",
   "https://www.wattan.net/ar/news/504403.html",
   "https://www.wattan.net/ar/news/504404.html",
-  "https://www.wattan.net/ar/news/504407.html"
+  "https://www.wattan.net/ar/news/504407.html",
+  "https://www.wattan.net/ar/news/504408.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/283162",
@@ -21652,7 +21654,10 @@
   "https://www.aljazeera.net/?t=1797413410",
   "https://www.aljazeera.net/?t=1797434302",
   "https://www.aljazeera.net/?t=1797436385",
-  "https://www.aljazeera.net/?t=1797416175"
+  "https://www.aljazeera.net/?t=1797416175",
+  "https://www.aljazeera.net/?t=1797440394",
+  "https://www.aljazeera.net/?t=1797438105",
+  "https://www.aljazeera.net/?t=1797417721"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -22207,5 +22212,7 @@
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/",
   "https://www.washingtonpost.com/world/2026/12/16/israeli-military-says-it-inadvertently-struck-un-facility-syria/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
