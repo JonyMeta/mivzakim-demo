@@ -1583,7 +1583,8 @@
   "https://www.ynet.co.il/news/article/bjg4dhx11xx",
   "https://www.ynet.co.il/news/article/sycgshe11xl",
   "https://www.ynet.co.il/news/article/hy2oore117g",
-  "https://www.ynet.co.il/news/article/hyztqsx117l"
+  "https://www.ynet.co.il/news/article/hyztqsx117l",
+  "https://www.ynet.co.il/news/article/hyhyabgwqg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2828,7 +2829,10 @@
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-has-done-this-before-hillary-clinton-says-ex-pms-rhetoric-recalls-leadup-to-rabin-assassination/",
   "https://www.timesofisrael.com/liveblog_entry/guterres-expresses-profound-sorrow-over-peacekeeper-deaths-acknowledges-israeli-investigation/",
   "https://www.timesofisrael.com/liveblog_entry/british-man-jailed-20-years-for-planning-islamist-extremist-mass-casualty-attacks/",
-  "https://www.timesofisrael.com/liveblog_entry/transportation-minister-decides-civil-aviation-authority-will-vet-foreign-airlines/"
+  "https://www.timesofisrael.com/liveblog_entry/transportation-minister-decides-civil-aviation-authority-will-vet-foreign-airlines/",
+  "https://www.timesofisrael.com/liveblog_entry/death-toll-rises-to-4-in-errant-israeli-shelling-of-un-post-in-syria/",
+  "https://www.timesofisrael.com/liveblog_entry/shas-spiritual-leadership-rules-out-joining-leftist-eisenkot-government/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-huckabee-discuss-pms-upcoming-meeting-with-trump/"
  ],
  "maariv": [
   "1393456",
@@ -12886,7 +12890,9 @@
   "https://www.calcalist.co.il/calcalistech/article/b1zekqx117e",
   "https://www.calcalist.co.il/local_news/article/ry5w7nl117e",
   "https://www.calcalist.co.il/local_news/article/s1rz0nez7g",
-  "https://www.calcalist.co.il/local_news/article/rykzvslwql"
+  "https://www.calcalist.co.il/local_news/article/rykzvslwql",
+  "https://www.calcalist.co.il/market/article/hyue0vezxe",
+  "https://www.calcalist.co.il/local_news/article/r1pjthgb7x"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -21657,7 +21663,9 @@
   "https://www.aljazeera.net/?t=1797416175",
   "https://www.aljazeera.net/?t=1797440394",
   "https://www.aljazeera.net/?t=1797438105",
-  "https://www.aljazeera.net/?t=1797417721"
+  "https://www.aljazeera.net/?t=1797417721",
+  "https://www.aljazeera.net/?t=1797426181",
+  "https://www.aljazeera.net/?t=1797399800"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -22212,7 +22220,5 @@
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/",
   "https://www.washingtonpost.com/world/2026/12/16/israeli-military-says-it-inadvertently-struck-un-facility-syria/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
