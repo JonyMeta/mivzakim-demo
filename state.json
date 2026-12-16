@@ -1551,7 +1551,9 @@
   "https://www.ynet.co.il/news/article/ry00gcbxwxg",
   "https://www.ynet.co.il/news/article/sklmkzl11xg",
   "https://www.ynet.co.il/news/article/skb4gmez7l",
-  "https://www.ynet.co.il/news/article/s1wfc11ezmx"
+  "https://www.ynet.co.il/news/article/s1wfc11ezmx",
+  "https://www.ynet.co.il/news/article/rjbcdggzmx",
+  "https://www.ynet.co.il/news/article/b1b48mxzqe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4029,7 +4031,8 @@
   "1399354",
   "1399363",
   "1399371",
-  "1399373"
+  "1399373",
+  "1399375"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -12774,7 +12777,8 @@
   "https://www.calcalist.co.il/local_news/article/byshdbe11mg",
   "https://www.calcalist.co.il/local_news/article/bkdtvjew7x",
   "https://www.calcalist.co.il/calcalistech/article/rjn89bxb7g",
-  "https://www.calcalist.co.il/local_news/article/s1f0h11g11qx"
+  "https://www.calcalist.co.il/local_news/article/s1f0h11g11qx",
+  "https://www.calcalist.co.il/local_news/article/sjmirmlzxe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -15547,7 +15551,9 @@
   "https://www.wattan.net/ar/news/504383.html",
   "https://www.wattan.net/ar/news/504384.html",
   "https://www.wattan.net/ar/news/504385.html",
-  "https://www.wattan.net/ar/news/504386.html"
+  "https://www.wattan.net/ar/news/504386.html",
+  "https://www.wattan.net/ar/news/504387.html",
+  "https://www.wattan.net/ar/news/504388.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/283056",
@@ -21449,7 +21455,10 @@
   "https://www.aljazeera.net/?t=1797419515",
   "https://www.aljazeera.net/?t=1797425739",
   "https://www.aljazeera.net/?t=1797423372",
-  "https://www.aljazeera.net/?t=1797424687"
+  "https://www.aljazeera.net/?t=1797424687",
+  "https://www.aljazeera.net/?t=1797424925",
+  "https://www.aljazeera.net/?t=1797425135",
+  "https://www.aljazeera.net/?t=1797429184"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
