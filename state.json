@@ -1576,7 +1576,8 @@
   "https://www.ynet.co.il/news/article/sjhk6vlzqx",
   "https://www.ynet.co.il/news/article/bjds1se11me",
   "https://www.ynet.co.il/news/article/h1wqlsgbql",
-  "https://www.ynet.co.il/news/article/byb3jrgzme"
+  "https://www.ynet.co.il/news/article/byb3jrgzme",
+  "https://www.ynet.co.il/news/article/rybvxblzxe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7318,12 +7319,6 @@
   "https://www.haaretz.co.il/opinions/2026-12-16/ty-article-opinion/.premium/000001a2-7f4d-d04e-adbf-7f5f6b960000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/films/article/21986938",
-  "https://www.israelhayom.co.il/tech/tech-news/article/21987062",
-  "https://www.israelhayom.co.il/culture/tv/article/21987156",
-  "https://www.israelhayom.co.il/news/politics/article/21987198",
-  "https://www.israelhayom.co.il/culture/music/article/21980246",
-  "https://www.israelhayom.co.il/tech/gadget-review/article/21986629",
   "https://www.israelhayom.co.il/news/trending-online/article/21987008",
   "https://www.israelhayom.co.il/sport/opinions-sport/article/21987145",
   "https://www.israelhayom.co.il/lifestyle/fashion/article/21987381",
@@ -10317,7 +10312,13 @@
   "https://www.israelhayom.co.il/news/crime/article/22081718",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22081944",
   "https://www.israelhayom.co.il/news/local/article/22081938",
-  "https://www.israelhayom.co.il/news/local/article/22082050"
+  "https://www.israelhayom.co.il/news/local/article/22082050",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22081972",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22082094",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22081160",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22082237",
+  "https://www.israelhayom.co.il/culture/radio/article/22082376",
+  "https://www.israelhayom.co.il/news/politics/article/22082327"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -11664,7 +11665,8 @@
   "1001567769",
   "1001567837",
   "1001567838",
-  "1001567616"
+  "1001567616",
+  "1001567776"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -15679,10 +15681,6 @@
   "https://www.wattan.net/ar/news/504404.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283141",
-  "https://alquds.com/ar/posts/283142",
-  "https://alquds.com/ar/posts/283143",
-  "https://alquds.com/ar/posts/283146",
   "https://alquds.com/ar/posts/283150",
   "https://alquds.com/ar/posts/283151",
   "https://alquds.com/ar/posts/283152",
@@ -18678,7 +18676,11 @@
   "https://alquds.com/ar/posts/528405",
   "https://alquds.com/ar/posts/528406",
   "https://alquds.com/ar/posts/528408",
-  "https://alquds.com/ar/posts/528409"
+  "https://alquds.com/ar/posts/528409",
+  "https://alquds.com/ar/posts/528411",
+  "https://alquds.com/ar/posts/528412",
+  "https://alquds.com/ar/posts/528413",
+  "https://alquds.com/ar/posts/528414"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -22169,5 +22171,7 @@
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/",
   "https://www.washingtonpost.com/world/2026/12/16/israeli-military-says-it-inadvertently-struck-un-facility-syria/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
