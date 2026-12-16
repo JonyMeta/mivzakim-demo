@@ -7365,11 +7365,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-16/ty-article/.premium/000001a2-7f62-de8a-abe2-7f72d6e50000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/localy/article/21987778",
-  "https://www.israelhayom.co.il/lifestyle/beauty/article/21988141",
-  "https://www.israelhayom.co.il/tech/tech-news/article/21987704",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/21988210",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/21987067",
   "https://www.israelhayom.co.il/forreal/localy/article/21988027",
   "https://www.israelhayom.co.il/culture/books/article/21986537",
   "https://www.israelhayom.co.il/culture/tv/article/21988344",
@@ -10364,7 +10359,12 @@
   "https://www.israelhayom.co.il/news/defense/article/22083191",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22083167",
   "https://www.israelhayom.co.il/forreal/localy/article/22083185",
-  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22083161"
+  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22083161",
+  "https://www.israelhayom.co.il/news/law/article/22083205",
+  "https://www.israelhayom.co.il/news/local/article/22083156",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22083386",
+  "https://www.israelhayom.co.il/news/local/article/22083421",
+  "https://www.israelhayom.co.il/opinions/article/22083483"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -11720,7 +11720,8 @@
   "1001567847",
   "1001567780",
   "1001567813",
-  "1001567849"
+  "1001567849",
+  "1001567834"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -13860,7 +13861,8 @@
   "2026-12-16 19:08 רה\"מ איזנקוט נועד עם שגריר ארה\"ב בישראל האקבי",
   "2026-12-16 19:17 מקרון: שוחחתי עם איזנקוט, עסקנו במצב ביו\"ש, בסוריה ובאיראן",
   "2026-12-16 20:03 התקרית בסוריה: הרמטכ\"ל צפוי להנחות על הקמת ועדת חקירה שבראשה יעמוד קצין בכיר",
-  "2026-12-16 20:33 פרסום ראשון: גל הירש, מתאם השבויים והנעדרים, התפטר מתפקידו"
+  "2026-12-16 20:33 פרסום ראשון: גל הירש, מתאם השבויים והנעדרים, התפטר מתפקידו",
+  "2026-12-16 21:05 רימון רסס התפוצץ בבניין מגורים במודיעין, נבדק אם כוון לאיש שב\"ס שמתגורר במקום"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -15755,11 +15757,6 @@
   "https://www.wattan.net/ar/news/504412.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283192",
-  "https://alquds.com/ar/posts/283191",
-  "https://alquds.com/ar/posts/283194",
-  "https://alquds.com/ar/posts/283195",
-  "https://alquds.com/ar/posts/283196",
   "https://alquds.com/ar/posts/283197",
   "https://alquds.com/ar/posts/283198",
   "https://alquds.com/ar/posts/283199",
@@ -18754,7 +18751,12 @@
   "https://alquds.com/ar/posts/528447",
   "https://alquds.com/ar/posts/528448",
   "https://alquds.com/ar/community/5347",
-  "https://alquds.com/ar/posts/528449"
+  "https://alquds.com/ar/posts/528449",
+  "https://alquds.com/ar/posts/528450",
+  "https://alquds.com/ar/posts/528451",
+  "https://alquds.com/ar/posts/528452",
+  "https://alquds.com/ar/posts/528453",
+  "https://alquds.com/ar/posts/528454"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -22270,7 +22272,5 @@
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/",
   "https://www.washingtonpost.com/world/2026/12/16/israeli-military-says-it-inadvertently-struck-un-facility-syria/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
