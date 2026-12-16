@@ -1532,7 +1532,10 @@
   "https://www.ynet.co.il/news/article/sj4dnpkbqe",
   "https://www.ynet.co.il/news/article/bjn001rjbqe",
   "https://www.ynet.co.il/news/article/bkd5g01zme",
-  "https://www.ynet.co.il/news/article/bjh8vrkzml"
+  "https://www.ynet.co.il/news/article/bjh8vrkzml",
+  "https://www.ynet.co.il/news/article/s1vu601zqx",
+  "https://www.ynet.co.il/news/article/bygb1ylb7e",
+  "https://www.ynet.co.il/news/article/bk8isakbql"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7157,7 +7160,9 @@
   "https://www.haaretz.co.il/news/world/europe/2026-12-16/ty-article-magazine/.premium/000001a2-78e2-d61b-a7ef-fafbf99e0000",
   "https://www.haaretz.co.il/nature/2026-12-16/ty-article/.premium/000001a2-7ddb-d3e4-adb3-fddb8e7c0000",
   "https://www.haaretz.co.il/news/law/2026-12-16/ty-article/000001a2-7dd7-d2a0-a7f3-7ff731070000",
-  "https://www.haaretz.co.il/sport/basketball/2026-12-16/ty-article/000001a2-7e17-d3e4-adb3-ffdf13040000"
+  "https://www.haaretz.co.il/sport/basketball/2026-12-16/ty-article/000001a2-7e17-d3e4-adb3-ffdf13040000",
+  "https://www.haaretz.co.il/food/2026-12-16/ty-article-magazine/.premium/000001a2-73b5-d7a0-a3ae-73fd65440000",
+  "https://www.haaretz.co.il/digital/podcast/2026-12-16/ty-article-podcast/000001a2-7e34-d2a0-a7f3-7fb4bf1d0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/mumlazim/article/21983301",
@@ -12630,7 +12635,9 @@
   "https://www.calcalist.co.il/market/article/h1k11xr111qe",
   "https://www.calcalist.co.il/shopping/article/bj3h11ckwqe",
   "https://www.calcalist.co.il/local_news/article/r1608ryzmx",
-  "https://www.calcalist.co.il/local_news/article/s1feocjw7x"
+  "https://www.calcalist.co.il/local_news/article/s1feocjw7x",
+  "https://www.calcalist.co.il/local_news/article/s1p4j01wxx",
+  "https://www.calcalist.co.il/conferences/article/h1laatjwxe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -13527,7 +13534,8 @@
   "2026-12-16 11:02 בצל הקמת ועדת החקירה הממלכתית: ‏מבקר המדינה מאגד את 55 הדוחות על 7 באוקטובר",
   "2026-12-16 11:03 מפעל מים מלכותי מימי בית ראשון התגלה בעיר דוד בירושלים",
   "2026-12-16 11:00 בצל הקמת ועדת החקירה הממלכתית: ‏מבקר המדינה מאגד את 55 הדוחות על 7 באוקטובר",
-  "2026-12-16 11:46 יאיר גולן ל\"גרדיאן\" על התפרצות הסקביאס בקרב עצורים פלסטינים: אפעל לשפר את תנאי הכליאה"
+  "2026-12-16 11:46 יאיר גולן ל\"גרדיאן\" על התפרצות הסקביאס בקרב עצורים פלסטינים: אפעל לשפר את תנאי הכליאה",
+  "2026-12-16 11:49 לראשונה מאז שנות ה-80: צה\"ל השיק פרופיל רפואי חדש והוריד את הרף ללוחמה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -14240,7 +14248,8 @@
   "https://www.sadanews.ps/news/362240.html",
   "https://www.sadanews.ps/news/362244.html",
   "https://www.sadanews.ps/articles/362248.html",
-  "https://www.sadanews.ps/news/362252.html"
+  "https://www.sadanews.ps/news/362252.html",
+  "https://www.sadanews.ps/news/362256.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -21621,7 +21630,8 @@
   "https://www.cnn.com/world/middleeast/kai-fu-lee-ai-doha-forum-spc",
   "https://www.cnn.com/2026/12/15/world/video/israel-gaza-ceasefire-eisenkot-digvid",
   "https://www.cnn.com/2026/12/16/world/video/iran-health-crisis-church-fassihi-intv-121602aseg1-cnni-world-fast",
-  "https://www.cnn.com/2026/12/16/world/video/gaza-strikes-eisenkot-diamond-pkg-121602aseg2-cnni-world-fast"
+  "https://www.cnn.com/2026/12/16/world/video/gaza-strikes-eisenkot-diamond-pkg-121602aseg2-cnni-world-fast",
+  "https://www.cnn.com/world/middleeast/rubaiya-qatar-art-festival-spc"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
