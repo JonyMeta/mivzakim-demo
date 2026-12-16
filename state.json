@@ -1588,7 +1588,8 @@
   "https://www.ynet.co.il/news/article/hjmkb8xw7g",
   "https://www.ynet.co.il/news/article/hyzufigzqg",
   "https://www.ynet.co.il/news/article/s1abnle117l",
-  "https://www.ynet.co.il/news/article/syj6sllzxe"
+  "https://www.ynet.co.il/news/article/syj6sllzxe",
+  "https://www.ynet.co.il/news/article/HkvA98l11Xl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2840,7 +2841,9 @@
   "https://www.timesofisrael.com/liveblog_entry/us-special-envoy-to-syria-urges-patience-to-let-un-israel-review-killing-of-peacekeepers/",
   "https://www.timesofisrael.com/liveblog_entry/government-restores-88-million-in-funding-for-rehabilitation-of-north-gaza-border/",
   "https://www.timesofisrael.com/liveblog_entry/initial-idf-probe-of-syria-strike-finds-shell-deviated-almost-a-mile-from-target-reason-unclear/",
-  "https://www.timesofisrael.com/liveblog_entry/four-oil-tankers-on-fire-in-strait-of-hormuz-irans-irgc-says/"
+  "https://www.timesofisrael.com/liveblog_entry/four-oil-tankers-on-fire-in-strait-of-hormuz-irans-irgc-says/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-speaks-with-macron-praises-france-israel-relations/",
+  "https://www.timesofisrael.com/liveblog_entry/white-house-asked-israel-repeatedly-to-cut-back-operations-in-syria-report/"
  ],
  "maariv": [
   "1393456",
@@ -4116,7 +4119,8 @@
   "1399463",
   "1399465",
   "1399466",
-  "1399473"
+  "1399473",
+  "1399478"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -12916,7 +12920,8 @@
   "https://www.calcalist.co.il/market/article/hyue0vezxe",
   "https://www.calcalist.co.il/local_news/article/r1pjthgb7x",
   "https://www.calcalist.co.il/market/article/h1msfrlzqg",
-  "https://www.calcalist.co.il/local_news/article/byz4vulz7x"
+  "https://www.calcalist.co.il/local_news/article/byz4vulz7x",
+  "https://www.calcalist.co.il/world_news/article/hycarug117g"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -15744,8 +15749,6 @@
   "https://www.wattan.net/ar/news/504412.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283185",
-  "https://alquds.com/ar/posts/283186",
   "https://alquds.com/ar/posts/283190",
   "https://alquds.com/ar/posts/283193",
   "https://alquds.com/ar/posts/283192",
@@ -18743,7 +18746,9 @@
   "https://alquds.com/ar/posts/528442",
   "https://alquds.com/ar/posts/528443",
   "https://alquds.com/ar/posts/528444",
-  "https://alquds.com/ar/posts/528445"
+  "https://alquds.com/ar/posts/528445",
+  "https://alquds.com/ar/posts/528447",
+  "https://alquds.com/ar/posts/528448"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -21698,7 +21703,11 @@
   "https://www.aljazeera.net/?t=1797399800",
   "https://www.aljazeera.net/?t=1797429486",
   "https://www.aljazeera.net/?t=1797436496",
-  "https://www.aljazeera.net/?t=1797443921"
+  "https://www.aljazeera.net/?t=1797443921",
+  "https://www.aljazeera.net/?t=1797266169",
+  "https://www.aljazeera.net/?t=1797442912",
+  "https://www.aljazeera.net/?t=1797403278",
+  "https://www.aljazeera.net/?t=1797433409"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
