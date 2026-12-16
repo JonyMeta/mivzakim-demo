@@ -1516,7 +1516,8 @@
   "https://www.ynet.co.il/news/article/hj11iq5kz7g",
   "https://www.ynet.co.il/news/article/sytk3c1b7g",
   "https://www.ynet.co.il/news/article/ryb006q1zxg",
-  "https://www.ynet.co.il/news/article/rjco1i111ql"
+  "https://www.ynet.co.il/news/article/rjco1i111ql",
+  "https://www.ynet.co.il/news/article/hybruijzql"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7106,10 +7107,6 @@
   "https://www.haaretz.co.il/blogs/photoblog/2026-12-16/ty-article-magazine/000001a2-5dcd-dae2-a9af-7def66460000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/law/article/21980967",
-  "https://www.israelhayom.co.il/news/world-news/other/article/21981149",
-  "https://www.israelhayom.co.il/culture/films/article/21981198",
-  "https://www.israelhayom.co.il/forreal/localy/article/21981339",
   "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/21981132",
   "https://www.israelhayom.co.il/news/local/article/21980306",
   "https://www.israelhayom.co.il/sport/other-sports/article/21981041",
@@ -10105,7 +10102,11 @@
   "https://www.israelhayom.co.il/news/local/article/22075900",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22075935",
   "https://www.israelhayom.co.il/mumlazim/article/22075982",
-  "https://www.israelhayom.co.il/mumlazim/article/22075979"
+  "https://www.israelhayom.co.il/mumlazim/article/22075979",
+  "https://www.israelhayom.co.il/news/law/article/22075959",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22075534",
+  "https://www.israelhayom.co.il/mumlazim/article/22076056",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22075971"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -14117,7 +14118,8 @@
   "https://www.sadanews.ps/news/362160.html",
   "https://www.sadanews.ps/news/362164.html",
   "https://www.sadanews.ps/news/362168.html",
-  "https://www.sadanews.ps/business/362172.html"
+  "https://www.sadanews.ps/business/362172.html",
+  "https://www.sadanews.ps/news/362176.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -21568,5 +21570,7 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
