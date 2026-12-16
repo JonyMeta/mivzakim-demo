@@ -15246,8 +15246,6 @@
   "https://www.wattan.net/ar/news/504338.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/282781",
-  "https://alquds.com/ar/posts/282783",
   "https://alquds.com/ar/posts/282784",
   "https://alquds.com/ar/posts/282786",
   "https://alquds.com/ar/posts/282785",
@@ -18245,7 +18243,9 @@
   "https://alquds.com/ar/posts/528095",
   "https://alquds.com/ar/posts/528096",
   "https://alquds.com/ar/posts/528097",
-  "https://alquds.com/ar/posts/528098"
+  "https://alquds.com/ar/posts/528098",
+  "https://alquds.com/ar/community/5331",
+  "https://alquds.com/ar/posts/528100"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -21597,5 +21597,8 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1,
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
