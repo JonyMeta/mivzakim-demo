@@ -1521,7 +1521,8 @@
   "https://www.ynet.co.il/news/article/r1o8osybqg",
   "https://www.ynet.co.il/news/article/bymj6i1zxg",
   "https://www.ynet.co.il/news/article/bydvnoybxg",
-  "https://www.ynet.co.il/news/article/hkrgd2ywqx"
+  "https://www.ynet.co.il/news/article/hkrgd2ywqx",
+  "https://www.ynet.co.il/news/article/rjrykhj11mg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -11410,7 +11411,8 @@
   "1001567687",
   "1001567691",
   "1001567620",
-  "1001567451"
+  "1001567451",
+  "1001567694"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -12560,7 +12562,8 @@
   "https://www.calcalist.co.il/conferences/article/ryozrjkwxx",
   "https://www.calcalist.co.il/conferences/article/bk3j001jwxe",
   "https://www.calcalist.co.il/article/byjcdn1z7x",
-  "https://www.calcalist.co.il/local_news/article/sk4qph1zml"
+  "https://www.calcalist.co.il/local_news/article/sk4qph1zml",
+  "https://www.calcalist.co.il/calcalistech/article/bjk432yzqe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -14153,7 +14156,8 @@
   "https://www.sadanews.ps/news/362200.html",
   "https://www.sadanews.ps/news/362204.html",
   "https://www.sadanews.ps/news/362208.html",
-  "https://www.sadanews.ps/news/362212.html"
+  "https://www.sadanews.ps/news/362212.html",
+  "https://www.sadanews.ps/news/362216.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -21076,7 +21080,11 @@
   "https://www.aljazeera.net/?t=1797346452",
   "https://www.aljazeera.net/?t=1797402567",
   "https://www.aljazeera.net/?t=1797398803",
-  "https://www.aljazeera.net/?t=1796732686"
+  "https://www.aljazeera.net/?t=1796732686",
+  "https://www.aljazeera.net/?t=1797370372",
+  "https://www.aljazeera.net/?t=1797344603",
+  "https://www.aljazeera.net/?t=1797402700",
+  "https://www.aljazeera.net/?t=1797254833"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
