@@ -1540,7 +1540,8 @@
   "https://www.ynet.co.il/news/article/bkllm1xwqe",
   "https://www.ynet.co.il/news/article/ryc1b1gbxg",
   "https://www.ynet.co.il/news/article/syyz00kg11qe",
-  "https://www.ynet.co.il/news/article/sy5fn1lz7e"
+  "https://www.ynet.co.il/news/article/sy5fn1lz7e",
+  "https://www.ynet.co.il/news/article/hkc7flgzxe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -15441,9 +15442,6 @@
   "https://www.wattan.net/ar/news/504365.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/282950",
-  "https://alquds.com/ar/posts/282951",
-  "https://alquds.com/ar/posts/282955",
   "https://alquds.com/ar/posts/282956",
   "https://alquds.com/ar/posts/282958",
   "https://alquds.com/ar/posts/282959",
@@ -18440,7 +18438,10 @@
   "https://alquds.com/ar/posts/528239",
   "https://alquds.com/ar/posts/528241",
   "https://alquds.com/ar/posts/528242",
-  "https://alquds.com/ar/posts/528243"
+  "https://alquds.com/ar/posts/528243",
+  "https://alquds.com/ar/posts/528244",
+  "https://alquds.com/ar/posts/528245",
+  "https://alquds.com/ar/posts/528246"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -21840,5 +21841,7 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
