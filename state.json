@@ -1605,7 +1605,8 @@
   "https://www.ynet.co.il/news/article/bj4fffxwxx",
   "https://www.ynet.co.il/news/article/sytqxflbxl",
   "https://www.ynet.co.il/news/article/rj7gpyx117e",
-  "https://www.ynet.co.il/news/article/sjarv5lbqx"
+  "https://www.ynet.co.il/news/article/sjarv5lbqx",
+  "https://www.ynet.co.il/news/article/sj8f9cxbme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4163,7 +4164,8 @@
   "1399533",
   "1399534",
   "1399535",
-  "1399536"
+  "1399536",
+  "1399538"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -7412,7 +7414,6 @@
   "https://www.haaretz.co.il/gallery/music/classicalmusic/2026-12-17/ty-article/000001a2-7e59-d61b-a7ef-fe5bbb530000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/films/article/21988480",
   "https://www.israelhayom.co.il/business/article/21989061",
   "https://www.israelhayom.co.il/magazine/hashavua/article/21989153",
   "https://www.israelhayom.co.il/business/article/21989369",
@@ -10411,7 +10412,8 @@
   "https://www.israelhayom.co.il/horoscopes/pisces/article/22039961",
   "https://www.israelhayom.co.il/news/geopolitics/article/22084097",
   "https://www.israelhayom.co.il/weather/article/21886899",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/21881395"
+  "https://www.israelhayom.co.il/news/world-news/europe/article/21881395",
+  "https://www.israelhayom.co.il/news/world-news/article/21828511"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15827,8 +15829,6 @@
   "https://www.wattan.net/ar/news/504417.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283299",
-  "https://alquds.com/ar/posts/283302",
   "https://alquds.com/ar/posts/283303",
   "https://alquds.com/ar/posts/283304",
   "https://alquds.com/ar/posts/283308",
@@ -18826,7 +18826,9 @@
   "https://alquds.com/ar/posts/528547",
   "https://alquds.com/ar/posts/528548",
   "https://alquds.com/ar/posts/528550",
-  "https://alquds.com/ar/posts/528551"
+  "https://alquds.com/ar/posts/528551",
+  "https://alquds.com/ar/posts/528552",
+  "https://alquds.com/ar/posts/528553"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796115615",
@@ -22390,7 +22392,5 @@
   "https://www.washingtonpost.com/world/2026/12/16/israeli-military-says-it-inadvertently-struck-un-facility-syria/",
   "https://www.washingtonpost.com/national-security/2026/12/16/top-generals-promotion-is-derailed-by-senate-amid-iran-war-fallout-officials-say/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
