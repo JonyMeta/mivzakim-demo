@@ -3994,7 +3994,8 @@
   "1399282",
   "1399284",
   "1399291",
-  "1399297"
+  "1399297",
+  "1399302"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -7186,18 +7187,11 @@
   "https://www.haaretz.co.il/literature/tarbut-sifrot/2026-12-16/ty-article-magazine/.premium/000001a2-7b4e-d3e4-adb3-ffcf15760000",
   "https://www.haaretz.co.il/literature/prose/2026-12-16/ty-article-review/.premium/000001a2-7b73-d04e-adbf-7b7ba10f0000",
   "https://www.haaretz.co.il/literature/tarbut-sifrot/2026-12-16/ty-article-magazine/.premium/000001a2-7b86-de8a-abe2-7b968a000000",
-  "https://www.haaretz.co.il/literature/prose/2026-12-16/ty-article-review/.premium/000001a2-7b96-d2a0-a7f3-7bb67eb40000"
+  "https://www.haaretz.co.il/literature/prose/2026-12-16/ty-article-review/.premium/000001a2-7b96-d2a0-a7f3-7bb67eb40000",
+  "https://www.haaretz.co.il/literature/tarbut-sifrot/2026-12-16/ty-article-magazine/.premium/000001a2-7bb7-d3e4-adb3-ffff1e560000",
+  "https://www.haaretz.co.il/literature/tarbut-sifrot/2026-12-16/ty-article-magazine/.premium/000001a2-7da7-d04e-adbf-7dbf1a800000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/tv/article/21983243",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/21984050",
-  "https://www.israelhayom.co.il/magazine/hashavua/article/21983883",
-  "https://www.israelhayom.co.il/business/consumers/article/21984299",
-  "https://www.israelhayom.co.il/news/politics/article/21984342",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/21984301",
-  "https://www.israelhayom.co.il/forreal/localy/article/21984254",
-  "https://www.israelhayom.co.il/sport/offside/article/21984082",
-  "https://www.israelhayom.co.il/culture/tv/article/21984346",
   "https://www.israelhayom.co.il/news/local/article/21984492",
   "https://www.israelhayom.co.il/news/world-news/europe/article/21984530",
   "https://www.israelhayom.co.il/news/defense/article/21984532",
@@ -10188,7 +10182,16 @@
   "https://www.israelhayom.co.il/tech/animals/article/22071682",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22078178",
   "https://www.israelhayom.co.il/tech/tech-news/article/22077995",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22076947"
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22076947",
+  "https://www.israelhayom.co.il/news/education/article/22078312",
+  "https://www.israelhayom.co.il/you-may-find-interesting/article/22078308",
+  "https://www.israelhayom.co.il/forreal/localy/article/22078342",
+  "https://www.israelhayom.co.il/news/politics/article/22078351",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22078310",
+  "https://www.israelhayom.co.il/culture/music/article/22078066",
+  "https://www.israelhayom.co.il/food/recommendations/article/22063115",
+  "https://www.israelhayom.co.il/business/consumers/article/22078538",
+  "https://www.israelhayom.co.il/news/local/article/22078540"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -10800,7 +10803,9 @@
   "https://www.jpost.com/israel-news/crime-in-israel/article-918381",
   "https://www.jpost.com/israel-news/defense-news/article-918389",
   "https://www.jpost.com/israel-news/article-918392",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918377"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918377",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918374",
+  "https://www.jpost.com/israel-news/article-918387"
  ],
  "globes": [
   "1001565252",
@@ -11504,7 +11509,8 @@
   "1001567722",
   "1001567719",
   "1001567724",
-  "1001567710"
+  "1001567710",
+  "1001567723"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -12677,7 +12683,9 @@
   "https://www.calcalistech.com/ctechnews/article/4mawaz531",
   "https://www.calcalist.co.il/market/article/h1srmygwql",
   "https://www.calcalist.co.il/real-estate/article/rk0sykez7g",
-  "https://www.calcalist.co.il/calcalistech/article/rymjkyxb7l"
+  "https://www.calcalist.co.il/calcalistech/article/rymjkyxb7l",
+  "https://www.calcalist.co.il/style/article/ryvfmc111xl",
+  "https://www.calcalist.co.il/local_news/article/skzmtyg11ql"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -15420,7 +15428,8 @@
   "https://www.wattan.net/ar/news/504361.html",
   "https://www.wattan.net/ar/news/504362.html",
   "https://www.wattan.net/ar/news/504363.html",
-  "https://www.wattan.net/ar/news/504364.html"
+  "https://www.wattan.net/ar/news/504364.html",
+  "https://www.wattan.net/ar/news/504365.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/282929",
@@ -21561,7 +21570,8 @@
   "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
   "https://www.nytimes.com/2026/12/15/world/middleeast/iran-deportation-flight-oman.html",
   "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
-  "https://www.nytimes.com/2026/12/16/business/iran-war-strait-hormuz-ship-sailors-dead.html"
+  "https://www.nytimes.com/2026/12/16/business/iran-war-strait-hormuz-ship-sailors-dead.html",
+  "https://www.nytimes.com/2026/12/16/podcasts/the-daily/eisenkot-coalition-israel-prime-minister-netanyahu.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
