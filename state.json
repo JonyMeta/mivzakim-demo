@@ -7066,7 +7066,8 @@
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-15/ty-article/000001a2-7b8e-df23-afba-7bfeac090000",
   "https://www.haaretz.co.il/opinions/caricatures/2026-12-16/ty-article-opinion/000001a2-7b11-d2a0-a7f3-7bb5e6650000",
   "https://www.haaretz.co.il/opinions/editorial-articles/2026-12-16/ty-article-opinion/000001a2-7afa-d04e-adbf-7bfbb7680000",
-  "https://www.haaretz.co.il/news/dailynews/2026-12-16/ty-article-live/000001a2-7bbc-d2a0-a7f3-7bbc99b80000"
+  "https://www.haaretz.co.il/news/dailynews/2026-12-16/ty-article-live/000001a2-7bbc-d2a0-a7f3-7bbc99b80000",
+  "https://www.haaretz.co.il/news/world/europe/2026-12-16/ty-article/000001a2-7c23-d2a0-a7f3-7fa72f620000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/culture/films/article/21980479",
@@ -15137,8 +15138,6 @@
   "https://www.wattan.net/ar/news/504326.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/282746",
-  "https://alquds.com/ar/posts/282749",
   "https://alquds.com/ar/posts/282748",
   "https://alquds.com/ar/posts/282750",
   "https://alquds.com/ar/posts/282751",
@@ -18136,7 +18135,9 @@
   "https://alquds.com/ar/posts/528038",
   "https://alquds.com/ar/posts/528041",
   "https://alquds.com/ar/posts/528042",
-  "https://alquds.com/ar/posts/528047"
+  "https://alquds.com/ar/posts/528047",
+  "https://alquds.com/ar/posts/528049",
+  "https://alquds.com/ar/posts/528050"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -20929,7 +20930,8 @@
   "https://www.aljazeera.net/?t=1797370082",
   "https://www.aljazeera.net/?t=1797369053",
   "https://www.aljazeera.net/?t=1797376450",
-  "https://www.aljazeera.net/?t=1797354024"
+  "https://www.aljazeera.net/?t=1797354024",
+  "https://www.aljazeera.net/?t=1797376369"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -21470,7 +21472,5 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
