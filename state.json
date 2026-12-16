@@ -7196,12 +7196,6 @@
   "https://www.haaretz.co.il/literature/prose/2026-12-16/ty-article-magazine/.premium/000001a2-7d92-d04e-adbf-7d9bd6c30000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/local/article/21984492",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/21984530",
-  "https://www.israelhayom.co.il/news/defense/article/21984532",
-  "https://www.israelhayom.co.il/culture/tv/article/21984541",
-  "https://www.israelhayom.co.il/magazine/hashavua/article/21984231",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/21984439",
   "https://www.israelhayom.co.il/magazine/hashavua/article/21984642",
   "https://www.israelhayom.co.il/news/trending-online/article/21984672",
   "https://www.israelhayom.co.il/culture/tv/article/21984743",
@@ -10195,7 +10189,13 @@
   "https://www.israelhayom.co.il/culture/music/article/22078066",
   "https://www.israelhayom.co.il/food/recommendations/article/22063115",
   "https://www.israelhayom.co.il/business/consumers/article/22078538",
-  "https://www.israelhayom.co.il/news/local/article/22078540"
+  "https://www.israelhayom.co.il/news/local/article/22078540",
+  "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22078441",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22078693",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22078631",
+  "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22077436",
+  "https://www.israelhayom.co.il/news/politics/article/22078653",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22078504"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13593,7 +13593,8 @@
   "2026-12-16 11:59 נשיא העליון נפגש עם השופטים בדימוס חיות ופוגלמן המועמדים לראשות ועדת החקירה הממלכתית",
   "2026-12-16 12:29 דיווחים בעזה: הרוג בתקיפה ישראלית במחנה הפליטים נוסייראת שבמרכז הרצועה",
   "2026-12-16 12:29 דיווחים בעזה: בנו של חבר הלשכה המדינית של חמאס כמאל אבו עאון נהרג בתקיפה ישראלית ברצועה",
-  "2026-12-16 12:51 גורמים במשטרה: 40 שוטרים בלבד נכחו אמש בהפגנת הימין בירושלים"
+  "2026-12-16 12:51 גורמים במשטרה: 40 שוטרים בלבד נכחו אמש בהפגנת הימין בירושלים",
+  "2026-12-16 13:17 ח\"כ מיקי זוהר על ועדת החקירה: נתניהו ישתתף ויענה על שאלות, אך קיים משבר אמון מול עמית"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -15438,11 +15439,6 @@
   "https://www.wattan.net/ar/news/504365.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/282933",
-  "https://alquds.com/ar/posts/282934",
-  "https://alquds.com/ar/posts/282935",
-  "https://alquds.com/ar/posts/282936",
-  "https://alquds.com/ar/posts/282937",
   "https://alquds.com/ar/posts/282938",
   "https://alquds.com/ar/posts/282948",
   "https://alquds.com/ar/posts/282949",
@@ -18437,7 +18433,12 @@
   "https://alquds.com/ar/posts/528232",
   "https://alquds.com/ar/posts/528233",
   "https://alquds.com/ar/posts/528234",
-  "https://alquds.com/ar/posts/528235"
+  "https://alquds.com/ar/posts/528235",
+  "https://alquds.com/ar/posts/528236",
+  "https://alquds.com/ar/posts/528237",
+  "https://alquds.com/ar/posts/528238",
+  "https://alquds.com/ar/community/5338",
+  "https://alquds.com/ar/posts/528239"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
