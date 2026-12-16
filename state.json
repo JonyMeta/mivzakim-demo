@@ -12697,7 +12697,9 @@
   "https://www.calcalist.co.il/style/article/ryvfmc111xl",
   "https://www.calcalist.co.il/local_news/article/skzmtyg11ql",
   "https://www.calcalist.co.il/local_news/article/hy2k1xxw7l",
-  "https://www.calcalist.co.il/real-estate/article/b1fl11egbqg"
+  "https://www.calcalist.co.il/real-estate/article/b1fl11egbqg",
+  "https://www.calcalist.co.il/local_news/article/sywtbexwqx",
+  "https://www.calcalist.co.il/calcalistech/article/s17ksje11qg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -13600,7 +13602,8 @@
   "2026-12-16 12:29 דיווחים בעזה: הרוג בתקיפה ישראלית במחנה הפליטים נוסייראת שבמרכז הרצועה",
   "2026-12-16 12:29 דיווחים בעזה: בנו של חבר הלשכה המדינית של חמאס כמאל אבו עאון נהרג בתקיפה ישראלית ברצועה",
   "2026-12-16 12:51 גורמים במשטרה: 40 שוטרים בלבד נכחו אמש בהפגנת הימין בירושלים",
-  "2026-12-16 13:17 ח\"כ מיקי זוהר על ועדת החקירה: נתניהו ישתתף ויענה על שאלות, אך קיים משבר אמון מול עמית"
+  "2026-12-16 13:17 ח\"כ מיקי זוהר על ועדת החקירה: נתניהו ישתתף ויענה על שאלות, אך קיים משבר אמון מול עמית",
+  "2026-12-16 13:32 בן כ-50 מתל אביב נעצר בחשד שתקף שתי נשים בסכין בראשון לציון"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -15442,7 +15445,8 @@
   "https://www.wattan.net/ar/news/504362.html",
   "https://www.wattan.net/ar/news/504363.html",
   "https://www.wattan.net/ar/news/504364.html",
-  "https://www.wattan.net/ar/news/504365.html"
+  "https://www.wattan.net/ar/news/504365.html",
+  "https://www.wattan.net/ar/news/504368.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/282956",
@@ -21295,7 +21299,12 @@
   "https://www.aljazeera.net/?t=1797416053",
   "https://www.aljazeera.net/?t=1797413171",
   "https://www.aljazeera.net/?t=1797411327",
-  "https://www.aljazeera.net/?t=1797408250"
+  "https://www.aljazeera.net/?t=1797408250",
+  "https://www.aljazeera.net/?t=1797339106",
+  "https://www.aljazeera.net/?t=1797413567",
+  "https://www.aljazeera.net/?t=1797403128",
+  "https://www.aljazeera.net/?t=1797409030",
+  "https://www.aljazeera.net/?t=1797416287"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -21584,7 +21593,8 @@
   "https://www.nytimes.com/2026/12/15/world/middleeast/iran-deportation-flight-oman.html",
   "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
   "https://www.nytimes.com/2026/12/16/business/iran-war-strait-hormuz-ship-sailors-dead.html",
-  "https://www.nytimes.com/2026/12/16/podcasts/the-daily/eisenkot-coalition-israel-prime-minister-netanyahu.html"
+  "https://www.nytimes.com/2026/12/16/podcasts/the-daily/eisenkot-coalition-israel-prime-minister-netanyahu.html",
+  "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
