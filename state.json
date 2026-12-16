@@ -3997,7 +3997,8 @@
   "1399284",
   "1399291",
   "1399297",
-  "1399302"
+  "1399302",
+  "1399308"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -7196,16 +7197,10 @@
   "https://www.haaretz.co.il/gallery/music/2026-12-16/ty-article/.premium/000001a2-7e60-dfbc-abab-fefeb6960000",
   "https://www.haaretz.co.il/literature/prose/2026-12-16/ty-article-magazine/.premium/000001a2-7d92-d04e-adbf-7d9bd6c30000",
   "https://www.haaretz.co.il/literature/study/2026-12-16/ty-article-magazine/.premium/000001a2-7d65-d2a0-a7f3-7fe551ac0000",
-  "https://www.haaretz.co.il/literature/tarbut-sifrot/2026-12-16/ty-article-magazine/.premium/000001a2-7ba5-df23-afba-7bfd783c0000"
+  "https://www.haaretz.co.il/literature/tarbut-sifrot/2026-12-16/ty-article-magazine/.premium/000001a2-7ba5-df23-afba-7bfd783c0000",
+  "https://www.haaretz.co.il/2026-12-16/ty-article-magazine/000001a2-7b5d-df23-afba-7bfd22de0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/magazine/hashavua/article/21984642",
-  "https://www.israelhayom.co.il/news/trending-online/article/21984672",
-  "https://www.israelhayom.co.il/culture/tv/article/21984743",
-  "https://www.israelhayom.co.il/news/politics/article/21984774",
-  "https://www.israelhayom.co.il/magazine/shishabat/article/21974701",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/21984889",
-  "https://www.israelhayom.co.il/magazine/hashavua/article/21984831",
   "https://www.israelhayom.co.il/news/law/article/21985031",
   "https://www.israelhayom.co.il/magazine/hashavua/article/21984767",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/21985145",
@@ -10198,7 +10193,14 @@
   "https://www.israelhayom.co.il/sport/world-basketball/article/22078631",
   "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22077436",
   "https://www.israelhayom.co.il/news/politics/article/22078653",
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22078504"
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22078504",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22078832",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22078069",
+  "https://www.israelhayom.co.il/lifestyle/beauty/article/22078192",
+  "https://www.israelhayom.co.il/health/article/22078863",
+  "https://www.israelhayom.co.il/news/local/article/22078887",
+  "https://www.israelhayom.co.il/news/trending-online/article/22078091",
+  "https://www.israelhayom.co.il/food/food-news/article/22078734"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -12694,7 +12696,8 @@
   "https://www.calcalist.co.il/calcalistech/article/rymjkyxb7l",
   "https://www.calcalist.co.il/style/article/ryvfmc111xl",
   "https://www.calcalist.co.il/local_news/article/skzmtyg11ql",
-  "https://www.calcalist.co.il/local_news/article/hy2k1xxw7l"
+  "https://www.calcalist.co.il/local_news/article/hy2k1xxw7l",
+  "https://www.calcalist.co.il/real-estate/article/b1fl11egbqg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -21841,7 +21844,5 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
