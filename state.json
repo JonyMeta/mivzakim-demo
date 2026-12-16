@@ -15299,11 +15299,12 @@
   "https://www.wattan.net/ar/news/504343.html",
   "https://www.wattan.net/ar/news/504345.html",
   "https://www.wattan.net/ar/news/504346.html",
-  "https://www.wattan.net/ar/news/504347.html"
+  "https://www.wattan.net/ar/news/504347.html",
+  "https://www.wattan.net/ar/news/504348.html",
+  "https://www.wattan.net/ar/news/504350.html",
+  "https://www.wattan.net/ar/news/504351.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/282849",
-  "https://alquds.com/ar/posts/282850",
   "https://alquds.com/ar/posts/282851",
   "https://alquds.com/ar/posts/282852",
   "https://alquds.com/ar/posts/282855",
@@ -18301,7 +18302,9 @@
   "https://alquds.com/ar/posts/528150",
   "https://alquds.com/ar/posts/528151",
   "https://alquds.com/ar/posts/528152",
-  "https://alquds.com/ar/posts/528153"
+  "https://alquds.com/ar/posts/528153",
+  "https://alquds.com/ar/posts/528154",
+  "https://alquds.com/ar/posts/528155"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -21130,7 +21133,8 @@
   "https://www.aljazeera.net/?t=1797397686",
   "https://www.aljazeera.net/?t=1797403316",
   "https://www.aljazeera.net/?t=1797407410",
-  "https://www.aljazeera.net/?t=1797154758"
+  "https://www.aljazeera.net/?t=1797154758",
+  "https://www.aljazeera.net/?t=1797404993"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -21674,7 +21678,5 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
