@@ -1569,7 +1569,8 @@
   "https://www.ynet.co.il/news/article/hjhjenl11ml",
   "https://www.ynet.co.il/news/article/ryluselz7x",
   "https://www.ynet.co.il/news/article/bjyde4xbxg",
-  "https://www.ynet.co.il/news/article/bkpjdng11mg"
+  "https://www.ynet.co.il/news/article/bkpjdng11mg",
+  "https://www.ynet.co.il/news/article/bydeinx117g"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2806,7 +2807,8 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-dispatches-troops-to-syria-to-help-evacuate-wounded-from-strike-on-un-facility/",
   "https://www.timesofisrael.com/liveblog_entry/un-security-council-meets-in-last-ditch-effort-to-break-deadlock-over-un-chief/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-orders-thorough-probe-into-deadly-shell-impact-on-un-post-in-syria-expresses-regret/",
-  "https://www.timesofisrael.com/liveblog_entry/lapid-speaks-with-nepali-counterpart-to-express-deep-sorrow-over-shelling-of-syria-un-post/"
+  "https://www.timesofisrael.com/liveblog_entry/lapid-speaks-with-nepali-counterpart-to-express-deep-sorrow-over-shelling-of-syria-un-post/",
+  "https://www.timesofisrael.com/liveblog_entry/death-toll-from-errant-israeli-shelling-of-un-post-in-syria-rises-to-3/"
  ],
  "maariv": [
   "1393456",
@@ -4072,7 +4074,8 @@
   "1399419",
   "1399423",
   "1399426",
-  "1399430"
+  "1399430",
+  "1399432"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -7304,13 +7307,6 @@
   "https://www.haaretz.co.il/opinions/2026-12-16/ty-article-opinion/.premium/000001a2-7f4d-d04e-adbf-7f5f6b960000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/21986802",
-  "https://www.israelhayom.co.il/news/politics/article/21986828",
-  "https://www.israelhayom.co.il/tech/how-to/article/21986703",
-  "https://www.israelhayom.co.il/news/politics/article/21986921",
-  "https://www.israelhayom.co.il/sport/other-sports/article/21986900",
-  "https://www.israelhayom.co.il/health/article/21986835",
-  "https://www.israelhayom.co.il/tech/tech-news/article/21986915",
   "https://www.israelhayom.co.il/food/recipes/article/21986995",
   "https://www.israelhayom.co.il/sport/world-basketball/article/21987042",
   "https://www.israelhayom.co.il/culture/films/article/21986938",
@@ -10303,7 +10299,14 @@
   "https://www.israelhayom.co.il/mumlazim/article/22081870",
   "https://www.israelhayom.co.il/news/defense/article/22081571",
   "https://www.israelhayom.co.il/sport/sports-economics/article/22081493",
-  "https://www.israelhayom.co.il/magazine/shishabat/article/22081600"
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22081600",
+  "https://www.israelhayom.co.il/mumlazim/article/22081885",
+  "https://www.israelhayom.co.il/mumlazim/article/22081878",
+  "https://www.israelhayom.co.il/news/politics/article/22081559",
+  "https://www.israelhayom.co.il/sport/offside/article/22081790",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22081950",
+  "https://www.israelhayom.co.il/news/crime/article/22081718",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22081944"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -12843,7 +12846,8 @@
   "https://www.calcalist.co.il/article/bjwnn7ebqg",
   "https://www.calcalist.co.il/market/article/ddy84b6u1",
   "https://www.calcalist.co.il/local_news/article/skgyoql11mg",
-  "https://www.calcalist.co.il/calcalistech/article/b1zekqx117e"
+  "https://www.calcalist.co.il/calcalistech/article/b1zekqx117e",
+  "https://www.calcalist.co.il/local_news/article/ry5w7nl117e"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -13765,7 +13769,9 @@
   "2026-12-16 16:35 חיילים מכוח של האו\"ם בסוריה נפצעו באורח קשה ואנוש מירי בשוגג של צה\"ל באזור החרמון",
   "2026-12-16 16:50 לפחות שני חיילי האו\"ם בסוריה נהרגו בעקבות הירי בשוגג של צה\"ל",
   "2026-12-16 17:44 שגריר ישראל לאו\"ם: מצרים על הפגיעה בשוגג במתקן האו\"ם בסוריה, פועלים בתיאום עם הארגון",
-  "2026-12-16 18:01 מחדל flydubai: שרת התחבורה העבירה את האחריות לביטחון התעופה הזרה לרשות התעופה האזרחית"
+  "2026-12-16 18:01 מחדל flydubai: שרת התחבורה העבירה את האחריות לביטחון התעופה הזרה לרשות התעופה האזרחית",
+  "2026-12-16 18:10 רגב נגד טרנר: הסמכות לביטחון התעופה כבר עברה לרשות שדות התעופה האזרחית בתחילת החודש",
+  "2026-12-16 18:19 בחשד שאיים על נבחר ציבור ברשתות: בן 20 מרמת גן עוכב לחקירה באזהרה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -15644,11 +15650,10 @@
   "https://www.wattan.net/ar/news/504398.html",
   "https://www.wattan.net/ar/news/504399.html",
   "https://www.wattan.net/ar/news/504400.html",
-  "https://www.wattan.net/ar/news/504401.html"
+  "https://www.wattan.net/ar/news/504401.html",
+  "https://www.wattan.net/ar/news/504402.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283126",
-  "https://alquds.com/ar/posts/283127",
   "https://alquds.com/ar/posts/283130",
   "https://alquds.com/ar/posts/283131",
   "https://alquds.com/ar/posts/283132",
@@ -18646,7 +18651,9 @@
   "https://alquds.com/ar/posts/528395",
   "https://alquds.com/ar/posts/528396",
   "https://alquds.com/ar/posts/528397",
-  "https://alquds.com/ar/posts/528399"
+  "https://alquds.com/ar/posts/528399",
+  "https://alquds.com/ar/posts/528400",
+  "https://alquds.com/ar/community/5344"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -22124,7 +22131,5 @@
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/",
   "https://www.washingtonpost.com/world/2026/12/16/israeli-military-says-it-inadvertently-struck-un-facility-syria/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
