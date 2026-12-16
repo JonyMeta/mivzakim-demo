@@ -3992,7 +3992,8 @@
   "1399281",
   "1399282",
   "1399284",
-  "1399291"
+  "1399291",
+  "1399297"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -12668,7 +12669,8 @@
   "https://www.calcalist.co.il/conferences/article/h1laatjwxe",
   "https://www.calcalistech.com/ctechnews/article/ef16g18f0",
   "https://www.calcalistech.com/ctechnews/article/4mawaz531",
-  "https://www.calcalist.co.il/market/article/h1srmygwql"
+  "https://www.calcalist.co.il/market/article/h1srmygwql",
+  "https://www.calcalist.co.il/real-estate/article/rk0sykez7g"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -14286,7 +14288,8 @@
   "https://www.sadanews.ps/news/362256.html",
   "https://www.sadanews.ps/news/362260.html",
   "https://www.sadanews.ps/business/362264.html",
-  "https://www.sadanews.ps/news/362268.html"
+  "https://www.sadanews.ps/news/362268.html",
+  "https://www.sadanews.ps/news/362272.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -15408,7 +15411,8 @@
   "https://www.wattan.net/ar/news/504354.html",
   "https://www.wattan.net/ar/news/504361.html",
   "https://www.wattan.net/ar/news/504362.html",
-  "https://www.wattan.net/ar/news/504363.html"
+  "https://www.wattan.net/ar/news/504363.html",
+  "https://www.wattan.net/ar/news/504364.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/282921",
@@ -21808,7 +21812,5 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
