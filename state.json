@@ -1535,7 +1535,8 @@
   "https://www.ynet.co.il/news/article/bjh8vrkzml",
   "https://www.ynet.co.il/news/article/s1vu601zqx",
   "https://www.ynet.co.il/news/article/bygb1ylb7e",
-  "https://www.ynet.co.il/news/article/bk8isakbql"
+  "https://www.ynet.co.il/news/article/bk8isakbql",
+  "https://www.ynet.co.il/news/article/bjhbgjezmx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -10779,7 +10780,8 @@
   "https://www.jpost.com/israel-news/article-918378",
   "https://www.jpost.com/israel-news/defense-news/article-918379",
   "https://www.jpost.com/israel-news/article-918384",
-  "https://www.jpost.com/israel-news/defense-news/article-918386"
+  "https://www.jpost.com/israel-news/defense-news/article-918386",
+  "https://www.jpost.com/israel-news/crime-in-israel/article-918381"
  ],
  "globes": [
   "1001565252",
@@ -11478,7 +11480,8 @@
   "1001567702",
   "1001567708",
   "1001567713",
-  "1001567718"
+  "1001567718",
+  "1001567714"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -12647,7 +12650,8 @@
   "https://www.calcalist.co.il/local_news/article/s1feocjw7x",
   "https://www.calcalist.co.il/local_news/article/s1p4j01wxx",
   "https://www.calcalist.co.il/conferences/article/h1laatjwxe",
-  "https://www.calcalistech.com/ctechnews/article/ef16g18f0"
+  "https://www.calcalistech.com/ctechnews/article/ef16g18f0",
+  "https://www.calcalistech.com/ctechnews/article/4mawaz531"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -15384,9 +15388,6 @@
   "https://www.wattan.net/ar/news/504361.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/282896",
-  "https://alquds.com/ar/posts/282901",
-  "https://alquds.com/ar/posts/282903",
   "https://alquds.com/ar/posts/282908",
   "https://alquds.com/ar/posts/282909",
   "https://alquds.com/ar/community/5055",
@@ -18383,7 +18384,10 @@
   "https://alquds.com/ar/posts/528197",
   "https://alquds.com/ar/posts/528199",
   "https://alquds.com/ar/posts/528200",
-  "https://alquds.com/ar/posts/528201"
+  "https://alquds.com/ar/posts/528201",
+  "https://alquds.com/ar/posts/528202",
+  "https://alquds.com/ar/community/5335",
+  "https://alquds.com/ar/posts/528205"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -21512,7 +21516,8 @@
   "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
   "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
   "https://www.nytimes.com/2026/12/15/world/middleeast/iran-deportation-flight-oman.html",
-  "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html"
+  "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
+  "https://www.nytimes.com/2026/12/16/business/iran-war-strait-hormuz-ship-sailors-dead.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -21772,7 +21777,5 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
