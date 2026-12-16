@@ -1547,7 +1547,9 @@
   "https://www.ynet.co.il/news/article/rkanwbezxg",
   "https://www.ynet.co.il/news/article/hkxmhbgwqg",
   "https://www.ynet.co.il/news/article/bkdxy11eb7l",
-  "https://www.ynet.co.il/news/article/r1frtwewqx"
+  "https://www.ynet.co.il/news/article/r1frtwewqx",
+  "https://www.ynet.co.il/news/article/ry00gcbxwxg",
+  "https://www.ynet.co.il/news/article/sklmkzl11xg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -12743,7 +12745,8 @@
   "https://www.calcalist.co.il/calcalistech/article/s17ksje11qg",
   "https://www.calcalist.co.il/local_news/article/rjanbeewml",
   "https://www.calcalist.co.il/local_news/article/r19iqgxbxe",
-  "https://www.calcalist.co.il/shopping/article/hyrohblzme"
+  "https://www.calcalist.co.il/shopping/article/hyrohblzme",
+  "https://www.calcalist.co.il/calcalistech/article/rj00j6bg117g"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -14373,7 +14376,8 @@
   "https://www.sadanews.ps/news/362276.html",
   "https://www.sadanews.ps/business/362280.html",
   "https://www.sadanews.ps/articles/362284.html",
-  "https://www.sadanews.ps/news/362288.html"
+  "https://www.sadanews.ps/news/362288.html",
+  "https://www.sadanews.ps/news/362299.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -15508,12 +15512,6 @@
   "https://www.wattan.net/ar/news/504379.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283025",
-  "https://alquds.com/ar/posts/283026",
-  "https://alquds.com/ar/posts/283034",
-  "https://alquds.com/ar/posts/283035",
-  "https://alquds.com/ar/community/5065",
-  "https://alquds.com/ar/posts/283038",
   "https://alquds.com/ar/posts/283039",
   "https://alquds.com/ar/posts/283040",
   "https://alquds.com/ar/posts/283041",
@@ -18507,7 +18505,13 @@
   "https://alquds.com/ar/posts/528287",
   "https://alquds.com/ar/posts/528288",
   "https://alquds.com/ar/posts/528289",
-  "https://alquds.com/ar/posts/528292"
+  "https://alquds.com/ar/posts/528292",
+  "https://alquds.com/ar/posts/528293",
+  "https://alquds.com/ar/posts/528295",
+  "https://alquds.com/ar/posts/528296",
+  "https://alquds.com/ar/posts/528297",
+  "https://alquds.com/ar/posts/528298",
+  "https://alquds.com/ar/posts/528299"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -21394,7 +21398,11 @@
   "https://www.aljazeera.net/?t=1797415552",
   "https://www.aljazeera.net/?t=1797411773",
   "https://www.aljazeera.net/?t=1797362101",
-  "https://www.aljazeera.net/?t=1797416805"
+  "https://www.aljazeera.net/?t=1797416805",
+  "https://www.aljazeera.net/?t=1797357730",
+  "https://www.aljazeera.net/?t=1797364877",
+  "https://www.aljazeera.net/?t=1797425399",
+  "https://www.aljazeera.net/?t=1797416482"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -21944,5 +21952,7 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
