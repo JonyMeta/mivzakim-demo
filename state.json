@@ -4110,7 +4110,8 @@
   "1399454",
   "1399462",
   "1399463",
-  "1399465"
+  "1399465",
+  "1399466"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -12905,7 +12906,8 @@
   "https://www.calcalist.co.il/local_news/article/s1rz0nez7g",
   "https://www.calcalist.co.il/local_news/article/rykzvslwql",
   "https://www.calcalist.co.il/market/article/hyue0vezxe",
-  "https://www.calcalist.co.il/local_news/article/r1pjthgb7x"
+  "https://www.calcalist.co.il/local_news/article/r1pjthgb7x",
+  "https://www.calcalist.co.il/market/article/h1msfrlzqg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -15731,7 +15733,6 @@
   "https://www.wattan.net/ar/news/504411.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283179",
   "https://alquds.com/ar/posts/283181",
   "https://alquds.com/ar/posts/283183",
   "https://alquds.com/ar/posts/283182",
@@ -18730,7 +18731,8 @@
   "https://alquds.com/ar/posts/528431",
   "https://alquds.com/ar/posts/528433",
   "https://alquds.com/ar/posts/528432",
-  "https://alquds.com/ar/posts/528434"
+  "https://alquds.com/ar/posts/528434",
+  "https://alquds.com/ar/posts/528440"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -22239,7 +22241,5 @@
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/",
   "https://www.washingtonpost.com/world/2026/12/16/israeli-military-says-it-inadvertently-struck-un-facility-syria/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
