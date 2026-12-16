@@ -2735,7 +2735,8 @@
   "https://www.timesofisrael.com/liveblog_entry/woman-in-serious-condition-after-inhaling-smoke-from-building-fire-in-haifa-suburb/",
   "https://www.timesofisrael.com/liveblog_entry/two-dead-following-warehouse-fire-in-central-israel-overnight/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-attacks-on-arabs-during-protest-last-night-crossed-red-line-we-will-not-allow-anarchy-in-the-streets/",
-  "https://www.timesofisrael.com/liveblog_entry/irans-navy-says-tanker-struck-naval-mine-in-strait-of-hormuz/"
+  "https://www.timesofisrael.com/liveblog_entry/irans-navy-says-tanker-struck-naval-mine-in-strait-of-hormuz/",
+  "https://www.timesofisrael.com/liveblog_entry/public-security-minister-golan-to-meet-with-police-chief-after-racist-violence-at-anti-government-riot/"
  ],
  "maariv": [
   "1393456",
@@ -3955,7 +3956,8 @@
   "1399197",
   "1399201",
   "1399211",
-  "1399214"
+  "1399214",
+  "1399219"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -7123,7 +7125,9 @@
   "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-16/ty-article-review/.highlight/000001a2-7c6a-d69b-ada3-fdfa31410000",
   "https://www.haaretz.co.il/sport/nba/2026-12-16/ty-article/000001a2-7d5b-df23-afba-7fffb7760000",
   "https://www.haaretz.co.il/sport/nba/2026-12-16/ty-article/000001a2-7da1-df23-afba-7ffd46590000",
-  "https://www.haaretz.co.il/gallery/trip/shabbat/2026-12-16/ty-article-magazine/.premium/000001a2-786e-d3e4-adb3-fdef009d0000"
+  "https://www.haaretz.co.il/gallery/trip/shabbat/2026-12-16/ty-article-magazine/.premium/000001a2-786e-d3e4-adb3-fdef009d0000",
+  "https://www.haaretz.co.il/health/opensource/2026-12-16/ty-article-magazine/.premium/000001a2-5a63-d619-adb3-7f7b804a0000",
+  "https://www.haaretz.co.il/news/law/2026-12-16/ty-article/000001a2-7dc6-de8a-abe2-7dd6051c0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/sport/world-basketball/article/21981969",
@@ -12569,7 +12573,8 @@
   "https://www.calcalist.co.il/conferences/article/bk3j001jwxe",
   "https://www.calcalist.co.il/article/byjcdn1z7x",
   "https://www.calcalist.co.il/local_news/article/sk4qph1zml",
-  "https://www.calcalist.co.il/calcalistech/article/bjk432yzqe"
+  "https://www.calcalist.co.il/calcalistech/article/bjk432yzqe",
+  "https://www.calcalist.co.il/local_news/article/sk9fj2yb7x"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -13458,7 +13463,8 @@
   "2026-12-16 08:48 שר החקלאות שטרן לכאן חדשות ברשת ב': \"לא יהיה חוק פטור המוני מגיוס לחרדים\"",
   "2026-12-16 09:07 דני אבדיה קלע 25 נקודות, אך פורטלנד טרייל בלייזרס הפסידה 120:111 לדנבר נאגטס ב-NBA",
   "2026-12-16 09:09 איראן: מכלית נפט עלתה באש כשפגעה במוקש ימי סמוך למצר הורמוז",
-  "2026-12-16 09:21 בית הדין לתחרות הוציא צו זמני נגד הטלת מגבלות על שימוש בסוכני בינה מלאכותית בוואטסאפ"
+  "2026-12-16 09:21 בית הדין לתחרות הוציא צו זמני נגד הטלת מגבלות על שימוש בסוכני בינה מלאכותית בוואטסאפ",
+  "2026-12-16 09:43 השר גולן בעקבות תקיפת ערבים אמש בהפגנת הימין בי-ם: אקיים דיון דחוף הערב עם המפכ\"ל"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -14163,7 +14169,8 @@
   "https://www.sadanews.ps/news/362204.html",
   "https://www.sadanews.ps/news/362208.html",
   "https://www.sadanews.ps/news/362212.html",
-  "https://www.sadanews.ps/news/362216.html"
+  "https://www.sadanews.ps/news/362216.html",
+  "https://www.sadanews.ps/news/362220.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -15275,8 +15282,6 @@
   "https://www.wattan.net/ar/news/504342.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/282813",
-  "https://alquds.com/ar/posts/282814",
   "https://alquds.com/ar/posts/282815",
   "https://alquds.com/ar/posts/282816",
   "https://alquds.com/ar/posts/282818",
@@ -18274,7 +18279,9 @@
   "https://alquds.com/ar/posts/528114",
   "https://alquds.com/ar/posts/528115",
   "https://alquds.com/ar/posts/528116",
-  "https://alquds.com/ar/community/5332"
+  "https://alquds.com/ar/community/5332",
+  "https://alquds.com/ar/posts/528121",
+  "https://alquds.com/ar/posts/528122"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -21090,7 +21097,15 @@
   "https://www.aljazeera.net/?t=1797370372",
   "https://www.aljazeera.net/?t=1797344603",
   "https://www.aljazeera.net/?t=1797402700",
-  "https://www.aljazeera.net/?t=1797254833"
+  "https://www.aljazeera.net/?t=1797254833",
+  "https://www.aljazeera.net/?t=1797325818",
+  "https://www.aljazeera.net/?t=1797401920",
+  "https://www.aljazeera.net/?t=1797338033",
+  "https://www.aljazeera.net/?t=1797404783",
+  "https://www.aljazeera.net/?t=1797226300",
+  "https://www.aljazeera.net/?t=1797395682",
+  "https://www.aljazeera.net/?t=1797406315",
+  "https://www.aljazeera.net/?t=1797345949"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -21633,5 +21648,7 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {}
+ "_racha": {
+  "Globes: no pude leer la fuente": 1
+ }
 }
