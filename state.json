@@ -1562,7 +1562,8 @@
   "https://www.ynet.co.il/news/article/hjhkbxxzqe",
   "https://www.ynet.co.il/news/article/hywhdqlbxl",
   "https://www.ynet.co.il/news/article/hyut5xxwxg",
-  "https://www.ynet.co.il/news/article/rkdfpxx117e"
+  "https://www.ynet.co.il/news/article/rkdfpxx117e",
+  "https://www.ynet.co.il/news/article/h1kxrqxbmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7282,7 +7283,9 @@
   "https://www.haaretz.co.il/magazine/blacklist/2026-12-16/ty-article/.highlight/000001a2-7f28-df23-afba-7ffc3e9e0000",
   "https://www.haaretz.co.il/magazine/letters/2026-12-16/ty-article/.highlight/000001a2-7f53-d2a0-a7f3-7ff7af710000",
   "https://www.haaretz.co.il/magazine/2026-12-16/ty-article/.highlight/000001a2-7f25-d2a0-a7f3-7fa50f840000",
-  "https://www.haaretz.co.il/news/weather/2026-12-16/ty-article/.premium/000001a2-7f14-d3e4-adb3-ffddfc400000"
+  "https://www.haaretz.co.il/news/weather/2026-12-16/ty-article/.premium/000001a2-7f14-d3e4-adb3-ffddfc400000",
+  "https://www.haaretz.co.il/magazine/2026-12-16/ty-article-magazine/.highlight/000001a2-7dfb-d3e4-adb3-fdfb5cdd0000",
+  "https://www.haaretz.co.il/news/world/america/2026-12-16/ty-article/.premium/000001a2-7f62-de8a-abe2-7f72303a0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/food/recipes/article/21981945",
@@ -13741,7 +13744,9 @@
   "2026-12-16 16:45 צה\"ל מאשר: \"פגז ארטילרי פגע בשוגג במתקן של האו\"ם. נסיבות האירוע יתוחקרו באופן מיידי\"",
   "2026-12-16 16:50 לפחות שני חיילי או\"ם בסוריה נהרגו בעקבות הירי בשוגג של צה\"ל",
   "2026-12-16 17:23 הרמטכ\"ל על התקרית החריגה בדרום סוריה: אירוע חמור, הנחתי לתחקר אותו בהקדם",
-  "2026-12-16 17:32 שר הביטחון לשעבר כ\"ץ: \"צה\"ל וארה\"ב היו ערוכים לתקיפה באיראן, זה היה עניין של ימים\""
+  "2026-12-16 17:32 שר הביטחון לשעבר כ\"ץ: \"צה\"ל וארה\"ב היו ערוכים לתקיפה באיראן, זה היה עניין של ימים\"",
+  "2026-12-16 16:35 חיילים מכוח של האו\"ם בסוריה נפצעו באורח קשה ואנוש מירי בשוגג של צה\"ל באזור החרמון",
+  "2026-12-16 16:50 לפחות שני חיילי האו\"ם בסוריה נהרגו בעקבות הירי בשוגג של צה\"ל"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -15620,7 +15625,6 @@
   "https://www.wattan.net/ar/news/504400.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283100",
   "https://alquds.com/ar/posts/283103",
   "https://alquds.com/ar/posts/283104",
   "https://alquds.com/ar/posts/283105",
@@ -18619,7 +18623,8 @@
   "https://alquds.com/ar/posts/528374",
   "https://alquds.com/ar/posts/528376",
   "https://alquds.com/ar/posts/528377",
-  "https://alquds.com/ar/posts/528381"
+  "https://alquds.com/ar/posts/528381",
+  "https://alquds.com/ar/posts/528382"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -22087,5 +22092,7 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
