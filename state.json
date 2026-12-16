@@ -1527,7 +1527,8 @@
   "https://www.ynet.co.il/news/article/rkmga2ybme",
   "https://www.ynet.co.il/news/article/bk11myayzmg",
   "https://www.ynet.co.il/news/article/sjjbl6jz7l",
-  "https://www.ynet.co.il/news/article/rygbh6kwqx"
+  "https://www.ynet.co.il/news/article/rygbh6kwqx",
+  "https://www.ynet.co.il/news/article/s1ezppy11ml"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -15301,8 +15302,6 @@
   "https://www.wattan.net/ar/news/504347.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/282844",
-  "https://alquds.com/ar/posts/282845",
   "https://alquds.com/ar/posts/282849",
   "https://alquds.com/ar/posts/282850",
   "https://alquds.com/ar/posts/282851",
@@ -18300,7 +18299,9 @@
   "https://alquds.com/ar/posts/528148",
   "https://alquds.com/ar/posts/528128",
   "https://alquds.com/ar/posts/528150",
-  "https://alquds.com/ar/posts/528151"
+  "https://alquds.com/ar/posts/528151",
+  "https://alquds.com/ar/posts/528152",
+  "https://alquds.com/ar/posts/528153"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -21127,7 +21128,9 @@
   "https://www.aljazeera.net/?t=1797345949",
   "https://www.aljazeera.net/?t=1797398932",
   "https://www.aljazeera.net/?t=1797397686",
-  "https://www.aljazeera.net/?t=1797403316"
+  "https://www.aljazeera.net/?t=1797403316",
+  "https://www.aljazeera.net/?t=1797407410",
+  "https://www.aljazeera.net/?t=1797154758"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -21671,5 +21674,7 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
