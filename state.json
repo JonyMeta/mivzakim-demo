@@ -1602,7 +1602,8 @@
   "https://www.ynet.co.il/news/article/sjmddde11xx",
   "https://www.ynet.co.il/news/article/rjjg2uew7l",
   "https://www.ynet.co.il/news/article/byunlkxw7l",
-  "https://www.ynet.co.il/news/article/bj4fffxwxx"
+  "https://www.ynet.co.il/news/article/bj4fffxwxx",
+  "https://www.ynet.co.il/news/article/sytqxflbxl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7393,8 +7394,6 @@
   "https://www.haaretz.co.il/sport/basketball/2026-12-16/ty-article/000001a2-80aa-d3e4-adb3-f5ebb4260000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/21988598",
-  "https://www.israelhayom.co.il/tech/tech-news/article/21987701",
   "https://www.israelhayom.co.il/news/welfare/article/21988432",
   "https://www.israelhayom.co.il/culture/article/21988537",
   "https://www.israelhayom.co.il/news/crime/article/21988484",
@@ -10392,7 +10391,9 @@
   "https://www.israelhayom.co.il/news/local/article/22083554",
   "https://www.israelhayom.co.il/news/local/article/22083851",
   "https://www.israelhayom.co.il/culture/stage/article/22083926",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22083945"
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22083945",
+  "https://www.israelhayom.co.il/weather/article/22083899",
+  "https://www.israelhayom.co.il/news/local/article/22084075"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -22358,7 +22359,5 @@
   "https://www.washingtonpost.com/world/2026/12/16/israeli-military-says-it-inadvertently-struck-un-facility-syria/",
   "https://www.washingtonpost.com/national-security/2026/12/16/top-generals-promotion-is-derailed-by-senate-amid-iran-war-fallout-officials-say/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
