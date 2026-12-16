@@ -2756,7 +2756,8 @@
   "https://www.timesofisrael.com/liveblog_entry/i-am-ashamed-lapid-condemns-anti-arab-riots-vows-pathetic-criminals-will-be-caught/",
   "https://www.timesofisrael.com/liveblog_entry/tehran-may-soon-launch-preemptive-attack-on-us-ships-enforcing-blockade-iranian-army-official-says/",
   "https://www.timesofisrael.com/liveblog_entry/amid-personnel-shortages-idf-launches-new-medical-profile-to-allow-more-troops-into-combat-service/",
-  "https://www.timesofisrael.com/liveblog_entry/supreme-court-president-meets-with-former-justices-esther-hayut-and-uzi-vogelman-as-possible-candidates-to-lead-oct-7-inquiry/"
+  "https://www.timesofisrael.com/liveblog_entry/supreme-court-president-meets-with-former-justices-esther-hayut-and-uzi-vogelman-as-possible-candidates-to-lead-oct-7-inquiry/",
+  "https://www.timesofisrael.com/liveblog_entry/son-of-senior-hamas-official-killed-in-israeli-strike-in-central-gaza-palestinian-media/"
  ],
  "maariv": [
   "1393456",
@@ -3990,7 +3991,8 @@
   "1399278",
   "1399281",
   "1399282",
-  "1399284"
+  "1399284",
+  "1399291"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10791,7 +10793,8 @@
   "https://www.jpost.com/israel-news/article-918384",
   "https://www.jpost.com/israel-news/defense-news/article-918386",
   "https://www.jpost.com/israel-news/crime-in-israel/article-918381",
-  "https://www.jpost.com/israel-news/defense-news/article-918389"
+  "https://www.jpost.com/israel-news/defense-news/article-918389",
+  "https://www.jpost.com/israel-news/article-918392"
  ],
  "globes": [
   "1001565252",
@@ -11493,7 +11496,8 @@
   "1001567718",
   "1001567714",
   "1001567722",
-  "1001567719"
+  "1001567719",
+  "1001567724"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -13564,7 +13568,8 @@
   "2026-12-16 11:46 יאיר גולן ל\"גרדיאן\" על התפרצות הסקביאס בקרב עצורים פלסטינים: אפעל לשפר את תנאי הכליאה",
   "2026-12-16 11:49 לראשונה מאז שנות ה-80: צה\"ל השיק פרופיל רפואי חדש והוריד את הרף ללוחמה",
   "2026-12-16 11:59 נשיא העליון נפגש עם השופטים בדימוס חיות ופוגלמן המועמדים לראשות ועדת החקירה הממלכתית",
-  "2026-12-16 12:29 דיווחים בעזה: הרוג בתקיפה ישראלית במחנה הפליטים נוסייראת שבמרכז הרצועה"
+  "2026-12-16 12:29 דיווחים בעזה: הרוג בתקיפה ישראלית במחנה הפליטים נוסייראת שבמרכז הרצועה",
+  "2026-12-16 12:29 דיווחים בעזה: בנו של חבר הלשכה המדינית של חמאס כמאל אבו עאון נהרג בתקיפה ישראלית ברצועה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -14280,7 +14285,8 @@
   "https://www.sadanews.ps/news/362252.html",
   "https://www.sadanews.ps/news/362256.html",
   "https://www.sadanews.ps/news/362260.html",
-  "https://www.sadanews.ps/business/362264.html"
+  "https://www.sadanews.ps/business/362264.html",
+  "https://www.sadanews.ps/news/362268.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -15405,7 +15411,6 @@
   "https://www.wattan.net/ar/news/504363.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/282920",
   "https://alquds.com/ar/posts/282921",
   "https://alquds.com/ar/posts/282922",
   "https://alquds.com/ar/posts/282923",
@@ -18404,7 +18409,8 @@
   "https://alquds.com/ar/posts/528212",
   "https://alquds.com/ar/posts/528215",
   "https://alquds.com/ar/posts/528217",
-  "https://alquds.com/ar/community/5336"
+  "https://alquds.com/ar/community/5336",
+  "https://alquds.com/ar/community/5337"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -21802,5 +21808,7 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
