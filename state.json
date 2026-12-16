@@ -15818,7 +15818,6 @@
   "https://www.wattan.net/ar/news/504417.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283288",
   "https://alquds.com/ar/posts/283287",
   "https://alquds.com/ar/posts/283289",
   "https://alquds.com/ar/posts/283290",
@@ -18817,7 +18816,8 @@
   "https://alquds.com/ar/posts/528538",
   "https://alquds.com/ar/posts/528539",
   "https://alquds.com/ar/posts/528540",
-  "https://alquds.com/ar/community/5351"
+  "https://alquds.com/ar/community/5351",
+  "https://alquds.com/ar/posts/528541"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796115615",
@@ -22380,7 +22380,5 @@
   "https://www.washingtonpost.com/world/2026/12/16/israeli-military-says-it-inadvertently-struck-un-facility-syria/",
   "https://www.washingtonpost.com/national-security/2026/12/16/top-generals-promotion-is-derailed-by-senate-amid-iran-war-fallout-officials-say/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
