@@ -7229,13 +7229,11 @@
   "https://www.haaretz.co.il/literature/2026-12-16/ty-article-magazine/000001a2-7b5d-df23-afba-7bfd22de0000",
   "https://www.haaretz.co.il/gallery/galleryfriday/2026-12-16/ty-article-magazine/.highlight/000001a2-794a-de8a-abe2-795aa4390000",
   "https://www.haaretz.co.il/news/world/europe/2026-12-16/ty-article-magazine/.premium/000001a2-7882-d417-a5fe-fc8b23140000",
-  "https://www.haaretz.co.il/nature/2026-12-16/ty-article/.premium/000001a2-7e84-d04e-adbf-7f9fb02b0000"
+  "https://www.haaretz.co.il/nature/2026-12-16/ty-article/.premium/000001a2-7e84-d04e-adbf-7f9fb02b0000",
+  "https://www.haaretz.co.il/sport/basketball/2026-12-16/ty-article-magazine/.premium/000001a2-7029-de6e-a7a2-ff6f28ca0000",
+  "https://www.haaretz.co.il/magazine/2026-12-16/ty-article/.highlight/000001a2-7efc-d3e4-adb3-fffdd1780000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/books/article/21985989",
-  "https://www.israelhayom.co.il/opinions/article/21986030",
-  "https://www.israelhayom.co.il/business/article/21985893",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/21986032",
   "https://www.israelhayom.co.il/horoscopes/aries/article/21950181",
   "https://www.israelhayom.co.il/horoscopes/taurus/article/21950182",
   "https://www.israelhayom.co.il/horoscopes/gemini/article/21950183",
@@ -10231,7 +10229,11 @@
   "https://www.israelhayom.co.il/culture/tv/article/22079544",
   "https://www.israelhayom.co.il/sport/offside/article/22079534",
   "https://www.israelhayom.co.il/sport/offside/article/22079891",
-  "https://www.israelhayom.co.il/forreal/localy/article/22079831"
+  "https://www.israelhayom.co.il/forreal/localy/article/22079831",
+  "https://www.israelhayom.co.il/news/politics/article/22079837",
+  "https://www.israelhayom.co.il/business/consumers/article/22079943",
+  "https://www.israelhayom.co.il/news/trending-online/article/22079897",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22080101"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -11563,7 +11565,9 @@
   "1001567742",
   "1001567738",
   "1001567747",
-  "1001567530"
+  "1001567530",
+  "1001567640",
+  "1001567726"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -15509,11 +15513,10 @@
   "https://www.wattan.net/ar/news/504376.html",
   "https://www.wattan.net/ar/news/504377.html",
   "https://www.wattan.net/ar/news/504378.html",
-  "https://www.wattan.net/ar/news/504379.html"
+  "https://www.wattan.net/ar/news/504379.html",
+  "https://www.wattan.net/ar/news/504380.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283039",
-  "https://alquds.com/ar/posts/283040",
   "https://alquds.com/ar/posts/283041",
   "https://alquds.com/ar/posts/283042",
   "https://alquds.com/ar/posts/283043",
@@ -18511,7 +18514,9 @@
   "https://alquds.com/ar/posts/528296",
   "https://alquds.com/ar/posts/528297",
   "https://alquds.com/ar/posts/528298",
-  "https://alquds.com/ar/posts/528299"
+  "https://alquds.com/ar/posts/528299",
+  "https://alquds.com/ar/posts/528301",
+  "https://alquds.com/ar/posts/528302"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -21952,7 +21957,5 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
