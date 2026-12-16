@@ -7133,13 +7133,10 @@
   "https://www.haaretz.co.il/gallery/trip/shabbat/2026-12-16/ty-article-magazine/.premium/000001a2-786e-d3e4-adb3-fdef009d0000",
   "https://www.haaretz.co.il/health/opensource/2026-12-16/ty-article-magazine/.premium/000001a2-5a63-d619-adb3-7f7b804a0000",
   "https://www.haaretz.co.il/news/law/2026-12-16/ty-article/000001a2-7dc6-de8a-abe2-7dd6051c0000",
-  "https://www.haaretz.co.il/2026-12-16/ty-article-magazine/.free/000001a2-6ea1-d6e4-a3e3-6ebbe1c80000"
+  "https://www.haaretz.co.il/2026-12-16/ty-article-magazine/.free/000001a2-6ea1-d6e4-a3e3-6ebbe1c80000",
+  "https://www.haaretz.co.il/gallery/art/artreview/2026-12-16/ty-article/.premium/000001a2-7872-d417-a5fe-fcfb146a0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/21982510",
-  "https://www.israelhayom.co.il/news/local/article/21982513",
-  "https://www.israelhayom.co.il/food/recommendations/article/21982284",
-  "https://www.israelhayom.co.il/forreal/localy/article/21982259",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/21982003",
   "https://www.israelhayom.co.il/news/local/article/21982564",
   "https://www.israelhayom.co.il/culture/internet-culture/article/21982463",
@@ -10135,7 +10132,11 @@
   "https://www.israelhayom.co.il/news/crime/article/22076824",
   "https://www.israelhayom.co.il/news/local/article/22076682",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22076869",
-  "https://www.israelhayom.co.il/forreal/localy/article/22076691"
+  "https://www.israelhayom.co.il/forreal/localy/article/22076691",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22075572",
+  "https://www.israelhayom.co.il/health/article/22076827",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22076967",
+  "https://www.israelhayom.co.il/culture/films/article/22076714"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -11432,7 +11433,8 @@
   "1001567451",
   "1001567694",
   "1001567698",
-  "1001567700"
+  "1001567700",
+  "1001567703"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -12587,7 +12589,8 @@
   "https://www.calcalist.co.il/local_news/article/sk9fj2yb7x",
   "https://www.calcalist.co.il/local_news/article/r18s021zql",
   "https://www.calcalist.co.il/article/hkn793kzxe",
-  "https://www.calcalist.co.il/local_news/article/rjwjhajwmx"
+  "https://www.calcalist.co.il/local_news/article/rjwjhajwmx",
+  "https://www.calcalist.co.il/world_news/article/hjbzd6jbmx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
