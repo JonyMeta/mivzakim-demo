@@ -7257,10 +7257,6 @@
   "https://www.haaretz.co.il/news/law/2026-12-16/ty-article/.premium/000001a2-7efa-d2a0-a7f3-7ffed04e0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/21986197",
-  "https://www.israelhayom.co.il/news/politics/article/21986312",
-  "https://www.israelhayom.co.il/news/world-news/article/21986331",
-  "https://www.israelhayom.co.il/news/world-news/article/21986345",
   "https://www.israelhayom.co.il/news/world-news/article/21986365",
   "https://www.israelhayom.co.il/magazine/hashavua/article/21986343",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/21986389",
@@ -10256,7 +10252,11 @@
   "https://www.israelhayom.co.il/magazine/shishabat/article/22080317",
   "https://www.israelhayom.co.il/news/politics/article/22080487",
   "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22079626",
-  "https://www.israelhayom.co.il/culture/tv/article/22079117"
+  "https://www.israelhayom.co.il/culture/tv/article/22079117",
+  "https://www.israelhayom.co.il/news/law/article/22080610",
+  "https://www.israelhayom.co.il/forreal/localy/article/22080664",
+  "https://www.israelhayom.co.il/food/recipes/article/22078332",
+  "https://www.israelhayom.co.il/forreal/localy/article/22080662"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13693,7 +13693,8 @@
   "2026-12-16 15:14 רה\"מ איזנקוט החליט על מינויו של שלום תורג'מן ליועצו המדיני",
   "2026-12-16 15:34 לאחר שנפגש עם שר החוץ לפיד: שגריר האמירויות בישראל, מוחמד אל חאג'ה נפגש עם רה\"מ איזנקוט",
   "2026-12-16 15:34 לאחר שנפגש עם שר החוץ לפיד: שגריר האמירויות בישראל מוחמד אל חאג'ה נפגש עם רה\"מ איזנקוט",
-  "2026-12-16 16:11 יעקב אשר: \"חוק הגיוס יעבור רק אחרי התקציב. במקרה הכי גרוע נגיע לבחירות\""
+  "2026-12-16 16:11 יעקב אשר: \"חוק הגיוס יעבור רק אחרי התקציב. במקרה הכי גרוע נגיע לבחירות\"",
+  "2026-12-16 16:11 יו\"ר יהדות התורה: מוכנים להעביר תקציב גם בלי חוק גיוס, ולהבטיח את הישרדות הממשלה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -15558,10 +15559,10 @@
   "https://www.wattan.net/ar/news/504385.html",
   "https://www.wattan.net/ar/news/504386.html",
   "https://www.wattan.net/ar/news/504387.html",
-  "https://www.wattan.net/ar/news/504388.html"
+  "https://www.wattan.net/ar/news/504388.html",
+  "https://www.wattan.net/ar/news/504390.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283058",
   "https://alquds.com/ar/posts/283059",
   "https://alquds.com/ar/posts/283060",
   "https://alquds.com/ar/posts/283062",
@@ -18560,7 +18561,8 @@
   "https://alquds.com/ar/posts/528326",
   "https://alquds.com/ar/posts/528327",
   "https://alquds.com/ar/posts/528328",
-  "https://alquds.com/ar/posts/528330"
+  "https://alquds.com/ar/posts/528330",
+  "https://alquds.com/ar/community/5341"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
