@@ -7091,8 +7091,6 @@
   "https://www.haaretz.co.il/news/security/2026-12-16/ty-article/.premium/000001a2-02ae-d381-ade7-6bef88260000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/travel/aviation/article/21980459",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/21979887",
   "https://www.israelhayom.co.il/health/article/21980920",
   "https://www.israelhayom.co.il/food/recommendations/article/21980718",
   "https://www.israelhayom.co.il/culture/stage/article/21980518",
@@ -10090,7 +10088,9 @@
   "https://www.israelhayom.co.il/weather/article/22075631",
   "https://www.israelhayom.co.il/opinions/article/22075766",
   "https://www.israelhayom.co.il/health/article/22075310",
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22061779"
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22061779",
+  "https://www.israelhayom.co.il/news/politics/article/22075847",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22072142"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -11371,7 +11371,8 @@
   "1001567624",
   "1001567618",
   "1001567600",
-  "1001567673"
+  "1001567673",
+  "1001567626"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -12513,7 +12514,9 @@
   "https://www.calcalist.co.il/local_news/article/sjczvm1117g",
   "https://www.calcalist.co.il/local_news/article/hkatxmk11qe",
   "https://www.calcalist.co.il/local_news/article/rkba4fybxx",
-  "https://www.calcalist.co.il/local_news/article/hychwxy11xg"
+  "https://www.calcalist.co.il/local_news/article/hychwxy11xg",
+  "https://www.calcalist.co.il/style/article/h10ksjjbxl",
+  "https://www.calcalist.co.il/market/article/cn0yd6b1a"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -13389,7 +13392,8 @@
   "2026-12-16 00:41 צה\"ל: מיירט שוגר בעקבות זיהוי שווא לעבר כלי של כוחות צה\"ל שפועלים בדרום לבנון",
   "2026-12-16 01:33 טראמפ: \"איראן נואשת לעסקה, לא יודע אם נאפשר להם לקבל אותה\"",
   "2026-12-16 01:41 מועצת השלום: התוכנית בעזה אושרה בידי ממשלת נתניהו, היישום יימשך עם ממשלת איזנקוט",
-  "2026-12-16 04:53 שרפה בבניין מגורים בקריית מוצקין: אישה כבת 60 נפגעה קשה משאיפת עשן, שמונה נפגעו קל"
+  "2026-12-16 04:53 שרפה בבניין מגורים בקריית מוצקין: אישה כבת 60 נפגעה קשה משאיפת עשן, שמונה נפגעו קל",
+  "2026-12-16 06:33 ראש המועצה לביטחון לאומי של איראן: \"התחלנו לנקוט בצעדים לשבירת המצור האמריקני\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
