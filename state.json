@@ -1505,7 +1505,8 @@
   "https://www.ynet.co.il/news/article/skblms1zqx",
   "https://www.ynet.co.il/news/article/hybjubkzxg",
   "https://www.ynet.co.il/news/article/hklk5syzql",
-  "https://www.ynet.co.il/news/article/sk0jelk117g"
+  "https://www.ynet.co.il/news/article/sk0jelk117g",
+  "https://www.ynet.co.il/news/article/hjeizdjwme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7068,7 +7069,6 @@
   "https://www.haaretz.co.il/news/dailynews/2026-12-16/ty-article-live/000001a2-7bbc-d2a0-a7f3-7bbc99b80000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/usa/article/21979975",
   "https://www.israelhayom.co.il/culture/films/article/21980479",
   "https://www.israelhayom.co.il/tech/tech-news/article/21980406",
   "https://www.israelhayom.co.il/forreal/localy/article/21980271",
@@ -10067,7 +10067,8 @@
   "https://www.israelhayom.co.il/news/politics/article/22074659",
   "https://www.israelhayom.co.il/news/geopolitics/article/22075379",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22075402",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22075564"
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22075564",
+  "https://www.israelhayom.co.il/culture/tv/article/22071030"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15136,7 +15137,6 @@
   "https://www.wattan.net/ar/news/504326.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/282745",
   "https://alquds.com/ar/posts/282746",
   "https://alquds.com/ar/posts/282749",
   "https://alquds.com/ar/posts/282748",
@@ -18135,7 +18135,8 @@
   "https://alquds.com/ar/posts/528033",
   "https://alquds.com/ar/posts/528038",
   "https://alquds.com/ar/posts/528041",
-  "https://alquds.com/ar/posts/528042"
+  "https://alquds.com/ar/posts/528042",
+  "https://alquds.com/ar/posts/528047"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -20927,7 +20928,8 @@
   "https://www.aljazeera.net/?t=1797359301",
   "https://www.aljazeera.net/?t=1797370082",
   "https://www.aljazeera.net/?t=1797369053",
-  "https://www.aljazeera.net/?t=1797376450"
+  "https://www.aljazeera.net/?t=1797376450",
+  "https://www.aljazeera.net/?t=1797354024"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -21468,5 +21470,7 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
