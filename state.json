@@ -1568,7 +1568,8 @@
   "https://www.ynet.co.il/news/article/b1uafegbqg",
   "https://www.ynet.co.il/news/article/hjhjenl11ml",
   "https://www.ynet.co.il/news/article/ryluselz7x",
-  "https://www.ynet.co.il/news/article/bjyde4xbxg"
+  "https://www.ynet.co.il/news/article/bjyde4xbxg",
+  "https://www.ynet.co.il/news/article/bkpjdng11mg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4070,7 +4071,8 @@
   "1399417",
   "1399419",
   "1399423",
-  "1399426"
+  "1399426",
+  "1399430"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -14491,7 +14493,8 @@
   "https://www.sadanews.ps/business/362307.html",
   "https://www.sadanews.ps/business/362329.html",
   "https://www.sadanews.ps/news/362333.html",
-  "https://www.sadanews.ps/business/362351.html"
+  "https://www.sadanews.ps/business/362351.html",
+  "https://www.sadanews.ps/news/362383.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -15644,7 +15647,6 @@
   "https://www.wattan.net/ar/news/504401.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283125",
   "https://alquds.com/ar/posts/283126",
   "https://alquds.com/ar/posts/283127",
   "https://alquds.com/ar/posts/283130",
@@ -18643,7 +18645,8 @@
   "https://alquds.com/ar/posts/528394",
   "https://alquds.com/ar/posts/528395",
   "https://alquds.com/ar/posts/528396",
-  "https://alquds.com/ar/posts/528397"
+  "https://alquds.com/ar/posts/528397",
+  "https://alquds.com/ar/posts/528399"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -21565,7 +21568,9 @@
   "https://www.aljazeera.net/?t=1797432723",
   "https://www.aljazeera.net/?t=1797426296",
   "https://www.aljazeera.net/?t=1797435915",
-  "https://www.aljazeera.net/?t=1797431482"
+  "https://www.aljazeera.net/?t=1797431482",
+  "https://www.aljazeera.net/?t=1797426138",
+  "https://www.aljazeera.net/?t=1797426211"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -22119,5 +22124,7 @@
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/",
   "https://www.washingtonpost.com/world/2026/12/16/israeli-military-says-it-inadvertently-struck-un-facility-syria/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
