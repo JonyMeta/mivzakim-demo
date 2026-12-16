@@ -10948,7 +10948,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918417",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918423",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918437",
-  "https://www.jpost.com/israel-news/article-918436"
+  "https://www.jpost.com/israel-news/article-918436",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918440"
  ],
  "globes": [
   "1001565252",
@@ -12873,7 +12874,8 @@
   "https://www.calcalist.co.il/local_news/article/skgyoql11mg",
   "https://www.calcalist.co.il/calcalistech/article/b1zekqx117e",
   "https://www.calcalist.co.il/local_news/article/ry5w7nl117e",
-  "https://www.calcalist.co.il/local_news/article/s1rz0nez7g"
+  "https://www.calcalist.co.il/local_news/article/s1rz0nez7g",
+  "https://www.calcalist.co.il/local_news/article/rykzvslwql"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -15692,10 +15694,6 @@
   "https://www.wattan.net/ar/news/504404.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283155",
-  "https://alquds.com/ar/posts/283156",
-  "https://alquds.com/ar/posts/283157",
-  "https://alquds.com/ar/community/5070",
   "https://alquds.com/ar/posts/283159",
   "https://alquds.com/ar/posts/283160",
   "https://alquds.com/ar/posts/283162",
@@ -18691,7 +18689,11 @@
   "https://alquds.com/ar/posts/528416",
   "https://alquds.com/ar/posts/528417",
   "https://alquds.com/ar/community/5346",
-  "https://alquds.com/ar/posts/528418"
+  "https://alquds.com/ar/posts/528418",
+  "https://alquds.com/ar/posts/528420",
+  "https://alquds.com/ar/posts/528421",
+  "https://alquds.com/ar/posts/528422",
+  "https://alquds.com/ar/posts/528423"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -21634,7 +21636,11 @@
   "https://www.aljazeera.net/?t=1797436082",
   "https://www.aljazeera.net/?t=1797439174",
   "https://www.aljazeera.net/?t=1797420834",
-  "https://www.aljazeera.net/?t=1796827286"
+  "https://www.aljazeera.net/?t=1796827286",
+  "https://www.aljazeera.net/?t=1797413410",
+  "https://www.aljazeera.net/?t=1797434302",
+  "https://www.aljazeera.net/?t=1797436385",
+  "https://www.aljazeera.net/?t=1797416175"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -21926,7 +21932,8 @@
   "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
   "https://www.nytimes.com/2026/12/16/business/iran-war-strait-hormuz-ship-sailors-dead.html",
   "https://www.nytimes.com/2026/12/16/podcasts/the-daily/eisenkot-coalition-israel-prime-minister-netanyahu.html",
-  "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html"
+  "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
+  "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
