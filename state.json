@@ -2819,7 +2819,8 @@
   "https://www.timesofisrael.com/liveblog_entry/syria-condemns-errant-israeli-shell-strike-on-un-post-calls-on-idf-to-withdraw/",
   "https://www.timesofisrael.com/liveblog_entry/un-envoy-pledges-full-probe-into-deaths-of-nepali-peacekeepers-from-errant-idf-shell/",
   "https://www.timesofisrael.com/liveblog_entry/herzog-invites-pope-leo-xiv-to-israel-in-pre-christmas-conversation/",
-  "https://www.timesofisrael.com/liveblog_entry/netanyahu-has-done-this-before-hillary-clinton-says-ex-pms-rhetoric-recalls-leadup-to-rabin-assassination/"
+  "https://www.timesofisrael.com/liveblog_entry/netanyahu-has-done-this-before-hillary-clinton-says-ex-pms-rhetoric-recalls-leadup-to-rabin-assassination/",
+  "https://www.timesofisrael.com/liveblog_entry/guterres-expresses-profound-sorrow-over-peacekeeper-deaths-acknowledges-israeli-investigation/"
  ],
  "maariv": [
   "1393456",
@@ -4087,7 +4088,8 @@
   "1399426",
   "1399430",
   "1399432",
-  "1399433"
+  "1399433",
+  "1399450"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11666,7 +11668,8 @@
   "1001567837",
   "1001567838",
   "1001567616",
-  "1001567776"
+  "1001567776",
+  "1001567847"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -12867,7 +12870,7 @@
   "https://www.calcalist.co.il/local_news/article/ry5w7nl117e",
   "https://www.calcalist.co.il/local_news/article/s1rz0nez7g"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -13796,7 +13799,8 @@
   "2026-12-16 18:30 בסוריה גינו את הפגיעה במתקן האו\"ם: דורשים מהקהילה הבין-לאומית לפעול בדחיפות לקץ ההפרות",
   "2026-12-16 18:31 הממשלה ביטלה קיצוץ בסך 300 מיליון שקל בתקציב שיקום הצפון",
   "2026-12-16 18:33 רה\"מ איזנקוט קיים הערכת מצב לאחר התקרית הקשה בסוריה והנחה לקיים תחקיר יסודי ומעמיק",
-  "2026-12-16 18:01 עלה ל-3 מניין ההרוגים בתקרית במתקן האו\"ם בחרמון הסורי"
+  "2026-12-16 18:01 עלה ל-3 מניין ההרוגים בתקרית במתקן האו\"ם בחרמון הסורי",
+  "2026-12-16 19:08 רה\"מ איזנקוט נועד עם שגריר ארה\"ב בישראל האקבי"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -15681,9 +15685,6 @@
   "https://www.wattan.net/ar/news/504404.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283150",
-  "https://alquds.com/ar/posts/283151",
-  "https://alquds.com/ar/posts/283152",
   "https://alquds.com/ar/posts/283154",
   "https://alquds.com/ar/posts/283153",
   "https://alquds.com/ar/posts/283155",
@@ -18680,7 +18681,10 @@
   "https://alquds.com/ar/posts/528411",
   "https://alquds.com/ar/posts/528412",
   "https://alquds.com/ar/posts/528413",
-  "https://alquds.com/ar/posts/528414"
+  "https://alquds.com/ar/posts/528414",
+  "https://alquds.com/ar/posts/528415",
+  "https://alquds.com/ar/posts/528416",
+  "https://alquds.com/ar/posts/528417"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -22171,7 +22175,5 @@
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/",
   "https://www.washingtonpost.com/world/2026/12/16/israeli-military-says-it-inadvertently-struck-un-facility-syria/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
