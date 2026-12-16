@@ -4122,7 +4122,9 @@
   "1399465",
   "1399466",
   "1399473",
-  "1399478"
+  "1399478",
+  "1399485",
+  "1399486"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -14590,7 +14592,8 @@
   "https://www.sadanews.ps/news/362383.html",
   "https://www.sadanews.ps/business/362401.html",
   "https://www.sadanews.ps/news/362405.html",
-  "https://www.sadanews.ps/news/362409.html"
+  "https://www.sadanews.ps/news/362409.html",
+  "https://www.sadanews.ps/news/362413.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -22267,5 +22270,7 @@
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/",
   "https://www.washingtonpost.com/world/2026/12/16/israeli-military-says-it-inadvertently-struck-un-facility-syria/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
