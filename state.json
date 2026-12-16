@@ -1584,7 +1584,9 @@
   "https://www.ynet.co.il/news/article/sycgshe11xl",
   "https://www.ynet.co.il/news/article/hy2oore117g",
   "https://www.ynet.co.il/news/article/hyztqsx117l",
-  "https://www.ynet.co.il/news/article/hyhyabgwqg"
+  "https://www.ynet.co.il/news/article/hyhyabgwqg",
+  "https://www.ynet.co.il/news/article/hjmkb8xw7g",
+  "https://www.ynet.co.il/news/article/hyzufigzqg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2833,7 +2835,8 @@
   "https://www.timesofisrael.com/liveblog_entry/death-toll-rises-to-4-in-errant-israeli-shelling-of-un-post-in-syria/",
   "https://www.timesofisrael.com/liveblog_entry/shas-spiritual-leadership-rules-out-joining-leftist-eisenkot-government/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-huckabee-discuss-pms-upcoming-meeting-with-trump/",
-  "https://www.timesofisrael.com/liveblog_entry/us-special-envoy-to-syria-urges-patience-to-let-un-israel-review-killing-of-peacekeepers/"
+  "https://www.timesofisrael.com/liveblog_entry/us-special-envoy-to-syria-urges-patience-to-let-un-israel-review-killing-of-peacekeepers/",
+  "https://www.timesofisrael.com/liveblog_entry/government-restores-88-million-in-funding-for-rehabilitation-of-north-gaza-border/"
  ],
  "maariv": [
   "1393456",
@@ -4106,7 +4109,8 @@
   "1399452",
   "1399454",
   "1399462",
-  "1399463"
+  "1399463",
+  "1399465"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -21678,7 +21682,8 @@
   "https://www.aljazeera.net/?t=1797438105",
   "https://www.aljazeera.net/?t=1797417721",
   "https://www.aljazeera.net/?t=1797426181",
-  "https://www.aljazeera.net/?t=1797399800"
+  "https://www.aljazeera.net/?t=1797399800",
+  "https://www.aljazeera.net/?t=1797429486"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -21870,7 +21875,8 @@
   "https://www.iranintl.com/en/202612158682",
   "https://www.iranintl.com/en/202612165239",
   "https://www.iranintl.com/en/202612164751",
-  "https://www.iranintl.com/en/202612161552"
+  "https://www.iranintl.com/en/202612161552",
+  "https://www.iranintl.com/en/202612161598"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -22233,5 +22239,7 @@
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/",
   "https://www.washingtonpost.com/world/2026/12/16/israeli-military-says-it-inadvertently-struck-un-facility-syria/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
