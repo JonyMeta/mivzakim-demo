@@ -7264,7 +7264,9 @@
   "https://www.haaretz.co.il/food/2026-12-16/ty-article-magazine/.premium/000001a1-c56d-d0f7-adfb-f56d42850000",
   "https://www.haaretz.co.il/magazine/the-edge/2026-12-16/ty-article-magazine/.highlight/000001a2-7e49-d04e-adbf-7f5b2d980000",
   "https://www.haaretz.co.il/news/law/2026-12-16/ty-article/.premium/000001a2-7efa-d2a0-a7f3-7ffed04e0000",
-  "https://www.haaretz.co.il/news/politics/2026-12-16/ty-article/.premium/000001a2-7f47-d2a0-a7f3-7fe7d6380000"
+  "https://www.haaretz.co.il/news/politics/2026-12-16/ty-article/.premium/000001a2-7f47-d2a0-a7f3-7fe7d6380000",
+  "https://www.haaretz.co.il/news/local/2026-12-16/ty-article/.premium/000001a2-7e40-d2a0-a7f3-7fe4fd370000",
+  "https://www.haaretz.co.il/magazine/blacklist/2026-12-16/ty-article/.highlight/000001a2-7f28-df23-afba-7ffc3e9e0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/world-news/europe/article/21986418",
@@ -11605,7 +11607,8 @@
   "1001567726",
   "1001567749",
   "1001567579",
-  "1001567762"
+  "1001567762",
+  "1001567756"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -12797,7 +12800,8 @@
   "https://www.calcalist.co.il/local_news/article/s1f0h11g11qx",
   "https://www.calcalist.co.il/local_news/article/sjmirmlzxe",
   "https://www.calcalist.co.il/article/hyr8117ewqx",
-  "https://www.calcalist.co.il/local_news/article/sjgypze117l"
+  "https://www.calcalist.co.il/local_news/article/sjgypze117l",
+  "https://www.calcalist.co.il/local_news/article/sjybfmlwml"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -13712,7 +13716,8 @@
   "2026-12-16 16:11 יו\"ר יהדות התורה: מוכנים להעביר תקציב גם בלי חוק גיוס, ולהבטיח את הישרדות הממשלה",
   "2026-12-16 16:21 ניו זילנד לתושבים: שמרו מזון, נייר טואלט וכסף מזומן אם תהיה מתקפת סייבר",
   "2026-12-16 16:35 חיילי או\"ם בסוריה נפצעו באורח קשה ואנוש מירי בשוגג של צה\"ל באזור החרמון",
-  "2026-12-16 16:45 צה\"ל מאשר: \"פגז ארטילרי פגע בשוגג במתקן של האו\"ם. נסיבות האירוע יתוחקרו באופן מיידי\""
+  "2026-12-16 16:45 צה\"ל מאשר: \"פגז ארטילרי פגע בשוגג במתקן של האו\"ם. נסיבות האירוע יתוחקרו באופן מיידי\"",
+  "2026-12-16 16:50 לפחות שני חיילי או\"ם בסוריה נהרגו בעקבות הירי בשוגג של צה\"ל"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -15581,7 +15586,9 @@
   "https://www.wattan.net/ar/news/504387.html",
   "https://www.wattan.net/ar/news/504388.html",
   "https://www.wattan.net/ar/news/504390.html",
-  "https://www.wattan.net/ar/news/504391.html"
+  "https://www.wattan.net/ar/news/504391.html",
+  "https://www.wattan.net/ar/news/504394.html",
+  "https://www.wattan.net/ar/news/504395.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/283063",
