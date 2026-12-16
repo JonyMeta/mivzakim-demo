@@ -2745,7 +2745,8 @@
   "https://www.timesofisrael.com/liveblog_entry/public-security-minister-golan-to-meet-with-police-chief-after-racist-violence-at-anti-government-riot/",
   "https://www.timesofisrael.com/liveblog_entry/police-form-task-force-to-identify-people-who-attacked-cops-civilians-at-jerusalem-riot-last-night/",
   "https://www.timesofisrael.com/liveblog_entry/balloons-carrying-drugs-found-in-eilat-after-being-floated-over-egyptian-border/",
-  "https://www.timesofisrael.com/liveblog_entry/i-am-ashamed-lapid-condemns-anti-arab-riots-vows-pathetic-criminals-will-be-caught/"
+  "https://www.timesofisrael.com/liveblog_entry/i-am-ashamed-lapid-condemns-anti-arab-riots-vows-pathetic-criminals-will-be-caught/",
+  "https://www.timesofisrael.com/liveblog_entry/tehran-may-soon-launch-preemptive-attack-on-us-ships-enforcing-blockade-iranian-army-official-says/"
  ],
  "maariv": [
   "1393456",
@@ -3969,7 +3970,9 @@
   "1399219",
   "1399224",
   "1399249",
-  "1399256"
+  "1399256",
+  "1399263",
+  "1399264"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -7153,12 +7156,6 @@
   "https://www.haaretz.co.il/sport/basketball/2026-12-16/ty-article/000001a2-7e17-d3e4-adb3-ffdf13040000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/usa/article/21982339",
-  "https://www.israelhayom.co.il/news/politics/article/21983160",
-  "https://www.israelhayom.co.il/news/local/article/21983046",
-  "https://www.israelhayom.co.il/news/law/article/21983026",
-  "https://www.israelhayom.co.il/news/defense/article/21983136",
-  "https://www.israelhayom.co.il/mumlazim/article/21983305",
   "https://www.israelhayom.co.il/mumlazim/article/21983301",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/21983166",
   "https://www.israelhayom.co.il/food/recipes/article/21981735",
@@ -10152,7 +10149,13 @@
   "https://www.israelhayom.co.il/culture/internet-culture/article/22077217",
   "https://www.israelhayom.co.il/travel/israelisabroad/article/22077039",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22077203",
-  "https://www.israelhayom.co.il/news/politics/article/22077366"
+  "https://www.israelhayom.co.il/news/politics/article/22077366",
+  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22077138",
+  "https://www.israelhayom.co.il/news/local/article/22077376",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22077374",
+  "https://www.israelhayom.co.il/forreal/localy/article/22077312",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22077368",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22077515"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -12619,7 +12622,9 @@
   "https://www.calcalist.co.il/local_news/article/s1jdyacemx",
   "https://www.calcalist.co.il/world_news/article/r1uozr1zql",
   "https://www.calcalist.co.il/market/article/h1k11xr111qe",
-  "https://www.calcalist.co.il/shopping/article/bj3h11ckwqe"
+  "https://www.calcalist.co.il/shopping/article/bj3h11ckwqe",
+  "https://www.calcalist.co.il/local_news/article/r1608ryzmx",
+  "https://www.calcalist.co.il/local_news/article/s1feocjw7x"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -14227,7 +14232,8 @@
   "https://www.sadanews.ps/news/362236.html",
   "https://www.sadanews.ps/news/362240.html",
   "https://www.sadanews.ps/news/362244.html",
-  "https://www.sadanews.ps/articles/362248.html"
+  "https://www.sadanews.ps/articles/362248.html",
+  "https://www.sadanews.ps/news/362252.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -15345,7 +15351,8 @@
   "https://www.wattan.net/ar/news/504350.html",
   "https://www.wattan.net/ar/news/504351.html",
   "https://www.wattan.net/ar/news/504352.html",
-  "https://www.wattan.net/ar/news/504353.html"
+  "https://www.wattan.net/ar/news/504353.html",
+  "https://www.wattan.net/ar/news/504354.html"
  ],
  "alquds": [
   "https://alquds.com/ar/community/5052",
@@ -21732,7 +21739,5 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
