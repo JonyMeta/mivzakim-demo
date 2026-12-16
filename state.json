@@ -2728,7 +2728,8 @@
   "https://www.timesofisrael.com/liveblog_entry/army-says-it-mistakenly-fired-interceptor-at-unmanned-idf-craft-in-southern-lebanon/",
   "https://www.timesofisrael.com/liveblog_entry/board-of-peace-says-netanyahu-already-agreed-to-its-gaza-plan-after-he-accused-eisenkot-of-capitulating/",
   "https://www.timesofisrael.com/liveblog_entry/woman-in-serious-condition-after-inhaling-smoke-from-building-fire-in-haifa-suburb/",
-  "https://www.timesofisrael.com/liveblog_entry/two-dead-following-warehouse-fire-in-central-israel-overnight/"
+  "https://www.timesofisrael.com/liveblog_entry/two-dead-following-warehouse-fire-in-central-israel-overnight/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-attacks-on-arabs-during-protest-last-night-crossed-red-line-we-will-not-allow-anarchy-in-the-streets/"
  ],
  "maariv": [
   "1393456",
@@ -3944,7 +3945,8 @@
   "1399187",
   "1399189",
   "1399190",
-  "1399196"
+  "1399196",
+  "1399197"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -15238,10 +15240,10 @@
   "https://www.wattan.net/ar/news/504334.html",
   "https://www.wattan.net/ar/news/504335.html",
   "https://www.wattan.net/ar/news/504336.html",
-  "https://www.wattan.net/ar/news/504337.html"
+  "https://www.wattan.net/ar/news/504337.html",
+  "https://www.wattan.net/ar/news/504338.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/282778",
   "https://alquds.com/ar/posts/282781",
   "https://alquds.com/ar/posts/282783",
   "https://alquds.com/ar/posts/282784",
@@ -18240,7 +18242,8 @@
   "https://alquds.com/ar/posts/528091",
   "https://alquds.com/ar/posts/528095",
   "https://alquds.com/ar/posts/528096",
-  "https://alquds.com/ar/posts/528097"
+  "https://alquds.com/ar/posts/528097",
+  "https://alquds.com/ar/posts/528098"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -21592,5 +21595,7 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
