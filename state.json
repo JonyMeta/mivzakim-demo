@@ -7075,9 +7075,6 @@
   "https://www.haaretz.co.il/news/world/europe/2026-12-16/ty-article/000001a2-7c23-d2a0-a7f3-7fa72f620000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/21980723",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/21980122",
-  "https://www.israelhayom.co.il/forreal/localy/article/21980501",
   "https://www.israelhayom.co.il/culture/internet-culture/article/21980836",
   "https://www.israelhayom.co.il/lifestyle/design/article/21980107",
   "https://www.israelhayom.co.il/travel/aviation/article/21980459",
@@ -10074,7 +10071,10 @@
   "https://www.israelhayom.co.il/news/world-news/usa/article/22075718",
   "https://www.israelhayom.co.il/opinions/article/22075741",
   "https://www.israelhayom.co.il/news/local/article/22075779",
-  "https://www.israelhayom.co.il/tech/tech-news/article/22067939"
+  "https://www.israelhayom.co.il/tech/tech-news/article/22067939",
+  "https://www.israelhayom.co.il/news/local/article/22075107",
+  "https://www.israelhayom.co.il/weather/article/22075631",
+  "https://www.israelhayom.co.il/opinions/article/22075766"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -20942,7 +20942,8 @@
   "https://www.aljazeera.net/?t=1797376369",
   "https://www.aljazeera.net/?t=1797381087",
   "https://www.aljazeera.net/?t=1797379558",
-  "https://www.aljazeera.net/?t=1797382819"
+  "https://www.aljazeera.net/?t=1797382819",
+  "https://www.aljazeera.net/?t=1797385863"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
