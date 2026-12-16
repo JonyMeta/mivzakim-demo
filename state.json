@@ -1556,7 +1556,8 @@
   "https://www.ynet.co.il/news/article/b1b48mxzqe",
   "https://www.ynet.co.il/news/article/syyiczlbmg",
   "https://www.ynet.co.il/news/article/rjtkaze11mg",
-  "https://www.ynet.co.il/news/article/rj8o9mgzqx"
+  "https://www.ynet.co.il/news/article/rj8o9mgzqx",
+  "https://www.ynet.co.il/news/article/b1qggxlbxg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4040,7 +4041,8 @@
   "1399373",
   "1399375",
   "1399384",
-  "1399389"
+  "1399389",
+  "1399393"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -7260,7 +7262,8 @@
   "https://www.haaretz.co.il/magazine/underthesun/2026-12-16/ty-article/.highlight/000001a2-7e39-df23-afba-7efda84e0000",
   "https://www.haaretz.co.il/food/2026-12-16/ty-article-magazine/.premium/000001a1-c56d-d0f7-adfb-f56d42850000",
   "https://www.haaretz.co.il/magazine/the-edge/2026-12-16/ty-article-magazine/.highlight/000001a2-7e49-d04e-adbf-7f5b2d980000",
-  "https://www.haaretz.co.il/news/law/2026-12-16/ty-article/.premium/000001a2-7efa-d2a0-a7f3-7ffed04e0000"
+  "https://www.haaretz.co.il/news/law/2026-12-16/ty-article/.premium/000001a2-7efa-d2a0-a7f3-7ffed04e0000",
+  "https://www.haaretz.co.il/news/politics/2026-12-16/ty-article/.premium/000001a2-7f47-d2a0-a7f3-7fe7d6380000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/world-news/europe/article/21986418",
@@ -12789,7 +12792,9 @@
   "https://www.calcalist.co.il/local_news/article/bkdtvjew7x",
   "https://www.calcalist.co.il/calcalistech/article/rjn89bxb7g",
   "https://www.calcalist.co.il/local_news/article/s1f0h11g11qx",
-  "https://www.calcalist.co.il/local_news/article/sjmirmlzxe"
+  "https://www.calcalist.co.il/local_news/article/sjmirmlzxe",
+  "https://www.calcalist.co.il/article/hyr8117ewqx",
+  "https://www.calcalist.co.il/local_news/article/sjgypze117l"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -14429,7 +14434,8 @@
   "https://www.sadanews.ps/news/362299.html",
   "https://www.sadanews.ps/news/362303.html",
   "https://www.sadanews.ps/business/362307.html",
-  "https://www.sadanews.ps/business/362329.html"
+  "https://www.sadanews.ps/business/362329.html",
+  "https://www.sadanews.ps/news/362333.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -15574,7 +15580,6 @@
   "https://www.wattan.net/ar/news/504391.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283061",
   "https://alquds.com/ar/posts/283063",
   "https://alquds.com/ar/posts/283064",
   "https://alquds.com/ar/posts/283065",
@@ -18573,7 +18578,8 @@
   "https://alquds.com/ar/community/5341",
   "https://alquds.com/ar/posts/528332",
   "https://alquds.com/ar/posts/528333",
-  "https://alquds.com/ar/posts/528335"
+  "https://alquds.com/ar/posts/528335",
+  "https://alquds.com/ar/community/5342"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
@@ -21479,7 +21485,10 @@
   "https://www.aljazeera.net/?t=1797429184",
   "https://www.aljazeera.net/?t=1797414405",
   "https://www.aljazeera.net/?t=1797428100",
-  "https://www.aljazeera.net/?t=1797419996"
+  "https://www.aljazeera.net/?t=1797419996",
+  "https://www.aljazeera.net/?t=1797430088",
+  "https://www.aljazeera.net/?t=1797420611",
+  "https://www.aljazeera.net/?t=1797431955"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -22030,5 +22039,7 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
