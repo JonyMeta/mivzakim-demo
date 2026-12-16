@@ -3979,7 +3979,8 @@
   "1399264",
   "1399265",
   "1399267",
-  "1399271"
+  "1399271",
+  "1399276"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -12637,7 +12638,8 @@
   "https://www.calcalist.co.il/local_news/article/r1608ryzmx",
   "https://www.calcalist.co.il/local_news/article/s1feocjw7x",
   "https://www.calcalist.co.il/local_news/article/s1p4j01wxx",
-  "https://www.calcalist.co.il/conferences/article/h1laatjwxe"
+  "https://www.calcalist.co.il/conferences/article/h1laatjwxe",
+  "https://www.calcalistech.com/ctechnews/article/ef16g18f0"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -14249,7 +14251,8 @@
   "https://www.sadanews.ps/news/362244.html",
   "https://www.sadanews.ps/articles/362248.html",
   "https://www.sadanews.ps/news/362252.html",
-  "https://www.sadanews.ps/news/362256.html"
+  "https://www.sadanews.ps/news/362256.html",
+  "https://www.sadanews.ps/news/362260.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -15371,13 +15374,6 @@
   "https://www.wattan.net/ar/news/504354.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5052",
-  "https://alquds.com/ar/posts/282892",
-  "https://alquds.com/ar/posts/282893",
-  "https://alquds.com/ar/community/5053",
-  "https://alquds.com/ar/community/5054",
-  "https://alquds.com/ar/posts/282895",
-  "https://alquds.com/ar/posts/282894",
   "https://alquds.com/ar/posts/282896",
   "https://alquds.com/ar/posts/282901",
   "https://alquds.com/ar/posts/282903",
@@ -18370,7 +18366,14 @@
   "https://alquds.com/ar/posts/528175",
   "https://alquds.com/ar/posts/528176",
   "https://alquds.com/ar/posts/528178",
-  "https://alquds.com/ar/posts/528179"
+  "https://alquds.com/ar/posts/528179",
+  "https://alquds.com/ar/posts/528194",
+  "https://alquds.com/ar/posts/528195",
+  "https://alquds.com/ar/posts/528196",
+  "https://alquds.com/ar/posts/528197",
+  "https://alquds.com/ar/posts/528199",
+  "https://alquds.com/ar/posts/528200",
+  "https://alquds.com/ar/posts/528201"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796153277",
