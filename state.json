@@ -7079,8 +7079,6 @@
   "https://www.haaretz.co.il/gallery/television/guide/2026-12-16/ty-article/.premium/000001a2-7970-d69b-ada3-f9f253480000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/internet-culture/article/21980836",
-  "https://www.israelhayom.co.il/lifestyle/design/article/21980107",
   "https://www.israelhayom.co.il/travel/aviation/article/21980459",
   "https://www.israelhayom.co.il/sport/world-soccer/article/21979887",
   "https://www.israelhayom.co.il/health/article/21980920",
@@ -10078,7 +10076,9 @@
   "https://www.israelhayom.co.il/tech/tech-news/article/22067939",
   "https://www.israelhayom.co.il/news/local/article/22075107",
   "https://www.israelhayom.co.il/weather/article/22075631",
-  "https://www.israelhayom.co.il/opinions/article/22075766"
+  "https://www.israelhayom.co.il/opinions/article/22075766",
+  "https://www.israelhayom.co.il/health/article/22075310",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22061779"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -11355,7 +11355,8 @@
   "1001567583",
   "1001567683",
   "1001567636",
-  "1001567329"
+  "1001567329",
+  "1001567624"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
