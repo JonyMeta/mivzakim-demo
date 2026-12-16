@@ -7072,7 +7072,11 @@
   "https://www.haaretz.co.il/opinions/caricatures/2026-12-16/ty-article-opinion/000001a2-7b11-d2a0-a7f3-7bb5e6650000",
   "https://www.haaretz.co.il/opinions/editorial-articles/2026-12-16/ty-article-opinion/000001a2-7afa-d04e-adbf-7bfbb7680000",
   "https://www.haaretz.co.il/news/dailynews/2026-12-16/ty-article-live/000001a2-7bbc-d2a0-a7f3-7bbc99b80000",
-  "https://www.haaretz.co.il/news/world/europe/2026-12-16/ty-article/000001a2-7c23-d2a0-a7f3-7fa72f620000"
+  "https://www.haaretz.co.il/news/world/europe/2026-12-16/ty-article/000001a2-7c23-d2a0-a7f3-7fa72f620000",
+  "https://www.haaretz.co.il/opinions/2026-12-16/ty-article-opinion/.premium/000001a2-79ac-d04e-adbf-79bf1b550000",
+  "https://www.haaretz.co.il/gallery/literature/2026-12-16/ty-article-magazine/.premium/000001a2-46fc-d8a1-afb6-47fcf56e0000",
+  "https://www.haaretz.co.il/family/2026-12-16/ty-article-magazine/.premium/000001a2-78ec-de8a-abe2-78fc1b1d0000",
+  "https://www.haaretz.co.il/gallery/television/guide/2026-12-16/ty-article/.premium/000001a2-7970-d69b-ada3-f9f253480000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/culture/internet-culture/article/21980836",
@@ -11350,7 +11354,8 @@
   "1001567676",
   "1001567583",
   "1001567683",
-  "1001567636"
+  "1001567636",
+  "1001567329"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -12484,7 +12489,12 @@
   "https://www.calcalist.co.il/market/article/hjuhszy11xg",
   "https://www.calcalist.co.il/world_news/article/r1pbj1kbxe",
   "https://www.calcalist.co.il/world_news/article/rygwvxkw7l",
-  "https://www.calcalist.co.il/world_news/article/rjoey4jzml"
+  "https://www.calcalist.co.il/world_news/article/rjoey4jzml",
+  "https://www.calcalist.co.il/local_news/article/hkt3c6rexe",
+  "https://www.calcalist.co.il/market/article/byeyvkywxl",
+  "https://www.calcalist.co.il/market/article/b1rbhyybqe",
+  "https://www.calcalist.co.il/calcalistech/article/s1enilkzml",
+  "https://www.calcalist.co.il/local_news/article/sjczvm1117g"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
