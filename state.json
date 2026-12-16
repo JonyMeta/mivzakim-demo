@@ -2776,7 +2776,8 @@
   "https://www.timesofisrael.com/liveblog_entry/lapid-hosts-uae-ambassador-for-first-meeting-since-taking-office/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-and-huckabee-to-meet-ahead-of-prime-ministers-us-trip/",
   "https://www.timesofisrael.com/liveblog_entry/israeli-founded-data-security-firm-cyera-valued-at-20-billion-after-latest-funding-round/",
-  "https://www.timesofisrael.com/liveblog_entry/golan-israel-to-update-policies-for-palestinian-prisoners-as-soon-as-possible-rights-violations-will-be-dealt-with/"
+  "https://www.timesofisrael.com/liveblog_entry/golan-israel-to-update-policies-for-palestinian-prisoners-as-soon-as-possible-rights-violations-will-be-dealt-with/",
+  "https://www.timesofisrael.com/liveblog_entry/four-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight/"
  ],
  "maariv": [
   "1393456",
@@ -4027,7 +4028,8 @@
   "1399351",
   "1399354",
   "1399363",
-  "1399371"
+  "1399371",
+  "1399373"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -7241,19 +7243,13 @@
   "https://www.haaretz.co.il/magazine/2026-12-16/ty-article/.highlight/000001a2-7efc-d3e4-adb3-fffdd1780000",
   "https://www.haaretz.co.il/news/politi/2026-12-16/ty-article/.premium/000001a2-7f0e-de8a-abe2-7f1e315b0000",
   "https://www.haaretz.co.il/news/world/europe/2026-12-16/ty-article/.premium/000001a2-7ef5-df23-afba-7efdc3360000",
-  "https://www.haaretz.co.il/travel/2026-12-16/ty-article-magazine/.premium/000001a2-7e44-df23-afba-7efc82da0000"
+  "https://www.haaretz.co.il/travel/2026-12-16/ty-article-magazine/.premium/000001a2-7e44-df23-afba-7efc82da0000",
+  "https://www.haaretz.co.il/gallery/cinema/movie-reviews/2026-12-16/ty-article-review/.premium/000001a2-7e47-d61b-a7ef-fe5fc3c60000",
+  "https://www.haaretz.co.il/magazine/the-edge/2026-12-16/ty-article/.highlight/000001a2-7f00-d3e4-adb3-ffc974fb0000",
+  "https://www.haaretz.co.il/magazine/underthesun/2026-12-16/ty-article/.highlight/000001a2-7e39-df23-afba-7efda84e0000",
+  "https://www.haaretz.co.il/food/2026-12-16/ty-article-magazine/.premium/000001a1-c56d-d0f7-adfb-f56d42850000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/horoscopes/virgo/article/21950187",
-  "https://www.israelhayom.co.il/horoscopes/libra/article/21950188",
-  "https://www.israelhayom.co.il/horoscopes/scorpio/article/21950189",
-  "https://www.israelhayom.co.il/horoscopes/sagittarius/article/21950190",
-  "https://www.israelhayom.co.il/horoscopes/capricorn/article/21950191",
-  "https://www.israelhayom.co.il/horoscopes/aquarius/article/21950192",
-  "https://www.israelhayom.co.il/horoscopes/pisces/article/21950193",
-  "https://www.israelhayom.co.il/news/politics/article/21986180",
-  "https://www.israelhayom.co.il/news/politics/article/21986212",
-  "https://www.israelhayom.co.il/news/politics/article/21986209",
   "https://www.israelhayom.co.il/news/politics/article/21986197",
   "https://www.israelhayom.co.il/news/politics/article/21986312",
   "https://www.israelhayom.co.il/news/world-news/article/21986331",
@@ -10243,7 +10239,17 @@
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22080179",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22080099",
   "https://www.israelhayom.co.il/culture/music/article/22077741",
-  "https://www.israelhayom.co.il/news/politics/article/22080084"
+  "https://www.israelhayom.co.il/news/politics/article/22080084",
+  "https://www.israelhayom.co.il/news/geopolitics/article/22080126",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22078497",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22080160",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22079018",
+  "https://www.israelhayom.co.il/business/article/22080485",
+  "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22080533",
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22080317",
+  "https://www.israelhayom.co.il/news/politics/article/22080487",
+  "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22079626",
+  "https://www.israelhayom.co.il/culture/tv/article/22079117"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -10861,7 +10867,8 @@
   "https://www.jpost.com/israel-news/article-918394",
   "https://www.jpost.com/israel-news/article-918405",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918407",
-  "https://www.jpost.com/israel-news/culture/article-918411"
+  "https://www.jpost.com/israel-news/culture/article-918411",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918413"
  ],
  "globes": [
   "1001565252",
@@ -15539,7 +15546,8 @@
   "https://www.wattan.net/ar/news/504381.html",
   "https://www.wattan.net/ar/news/504383.html",
   "https://www.wattan.net/ar/news/504384.html",
-  "https://www.wattan.net/ar/news/504385.html"
+  "https://www.wattan.net/ar/news/504385.html",
+  "https://www.wattan.net/ar/news/504386.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/283056",
