@@ -7223,16 +7223,10 @@
   "https://www.haaretz.co.il/news/world/middle-east/2026-12-16/ty-article-magazine/.premium/000001a2-7e46-d04e-adbf-7f5f6ec60000",
   "https://www.haaretz.co.il/literature/2026-12-16/ty-article-magazine/000001a2-7b5d-df23-afba-7bfd22de0000",
   "https://www.haaretz.co.il/gallery/galleryfriday/2026-12-16/ty-article-magazine/.highlight/000001a2-794a-de8a-abe2-795aa4390000",
-  "https://www.haaretz.co.il/news/world/europe/2026-12-16/ty-article-magazine/.premium/000001a2-7882-d417-a5fe-fc8b23140000"
+  "https://www.haaretz.co.il/news/world/europe/2026-12-16/ty-article-magazine/.premium/000001a2-7882-d417-a5fe-fc8b23140000",
+  "https://www.haaretz.co.il/nature/2026-12-16/ty-article/.premium/000001a2-7e84-d04e-adbf-7f9fb02b0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/21985464",
-  "https://www.israelhayom.co.il/news/politics/article/21985671",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/21985628",
-  "https://www.israelhayom.co.il/culture/music/article/21985446",
-  "https://www.israelhayom.co.il/sport/offside/article/21985830",
-  "https://www.israelhayom.co.il/culture/tv/article/21985813",
-  "https://www.israelhayom.co.il/news/politics/article/21985872",
   "https://www.israelhayom.co.il/culture/books/article/21985989",
   "https://www.israelhayom.co.il/opinions/article/21986030",
   "https://www.israelhayom.co.il/business/article/21985893",
@@ -10225,7 +10219,14 @@
   "https://www.israelhayom.co.il/travel/travel-abroad/article/22079364",
   "https://www.israelhayom.co.il/travel/travel-in-israel/article/22079558",
   "https://www.israelhayom.co.il/sport/sports-economics/article/22079474",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22079406"
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22079406",
+  "https://www.israelhayom.co.il/health/article/22079588",
+  "https://www.israelhayom.co.il/food/recommendations/article/22077718",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22079833",
+  "https://www.israelhayom.co.il/culture/tv/article/22079544",
+  "https://www.israelhayom.co.il/sport/offside/article/22079534",
+  "https://www.israelhayom.co.il/sport/offside/article/22079891",
+  "https://www.israelhayom.co.il/forreal/localy/article/22079831"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -11554,7 +11555,9 @@
   "1001567731",
   "1001567744",
   "1001567742",
-  "1001567738"
+  "1001567738",
+  "1001567747",
+  "1001567530"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -21928,7 +21931,5 @@
   "https://www.washingtonpost.com/world/2026/12/14/show-force-hezbollah-supporters-paralyze-parts-beirut/",
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
