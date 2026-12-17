@@ -1655,7 +1655,9 @@
   "https://www.ynet.co.il/news/article/rym09nwzqe",
   "https://www.ynet.co.il/news/article/h1j00tnz11qg",
   "https://www.ynet.co.il/news/article/bybc54w11ml",
-  "https://www.ynet.co.il/news/article/sjyxxhbzme"
+  "https://www.ynet.co.il/news/article/sjyxxhbzme",
+  "https://www.ynet.co.il/news/article/rkay7sb11ql",
+  "https://www.ynet.co.il/news/article/rkqkhrwwxl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4271,7 +4273,9 @@
   "1399700",
   "1399708",
   "1399713",
-  "1399718"
+  "1399718",
+  "1399721",
+  "1399722"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -7577,7 +7581,8 @@
   "https://www.haaretz.co.il/news/law/2026-12-17/ty-article/000001a2-8398-d2a0-a7f3-9bbc17390000",
   "https://www.haaretz.co.il/food/cooking-for-shabbat/2026-12-17/ty-article-magazine/00000186-10f3-dce4-afaf-1cf702690000",
   "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-805d-df23-afba-dafdfe680000",
-  "https://www.haaretz.co.il/news/law/2026-12-17/ty-article/.premium/000001a2-8367-df23-afba-dbff13d30000"
+  "https://www.haaretz.co.il/news/law/2026-12-17/ty-article/.premium/000001a2-8367-df23-afba-dbff13d30000",
+  "https://www.haaretz.co.il/news/law/2026-12-17/ty-article/000001a2-83c1-d04e-adbf-c3db3c840000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/local/article/21993021",
@@ -11986,7 +11991,8 @@
   "1001567895",
   "1001567892",
   "1001567898",
-  "1001567918"
+  "1001567918",
+  "1001567917"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -16161,7 +16167,6 @@
   "https://www.wattan.net/ar/news/504453.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283511",
   "https://alquds.com/ar/posts/283515",
   "https://alquds.com/ar/posts/283514",
   "https://alquds.com/ar/posts/283513",
@@ -19160,11 +19165,10 @@
   "https://alquds.com/ar/posts/528775",
   "https://alquds.com/ar/posts/528776",
   "https://alquds.com/ar/posts/528777",
-  "https://alquds.com/ar/posts/528778"
+  "https://alquds.com/ar/posts/528778",
+  "https://alquds.com/ar/posts/528780"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796198281",
-  "https://www.aljazeera.net/?t=1796200820",
   "https://www.aljazeera.net/?t=1796201484",
   "https://www.aljazeera.net/?t=1796206037",
   "https://www.aljazeera.net/?t=1796208361",
@@ -22162,7 +22166,9 @@
   "https://www.aljazeera.net/?t=1797503835",
   "https://www.aljazeera.net/?t=1797496711",
   "https://www.aljazeera.net/?t=1797496578",
-  "https://www.aljazeera.net/?t=1797425123"
+  "https://www.aljazeera.net/?t=1797425123",
+  "https://www.aljazeera.net/?t=1797497446",
+  "https://www.aljazeera.net/?t=1797497450"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -22360,7 +22366,8 @@
   "https://www.iranintl.com/en/202612163927",
   "https://www.iranintl.com/en/202612168660",
   "https://www.iranintl.com/en/202612174575",
-  "https://www.iranintl.com/en/202612166124"
+  "https://www.iranintl.com/en/202612166124",
+  "https://www.iranintl.com/en/202612170713"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -22737,5 +22744,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/top-generals-promotion-is-derailed-by-senate-amid-iran-war-fallout-officials-say/",
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
