@@ -7616,13 +7616,10 @@
   "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-83d5-d2a0-a7f3-9bf5e6570000",
   "https://www.haaretz.co.il/digital/podcast/weekly/2026-12-17/ty-article-podcast/000001a2-8395-d2a0-a7f3-9bb54aa80000",
   "https://www.haaretz.co.il/magazine/2026-12-17/ty-article-magazine/.highlight/000001a2-7e54-de8a-abe2-7e5444d50000",
-  "https://www.haaretz.co.il/gallery/cinema/2026-12-17/ty-article/.premium/000001a2-8406-d208-abaa-defe11870000"
+  "https://www.haaretz.co.il/gallery/cinema/2026-12-17/ty-article/.premium/000001a2-8406-d208-abaa-defe11870000",
+  "https://www.haaretz.co.il/gallery/media/2026-12-17/ty-article-magazine/.premium/000001a2-82b0-d06c-abe6-b6bfd6c30000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/21994373",
-  "https://www.israelhayom.co.il/forreal/localy/article/21994771",
-  "https://www.israelhayom.co.il/lifestyle/beauty/article/21994774",
-  "https://www.israelhayom.co.il/magazine/shishabat/article/21994740",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/21994776",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/21994761",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/21994970",
@@ -10618,7 +10615,11 @@
   "https://www.israelhayom.co.il/travel/tourism-news/article/22088175",
   "https://www.israelhayom.co.il/news/geopolitics/article/22088157",
   "https://www.israelhayom.co.il/forreal/localy/article/22088293",
-  "https://www.israelhayom.co.il/news/politics/article/22088492"
+  "https://www.israelhayom.co.il/news/politics/article/22088492",
+  "https://www.israelhayom.co.il/news/crime/article/22088649",
+  "https://www.israelhayom.co.il/news/local/article/22088558",
+  "https://www.israelhayom.co.il/forreal/localy/article/22088562",
+  "https://www.israelhayom.co.il/food/recipes/article/22088642"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13302,7 +13303,8 @@
   "https://www.calcalist.co.il/local_news/article/rkcbi11ezxg",
   "https://www.calcalist.co.il/local_news/article/hyt06l11bqg",
   "https://www.calcalist.co.il/local_news/article/syc1jpwzmx",
-  "https://www.calcalist.co.il/local_news/article/h1b00hmzzxg"
+  "https://www.calcalist.co.il/local_news/article/h1b00hmzzxg",
+  "https://www.calcalist.co.il/market/article/hkq3rlw11mg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -16239,12 +16241,11 @@
   "https://www.wattan.net/ar/news/504459.html",
   "https://www.wattan.net/ar/news/504463.html",
   "https://www.wattan.net/ar/news/504465.html",
-  "https://www.wattan.net/ar/news/504466.html"
+  "https://www.wattan.net/ar/news/504466.html",
+  "https://www.wattan.net/ar/news/504467.html",
+  "https://www.wattan.net/ar/news/504468.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283578",
-  "https://alquds.com/ar/posts/283579",
-  "https://alquds.com/ar/posts/283580",
   "https://alquds.com/ar/posts/283584",
   "https://alquds.com/ar/community/5093",
   "https://alquds.com/ar/posts/283585",
@@ -19241,7 +19242,10 @@
   "https://alquds.com/ar/posts/528837",
   "https://alquds.com/ar/posts/528838",
   "https://alquds.com/ar/posts/528839",
-  "https://alquds.com/ar/posts/528840"
+  "https://alquds.com/ar/posts/528840",
+  "https://alquds.com/ar/posts/528843",
+  "https://alquds.com/ar/posts/528844",
+  "https://alquds.com/ar/posts/528845"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796023144",
