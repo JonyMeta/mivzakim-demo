@@ -1669,7 +1669,8 @@
   "https://www.ynet.co.il/news/article/h1yhkvww7l",
   "https://www.ynet.co.il/news/article/syrjuuw11ql",
   "https://www.ynet.co.il/news/article/bjw4wv11zmg",
-  "https://www.ynet.co.il/news/article/hkamswzwmx"
+  "https://www.ynet.co.il/news/article/hkamswzwmx",
+  "https://www.ynet.co.il/news/article/rj00h2dwbml"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2968,7 +2969,8 @@
   "https://www.timesofisrael.com/liveblog_entry/syria-says-israel-threatening-regional-stability-un-credibility-after-peacekeepers-killed/",
   "https://www.timesofisrael.com/liveblog_entry/police-reportedly-readying-for-widespread-protests-tonight/",
   "https://www.timesofisrael.com/liveblog_entry/israel-signs-5-billion-deal-to-supply-germany-with-precision-missiles/",
-  "https://www.timesofisrael.com/liveblog_entry/egypt-board-of-peace-sign-agreement-to-train-new-palestinian-police-force-for-gaza/"
+  "https://www.timesofisrael.com/liveblog_entry/egypt-board-of-peace-sign-agreement-to-train-new-palestinian-police-force-for-gaza/",
+  "https://www.timesofisrael.com/liveblog_entry/uks-new-bbc-tax-unconscionable-for-jewish-community-says-nonprofit/"
  ],
  "maariv": [
   "1393456",
@@ -13319,7 +13321,9 @@
   "https://www.calcalist.co.il/local_news/article/sjkj11dw117e",
   "https://www.calcalist.co.il/calcalistech/article/s14sol11wqg",
   "https://www.calcalist.co.il/local_news/article/s1fwvv11wqg",
-  "https://www.calcalist.co.il/local_news/article/rk885w11zxe"
+  "https://www.calcalist.co.il/local_news/article/rk885w11zxe",
+  "https://www.calcalist.co.il/local_news/article/byupsvwzql",
+  "https://www.calcalistech.com/ctechnews/article/q8cziajt6"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -16263,10 +16267,10 @@
   "https://www.wattan.net/ar/news/504468.html",
   "https://www.wattan.net/ar/news/504469.html",
   "https://www.wattan.net/ar/news/504470.html",
-  "https://www.wattan.net/ar/news/504471.html"
+  "https://www.wattan.net/ar/news/504471.html",
+  "https://www.wattan.net/ar/news/504472.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283592",
   "https://alquds.com/ar/posts/283593",
   "https://alquds.com/ar/community/5096",
   "https://alquds.com/ar/posts/283598",
@@ -19265,11 +19269,10 @@
   "https://alquds.com/ar/posts/528850",
   "https://alquds.com/ar/posts/528851",
   "https://alquds.com/ar/posts/528854",
-  "https://alquds.com/ar/community/5367"
+  "https://alquds.com/ar/community/5367",
+  "https://alquds.com/ar/posts/528855"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796210713",
-  "https://www.aljazeera.net/?t=1796203969",
   "https://www.aljazeera.net/?t=1796209651",
   "https://www.aljazeera.net/?t=1796206286",
   "https://www.aljazeera.net/?t=1796211302",
@@ -22267,7 +22270,9 @@
   "https://www.aljazeera.net/?t=1797512275",
   "https://www.aljazeera.net/?t=1797504590",
   "https://www.aljazeera.net/?t=1797511268",
-  "https://www.aljazeera.net/?t=1797504865"
+  "https://www.aljazeera.net/?t=1797504865",
+  "https://www.aljazeera.net/?t=1797510878",
+  "https://www.aljazeera.net/?t=1797510681"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
