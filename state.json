@@ -11815,7 +11815,8 @@
   "1001567771",
   "1001567824",
   "1001567830",
-  "1001567784"
+  "1001567784",
+  "1001567850"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -13032,7 +13033,8 @@
   "https://www.calcalist.co.il/market/article/hykw6uezmx",
   "https://www.calcalist.co.il/real-estate/article/r1n7juxw7x",
   "https://www.calcalist.co.il/shopping/article/syxoepxz7e",
-  "https://www.calcalist.co.il/market/article/hyyzcr5we11xg"
+  "https://www.calcalist.co.il/market/article/hyyzcr5we11xg",
+  "https://www.calcalist.co.il/style/article/ryxrhvebxg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -18874,8 +18876,6 @@
   "https://alquds.com/ar/posts/528605"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796168141",
-  "https://www.aljazeera.net/?t=1796171199",
   "https://www.aljazeera.net/?t=1796159437",
   "https://www.aljazeera.net/?t=1796172377",
   "https://www.aljazeera.net/?t=1796058040",
@@ -21873,7 +21873,9 @@
   "https://www.aljazeera.net/?t=1797462871",
   "https://www.aljazeera.net/?t=1797467848",
   "https://www.aljazeera.net/?t=1797468257",
-  "https://www.aljazeera.net/?t=1797466374"
+  "https://www.aljazeera.net/?t=1797466374",
+  "https://www.aljazeera.net/?t=1797471427",
+  "https://www.aljazeera.net/?t=1797394370"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -22069,7 +22071,9 @@
   "https://www.iranintl.com/en/202612161598",
   "https://www.iranintl.com/en/202612168785",
   "https://www.iranintl.com/en/202612163927",
-  "https://www.iranintl.com/en/202612168660"
+  "https://www.iranintl.com/en/202612168660",
+  "https://www.iranintl.com/en/202612174575",
+  "https://www.iranintl.com/en/202612166124"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
