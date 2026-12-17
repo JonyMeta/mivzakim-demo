@@ -1676,7 +1676,8 @@
   "https://www.ynet.co.il/news/article/ry4zvobbql",
   "https://www.ynet.co.il/news/article/rjkcddbwql",
   "https://www.ynet.co.il/news/article/h1jsk00bz7x",
-  "https://www.ynet.co.il/news/article/hybugyzz7g"
+  "https://www.ynet.co.il/news/article/hybugyzz7g",
+  "https://www.ynet.co.il/news/article/ryyfvtwwxl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4322,7 +4323,8 @@
   "1399804",
   "1399806",
   "1399813",
-  "1399819"
+  "1399819",
+  "1399822"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -12081,7 +12083,8 @@
   "1001567938",
   "1001567973",
   "1001567953",
-  "1001568037"
+  "1001568037",
+  "1001568044"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -15109,7 +15112,8 @@
   "https://www.sadanews.ps/news/362655.html",
   "https://www.sadanews.ps/news/362659.html",
   "https://www.sadanews.ps/news/362663.html",
-  "https://www.sadanews.ps/news/362667.html"
+  "https://www.sadanews.ps/news/362667.html",
+  "https://www.sadanews.ps/news/362671.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -16324,9 +16328,6 @@
   "https://www.wattan.net/ar/news/504478.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283657",
-  "https://alquds.com/ar/posts/283658",
-  "https://alquds.com/ar/posts/283660",
   "https://alquds.com/ar/posts/283661",
   "https://alquds.com/ar/posts/283662",
   "https://alquds.com/ar/posts/283666",
@@ -19323,7 +19324,10 @@
   "https://alquds.com/ar/posts/528903",
   "https://alquds.com/ar/posts/528904",
   "https://alquds.com/ar/posts/528905",
-  "https://alquds.com/ar/posts/528908"
+  "https://alquds.com/ar/posts/528908",
+  "https://alquds.com/ar/posts/528909",
+  "https://alquds.com/ar/posts/528910",
+  "https://alquds.com/ar/posts/528911"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796217285",
@@ -22907,5 +22911,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
