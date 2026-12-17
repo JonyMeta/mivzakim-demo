@@ -1635,7 +1635,8 @@
   "https://www.ynet.co.il/news/article/rk0ygmww7e",
   "https://www.ynet.co.il/news/article/s1zqegwbxg",
   "https://www.ynet.co.il/news/article/hyjd5z1111qx",
-  "https://www.ynet.co.il/news/article/rkg7nm11wxe"
+  "https://www.ynet.co.il/news/article/rkg7nm11wxe",
+  "https://www.ynet.co.il/news/article/bj1rrm11wql"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2917,7 +2918,8 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-halts-all-artillery-fire-in-north-until-fatal-strike-on-un-base-probed/",
   "https://www.timesofisrael.com/liveblog_entry/police-set-to-enter-west-bank-village-to-investigate-mosque-arson-attempt-extremist-graffiti/",
   "https://www.timesofisrael.com/liveblog_entry/most-suspects-arrested-over-northern-riots-released-from-custody-reports/",
-  "https://www.timesofisrael.com/liveblog_entry/attacked-bus-driver-says-police-made-him-wait-for-help-as-rioters-came-after-him/"
+  "https://www.timesofisrael.com/liveblog_entry/attacked-bus-driver-says-police-made-him-wait-for-help-as-rioters-came-after-him/",
+  "https://www.timesofisrael.com/liveblog_entry/ministers-hail-broken-glass-ceiling-after-shaked-named-defense-ministry-director/"
  ],
  "maariv": [
   "1393456",
@@ -4231,7 +4233,9 @@
   "1399594",
   "1399601",
   "1399602",
-  "1399605"
+  "1399605",
+  "1399586",
+  "1399624"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -7510,7 +7514,8 @@
   "https://www.haaretz.co.il/gallery/television/lazy-eye/2026-12-17/ty-article-magazine/.highlight/000001a2-7e49-de8a-abe2-7e5949e00000",
   "https://www.haaretz.co.il/magazine/haaretzlogicpuzzle/2026-12-17/ty-article-magazine/.premium/000001a2-8313-de8a-abe2-9b13592b0000",
   "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-82d1-de8a-abe2-9ad1c5390000",
-  "https://www.haaretz.co.il/gallery/music/selective-hearing/2026-12-17/ty-article-magazine/.highlight/000001a2-7e28-d04e-adbf-7f3b98320000"
+  "https://www.haaretz.co.il/gallery/music/selective-hearing/2026-12-17/ty-article-magazine/.highlight/000001a2-7e28-d04e-adbf-7f3b98320000",
+  "https://www.haaretz.co.il/magazine/photosynthesis/2026-12-17/ty-article/.premium/000001a2-831d-de8a-abe2-9b1d23f90000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/defense/article/21991237",
@@ -16038,7 +16043,8 @@
   "https://www.wattan.net/ar/news/504433.html",
   "https://www.wattan.net/ar/news/504434.html",
   "https://www.wattan.net/ar/news/504437.html",
-  "https://www.wattan.net/ar/news/504438.html"
+  "https://www.wattan.net/ar/news/504438.html",
+  "https://www.wattan.net/ar/news/504439.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/283440",
@@ -19043,11 +19049,6 @@
   "https://alquds.com/ar/posts/528696"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796191056",
-  "https://www.aljazeera.net/?t=1796154983",
-  "https://www.aljazeera.net/?t=1796194861",
-  "https://www.aljazeera.net/?t=1796171724",
-  "https://www.aljazeera.net/?t=1796196880",
   "https://www.aljazeera.net/?t=1796193817",
   "https://www.aljazeera.net/?t=1796195091",
   "https://www.aljazeera.net/?t=1796130412",
@@ -22042,7 +22043,12 @@
   "https://www.aljazeera.net/?t=1797489743",
   "https://www.aljazeera.net/?t=1797484435",
   "https://www.aljazeera.net/?t=1797421461",
-  "https://www.aljazeera.net/?t=1797451363"
+  "https://www.aljazeera.net/?t=1797451363",
+  "https://www.aljazeera.net/?t=1797434063",
+  "https://www.aljazeera.net/?t=1797492832",
+  "https://www.aljazeera.net/?t=1797482209",
+  "https://www.aljazeera.net/?t=1797450706",
+  "https://www.aljazeera.net/?t=1797490729"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -22614,7 +22620,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/top-generals-promotion-is-derailed-by-senate-amid-iran-war-fallout-officials-say/",
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
