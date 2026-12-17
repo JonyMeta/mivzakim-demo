@@ -1687,7 +1687,8 @@
   "https://www.ynet.co.il/news/article/s1kzbczwqg",
   "https://www.ynet.co.il/news/article/s16e15bzqg",
   "https://www.ynet.co.il/news/article/sjvznqw11xx",
-  "https://www.ynet.co.il/news/article/hjaub9bzqg"
+  "https://www.ynet.co.il/news/article/hjaub9bzqg",
+  "https://www.ynet.co.il/news/article/rke285b117g"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4345,7 +4346,8 @@
   "1399825",
   "1399835",
   "1399836",
-  "1399844"
+  "1399844",
+  "1399849"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -7686,7 +7688,8 @@
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-17/ty-article/000001a2-84cb-d3e4-adb3-f5cb04930000",
   "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-841f-d3e4-adb3-f5dfa25a0000",
   "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/000001a2-84e9-d04e-adbf-c5fb8d760000",
-  "https://www.haaretz.co.il/digital/daily/2026-12-17/ty-article/.premium/000001a2-8487-d3e4-adb3-f5cf3b390000"
+  "https://www.haaretz.co.il/digital/daily/2026-12-17/ty-article/.premium/000001a2-8487-d3e4-adb3-f5cf3b390000",
+  "https://www.haaretz.co.il/news/world/america/2026-12-17/ty-article/.premium/000001a2-84dc-d571-a7ff-ecfc4eff0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/sport/offside/article/21996398",
@@ -11353,7 +11356,9 @@
   "https://www.jpost.com/israel-news/article-918572",
   "https://www.jpost.com/israel-news/crime-in-israel/article-918582",
   "https://www.jpost.com/middle-east/article-918581",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918586"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918586",
+  "https://www.jpost.com/israel-news/defense-news/article-918588",
+  "https://www.jpost.com/israel-news/article-918587"
  ],
  "globes": [
   "1001565252",
@@ -13412,7 +13417,7 @@
   "https://www.calcalist.co.il/world_news/article/s1us11cww7x",
   "https://www.calcalist.co.il/local_news/car/article/sy3v0fzz7e"
  ],
- "_model": "gemini-3.6-flash",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -14377,7 +14382,8 @@
   "2026-12-17 16:53 הליכוד על ועדת החקירה הממלכתית: זו ועדת טיוח שתסתיר את האמת, היא תקבע שנתניהו אשם",
   "2026-12-17 17:09 השגריר האקבי: ממשלת איזנקוט היא \"התחלה חדשה\". מצפה לפגישה חמה בין רה\"מ לטראמפ",
   "2026-12-17 18:05 נחשפה התשתית של חמאס ביו\"ש: 20 כתבי אישום הוגשו, בהם נגד ראש התשתית - שניהל אותה מהכלא",
-  "2026-12-17 11:56 לפיד ביקר באיחוד האמירויות ונפגש עם מקבילו: \"דנו בהעמקת ההסכמים\""
+  "2026-12-17 11:56 לפיד ביקר באיחוד האמירויות ונפגש עם מקבילו: \"דנו בהעמקת ההסכמים\"",
+  "2026-12-17 18:55 לפיד ביקר באיחוד האמירויות ונפגש עם מקבילו: \"דנו בהעמקת ההסכמים\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -16382,7 +16388,8 @@
   "https://www.wattan.net/ar/news/504481.html",
   "https://www.wattan.net/ar/news/504482.html",
   "https://www.wattan.net/ar/news/504483.html",
-  "https://www.wattan.net/ar/news/504484.html"
+  "https://www.wattan.net/ar/news/504484.html",
+  "https://www.wattan.net/ar/news/504485.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/283687",
@@ -19387,7 +19394,6 @@
   "https://alquds.com/ar/community/5369"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796211880",
   "https://www.aljazeera.net/?t=1796222332",
   "https://www.aljazeera.net/?t=1796202817",
   "https://www.aljazeera.net/?t=1796219134",
@@ -22386,7 +22392,8 @@
   "https://www.aljazeera.net/?t=1797517168",
   "https://www.aljazeera.net/?t=1797518029",
   "https://www.aljazeera.net/?t=1797519647",
-  "https://www.aljazeera.net/?t=1797521384"
+  "https://www.aljazeera.net/?t=1797521384",
+  "https://www.aljazeera.net/?t=1797521772"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
