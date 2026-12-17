@@ -4186,7 +4186,8 @@
   "1399545",
   "1399546",
   "1399547",
-  "1399552"
+  "1399552",
+  "1399557"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -7449,10 +7450,6 @@
   "https://www.haaretz.co.il/sport/nba/2026-12-17/ty-article/000001a2-821f-d04e-adbf-c31f0c610000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/localy/article/21989362",
-  "https://www.israelhayom.co.il/news/defense/article/21989635",
-  "https://www.israelhayom.co.il/forreal/localy/article/21989638",
-  "https://www.israelhayom.co.il/news/local/article/21989512",
   "https://www.israelhayom.co.il/business/consumers/article/21989873",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/21989211",
   "https://www.israelhayom.co.il/forreal/localy/article/21989826",
@@ -10448,7 +10445,11 @@
   "https://www.israelhayom.co.il/news/local/article/21695990",
   "https://www.israelhayom.co.il/news/politics/article/22083697",
   "https://www.israelhayom.co.il/news/world-news/usa/article/21662631",
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22081162"
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22081162",
+  "https://www.israelhayom.co.il/tech/animals/article/22079661",
+  "https://www.israelhayom.co.il/food/restaurant-reviews/article/22054800",
+  "https://www.israelhayom.co.il/food/recipes/article/22078550",
+  "https://www.israelhayom.co.il/news/defense/article/22084441"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13989,7 +13990,9 @@
   "2026-12-16 21:36 מחאות נגד הממשלה בכמה מוקדים בצפון ובמרכז, רכב דרס מפגין באזור הקריות ופצע אותו",
   "2026-12-16 23:08 שר הביטחון ליברמן שוחח עם שר ההגנה האמריקני הגסת'",
   "2026-12-17 01:15 סעודיה: שיבוש באספקת החשמל בדרום המדינה בעקבות פגיעת טיל חות'י בתחנת כוח",
-  "2026-12-17 01:22 הכנסת אישרה בקריאה שנייה ושלישית את ביטול חוק התקשורת שיזם השר לשעבר שלמה קרעי"
+  "2026-12-17 01:22 הכנסת אישרה בקריאה שנייה ושלישית את ביטול חוק התקשורת שיזם השר לשעבר שלמה קרעי",
+  "2026-12-17 01:22 הכנסת אישרה סופית את ביטול חוק התקשורת של קרעי",
+  "2026-12-17 07:03 גבר כבן 30 נפצע קשה בתאונה בין שתי משאיות סמוך לצומת משאבי שדה בנגב"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -14724,7 +14727,8 @@
   "https://www.sadanews.ps/news/362409.html",
   "https://www.sadanews.ps/news/362413.html",
   "https://www.sadanews.ps/videos/362417.html",
-  "https://www.sadanews.ps/news/362428.html"
+  "https://www.sadanews.ps/news/362428.html",
+  "https://www.sadanews.ps/news/362432.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -15892,10 +15896,11 @@
   "https://www.wattan.net/ar/news/504418.html",
   "https://www.wattan.net/ar/news/504419.html",
   "https://www.wattan.net/ar/news/504420.html",
-  "https://www.wattan.net/ar/news/504421.html"
+  "https://www.wattan.net/ar/news/504421.html",
+  "https://www.wattan.net/ar/news/504422.html",
+  "https://www.wattan.net/ar/news/504423.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283369",
   "https://alquds.com/ar/posts/283370",
   "https://alquds.com/ar/posts/283371",
   "https://alquds.com/ar/posts/283372",
@@ -18894,7 +18899,8 @@
   "https://alquds.com/ar/posts/528619",
   "https://alquds.com/ar/posts/528620",
   "https://alquds.com/ar/posts/528622",
-  "https://alquds.com/ar/posts/528624"
+  "https://alquds.com/ar/posts/528624",
+  "https://alquds.com/ar/posts/528625"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796172377",
