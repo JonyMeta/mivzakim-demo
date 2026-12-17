@@ -1634,7 +1634,8 @@
   "https://www.ynet.co.il/news/article/sym2czz11qg",
   "https://www.ynet.co.il/news/article/rk0ygmww7e",
   "https://www.ynet.co.il/news/article/s1zqegwbxg",
-  "https://www.ynet.co.il/news/article/hyjd5z1111qx"
+  "https://www.ynet.co.il/news/article/hyjd5z1111qx",
+  "https://www.ynet.co.il/news/article/rkg7nm11wxe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2915,7 +2916,8 @@
   "https://www.timesofisrael.com/liveblog_entry/palestinians-say-settlers-set-truck-ablaze-tried-to-burn-mosque-in-west-bank/",
   "https://www.timesofisrael.com/liveblog_entry/idf-halts-all-artillery-fire-in-north-until-fatal-strike-on-un-base-probed/",
   "https://www.timesofisrael.com/liveblog_entry/police-set-to-enter-west-bank-village-to-investigate-mosque-arson-attempt-extremist-graffiti/",
-  "https://www.timesofisrael.com/liveblog_entry/most-suspects-arrested-over-northern-riots-released-from-custody-reports/"
+  "https://www.timesofisrael.com/liveblog_entry/most-suspects-arrested-over-northern-riots-released-from-custody-reports/",
+  "https://www.timesofisrael.com/liveblog_entry/attacked-bus-driver-says-police-made-him-wait-for-help-as-rioters-came-after-him/"
  ],
  "maariv": [
   "1393456",
@@ -7507,7 +7509,8 @@
   "https://www.haaretz.co.il/magazine/on-the-line/2026-12-17/ty-article/.highlight/000001a2-7f31-d3e4-adb3-fff9803a0000",
   "https://www.haaretz.co.il/gallery/television/lazy-eye/2026-12-17/ty-article-magazine/.highlight/000001a2-7e49-de8a-abe2-7e5949e00000",
   "https://www.haaretz.co.il/magazine/haaretzlogicpuzzle/2026-12-17/ty-article-magazine/.premium/000001a2-8313-de8a-abe2-9b13592b0000",
-  "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-82d1-de8a-abe2-9ad1c5390000"
+  "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-82d1-de8a-abe2-9ad1c5390000",
+  "https://www.haaretz.co.il/gallery/music/selective-hearing/2026-12-17/ty-article-magazine/.highlight/000001a2-7e28-d04e-adbf-7f3b98320000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/defense/article/21991237",
@@ -11901,7 +11904,9 @@
   "1001567820",
   "1001567864",
   "1001567867",
-  "1001567757"
+  "1001567757",
+  "1001567873",
+  "1001567883"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -13142,7 +13147,8 @@
   "https://www.calcalist.co.il/local_news/article/bkvqtb11bxx",
   "https://www.calcalist.co.il/market/article/0enpbtjzt",
   "https://www.calcalist.co.il/calcalistech/article/bybvzf11zmx",
-  "https://www.calcalist.co.il/calcalistech/article/h13p9gzbqg"
+  "https://www.calcalist.co.il/calcalistech/article/h13p9gzbqg",
+  "https://www.calcalist.co.il/local_news/article/rkxirm1111ml"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -14848,7 +14854,8 @@
   "https://www.sadanews.ps/news/362500.html",
   "https://www.sadanews.ps/news/362512.html",
   "https://www.sadanews.ps/news/362517.html",
-  "https://www.sadanews.ps/business/362516.html"
+  "https://www.sadanews.ps/business/362516.html",
+  "https://www.sadanews.ps/news/362524.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -22555,7 +22562,8 @@
   "https://www.wsj.com/opinion/a-new-prime-minister-gives-israel-a-chance-to-reset-4041a98a",
   "https://www.wsj.com/finance/commodities-futures/oil-steady-as-market-hopes-for-gradual-supply-normalization-cdaa38c8",
   "https://www.wsj.com/world/americas/canada-says-shooting-on-u-s-consulate-bears-hallmarks-of-iranian-tradecraft-2fc2e7e9",
-  "https://www.wsj.com/world/middle-east/iran-widens-strikes-to-hit-vessels-carrying-everything-from-gas-to-goats-7fbb234b"
+  "https://www.wsj.com/world/middle-east/iran-widens-strikes-to-hit-vessels-carrying-everything-from-gas-to-goats-7fbb234b",
+  "https://www.wsj.com/finance/deutsche-boerses-clearstream-ordered-to-surrender-1-98-billion-in-iranian-assets-bf515406"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
