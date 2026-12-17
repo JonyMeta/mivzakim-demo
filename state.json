@@ -1638,7 +1638,8 @@
   "https://www.ynet.co.il/news/article/rkg7nm11wxe",
   "https://www.ynet.co.il/news/article/bj1rrm11wql",
   "https://www.ynet.co.il/news/article/rkdyk7wwxl",
-  "https://www.ynet.co.il/news/article/sjjpgqzw7x"
+  "https://www.ynet.co.il/news/article/sjjpgqzw7x",
+  "https://www.ynet.co.il/news/article/bkgo7qzbqg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7525,14 +7526,6 @@
   "https://www.haaretz.co.il/gallery/galleryfriday/2026-12-17/ty-article-magazine/.highlight/000001a2-741c-d2a0-a7f3-7fbceb3c0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/defense/article/21991237",
-  "https://www.israelhayom.co.il/magazine/shishabat/article/21988297",
-  "https://www.israelhayom.co.il/culture/books/article/21980374",
-  "https://www.israelhayom.co.il/news/local/article/21991164",
-  "https://www.israelhayom.co.il/food/recommendations/article/21990067",
-  "https://www.israelhayom.co.il/news/defense/article/21991552",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/21991521",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/21991446",
   "https://www.israelhayom.co.il/news/local/article/21985931",
   "https://www.israelhayom.co.il/business/article/21991681",
   "https://www.israelhayom.co.il/culture/tv/article/21991568",
@@ -10524,7 +10517,15 @@
   "https://www.israelhayom.co.il/culture/music/article/22085358",
   "https://www.israelhayom.co.il/news/crime/article/22085516",
   "https://www.israelhayom.co.il/culture/films/article/22085214",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22085421"
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22085421",
+  "https://www.israelhayom.co.il/business/real-estate/article/22085503",
+  "https://www.israelhayom.co.il/culture/tv/article/22085598",
+  "https://www.israelhayom.co.il/forreal/localy/article/22085460",
+  "https://www.israelhayom.co.il/sport/offside/article/22085603",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22085568",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22085770",
+  "https://www.israelhayom.co.il/tech/archaeology/article/22085200",
+  "https://www.israelhayom.co.il/business/real-estate/article/22079843"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16059,8 +16060,6 @@
   "https://www.wattan.net/ar/news/504439.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283442",
-  "https://alquds.com/ar/posts/283443",
   "https://alquds.com/ar/posts/283446",
   "https://alquds.com/ar/posts/283448",
   "https://alquds.com/ar/posts/283449",
@@ -19058,11 +19057,11 @@
   "https://alquds.com/ar/posts/528693",
   "https://alquds.com/ar/posts/528696",
   "https://alquds.com/ar/community/5358",
-  "https://alquds.com/ar/posts/528701"
+  "https://alquds.com/ar/posts/528701",
+  "https://alquds.com/ar/posts/528702",
+  "https://alquds.com/ar/posts/528703"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796193817",
-  "https://www.aljazeera.net/?t=1796195091",
   "https://www.aljazeera.net/?t=1796130412",
   "https://www.aljazeera.net/?t=1796197761",
   "https://www.aljazeera.net/?t=1796195876",
@@ -22060,7 +22059,9 @@
   "https://www.aljazeera.net/?t=1797492832",
   "https://www.aljazeera.net/?t=1797482209",
   "https://www.aljazeera.net/?t=1797450706",
-  "https://www.aljazeera.net/?t=1797490729"
+  "https://www.aljazeera.net/?t=1797490729",
+  "https://www.aljazeera.net/?t=1796707399",
+  "https://www.aljazeera.net/?t=1797359314"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
