@@ -1644,7 +1644,9 @@
   "https://www.ynet.co.il/news/article/ryY39QZ11Qe",
   "https://www.ynet.co.il/news/article/ry700kmbbqg",
   "https://www.ynet.co.il/news/article/r1k211mww7e",
-  "https://www.ynet.co.il/news/article/hkugnmwbxl"
+  "https://www.ynet.co.il/news/article/hkugnmwbxl",
+  "https://www.ynet.co.il/news/article/hklkhxb11qg",
+  "https://www.ynet.co.il/news/article/r1p4axbz7g"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4251,7 +4253,8 @@
   "1399650",
   "1399652",
   "1399654",
-  "1399663"
+  "1399663",
+  "1399666"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -7546,7 +7549,8 @@
   "https://www.haaretz.co.il/magazine/2026-12-17/ty-article-magazine/.highlight/eca/000001a2-7e30-de8a-abe2-7e30720f0000",
   "https://www.haaretz.co.il/magazine/20questions/2026-12-17/ty-article-20q/.highlight/000001a2-7fda-df23-afba-7ffedf7a0000",
   "https://www.haaretz.co.il/magazine/2026-12-17/ty-article-magazine/.highlight/000001a2-7f35-d04e-adbf-7f3f812d0000",
-  "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-8356-d04e-adbf-c35f55f60000"
+  "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-8356-d04e-adbf-c35f55f60000",
+  "https://www.haaretz.co.il/gallery/galleryfriday/2026-12-17/ty-article-magazine/.highlight/000001a2-7a21-de8a-abe2-7a31f0800000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/crime/article/21992114",
@@ -13196,7 +13200,7 @@
   "https://www.calcalist.co.il/local_news/article/skn11pmzbmx",
   "https://www.calcalist.co.il/local_news/article/r1uaqm11wqe"
  ],
- "_model": "gemini-3.1-flash-lite-preview",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -16098,7 +16102,6 @@
   "https://www.wattan.net/ar/news/504443.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5088",
   "https://alquds.com/ar/posts/283470",
   "https://alquds.com/ar/posts/283472",
   "https://alquds.com/ar/posts/283471",
@@ -19097,7 +19100,8 @@
   "https://alquds.com/ar/posts/528725",
   "https://alquds.com/ar/posts/528728",
   "https://alquds.com/ar/community/5360",
-  "https://alquds.com/ar/community/5361"
+  "https://alquds.com/ar/community/5361",
+  "https://alquds.com/ar/posts/528730"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796200185",
