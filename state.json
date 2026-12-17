@@ -1639,7 +1639,8 @@
   "https://www.ynet.co.il/news/article/bj1rrm11wql",
   "https://www.ynet.co.il/news/article/rkdyk7wwxl",
   "https://www.ynet.co.il/news/article/sjjpgqzw7x",
-  "https://www.ynet.co.il/news/article/bkgo7qzbqg"
+  "https://www.ynet.co.il/news/article/bkgo7qzbqg",
+  "https://www.ynet.co.il/news/article/hyt4vmwbmx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7525,13 +7526,10 @@
   "https://www.haaretz.co.il/gallery/art/artreview/2026-12-17/ty-article-magazine/.premium/000001a2-7e9d-d2a0-a7f3-7fbd339a0000",
   "https://www.haaretz.co.il/science/archeology/2026-12-16/ty-article/.premium/000001a2-7e40-d2a0-a7f3-7fe4fd370000",
   "https://www.haaretz.co.il/gallery/galleryfriday/2026-12-17/ty-article-magazine/.highlight/000001a2-741c-d2a0-a7f3-7fbceb3c0000",
-  "https://www.haaretz.co.il/gallery/galleryfriday/2026-12-17/ty-article-magazine/.highlight/000001a2-7d95-d3e4-adb3-fddd503e0000"
+  "https://www.haaretz.co.il/gallery/galleryfriday/2026-12-17/ty-article-magazine/.highlight/000001a2-7d95-d3e4-adb3-fddd503e0000",
+  "https://www.haaretz.co.il/blogs/vitakairys/2026-12-17/ty-article-magazine/000001a2-7371-de6e-a7a2-ff7fee170000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/local/article/21985931",
-  "https://www.israelhayom.co.il/business/article/21991681",
-  "https://www.israelhayom.co.il/culture/tv/article/21991568",
-  "https://www.israelhayom.co.il/travel/tourism-news/article/21991464",
   "https://www.israelhayom.co.il/news/welfare/article/21991201",
   "https://www.israelhayom.co.il/news/defense/article/21991566",
   "https://www.israelhayom.co.il/magazine/shishabat/article/21987922",
@@ -10527,7 +10525,11 @@
   "https://www.israelhayom.co.il/travel/tourism-news/article/22085568",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22085770",
   "https://www.israelhayom.co.il/tech/archaeology/article/22085200",
-  "https://www.israelhayom.co.il/business/real-estate/article/22079843"
+  "https://www.israelhayom.co.il/business/real-estate/article/22079843",
+  "https://www.israelhayom.co.il/lifestyle/wellness/article/22085639",
+  "https://www.israelhayom.co.il/business/consumers/article/22085766",
+  "https://www.israelhayom.co.il/news/education/article/22085870",
+  "https://www.israelhayom.co.il/news/politics/article/22085950"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -14117,7 +14119,8 @@
   "2026-12-17 09:16 מנסור עבאס מאשים את נתניהו באלימות בהפגנות הימין: \"האזרחים הערבים הם יעד כתוצאה מהסתה\"",
   "2026-12-17 09:27 פורעים יהודים הציתו משאית וריססו גרפיטי על מקדש ביו\"ש; צה\"ל: \"פגיעה קשה במדינת ישראל\"",
   "2026-12-17 10:03 לאחר מצוד בין-לאומי: חשוד במעורבות ברצח ביפו הוסגר לישראל ממולדובה",
-  "2026-12-17 10:20 אישום: שירלי איפרגן, בת 39 מנתיבות, התעללה ב-4 פעוטות במעון פרטי בביתה"
+  "2026-12-17 10:20 אישום: שירלי איפרגן, בת 39 מנתיבות, התעללה ב-4 פעוטות במעון פרטי בביתה",
+  "2026-12-17 11:15 נתניהו על האלימות בהפגנות הימין: \"דבר חמור ופסול שפוגע במאבק להפלת הממשלה\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -19065,10 +19068,6 @@
   "https://alquds.com/ar/posts/528711"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796130412",
-  "https://www.aljazeera.net/?t=1796197761",
-  "https://www.aljazeera.net/?t=1796195876",
-  "https://www.aljazeera.net/?t=1796196403",
   "https://www.aljazeera.net/?t=1796191467",
   "https://www.aljazeera.net/?t=1796197447",
   "https://www.aljazeera.net/?t=1796199831",
@@ -22064,7 +22063,11 @@
   "https://www.aljazeera.net/?t=1797450706",
   "https://www.aljazeera.net/?t=1797490729",
   "https://www.aljazeera.net/?t=1796707399",
-  "https://www.aljazeera.net/?t=1797359314"
+  "https://www.aljazeera.net/?t=1797359314",
+  "https://www.aljazeera.net/?t=1797496366",
+  "https://www.aljazeera.net/?t=1797496071",
+  "https://www.aljazeera.net/?t=1797496044",
+  "https://www.aljazeera.net/?t=1797497437"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
