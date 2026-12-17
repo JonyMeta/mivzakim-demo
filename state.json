@@ -1678,7 +1678,8 @@
   "https://www.ynet.co.il/news/article/h1jsk00bz7x",
   "https://www.ynet.co.il/news/article/hybugyzz7g",
   "https://www.ynet.co.il/news/article/ryyfvtwwxl",
-  "https://www.ynet.co.il/news/article/b1nf4ywzxl"
+  "https://www.ynet.co.il/news/article/b1nf4ywzxl",
+  "https://www.ynet.co.il/news/article/sykar001111me"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2986,7 +2987,8 @@
   "https://www.timesofisrael.com/liveblog_entry/france-says-plans-to-build-new-west-bank-settlement-homes-a-worrying-signal/",
   "https://www.timesofisrael.com/liveblog_entry/goldknopf-accuses-netanyahu-of-violating-every-commitment-he-made-to-the-ultra-orthodox/",
   "https://www.timesofisrael.com/liveblog_entry/huckabee-expects-no-real-bump-in-us-ties-after-very-good-meeting-with-eisenkot-hints-at-west-bank-changes/",
-  "https://www.timesofisrael.com/liveblog_entry/us-house-overrides-trump-veto-of-epstein-files-bill/"
+  "https://www.timesofisrael.com/liveblog_entry/us-house-overrides-trump-veto-of-epstein-files-bill/",
+  "https://www.timesofisrael.com/liveblog_entry/barkat-supporters-would-be-angry-if-they-knew-what-netanyahu-was-willing-to-sell-for-power/"
  ],
  "maariv": [
   "1393456",
@@ -4325,7 +4327,8 @@
   "1399806",
   "1399813",
   "1399819",
-  "1399822"
+  "1399822",
+  "1399825"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -7662,14 +7665,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/000001a2-8416-d2a0-a7f3-9fb6ec920000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/health/article/21995717",
-  "https://www.israelhayom.co.il/forreal/localy/article/21995216",
-  "https://www.israelhayom.co.il/tech/apps/article/21995713",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/21995732",
-  "https://www.israelhayom.co.il/culture/books/article/21986591",
-  "https://www.israelhayom.co.il/sport/offside/article/21995825",
-  "https://www.israelhayom.co.il/forreal/localy/article/21995804",
-  "https://www.israelhayom.co.il/news/politics/article/21995862",
   "https://www.israelhayom.co.il/tech/tech-news/article/21995791",
   "https://www.israelhayom.co.il/news/world-news/other/article/21995815",
   "https://www.israelhayom.co.il/sport/opinions-sport/article/21995871",
@@ -10661,7 +10656,15 @@
   "https://www.israelhayom.co.il/business/article/22090066",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22090181",
   "https://www.israelhayom.co.il/news/politics/article/22090119",
-  "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22090004"
+  "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22090004",
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22086638",
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22087577",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22089879",
+  "https://www.israelhayom.co.il/news/world-news/article/22090310",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22090047",
+  "https://www.israelhayom.co.il/forreal/localy/article/22090220",
+  "https://www.israelhayom.co.il/food/recipes/article/22069818",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22089386"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13367,7 +13370,9 @@
   "https://www.calcalist.co.il/conferences/article/hywgki1111xl",
   "https://www.calcalist.co.il/real-estate/article/bjpc9owbxx",
   "https://www.calcalist.co.il/local_news/article/s1tja00wbxl",
-  "https://www.calcalist.co.il/local_news/article/byxdzfwwmg"
+  "https://www.calcalist.co.il/local_news/article/byxdzfwwmg",
+  "https://www.calcalist.co.il/shopping/article/byxdzfwwmg",
+  "https://www.calcalist.co.il/local_news/article/hjn8vk11wqx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -22913,7 +22918,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
