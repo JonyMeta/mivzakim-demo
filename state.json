@@ -2970,7 +2970,8 @@
   "https://www.timesofisrael.com/liveblog_entry/police-reportedly-readying-for-widespread-protests-tonight/",
   "https://www.timesofisrael.com/liveblog_entry/israel-signs-5-billion-deal-to-supply-germany-with-precision-missiles/",
   "https://www.timesofisrael.com/liveblog_entry/egypt-board-of-peace-sign-agreement-to-train-new-palestinian-police-force-for-gaza/",
-  "https://www.timesofisrael.com/liveblog_entry/uks-new-bbc-tax-unconscionable-for-jewish-community-says-nonprofit/"
+  "https://www.timesofisrael.com/liveblog_entry/uks-new-bbc-tax-unconscionable-for-jewish-community-says-nonprofit/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-wraps-up-large-drill-in-northern-israel-southern-lebanon-buffer-zone/"
  ],
  "maariv": [
   "1393456",
@@ -19275,8 +19276,6 @@
   "https://alquds.com/ar/posts/528862"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796209651",
-  "https://www.aljazeera.net/?t=1796206286",
   "https://www.aljazeera.net/?t=1796211302",
   "https://www.aljazeera.net/?t=1796212151",
   "https://www.aljazeera.net/?t=1796150963",
@@ -22274,7 +22273,9 @@
   "https://www.aljazeera.net/?t=1797511268",
   "https://www.aljazeera.net/?t=1797504865",
   "https://www.aljazeera.net/?t=1797510878",
-  "https://www.aljazeera.net/?t=1797510681"
+  "https://www.aljazeera.net/?t=1797510681",
+  "https://www.aljazeera.net/?t=1797488669",
+  "https://www.aljazeera.net/?t=1797504917"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -22854,5 +22855,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
