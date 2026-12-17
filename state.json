@@ -2966,7 +2966,8 @@
   "https://www.timesofisrael.com/liveblog_entry/top-catholic-official-in-region-visits-gaza-church-ahead-of-christmas/",
   "https://www.timesofisrael.com/liveblog_entry/syria-says-israel-threatening-regional-stability-un-credibility-after-peacekeepers-killed/",
   "https://www.timesofisrael.com/liveblog_entry/police-reportedly-readying-for-widespread-protests-tonight/",
-  "https://www.timesofisrael.com/liveblog_entry/israel-signs-5-billion-deal-to-supply-germany-with-precision-missiles/"
+  "https://www.timesofisrael.com/liveblog_entry/israel-signs-5-billion-deal-to-supply-germany-with-precision-missiles/",
+  "https://www.timesofisrael.com/liveblog_entry/egypt-board-of-peace-sign-agreement-to-train-new-palestinian-police-force-for-gaza/"
  ],
  "maariv": [
   "1393456",
@@ -13311,7 +13312,10 @@
   "https://www.calcalist.co.il/local_news/article/syc1jpwzmx",
   "https://www.calcalist.co.il/local_news/article/h1b00hmzzxg",
   "https://www.calcalist.co.il/market/article/hkq3rlw11mg",
-  "https://www.calcalist.co.il/local_news/article/sjkj11dw117e"
+  "https://www.calcalist.co.il/local_news/article/sjkj11dw117e",
+  "https://www.calcalist.co.il/calcalistech/article/s14sol11wqg",
+  "https://www.calcalist.co.il/local_news/article/s1fwvv11wqg",
+  "https://www.calcalist.co.il/local_news/article/rk885w11zxe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -14271,7 +14275,8 @@
   "2026-12-17 12:13 חשד לרצח: בן 58 נורה למוות בסכנין, בן 19 במצב קשה",
   "2026-12-17 09:27 פורעים יהודים הציתו משאית וריססו גרפיטי על מסגד ביו\"ש; צה\"ל: \"פגיעה קשה במדינת ישראל\"",
   "2026-12-17 13:20 אישום הוגש נגד מיכאל דהן בגין עבירות מין בקטינים שהכיר מפעילותו בתחום הנוער בקהילה",
-  "2026-12-17 14:40 4 כתבי אישום נוספים הוגשו נגד 8 נאשמים בפרשת הברחת אמצעי הלחימה מסוריה לישראל"
+  "2026-12-17 14:40 4 כתבי אישום נוספים הוגשו נגד 8 נאשמים בפרשת הברחת אמצעי הלחימה מסוריה לישראל",
+  "2026-12-17 15:48 היסטוריה: התעשייה הביטחונית חתמה עם גרמניה על עסקת הרכש הגדולה בתולדותיה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -16252,7 +16257,8 @@
   "https://www.wattan.net/ar/news/504467.html",
   "https://www.wattan.net/ar/news/504468.html",
   "https://www.wattan.net/ar/news/504469.html",
-  "https://www.wattan.net/ar/news/504470.html"
+  "https://www.wattan.net/ar/news/504470.html",
+  "https://www.wattan.net/ar/news/504471.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/283592",
@@ -22836,7 +22842,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
