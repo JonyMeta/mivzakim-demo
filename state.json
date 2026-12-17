@@ -2933,7 +2933,8 @@
   "https://www.timesofisrael.com/liveblog_entry/ministers-arab-mks-blame-netanyahu-incitement-for-attacks-on-arab-during-protests/",
   "https://www.timesofisrael.com/liveblog_entry/settlers-accused-of-attempting-to-torch-home-in-taybeh-police-investigating/",
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-condemns-protest-violence-for-first-time-calls-for-backers-to-return-to-streets-saturday/",
-  "https://www.timesofisrael.com/liveblog_entry/eisenkot-set-to-meet-trump-tuesday-afternoon-in-whirlwind-us-visit-pms-office/"
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-set-to-meet-trump-tuesday-afternoon-in-whirlwind-us-visit-pms-office/",
+  "https://www.timesofisrael.com/liveblog_entry/ten-suspects-arrested-over-attack-on-palestinian-home-in-south-hebron-hills/"
  ],
  "maariv": [
   "1393456",
@@ -7550,7 +7551,9 @@
   "https://www.haaretz.co.il/magazine/20questions/2026-12-17/ty-article-20q/.highlight/000001a2-7fda-df23-afba-7ffedf7a0000",
   "https://www.haaretz.co.il/magazine/2026-12-17/ty-article-magazine/.highlight/000001a2-7f35-d04e-adbf-7f3f812d0000",
   "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-8356-d04e-adbf-c35f55f60000",
-  "https://www.haaretz.co.il/gallery/galleryfriday/2026-12-17/ty-article-magazine/.highlight/000001a2-7a21-de8a-abe2-7a31f0800000"
+  "https://www.haaretz.co.il/gallery/galleryfriday/2026-12-17/ty-article-magazine/.highlight/000001a2-7a21-de8a-abe2-7a31f0800000",
+  "https://www.haaretz.co.il/news/world/asia/2026-12-17/ty-article/.premium/000001a2-832c-df23-afba-dbfcb9620000",
+  "https://www.haaretz.co.il/sport/world-soccer/2026-12-17/ty-article/000001a2-8355-de8a-abe2-9b5585cc0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/crime/article/21992114",
@@ -13200,7 +13203,7 @@
   "https://www.calcalist.co.il/local_news/article/skn11pmzbmx",
   "https://www.calcalist.co.il/local_news/article/r1uaqm11wqe"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -16099,10 +16102,11 @@
   "https://www.wattan.net/ar/news/504440.html",
   "https://www.wattan.net/ar/news/504441.html",
   "https://www.wattan.net/ar/news/504442.html",
-  "https://www.wattan.net/ar/news/504443.html"
+  "https://www.wattan.net/ar/news/504443.html",
+  "https://www.wattan.net/ar/news/504444.html",
+  "https://www.wattan.net/ar/news/504445.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283470",
   "https://alquds.com/ar/posts/283472",
   "https://alquds.com/ar/posts/283471",
   "https://alquds.com/ar/posts/283473",
@@ -19101,7 +19105,8 @@
   "https://alquds.com/ar/posts/528728",
   "https://alquds.com/ar/community/5360",
   "https://alquds.com/ar/community/5361",
-  "https://alquds.com/ar/posts/528730"
+  "https://alquds.com/ar/posts/528730",
+  "https://alquds.com/ar/community/5363"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796200185",
