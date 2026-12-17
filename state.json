@@ -1633,7 +1633,8 @@
   "https://www.ynet.co.il/news/article/bky3tbzzme",
   "https://www.ynet.co.il/news/article/sym2czz11qg",
   "https://www.ynet.co.il/news/article/rk0ygmww7e",
-  "https://www.ynet.co.il/news/article/s1zqegwbxg"
+  "https://www.ynet.co.il/news/article/s1zqegwbxg",
+  "https://www.ynet.co.il/news/article/hyjd5z1111qx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -2913,7 +2914,8 @@
   "https://www.timesofisrael.com/liveblog_entry/liberman-taps-former-justice-minister-shaked-to-lead-defense-ministry/",
   "https://www.timesofisrael.com/liveblog_entry/palestinians-say-settlers-set-truck-ablaze-tried-to-burn-mosque-in-west-bank/",
   "https://www.timesofisrael.com/liveblog_entry/idf-halts-all-artillery-fire-in-north-until-fatal-strike-on-un-base-probed/",
-  "https://www.timesofisrael.com/liveblog_entry/police-set-to-enter-west-bank-village-to-investigate-mosque-arson-attempt-extremist-graffiti/"
+  "https://www.timesofisrael.com/liveblog_entry/police-set-to-enter-west-bank-village-to-investigate-mosque-arson-attempt-extremist-graffiti/",
+  "https://www.timesofisrael.com/liveblog_entry/most-suspects-arrested-over-northern-riots-released-from-custody-reports/"
  ],
  "maariv": [
   "1393456",
@@ -7503,7 +7505,9 @@
   "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-82c2-de8a-abe2-9ad27bfa0000",
   "https://www.haaretz.co.il/sport/nba/2026-12-17/ty-article/000001a2-82cd-df23-afba-dafd7d410000",
   "https://www.haaretz.co.il/magazine/on-the-line/2026-12-17/ty-article/.highlight/000001a2-7f31-d3e4-adb3-fff9803a0000",
-  "https://www.haaretz.co.il/gallery/television/lazy-eye/2026-12-17/ty-article-magazine/.highlight/000001a2-7e49-de8a-abe2-7e5949e00000"
+  "https://www.haaretz.co.il/gallery/television/lazy-eye/2026-12-17/ty-article-magazine/.highlight/000001a2-7e49-de8a-abe2-7e5949e00000",
+  "https://www.haaretz.co.il/magazine/haaretzlogicpuzzle/2026-12-17/ty-article-magazine/.premium/000001a2-8313-de8a-abe2-9b13592b0000",
+  "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-82d1-de8a-abe2-9ad1c5390000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/health/article/21990996",
@@ -13137,7 +13141,8 @@
   "https://www.calcalist.co.il/market/article/fslh6otci",
   "https://www.calcalist.co.il/local_news/article/bkvqtb11bxx",
   "https://www.calcalist.co.il/market/article/0enpbtjzt",
-  "https://www.calcalist.co.il/calcalistech/article/bybvzf11zmx"
+  "https://www.calcalist.co.il/calcalistech/article/bybvzf11zmx",
+  "https://www.calcalist.co.il/calcalistech/article/h13p9gzbqg"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -22598,5 +22603,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/top-generals-promotion-is-derailed-by-senate-amid-iran-war-fallout-officials-say/",
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
