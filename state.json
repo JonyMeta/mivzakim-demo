@@ -1646,7 +1646,8 @@
   "https://www.ynet.co.il/news/article/r1k211mww7e",
   "https://www.ynet.co.il/news/article/hkugnmwbxl",
   "https://www.ynet.co.il/news/article/hklkhxb11qg",
-  "https://www.ynet.co.il/news/article/r1p4axbz7g"
+  "https://www.ynet.co.il/news/article/r1p4axbz7g",
+  "https://www.ynet.co.il/news/article/bkerbqwzmx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7556,16 +7557,6 @@
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-17/ty-article/000001a2-8355-de8a-abe2-9b5585cc0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/crime/article/21992114",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/21991929",
-  "https://www.israelhayom.co.il/news/politics/article/21991688",
-  "https://www.israelhayom.co.il/business/article/21991941",
-  "https://www.israelhayom.co.il/travel/aviation/article/21992152",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/21991540",
-  "https://www.israelhayom.co.il/forreal/localy/article/21980339",
-  "https://www.israelhayom.co.il/business/real-estate/article/21992156",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/21991616",
-  "https://www.israelhayom.co.il/sport/other-sports/article/21992104",
   "https://www.israelhayom.co.il/culture/films/article/21991484",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/21991662",
   "https://www.israelhayom.co.il/travel/tourism-news/article/21992344",
@@ -10555,7 +10546,17 @@
   "https://www.israelhayom.co.il/culture/films/article/22085768",
   "https://www.israelhayom.co.il/food/food-news/article/22085787",
   "https://www.israelhayom.co.il/sport/other-sports/article/22085774",
-  "https://www.israelhayom.co.il/news/article/22086138"
+  "https://www.israelhayom.co.il/news/article/22086138",
+  "https://www.israelhayom.co.il/news/geopolitics/article/22086138",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22086143",
+  "https://www.israelhayom.co.il/news/law/article/22086242",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22085601",
+  "https://www.israelhayom.co.il/tech/how-to/article/22085735",
+  "https://www.israelhayom.co.il/forreal/localy/article/22085759",
+  "https://www.israelhayom.co.il/news/defense/article/22085789",
+  "https://www.israelhayom.co.il/culture/music/article/22086141",
+  "https://www.israelhayom.co.il/news/world-news/other/article/22085948",
+  "https://www.israelhayom.co.il/forreal/localy/article/22086079"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16107,7 +16108,6 @@
   "https://www.wattan.net/ar/news/504445.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283472",
   "https://alquds.com/ar/posts/283471",
   "https://alquds.com/ar/posts/283473",
   "https://alquds.com/ar/posts/283474",
@@ -19106,10 +19106,10 @@
   "https://alquds.com/ar/community/5360",
   "https://alquds.com/ar/community/5361",
   "https://alquds.com/ar/posts/528730",
-  "https://alquds.com/ar/community/5363"
+  "https://alquds.com/ar/community/5363",
+  "https://alquds.com/ar/posts/528731"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796200185",
   "https://www.aljazeera.net/?t=1796191922",
   "https://www.aljazeera.net/?t=1796193494",
   "https://www.aljazeera.net/?t=1796202471",
@@ -22108,7 +22108,8 @@
   "https://www.aljazeera.net/?t=1797498838",
   "https://www.aljazeera.net/?t=1797485022",
   "https://www.aljazeera.net/?t=1797491355",
-  "https://www.aljazeera.net/?t=1797494308"
+  "https://www.aljazeera.net/?t=1797494308",
+  "https://www.aljazeera.net/?t=1797495108"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -22409,7 +22410,9 @@
   "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
   "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
   "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html",
-  "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html"
+  "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
+  "https://www.nytimes.com/2026/12/17/world/middleeast/gold-us-sanctions-how-finance-terror.html",
+  "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
