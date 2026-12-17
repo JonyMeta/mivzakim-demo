@@ -1623,7 +1623,9 @@
   "https://www.ynet.co.il/news/article/skjfig11b7e",
   "https://www.ynet.co.il/news/article/ryk3seb117x",
   "https://www.ynet.co.il/news/article/hjopk111111xe",
-  "https://www.ynet.co.il/news/article/sk5a7zzwmx"
+  "https://www.ynet.co.il/news/article/sk5a7zzwmx",
+  "https://www.ynet.co.il/news/article/hyqw1bww7g",
+  "https://www.ynet.co.il/news/article/h1ahiwwbqe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4207,7 +4209,9 @@
   "1399570",
   "1399573",
   "1399580",
-  "1399582"
+  "1399582",
+  "1399583",
+  "1399585"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -13097,7 +13101,7 @@
   "https://www.calcalist.co.il/market/article/ky97qxh2q",
   "https://www.calcalist.co.il/shopping/article/hktnv7gbxx"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -22536,7 +22540,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/top-generals-promotion-is-derailed-by-senate-amid-iran-war-fallout-officials-say/",
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
