@@ -4317,7 +4317,8 @@
   "1399794",
   "1399800",
   "1399804",
-  "1399806"
+  "1399806",
+  "1399813"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -7649,16 +7650,10 @@
   "https://www.haaretz.co.il/opinions/2026-12-17/ty-article-opinion/.premium/000001a2-839b-de8a-abe2-9b9b93610000",
   "https://www.haaretz.co.il/news/world/europe/2026-12-17/ty-article/.premium/000001a2-845a-d61b-a7ef-965b997f0000",
   "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-83fd-d3e4-adb3-f7fdac3d0000",
-  "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-841b-d04e-adbf-c51bdf8d0000"
+  "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-841b-d04e-adbf-c51bdf8d0000",
+  "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-8416-d2a0-a7f3-9fb6ec920000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/films/article/21992684",
-  "https://www.israelhayom.co.il/sport/article/21995601",
-  "https://www.israelhayom.co.il/news/politics/article/21995599",
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/21990367",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/21995635",
-  "https://www.israelhayom.co.il/tech/space/article/21995675",
-  "https://www.israelhayom.co.il/news/crime/article/21995715",
   "https://www.israelhayom.co.il/health/article/21995717",
   "https://www.israelhayom.co.il/forreal/localy/article/21995216",
   "https://www.israelhayom.co.il/tech/apps/article/21995713",
@@ -10651,7 +10646,14 @@
   "https://www.israelhayom.co.il/magazine/hashavua/article/22089651",
   "https://www.israelhayom.co.il/news/education/article/22089450",
   "https://www.israelhayom.co.il/food/food-news/article/22062464",
-  "https://www.israelhayom.co.il/business/article/22089818"
+  "https://www.israelhayom.co.il/business/article/22089818",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22090098",
+  "https://www.israelhayom.co.il/news/education/article/22089775",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22089853",
+  "https://www.israelhayom.co.il/business/article/22090066",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22090181",
+  "https://www.israelhayom.co.il/news/politics/article/22090119",
+  "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22090004"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15099,7 +15101,8 @@
   "https://www.sadanews.ps/news/362647.html",
   "https://www.sadanews.ps/articles/362651.html",
   "https://www.sadanews.ps/news/362655.html",
-  "https://www.sadanews.ps/news/362659.html"
+  "https://www.sadanews.ps/news/362659.html",
+  "https://www.sadanews.ps/news/362663.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -16312,7 +16315,6 @@
   "https://www.wattan.net/ar/news/504476.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283646",
   "https://alquds.com/ar/posts/283649",
   "https://alquds.com/ar/posts/283651",
   "https://alquds.com/ar/posts/283650",
@@ -19311,12 +19313,10 @@
   "https://alquds.com/ar/posts/528896",
   "https://alquds.com/ar/posts/528898",
   "https://alquds.com/ar/posts/528899",
-  "https://alquds.com/ar/posts/528900"
+  "https://alquds.com/ar/posts/528900",
+  "https://alquds.com/ar/posts/528902"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796214274",
-  "https://www.aljazeera.net/?t=1796150741",
-  "https://www.aljazeera.net/?t=1796155518",
   "https://www.aljazeera.net/?t=1796217285",
   "https://www.aljazeera.net/?t=1796219854",
   "https://www.aljazeera.net/?t=1796213891",
@@ -22313,7 +22313,10 @@
   "https://www.aljazeera.net/?t=1797512863",
   "https://www.aljazeera.net/?t=1797510993",
   "https://www.aljazeera.net/?t=1797518427",
-  "https://www.aljazeera.net/?t=1797516031"
+  "https://www.aljazeera.net/?t=1797516031",
+  "https://www.aljazeera.net/?t=1797517751",
+  "https://www.aljazeera.net/?t=1797516980",
+  "https://www.aljazeera.net/?t=1797518840"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -22512,7 +22515,8 @@
   "https://www.iranintl.com/en/202612168660",
   "https://www.iranintl.com/en/202612174575",
   "https://www.iranintl.com/en/202612166124",
-  "https://www.iranintl.com/en/202612170713"
+  "https://www.iranintl.com/en/202612170713",
+  "https://www.iranintl.com/en/202612173888"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
