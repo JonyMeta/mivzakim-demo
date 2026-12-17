@@ -7650,11 +7650,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-83fd-d3e4-adb3-f7fdac3d0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/trending-online/article/21995495",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/21995522",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/21995295",
-  "https://www.israelhayom.co.il/food/restaurant-reviews/article/21992311",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/21995545",
   "https://www.israelhayom.co.il/culture/films/article/21992684",
   "https://www.israelhayom.co.il/sport/article/21995601",
   "https://www.israelhayom.co.il/news/politics/article/21995599",
@@ -10649,7 +10644,12 @@
   "https://www.israelhayom.co.il/culture/internet-culture/article/22089719",
   "https://www.israelhayom.co.il/magazine/shishabat/article/22086230",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22089757",
-  "https://www.israelhayom.co.il/news/world-news/article/22089609"
+  "https://www.israelhayom.co.il/news/world-news/article/22089609",
+  "https://www.israelhayom.co.il/magazine/hashavua/article/22089282",
+  "https://www.israelhayom.co.il/magazine/hashavua/article/22089651",
+  "https://www.israelhayom.co.il/news/education/article/22089450",
+  "https://www.israelhayom.co.il/food/food-news/article/22062464",
+  "https://www.israelhayom.co.il/business/article/22089818"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13349,9 +13349,10 @@
   "https://www.calcalistech.com/ctechnews/article/q8cziajt6",
   "https://www.calcalist.co.il/market/article/gaexjumdx",
   "https://www.calcalist.co.il/calcalistech/article/bj99apbbqg",
-  "https://www.calcalist.co.il/conferences/article/hywgki1111xl"
+  "https://www.calcalist.co.il/conferences/article/hywgki1111xl",
+  "https://www.calcalist.co.il/real-estate/article/bjpc9owbxx"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -15093,7 +15094,8 @@
   "https://www.sadanews.ps/news/362643.html",
   "https://www.sadanews.ps/news/362647.html",
   "https://www.sadanews.ps/articles/362651.html",
-  "https://www.sadanews.ps/news/362655.html"
+  "https://www.sadanews.ps/news/362655.html",
+  "https://www.sadanews.ps/news/362659.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -16306,9 +16308,6 @@
   "https://www.wattan.net/ar/news/504476.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283630",
-  "https://alquds.com/ar/posts/283635",
-  "https://alquds.com/ar/posts/283637",
   "https://alquds.com/ar/posts/283639",
   "https://alquds.com/ar/posts/283640",
   "https://alquds.com/ar/posts/283641",
@@ -19305,7 +19304,10 @@
   "https://alquds.com/ar/posts/528883",
   "https://alquds.com/ar/posts/528884",
   "https://alquds.com/ar/posts/528885",
-  "https://alquds.com/ar/posts/528886"
+  "https://alquds.com/ar/posts/528886",
+  "https://alquds.com/ar/posts/528888",
+  "https://alquds.com/ar/posts/528889",
+  "https://alquds.com/ar/posts/528891"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1795849500",
