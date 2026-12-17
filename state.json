@@ -4206,7 +4206,8 @@
   "1399567",
   "1399570",
   "1399573",
-  "1399580"
+  "1399580",
+  "1399582"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11125,7 +11126,8 @@
   "https://www.jpost.com/israel-news/article-918468",
   "https://www.jpost.com/israel-news/article-918456",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918482",
-  "https://www.jpost.com/israel-news/article-918486"
+  "https://www.jpost.com/israel-news/article-918486",
+  "https://www.jpost.com/israel-news/defense-news/article-918487"
  ],
  "globes": [
   "1001565252",
@@ -14783,7 +14785,8 @@
   "https://www.sadanews.ps/business/362456.html",
   "https://www.sadanews.ps/news/362460.html",
   "https://www.sadanews.ps/articles/362464.html",
-  "https://www.sadanews.ps/news/362468.html"
+  "https://www.sadanews.ps/news/362468.html",
+  "https://www.sadanews.ps/news/362472.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -18963,9 +18966,6 @@
   "https://alquds.com/ar/posts/528650"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796179687",
-  "https://www.aljazeera.net/?t=1796127642",
-  "https://www.aljazeera.net/?t=1796187625",
   "https://www.aljazeera.net/?t=1796185346",
   "https://www.aljazeera.net/?t=1796188562",
   "https://www.aljazeera.net/?t=1794918255",
@@ -21962,7 +21962,10 @@
   "https://www.aljazeera.net/?t=1797442212",
   "https://www.aljazeera.net/?t=1797244987",
   "https://www.aljazeera.net/?t=1796639972",
-  "https://www.aljazeera.net/?t=1797487515"
+  "https://www.aljazeera.net/?t=1797487515",
+  "https://www.aljazeera.net/?t=1797486090",
+  "https://www.aljazeera.net/?t=1797488308",
+  "https://www.aljazeera.net/?t=1797339560"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -22533,5 +22536,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/top-generals-promotion-is-derailed-by-senate-amid-iran-war-fallout-officials-say/",
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
