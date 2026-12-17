@@ -2994,7 +2994,8 @@
   "https://www.timesofisrael.com/liveblog_entry/us-house-overrides-trump-veto-of-epstein-files-bill/",
   "https://www.timesofisrael.com/liveblog_entry/barkat-supporters-would-be-angry-if-they-knew-what-netanyahu-was-willing-to-sell-for-power/",
   "https://www.timesofisrael.com/liveblog_entry/trump-fires-his-deputy-un-ambassador-who-vows-to-soon-tell-my-story/",
-  "https://www.timesofisrael.com/liveblog_entry/israel-says-it-uncovered-large-hamas-network-in-west-bank-planning-attacks/"
+  "https://www.timesofisrael.com/liveblog_entry/israel-says-it-uncovered-large-hamas-network-in-west-bank-planning-attacks/",
+  "https://www.timesofisrael.com/liveblog_entry/france-to-circulate-final-draft-resolution-on-unifil-withdrawal-to-un-security-council/"
  ],
  "maariv": [
   "1393456",
@@ -7672,7 +7673,8 @@
   "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-8416-d2a0-a7f3-9fb6ec920000",
   "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/000001a2-8416-d2a0-a7f3-9fb6ec920000",
   "https://www.haaretz.co.il/news/magazine/2026-12-17/ty-article-magazine/.premium/000001a2-838d-d2a0-a7f3-9bad79940000",
-  "https://www.haaretz.co.il/news/world/america/2026-12-17/ty-article/.premium/000001a2-844d-d454-afa6-eddfc5740000"
+  "https://www.haaretz.co.il/news/world/america/2026-12-17/ty-article/.premium/000001a2-844d-d454-afa6-eddfc5740000",
+  "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/000001a2-84d9-dca6-abe3-b4fb34940000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/sport/offside/article/21995886",
@@ -11337,7 +11339,8 @@
   "https://www.jpost.com/israel-news/article-918564",
   "https://www.jpost.com/israel-news/article-918579",
   "https://www.jpost.com/israel-news/article-918572",
-  "https://www.jpost.com/israel-news/crime-in-israel/article-918582"
+  "https://www.jpost.com/israel-news/crime-in-israel/article-918582",
+  "https://www.jpost.com/middle-east/article-918581"
  ],
  "globes": [
   "1001565252",
@@ -12104,7 +12107,8 @@
   "1001568044",
   "1001568017",
   "1001567881",
-  "1001568061"
+  "1001568061",
+  "1001568023"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -13390,7 +13394,8 @@
   "https://www.calcalist.co.il/shopping/article/byxdzfwwmg",
   "https://www.calcalist.co.il/local_news/article/hjn8vk11wqx",
   "https://www.calcalist.co.il/market/article/bjh8ffzw7l",
-  "https://www.calcalist.co.il/style/article/sjq2dkw11xg"
+  "https://www.calcalist.co.il/style/article/sjq2dkw11xg",
+  "https://www.calcalist.co.il/market/article/sy3v0fzz7e"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -16357,10 +16362,10 @@
   "https://www.wattan.net/ar/news/504478.html",
   "https://www.wattan.net/ar/news/504479.html",
   "https://www.wattan.net/ar/news/504480.html",
-  "https://www.wattan.net/ar/news/504481.html"
+  "https://www.wattan.net/ar/news/504481.html",
+  "https://www.wattan.net/ar/news/504482.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283676",
   "https://alquds.com/ar/posts/283677",
   "https://alquds.com/ar/posts/283679",
   "https://alquds.com/ar/posts/283680",
@@ -19359,7 +19364,8 @@
   "https://alquds.com/ar/posts/528918",
   "https://alquds.com/ar/posts/528917",
   "https://alquds.com/ar/posts/528919",
-  "https://alquds.com/ar/posts/528920"
+  "https://alquds.com/ar/posts/528920",
+  "https://alquds.com/ar/posts/528922"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796215745",
@@ -22943,7 +22949,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
