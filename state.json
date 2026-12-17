@@ -15838,7 +15838,6 @@
   "https://www.wattan.net/ar/news/504417.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283326",
   "https://alquds.com/ar/posts/283335",
   "https://alquds.com/ar/posts/283336",
   "https://alquds.com/ar/posts/283338",
@@ -18837,7 +18836,8 @@
   "https://alquds.com/ar/community/5353",
   "https://alquds.com/ar/posts/528557",
   "https://alquds.com/ar/posts/528558",
-  "https://alquds.com/ar/posts/528559"
+  "https://alquds.com/ar/posts/528559",
+  "https://alquds.com/ar/posts/528561"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796165091",
@@ -22403,5 +22403,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/top-generals-promotion-is-derailed-by-senate-amid-iran-war-fallout-officials-say/",
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
