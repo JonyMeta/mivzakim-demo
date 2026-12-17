@@ -2978,7 +2978,8 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-wraps-up-large-drill-in-northern-israel-southern-lebanon-buffer-zone/",
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-said-to-meet-utj-mk-who-voted-against-eisenkot-government/",
   "https://www.timesofisrael.com/liveblog_entry/freed-hostage-ram-braslavski-says-hes-leaving-israel-forever-due-to-civil-war/",
-  "https://www.timesofisrael.com/liveblog_entry/un-chief-strongly-condemns-killing-of-four-nepalese-peacekeepers-in-syria/"
+  "https://www.timesofisrael.com/liveblog_entry/un-chief-strongly-condemns-killing-of-four-nepalese-peacekeepers-in-syria/",
+  "https://www.timesofisrael.com/liveblog_entry/france-says-plans-to-build-new-west-bank-settlement-homes-a-worrying-signal/"
  ],
  "maariv": [
   "1393456",
@@ -7644,7 +7645,8 @@
   "https://www.haaretz.co.il/magazine/panim/2026-12-17/ty-article-face/.highlight/000001a2-8358-d3e4-adb3-f7d971130000",
   "https://www.haaretz.co.il/digital/podcast/2026-12-17/ty-article-podcast/000001a2-8445-de8a-abe2-9c55e42d0000",
   "https://www.haaretz.co.il/opinions/2026-12-17/ty-article-opinion/.premium/000001a2-839b-de8a-abe2-9b9b93610000",
-  "https://www.haaretz.co.il/news/world/europe/2026-12-17/ty-article/.premium/000001a2-845a-d61b-a7ef-965b997f0000"
+  "https://www.haaretz.co.il/news/world/europe/2026-12-17/ty-article/.premium/000001a2-845a-d61b-a7ef-965b997f0000",
+  "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-83fd-d3e4-adb3-f7fdac3d0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/trending-online/article/21995495",
@@ -13347,7 +13349,7 @@
   "https://www.calcalist.co.il/calcalistech/article/bj99apbbqg",
   "https://www.calcalist.co.il/conferences/article/hywgki1111xl"
  ],
- "_model": "gemini-3.1-flash-lite-preview",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -14309,7 +14311,8 @@
   "2026-12-17 15:48 היסטוריה: התעשייה הביטחונית חתמה עם גרמניה על עסקת הרכש הגדולה בתולדותיה",
   "2026-12-17 09:01 אחרי עיכוב בן יותר משנה: השר גולן יאשר את מינויו של דובר אגף החקירות במשטרה",
   "2026-12-17 16:01 אחרי עיכוב בן יותר משנה: השר גולן יאשר את מינויו של דובר אגף החקירות במשטרה",
-  "2026-12-17 16:53 הליכוד על ועדת החקירה הממלכתית: זו ועדת טיוח שתסתיר את האמת, היא תקבע שנתניהו אשם"
+  "2026-12-17 16:53 הליכוד על ועדת החקירה הממלכתית: זו ועדת טיוח שתסתיר את האמת, היא תקבע שנתניהו אשם",
+  "2026-12-17 17:09 השגריר האקבי: ממשלת איזנקוט היא \"התחלה חדשה\". מצפה לפגישה חמה בין רה\"מ לטראמפ"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -19303,7 +19306,6 @@
   "https://alquds.com/ar/posts/528885"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796213418",
   "https://www.aljazeera.net/?t=1795849500",
   "https://www.aljazeera.net/?t=1796215686",
   "https://www.aljazeera.net/?p=10189243",
@@ -22302,7 +22304,8 @@
   "https://www.aljazeera.net/?t=1797510274",
   "https://www.aljazeera.net/?t=1797506273",
   "https://www.aljazeera.net/?t=1797514342",
-  "https://www.aljazeera.net/?t=1797513839"
+  "https://www.aljazeera.net/?t=1797513839",
+  "https://www.aljazeera.net/?t=1797502422"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
