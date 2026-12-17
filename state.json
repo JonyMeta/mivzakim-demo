@@ -1694,7 +1694,10 @@
   "https://www.ynet.co.il/news/article/b1rhjczzml",
   "https://www.ynet.co.il/news/article/s1u42911bmg",
   "https://www.ynet.co.il/news/article/sj8oaqzw7x",
-  "https://www.ynet.co.il/news/article/bktbyj11117e"
+  "https://www.ynet.co.il/news/article/bktbyj11117e",
+  "https://www.ynet.co.il/news/article/r1ov1sb11ml",
+  "https://www.ynet.co.il/news/article/r1hazj11zxg",
+  "https://www.ynet.co.il/news/article/s17hfi11bmx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3013,7 +3016,8 @@
   "https://www.timesofisrael.com/liveblog_entry/lapid-makes-unannounced-trip-to-uae-to-meet-emirati-counterpart/",
   "https://www.timesofisrael.com/liveblog_entry/french-fm-barrot-expected-to-visit-israel-in-coming-weeks-as-paris-seeks-to-reset-ties/",
   "https://www.timesofisrael.com/liveblog_entry/uk-counter-terrorism-police-investigating-threats-sent-to-muslim-linked-venues/",
-  "https://www.timesofisrael.com/liveblog_entry/liberman-meets-visiting-centcom-chief-cooper/"
+  "https://www.timesofisrael.com/liveblog_entry/liberman-meets-visiting-centcom-chief-cooper/",
+  "https://www.timesofisrael.com/liveblog_entry/ny-man-who-chased-jewish-man-with-knife-while-shouting-about-hitler-pleads-guilty-to-hate-crime/"
  ],
  "maariv": [
   "1393456",
@@ -13431,7 +13435,9 @@
   "https://www.calcalist.co.il/style/article/sjq2dkw11xg",
   "https://www.calcalist.co.il/market/article/sy3v0fzz7e",
   "https://www.calcalist.co.il/world_news/article/s1us11cww7x",
-  "https://www.calcalist.co.il/local_news/car/article/sy3v0fzz7e"
+  "https://www.calcalist.co.il/local_news/car/article/sy3v0fzz7e",
+  "https://www.calcalist.co.il/local_news/article/byj5eszbmx",
+  "https://www.calcalist.co.il/market/article/hj8wxobbqx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -15189,7 +15195,8 @@
   "https://www.sadanews.ps/news/362679.html",
   "https://www.sadanews.ps/news/362683.html",
   "https://www.sadanews.ps/news/362687.html",
-  "https://www.sadanews.ps/news/362691.html"
+  "https://www.sadanews.ps/news/362691.html",
+  "https://www.sadanews.ps/news/362695.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -16416,9 +16423,6 @@
   "https://www.wattan.net/ar/news/504490.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5101",
-  "https://alquds.com/ar/posts/283716",
-  "https://alquds.com/ar/posts/283717",
   "https://alquds.com/ar/posts/283718",
   "https://alquds.com/ar/posts/283719",
   "https://alquds.com/ar/posts/283720",
@@ -19415,7 +19419,10 @@
   "https://alquds.com/ar/posts/528948",
   "https://alquds.com/ar/posts/528949",
   "https://alquds.com/ar/posts/528950",
-  "https://alquds.com/ar/posts/528955"
+  "https://alquds.com/ar/posts/528955",
+  "https://alquds.com/ar/posts/528957",
+  "https://alquds.com/ar/posts/528958",
+  "https://alquds.com/ar/community/5370"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796222335",
