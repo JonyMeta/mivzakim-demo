@@ -1727,7 +1727,8 @@
   "https://www.ynet.co.il/news/article/sjtuwrzb7x",
   "https://www.ynet.co.il/news/article/hjm3n611wqg",
   "https://www.ynet.co.il/news/article/s1o9vczbqg",
-  "https://www.ynet.co.il/news/article/rkhhgr1111qe"
+  "https://www.ynet.co.il/news/article/rkhhgr1111qe",
+  "https://www.ynet.co.il/news/article/h1e2kc11wmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -16541,10 +16542,12 @@
   "https://www.wattan.net/ar/news/504507.html",
   "https://www.wattan.net/ar/news/504508.html",
   "https://www.wattan.net/ar/news/504509.html",
-  "https://www.wattan.net/ar/news/504510.html"
+  "https://www.wattan.net/ar/news/504510.html",
+  "https://www.wattan.net/ar/news/504511.html",
+  "https://www.wattan.net/ar/news/504512.html",
+  "https://www.wattan.net/ar/news/504513.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283837",
   "https://alquds.com/ar/posts/283838",
   "https://alquds.com/ar/posts/283839",
   "https://alquds.com/ar/posts/283841",
@@ -19543,7 +19546,8 @@
   "https://alquds.com/ar/posts/529060",
   "https://alquds.com/ar/posts/529062",
   "https://alquds.com/ar/posts/529063",
-  "https://alquds.com/ar/posts/529067"
+  "https://alquds.com/ar/posts/529067",
+  "https://alquds.com/ar/posts/529068"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796137320",
@@ -23135,5 +23139,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
