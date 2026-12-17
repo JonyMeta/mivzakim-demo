@@ -2972,7 +2972,8 @@
   "https://www.timesofisrael.com/liveblog_entry/israel-signs-5-billion-deal-to-supply-germany-with-precision-missiles/",
   "https://www.timesofisrael.com/liveblog_entry/egypt-board-of-peace-sign-agreement-to-train-new-palestinian-police-force-for-gaza/",
   "https://www.timesofisrael.com/liveblog_entry/uks-new-bbc-tax-unconscionable-for-jewish-community-says-nonprofit/",
-  "https://www.timesofisrael.com/liveblog_entry/idf-wraps-up-large-drill-in-northern-israel-southern-lebanon-buffer-zone/"
+  "https://www.timesofisrael.com/liveblog_entry/idf-wraps-up-large-drill-in-northern-israel-southern-lebanon-buffer-zone/",
+  "https://www.timesofisrael.com/liveblog_entry/netanyahu-said-to-meet-utj-mk-who-voted-against-eisenkot-government/"
  ],
  "maariv": [
   "1393456",
@@ -13329,7 +13330,8 @@
   "https://www.calcalist.co.il/local_news/article/rk885w11zxe",
   "https://www.calcalist.co.il/local_news/article/byupsvwzql",
   "https://www.calcalistech.com/ctechnews/article/q8cziajt6",
-  "https://www.calcalist.co.il/market/article/gaexjumdx"
+  "https://www.calcalist.co.il/market/article/gaexjumdx",
+  "https://www.calcalist.co.il/calcalistech/article/bj99apbbqg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -15067,7 +15069,8 @@
   "https://www.sadanews.ps/news/362623.html",
   "https://www.sadanews.ps/news/362635.html",
   "https://www.sadanews.ps/news/362639.html",
-  "https://www.sadanews.ps/news/362643.html"
+  "https://www.sadanews.ps/news/362643.html",
+  "https://www.sadanews.ps/news/362647.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -16277,7 +16280,6 @@
   "https://www.wattan.net/ar/news/504472.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283599",
   "https://alquds.com/ar/posts/283600",
   "https://alquds.com/ar/posts/283611",
   "https://alquds.com/ar/posts/283613",
@@ -19276,7 +19278,8 @@
   "https://alquds.com/ar/posts/528855",
   "https://alquds.com/ar/posts/528858",
   "https://alquds.com/ar/posts/528861",
-  "https://alquds.com/ar/posts/528862"
+  "https://alquds.com/ar/posts/528862",
+  "https://alquds.com/ar/posts/528863"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796211302",
@@ -22858,5 +22861,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
