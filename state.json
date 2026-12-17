@@ -1661,7 +1661,8 @@
   "https://www.ynet.co.il/news/article/s1h5dswbqe",
   "https://www.ynet.co.il/news/article/s1lryrbzmx",
   "https://www.ynet.co.il/news/article/sks9wbwzme",
-  "https://www.ynet.co.il/news/article/rjkovl1111qg"
+  "https://www.ynet.co.il/news/article/rjkovl1111qg",
+  "https://www.ynet.co.il/news/article/b1qusi11wmx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7603,8 +7604,6 @@
   "https://www.haaretz.co.il/family/talmaorzingerman/2026-12-17/ty-article-magazine/.premium/000001a2-7431-d2a0-a7f3-7fb5c3460000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/tech/tech-news/article/21993784",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/21993947",
   "https://www.israelhayom.co.il/sport/world-soccer/article/21993551",
   "https://www.israelhayom.co.il/business/article/21993977",
   "https://www.israelhayom.co.il/news/world-news/other/article/21993979",
@@ -10602,7 +10601,9 @@
   "https://www.israelhayom.co.il/culture/films/article/22087426",
   "https://www.israelhayom.co.il/sport/sports-economics/article/22087769",
   "https://www.israelhayom.co.il/sport/opinions-sport/article/22083928",
-  "https://www.israelhayom.co.il/you-may-find-interesting/article/22087926"
+  "https://www.israelhayom.co.il/you-may-find-interesting/article/22087926",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22087908",
+  "https://www.israelhayom.co.il/news/crime/article/22087856"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -14238,7 +14239,8 @@
   "2026-12-17 13:00 גובשה תשתית ראייתית נגד ח\"כ יצחק קרויזר ומנכ\"ל עוצמה יהודית בגין תקיפת שוטרים",
   "2026-12-17 13:04 בצל הטרור היהודי ביו\"ש: שר הביטחון ליברמן כינס דיון על צווי המעצר המנהליים",
   "2026-12-17 12:13 חשד לרצח: בן 58 נורה למוות בסכנין, בן 19 במצב קשה",
-  "2026-12-17 09:27 פורעים יהודים הציתו משאית וריססו גרפיטי על מסגד ביו\"ש; צה\"ל: \"פגיעה קשה במדינת ישראל\""
+  "2026-12-17 09:27 פורעים יהודים הציתו משאית וריססו גרפיטי על מסגד ביו\"ש; צה\"ל: \"פגיעה קשה במדינת ישראל\"",
+  "2026-12-17 13:20 אישום הוגש נגד מיכאל דהן בגין עבירות מין בקטינים שהכיר מפעילותו בתחום הנוער בקהילה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -16214,8 +16216,6 @@
   "https://www.wattan.net/ar/news/504459.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283542",
-  "https://alquds.com/ar/posts/283543",
   "https://alquds.com/ar/posts/283544",
   "https://alquds.com/ar/posts/283545",
   "https://alquds.com/ar/posts/283546",
@@ -19213,10 +19213,11 @@
   "https://alquds.com/ar/posts/528809",
   "https://alquds.com/ar/posts/528810",
   "https://alquds.com/ar/posts/528811",
-  "https://alquds.com/ar/posts/528812"
+  "https://alquds.com/ar/posts/528812",
+  "https://alquds.com/ar/posts/528816",
+  "https://alquds.com/ar/posts/528817"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796204777",
   "https://www.aljazeera.net/?t=1796208223",
   "https://www.aljazeera.net/?t=1796206334",
   "https://www.aljazeera.net/?t=1796207018",
@@ -22215,7 +22216,8 @@
   "https://www.aljazeera.net/?t=1797497139",
   "https://www.aljazeera.net/?t=1797503074",
   "https://www.aljazeera.net/?t=1797506558",
-  "https://www.aljazeera.net/?t=1797499569"
+  "https://www.aljazeera.net/?t=1797499569",
+  "https://www.aljazeera.net/?t=1797498583"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
