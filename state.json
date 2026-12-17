@@ -2943,7 +2943,8 @@
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-condemns-protest-violence-for-first-time-calls-for-backers-to-return-to-streets-saturday/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-set-to-meet-trump-tuesday-afternoon-in-whirlwind-us-visit-pms-office/",
   "https://www.timesofisrael.com/liveblog_entry/ten-suspects-arrested-over-attack-on-palestinian-home-in-south-hebron-hills/",
-  "https://www.timesofisrael.com/liveblog_entry/idf-confirms-deadly-strikes-on-top-hamas-officials-son-naval-commander/"
+  "https://www.timesofisrael.com/liveblog_entry/idf-confirms-deadly-strikes-on-top-hamas-officials-son-naval-commander/",
+  "https://www.timesofisrael.com/liveblog_entry/top-general-experts-to-probe-lethal-strike-on-un-base/"
  ],
  "maariv": [
   "1393456",
@@ -11223,7 +11224,8 @@
   "https://www.jpost.com/israel-news/article-918495",
   "https://www.jpost.com/israel-news/article-918504",
   "https://www.jpost.com/israel-news/article-918516",
-  "https://www.jpost.com/israel-news/crime-in-israel/article-918518"
+  "https://www.jpost.com/israel-news/crime-in-israel/article-918518",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918524"
  ],
  "globes": [
   "1001565252",
@@ -11976,7 +11978,8 @@
   "1001567614",
   "1001567891",
   "1001567895",
-  "1001567892"
+  "1001567892",
+  "1001567898"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -13228,7 +13231,8 @@
   "https://www.calcalist.co.il/local_news/article/r1h3s4b117e",
   "https://www.calcalist.co.il/local_news/article/r1f7se11z7g",
   "https://www.calcalist.co.il/conferences/article/hj4wnn11wqe",
-  "https://www.calcalist.co.il/local_news/article/byvwi41111xl"
+  "https://www.calcalist.co.il/local_news/article/byvwi41111xl",
+  "https://www.calcalist.co.il/real-estate/article/s1he1hz117e"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -14182,7 +14186,8 @@
   "2026-12-17 11:31 רה\"מ איזנקוט ייפגש עם טראמפ ביום שלישי הבא",
   "2026-12-17 11:35 כתב אישום הוגש נגד ראש ארגון הפשע ערן חייא, בגין ניסיון הרצח של אלי מוסלי",
   "2026-12-17 12:26 דובר צה\"ל: חיסלנו שני מפקדים בזרוע הצבאית של חמאס בתקיפות בנוסייראת ובח'אן יונס",
-  "2026-12-17 12:46 הרמטכ\"ל הקים ועדת חקירה לתקרית הירי בשוגג בסוריה, בראשות רמ\"ט פיקוד מרכז, תא\"ל גדי דרור"
+  "2026-12-17 12:46 הרמטכ\"ל הקים ועדת חקירה לתקרית הירי בשוגג בסוריה, בראשות רמ\"ט פיקוד מרכז, תא\"ל גדי דרור",
+  "2026-12-17 13:00 גובשה תשתית ראייתית נגד ח\"כ יצחק קרויזר ומנכ\"ל עוצמה יהודית בגין תקיפת שוטרים"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -16143,8 +16148,6 @@
   "https://www.wattan.net/ar/news/504453.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283499",
-  "https://alquds.com/ar/posts/283503",
   "https://alquds.com/ar/posts/283504",
   "https://alquds.com/ar/posts/283505",
   "https://alquds.com/ar/posts/283507",
@@ -19142,7 +19145,9 @@
   "https://alquds.com/ar/posts/528761",
   "https://alquds.com/ar/community/5364",
   "https://alquds.com/ar/posts/528763",
-  "https://alquds.com/ar/posts/528764"
+  "https://alquds.com/ar/posts/528764",
+  "https://alquds.com/ar/posts/528769",
+  "https://alquds.com/ar/posts/528771"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796204911",
