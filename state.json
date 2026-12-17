@@ -1684,7 +1684,8 @@
   "https://www.ynet.co.il/news/article/hyxvtfwzml",
   "https://www.ynet.co.il/news/article/rkbztkz11qe",
   "https://www.ynet.co.il/news/article/bkmact1111xg",
-  "https://www.ynet.co.il/news/article/s1kzbczwqg"
+  "https://www.ynet.co.il/news/article/s1kzbczwqg",
+  "https://www.ynet.co.il/news/article/s16e15bzqg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -13401,7 +13402,8 @@
   "https://www.calcalist.co.il/local_news/article/hjn8vk11wqx",
   "https://www.calcalist.co.il/market/article/bjh8ffzw7l",
   "https://www.calcalist.co.il/style/article/sjq2dkw11xg",
-  "https://www.calcalist.co.il/market/article/sy3v0fzz7e"
+  "https://www.calcalist.co.il/market/article/sy3v0fzz7e",
+  "https://www.calcalist.co.il/world_news/article/s1us11cww7x"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -14367,7 +14369,8 @@
   "2026-12-17 16:01 אחרי עיכוב בן יותר משנה: השר גולן יאשר את מינויו של דובר אגף החקירות במשטרה",
   "2026-12-17 16:53 הליכוד על ועדת החקירה הממלכתית: זו ועדת טיוח שתסתיר את האמת, היא תקבע שנתניהו אשם",
   "2026-12-17 17:09 השגריר האקבי: ממשלת איזנקוט היא \"התחלה חדשה\". מצפה לפגישה חמה בין רה\"מ לטראמפ",
-  "2026-12-17 18:05 נחשפה התשתית של חמאס ביו\"ש: 20 כתבי אישום הוגשו, בהם נגד ראש התשתית - שניהל אותה מהכלא"
+  "2026-12-17 18:05 נחשפה התשתית של חמאס ביו\"ש: 20 כתבי אישום הוגשו, בהם נגד ראש התשתית - שניהל אותה מהכלא",
+  "2026-12-17 11:56 לפיד ביקר באיחוד האמירויות ונפגש עם מקבילו: \"דנו בהעמקת ההסכמים\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -16373,9 +16376,6 @@
   "https://www.wattan.net/ar/news/504483.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283680",
-  "https://alquds.com/ar/posts/283684",
-  "https://alquds.com/ar/posts/283685",
   "https://alquds.com/ar/posts/283686",
   "https://alquds.com/ar/posts/283687",
   "https://alquds.com/ar/posts/283690",
@@ -19372,7 +19372,10 @@
   "https://alquds.com/ar/posts/528920",
   "https://alquds.com/ar/posts/528922",
   "https://alquds.com/ar/posts/528925",
-  "https://alquds.com/ar/posts/528926"
+  "https://alquds.com/ar/posts/528926",
+  "https://alquds.com/ar/posts/528927",
+  "https://alquds.com/ar/posts/528928",
+  "https://alquds.com/ar/posts/528929"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796215745",
@@ -22956,7 +22959,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
