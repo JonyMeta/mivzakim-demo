@@ -7492,8 +7492,6 @@
   "https://www.haaretz.co.il/news/world/middle-east/2026-12-17/ty-article/.premium/000001a2-8054-d2a0-a7f3-9bf4bf520000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/europe/article/21990413",
-  "https://www.israelhayom.co.il/lifestyle/relationship/article/21990133",
   "https://www.israelhayom.co.il/sport/opinions-sport/article/21989736",
   "https://www.israelhayom.co.il/food/recipes/article/21989085",
   "https://www.israelhayom.co.il/culture/films/article/21990038",
@@ -10491,7 +10489,9 @@
   "https://www.israelhayom.co.il/culture/tv/article/22084709",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22084715",
   "https://www.israelhayom.co.il/culture/tv/article/22084822",
-  "https://www.israelhayom.co.il/news/trending-online/article/22080555"
+  "https://www.israelhayom.co.il/news/trending-online/article/22080555",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22084707",
+  "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22079409"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -11137,7 +11137,8 @@
   "https://www.jpost.com/israel-news/article-918456",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918482",
   "https://www.jpost.com/israel-news/article-918486",
-  "https://www.jpost.com/israel-news/defense-news/article-918487"
+  "https://www.jpost.com/israel-news/defense-news/article-918487",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918483"
  ],
  "globes": [
   "1001565252",
@@ -14056,7 +14057,8 @@
   "2026-12-17 07:03 גבר כבן 30 נפצע קשה בתאונה בין שתי משאיות סמוך לצומת משאבי שדה בנגב",
   "2026-12-17 07:54 השר ליברמן החליט: איילת שקד תמונה למנכ\"לית משרד הביטחון",
   "2026-12-17 08:37 לאחר הפגיעה במוצב האו\"ם: מפקד פיקוד הצפון הורה לעצור ירי ארטילריה ומרגמות",
-  "2026-12-17 08:46 השר ליברמן החליט: איילת שקד תמונה למנכ\"לית משרד הביטחון"
+  "2026-12-17 08:46 השר ליברמן החליט: איילת שקד תמונה למנכ\"לית משרד הביטחון",
+  "2026-12-17 09:16 מנסור עבאס מאשים את נתניהו באלימות בהפגנות הימין: \"האזרחים הערבים הם יעד כתוצאה מהסתה\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -14805,7 +14807,8 @@
   "https://www.sadanews.ps/news/362472.html",
   "https://www.sadanews.ps/news/362476.html",
   "https://www.sadanews.ps/news/362480.html",
-  "https://www.sadanews.ps/news/362484.html"
+  "https://www.sadanews.ps/news/362484.html",
+  "https://www.sadanews.ps/news/362488.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -15981,7 +15984,8 @@
   "https://www.wattan.net/ar/news/504426.html",
   "https://www.wattan.net/ar/news/504427.html",
   "https://www.wattan.net/ar/news/504428.html",
-  "https://www.wattan.net/ar/news/504429.html"
+  "https://www.wattan.net/ar/news/504429.html",
+  "https://www.wattan.net/ar/news/504430.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/283387",
@@ -18986,9 +18990,6 @@
   "https://alquds.com/ar/posts/528652"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796187206",
-  "https://www.aljazeera.net/?t=1796190926",
-  "https://www.aljazeera.net/?t=1796155897",
   "https://www.aljazeera.net/?t=1796192274",
   "https://www.aljazeera.net/?t=1796191447",
   "https://www.aljazeera.net/?t=1795674748",
@@ -21985,7 +21986,10 @@
   "https://www.aljazeera.net/?t=1797339560",
   "https://www.aljazeera.net/?t=1797486371",
   "https://www.aljazeera.net/?t=1797484288",
-  "https://www.aljazeera.net/?t=1797409185"
+  "https://www.aljazeera.net/?t=1797409185",
+  "https://www.aljazeera.net/?t=1797488957",
+  "https://www.aljazeera.net/?t=1797489776",
+  "https://www.aljazeera.net/?t=1797488826"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
