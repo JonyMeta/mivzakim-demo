@@ -7617,7 +7617,9 @@
   "https://www.haaretz.co.il/digital/podcast/weekly/2026-12-17/ty-article-podcast/000001a2-8395-d2a0-a7f3-9bb54aa80000",
   "https://www.haaretz.co.il/magazine/2026-12-17/ty-article-magazine/.highlight/000001a2-7e54-de8a-abe2-7e5444d50000",
   "https://www.haaretz.co.il/gallery/cinema/2026-12-17/ty-article/.premium/000001a2-8406-d208-abaa-defe11870000",
-  "https://www.haaretz.co.il/gallery/media/2026-12-17/ty-article-magazine/.premium/000001a2-82b0-d06c-abe6-b6bfd6c30000"
+  "https://www.haaretz.co.il/gallery/media/2026-12-17/ty-article-magazine/.premium/000001a2-82b0-d06c-abe6-b6bfd6c30000",
+  "https://www.haaretz.co.il/captain/net/2026-12-17/ty-article-magazine/.premium/000001a2-82b0-d06c-abe6-b6bfd6c30000",
+  "https://www.haaretz.co.il/food/2026-12-17/ty-article-magazine/.premium/000001a2-3ba5-deb1-adee-bfffa8770000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/21994776",
@@ -11275,7 +11277,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918531",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918532",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918537",
-  "https://www.jpost.com/israel-news/article-918542"
+  "https://www.jpost.com/israel-news/article-918542",
+  "https://www.jpost.com/israel-news/article-918560"
  ],
  "globes": [
   "1001565252",
@@ -16248,9 +16251,6 @@
   "https://www.wattan.net/ar/news/504469.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283587",
-  "https://alquds.com/ar/posts/283588",
-  "https://alquds.com/ar/posts/283589",
   "https://alquds.com/ar/posts/283590",
   "https://alquds.com/ar/posts/283591",
   "https://alquds.com/ar/posts/283592",
@@ -19247,14 +19247,12 @@
   "https://alquds.com/ar/posts/528845",
   "https://alquds.com/ar/posts/528846",
   "https://alquds.com/ar/posts/528847",
-  "https://alquds.com/ar/posts/528848"
+  "https://alquds.com/ar/posts/528848",
+  "https://alquds.com/ar/posts/528849",
+  "https://alquds.com/ar/posts/528850",
+  "https://alquds.com/ar/posts/528851"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796023144",
-  "https://www.aljazeera.net/?t=1796211811",
-  "https://www.aljazeera.net/?t=1796214068",
-  "https://www.aljazeera.net/?t=1796204661",
-  "https://www.aljazeera.net/?t=1796041573",
   "https://www.aljazeera.net/?t=1796214299",
   "https://www.aljazeera.net/?t=1796210713",
   "https://www.aljazeera.net/?t=1796203969",
@@ -22249,7 +22247,12 @@
   "https://www.aljazeera.net/?t=1797499860",
   "https://www.aljazeera.net/?t=1797509714",
   "https://www.aljazeera.net/?t=1797511543",
-  "https://www.aljazeera.net/?t=1797499865"
+  "https://www.aljazeera.net/?t=1797499865",
+  "https://www.aljazeera.net/?t=1797510789",
+  "https://www.aljazeera.net/?t=1797506263",
+  "https://www.aljazeera.net/?t=1797512275",
+  "https://www.aljazeera.net/?t=1797504590",
+  "https://www.aljazeera.net/?t=1797511268"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -22826,7 +22829,8 @@
   "https://www.washingtonpost.com/world/2026/12/14/new-israeli-government-initiates-inquiry-into-hamas-attack-that-started-war/",
   "https://www.washingtonpost.com/world/2026/12/16/israeli-military-says-it-inadvertently-struck-un-facility-syria/",
   "https://www.washingtonpost.com/national-security/2026/12/16/top-generals-promotion-is-derailed-by-senate-amid-iran-war-fallout-officials-say/",
-  "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/"
+  "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
+  "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
  "_racha": {}
 }
