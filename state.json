@@ -7510,12 +7510,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-82d1-de8a-abe2-9ad1c5390000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/health/article/21990996",
-  "https://www.israelhayom.co.il/forreal/localy/article/21990839",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/21991277",
-  "https://www.israelhayom.co.il/culture/tv/article/21991253",
-  "https://www.israelhayom.co.il/you-may-find-interesting/article/21990705",
-  "https://www.israelhayom.co.il/culture/tv/article/21991336",
   "https://www.israelhayom.co.il/news/defense/article/21991237",
   "https://www.israelhayom.co.il/magazine/shishabat/article/21988297",
   "https://www.israelhayom.co.il/culture/books/article/21980374",
@@ -10509,7 +10503,13 @@
   "https://www.israelhayom.co.il/news/world-news/europe/article/22084897",
   "https://www.israelhayom.co.il/lifestyle/fashion/article/22085398",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22083438",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22085201"
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22085201",
+  "https://www.israelhayom.co.il/news/crime/article/22085432",
+  "https://www.israelhayom.co.il/culture/tv/article/22085513",
+  "https://www.israelhayom.co.il/culture/music/article/22085358",
+  "https://www.israelhayom.co.il/news/crime/article/22085516",
+  "https://www.israelhayom.co.il/culture/films/article/22085214",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22085421"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -14090,7 +14090,8 @@
   "2026-12-17 08:46 השר ליברמן החליט: איילת שקד תמונה למנכ\"לית משרד הביטחון",
   "2026-12-17 09:16 מנסור עבאס מאשים את נתניהו באלימות בהפגנות הימין: \"האזרחים הערבים הם יעד כתוצאה מהסתה\"",
   "2026-12-17 09:27 פורעים יהודים הציתו משאית וריססו גרפיטי על מקדש ביו\"ש; צה\"ל: \"פגיעה קשה במדינת ישראל\"",
-  "2026-12-17 10:03 לאחר מצוד בין-לאומי: חשוד במעורבות ברצח ביפו הוסגר לישראל ממולדובה"
+  "2026-12-17 10:03 לאחר מצוד בין-לאומי: חשוד במעורבות ברצח ביפו הוסגר לישראל ממולדובה",
+  "2026-12-17 10:20 אישום: שירלי איפרגן, בת 39 מנתיבות, התעללה ב-4 פעוטות במעון פרטי בביתה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -16028,18 +16029,10 @@
   "https://www.wattan.net/ar/news/504431.html",
   "https://www.wattan.net/ar/news/504432.html",
   "https://www.wattan.net/ar/news/504433.html",
-  "https://www.wattan.net/ar/news/504434.html"
+  "https://www.wattan.net/ar/news/504434.html",
+  "https://www.wattan.net/ar/news/504437.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283425",
-  "https://alquds.com/ar/posts/283427",
-  "https://alquds.com/ar/posts/283429",
-  "https://alquds.com/ar/posts/283430",
-  "https://alquds.com/ar/posts/283431",
-  "https://alquds.com/ar/posts/283432",
-  "https://alquds.com/ar/posts/283436",
-  "https://alquds.com/ar/posts/283437",
-  "https://alquds.com/ar/posts/283438",
   "https://alquds.com/ar/posts/283439",
   "https://alquds.com/ar/posts/283440",
   "https://alquds.com/ar/posts/283441",
@@ -19030,11 +19023,18 @@
   "https://alquds.com/ar/posts/528676",
   "https://alquds.com/ar/posts/528677",
   "https://alquds.com/ar/posts/528678",
-  "https://alquds.com/ar/posts/528679"
+  "https://alquds.com/ar/posts/528679",
+  "https://alquds.com/ar/posts/528681",
+  "https://alquds.com/ar/posts/528682",
+  "https://alquds.com/ar/posts/528683",
+  "https://alquds.com/ar/posts/528684",
+  "https://alquds.com/ar/posts/528685",
+  "https://alquds.com/ar/posts/528686",
+  "https://alquds.com/ar/posts/528691",
+  "https://alquds.com/ar/posts/528692",
+  "https://alquds.com/ar/posts/528693"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796192441",
-  "https://www.aljazeera.net/?t=1795064359",
   "https://www.aljazeera.net/?t=1796191056",
   "https://www.aljazeera.net/?t=1796154983",
   "https://www.aljazeera.net/?t=1796194861",
@@ -22032,7 +22032,9 @@
   "https://www.aljazeera.net/?t=1797491047",
   "https://www.aljazeera.net/?t=1797490924",
   "https://www.aljazeera.net/?t=1797489743",
-  "https://www.aljazeera.net/?t=1797484435"
+  "https://www.aljazeera.net/?t=1797484435",
+  "https://www.aljazeera.net/?t=1797421461",
+  "https://www.aljazeera.net/?t=1797451363"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -22603,7 +22605,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/top-generals-promotion-is-derailed-by-senate-amid-iran-war-fallout-officials-say/",
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
