@@ -1612,7 +1612,8 @@
   "https://www.ynet.co.il/news/article/s1u73axwql",
   "https://www.ynet.co.il/news/article/b1bjirg11xx",
   "https://www.ynet.co.il/news/article/bkpfskzbqg",
-  "https://www.ynet.co.il/news/article/r1mnijbwmg"
+  "https://www.ynet.co.il/news/article/r1mnijbwmg",
+  "https://www.ynet.co.il/news/article/syvg2kbbxg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4179,7 +4180,11 @@
   "1399539",
   "1399540",
   "1399541",
-  "1399543"
+  "1399543",
+  "1399544",
+  "1399545",
+  "1399546",
+  "1399547"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -13040,7 +13045,8 @@
   "https://www.calcalist.co.il/shopping/article/syxoepxz7e",
   "https://www.calcalist.co.il/market/article/hyyzcr5we11xg",
   "https://www.calcalist.co.il/style/article/ryxrhvebxg",
-  "https://www.calcalist.co.il/market/article/7wdo83nxw"
+  "https://www.calcalist.co.il/market/article/7wdo83nxw",
+  "https://www.calcalist.co.il/local_news/article/hkakok11bxg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -15881,7 +15887,8 @@
   "https://www.wattan.net/ar/news/504416.html",
   "https://www.wattan.net/ar/news/504417.html",
   "https://www.wattan.net/ar/news/504418.html",
-  "https://www.wattan.net/ar/news/504419.html"
+  "https://www.wattan.net/ar/news/504419.html",
+  "https://www.wattan.net/ar/news/504420.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/283367",
@@ -18886,7 +18893,6 @@
   "https://alquds.com/ar/posts/528620"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796159437",
   "https://www.aljazeera.net/?t=1796172377",
   "https://www.aljazeera.net/?t=1796058040",
   "https://www.aljazeera.net/?t=1795941852",
@@ -21885,7 +21891,8 @@
   "https://www.aljazeera.net/?t=1797468257",
   "https://www.aljazeera.net/?t=1797466374",
   "https://www.aljazeera.net/?t=1797471427",
-  "https://www.aljazeera.net/?t=1797394370"
+  "https://www.aljazeera.net/?t=1797394370",
+  "https://www.aljazeera.net/?t=1797442212"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -22322,7 +22329,8 @@
   "https://www.cnn.com/2026/12/16/world/video/gaza-strikes-eisenkot-diamond-pkg-121602aseg2-cnni-world-fast",
   "https://www.cnn.com/world/middleeast/rubaiya-qatar-art-festival-spc",
   "https://www.cnn.com/2026/12/16/middleeast/israel-un-peacekeepers-syria-intl",
-  "https://www.cnn.com/2026/12/16/politics/judge-grills-doj-iraq-war-terrorist-deportation"
+  "https://www.cnn.com/2026/12/16/politics/judge-grills-doj-iraq-war-terrorist-deportation",
+  "https://www.cnn.com/2026/12/17/middleeast/israel-gadi-eisenkot-government-foreign-relations-intl"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
@@ -22454,7 +22462,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/top-generals-promotion-is-derailed-by-senate-amid-iran-war-fallout-officials-say/",
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
