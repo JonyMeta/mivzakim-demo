@@ -4431,7 +4431,8 @@
   "1399908",
   "1399914",
   "1399923",
-  "1399926"
+  "1399926",
+  "1399930"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -7794,20 +7795,6 @@
   "https://www.haaretz.co.il/magazine/obit/2026-12-17/ty-article/000001a2-8586-d91a-a1ff-b5b6370f0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/crime/article/21997808",
-  "https://www.israelhayom.co.il/culture/tv/article/21997797",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/21997865",
-  "https://www.israelhayom.co.il/news/defense/article/21997552",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/21997972",
-  "https://www.israelhayom.co.il/lifestyle/relationship/article/21998022",
-  "https://www.israelhayom.co.il/sport/other-sports/article/21998020",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/21998066",
-  "https://www.israelhayom.co.il/lifestyle/relationship/article/21998046",
-  "https://www.israelhayom.co.il/culture/tv/article/21998134",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/21997989",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/21995205",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/21998211",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/21998222",
   "https://www.israelhayom.co.il/news/world-news/usa/article/21998201",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/21998309",
   "https://www.israelhayom.co.il/sport/world-basketball/article/21998297",
@@ -10793,7 +10780,21 @@
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22092102",
   "https://www.israelhayom.co.il/news/local/article/22092253",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22092258",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22092327"
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22092327",
+  "https://www.israelhayom.co.il/sport/offside/article/22092402",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22092441",
+  "https://www.israelhayom.co.il/horoscopes/aries/article/22061655",
+  "https://www.israelhayom.co.il/horoscopes/taurus/article/22061656",
+  "https://www.israelhayom.co.il/horoscopes/gemini/article/22061657",
+  "https://www.israelhayom.co.il/horoscopes/cancer/article/22061658",
+  "https://www.israelhayom.co.il/horoscopes/leo/article/22061660",
+  "https://www.israelhayom.co.il/horoscopes/virgo/article/22061662",
+  "https://www.israelhayom.co.il/horoscopes/libra/article/22061663",
+  "https://www.israelhayom.co.il/horoscopes/scorpio/article/22061665",
+  "https://www.israelhayom.co.il/horoscopes/sagittarius/article/22061667",
+  "https://www.israelhayom.co.il/horoscopes/capricorn/article/22061668",
+  "https://www.israelhayom.co.il/horoscopes/aquarius/article/22061669",
+  "https://www.israelhayom.co.il/horoscopes/pisces/article/22061670"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -11463,7 +11464,8 @@
   "https://www.jpost.com/israel-news/article-918587",
   "https://www.jpost.com/israel-news/defense-news/article-918591",
   "https://www.jpost.com/israel-news/defense-news/article-918597",
-  "https://www.jpost.com/israel-news/sports/article-918607"
+  "https://www.jpost.com/israel-news/sports/article-918607",
+  "https://www.jpost.com/israel-news/article-918609"
  ],
  "globes": [
   "1001565252",
@@ -14508,7 +14510,8 @@
   "2026-12-17 20:23 מפגינים חסמו את כביש 4 בצומת רעננה, חסימות נרשמו ב-8 מוקדים נוספים",
   "2026-12-17 22:26 האיחוד האירופי הטיל קנס של כ-2 מיליארד אירו על טיקטוק: \"העיצוב ממכר\"",
   "2026-12-17 18:29 ליברמן הנחה לפנות מאחזים בלתי חוקיים בשטחי A ו-B",
-  "2026-12-17 20:20 ההפגנות נגד הממשלה: כעשרה מוחים ניסו לחסום את נתיבי איילון באזור מחלף השלום בת\"א"
+  "2026-12-17 20:20 ההפגנות נגד הממשלה: כעשרה מוחים ניסו לחסום את נתיבי איילון באזור מחלף השלום בת\"א",
+  "2026-12-17 23:44 ירושלים: ח\"כ סון הר מלך נהדפה על ידי שוטר; משטרה: השתמש בכוח סביר לצורך פיזור מפרי הסדר"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23139,7 +23142,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
