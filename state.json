@@ -1677,7 +1677,8 @@
   "https://www.ynet.co.il/news/article/rjkcddbwql",
   "https://www.ynet.co.il/news/article/h1jsk00bz7x",
   "https://www.ynet.co.il/news/article/hybugyzz7g",
-  "https://www.ynet.co.il/news/article/ryyfvtwwxl"
+  "https://www.ynet.co.il/news/article/ryyfvtwwxl",
+  "https://www.ynet.co.il/news/article/b1nf4ywzxl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -13365,7 +13366,8 @@
   "https://www.calcalist.co.il/calcalistech/article/bj99apbbqg",
   "https://www.calcalist.co.il/conferences/article/hywgki1111xl",
   "https://www.calcalist.co.il/real-estate/article/bjpc9owbxx",
-  "https://www.calcalist.co.il/local_news/article/s1tja00wbxl"
+  "https://www.calcalist.co.il/local_news/article/s1tja00wbxl",
+  "https://www.calcalist.co.il/local_news/article/byxdzfwwmg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19330,10 +19332,6 @@
   "https://alquds.com/ar/posts/528911"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796217285",
-  "https://www.aljazeera.net/?t=1796219854",
-  "https://www.aljazeera.net/?t=1796213891",
-  "https://www.aljazeera.net/?t=1796216840",
   "https://www.aljazeera.net/?t=1796215048",
   "https://www.aljazeera.net/?t=1796214703",
   "https://www.aljazeera.net/?t=1796213432",
@@ -22329,7 +22327,11 @@
   "https://www.aljazeera.net/?t=1797516031",
   "https://www.aljazeera.net/?t=1797517751",
   "https://www.aljazeera.net/?t=1797516980",
-  "https://www.aljazeera.net/?t=1797518840"
+  "https://www.aljazeera.net/?t=1797518840",
+  "https://www.aljazeera.net/?t=1797516908",
+  "https://www.aljazeera.net/?t=1797510113",
+  "https://www.aljazeera.net/?t=1797519980",
+  "https://www.aljazeera.net/?t=1797519368"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -22912,6 +22914,6 @@
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
  "_racha": {
-  "Calcalist: no pude leer la fuente": 1
+  "Israel Hayom: no pude leer la fuente": 1
  }
 }
