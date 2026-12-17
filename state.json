@@ -1723,7 +1723,8 @@
   "https://www.ynet.co.il/news/article/b1rvgt11bme",
   "https://www.ynet.co.il/news/article/byze36wb7g",
   "https://www.ynet.co.il/news/article/byjk2awbmx",
-  "https://www.ynet.co.il/news/article/hyd4ttzb7x"
+  "https://www.ynet.co.il/news/article/hyd4ttzb7x",
+  "https://www.ynet.co.il/news/article/sjtuwrzb7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3058,7 +3059,9 @@
   "https://www.timesofisrael.com/liveblog_entry/iran-says-there-is-no-serious-negotiation-process-with-us-underway/",
   "https://www.timesofisrael.com/liveblog_entry/at-least-11-anti-arab-attacks-reported-in-past-week-only-1-suspect-still-in-custody-report/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-likely-to-attend-davos-forum-meet-zelensky-and-other-world-leaders/",
-  "https://www.timesofisrael.com/liveblog_entry/ynet-reporter-attacked-at-anti-government-protest-in-beersheba/"
+  "https://www.timesofisrael.com/liveblog_entry/ynet-reporter-attacked-at-anti-government-protest-in-beersheba/",
+  "https://www.timesofisrael.com/liveblog_entry/us-senator-welcomes-libermans-west-bank-moves-but-criticizes-settlement-construction/",
+  "https://www.timesofisrael.com/liveblog_entry/trump-says-it-would-be-great-if-rubio-and-vance-run-together-for-white-house/"
  ],
  "maariv": [
   "1393456",
@@ -4420,7 +4423,8 @@
   "1399903",
   "1399904",
   "1399908",
-  "1399914"
+  "1399914",
+  "1399923"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -7781,8 +7785,6 @@
   "https://www.haaretz.co.il/sport/basketball/2026-12-17/ty-article/000001a2-858a-d04e-adbf-c59b11040000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/magazine/hashavua/article/21994696",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/21997694",
   "https://www.israelhayom.co.il/sport/world-soccer/article/21997795",
   "https://www.israelhayom.co.il/news/crime/article/21997808",
   "https://www.israelhayom.co.il/culture/tv/article/21997797",
@@ -10780,7 +10782,9 @@
   "https://www.israelhayom.co.il/news/geopolitics/article/22092157",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22092167",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22092183",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22092102"
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22092102",
+  "https://www.israelhayom.co.il/news/local/article/22092253",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22092258"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16521,12 +16525,10 @@
   "https://www.wattan.net/ar/news/504505.html",
   "https://www.wattan.net/ar/news/504506.html",
   "https://www.wattan.net/ar/news/504507.html",
-  "https://www.wattan.net/ar/news/504508.html"
+  "https://www.wattan.net/ar/news/504508.html",
+  "https://www.wattan.net/ar/news/504509.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283823",
-  "https://alquds.com/ar/posts/283824",
-  "https://alquds.com/ar/posts/283822",
   "https://alquds.com/ar/community/5106",
   "https://alquds.com/ar/posts/283825",
   "https://alquds.com/ar/posts/283827",
@@ -19523,7 +19525,10 @@
   "https://alquds.com/ar/posts/529043",
   "https://alquds.com/ar/posts/529046",
   "https://alquds.com/ar/community/5372",
-  "https://alquds.com/ar/posts/529047"
+  "https://alquds.com/ar/posts/529047",
+  "https://alquds.com/ar/posts/529048",
+  "https://alquds.com/ar/posts/529049",
+  "https://alquds.com/ar/posts/529050"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796221619",
