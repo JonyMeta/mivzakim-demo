@@ -7448,11 +7448,11 @@
   "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-17/ty-article/.premium/000001a2-7ff3-d04e-adbf-7ffb96410000",
   "https://www.haaretz.co.il/news/world/europe/2026-12-17/ty-article/.premium/000001a2-8098-df23-afba-dafcdf800000",
   "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/000001a2-80aa-d3e4-adb3-f5eb2f8b0000",
-  "https://www.haaretz.co.il/sport/nba/2026-12-17/ty-article/000001a2-821f-d04e-adbf-c31f0c610000"
+  "https://www.haaretz.co.il/sport/nba/2026-12-17/ty-article/000001a2-821f-d04e-adbf-c31f0c610000",
+  "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-7fbc-d3e4-adb3-fffd85c60000",
+  "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-80aa-d3e4-adb3-f5eb2f8b0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/business/consumers/article/21989873",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/21989211",
   "https://www.israelhayom.co.il/forreal/localy/article/21989826",
   "https://www.israelhayom.co.il/food/food-news/article/21988605",
   "https://www.israelhayom.co.il/culture/tv/article/21989624",
@@ -10450,7 +10450,9 @@
   "https://www.israelhayom.co.il/tech/animals/article/22079661",
   "https://www.israelhayom.co.il/food/restaurant-reviews/article/22054800",
   "https://www.israelhayom.co.il/food/recipes/article/22078550",
-  "https://www.israelhayom.co.il/news/defense/article/22084441"
+  "https://www.israelhayom.co.il/news/defense/article/22084441",
+  "https://www.israelhayom.co.il/sport/article/22084456",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22084458"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -11831,7 +11833,8 @@
   "1001567830",
   "1001567784",
   "1001567850",
-  "1001567848"
+  "1001567848",
+  "1001567857"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -15904,7 +15907,6 @@
   "https://www.wattan.net/ar/news/504425.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283374",
   "https://alquds.com/ar/posts/283375",
   "https://alquds.com/ar/posts/283376",
   "https://alquds.com/ar/posts/283377",
@@ -18903,7 +18905,8 @@
   "https://alquds.com/ar/posts/528628",
   "https://alquds.com/ar/posts/528629",
   "https://alquds.com/ar/posts/528630",
-  "https://alquds.com/ar/posts/528631"
+  "https://alquds.com/ar/posts/528631",
+  "https://alquds.com/ar/posts/528632"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796172377",
