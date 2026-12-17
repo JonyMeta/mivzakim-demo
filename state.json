@@ -7470,7 +7470,10 @@
   "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-7fed-dfbc-abab-ffff1a060000",
   "https://www.haaretz.co.il/gallery/galleryfriday/watercooler-chat/2026-12-17/ty-article-magazine/.highlight/000001a2-7ebe-d2a0-a7f3-7fbe52e20000",
   "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/000001a2-828d-d3e4-adb3-f7cdebd00000",
-  "https://www.haaretz.co.il/news/education/2026-12-17/ty-article-magazine/.premium/000001a2-7e3d-d3e4-adb3-fffdad130000"
+  "https://www.haaretz.co.il/news/education/2026-12-17/ty-article-magazine/.premium/000001a2-7e3d-d3e4-adb3-fffdad130000",
+  "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-829a-d2a0-a7f3-9bbe96d40000",
+  "https://www.haaretz.co.il/magazine/flights/2026-12-17/ty-article-magazine/.highlight/000001a2-7f03-d2a0-a7f3-7fa7f8d50000",
+  "https://www.haaretz.co.il/food/restaurants-reviews/2026-12-17/ty-article-review/.highlight/000001a2-7dae-d04e-adbf-7dbfe1d00000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/business/consumers/article/21989976",
@@ -11858,7 +11861,8 @@
   "1001567857",
   "1001567860",
   "1001567863",
-  "1001567820"
+  "1001567820",
+  "1001567864"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -13081,7 +13085,9 @@
   "https://www.calcalist.co.il/local_news/article/hkakok11bxg",
   "https://www.calcalist.co.il/local_news/article/sy0v8lb11xx",
   "https://www.calcalist.co.il/local_news/article/s1fxfl1111mg",
-  "https://www.calcalist.co.il/calcalistech/article/byvsrxw11xx"
+  "https://www.calcalist.co.il/calcalistech/article/byvsrxw11xx",
+  "https://www.calcalist.co.il/market/article/ky97qxh2q",
+  "https://www.calcalist.co.il/shopping/article/hktnv7gbxx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -14024,7 +14030,8 @@
   "2026-12-17 01:22 הכנסת אישרה בקריאה שנייה ושלישית את ביטול חוק התקשורת שיזם השר לשעבר שלמה קרעי",
   "2026-12-17 01:22 הכנסת אישרה סופית את ביטול חוק התקשורת של קרעי",
   "2026-12-17 07:03 גבר כבן 30 נפצע קשה בתאונה בין שתי משאיות סמוך לצומת משאבי שדה בנגב",
-  "2026-12-17 07:54 השר ליברמן החליט: איילת שקד תמונה למנכ\"לית משרד הביטחון"
+  "2026-12-17 07:54 השר ליברמן החליט: איילת שקד תמונה למנכ\"לית משרד הביטחון",
+  "2026-12-17 08:37 לאחר הפגיעה במוצב האו\"ם: מפקד פיקוד הצפון הורה לעצור ירי ארטילריה ומרגמות"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -14766,7 +14773,8 @@
   "https://www.sadanews.ps/news/362444.html",
   "https://www.sadanews.ps/news/362448.html",
   "https://www.sadanews.ps/news/362452.html",
-  "https://www.sadanews.ps/business/362456.html"
+  "https://www.sadanews.ps/business/362456.html",
+  "https://www.sadanews.ps/news/362460.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
