@@ -7601,7 +7601,8 @@
   "https://www.haaretz.co.il/news/law/2026-12-17/ty-article/000001a2-83bc-df23-afba-dbfc5af40000",
   "https://www.haaretz.co.il/opinions/2026-12-17/ty-article-opinion/.highlight/000001a2-83be-de8a-abe2-9bbead8c0000",
   "https://www.haaretz.co.il/blogs/nothing-to-see/2026-12-17/ty-article-magazine/000001a2-7920-d04e-adbf-793bc3260000",
-  "https://www.haaretz.co.il/family/talmaorzingerman/2026-12-17/ty-article-magazine/.premium/000001a2-7431-d2a0-a7f3-7fb5c3460000"
+  "https://www.haaretz.co.il/family/talmaorzingerman/2026-12-17/ty-article-magazine/.premium/000001a2-7431-d2a0-a7f3-7fb5c3460000",
+  "https://www.haaretz.co.il/news/world/europe/2026-12-17/ty-article/.premium/000001a2-83ec-d3e4-adb3-f7edc05b0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/sport/world-soccer/article/21993551",
@@ -13281,7 +13282,8 @@
   "https://www.calcalistech.com/ctechnews/article/p3s862m89",
   "https://www.calcalist.co.il/market/article/bypo9szbme",
   "https://www.calcalist.co.il/local_news/article/sjkslizw7e",
-  "https://www.calcalist.co.il/local_news/quiz/article/bjmmkxzbml"
+  "https://www.calcalist.co.il/local_news/quiz/article/bjmmkxzbml",
+  "https://www.calcalist.co.il/world_news/article/s1bgx8b117g"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -16216,7 +16218,6 @@
   "https://www.wattan.net/ar/news/504459.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283544",
   "https://alquds.com/ar/posts/283545",
   "https://alquds.com/ar/posts/283546",
   "https://alquds.com/ar/posts/283547",
@@ -19215,7 +19216,8 @@
   "https://alquds.com/ar/posts/528811",
   "https://alquds.com/ar/posts/528812",
   "https://alquds.com/ar/posts/528816",
-  "https://alquds.com/ar/posts/528817"
+  "https://alquds.com/ar/posts/528817",
+  "https://alquds.com/ar/posts/528819"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796208223",
