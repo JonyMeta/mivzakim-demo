@@ -7515,7 +7515,10 @@
   "https://www.haaretz.co.il/magazine/haaretzlogicpuzzle/2026-12-17/ty-article-magazine/.premium/000001a2-8313-de8a-abe2-9b13592b0000",
   "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-82d1-de8a-abe2-9ad1c5390000",
   "https://www.haaretz.co.il/gallery/music/selective-hearing/2026-12-17/ty-article-magazine/.highlight/000001a2-7e28-d04e-adbf-7f3b98320000",
-  "https://www.haaretz.co.il/magazine/photosynthesis/2026-12-17/ty-article/.premium/000001a2-831d-de8a-abe2-9b1d23f90000"
+  "https://www.haaretz.co.il/magazine/photosynthesis/2026-12-17/ty-article/.premium/000001a2-831d-de8a-abe2-9b1d23f90000",
+  "https://www.haaretz.co.il/nature/2026-12-17/ty-article/.premium/000001a2-7e84-d04e-adbf-7f9fb02b0000",
+  "https://www.haaretz.co.il/magazine/pinatlituf/2026-12-17/ty-article/.premium/000001a2-8327-d3e4-adb3-f7ef17c00000",
+  "https://www.haaretz.co.il/gallery/art/artreview/2026-12-17/ty-article-magazine/.premium/000001a2-7e9d-d2a0-a7f3-7fbd339a0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/defense/article/21991237",
@@ -11911,7 +11914,8 @@
   "1001567867",
   "1001567757",
   "1001567873",
-  "1001567883"
+  "1001567883",
+  "1001567885"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -13153,7 +13157,9 @@
   "https://www.calcalist.co.il/market/article/0enpbtjzt",
   "https://www.calcalist.co.il/calcalistech/article/bybvzf11zmx",
   "https://www.calcalist.co.il/calcalistech/article/h13p9gzbqg",
-  "https://www.calcalist.co.il/local_news/article/rkxirm1111ml"
+  "https://www.calcalist.co.il/local_news/article/rkxirm1111ml",
+  "https://www.calcalistech.com/ctechnews/article/twvgsgy8k",
+  "https://www.calcalist.co.il/local_news/article/hjv0lm11b7x"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
