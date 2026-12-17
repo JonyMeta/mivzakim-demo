@@ -19564,8 +19564,6 @@
   "https://alquds.com/ar/posts/529083"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796233975",
-  "https://www.aljazeera.net/?t=1796231168",
   "https://www.aljazeera.net/?t=1796241885",
   "https://www.aljazeera.net/?t=1796234448",
   "https://www.aljazeera.net/?t=1796237327",
@@ -22563,7 +22561,9 @@
   "https://www.aljazeera.net/?t=1797543112",
   "https://www.aljazeera.net/?t=1797544455",
   "https://www.aljazeera.net/?t=1797539424",
-  "https://www.aljazeera.net/?t=1797532330"
+  "https://www.aljazeera.net/?t=1797532330",
+  "https://www.aljazeera.net/?t=1797545473",
+  "https://www.aljazeera.net/?t=1797520182"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -23154,5 +23154,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
