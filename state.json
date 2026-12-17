@@ -4262,7 +4262,9 @@
   "1399652",
   "1399654",
   "1399663",
-  "1399666"
+  "1399666",
+  "1399697",
+  "1399700"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -16131,7 +16133,6 @@
   "https://www.wattan.net/ar/news/504452.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283497",
   "https://alquds.com/ar/posts/283498",
   "https://alquds.com/ar/posts/283499",
   "https://alquds.com/ar/posts/283503",
@@ -19130,7 +19131,8 @@
   "https://alquds.com/ar/posts/528759",
   "https://alquds.com/ar/posts/528760",
   "https://alquds.com/ar/posts/528761",
-  "https://alquds.com/ar/community/5364"
+  "https://alquds.com/ar/community/5364",
+  "https://alquds.com/ar/posts/528763"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796202907",
@@ -22707,5 +22709,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/top-generals-promotion-is-derailed-by-senate-amid-iran-war-fallout-officials-say/",
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
