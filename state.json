@@ -2930,7 +2930,8 @@
   "https://www.timesofisrael.com/liveblog_entry/ministers-hail-broken-glass-ceiling-after-shaked-named-defense-ministry-director/",
   "https://www.timesofisrael.com/liveblog_entry/ministers-arab-mks-blame-netanyahu-incitement-for-attacks-on-arab-during-protests/",
   "https://www.timesofisrael.com/liveblog_entry/settlers-accused-of-attempting-to-torch-home-in-taybeh-police-investigating/",
-  "https://www.timesofisrael.com/liveblog_entry/netanyahu-condemns-protest-violence-for-first-time-calls-for-backers-to-return-to-streets-saturday/"
+  "https://www.timesofisrael.com/liveblog_entry/netanyahu-condemns-protest-violence-for-first-time-calls-for-backers-to-return-to-streets-saturday/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-set-to-meet-trump-tuesday-afternoon-in-whirlwind-us-visit-pms-office/"
  ],
  "maariv": [
   "1393456",
@@ -4249,7 +4250,8 @@
   "1399624",
   "1399650",
   "1399652",
-  "1399654"
+  "1399654",
+  "1399663"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -7543,7 +7545,8 @@
   "https://www.haaretz.co.il/magazine/on-the-line/2026-12-17/ty-article/.highlight/eca/000001a2-7f31-d3e4-adb3-fff9803a0000",
   "https://www.haaretz.co.il/magazine/2026-12-17/ty-article-magazine/.highlight/eca/000001a2-7e30-de8a-abe2-7e30720f0000",
   "https://www.haaretz.co.il/magazine/20questions/2026-12-17/ty-article-20q/.highlight/000001a2-7fda-df23-afba-7ffedf7a0000",
-  "https://www.haaretz.co.il/magazine/2026-12-17/ty-article-magazine/.highlight/000001a2-7f35-d04e-adbf-7f3f812d0000"
+  "https://www.haaretz.co.il/magazine/2026-12-17/ty-article-magazine/.highlight/000001a2-7f35-d04e-adbf-7f3f812d0000",
+  "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-8356-d04e-adbf-c35f55f60000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/crime/article/21992114",
@@ -13190,7 +13193,8 @@
   "https://www.calcalistech.com/ctechnews/article/twvgsgy8k",
   "https://www.calcalist.co.il/local_news/article/hjv0lm11b7x",
   "https://www.calcalist.co.il/local_news/article/syrqrxwb7x",
-  "https://www.calcalist.co.il/local_news/article/skn11pmzbmx"
+  "https://www.calcalist.co.il/local_news/article/skn11pmzbmx",
+  "https://www.calcalist.co.il/local_news/article/r1uaqm11wqe"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -16090,12 +16094,10 @@
   "https://www.wattan.net/ar/news/504439.html",
   "https://www.wattan.net/ar/news/504440.html",
   "https://www.wattan.net/ar/news/504441.html",
-  "https://www.wattan.net/ar/news/504442.html"
+  "https://www.wattan.net/ar/news/504442.html",
+  "https://www.wattan.net/ar/news/504443.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283463",
-  "https://alquds.com/ar/posts/283465",
-  "https://alquds.com/ar/posts/283467",
   "https://alquds.com/ar/community/5088",
   "https://alquds.com/ar/posts/283470",
   "https://alquds.com/ar/posts/283472",
@@ -19092,13 +19094,12 @@
   "https://alquds.com/ar/posts/528721",
   "https://alquds.com/ar/posts/528723",
   "https://alquds.com/ar/posts/528724",
-  "https://alquds.com/ar/posts/528725"
+  "https://alquds.com/ar/posts/528725",
+  "https://alquds.com/ar/posts/528728",
+  "https://alquds.com/ar/community/5360",
+  "https://alquds.com/ar/community/5361"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796199831",
-  "https://www.aljazeera.net/?t=1796192837",
-  "https://www.aljazeera.net/?t=1796194009",
-  "https://www.aljazeera.net/?t=1796196610",
   "https://www.aljazeera.net/?t=1796200185",
   "https://www.aljazeera.net/?t=1796191922",
   "https://www.aljazeera.net/?t=1796193494",
@@ -22094,7 +22095,11 @@
   "https://www.aljazeera.net/?t=1797496044",
   "https://www.aljazeera.net/?t=1797497437",
   "https://www.aljazeera.net/?t=1797491610",
-  "https://www.aljazeera.net/?t=1797489468"
+  "https://www.aljazeera.net/?t=1797489468",
+  "https://www.aljazeera.net/?t=1797498838",
+  "https://www.aljazeera.net/?t=1797485022",
+  "https://www.aljazeera.net/?t=1797491355",
+  "https://www.aljazeera.net/?t=1797494308"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -22666,7 +22671,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/top-generals-promotion-is-derailed-by-senate-amid-iran-war-fallout-officials-say/",
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
