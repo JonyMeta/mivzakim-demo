@@ -7504,17 +7504,6 @@
   "https://www.haaretz.co.il/magazine/on-the-line/2026-12-17/ty-article/.highlight/000001a2-7f31-d3e4-adb3-fff9803a0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/21990411",
-  "https://www.israelhayom.co.il/news/local/article/21989933",
-  "https://www.israelhayom.co.il/forreal/global/article/21990542",
-  "https://www.israelhayom.co.il/news/politics/article/21990550",
-  "https://www.israelhayom.co.il/culture/music/article/21990316",
-  "https://www.israelhayom.co.il/culture/films/article/21989484",
-  "https://www.israelhayom.co.il/news/local/article/21990806",
-  "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/21990669",
-  "https://www.israelhayom.co.il/maariv-lanoar/teen-magazine/article/21990668",
-  "https://www.israelhayom.co.il/food/food-news/article/21990191",
-  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/21990747",
   "https://www.israelhayom.co.il/news/defense/article/21990445",
   "https://www.israelhayom.co.il/business/article/21991002",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/21991081",
@@ -10503,7 +10492,18 @@
   "https://www.israelhayom.co.il/culture/tv/article/22084852",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22084803",
   "https://www.israelhayom.co.il/news/defense/article/22084951",
-  "https://www.israelhayom.co.il/news/politics/article/22085063"
+  "https://www.israelhayom.co.il/news/politics/article/22085063",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22084963",
+  "https://www.israelhayom.co.il/culture/music/article/22085081",
+  "https://www.israelhayom.co.il/culture/music/article/22084888",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22085137",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22085181",
+  "https://www.israelhayom.co.il/travel/aviation/article/22085135",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22085194",
+  "https://www.israelhayom.co.il/business/consumers/article/22084772",
+  "https://www.israelhayom.co.il/news/crime/article/22085291",
+  "https://www.israelhayom.co.il/news/politics/article/22085263",
+  "https://www.israelhayom.co.il/culture/music/article/22080327"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -11893,7 +11893,8 @@
   "1001567860",
   "1001567863",
   "1001567820",
-  "1001567864"
+  "1001567864",
+  "1001567867"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -14080,7 +14081,8 @@
   "2026-12-17 08:37 לאחר הפגיעה במוצב האו\"ם: מפקד פיקוד הצפון הורה לעצור ירי ארטילריה ומרגמות",
   "2026-12-17 08:46 השר ליברמן החליט: איילת שקד תמונה למנכ\"לית משרד הביטחון",
   "2026-12-17 09:16 מנסור עבאס מאשים את נתניהו באלימות בהפגנות הימין: \"האזרחים הערבים הם יעד כתוצאה מהסתה\"",
-  "2026-12-17 09:27 פורעים יהודים הציתו משאית וריססו גרפיטי על מקדש ביו\"ש; צה\"ל: \"פגיעה קשה במדינת ישראל\""
+  "2026-12-17 09:27 פורעים יהודים הציתו משאית וריססו גרפיטי על מקדש ביו\"ש; צה\"ל: \"פגיעה קשה במדינת ישראל\"",
+  "2026-12-17 10:03 לאחר מצוד בין-לאומי: חשוד במעורבות ברצח ביפו הוסגר לישראל ממולדובה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -16021,7 +16023,6 @@
   "https://www.wattan.net/ar/news/504434.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283398",
   "https://alquds.com/ar/posts/283399",
   "https://alquds.com/ar/posts/283400",
   "https://alquds.com/ar/posts/283402",
@@ -19020,7 +19021,8 @@
   "https://alquds.com/ar/posts/528657",
   "https://alquds.com/ar/posts/528658",
   "https://alquds.com/ar/posts/528659",
-  "https://alquds.com/ar/community/5357"
+  "https://alquds.com/ar/community/5357",
+  "https://alquds.com/ar/posts/528662"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796175510",
