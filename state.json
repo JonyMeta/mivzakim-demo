@@ -7420,7 +7420,6 @@
   "https://www.haaretz.co.il/gallery/music/classicalmusic/2026-12-17/ty-article/000001a2-7e59-d61b-a7ef-fe5bbb530000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/magazine/hashavua/article/21988159",
   "https://www.israelhayom.co.il/culture/music/article/21989371",
   "https://www.israelhayom.co.il/news/politics/article/21989105",
   "https://www.israelhayom.co.il/magazine/hashavua/article/21988918",
@@ -10419,7 +10418,8 @@
   "https://www.israelhayom.co.il/news/politics/article/21817982",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22084272",
   "https://www.israelhayom.co.il/news/world-news/usa/article/21743021",
-  "https://www.israelhayom.co.il/culture/tv/article/22080734"
+  "https://www.israelhayom.co.il/culture/tv/article/22080734",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/21738476"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -22403,7 +22403,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/top-generals-promotion-is-derailed-by-senate-amid-iran-war-fallout-officials-say/",
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
