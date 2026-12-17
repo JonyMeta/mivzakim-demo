@@ -7593,19 +7593,6 @@
   "https://www.haaretz.co.il/news/law/2026-12-17/ty-article/000001a2-83bc-df23-afba-dbfc5af40000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/lifestyle/design/article/21993292",
-  "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/21993232",
-  "https://www.israelhayom.co.il/sport/offside/article/21993415",
-  "https://www.israelhayom.co.il/sport/offside/article/21993179",
-  "https://www.israelhayom.co.il/magazine/hashavua/article/21985357",
-  "https://www.israelhayom.co.il/food/food-news/article/21993235",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/21993308",
-  "https://www.israelhayom.co.il/culture/tv/article/21992948",
-  "https://www.israelhayom.co.il/mumlazim/article/21993750",
-  "https://www.israelhayom.co.il/mumlazim/article/21993747",
-  "https://www.israelhayom.co.il/mumlazim/article/21993742",
-  "https://www.israelhayom.co.il/magazine/hashavua/article/21992451",
-  "https://www.israelhayom.co.il/magazine/hashavua/article/21990144",
   "https://www.israelhayom.co.il/tech/tech-news/article/21993669",
   "https://www.israelhayom.co.il/travel/tourism-news/article/21993694",
   "https://www.israelhayom.co.il/magazine/hashavua/article/21990576",
@@ -10592,7 +10579,20 @@
   "https://www.israelhayom.co.il/forreal/localy/article/22087322",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22087253",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22087287",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22087398"
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22087398",
+  "https://www.israelhayom.co.il/news/crime/article/22087589",
+  "https://www.israelhayom.co.il/tech/space/article/22087038",
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22087374",
+  "https://www.israelhayom.co.il/news/crime/article/22087404",
+  "https://www.israelhayom.co.il/news/politics/article/22087329",
+  "https://www.israelhayom.co.il/food/recommendations/article/22060719",
+  "https://www.israelhayom.co.il/magazine/hashavua/article/22085576",
+  "https://www.israelhayom.co.il/food/food-news/article/22087646",
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22080987",
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22073549",
+  "https://www.israelhayom.co.il/news/politics/article/22087810",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22086654",
+  "https://www.israelhayom.co.il/magazine/hashavua/article/22082066"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -11246,7 +11246,8 @@
   "https://www.jpost.com/israel-news/crime-in-israel/article-918518",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918524",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918531",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918532"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918532",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918537"
  ],
  "globes": [
   "1001565252",
@@ -16187,7 +16188,9 @@
   "https://www.wattan.net/ar/news/504453.html",
   "https://www.wattan.net/ar/news/504454.html",
   "https://www.wattan.net/ar/news/504455.html",
-  "https://www.wattan.net/ar/news/504456.html"
+  "https://www.wattan.net/ar/news/504456.html",
+  "https://www.wattan.net/ar/news/504458.html",
+  "https://www.wattan.net/ar/news/504459.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/283529",
@@ -22768,5 +22771,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/top-generals-promotion-is-derailed-by-senate-amid-iran-war-fallout-officials-say/",
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
