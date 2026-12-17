@@ -7780,11 +7780,6 @@
   "https://www.haaretz.co.il/sport/basketball/2026-12-17/ty-article/000001a2-858a-d04e-adbf-c59b11040000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/other-sports/article/21997539",
-  "https://www.israelhayom.co.il/forreal/localy/article/21997446",
-  "https://www.israelhayom.co.il/culture/tv/article/21997647",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/21997649",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/21997707",
   "https://www.israelhayom.co.il/magazine/hashavua/article/21994696",
   "https://www.israelhayom.co.il/news/world-news/europe/article/21997694",
   "https://www.israelhayom.co.il/sport/world-soccer/article/21997795",
@@ -10779,7 +10774,12 @@
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22091895",
   "https://www.israelhayom.co.il/forreal/localy/article/22092023",
   "https://www.israelhayom.co.il/news/local/article/22092048",
-  "https://www.israelhayom.co.il/news/geopolitics/article/22091940"
+  "https://www.israelhayom.co.il/news/geopolitics/article/22091940",
+  "https://www.israelhayom.co.il/news/politics/article/22092150",
+  "https://www.israelhayom.co.il/news/geopolitics/article/22092157",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22092167",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22092183",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22092102"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16522,7 +16522,6 @@
   "https://www.wattan.net/ar/news/504508.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283821",
   "https://alquds.com/ar/posts/283823",
   "https://alquds.com/ar/posts/283824",
   "https://alquds.com/ar/posts/283822",
@@ -19521,7 +19520,8 @@
   "https://alquds.com/ar/posts/529042",
   "https://alquds.com/ar/posts/529043",
   "https://alquds.com/ar/posts/529046",
-  "https://alquds.com/ar/community/5372"
+  "https://alquds.com/ar/community/5372",
+  "https://alquds.com/ar/posts/529047"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796221619",
