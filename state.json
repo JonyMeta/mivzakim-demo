@@ -2952,7 +2952,8 @@
   "https://www.timesofisrael.com/liveblog_entry/top-general-experts-to-probe-lethal-strike-on-un-base/",
   "https://www.timesofisrael.com/liveblog_entry/police-hand-state-attorney-evidence-that-otzma-yehudit-mk-and-official-attacked-cops-in-october-riot/",
   "https://www.timesofisrael.com/liveblog_entry/man-killed-teen-wounded-in-northern-israel-shooting/",
-  "https://www.timesofisrael.com/liveblog_entry/extradited-mobster-hiya-charged-over-attempted-hit-on-rival/"
+  "https://www.timesofisrael.com/liveblog_entry/extradited-mobster-hiya-charged-over-attempted-hit-on-rival/",
+  "https://www.timesofisrael.com/liveblog_entry/iran-says-tankers-in-hormuz-on-fire-after-attempting-to-skirt-closure/"
  ],
  "maariv": [
   "1393456",
@@ -4280,7 +4281,9 @@
   "1399713",
   "1399718",
   "1399721",
-  "1399722"
+  "1399722",
+  "1399741",
+  "1399743"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -13262,7 +13265,10 @@
   "https://www.calcalist.co.il/local_news/article/rjw411b1111xg",
   "https://www.calcalist.co.il/style/article/h13bebwwxe",
   "https://www.calcalist.co.il/local_news/article/r1rxhhz11mg",
-  "https://www.calcalist.co.il/local_news/article/bjp19rwzmg"
+  "https://www.calcalist.co.il/local_news/article/bjp19rwzmg",
+  "https://www.calcalist.co.il/calcalistech/article/h10p0b11bxl",
+  "https://www.calcalist.co.il/local_news/article/hycnpq11w7g",
+  "https://www.calcalistech.com/ctechnews/article/p3s862m89"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -14219,7 +14225,8 @@
   "2026-12-17 12:46 הרמטכ\"ל הקים ועדת חקירה לתקרית הירי בשוגג בסוריה, בראשות רמ\"ט פיקוד מרכז, תא\"ל גדי דרור",
   "2026-12-17 13:00 גובשה תשתית ראייתית נגד ח\"כ יצחק קרויזר ומנכ\"ל עוצמה יהודית בגין תקיפת שוטרים",
   "2026-12-17 13:04 בצל הטרור היהודי ביו\"ש: שר הביטחון ליברמן כינס דיון על צווי המעצר המנהליים",
-  "2026-12-17 12:13 חשד לרצח: בן 58 נורה למוות בסכנין, בן 19 במצב קשה"
+  "2026-12-17 12:13 חשד לרצח: בן 58 נורה למוות בסכנין, בן 19 במצב קשה",
+  "2026-12-17 09:27 פורעים יהודים הציתו משאית וריססו גרפיטי על מסגד ביו\"ש; צה\"ל: \"פגיעה קשה במדינת ישראל\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -14992,7 +14999,8 @@
   "https://www.sadanews.ps/news/362611.html",
   "https://www.sadanews.ps/news/362615.html",
   "https://www.sadanews.ps/news/362619.html",
-  "https://www.sadanews.ps/news/362623.html"
+  "https://www.sadanews.ps/news/362623.html",
+  "https://www.sadanews.ps/news/362635.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -19195,12 +19203,6 @@
   "https://alquds.com/ar/posts/528791"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796206481",
-  "https://www.aljazeera.net/?t=1796210401",
-  "https://www.aljazeera.net/?t=1796204534",
-  "https://www.aljazeera.net/?t=1796109602",
-  "https://www.aljazeera.net/?t=1796203251",
-  "https://www.aljazeera.net/?t=1796208662",
   "https://www.aljazeera.net/?t=1796209620",
   "https://www.aljazeera.net/?t=1796202937",
   "https://www.aljazeera.net/?t=1796206885",
@@ -22194,7 +22196,13 @@
   "https://www.aljazeera.net/?t=1797494941",
   "https://www.aljazeera.net/?t=1797418574",
   "https://www.aljazeera.net/?t=1797504007",
-  "https://www.aljazeera.net/?t=1797499403"
+  "https://www.aljazeera.net/?t=1797499403",
+  "https://www.aljazeera.net/?t=1794225351",
+  "https://www.aljazeera.net/?t=1797495114",
+  "https://www.aljazeera.net/?t=1797503167",
+  "https://www.aljazeera.net/?t=1797504310",
+  "https://www.aljazeera.net/?t=1797452677",
+  "https://www.aljazeera.net/?t=1797497139"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -22771,7 +22779,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/top-generals-promotion-is-derailed-by-senate-amid-iran-war-fallout-officials-say/",
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
