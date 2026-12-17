@@ -1670,7 +1670,8 @@
   "https://www.ynet.co.il/news/article/syrjuuw11ql",
   "https://www.ynet.co.il/news/article/bjw4wv11zmg",
   "https://www.ynet.co.il/news/article/hkamswzwmx",
-  "https://www.ynet.co.il/news/article/rj00h2dwbml"
+  "https://www.ynet.co.il/news/article/rj00h2dwbml",
+  "https://www.ynet.co.il/news/article/rk4ckobzmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4303,7 +4304,8 @@
   "1399741",
   "1399743",
   "1399745",
-  "1399756"
+  "1399756",
+  "1399794"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -13326,7 +13328,8 @@
   "https://www.calcalist.co.il/local_news/article/s1fwvv11wqg",
   "https://www.calcalist.co.il/local_news/article/rk885w11zxe",
   "https://www.calcalist.co.il/local_news/article/byupsvwzql",
-  "https://www.calcalistech.com/ctechnews/article/q8cziajt6"
+  "https://www.calcalistech.com/ctechnews/article/q8cziajt6",
+  "https://www.calcalist.co.il/market/article/gaexjumdx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -22855,7 +22858,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
