@@ -7584,7 +7584,9 @@
   "https://www.haaretz.co.il/food/cooking-for-shabbat/2026-12-17/ty-article-magazine/00000186-10f3-dce4-afaf-1cf702690000",
   "https://www.haaretz.co.il/news/politics/2026-12-17/ty-article/.premium/000001a2-805d-df23-afba-dafdfe680000",
   "https://www.haaretz.co.il/news/law/2026-12-17/ty-article/.premium/000001a2-8367-df23-afba-dbff13d30000",
-  "https://www.haaretz.co.il/news/law/2026-12-17/ty-article/000001a2-83c1-d04e-adbf-c3db3c840000"
+  "https://www.haaretz.co.il/news/law/2026-12-17/ty-article/000001a2-83c1-d04e-adbf-c3db3c840000",
+  "https://www.haaretz.co.il/gallery/cinema/movie-reviews/2026-12-17/ty-article-review/.premium/000001a2-8361-d69b-ada3-ebf3d7140000",
+  "https://www.haaretz.co.il/food/sandwiches/breads/2026-12-17/ty-article-recipe/.premium/000001a2-7f6e-d3e4-adb3-ffef177d0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/lifestyle/design/article/21993292",
@@ -13252,7 +13254,8 @@
   "https://www.calcalist.co.il/local_news/article/byvwi41111xl",
   "https://www.calcalist.co.il/real-estate/article/s1he1hz117e",
   "https://www.calcalist.co.il/local_news/article/skcxmhw117e",
-  "https://www.calcalist.co.il/local_news/article/rjw411b1111xg"
+  "https://www.calcalist.co.il/local_news/article/rjw411b1111xg",
+  "https://www.calcalist.co.il/style/article/h13bebwwxe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -14208,7 +14211,8 @@
   "2026-12-17 12:26 דובר צה\"ל: חיסלנו שני מפקדים בזרוע הצבאית של חמאס בתקיפות בנוסייראת ובח'אן יונס",
   "2026-12-17 12:46 הרמטכ\"ל הקים ועדת חקירה לתקרית הירי בשוגג בסוריה, בראשות רמ\"ט פיקוד מרכז, תא\"ל גדי דרור",
   "2026-12-17 13:00 גובשה תשתית ראייתית נגד ח\"כ יצחק קרויזר ומנכ\"ל עוצמה יהודית בגין תקיפת שוטרים",
-  "2026-12-17 13:04 בצל הטרור היהודי ביו\"ש: שר הביטחון ליברמן כינס דיון על צווי המעצר המנהליים"
+  "2026-12-17 13:04 בצל הטרור היהודי ביו\"ש: שר הביטחון ליברמן כינס דיון על צווי המעצר המנהליים",
+  "2026-12-17 12:13 חשד לרצח: בן 58 נורה למוות בסכנין, בן 19 במצב קשה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -14977,7 +14981,8 @@
   "https://www.sadanews.ps/news/362567.html",
   "https://www.sadanews.ps/news/362571.html",
   "https://www.sadanews.ps/news/362575.html",
-  "https://www.sadanews.ps/news/362607.html"
+  "https://www.sadanews.ps/news/362607.html",
+  "https://www.sadanews.ps/news/362611.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -16170,10 +16175,12 @@
   "https://www.wattan.net/ar/news/504445.html",
   "https://www.wattan.net/ar/news/504447.html",
   "https://www.wattan.net/ar/news/504452.html",
-  "https://www.wattan.net/ar/news/504453.html"
+  "https://www.wattan.net/ar/news/504453.html",
+  "https://www.wattan.net/ar/news/504454.html",
+  "https://www.wattan.net/ar/news/504455.html",
+  "https://www.wattan.net/ar/news/504456.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283525",
   "https://alquds.com/ar/posts/283527",
   "https://alquds.com/ar/posts/283528",
   "https://alquds.com/ar/posts/283529",
@@ -19172,7 +19179,8 @@
   "https://alquds.com/ar/posts/528783",
   "https://alquds.com/ar/posts/528786",
   "https://alquds.com/ar/posts/528785",
-  "https://alquds.com/ar/posts/528784"
+  "https://alquds.com/ar/posts/528784",
+  "https://alquds.com/ar/posts/528787"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796201484",
