@@ -7828,8 +7828,6 @@
   "https://www.haaretz.co.il/news/picofweek/2026-12-18/ty-article-magazine/.premium/000001a2-840c-d2a0-a7f3-9fac280d0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/europe/article/21998598",
-  "https://www.israelhayom.co.il/culture/tv/article/21991335",
   "https://www.israelhayom.co.il/news/world-news/usa/article/21998636",
   "https://www.israelhayom.co.il/news/world-news/usa/article/21998643",
   "https://www.israelhayom.co.il/news/world-news/usa/article/21998673",
@@ -10827,7 +10825,9 @@
   "https://www.israelhayom.co.il/news/world-news/article/22092698",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22092717",
   "https://www.israelhayom.co.il/news/world-news/article/22092746",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22092758"
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22092758",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22086589",
+  "https://www.israelhayom.co.il/culture/books/article/22084981"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -19598,7 +19598,6 @@
   "https://alquds.com/ar/posts/529147"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796240432",
   "https://www.aljazeera.net/?t=1796244789",
   "https://www.aljazeera.net/?t=1796245988",
   "https://www.aljazeera.net/?t=1796236559",
@@ -22597,7 +22596,8 @@
   "https://www.aljazeera.net/?t=1797503570",
   "https://www.aljazeera.net/?t=1797550727",
   "https://www.aljazeera.net/?t=1797556975",
-  "https://www.aljazeera.net/?t=1797558873"
+  "https://www.aljazeera.net/?t=1797558873",
+  "https://www.aljazeera.net/?t=1797562737"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -23193,5 +23193,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
