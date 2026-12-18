@@ -3103,7 +3103,8 @@
   "https://www.timesofisrael.com/liveblog_entry/dozens-protest-outside-israeli-embassy-in-nepal-after-fatal-strike-on-peacekeepers-in-syria/",
   "https://www.timesofisrael.com/liveblog_entry/assault-on-israeli-democracy-golan-condemns-right-wing-rioters-who-attacked-journalists/",
   "https://www.timesofisrael.com/liveblog_entry/lapid-to-host-french-cypriot-foreign-ministers-next-week/",
-  "https://www.timesofisrael.com/liveblog_entry/security-arrangements-made-for-netanyahu-to-attend-tel-aviv-protest-on-saturday-night-report/"
+  "https://www.timesofisrael.com/liveblog_entry/security-arrangements-made-for-netanyahu-to-attend-tel-aviv-protest-on-saturday-night-report/",
+  "https://www.timesofisrael.com/liveblog_entry/nepals-foreign-minister-to-visit-israel-syria-after-fatal-idf-strike-on-un-peacekeepers/"
  ],
  "maariv": [
   "1393456",
@@ -4474,7 +4475,8 @@
   "1399958",
   "1399976",
   "1399977",
-  "1399983"
+  "1399983",
+  "1399986"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -7856,8 +7858,6 @@
   "https://www.haaretz.co.il/sport/nba/2026-12-18/ty-article/000001a2-87f5-dbce-a3e2-f7fd79ca0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/travel/tourism-news/article/21999235",
-  "https://www.israelhayom.co.il/news/law/article/21999246",
   "https://www.israelhayom.co.il/tech/space/article/21999165",
   "https://www.israelhayom.co.il/weather/article/21999280",
   "https://www.israelhayom.co.il/culture/music/article/21999253",
@@ -10855,7 +10855,9 @@
   "https://www.israelhayom.co.il/news/local/article/22093045",
   "https://www.israelhayom.co.il/sport/opinions-sport/article/22092904",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22093171",
-  "https://www.israelhayom.co.il/culture/books/article/22079349"
+  "https://www.israelhayom.co.il/culture/books/article/22079349",
+  "https://www.israelhayom.co.il/news/local/article/22093185",
+  "https://www.israelhayom.co.il/news/world-news/other/article/22093187"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -23284,8 +23286,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
