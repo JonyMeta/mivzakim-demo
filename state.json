@@ -3163,7 +3163,11 @@
   "https://www.timesofisrael.com/liveblog_entry/ny-health-aide-charged-with-hate-crime-for-allegedly-beating-elderly-jewish-client/",
   "https://www.timesofisrael.com/liveblog_entry/uk-says-new-israeli-govt-brings-sigh-of-relief-but-settler-sanctions-to-remain-in-place/",
   "https://www.timesofisrael.com/liveblog_entry/uk-aims-to-leverage-israeli-desire-for-new-envoy-in-london-to-reverse-netanyahu-era-downgrade-of-jerusalem-mission-to-palestinians/",
-  "https://www.timesofisrael.com/liveblog_entry/us-reportedly-weighing-sanctions-regime-aimed-at-dismantling-unrwa/"
+  "https://www.timesofisrael.com/liveblog_entry/us-reportedly-weighing-sanctions-regime-aimed-at-dismantling-unrwa/",
+  "https://www.timesofisrael.com/liveblog_entry/israel-reportedly-okays-gaza-entry-of-egyptians-tasked-with-building-uae-funded-pilot-housing-project/",
+  "https://www.timesofisrael.com/liveblog_entry/iraqi-pm-says-theres-no-place-for-armed-factions-all-fighters-to-come-under-state-authority/",
+  "https://www.timesofisrael.com/liveblog_entry/egypt-fm-says-he-discussed-resuming-us-iran-talks-with-pakistani-counterpart/",
+  "https://www.timesofisrael.com/liveblog_entry/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia-no-saudi-confirmation/"
  ],
  "maariv": [
   "1393456",
@@ -7952,7 +7956,6 @@
   "https://www.haaretz.co.il/gallery/music/2026-12-18/ty-article/.premium/000001a2-8952-dfdb-a7ba-8f7b434b0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/law/article/22000792",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22000938",
   "https://www.israelhayom.co.il/culture/tv/article/22000940",
   "https://www.israelhayom.co.il/food/recipes/article/21989722",
@@ -10951,7 +10954,8 @@
   "https://www.israelhayom.co.il/news/world-news/usa/article/22094899",
   "https://www.israelhayom.co.il/forreal/global/article/22094841",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22094728",
-  "https://www.israelhayom.co.il/tech/tech-news/article/22094948"
+  "https://www.israelhayom.co.il/tech/tech-news/article/22094948",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22094986"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15578,7 +15582,8 @@
   "https://www.sadanews.ps/news/362842.html",
   "https://www.sadanews.ps/news/362853.html",
   "https://www.sadanews.ps/business/362857.html",
-  "https://www.sadanews.ps/news/362861.html"
+  "https://www.sadanews.ps/news/362861.html",
+  "https://www.sadanews.ps/news/362872.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -16858,10 +16863,6 @@
   "https://www.wattan.net/ar/news/504543.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284153",
-  "https://alquds.com/ar/posts/284154",
-  "https://alquds.com/ar/posts/284159",
-  "https://alquds.com/ar/posts/284160",
   "https://alquds.com/ar/posts/284168",
   "https://alquds.com/ar/posts/284169",
   "https://alquds.com/ar/posts/284170",
@@ -19857,14 +19858,13 @@
   "https://alquds.com/ar/posts/529389",
   "https://alquds.com/ar/posts/529390",
   "https://alquds.com/ar/posts/529391",
-  "https://alquds.com/ar/posts/529392"
+  "https://alquds.com/ar/posts/529392",
+  "https://alquds.com/ar/posts/529394",
+  "https://alquds.com/ar/posts/529396",
+  "https://alquds.com/ar/posts/529395",
+  "https://alquds.com/ar/posts/529398"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796299649",
-  "https://www.aljazeera.net/?t=1796135192",
-  "https://www.aljazeera.net/?t=1796290148",
-  "https://www.aljazeera.net/?t=1796290736",
-  "https://www.aljazeera.net/?t=1796284428",
   "https://www.aljazeera.net/?t=1796286170",
   "https://www.aljazeera.net/?t=1796298023",
   "https://www.aljazeera.net/?t=1796288461",
@@ -22859,7 +22859,12 @@
   "https://www.aljazeera.net/?t=1797606076",
   "https://www.aljazeera.net/?t=1797606462",
   "https://www.aljazeera.net/?t=1797558014",
-  "https://www.aljazeera.net/?t=1797603645"
+  "https://www.aljazeera.net/?t=1797603645",
+  "https://www.aljazeera.net/?t=1797605327",
+  "https://www.aljazeera.net/?t=1797606411",
+  "https://www.aljazeera.net/?t=1797575823",
+  "https://www.aljazeera.net/?t=1797608907",
+  "https://www.aljazeera.net/?t=1797595948"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
