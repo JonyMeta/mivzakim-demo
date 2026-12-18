@@ -4557,7 +4557,8 @@
   "1400076",
   "1400083",
   "1400084",
-  "1400086"
+  "1400086",
+  "1400089"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -13753,7 +13754,8 @@
   "https://www.calcalist.co.il/local_news/article/h15sgqfbml",
   "https://www.calcalist.co.il/calcalistech/article/hktvp5fb7x",
   "https://www.calcalist.co.il/local_news/article/hj9rahgwql",
-  "https://www.calcalist.co.il/market/article/sjb0brfzxg"
+  "https://www.calcalist.co.il/market/article/sjb0brfzxg",
+  "https://www.calcalist.co.il/local_news/article/0h94twyoq"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -23460,5 +23462,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Jerusalem Post: no pude leer la fuente": 1
+ }
 }
