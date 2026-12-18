@@ -7977,7 +7977,8 @@
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-18/ty-article/000001a2-8a26-deb3-adbe-cee7d4e40000",
   "https://www.haaretz.co.il/sport/nba/2026-12-18/ty-article/000001a2-8a34-d92c-a9e3-dab724820000",
   "https://www.haaretz.co.il/news/politics/2026-12-18/ty-article/.premium/000001a2-8a11-deb3-adbe-ced53b820000",
-  "https://www.haaretz.co.il/sport/world-soccer/2026-12-18/ty-article/000001a2-8a42-d92c-a9e3-dac3e59d0000"
+  "https://www.haaretz.co.il/sport/world-soccer/2026-12-18/ty-article/000001a2-8a42-d92c-a9e3-dac3e59d0000",
+  "https://www.haaretz.co.il/news/politics/2026-12-18/ty-article/.premium/000001a2-89a0-de99-a1bb-8ff94aca0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/forreal/localy/article/22001060",
@@ -13790,7 +13791,8 @@
   "https://www.calcalist.co.il/market/article/sjb0brfzxg",
   "https://www.calcalist.co.il/local_news/article/0h94twyoq",
   "https://www.calcalist.co.il/local_news/article/skma0017zml",
-  "https://www.calcalist.co.il/calcalistech/article/rkrrsx711ml"
+  "https://www.calcalist.co.il/calcalistech/article/rkrrsx711ml",
+  "https://www.calcalist.co.il/world_news/article/hyudykqwqe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -16902,10 +16904,6 @@
   "https://www.wattan.net/ar/news/504549.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284205",
-  "https://alquds.com/ar/posts/284209",
-  "https://alquds.com/ar/posts/284208",
-  "https://alquds.com/ar/posts/284210",
   "https://alquds.com/ar/posts/284215",
   "https://alquds.com/ar/posts/284216",
   "https://alquds.com/ar/posts/284217",
@@ -19901,7 +19899,11 @@
   "https://alquds.com/ar/posts/529450",
   "https://alquds.com/ar/posts/529451",
   "https://alquds.com/ar/posts/529452",
-  "https://alquds.com/ar/posts/529453"
+  "https://alquds.com/ar/posts/529453",
+  "https://alquds.com/ar/posts/529454",
+  "https://alquds.com/ar/posts/529455",
+  "https://alquds.com/ar/posts/529456",
+  "https://alquds.com/ar/posts/529457"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796301739",
@@ -23369,7 +23371,8 @@
   "https://www.cnn.com/2026/12/17/middleeast/israel-gadi-eisenkot-government-foreign-relations-intl",
   "https://www.cnn.com/2026/12/17/middleeast/israel-crackdown-extremist-settlers-west-bank-latam-intl",
   "https://www.cnn.com/2026/12/17/world/video/air-force-officer-says-missile-strike-on-iran-school-led-him-to-become-first-known-conscientious-objector-to-iran-war-lead",
-  "https://www.cnn.com/2026/12/18/politics/trump-gaza-team-oval-office-hillary-clinton"
+  "https://www.cnn.com/2026/12/18/politics/trump-gaza-team-oval-office-hillary-clinton",
+  "https://www.cnn.com/2026/12/18/tv/video/george-piro-interrogation-saddam-hussein-amanpour"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
@@ -23510,5 +23513,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
