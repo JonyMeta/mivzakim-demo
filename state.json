@@ -7893,7 +7893,6 @@
   "https://www.haaretz.co.il/sport/other/2026-12-18/ty-article-magazine/.premium/000001a2-85ad-d91a-a1ff-b5bd3e8b0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/tech/space/article/21999802",
   "https://www.israelhayom.co.il/sport/world-soccer/article/21999936",
   "https://www.israelhayom.co.il/tech/apps/article/21999946",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22000031",
@@ -10892,7 +10891,8 @@
   "https://www.israelhayom.co.il/sport/other-sports/tennis/article/22086629",
   "https://www.israelhayom.co.il/travel/aviation/article/22093758",
   "https://www.israelhayom.co.il/culture/books/article/22079164",
-  "https://www.israelhayom.co.il/news/defense/article/22093680"
+  "https://www.israelhayom.co.il/news/defense/article/22093680",
+  "https://www.israelhayom.co.il/news/local/article/22093779"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16744,9 +16744,6 @@
   "https://www.wattan.net/ar/news/504530.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284013",
-  "https://alquds.com/ar/posts/284012",
-  "https://alquds.com/ar/posts/284014",
   "https://alquds.com/ar/posts/284015",
   "https://alquds.com/ar/posts/284017",
   "https://alquds.com/ar/posts/284016",
@@ -19743,7 +19740,10 @@
   "https://alquds.com/ar/posts/529262",
   "https://alquds.com/ar/posts/529264",
   "https://alquds.com/ar/posts/529265",
-  "https://alquds.com/ar/posts/529266"
+  "https://alquds.com/ar/posts/529266",
+  "https://alquds.com/ar/posts/529267",
+  "https://alquds.com/ar/posts/529268",
+  "https://alquds.com/ar/posts/529269"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796251834",
@@ -23347,7 +23347,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
