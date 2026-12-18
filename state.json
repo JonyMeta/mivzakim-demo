@@ -1746,7 +1746,8 @@
   "https://www.ynet.co.il/news/article/hyakquz11mx",
   "https://www.ynet.co.il/news/article/sku1lifzxe",
   "https://www.ynet.co.il/news/article/b1bnclzbqx",
-  "https://www.ynet.co.il/news/article/sjrs1pmzqx"
+  "https://www.ynet.co.il/news/article/sjrs1pmzqx",
+  "https://www.ynet.co.il/news/article/skugw8zwxe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3097,7 +3098,8 @@
   "https://www.timesofisrael.com/liveblog_entry/israeli-nba-player-deni-avdija-stars-in-trail-blazers-108-100-win-over-pacers/",
   "https://www.timesofisrael.com/liveblog_entry/defense-ministry-conducts-pre-planned-rocket-propulsion-system-test-in-central-israel/",
   "https://www.timesofisrael.com/liveblog_entry/dozens-protest-outside-israeli-embassy-in-nepal-after-fatal-strike-on-peacekeepers-in-syria/",
-  "https://www.timesofisrael.com/liveblog_entry/assault-on-israeli-democracy-golan-condemns-right-wing-rioters-who-attacked-journalists/"
+  "https://www.timesofisrael.com/liveblog_entry/assault-on-israeli-democracy-golan-condemns-right-wing-rioters-who-attacked-journalists/",
+  "https://www.timesofisrael.com/liveblog_entry/lapid-to-host-french-cypriot-foreign-ministers-next-week/"
  ],
  "maariv": [
   "1393456",
@@ -19675,8 +19677,6 @@
   "https://alquds.com/ar/community/5382"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796254138",
-  "https://www.aljazeera.net/?t=1796249524",
   "https://www.aljazeera.net/?t=1796258221",
   "https://www.aljazeera.net/?t=1796262798",
   "https://www.aljazeera.net/?t=1796261887",
@@ -22674,7 +22674,9 @@
   "https://www.aljazeera.net/?t=1797571571",
   "https://www.aljazeera.net/?t=1797533089",
   "https://www.aljazeera.net/?t=1797499778",
-  "https://www.aljazeera.net/?t=1797536773"
+  "https://www.aljazeera.net/?t=1797536773",
+  "https://www.aljazeera.net/?t=1797344188",
+  "https://www.aljazeera.net/?t=1797536347"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -23271,8 +23273,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
