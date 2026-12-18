@@ -3102,7 +3102,8 @@
   "https://www.timesofisrael.com/liveblog_entry/defense-ministry-conducts-pre-planned-rocket-propulsion-system-test-in-central-israel/",
   "https://www.timesofisrael.com/liveblog_entry/dozens-protest-outside-israeli-embassy-in-nepal-after-fatal-strike-on-peacekeepers-in-syria/",
   "https://www.timesofisrael.com/liveblog_entry/assault-on-israeli-democracy-golan-condemns-right-wing-rioters-who-attacked-journalists/",
-  "https://www.timesofisrael.com/liveblog_entry/lapid-to-host-french-cypriot-foreign-ministers-next-week/"
+  "https://www.timesofisrael.com/liveblog_entry/lapid-to-host-french-cypriot-foreign-ministers-next-week/",
+  "https://www.timesofisrael.com/liveblog_entry/security-arrangements-made-for-netanyahu-to-attend-tel-aviv-protest-on-saturday-night-report/"
  ],
  "maariv": [
   "1393456",
@@ -7851,7 +7852,8 @@
   "https://www.haaretz.co.il/news/picofweek/2026-12-18/ty-article-magazine/.premium/000001a2-840c-d2a0-a7f3-9fac280d0000",
   "https://www.haaretz.co.il/sport/basketball/2026-12-18/ty-article/000001a2-87c8-d329-a1a6-bfca9f820000",
   "https://www.haaretz.co.il/news/politics/2026-12-18/ty-article/000001a2-87d9-de99-a1bb-87f9fbea0000",
-  "https://www.haaretz.co.il/sport/nba/2026-12-18/ty-article/000001a2-87da-dbce-a3e2-f7fe63c60000"
+  "https://www.haaretz.co.il/sport/nba/2026-12-18/ty-article/000001a2-87da-dbce-a3e2-f7fe63c60000",
+  "https://www.haaretz.co.il/sport/nba/2026-12-18/ty-article/000001a2-87f5-dbce-a3e2-f7fd79ca0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/travel/tourism-news/article/21999235",
@@ -15420,7 +15422,9 @@
   "https://www.sadanews.ps/news/362762.html",
   "https://www.sadanews.ps/news/362766.html",
   "https://www.sadanews.ps/news/362770.html",
-  "https://www.sadanews.ps/news/362774.html"
+  "https://www.sadanews.ps/news/362774.html",
+  "https://www.sadanews.ps/news/362778.html",
+  "https://www.sadanews.ps/news/362782.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -16682,9 +16686,6 @@
   "https://www.wattan.net/ar/news/504525.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283949",
-  "https://alquds.com/ar/posts/283950",
-  "https://alquds.com/ar/posts/283951",
   "https://alquds.com/ar/posts/283952",
   "https://alquds.com/ar/posts/283953",
   "https://alquds.com/ar/posts/283954",
@@ -19681,7 +19682,10 @@
   "https://alquds.com/ar/community/5382",
   "https://alquds.com/ar/posts/529192",
   "https://alquds.com/ar/posts/529194",
-  "https://alquds.com/ar/posts/529196"
+  "https://alquds.com/ar/posts/529196",
+  "https://alquds.com/ar/posts/529197",
+  "https://alquds.com/ar/posts/529199",
+  "https://alquds.com/ar/posts/529200"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796262798",
@@ -23280,5 +23284,8 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
