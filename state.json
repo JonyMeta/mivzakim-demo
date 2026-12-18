@@ -7968,7 +7968,6 @@
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-18/ty-article/000001a2-8a26-deb3-adbe-cee7d4e40000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/tv/article/22000940",
   "https://www.israelhayom.co.il/food/recipes/article/21989722",
   "https://www.israelhayom.co.il/lifestyle/fashion/article/22000946",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22001158",
@@ -10967,7 +10966,8 @@
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22094728",
   "https://www.israelhayom.co.il/tech/tech-news/article/22094948",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22094986",
-  "https://www.israelhayom.co.il/news/local/article/22095013"
+  "https://www.israelhayom.co.il/news/local/article/22095013",
+  "https://www.israelhayom.co.il/culture/music/article/22095022"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16879,10 +16879,10 @@
   "https://www.wattan.net/ar/news/504542.html",
   "https://www.wattan.net/ar/news/504543.html",
   "https://www.wattan.net/ar/news/504544.html",
-  "https://www.wattan.net/ar/news/504545.html"
+  "https://www.wattan.net/ar/news/504545.html",
+  "https://www.wattan.net/ar/news/504546.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284179",
   "https://alquds.com/ar/posts/284180",
   "https://alquds.com/ar/posts/284181",
   "https://alquds.com/ar/community/5126",
@@ -19881,7 +19881,8 @@
   "https://alquds.com/ar/posts/529415",
   "https://alquds.com/ar/posts/529416",
   "https://alquds.com/ar/posts/529417",
-  "https://alquds.com/ar/posts/529418"
+  "https://alquds.com/ar/posts/529418",
+  "https://alquds.com/ar/posts/529419"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796289932",
@@ -23489,6 +23490,6 @@
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Calcalist: no pude leer la fuente": 1
  }
 }
