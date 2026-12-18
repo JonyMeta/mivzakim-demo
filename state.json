@@ -16912,11 +16912,11 @@
   "https://www.wattan.net/ar/news/504551.html",
   "https://www.wattan.net/ar/news/504552.html",
   "https://www.wattan.net/ar/news/504553.html",
-  "https://www.wattan.net/ar/news/504554.html"
+  "https://www.wattan.net/ar/news/504554.html",
+  "https://www.wattan.net/ar/news/504555.html",
+  "https://www.wattan.net/ar/news/504556.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284268",
-  "https://alquds.com/ar/posts/284270",
   "https://alquds.com/ar/posts/284271",
   "https://alquds.com/ar/posts/284269",
   "https://alquds.com/ar/posts/284274",
@@ -19914,7 +19914,9 @@
   "https://alquds.com/ar/posts/529478",
   "https://alquds.com/ar/posts/529479",
   "https://alquds.com/ar/posts/529480",
-  "https://alquds.com/ar/posts/529481"
+  "https://alquds.com/ar/posts/529481",
+  "https://alquds.com/ar/posts/529484",
+  "https://alquds.com/ar/posts/529485"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796136900",
@@ -23474,7 +23476,8 @@
   "https://www.wsj.com/world/middle-east/saudi-owned-vessel-sinks-after-being-attacked-off-east-africa-ba2e507b",
   "https://www.wsj.com/world/middle-east/the-u-n-is-about-to-be-leaderless-reflecting-its-broader-paralysis-0130d323",
   "https://www.wsj.com/world/middle-east/a-gas-crisis-is-keeping-schools-closed-and-turning-lights-out-in-iran-94d11ddd",
-  "https://www.wsj.com/world/middle-east/dubai-is-going-to-extremes-to-get-christmas-trees-and-turkeys-in-wartime-a4449568"
+  "https://www.wsj.com/world/middle-east/dubai-is-going-to-extremes-to-get-christmas-trees-and-turkeys-in-wartime-a4449568",
+  "https://www.wsj.com/business/biggest-news-stories-2026-artificial-intelligence-iran-war-ee625352"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
@@ -23525,7 +23528,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2
- }
+ "_racha": {}
 }
