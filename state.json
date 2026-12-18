@@ -3085,7 +3085,8 @@
   "https://www.timesofisrael.com/liveblog_entry/police-say-haredi-rioters-damage-light-rail-infrastructure-set-fire-to-stations-in-jerusalem/",
   "https://www.timesofisrael.com/liveblog_entry/australian-jews-face-significant-and-continuing-threat-after-bondi-shooting-antisemitism-probe-finds/",
   "https://www.timesofisrael.com/liveblog_entry/australian-pm-says-probe-shows-scale-of-antisemitism-in-country-vows-to-adopt-recommendations/",
-  "https://www.timesofisrael.com/liveblog_entry/israeli-nba-player-deni-avdija-stars-in-trail-blazers-108-100-win-over-pacers/"
+  "https://www.timesofisrael.com/liveblog_entry/israeli-nba-player-deni-avdija-stars-in-trail-blazers-108-100-win-over-pacers/",
+  "https://www.timesofisrael.com/liveblog_entry/defense-ministry-conducts-pre-planned-rocket-propulsion-system-test-in-central-israel/"
  ],
  "maariv": [
   "1393456",
@@ -7831,9 +7832,6 @@
   "https://www.haaretz.co.il/news/picofweek/2026-12-18/ty-article-magazine/.premium/000001a2-840c-d2a0-a7f3-9fac280d0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/usa/article/21998636",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/21998643",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/21998673",
   "https://www.israelhayom.co.il/magazine/shishabat/article/21994614",
   "https://www.israelhayom.co.il/magazine/hashavua/article/21994720",
   "https://www.israelhayom.co.il/travel/travel-in-israel/article/21958336",
@@ -10830,7 +10828,10 @@
   "https://www.israelhayom.co.il/news/world-news/article/22092746",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22092758",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22086589",
-  "https://www.israelhayom.co.il/culture/books/article/22084981"
+  "https://www.israelhayom.co.il/culture/books/article/22084981",
+  "https://www.israelhayom.co.il/food/restaurant-reviews/article/22069101",
+  "https://www.israelhayom.co.il/forreal/paparazzi/article/22092783",
+  "https://www.israelhayom.co.il/news/world-news/article/22092788"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16612,7 +16613,6 @@
   "https://www.wattan.net/ar/news/504515.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283923",
   "https://alquds.com/ar/posts/283922",
   "https://alquds.com/ar/community/5112",
   "https://alquds.com/ar/posts/283926",
@@ -19611,10 +19611,10 @@
   "https://alquds.com/ar/posts/529157",
   "https://alquds.com/ar/posts/529158",
   "https://alquds.com/ar/posts/529159",
-  "https://alquds.com/ar/posts/529161"
+  "https://alquds.com/ar/posts/529161",
+  "https://alquds.com/ar/community/5379"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796245988",
   "https://www.aljazeera.net/?t=1796236559",
   "https://www.aljazeera.net/?t=1796229643",
   "https://www.aljazeera.net/?t=1796129412",
@@ -22613,7 +22613,8 @@
   "https://www.aljazeera.net/?t=1797556975",
   "https://www.aljazeera.net/?t=1797558873",
   "https://www.aljazeera.net/?t=1797562737",
-  "https://www.aljazeera.net/?t=1797492395"
+  "https://www.aljazeera.net/?t=1797492395",
+  "https://www.aljazeera.net/?t=1797549816"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -23210,7 +23211,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
