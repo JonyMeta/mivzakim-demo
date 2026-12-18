@@ -7964,7 +7964,8 @@
   "https://www.haaretz.co.il/news/politics/2026-12-18/ty-article/.premium/000001a2-87d9-de99-a1bb-87f9fbea0000",
   "https://www.haaretz.co.il/news/politics/2026-12-18/ty-article/.premium/000001a2-88f5-deb3-adbe-ccf505830000",
   "https://www.haaretz.co.il/gallery/music/2026-12-18/ty-article/.premium/000001a2-8952-dfdb-a7ba-8f7b434b0000",
-  "https://www.haaretz.co.il/news/politics/2026-12-18/ty-article/.premium/000001a2-89bb-deb3-adbe-cdff52f20000"
+  "https://www.haaretz.co.il/news/politics/2026-12-18/ty-article/.premium/000001a2-89bb-deb3-adbe-cdff52f20000",
+  "https://www.haaretz.co.il/sport/world-soccer/2026-12-18/ty-article/000001a2-8a26-deb3-adbe-cee7d4e40000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/culture/tv/article/22000940",
@@ -19883,11 +19884,6 @@
   "https://alquds.com/ar/posts/529418"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796127588",
-  "https://www.aljazeera.net/?t=1796298998",
-  "https://www.aljazeera.net/?t=1796296284",
-  "https://www.aljazeera.net/?t=1796292566",
-  "https://www.aljazeera.net/?t=1796295121",
   "https://www.aljazeera.net/?t=1796289932",
   "https://www.aljazeera.net/?t=1796293735",
   "https://www.aljazeera.net/?t=1796304185",
@@ -22882,7 +22878,12 @@
   "https://www.aljazeera.net/?t=1797610982",
   "https://www.aljazeera.net/?t=1797609444",
   "https://www.aljazeera.net/?t=1797612661",
-  "https://www.aljazeera.net/?t=1797531938"
+  "https://www.aljazeera.net/?t=1797531938",
+  "https://www.aljazeera.net/?t=1797586207",
+  "https://www.aljazeera.net/?p=10276567",
+  "https://www.aljazeera.net/?t=1797599665",
+  "https://www.aljazeera.net/?t=1797572736",
+  "https://www.aljazeera.net/?t=1797583530"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -23487,5 +23488,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
