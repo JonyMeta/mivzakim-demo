@@ -7843,8 +7843,6 @@
   "https://www.haaretz.co.il/sport/nba/2026-12-18/ty-article/000001a2-87da-dbce-a3e2-f7fe63c60000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/tv/article/21999070",
-  "https://www.israelhayom.co.il/tech/tech-news/article/21999039",
   "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/21999135",
   "https://www.israelhayom.co.il/news/world-news/europe/article/21999143",
   "https://www.israelhayom.co.il/culture/tv/article/21999182",
@@ -10842,7 +10840,9 @@
   "https://www.israelhayom.co.il/sport/world-soccer/article/22067758",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22092850",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22092949",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22092591"
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22092591",
+  "https://www.israelhayom.co.il/sport/article/22092984",
+  "https://www.israelhayom.co.il/news/local/article/22093013"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15402,7 +15402,9 @@
   "https://www.sadanews.ps/news/362750.html",
   "https://www.sadanews.ps/news/362754.html",
   "https://www.sadanews.ps/news/362758.html",
-  "https://www.sadanews.ps/news/362762.html"
+  "https://www.sadanews.ps/news/362762.html",
+  "https://www.sadanews.ps/news/362766.html",
+  "https://www.sadanews.ps/news/362770.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -23261,6 +23263,6 @@
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2
  }
 }
