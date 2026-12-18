@@ -7833,9 +7833,6 @@
   "https://www.haaretz.co.il/news/picofweek/2026-12-18/ty-article-magazine/.premium/000001a2-840c-d2a0-a7f3-9fac280d0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/travel/travel-in-israel/article/21958336",
-  "https://www.israelhayom.co.il/news/local/article/21998883",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/21998858",
   "https://www.israelhayom.co.il/news/crime/article/21998946",
   "https://www.israelhayom.co.il/news/world-news/usa/article/21999077",
   "https://www.israelhayom.co.il/culture/tv/article/21999070",
@@ -10832,7 +10829,10 @@
   "https://www.israelhayom.co.il/forreal/paparazzi/article/22092783",
   "https://www.israelhayom.co.il/news/world-news/article/22092788",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22092801",
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/22086669"
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22086669",
+  "https://www.israelhayom.co.il/news/defense/article/22092852",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22067758",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22092850"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16629,10 +16629,10 @@
   "https://www.wattan.net/ar/news/504517.html",
   "https://www.wattan.net/ar/news/504518.html",
   "https://www.wattan.net/ar/news/504519.html",
-  "https://www.wattan.net/ar/news/504520.html"
+  "https://www.wattan.net/ar/news/504520.html",
+  "https://www.wattan.net/ar/news/504521.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283926",
   "https://alquds.com/ar/posts/283927",
   "https://alquds.com/ar/posts/283928",
   "https://alquds.com/ar/posts/283931",
@@ -19631,7 +19631,8 @@
   "https://alquds.com/ar/posts/529161",
   "https://alquds.com/ar/community/5379",
   "https://alquds.com/ar/posts/529167",
-  "https://alquds.com/ar/posts/529169"
+  "https://alquds.com/ar/posts/529169",
+  "https://alquds.com/ar/posts/529171"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796250534",
