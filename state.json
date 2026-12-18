@@ -7810,8 +7810,6 @@
   "https://www.haaretz.co.il/news/dailynews/2026-12-18/ty-article-live/000001a2-8623-d91a-a1ff-b637aa3a0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/21998313",
-  "https://www.israelhayom.co.il/travel/tourism-news/article/21998455",
   "https://www.israelhayom.co.il/sport/world-soccer/article/21998492",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/21998515",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/21998573",
@@ -10809,7 +10807,9 @@
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22091570",
   "https://www.israelhayom.co.il/weather/article/22092532",
   "https://www.israelhayom.co.il/news/local/article/22092606",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22092584"
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22092584",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22092668",
+  "https://www.israelhayom.co.il/culture/tv/article/22088326"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -23166,7 +23166,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 2
- }
+ "_racha": {}
 }
