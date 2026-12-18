@@ -13611,7 +13611,8 @@
   "https://www.calcalist.co.il/world_news/article/s1gbabz11qx",
   "https://www.calcalist.co.il/calcalistech/article/sjwwruwbqx",
   "https://www.calcalist.co.il/market/article/mqdws85wr",
-  "https://www.calcalist.co.il/local_news/article/hyqbs11gw7l"
+  "https://www.calcalist.co.il/local_news/article/hyqbs11gw7l",
+  "https://www.calcalist.co.il/market/article/bj4bulg11ml"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -23262,7 +23263,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2
- }
+ "_racha": {}
 }
