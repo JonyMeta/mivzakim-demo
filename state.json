@@ -13574,7 +13574,12 @@
   "https://www.calcalist.co.il/local_news/article/byj5eszbmx",
   "https://www.calcalist.co.il/market/article/hj8wxobbqx",
   "https://www.calcalist.co.il/local_news/article/rj3khhbbme",
-  "https://www.calcalist.co.il/market/article/h1irii1111me"
+  "https://www.calcalist.co.il/market/article/h1irii1111me",
+  "https://www.calcalist.co.il/local_news/article/bklztfclme",
+  "https://www.calcalist.co.il/calcalistech/article/syfijzwwxx",
+  "https://www.calcalist.co.il/local_news/car/article/bjets3reqg",
+  "https://www.calcalist.co.il/local_news/article/rypz2vbwxx",
+  "https://www.calcalist.co.il/calcalistech/article/hy004gllwql"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -16596,11 +16601,10 @@
   "https://www.wattan.net/ar/news/504511.html",
   "https://www.wattan.net/ar/news/504512.html",
   "https://www.wattan.net/ar/news/504513.html",
-  "https://www.wattan.net/ar/news/504514.html"
+  "https://www.wattan.net/ar/news/504514.html",
+  "https://www.wattan.net/ar/news/504515.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283919",
-  "https://alquds.com/ar/posts/283921",
   "https://alquds.com/ar/posts/283923",
   "https://alquds.com/ar/posts/283922",
   "https://alquds.com/ar/community/5112",
@@ -19598,10 +19602,11 @@
   "https://alquds.com/ar/posts/529147",
   "https://alquds.com/ar/posts/529156",
   "https://alquds.com/ar/posts/529157",
-  "https://alquds.com/ar/posts/529158"
+  "https://alquds.com/ar/posts/529158",
+  "https://alquds.com/ar/posts/529159",
+  "https://alquds.com/ar/posts/529161"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796244789",
   "https://www.aljazeera.net/?t=1796245988",
   "https://www.aljazeera.net/?t=1796236559",
   "https://www.aljazeera.net/?t=1796229643",
@@ -22600,7 +22605,8 @@
   "https://www.aljazeera.net/?t=1797550727",
   "https://www.aljazeera.net/?t=1797556975",
   "https://www.aljazeera.net/?t=1797558873",
-  "https://www.aljazeera.net/?t=1797562737"
+  "https://www.aljazeera.net/?t=1797562737",
+  "https://www.aljazeera.net/?t=1797492395"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
