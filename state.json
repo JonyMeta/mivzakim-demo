@@ -1743,7 +1743,8 @@
   "https://www.ynet.co.il/news/article/HJ0rZIGbXx",
   "https://www.ynet.co.il/news/article/hye4n8zb7e",
   "https://www.ynet.co.il/news/article/hk87glzbql",
-  "https://www.ynet.co.il/news/article/hyakquz11mx"
+  "https://www.ynet.co.il/news/article/hyakquz11mx",
+  "https://www.ynet.co.il/news/article/sku1lifzxe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -19667,9 +19668,6 @@
   "https://alquds.com/ar/posts/529188"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796229258",
-  "https://www.aljazeera.net/?t=1796246685",
-  "https://www.aljazeera.net/?t=1796252487",
   "https://www.aljazeera.net/?t=1796254138",
   "https://www.aljazeera.net/?t=1796249524",
   "https://www.aljazeera.net/?t=1796258221",
@@ -22666,7 +22664,10 @@
   "https://www.aljazeera.net/?t=1797574433",
   "https://www.aljazeera.net/?t=1797570186",
   "https://www.aljazeera.net/?t=1797405677",
-  "https://www.aljazeera.net/?t=1797571571"
+  "https://www.aljazeera.net/?t=1797571571",
+  "https://www.aljazeera.net/?t=1797533089",
+  "https://www.aljazeera.net/?t=1797499778",
+  "https://www.aljazeera.net/?t=1797536773"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -23263,5 +23264,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
