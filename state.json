@@ -7832,8 +7832,6 @@
   "https://www.haaretz.co.il/news/picofweek/2026-12-18/ty-article-magazine/.premium/000001a2-840c-d2a0-a7f3-9fac280d0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/magazine/shishabat/article/21994614",
-  "https://www.israelhayom.co.il/magazine/hashavua/article/21994720",
   "https://www.israelhayom.co.il/travel/travel-in-israel/article/21958336",
   "https://www.israelhayom.co.il/news/local/article/21998883",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/21998858",
@@ -10831,7 +10829,9 @@
   "https://www.israelhayom.co.il/culture/books/article/22084981",
   "https://www.israelhayom.co.il/food/restaurant-reviews/article/22069101",
   "https://www.israelhayom.co.il/forreal/paparazzi/article/22092783",
-  "https://www.israelhayom.co.il/news/world-news/article/22092788"
+  "https://www.israelhayom.co.il/news/world-news/article/22092788",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22092801",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22086669"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -12289,7 +12289,8 @@
   "1001567671",
   "1001568106",
   "1001568005",
-  "1001567949"
+  "1001567949",
+  "1001568107"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -16615,7 +16616,9 @@
   "https://www.wattan.net/ar/news/504514.html",
   "https://www.wattan.net/ar/news/504515.html",
   "https://www.wattan.net/ar/news/504516.html",
-  "https://www.wattan.net/ar/news/504517.html"
+  "https://www.wattan.net/ar/news/504517.html",
+  "https://www.wattan.net/ar/news/504518.html",
+  "https://www.wattan.net/ar/news/504519.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/283922",
