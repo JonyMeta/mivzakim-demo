@@ -1730,7 +1730,8 @@
   "https://www.ynet.co.il/news/article/rkhhgr1111qe",
   "https://www.ynet.co.il/news/article/h1e2kc11wmg",
   "https://www.ynet.co.il/news/article/skdkeygbxx",
-  "https://www.ynet.co.il/news/article/hjrj11jgzqg"
+  "https://www.ynet.co.il/news/article/hjrj11jgzqg",
+  "https://www.ynet.co.il/news/article/rkmmdxg11mg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -19569,7 +19570,6 @@
   "https://alquds.com/ar/posts/529100"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796223299",
   "https://www.aljazeera.net/?t=1796238970",
   "https://www.aljazeera.net/?t=1796240745",
   "https://www.aljazeera.net/?t=1796242632",
@@ -22568,7 +22568,8 @@
   "https://www.aljazeera.net/?t=1797524522",
   "https://www.aljazeera.net/?t=1797500435",
   "https://www.aljazeera.net/?t=1797549657",
-  "https://www.aljazeera.net/?t=1797545783"
+  "https://www.aljazeera.net/?t=1797545783",
+  "https://www.aljazeera.net/?t=1797550879"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -23020,7 +23021,8 @@
   "https://www.cnn.com/2026/12/16/middleeast/israel-un-peacekeepers-syria-intl",
   "https://www.cnn.com/2026/12/16/politics/judge-grills-doj-iraq-war-terrorist-deportation",
   "https://www.cnn.com/2026/12/17/middleeast/israel-gadi-eisenkot-government-foreign-relations-intl",
-  "https://www.cnn.com/2026/12/17/middleeast/israel-crackdown-extremist-settlers-west-bank-latam-intl"
+  "https://www.cnn.com/2026/12/17/middleeast/israel-crackdown-extremist-settlers-west-bank-latam-intl",
+  "https://www.cnn.com/2026/12/17/world/video/air-force-officer-says-missile-strike-on-iran-school-led-him-to-become-first-known-conscientious-objector-to-iran-war-lead"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
@@ -23159,5 +23161,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
