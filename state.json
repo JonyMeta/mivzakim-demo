@@ -1766,7 +1766,9 @@
   "https://www.ynet.co.il/news/article/hy13eyz117l",
   "https://www.ynet.co.il/news/article/sjajwkgzmx",
   "https://www.ynet.co.il/news/article/h1m115fgwql",
-  "https://www.ynet.co.il/news/article/h1umotmbme"
+  "https://www.ynet.co.il/news/article/h1umotmbme",
+  "https://www.ynet.co.il/news/article/r100q6kgb7l",
+  "https://www.ynet.co.il/news/article/hyldy9fzmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4506,7 +4508,8 @@
   "1400013",
   "1400014",
   "1400016",
-  "1400017"
+  "1400017",
+  "1400031"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -15479,7 +15482,10 @@
   "https://www.sadanews.ps/news/362778.html",
   "https://www.sadanews.ps/news/362782.html",
   "https://www.sadanews.ps/news/362786.html",
-  "https://www.sadanews.ps/news/362811.html"
+  "https://www.sadanews.ps/news/362811.html",
+  "https://www.sadanews.ps/articles/362822.html",
+  "https://www.sadanews.ps/news/362826.html",
+  "https://www.sadanews.ps/news/362830.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -16746,10 +16752,6 @@
   "https://www.wattan.net/ar/news/504530.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284017",
-  "https://alquds.com/ar/posts/284016",
-  "https://alquds.com/ar/posts/284018",
-  "https://alquds.com/ar/community/5116",
   "https://alquds.com/ar/community/5117",
   "https://alquds.com/ar/posts/284022",
   "https://alquds.com/ar/posts/284021",
@@ -19745,15 +19747,13 @@
   "https://alquds.com/ar/posts/529267",
   "https://alquds.com/ar/posts/529268",
   "https://alquds.com/ar/posts/529269",
-  "https://alquds.com/ar/posts/529270"
+  "https://alquds.com/ar/posts/529270",
+  "https://alquds.com/ar/posts/529271",
+  "https://alquds.com/ar/posts/529272",
+  "https://alquds.com/ar/posts/529273",
+  "https://alquds.com/ar/posts/529274"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796251834",
-  "https://www.aljazeera.net/?t=1796220244",
-  "https://www.aljazeera.net/?t=1796282671",
-  "https://www.aljazeera.net/?t=1796279931",
-  "https://www.aljazeera.net/?t=1796281369",
-  "https://www.aljazeera.net/?t=1796279553",
   "https://www.aljazeera.net/?t=1796277730",
   "https://www.aljazeera.net/?t=1796280421",
   "https://www.aljazeera.net/?t=1796287586",
@@ -22747,7 +22747,13 @@
   "https://www.aljazeera.net/?t=1797581819",
   "https://www.aljazeera.net/?t=1797584661",
   "https://www.aljazeera.net/?t=1797581084",
-  "https://www.aljazeera.net/?t=1797513007"
+  "https://www.aljazeera.net/?t=1797513007",
+  "https://www.aljazeera.net/?t=1797240987",
+  "https://www.aljazeera.net/?t=1797586980",
+  "https://www.aljazeera.net/?t=1797587874",
+  "https://www.aljazeera.net/?t=1797586033",
+  "https://www.aljazeera.net/?t=1797587152",
+  "https://www.aljazeera.net/?t=1797587984"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -23349,7 +23355,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
