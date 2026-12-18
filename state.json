@@ -7886,10 +7886,10 @@
   "https://www.haaretz.co.il/gallery/music/2026-12-18/ty-article/000001a2-8814-dbce-a3e2-fb7c101c0000",
   "https://www.haaretz.co.il/news/politics/2026-12-18/ty-article/000001a2-8865-deb3-adbe-cce5d58c0000",
   "https://www.haaretz.co.il/news/politi/2026-12-18/ty-article/000001a2-8879-deb3-adbe-ccfd0de20000",
-  "https://www.haaretz.co.il/opinions/2026-12-18/ty-article-opinion/.premium/000001a2-8886-de99-a1bb-8eff6cbe0000"
+  "https://www.haaretz.co.il/opinions/2026-12-18/ty-article-opinion/.premium/000001a2-8886-de99-a1bb-8eff6cbe0000",
+  "https://www.haaretz.co.il/sport/other/2026-12-18/ty-article-magazine/.premium/000001a2-85ad-d91a-a1ff-b5bd3e8b0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/opinions/article/21999868",
   "https://www.israelhayom.co.il/tech/space/article/21999802",
   "https://www.israelhayom.co.il/sport/world-soccer/article/21999936",
   "https://www.israelhayom.co.il/tech/apps/article/21999946",
@@ -10888,7 +10888,8 @@
   "https://www.israelhayom.co.il/news/local/article/22093728",
   "https://www.israelhayom.co.il/sport/other-sports/tennis/article/22086629",
   "https://www.israelhayom.co.il/travel/aviation/article/22093758",
-  "https://www.israelhayom.co.il/culture/books/article/22079164"
+  "https://www.israelhayom.co.il/culture/books/article/22079164",
+  "https://www.israelhayom.co.il/news/defense/article/22093680"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -23337,5 +23338,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
