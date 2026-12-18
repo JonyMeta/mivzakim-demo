@@ -1763,7 +1763,8 @@
   "https://www.ynet.co.il/news/article/rkzaw00mbml",
   "https://www.ynet.co.il/news/article/sjdylym117l",
   "https://www.ynet.co.il/news/article/b18sqkzwxe",
-  "https://www.ynet.co.il/news/article/hy13eyz117l"
+  "https://www.ynet.co.il/news/article/hy13eyz117l",
+  "https://www.ynet.co.il/news/article/sjajwkgzmx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -13669,7 +13670,9 @@
   "https://www.calcalist.co.il/market/article/bj4bulg11ml",
   "https://www.calcalist.co.il/local_news/article/rygbguzz7l",
   "https://www.calcalist.co.il/market/article/d5w5bpoe9",
-  "https://www.calcalist.co.il/local_news/article/bj6rrufwxl"
+  "https://www.calcalist.co.il/local_news/article/bj6rrufwxl",
+  "https://www.calcalist.co.il/world_news/article/hk7jitzwmg",
+  "https://www.calcalistech.com/ctechnews/article/9g09ual0w"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -16738,7 +16741,6 @@
   "https://www.wattan.net/ar/news/504530.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284007",
   "https://alquds.com/ar/posts/284008",
   "https://alquds.com/ar/posts/284010",
   "https://alquds.com/ar/posts/284009",
@@ -19737,13 +19739,10 @@
   "https://alquds.com/ar/posts/529257",
   "https://alquds.com/ar/posts/529259",
   "https://alquds.com/ar/posts/529260",
-  "https://alquds.com/ar/posts/529261"
+  "https://alquds.com/ar/posts/529261",
+  "https://alquds.com/ar/posts/529262"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796280104",
-  "https://www.aljazeera.net/?t=1796276528",
-  "https://www.aljazeera.net/?t=1796281498",
-  "https://www.aljazeera.net/?t=1796207205",
   "https://www.aljazeera.net/?t=1796281639",
   "https://www.aljazeera.net/?t=1796251834",
   "https://www.aljazeera.net/?t=1796220244",
@@ -22739,7 +22738,11 @@
   "https://www.aljazeera.net/?t=1797585165",
   "https://www.aljazeera.net/?t=1797579169",
   "https://www.aljazeera.net/?t=1797582963",
-  "https://www.aljazeera.net/?t=1797583184"
+  "https://www.aljazeera.net/?t=1797583184",
+  "https://www.aljazeera.net/?t=1797582016",
+  "https://www.aljazeera.net/?t=1797581819",
+  "https://www.aljazeera.net/?t=1797584661",
+  "https://www.aljazeera.net/?t=1797581084"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -22947,7 +22950,8 @@
   "https://www.iranintl.com/en/202612174857",
   "https://www.iranintl.com/en/202612181737",
   "https://www.iranintl.com/en/202612176208",
-  "https://www.iranintl.com/en/202612183009"
+  "https://www.iranintl.com/en/202612183009",
+  "https://www.iranintl.com/en/202612182715"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -23338,7 +23342,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
