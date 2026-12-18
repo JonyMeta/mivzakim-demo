@@ -1765,7 +1765,8 @@
   "https://www.ynet.co.il/news/article/b18sqkzwxe",
   "https://www.ynet.co.il/news/article/hy13eyz117l",
   "https://www.ynet.co.il/news/article/sjajwkgzmx",
-  "https://www.ynet.co.il/news/article/h1m115fgwql"
+  "https://www.ynet.co.il/news/article/h1m115fgwql",
+  "https://www.ynet.co.il/news/article/h1umotmbme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -16743,9 +16744,6 @@
   "https://www.wattan.net/ar/news/504530.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284008",
-  "https://alquds.com/ar/posts/284010",
-  "https://alquds.com/ar/posts/284009",
   "https://alquds.com/ar/posts/284013",
   "https://alquds.com/ar/posts/284012",
   "https://alquds.com/ar/posts/284014",
@@ -19742,7 +19740,10 @@
   "https://alquds.com/ar/posts/529259",
   "https://alquds.com/ar/posts/529260",
   "https://alquds.com/ar/posts/529261",
-  "https://alquds.com/ar/posts/529262"
+  "https://alquds.com/ar/posts/529262",
+  "https://alquds.com/ar/posts/529264",
+  "https://alquds.com/ar/posts/529265",
+  "https://alquds.com/ar/posts/529266"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796251834",
@@ -22953,7 +22954,8 @@
   "https://www.iranintl.com/en/202612181737",
   "https://www.iranintl.com/en/202612176208",
   "https://www.iranintl.com/en/202612183009",
-  "https://www.iranintl.com/en/202612182715"
+  "https://www.iranintl.com/en/202612182715",
+  "https://www.iranintl.com/en/202612189206"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -23064,7 +23066,8 @@
   "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
   "https://www.nytimes.com/2026/12/17/world/middleeast/morocco-ambassador-israel.html",
   "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html",
-  "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html"
+  "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
+  "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -23344,5 +23347,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
