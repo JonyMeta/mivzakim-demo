@@ -3157,7 +3157,8 @@
   "https://www.timesofisrael.com/liveblog_entry/court-releases-10-of-11-people-detained-at-jerusalem-riot-remands-suspect-in-attack-on-journalist/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-speaks-with-indias-modi-says-he-hopes-to-deepen-ties/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-condemns-violent-witch-hunt-against-arab-israelis-vows-crackdown-on-incitement/",
-  "https://www.timesofisrael.com/liveblog_entry/police-say-suspect-arrested-over-grenade-attack-on-arab-home-in-hadera-motive-apparently-not-nationalist/"
+  "https://www.timesofisrael.com/liveblog_entry/police-say-suspect-arrested-over-grenade-attack-on-arab-home-in-hadera-motive-apparently-not-nationalist/",
+  "https://www.timesofisrael.com/liveblog_entry/ny-health-aide-charged-with-hate-crime-for-allegedly-beating-elderly-jewish-client/"
  ],
  "maariv": [
   "1393456",
@@ -16834,10 +16835,6 @@
   "https://www.wattan.net/ar/news/504540.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284125",
-  "https://alquds.com/ar/posts/284127",
-  "https://alquds.com/ar/posts/284126",
-  "https://alquds.com/ar/posts/284128",
   "https://alquds.com/ar/posts/284129",
   "https://alquds.com/ar/posts/284133",
   "https://alquds.com/ar/posts/284134",
@@ -19833,10 +19830,13 @@
   "https://alquds.com/ar/posts/529366",
   "https://alquds.com/ar/posts/529367",
   "https://alquds.com/ar/posts/529368",
-  "https://alquds.com/ar/community/5387"
+  "https://alquds.com/ar/community/5387",
+  "https://alquds.com/ar/posts/529370",
+  "https://alquds.com/ar/posts/529373",
+  "https://alquds.com/ar/posts/529374",
+  "https://alquds.com/ar/posts/529375"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796298674",
   "https://www.aljazeera.net/?t=1796297309",
   "https://www.aljazeera.net/?t=1796296838",
   "https://www.aljazeera.net/?t=1796301504",
@@ -22835,7 +22835,8 @@
   "https://www.aljazeera.net/?t=1797599382",
   "https://www.aljazeera.net/?t=1797596358",
   "https://www.aljazeera.net/?t=1797603866",
-  "https://www.aljazeera.net/?t=1797600739"
+  "https://www.aljazeera.net/?t=1797600739",
+  "https://www.aljazeera.net/?t=1797599050"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -23441,6 +23442,7 @@
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
  "_racha": {
-  "Jerusalem Post: no pude leer la fuente": 3
+  "Israel Hayom: no pude leer la fuente": 1,
+  "Jerusalem Post: no pude leer la fuente": 4
  }
 }
