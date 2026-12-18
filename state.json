@@ -16953,10 +16953,6 @@
   "https://www.wattan.net/ar/news/504562.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284332",
-  "https://alquds.com/ar/posts/284333",
-  "https://alquds.com/ar/posts/284335",
-  "https://alquds.com/ar/posts/284334",
   "https://alquds.com/ar/posts/284341",
   "https://alquds.com/ar/posts/284342",
   "https://alquds.com/ar/posts/284343",
@@ -19952,7 +19948,11 @@
   "https://alquds.com/ar/community/5396",
   "https://alquds.com/ar/posts/529523",
   "https://alquds.com/ar/posts/529524",
-  "https://alquds.com/ar/posts/529525"
+  "https://alquds.com/ar/posts/529525",
+  "https://alquds.com/ar/posts/529526",
+  "https://alquds.com/ar/posts/529527",
+  "https://alquds.com/ar/posts/529528",
+  "https://alquds.com/ar/posts/529529"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796317110",
@@ -23568,6 +23568,6 @@
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2
  }
 }
