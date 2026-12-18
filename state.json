@@ -1791,7 +1791,8 @@
   "https://www.ynet.co.il/news/article/rka2x0zw7e",
   "https://www.ynet.co.il/news/article/bkzuz0zz7g",
   "https://www.ynet.co.il/news/article/syb1djqzqe",
-  "https://www.ynet.co.il/news/article/hycj6yqwxg"
+  "https://www.ynet.co.il/news/article/hycj6yqwxg",
+  "https://www.ynet.co.il/news/article/r1c6qlmw7e"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7972,7 +7973,8 @@
   "https://www.haaretz.co.il/news/politics/2026-12-18/ty-article/.premium/000001a2-89bb-deb3-adbe-cdff52f20000",
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-18/ty-article/000001a2-8a26-deb3-adbe-cee7d4e40000",
   "https://www.haaretz.co.il/sport/nba/2026-12-18/ty-article/000001a2-8a34-d92c-a9e3-dab724820000",
-  "https://www.haaretz.co.il/news/politics/2026-12-18/ty-article/.premium/000001a2-8a11-deb3-adbe-ced53b820000"
+  "https://www.haaretz.co.il/news/politics/2026-12-18/ty-article/.premium/000001a2-8a11-deb3-adbe-ced53b820000",
+  "https://www.haaretz.co.il/sport/world-soccer/2026-12-18/ty-article/000001a2-8a42-d92c-a9e3-dac3e59d0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/food/recipes/article/21989722",
@@ -16894,10 +16896,6 @@
   "https://www.wattan.net/ar/news/504547.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284184",
-  "https://alquds.com/ar/posts/284185",
-  "https://alquds.com/ar/posts/284186",
-  "https://alquds.com/ar/posts/284187",
   "https://alquds.com/ar/community/5132",
   "https://alquds.com/ar/posts/284193",
   "https://alquds.com/ar/posts/284194",
@@ -19893,7 +19891,11 @@
   "https://alquds.com/ar/posts/529426",
   "https://alquds.com/ar/posts/529427",
   "https://alquds.com/ar/posts/529428",
-  "https://alquds.com/ar/posts/529429"
+  "https://alquds.com/ar/posts/529429",
+  "https://alquds.com/ar/posts/529431",
+  "https://alquds.com/ar/posts/529432",
+  "https://alquds.com/ar/posts/529433",
+  "https://alquds.com/ar/posts/529434"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796304185",
@@ -23501,5 +23503,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
