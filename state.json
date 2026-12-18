@@ -1790,7 +1790,8 @@
   "https://www.ynet.co.il/news/article/skn8l3zzme",
   "https://www.ynet.co.il/news/article/rka2x0zw7e",
   "https://www.ynet.co.il/news/article/bkzuz0zz7g",
-  "https://www.ynet.co.il/news/article/syb1djqzqe"
+  "https://www.ynet.co.il/news/article/syb1djqzqe",
+  "https://www.ynet.co.il/news/article/hycj6yqwxg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -12456,7 +12457,8 @@
   "1001568111",
   "1001567658",
   "1001568115",
-  "1001567956"
+  "1001567956",
+  "1001567958"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -16883,14 +16885,6 @@
   "https://www.wattan.net/ar/news/504546.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284180",
-  "https://alquds.com/ar/posts/284181",
-  "https://alquds.com/ar/community/5126",
-  "https://alquds.com/ar/community/5127",
-  "https://alquds.com/ar/posts/284182",
-  "https://alquds.com/ar/posts/284183",
-  "https://alquds.com/ar/community/5128",
-  "https://alquds.com/ar/community/5131",
   "https://alquds.com/ar/posts/284184",
   "https://alquds.com/ar/posts/284185",
   "https://alquds.com/ar/posts/284186",
@@ -19882,7 +19876,15 @@
   "https://alquds.com/ar/posts/529416",
   "https://alquds.com/ar/posts/529417",
   "https://alquds.com/ar/posts/529418",
-  "https://alquds.com/ar/posts/529419"
+  "https://alquds.com/ar/posts/529419",
+  "https://alquds.com/ar/posts/529421",
+  "https://alquds.com/ar/posts/529423",
+  "https://alquds.com/ar/posts/529424",
+  "https://alquds.com/ar/posts/529425",
+  "https://alquds.com/ar/posts/529426",
+  "https://alquds.com/ar/posts/529427",
+  "https://alquds.com/ar/posts/529428",
+  "https://alquds.com/ar/posts/529429"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796289932",
@@ -23489,7 +23491,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
