@@ -3138,7 +3138,8 @@
   "https://www.timesofisrael.com/liveblog_entry/ben-gvir-tells-police-to-disobey-illegal-orders-from-yair-golan-after-otzma-yehudit-mk-says-cops-broke-her-wrist-at-protest/",
   "https://www.timesofisrael.com/liveblog_entry/democrats-lawmakers-condemn-police-violence-against-otzma-yehudit-mk-son-har-melech/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-meets-with-mayors-of-gaza-border-communities-reiterates-pledge-to-demilitarize-strip/",
-  "https://www.timesofisrael.com/liveblog_entry/lapid-meets-with-world-central-kitchen-founder-jose-andres/"
+  "https://www.timesofisrael.com/liveblog_entry/lapid-meets-with-world-central-kitchen-founder-jose-andres/",
+  "https://www.timesofisrael.com/liveblog_entry/netanyahu-confirms-hell-join-tel-aviv-protest-against-the-government-of-deception-tomorrow-night/"
  ],
  "maariv": [
   "1393456",
@@ -4523,7 +4524,8 @@
   "1400031",
   "1400039",
   "1400045",
-  "1400046"
+  "1400046",
+  "1400050"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -7912,8 +7914,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-18/ty-article/000001a2-88f5-deb3-adbe-ccf505830000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/localy/article/22000073",
-  "https://www.israelhayom.co.il/food/food-news/article/22000251",
   "https://www.israelhayom.co.il/sport/offside/article/22000233",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22000265",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22000148",
@@ -10911,7 +10911,9 @@
   "https://www.israelhayom.co.il/news/politics/article/22094079",
   "https://www.israelhayom.co.il/culture/tv/article/22093835",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22094136",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22094161"
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22094161",
+  "https://www.israelhayom.co.il/news/crime/article/22094284",
+  "https://www.israelhayom.co.il/sport/opinions-sport/article/22094239"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16788,12 +16790,6 @@
   "https://www.wattan.net/ar/news/504536.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284059",
-  "https://alquds.com/ar/posts/284060",
-  "https://alquds.com/ar/posts/284061",
-  "https://alquds.com/ar/posts/284064",
-  "https://alquds.com/ar/posts/284066",
-  "https://alquds.com/ar/posts/284067",
   "https://alquds.com/ar/posts/284068",
   "https://alquds.com/ar/posts/284070",
   "https://alquds.com/ar/posts/284072",
@@ -19787,10 +19783,15 @@
   "https://alquds.com/ar/posts/529303",
   "https://alquds.com/ar/posts/529304",
   "https://alquds.com/ar/posts/529305",
-  "https://alquds.com/ar/posts/529306"
+  "https://alquds.com/ar/posts/529306",
+  "https://alquds.com/ar/posts/529309",
+  "https://alquds.com/ar/posts/529310",
+  "https://alquds.com/ar/posts/529311",
+  "https://alquds.com/ar/posts/529312",
+  "https://alquds.com/ar/posts/529313",
+  "https://alquds.com/ar/posts/529314"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796290022",
   "https://www.aljazeera.net/?t=1796282339",
   "https://www.aljazeera.net/?t=1796292674",
   "https://www.aljazeera.net/?t=1796290301",
@@ -22789,7 +22790,8 @@
   "https://www.aljazeera.net/?t=1797586751",
   "https://www.aljazeera.net/?t=1797593434",
   "https://www.aljazeera.net/?t=1797592649",
-  "https://www.aljazeera.net/?t=1797594988"
+  "https://www.aljazeera.net/?t=1797594988",
+  "https://www.aljazeera.net/?t=1797595972"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
