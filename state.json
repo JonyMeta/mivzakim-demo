@@ -16576,7 +16576,6 @@
   "https://www.wattan.net/ar/news/504513.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283892",
   "https://alquds.com/ar/posts/283893",
   "https://alquds.com/ar/posts/283894",
   "https://alquds.com/ar/posts/283900",
@@ -19575,7 +19574,8 @@
   "https://alquds.com/ar/community/5376",
   "https://alquds.com/ar/posts/529118",
   "https://alquds.com/ar/community/5377",
-  "https://alquds.com/ar/posts/529119"
+  "https://alquds.com/ar/posts/529119",
+  "https://alquds.com/ar/posts/529122"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796234594",
@@ -23120,7 +23120,8 @@
   "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026/card/iran-widens-geographic-reach-of-attacks-on-oil-tankers-PpheaFIjwUxgPJuFG3l2",
   "https://www.wsj.com/world/middle-east/israel-debates-its-position-in-syria-after-errant-strike-kills-u-n-troops-a85934ff",
   "https://www.wsj.com/world/middle-east/saudi-owned-vessel-sinks-after-being-attacked-off-east-africa-ba2e507b",
-  "https://www.wsj.com/world/middle-east/the-u-n-is-about-to-be-leaderless-reflecting-its-broader-paralysis-0130d323"
+  "https://www.wsj.com/world/middle-east/the-u-n-is-about-to-be-leaderless-reflecting-its-broader-paralysis-0130d323",
+  "https://www.wsj.com/world/middle-east/a-gas-crisis-is-keeping-schools-closed-and-turning-lights-out-in-iran-94d11ddd"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
@@ -23171,7 +23172,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 2
- }
+ "_racha": {}
 }
