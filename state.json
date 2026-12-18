@@ -7869,12 +7869,6 @@
   "https://www.haaretz.co.il/gallery/music/2026-12-18/ty-article/000001a2-8814-dbce-a3e2-fb7c101c0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/tv/article/21999413",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/21999438",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/21999515",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/21999574",
-  "https://www.israelhayom.co.il/tech/space/article/21999388",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/21999608",
   "https://www.israelhayom.co.il/lifestyle/beauty/article/21999513",
   "https://www.israelhayom.co.il/sport/world-basketball/article/21999681",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/21999724",
@@ -10868,7 +10862,13 @@
   "https://www.israelhayom.co.il/magazine/hashavua/article/22081589",
   "https://www.israelhayom.co.il/sport/offside/article/22093403",
   "https://www.israelhayom.co.il/sport/offside/article/22093289",
-  "https://www.israelhayom.co.il/news/politics/article/22093440"
+  "https://www.israelhayom.co.il/news/politics/article/22093440",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22091784",
+  "https://www.israelhayom.co.il/forreal/global/article/22093450",
+  "https://www.israelhayom.co.il/news/politics/article/22093414",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22093401",
+  "https://www.israelhayom.co.il/business/article/22093474",
+  "https://www.israelhayom.co.il/travel/aviation/article/22093534"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -11550,7 +11550,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918626",
   "https://www.jpost.com/israel-news/article-918628",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918633",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918637"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918637",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918640"
  ],
  "globes": [
   "1001565252",
@@ -16707,7 +16708,8 @@
   "https://www.wattan.net/ar/news/504525.html",
   "https://www.wattan.net/ar/news/504526.html",
   "https://www.wattan.net/ar/news/504527.html",
-  "https://www.wattan.net/ar/news/504528.html"
+  "https://www.wattan.net/ar/news/504528.html",
+  "https://www.wattan.net/ar/news/504529.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/283977",
@@ -23309,7 +23311,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
