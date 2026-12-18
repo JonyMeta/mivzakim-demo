@@ -16818,8 +16818,6 @@
   "https://www.wattan.net/ar/news/504537.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284094",
-  "https://alquds.com/ar/posts/284095",
   "https://alquds.com/ar/community/5118",
   "https://alquds.com/ar/posts/284098",
   "https://alquds.com/ar/posts/284099",
@@ -19817,7 +19815,9 @@
   "https://alquds.com/ar/posts/529331",
   "https://alquds.com/ar/posts/529336",
   "https://alquds.com/ar/posts/529337",
-  "https://alquds.com/ar/posts/529338"
+  "https://alquds.com/ar/posts/529338",
+  "https://alquds.com/ar/posts/529341",
+  "https://alquds.com/ar/posts/529343"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?p=10194368",
@@ -23030,7 +23030,8 @@
   "https://www.iranintl.com/en/202612183009",
   "https://www.iranintl.com/en/202612182715",
   "https://www.iranintl.com/en/202612189206",
-  "https://www.iranintl.com/en/202612188837"
+  "https://www.iranintl.com/en/202612188837",
+  "https://www.iranintl.com/en/202612188163"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -23423,5 +23424,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
