@@ -7943,8 +7943,6 @@
   "https://www.haaretz.co.il/gallery/music/2026-12-18/ty-article/.premium/000001a2-8952-dfdb-a7ba-8f7b434b0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/tv/article/22000584",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22000696",
   "https://www.israelhayom.co.il/food/food-news/article/21993465",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22000794",
   "https://www.israelhayom.co.il/news/crime/article/22000833",
@@ -10942,7 +10940,9 @@
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22094534",
   "https://www.israelhayom.co.il/culture/music/article/22050153",
   "https://www.israelhayom.co.il/business/article/22094743",
-  "https://www.israelhayom.co.il/forreal/localy/article/22094593"
+  "https://www.israelhayom.co.il/forreal/localy/article/22094593",
+  "https://www.israelhayom.co.il/food/food-news/article/22094719",
+  "https://www.israelhayom.co.il/culture/tv/article/22094755"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -23442,7 +23442,6 @@
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
  "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1,
-  "Jerusalem Post: no pude leer la fuente": 4
+  "Jerusalem Post: no pude leer la fuente": 5
  }
 }
