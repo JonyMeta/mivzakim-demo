@@ -7814,7 +7814,6 @@
   "https://www.haaretz.co.il/news/dailynews/2026-12-18/ty-article-live/000001a2-8623-d91a-a1ff-b637aa3a0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/21998608",
   "https://www.israelhayom.co.il/news/world-news/europe/article/21998598",
   "https://www.israelhayom.co.il/culture/tv/article/21991335",
   "https://www.israelhayom.co.il/news/world-news/usa/article/21998636",
@@ -10813,7 +10812,8 @@
   "https://www.israelhayom.co.il/culture/tv/article/22088326",
   "https://www.israelhayom.co.il/news/world-news/article/22092698",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22092717",
-  "https://www.israelhayom.co.il/news/world-news/article/22092746"
+  "https://www.israelhayom.co.il/news/world-news/article/22092746",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22092758"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -11489,7 +11489,8 @@
   "https://www.jpost.com/israel-news/article-918612",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918613",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918620",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918621"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918621",
+  "https://www.jpost.com/israel-news/article-918619"
  ],
  "globes": [
   "1001565252",
@@ -13559,7 +13560,7 @@
   "https://www.calcalist.co.il/local_news/article/rj3khhbbme",
   "https://www.calcalist.co.il/market/article/h1irii1111me"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
