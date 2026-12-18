@@ -1774,7 +1774,8 @@
   "https://www.ynet.co.il/news/article/h16xu5fbxg",
   "https://www.ynet.co.il/news/article/ryby119gwme",
   "https://www.ynet.co.il/news/article/sjnzicmzme",
-  "https://www.ynet.co.il/news/article/byqbn9gzqe"
+  "https://www.ynet.co.il/news/article/byqbn9gzqe",
+  "https://www.ynet.co.il/news/article/skhgr9m11ml"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3134,7 +3135,8 @@
   "https://www.timesofisrael.com/liveblog_entry/military-says-1000-suspects-questioned-230-detained-in-campaign-against-hamas-islamic-jihad-in-west-bank/",
   "https://www.timesofisrael.com/liveblog_entry/former-minister-and-mainstay-of-the-israeli-left-yair-tzaban-dies-at-96/",
   "https://www.timesofisrael.com/liveblog_entry/ben-gvir-tells-police-to-disobey-illegal-orders-from-yair-golan-after-otzma-yehudit-mk-says-cops-broke-her-wrist-at-protest/",
-  "https://www.timesofisrael.com/liveblog_entry/democrats-lawmakers-condemn-police-violence-against-otzma-yehudit-mk-son-har-melech/"
+  "https://www.timesofisrael.com/liveblog_entry/democrats-lawmakers-condemn-police-violence-against-otzma-yehudit-mk-son-har-melech/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-meets-with-mayors-of-gaza-border-communities-reiterates-pledge-to-demilitarize-strip/"
  ],
  "maariv": [
   "1393456",
@@ -4517,7 +4519,9 @@
   "1400016",
   "1400017",
   "1400031",
-  "1400039"
+  "1400039",
+  "1400045",
+  "1400046"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -7905,9 +7909,6 @@
   "https://www.haaretz.co.il/sport/other/2026-12-18/ty-article-magazine/.premium/000001a2-85ad-d91a-a1ff-b5bd3e8b0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/films/article/21999790",
-  "https://www.israelhayom.co.il/tech/tech-news/article/22000146",
-  "https://www.israelhayom.co.il/lifestyle/faith-and-tradition/article/22000090",
   "https://www.israelhayom.co.il/forreal/localy/article/22000073",
   "https://www.israelhayom.co.il/food/food-news/article/22000251",
   "https://www.israelhayom.co.il/sport/offside/article/22000233",
@@ -10904,7 +10905,10 @@
   "https://www.israelhayom.co.il/news/law/article/22093968",
   "https://www.israelhayom.co.il/forreal/localy/article/22093915",
   "https://www.israelhayom.co.il/news/defense/article/22093966",
-  "https://www.israelhayom.co.il/news/politics/article/22094079"
+  "https://www.israelhayom.co.il/news/politics/article/22094079",
+  "https://www.israelhayom.co.il/culture/tv/article/22093835",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22094136",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22094161"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16772,11 +16776,6 @@
   "https://www.wattan.net/ar/news/504533.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284032",
-  "https://alquds.com/ar/posts/284033",
-  "https://alquds.com/ar/posts/284034",
-  "https://alquds.com/ar/posts/284035",
-  "https://alquds.com/ar/posts/284036",
   "https://alquds.com/ar/posts/284044",
   "https://alquds.com/ar/posts/284045",
   "https://alquds.com/ar/posts/284046",
@@ -19771,7 +19770,12 @@
   "https://alquds.com/ar/posts/529282",
   "https://alquds.com/ar/posts/529283",
   "https://alquds.com/ar/posts/529284",
-  "https://alquds.com/ar/posts/529285"
+  "https://alquds.com/ar/posts/529285",
+  "https://alquds.com/ar/posts/529286",
+  "https://alquds.com/ar/posts/529287",
+  "https://alquds.com/ar/posts/529288",
+  "https://alquds.com/ar/posts/529289",
+  "https://alquds.com/ar/posts/529290"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?p=10193935",
@@ -23376,7 +23380,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
