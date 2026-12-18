@@ -4571,7 +4571,8 @@
   "1400084",
   "1400086",
   "1400089",
-  "1400096"
+  "1400096",
+  "1400099"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -13773,7 +13774,8 @@
   "https://www.calcalist.co.il/calcalistech/article/hktvp5fb7x",
   "https://www.calcalist.co.il/local_news/article/hj9rahgwql",
   "https://www.calcalist.co.il/market/article/sjb0brfzxg",
-  "https://www.calcalist.co.il/local_news/article/0h94twyoq"
+  "https://www.calcalist.co.il/local_news/article/0h94twyoq",
+  "https://www.calcalist.co.il/local_news/article/skma0017zml"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -14774,7 +14776,8 @@
   "2026-12-18 15:37 איזנקוט על האלימות בהפגנות: \"הממשלה לא תעמוד חסרת מעשה לנוכח מסע ציד אלים נגד ערבים\"",
   "2026-12-18 16:06 יאיר גולן וראשי הרשימה המשותפת דנו על תקיפות האזרחים הערבים בהפגנות נגד הממשלה",
   "2026-12-18 16:06 גרמניה: נבחנת הוצאתה מהחוק של מפלגת הימין הקיצוני AfD",
-  "2026-12-18 17:42 יו\"ר הרשימה המשותפת: \"נתניהו מכשיר את הקרקע לשפיכות דמים, אני חושש ממלחמת אזרחים\""
+  "2026-12-18 17:42 יו\"ר הרשימה המשותפת: \"נתניהו מכשיר את הקרקע לשפיכות דמים, אני חושש ממלחמת אזרחים\"",
+  "2026-12-18 19:22 מועצת הביטחון של האו\"ם אישרה את סיום פעילות יוניפי\"ל בלבנון בסוף השנה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -16874,7 +16877,8 @@
   "https://www.wattan.net/ar/news/504541.html",
   "https://www.wattan.net/ar/news/504542.html",
   "https://www.wattan.net/ar/news/504543.html",
-  "https://www.wattan.net/ar/news/504544.html"
+  "https://www.wattan.net/ar/news/504544.html",
+  "https://www.wattan.net/ar/news/504545.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/284179",
@@ -23483,7 +23487,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
