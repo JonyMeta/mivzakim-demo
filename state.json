@@ -3162,7 +3162,8 @@
   "https://www.timesofisrael.com/liveblog_entry/police-say-suspect-arrested-over-grenade-attack-on-arab-home-in-hadera-motive-apparently-not-nationalist/",
   "https://www.timesofisrael.com/liveblog_entry/ny-health-aide-charged-with-hate-crime-for-allegedly-beating-elderly-jewish-client/",
   "https://www.timesofisrael.com/liveblog_entry/uk-says-new-israeli-govt-brings-sigh-of-relief-but-settler-sanctions-to-remain-in-place/",
-  "https://www.timesofisrael.com/liveblog_entry/uk-aims-to-leverage-israeli-desire-for-new-envoy-in-london-to-reverse-netanyahu-era-downgrade-of-jerusalem-mission-to-palestinians/"
+  "https://www.timesofisrael.com/liveblog_entry/uk-aims-to-leverage-israeli-desire-for-new-envoy-in-london-to-reverse-netanyahu-era-downgrade-of-jerusalem-mission-to-palestinians/",
+  "https://www.timesofisrael.com/liveblog_entry/us-reportedly-weighing-sanctions-regime-aimed-at-dismantling-unrwa/"
  ],
  "maariv": [
   "1393456",
@@ -16853,8 +16854,6 @@
   "https://www.wattan.net/ar/news/504543.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284151",
-  "https://alquds.com/ar/posts/284152",
   "https://alquds.com/ar/posts/284153",
   "https://alquds.com/ar/posts/284154",
   "https://alquds.com/ar/posts/284159",
@@ -19852,10 +19851,11 @@
   "https://alquds.com/ar/posts/529385",
   "https://alquds.com/ar/posts/529387",
   "https://alquds.com/ar/posts/529389",
-  "https://alquds.com/ar/posts/529390"
+  "https://alquds.com/ar/posts/529390",
+  "https://alquds.com/ar/posts/529391",
+  "https://alquds.com/ar/posts/529392"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796299465",
   "https://www.aljazeera.net/?t=1796299649",
   "https://www.aljazeera.net/?t=1796135192",
   "https://www.aljazeera.net/?t=1796290148",
@@ -22854,7 +22854,8 @@
   "https://www.aljazeera.net/?t=1797599050",
   "https://www.aljazeera.net/?t=1797606076",
   "https://www.aljazeera.net/?t=1797606462",
-  "https://www.aljazeera.net/?t=1797558014"
+  "https://www.aljazeera.net/?t=1797558014",
+  "https://www.aljazeera.net/?t=1797603645"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -23459,7 +23460,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {
-  "Jerusalem Post: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
