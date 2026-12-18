@@ -7992,7 +7992,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-18/ty-article/.premium/000001a2-89a0-de99-a1bb-8ff94aca0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22001519",
   "https://www.israelhayom.co.il/news/defense/article/22001084",
   "https://www.israelhayom.co.il/forreal/localy/article/22001452",
   "https://www.israelhayom.co.il/news/politics/article/22001622",
@@ -10991,7 +10990,8 @@
   "https://www.israelhayom.co.il/travel/aviation/article/22095183",
   "https://www.israelhayom.co.il/news/world-news/article/21577264",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22095203",
-  "https://www.israelhayom.co.il/culture/tv/article/22095220"
+  "https://www.israelhayom.co.il/culture/tv/article/22095220",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22095235"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16932,12 +16932,6 @@
   "https://www.wattan.net/ar/news/504560.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284301",
-  "https://alquds.com/ar/posts/284310",
-  "https://alquds.com/ar/posts/284311",
-  "https://alquds.com/ar/posts/284312",
-  "https://alquds.com/ar/posts/284315",
-  "https://alquds.com/ar/posts/284314",
   "https://alquds.com/ar/posts/284320",
   "https://alquds.com/ar/posts/284321",
   "https://alquds.com/ar/posts/284322",
@@ -19931,7 +19925,13 @@
   "https://alquds.com/ar/posts/529500",
   "https://alquds.com/ar/posts/529501",
   "https://alquds.com/ar/posts/529502",
-  "https://alquds.com/ar/community/5394"
+  "https://alquds.com/ar/community/5394",
+  "https://alquds.com/ar/posts/529503",
+  "https://alquds.com/ar/posts/529504",
+  "https://alquds.com/ar/posts/529505",
+  "https://alquds.com/ar/posts/529506",
+  "https://alquds.com/ar/posts/529507",
+  "https://alquds.com/ar/posts/529510"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796315374",
@@ -23546,6 +23546,6 @@
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2
  }
 }
