@@ -13588,7 +13588,10 @@
   "https://www.calcalist.co.il/calcalistech/article/syfijzwwxx",
   "https://www.calcalist.co.il/local_news/car/article/bjets3reqg",
   "https://www.calcalist.co.il/local_news/article/rypz2vbwxx",
-  "https://www.calcalist.co.il/calcalistech/article/hy004gllwql"
+  "https://www.calcalist.co.il/calcalistech/article/hy004gllwql",
+  "https://www.calcalist.co.il/local_news/article/bj3srhg117g",
+  "https://www.calcalist.co.il/calcalistech/article/hy8hqyxzqe",
+  "https://www.calcalist.co.il/world_news/article/rjpftwxbme"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -15366,7 +15369,8 @@
   "https://www.sadanews.ps/articles/362699.html",
   "https://www.sadanews.ps/news/362703.html",
   "https://www.sadanews.ps/business/362707.html",
-  "https://www.sadanews.ps/news/362711.html"
+  "https://www.sadanews.ps/news/362711.html",
+  "https://www.sadanews.ps/news/362715.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -16622,7 +16626,6 @@
   "https://www.wattan.net/ar/news/504519.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5112",
   "https://alquds.com/ar/posts/283926",
   "https://alquds.com/ar/posts/283927",
   "https://alquds.com/ar/posts/283928",
@@ -19621,11 +19624,10 @@
   "https://alquds.com/ar/posts/529159",
   "https://alquds.com/ar/posts/529161",
   "https://alquds.com/ar/community/5379",
-  "https://alquds.com/ar/posts/529167"
+  "https://alquds.com/ar/posts/529167",
+  "https://alquds.com/ar/posts/529169"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796229643",
-  "https://www.aljazeera.net/?t=1796129412",
   "https://www.aljazeera.net/?t=1796250534",
   "https://www.aljazeera.net/?t=1796229647",
   "https://www.aljazeera.net/?t=1796251980",
@@ -22623,7 +22625,9 @@
   "https://www.aljazeera.net/?t=1797562737",
   "https://www.aljazeera.net/?t=1797492395",
   "https://www.aljazeera.net/?t=1797549816",
-  "https://www.aljazeera.net/?t=1797572205"
+  "https://www.aljazeera.net/?t=1797572205",
+  "https://www.aljazeera.net/?t=1797568201",
+  "https://www.aljazeera.net/?t=1797572434"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -23220,5 +23224,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
