@@ -1759,7 +1759,8 @@
   "https://www.ynet.co.il/news/article/bywqydfbxe",
   "https://www.ynet.co.il/news/article/sjyl300gw7g",
   "https://www.ynet.co.il/news/article/rj8116uzbml",
-  "https://www.ynet.co.il/news/article/byfasdzbxx"
+  "https://www.ynet.co.il/news/article/byfasdzbxx",
+  "https://www.ynet.co.il/news/article/rkzaw00mbml"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -16723,7 +16724,6 @@
   "https://www.wattan.net/ar/news/504530.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/283999",
   "https://alquds.com/ar/posts/284000",
   "https://alquds.com/ar/posts/284003",
   "https://alquds.com/ar/posts/284004",
@@ -19722,12 +19722,10 @@
   "https://alquds.com/ar/posts/529247",
   "https://alquds.com/ar/posts/529248",
   "https://alquds.com/ar/posts/529249",
-  "https://alquds.com/ar/posts/529250"
+  "https://alquds.com/ar/posts/529250",
+  "https://alquds.com/ar/posts/529255"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796158918",
-  "https://www.aljazeera.net/?t=1795339463",
-  "https://www.aljazeera.net/?t=1796267040",
   "https://www.aljazeera.net/?t=1796218270",
   "https://www.aljazeera.net/?t=1796280104",
   "https://www.aljazeera.net/?t=1796276528",
@@ -22724,7 +22722,10 @@
   "https://www.aljazeera.net/?t=1797581327",
   "https://www.aljazeera.net/?t=1797581202",
   "https://www.aljazeera.net/?t=1797413984",
-  "https://www.aljazeera.net/?t=1797579229"
+  "https://www.aljazeera.net/?t=1797579229",
+  "https://www.aljazeera.net/?t=1797585165",
+  "https://www.aljazeera.net/?t=1797579169",
+  "https://www.aljazeera.net/?t=1797582963"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -23322,5 +23323,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
