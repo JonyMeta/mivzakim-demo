@@ -3328,7 +3328,8 @@
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-speaks-with-uae-president-mbz-as-ties-continue-to-warm/",
   "https://www.timesofisrael.com/liveblog_entry/jordan-says-three-men-who-carried-out-deadly-church-attack-to-be-executed-tonight/",
   "https://www.timesofisrael.com/liveblog_entry/bullet-found-near-golans-home-after-protest-report/",
-  "https://www.timesofisrael.com/liveblog_entry/five-arrested-in-eilat-for-rioting-attacking-officers-during-anti-government-protest-suspect-nabbed-in-jerusalem-for-trying-to-damage-cars/"
+  "https://www.timesofisrael.com/liveblog_entry/five-arrested-in-eilat-for-rioting-attacking-officers-during-anti-government-protest-suspect-nabbed-in-jerusalem-for-trying-to-damage-cars/",
+  "https://www.timesofisrael.com/liveblog_entry/police-publish-footage-of-officer-hurt-by-stone-to-head-in-anti-government-riot-in-tel-aviv/"
  ],
  "maariv": [
   "1393456",
@@ -17412,9 +17413,6 @@
   "https://www.wattan.net/ar/news/504644.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284621",
-  "https://alquds.com/ar/posts/284624",
-  "https://alquds.com/ar/posts/284625",
   "https://alquds.com/ar/posts/284626",
   "https://alquds.com/ar/posts/284627",
   "https://alquds.com/ar/posts/284628",
@@ -20411,7 +20409,10 @@
   "https://alquds.com/ar/posts/529854",
   "https://alquds.com/ar/community/5424",
   "https://alquds.com/ar/posts/529857",
-  "https://alquds.com/ar/posts/529858"
+  "https://alquds.com/ar/posts/529858",
+  "https://alquds.com/ar/posts/529859",
+  "https://alquds.com/ar/posts/529860",
+  "https://alquds.com/ar/posts/529864"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796395161",
@@ -24043,5 +24044,7 @@
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
   "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
