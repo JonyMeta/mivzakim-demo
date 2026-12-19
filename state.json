@@ -4649,7 +4649,8 @@
   "1400174",
   "1400177",
   "1400190",
-  "1400194"
+  "1400194",
+  "1400201"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -8059,8 +8060,6 @@
   "https://www.haaretz.co.il/news/world/america/2026-12-19/ty-article/000001a2-8d68-de99-a1bb-8ff9e5500000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/tech/animals/article/22002310",
-  "https://www.israelhayom.co.il/news/local/article/22002278",
   "https://www.israelhayom.co.il/lifestyle/fashion/article/22002448",
   "https://www.israelhayom.co.il/news/politics/article/22002401",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22002576",
@@ -11058,7 +11057,9 @@
   "https://www.israelhayom.co.il/news/defense/article/22095755",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22095828",
   "https://www.israelhayom.co.il/business/article/22095852",
-  "https://www.israelhayom.co.il/tech/tech-news/article/22095707"
+  "https://www.israelhayom.co.il/tech/tech-news/article/22095707",
+  "https://www.israelhayom.co.il/forreal/localy/article/22095873",
+  "https://www.israelhayom.co.il/tech/apps/article/22095887"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17093,10 +17094,10 @@
   "https://www.wattan.net/ar/news/504588.html",
   "https://www.wattan.net/ar/news/504589.html",
   "https://www.wattan.net/ar/news/504590.html",
-  "https://www.wattan.net/ar/news/504593.html"
+  "https://www.wattan.net/ar/news/504593.html",
+  "https://www.wattan.net/ar/news/504594.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284429",
   "https://alquds.com/ar/posts/284432",
   "https://alquds.com/ar/posts/284436",
   "https://alquds.com/ar/posts/284439",
@@ -20095,12 +20096,10 @@
   "https://alquds.com/ar/posts/529664",
   "https://alquds.com/ar/posts/529665",
   "https://alquds.com/ar/posts/529667",
-  "https://alquds.com/ar/posts/529671"
+  "https://alquds.com/ar/posts/529671",
+  "https://alquds.com/ar/community/5407"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796340241",
-  "https://www.aljazeera.net/?t=1796337960",
-  "https://www.aljazeera.net/?t=1796346549",
   "https://www.aljazeera.net/?t=1796345445",
   "https://www.aljazeera.net/?t=1796342979",
   "https://www.aljazeera.net/?t=1796345451",
@@ -23097,7 +23096,10 @@
   "https://www.aljazeera.net/?t=1797671295",
   "https://www.aljazeera.net/?t=1797668540",
   "https://www.aljazeera.net/?t=1797006804",
-  "https://www.aljazeera.net/?t=1797672858"
+  "https://www.aljazeera.net/?t=1797672858",
+  "https://www.aljazeera.net/?t=1797594513",
+  "https://www.aljazeera.net/?t=1797668153",
+  "https://www.aljazeera.net/?t=1797650412"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -23718,7 +23720,6 @@
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
+  "Calcalist: no pude leer la fuente": 1
  }
 }
