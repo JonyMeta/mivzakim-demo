@@ -3216,7 +3216,8 @@
   "https://www.timesofisrael.com/liveblog_entry/two-said-killed-by-idf-in-central-gazas-maghazi-no-immediate-comment-from-idf/",
   "https://www.timesofisrael.com/liveblog_entry/idf-confirms-it-bolstered-forces-in-west-bank-says-troops-conducting-anti-terror-operations/",
   "https://www.timesofisrael.com/liveblog_entry/man-found-dead-after-body-washes-ashore-near-haifa/",
-  "https://www.timesofisrael.com/liveblog_entry/report-eisenkot-agrees-to-lebanon-withdrawal-in-tandem-with-hezbollah-disarmament/"
+  "https://www.timesofisrael.com/liveblog_entry/report-eisenkot-agrees-to-lebanon-withdrawal-in-tandem-with-hezbollah-disarmament/",
+  "https://www.timesofisrael.com/liveblog_entry/drone-and-missile-strikes-not-mines-said-to-be-behind-attacks-on-ships-in-hormuz/"
  ],
  "maariv": [
   "1393456",
@@ -13888,7 +13889,8 @@
   "https://www.calcalist.co.il/world_news/article/r1i3p5qwxe",
   "https://www.calcalist.co.il/market/article/hykz6zlsqzql",
   "https://www.calcalist.co.il/world_news/article/hkjf4sm11xg",
-  "https://www.calcalist.co.il/calcalistech/article/h13m1n7bqg"
+  "https://www.calcalist.co.il/calcalistech/article/h13m1n7bqg",
+  "https://www.calcalist.co.il/calcalistech/article/bjbgch7b7l"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -23694,5 +23696,8 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
