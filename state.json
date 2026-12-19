@@ -3246,7 +3246,8 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-says-two-hezbollah-operatives-killed-in-yesterdays-strike-in-southern-lebanon/",
   "https://www.timesofisrael.com/liveblog_entry/yemens-houthis-say-they-hit-three-power-stations-in-saudi-arabia/",
   "https://www.timesofisrael.com/liveblog_entry/afraid-of-getting-a-bullet-in-the-head-arab-israeli-doctor-quits-after-racist-attack/",
-  "https://www.timesofisrael.com/liveblog_entry/syria-nepal-push-for-independent-un-probe-of-errant-israeli-fire-that-killed-four-peacekeepers/"
+  "https://www.timesofisrael.com/liveblog_entry/syria-nepal-push-for-independent-un-probe-of-errant-israeli-fire-that-killed-four-peacekeepers/",
+  "https://www.timesofisrael.com/liveblog_entry/eight-weeks-before-oct-7-sinwar-described-qatari-funds-to-hamas-as-pipeline-of-living-water-report/"
  ],
  "maariv": [
   "1393456",
@@ -4687,7 +4688,10 @@
   "1400247",
   "1400254",
   "1400256",
-  "1400258"
+  "1400258",
+  "1400260",
+  "1400261",
+  "1400262"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -14968,7 +14972,9 @@
   "2026-12-19 14:51 לאחר העלאת הכוננות - הערכה במערכת הביטחון: שובש הפיגוע המורכב שתוכנן ביו\"ש",
   "2026-12-19 14:51 לאחר העלאת הכוננות - במערכת הביטחון מעריכים: שובש הפיגוע המורכב שתוכנן ביו\"ש",
   "2026-12-19 16:13 במהלך השבת: כ-65 אלף מטיילים פקדו את שמורות הטבע והגנים הלאומיים",
-  "2026-12-19 16:44 דיווח בעזה: הרוג ומספר פצועים בתקיפה בבית חולים במרכז הרצועה"
+  "2026-12-19 16:44 דיווח בעזה: הרוג ומספר פצועים בתקיפה בבית חולים במרכז הרצועה",
+  "2026-12-19 16:53 בעקבות ההתרעה ביהודה ושומרון: הוקפצו במהלך הלילה היחידות המיוחדות של שב\"כ",
+  "2026-12-19 16:59 ליגת העל: הפועל תל אביב והפועל חיפה נפרדו בתיקו 1:1"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -17189,8 +17195,6 @@
   "https://www.wattan.net/ar/news/504627.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284525",
-  "https://alquds.com/ar/community/5161",
   "https://alquds.com/ar/community/5163",
   "https://alquds.com/ar/posts/284528",
   "https://alquds.com/ar/posts/284529",
@@ -20188,7 +20192,9 @@
   "https://alquds.com/ar/posts/529767",
   "https://alquds.com/ar/posts/529768",
   "https://alquds.com/ar/posts/529769",
-  "https://alquds.com/ar/community/5414"
+  "https://alquds.com/ar/community/5414",
+  "https://alquds.com/ar/community/5415",
+  "https://alquds.com/ar/community/5416"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796370808",
@@ -23813,7 +23819,5 @@
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/",
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
