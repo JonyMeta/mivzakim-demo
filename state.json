@@ -15736,7 +15736,8 @@
   "https://www.sadanews.ps/articles/362980.html",
   "https://www.sadanews.ps/news/363005.html",
   "https://www.sadanews.ps/news/363009.html",
-  "https://www.sadanews.ps/articles/363013.html"
+  "https://www.sadanews.ps/articles/363013.html",
+  "https://www.sadanews.ps/news/363024.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -17044,9 +17045,6 @@
   "https://www.wattan.net/ar/news/504571.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5150",
-  "https://alquds.com/ar/posts/284397",
-  "https://alquds.com/ar/posts/284398",
   "https://alquds.com/ar/posts/284399",
   "https://alquds.com/ar/posts/284400",
   "https://alquds.com/ar/posts/284401",
@@ -20043,7 +20041,10 @@
   "https://alquds.com/ar/posts/529606",
   "https://alquds.com/ar/community/5402",
   "https://alquds.com/ar/posts/529608",
-  "https://alquds.com/ar/posts/529610"
+  "https://alquds.com/ar/posts/529610",
+  "https://alquds.com/ar/posts/529611",
+  "https://alquds.com/ar/posts/529612",
+  "https://alquds.com/ar/posts/529613"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796325113",
@@ -23663,5 +23664,8 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
