@@ -1864,7 +1864,8 @@
   "https://www.ynet.co.il/news/article/bkdi11vnbql",
   "https://www.ynet.co.il/news/article/bjxrwdv11mx",
   "https://www.ynet.co.il/news/article/hktaqdeb7l",
-  "https://www.ynet.co.il/news/article/sjbpbwebxl"
+  "https://www.ynet.co.il/news/article/sjbpbwebxl",
+  "https://www.ynet.co.il/news/article/ry4pld4z7l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3308,7 +3309,8 @@
   "https://www.timesofisrael.com/liveblog_entry/police-successfully-extract-knesset-speaker-kahana-after-protesters-blocked-him-from-leaving-house/",
   "https://www.timesofisrael.com/liveblog_entry/anti-government-protesters-descend-onto-ayalon-highway/",
   "https://www.timesofisrael.com/liveblog_entry/mother-of-gaza-hostage-mistakenly-shot-by-idf-troops-tells-protesters-not-to-call-for-the-death-of-any-citizen-of-israel/",
-  "https://www.timesofisrael.com/liveblog_entry/two-teens-arrested-after-alleged-racist-attack-on-bus-driver-in-herzliya/"
+  "https://www.timesofisrael.com/liveblog_entry/two-teens-arrested-after-alleged-racist-attack-on-bus-driver-in-herzliya/",
+  "https://www.timesofisrael.com/liveblog_entry/anti-government-protesters-set-bonfire-as-hundreds-gather-on-tel-aviv-highway/"
  ],
  "maariv": [
   "1393456",
@@ -11936,7 +11938,8 @@
   "https://www.jpost.com/israel-news/article-918694",
   "https://www.jpost.com/israel-news/article-918695",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918701",
-  "https://www.jpost.com/israel-news/defense-news/article-918703"
+  "https://www.jpost.com/israel-news/defense-news/article-918703",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918709"
  ],
  "globes": [
   "1001565252",
@@ -17370,7 +17373,6 @@
   "https://www.wattan.net/ar/news/504641.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284597",
   "https://alquds.com/ar/posts/284602",
   "https://alquds.com/ar/posts/284603",
   "https://alquds.com/ar/posts/284605",
@@ -20369,7 +20371,8 @@
   "https://alquds.com/ar/posts/529842",
   "https://alquds.com/ar/posts/529843",
   "https://alquds.com/ar/posts/529844",
-  "https://alquds.com/ar/posts/529845"
+  "https://alquds.com/ar/posts/529845",
+  "https://alquds.com/ar/posts/529846"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796365982",
@@ -24000,5 +24003,7 @@
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/",
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
