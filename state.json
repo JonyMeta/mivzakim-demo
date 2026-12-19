@@ -17043,7 +17043,6 @@
   "https://www.wattan.net/ar/news/504571.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284394",
   "https://alquds.com/ar/posts/284396",
   "https://alquds.com/ar/community/5149",
   "https://alquds.com/ar/community/5150",
@@ -20042,7 +20041,8 @@
   "https://alquds.com/ar/posts/529603",
   "https://alquds.com/ar/posts/529604",
   "https://alquds.com/ar/posts/529605",
-  "https://alquds.com/ar/posts/529606"
+  "https://alquds.com/ar/posts/529606",
+  "https://alquds.com/ar/community/5402"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796325113",
@@ -23662,5 +23662,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
