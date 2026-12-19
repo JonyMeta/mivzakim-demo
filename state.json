@@ -3238,7 +3238,8 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-believes-it-disrupted-planned-complex-terror-attack-in-west-bank/",
   "https://www.timesofisrael.com/liveblog_entry/two-said-killed-in-israeli-drone-strike-near-buffer-zone-in-southern-lebanon/",
   "https://www.timesofisrael.com/liveblog_entry/7-russian-soldiers-die-in-fire-at-military-hospital-state-media-reports/",
-  "https://www.timesofisrael.com/liveblog_entry/man-seriously-injured-in-jerusalem-area-stabbing/"
+  "https://www.timesofisrael.com/liveblog_entry/man-seriously-injured-in-jerusalem-area-stabbing/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-says-two-hezbollah-operatives-killed-in-yesterdays-strike-in-southern-lebanon/"
  ],
  "maariv": [
   "1393456",
@@ -8083,9 +8084,6 @@
   "https://www.haaretz.co.il/news/world/america/2026-12-19/ty-article/000001a2-8d68-de99-a1bb-8ff9e5500000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/horoscopes/taurus/article/21992039",
-  "https://www.israelhayom.co.il/horoscopes/gemini/article/21992040",
-  "https://www.israelhayom.co.il/horoscopes/cancer/article/21992041",
   "https://www.israelhayom.co.il/horoscopes/leo/article/21992042",
   "https://www.israelhayom.co.il/horoscopes/virgo/article/21992043",
   "https://www.israelhayom.co.il/horoscopes/libra/article/21992044",
@@ -11082,7 +11080,10 @@
   "https://www.israelhayom.co.il/news/world-news/europe/article/22096092",
   "https://www.israelhayom.co.il/news/defense/article/22096171",
   "https://www.israelhayom.co.il/tech/tech-news/article/22095671",
-  "https://www.israelhayom.co.il/news/local/article/22096238"
+  "https://www.israelhayom.co.il/news/local/article/22096238",
+  "https://www.israelhayom.co.il/tech/how-to/article/22096121",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22096169",
+  "https://www.israelhayom.co.il/news/local/article/22096315"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17150,7 +17151,6 @@
   "https://www.wattan.net/ar/news/504616.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284483",
   "https://alquds.com/ar/posts/284484",
   "https://alquds.com/ar/posts/284486",
   "https://alquds.com/ar/posts/284487",
@@ -20149,7 +20149,8 @@
   "https://alquds.com/ar/posts/529717",
   "https://alquds.com/ar/posts/529718",
   "https://alquds.com/ar/posts/529719",
-  "https://alquds.com/ar/posts/529720"
+  "https://alquds.com/ar/posts/529720",
+  "https://alquds.com/ar/community/5413"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796371275",
@@ -23773,5 +23774,7 @@
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/",
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
