@@ -4685,7 +4685,9 @@
   "1400242",
   "1400245",
   "1400247",
-  "1400254"
+  "1400254",
+  "1400256",
+  "1400258"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -8094,7 +8096,8 @@
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-19/ty-article-magazine/.premium/000001a2-8a4b-d329-a1a6-bbcb4bb60000",
   "https://www.haaretz.co.il/news/world/america/2026-12-19/ty-article/000001a2-8d68-de99-a1bb-8ff9e5500000",
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-19/ty-article-magazine/.premium/000001a2-8df4-d92c-a9e3-dff7a1ae0000",
-  "https://www.haaretz.co.il/news/world/america/2026-12-19/ty-article/.premium/000001a2-8e73-de99-a1bb-8efb47950000"
+  "https://www.haaretz.co.il/news/world/america/2026-12-19/ty-article/.premium/000001a2-8e73-de99-a1bb-8efb47950000",
+  "https://www.haaretz.co.il/news/politics/2026-12-19/ty-article/.premium/000001a2-8e69-d329-a1a6-bfebda890000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/travel/tourism-news/article/22003215",
@@ -14963,7 +14966,8 @@
   "2026-12-19 13:44 שר הביטחון ליברמן בתום הערכת מצב: הוחלט על מיקוד ההתרעה ביו\"ש, פעולת סיכול הטרור תימשך",
   "2026-12-19 14:51 לאחר העלאת הכוננות - הערכה במערכת הביטחון: שובש הפיגוע המורכב שתוכנן ביו\"ש",
   "2026-12-19 14:51 לאחר העלאת הכוננות - במערכת הביטחון מעריכים: שובש הפיגוע המורכב שתוכנן ביו\"ש",
-  "2026-12-19 16:13 במהלך השבת: כ-65 אלף מטיילים פקדו את שמורות הטבע והגנים הלאומיים"
+  "2026-12-19 16:13 במהלך השבת: כ-65 אלף מטיילים פקדו את שמורות הטבע והגנים הלאומיים",
+  "2026-12-19 16:44 דיווח בעזה: הרוג ומספר פצועים בתקיפה בבית חולים במרכז הרצועה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -15826,7 +15830,8 @@
   "https://www.sadanews.ps/business/363084.html",
   "https://www.sadanews.ps/articles/363088.html",
   "https://www.sadanews.ps/news/363092.html",
-  "https://www.sadanews.ps/news/363096.html"
+  "https://www.sadanews.ps/news/363096.html",
+  "https://www.sadanews.ps/news/363100.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -17178,11 +17183,11 @@
   "https://www.wattan.net/ar/news/504622.html",
   "https://www.wattan.net/ar/news/504623.html",
   "https://www.wattan.net/ar/news/504624.html",
-  "https://www.wattan.net/ar/news/504625.html"
+  "https://www.wattan.net/ar/news/504625.html",
+  "https://www.wattan.net/ar/news/504626.html",
+  "https://www.wattan.net/ar/news/504627.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284513",
-  "https://alquds.com/ar/community/5156",
   "https://alquds.com/ar/posts/284517",
   "https://alquds.com/ar/community/5158",
   "https://alquds.com/ar/posts/284519",
@@ -20180,12 +20185,11 @@
   "https://alquds.com/ar/posts/529753",
   "https://alquds.com/ar/posts/529754",
   "https://alquds.com/ar/posts/529756",
-  "https://alquds.com/ar/posts/529757"
+  "https://alquds.com/ar/posts/529757",
+  "https://alquds.com/ar/posts/529762",
+  "https://alquds.com/ar/posts/529763"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796369110",
-  "https://www.aljazeera.net/?t=1796326336",
-  "https://www.aljazeera.net/?t=1796331459",
   "https://www.aljazeera.net/?t=1796373682",
   "https://www.aljazeera.net/?t=1796370808",
   "https://www.aljazeera.net/?t=1796376759",
@@ -23182,7 +23186,10 @@
   "https://www.aljazeera.net/?t=1797688876",
   "https://www.aljazeera.net/?t=1797672029",
   "https://www.aljazeera.net/?t=1797679246",
-  "https://www.aljazeera.net/?t=1797683643"
+  "https://www.aljazeera.net/?t=1797683643",
+  "https://www.aljazeera.net/?t=1797677485",
+  "https://www.aljazeera.net/?t=1797690004",
+  "https://www.aljazeera.net/?t=1797686888"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -23804,7 +23811,5 @@
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/",
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
