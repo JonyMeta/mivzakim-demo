@@ -1821,7 +1821,8 @@
   "https://www.ynet.co.il/news/article/bji3ylnwxx",
   "https://www.ynet.co.il/news/article/hknaoe4b7e",
   "https://www.ynet.co.il/news/article/hj1ite411xx",
-  "https://www.ynet.co.il/news/article/s1vg6lewxg"
+  "https://www.ynet.co.il/news/article/s1vg6lewxg",
+  "https://www.ynet.co.il/news/article/r1dt1znbmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3239,7 +3240,8 @@
   "https://www.timesofisrael.com/liveblog_entry/two-said-killed-in-israeli-drone-strike-near-buffer-zone-in-southern-lebanon/",
   "https://www.timesofisrael.com/liveblog_entry/7-russian-soldiers-die-in-fire-at-military-hospital-state-media-reports/",
   "https://www.timesofisrael.com/liveblog_entry/man-seriously-injured-in-jerusalem-area-stabbing/",
-  "https://www.timesofisrael.com/liveblog_entry/idf-says-two-hezbollah-operatives-killed-in-yesterdays-strike-in-southern-lebanon/"
+  "https://www.timesofisrael.com/liveblog_entry/idf-says-two-hezbollah-operatives-killed-in-yesterdays-strike-in-southern-lebanon/",
+  "https://www.timesofisrael.com/liveblog_entry/yemens-houthis-say-they-hit-three-power-stations-in-saudi-arabia/"
  ],
  "maariv": [
   "1393456",
@@ -17148,10 +17150,11 @@
   "https://www.wattan.net/ar/news/504612.html",
   "https://www.wattan.net/ar/news/504613.html",
   "https://www.wattan.net/ar/news/504615.html",
-  "https://www.wattan.net/ar/news/504616.html"
+  "https://www.wattan.net/ar/news/504616.html",
+  "https://www.wattan.net/ar/news/504617.html",
+  "https://www.wattan.net/ar/news/504618.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284484",
   "https://alquds.com/ar/posts/284486",
   "https://alquds.com/ar/posts/284487",
   "https://alquds.com/ar/posts/284488",
@@ -20150,7 +20153,8 @@
   "https://alquds.com/ar/posts/529718",
   "https://alquds.com/ar/posts/529719",
   "https://alquds.com/ar/posts/529720",
-  "https://alquds.com/ar/community/5413"
+  "https://alquds.com/ar/community/5413",
+  "https://alquds.com/ar/posts/529721"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796371275",
@@ -23774,7 +23778,5 @@
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/",
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
