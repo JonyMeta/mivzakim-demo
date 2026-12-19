@@ -4618,7 +4618,8 @@
   "1400140",
   "1400141",
   "1400142",
-  "1400143"
+  "1400143",
+  "1400144"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -15675,7 +15676,9 @@
   "https://www.sadanews.ps/business/362892.html",
   "https://www.sadanews.ps/news/362896.html",
   "https://www.sadanews.ps/news/362900.html",
-  "https://www.sadanews.ps/news/362904.html"
+  "https://www.sadanews.ps/news/362904.html",
+  "https://www.sadanews.ps/news/362908.html",
+  "https://www.sadanews.ps/news/362912.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -23594,6 +23597,6 @@
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "N12: no pude leer la fuente": 1
  }
 }
