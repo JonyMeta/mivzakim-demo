@@ -17042,11 +17042,11 @@
   "https://www.wattan.net/ar/news/504568.html",
   "https://www.wattan.net/ar/news/504569.html",
   "https://www.wattan.net/ar/news/504570.html",
-  "https://www.wattan.net/ar/news/504571.html"
+  "https://www.wattan.net/ar/news/504571.html",
+  "https://www.wattan.net/ar/news/504572.html",
+  "https://www.wattan.net/ar/news/504573.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284399",
-  "https://alquds.com/ar/posts/284400",
   "https://alquds.com/ar/posts/284401",
   "https://alquds.com/ar/posts/284402",
   "https://alquds.com/ar/posts/284403",
@@ -20044,7 +20044,9 @@
   "https://alquds.com/ar/posts/529610",
   "https://alquds.com/ar/posts/529611",
   "https://alquds.com/ar/posts/529612",
-  "https://alquds.com/ar/posts/529613"
+  "https://alquds.com/ar/posts/529613",
+  "https://alquds.com/ar/posts/529614",
+  "https://alquds.com/ar/posts/529615"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796325113",
@@ -23664,8 +23666,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
