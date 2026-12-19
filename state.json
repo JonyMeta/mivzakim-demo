@@ -4619,7 +4619,10 @@
   "1400141",
   "1400142",
   "1400143",
-  "1400144"
+  "1400144",
+  "1400145",
+  "1400146",
+  "1400147"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11725,7 +11728,9 @@
   "https://www.jpost.com/israel-news/article-918669",
   "https://www.jpost.com/israel-news/article-918670",
   "https://www.jpost.com/israel-news/defense-news/article-918674",
-  "https://www.jpost.com/israel-news/article-918677"
+  "https://www.jpost.com/israel-news/article-918677",
+  "https://www.jpost.com/israel-news/defense-news/article-918681",
+  "https://www.jpost.com/israel-news/article-918682"
  ],
  "globes": [
   "1001565252",
@@ -15680,7 +15685,10 @@
   "https://www.sadanews.ps/news/362908.html",
   "https://www.sadanews.ps/news/362912.html",
   "https://www.sadanews.ps/news/362916.html",
-  "https://www.sadanews.ps/news/362920.html"
+  "https://www.sadanews.ps/news/362920.html",
+  "https://www.sadanews.ps/news/362924.html",
+  "https://www.sadanews.ps/news/362928.html",
+  "https://www.sadanews.ps/business/362932.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -16978,7 +16986,8 @@
   "https://www.wattan.net/ar/news/504561.html",
   "https://www.wattan.net/ar/news/504562.html",
   "https://www.wattan.net/ar/news/504563.html",
-  "https://www.wattan.net/ar/news/504564.html"
+  "https://www.wattan.net/ar/news/504564.html",
+  "https://www.wattan.net/ar/news/504565.html"
  ],
  "alquds": [
   "https://alquds.com/ar/community/5146",
@@ -23598,7 +23607,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
