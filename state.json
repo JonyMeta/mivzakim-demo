@@ -1808,7 +1808,8 @@
   "https://www.ynet.co.il/news/article/rjxi4o7bxl",
   "https://www.ynet.co.il/news/article/sjz0xkmwqe",
   "https://www.ynet.co.il/news/article/hjo0hfxz7g",
-  "https://www.ynet.co.il/news/article/hjuezq7wme"
+  "https://www.ynet.co.il/news/article/hjuezq7wme",
+  "https://www.ynet.co.il/news/article/s1ma65q117x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3207,7 +3208,8 @@
   "https://www.timesofisrael.com/liveblog_entry/trump-says-he-will-meet-north-koreas-kim-sometime-next-year/",
   "https://www.timesofisrael.com/liveblog_entry/ny-judge-sentences-luigi-mangione-to-35-years-prison-for-killing-insurance-executive/",
   "https://www.timesofisrael.com/liveblog_entry/trump-administration-said-advancing-7b-arms-package-for-israel-senior-congressional-dems-object/",
-  "https://www.timesofisrael.com/liveblog_entry/idf-said-to-deploy-troops-across-west-bank-following-unusual-security-alert/"
+  "https://www.timesofisrael.com/liveblog_entry/idf-said-to-deploy-troops-across-west-bank-following-unusual-security-alert/",
+  "https://www.timesofisrael.com/liveblog_entry/two-said-killed-by-idf-in-central-gazas-maghazi-no-immediate-comment-from-idf/"
  ],
  "maariv": [
   "1393456",
@@ -4626,7 +4628,8 @@
   "1400145",
   "1400146",
   "1400147",
-  "1400148"
+  "1400148",
+  "1400162"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -12527,7 +12530,9 @@
   "1001567658",
   "1001568115",
   "1001567956",
-  "1001567958"
+  "1001567958",
+  "1001567920",
+  "1001568118"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -13850,7 +13855,8 @@
   "https://www.calcalist.co.il/local_news/article/skma0017zml",
   "https://www.calcalist.co.il/calcalistech/article/rkrrsx711ml",
   "https://www.calcalist.co.il/world_news/article/hyudykqwqe",
-  "https://www.calcalist.co.il/world_news/article/sy15yq7wme"
+  "https://www.calcalist.co.il/world_news/article/sy15yq7wme",
+  "https://www.calcalist.co.il/world_news/article/r1i3p5qwxe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -14859,7 +14865,8 @@
   "2026-12-19 02:25 לואיג'י מנג'יונה נידון ליותר מ-35 שנות מאסר בגין הריגת מנכ\"ל חברת ביטוח בניו יורק",
   "2026-12-19 04:48 דיווח: ממשל טראמפ פועל לעקוף את התנגדות הקונגרס ולאשר מכירת נשק לישראל",
   "2026-12-19 07:02 התרעה חריגה ביו\"ש: תושבים הונחו לא לצאת מגבולות יישובים, נוכחות גדולה של צה\"ל במקום",
-  "2026-12-19 07:40 ההתרעה החריגה ביו\"ש: דיווחים פלסטינים על הטלת סגר בשכם, קלקיליה וג'נין"
+  "2026-12-19 07:40 ההתרעה החריגה ביו\"ש: דיווחים פלסטינים על הטלת סגר בשכם, קלקיליה וג'נין",
+  "2026-12-19 08:06 צה\"ל: הכוננות ביו\"ש הועלתה בלילה, פועלים ביוזמה ובהתקפיות לסיכול טרור. אין הנחיות לעורף"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -15705,7 +15712,8 @@
   "https://www.sadanews.ps/news/362960.html",
   "https://www.sadanews.ps/news/362964.html",
   "https://www.sadanews.ps/news/362968.html",
-  "https://www.sadanews.ps/news/362972.html"
+  "https://www.sadanews.ps/news/362972.html",
+  "https://www.sadanews.ps/articles/362976.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -17006,7 +17014,8 @@
   "https://www.wattan.net/ar/news/504564.html",
   "https://www.wattan.net/ar/news/504565.html",
   "https://www.wattan.net/ar/news/504566.html",
-  "https://www.wattan.net/ar/news/504567.html"
+  "https://www.wattan.net/ar/news/504567.html",
+  "https://www.wattan.net/ar/news/504568.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/284384",
