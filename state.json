@@ -3263,7 +3263,8 @@
   "https://www.timesofisrael.com/liveblog_entry/france-deploys-70000-police-offers-bans-protests-over-fears-of-october-riots-repeat/",
   "https://www.timesofisrael.com/liveblog_entry/golan-meets-with-authorities-ahead-of-anti-government-protests-says-police-will-work-to-prevent-violence/",
   "https://www.timesofisrael.com/liveblog_entry/three-reportedly-killed-in-strike-on-police-station-in-southern-gaza/",
-  "https://www.timesofisrael.com/liveblog_entry/report-palestinian-injured-in-settler-assault-yesterday-footage-shows-him-being-beaten-by-masked-men/"
+  "https://www.timesofisrael.com/liveblog_entry/report-palestinian-injured-in-settler-assault-yesterday-footage-shows-him-being-beaten-by-masked-men/",
+  "https://www.timesofisrael.com/liveblog_entry/protesters-target-knesset-speaker-kahana-during-shabbat-visit-to-southern-community/"
  ],
  "maariv": [
   "1393456",
@@ -8143,9 +8144,6 @@
   "https://www.haaretz.co.il/news/politi/2026-12-19/ty-article-live/.premium/000001a2-8f3c-dbce-a3e2-ff7c44d10000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/crime/article/22003940",
-  "https://www.israelhayom.co.il/news/crime/article/22003956",
-  "https://www.israelhayom.co.il/news/politics/article/22004017",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22004046",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22003981",
   "https://www.israelhayom.co.il/news/crime/article/22004020",
@@ -11142,7 +11140,10 @@
   "https://www.israelhayom.co.il/news/local/article/22097670",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22097771",
   "https://www.israelhayom.co.il/sport/article/22097877",
-  "https://www.israelhayom.co.il/culture/tv/article/22097927"
+  "https://www.israelhayom.co.il/culture/tv/article/22097927",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22097800",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22098013",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22097960"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17257,7 +17258,6 @@
   "https://www.wattan.net/ar/news/504631.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284547",
   "https://alquds.com/ar/posts/284548",
   "https://alquds.com/ar/posts/284549",
   "https://alquds.com/ar/posts/284550",
@@ -20256,7 +20256,8 @@
   "https://alquds.com/ar/posts/529794",
   "https://alquds.com/ar/posts/529795",
   "https://alquds.com/ar/posts/529796",
-  "https://alquds.com/ar/posts/529797"
+  "https://alquds.com/ar/posts/529797",
+  "https://alquds.com/ar/posts/529799"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796379239",
@@ -23882,7 +23883,5 @@
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/",
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
