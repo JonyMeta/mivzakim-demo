@@ -8023,7 +8023,6 @@
   "https://www.haaretz.co.il/opinions/2026-12-19/ty-article-opinion/.premium/000001a2-8967-de99-a1bb-8fff423c0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22001832",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22001610",
   "https://www.israelhayom.co.il/lifestyle/design/article/22001635",
   "https://www.israelhayom.co.il/forreal/localy/article/21980851",
@@ -11022,7 +11021,8 @@
   "https://www.israelhayom.co.il/news/defense/article/22095290",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22095304",
   "https://www.israelhayom.co.il/culture/tv/article/22088421",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22095392"
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22095392",
+  "https://www.israelhayom.co.il/sport/article/22095408"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15672,7 +15672,10 @@
   "https://www.sadanews.ps/news/362880.html",
   "https://www.sadanews.ps/news/362884.html",
   "https://www.sadanews.ps/news/362888.html",
-  "https://www.sadanews.ps/business/362892.html"
+  "https://www.sadanews.ps/business/362892.html",
+  "https://www.sadanews.ps/news/362896.html",
+  "https://www.sadanews.ps/news/362900.html",
+  "https://www.sadanews.ps/news/362904.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -16969,10 +16972,10 @@
   "https://www.wattan.net/ar/news/504560.html",
   "https://www.wattan.net/ar/news/504561.html",
   "https://www.wattan.net/ar/news/504562.html",
-  "https://www.wattan.net/ar/news/504563.html"
+  "https://www.wattan.net/ar/news/504563.html",
+  "https://www.wattan.net/ar/news/504564.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284377",
   "https://alquds.com/ar/community/5146",
   "https://alquds.com/ar/posts/284380",
   "https://alquds.com/ar/posts/284383",
@@ -19971,7 +19974,8 @@
   "https://alquds.com/ar/posts/529583",
   "https://alquds.com/ar/posts/529584",
   "https://alquds.com/ar/posts/529585",
-  "https://alquds.com/ar/posts/529586"
+  "https://alquds.com/ar/posts/529586",
+  "https://alquds.com/ar/community/5399"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796317163",
@@ -23189,7 +23193,8 @@
   "https://www.iranintl.com/en/202612175050",
   "https://www.iranintl.com/en/202612180989",
   "https://www.iranintl.com/en/202612183002",
-  "https://www.iranintl.com/en/202612188187"
+  "https://www.iranintl.com/en/202612188187",
+  "https://www.iranintl.com/en/202612188561"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -23588,5 +23593,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
