@@ -8015,7 +8015,8 @@
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-18/ty-article/000001a2-8afe-de99-a1bb-8eff8b2d0000",
   "https://www.haaretz.co.il/sport/nba/2026-12-18/ty-article/000001a2-8b06-d92c-a9e3-db8762a50000",
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-18/ty-article/000001a2-8b19-de99-a1bb-8ff96a920000",
-  "https://www.haaretz.co.il/news/dailynews/2026-12-19/ty-article-live/000001a2-8b28-de99-a1bb-8ff901f90000"
+  "https://www.haaretz.co.il/news/dailynews/2026-12-19/ty-article-live/000001a2-8b28-de99-a1bb-8ff901f90000",
+  "https://www.haaretz.co.il/opinions/2026-12-19/ty-article-opinion/.premium/000001a2-8967-de99-a1bb-8fff423c0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22001029",
@@ -16964,7 +16965,6 @@
   "https://www.wattan.net/ar/news/504562.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284365",
   "https://alquds.com/ar/posts/284367",
   "https://alquds.com/ar/posts/284368",
   "https://alquds.com/ar/posts/284369",
@@ -19963,7 +19963,8 @@
   "https://alquds.com/ar/posts/529566",
   "https://alquds.com/ar/posts/529567",
   "https://alquds.com/ar/posts/529568",
-  "https://alquds.com/ar/posts/529575"
+  "https://alquds.com/ar/posts/529575",
+  "https://alquds.com/ar/posts/529576"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796321981",
@@ -23580,5 +23581,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
