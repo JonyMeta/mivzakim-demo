@@ -1834,7 +1834,8 @@
   "https://www.ynet.co.il/news/article/sya6114nzxl",
   "https://www.ynet.co.il/news/article/rka00renzxx",
   "https://www.ynet.co.il/news/article/hje9wnnbmx",
-  "https://www.ynet.co.il/news/article/hjrxuvn11qx"
+  "https://www.ynet.co.il/news/article/hjrxuvn11qx",
+  "https://www.ynet.co.il/news/article/bydciv4117l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -17250,8 +17251,6 @@
   "https://www.wattan.net/ar/news/504630.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284545",
-  "https://alquds.com/ar/posts/284546",
   "https://alquds.com/ar/posts/284547",
   "https://alquds.com/ar/posts/284548",
   "https://alquds.com/ar/posts/284549",
@@ -20249,7 +20248,9 @@
   "https://alquds.com/ar/posts/529792",
   "https://alquds.com/ar/posts/529793",
   "https://alquds.com/ar/posts/529794",
-  "https://alquds.com/ar/posts/529795"
+  "https://alquds.com/ar/posts/529795",
+  "https://alquds.com/ar/posts/529796",
+  "https://alquds.com/ar/posts/529797"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796381544",
@@ -23470,7 +23471,8 @@
   "https://www.iranintl.com/en/202612188187",
   "https://www.iranintl.com/en/202612188561",
   "https://www.iranintl.com/en/202612198797",
-  "https://www.iranintl.com/en/202612198441"
+  "https://www.iranintl.com/en/202612198441",
+  "https://www.iranintl.com/en/202612197211"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -23874,5 +23876,7 @@
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/",
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
