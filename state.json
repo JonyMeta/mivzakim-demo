@@ -4713,7 +4713,8 @@
   "1400280",
   "1400282",
   "1400285",
-  "1400287"
+  "1400287",
+  "1400289"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -13990,7 +13991,8 @@
   "https://www.calcalist.co.il/calcalistech/article/bjbgch7b7l",
   "https://www.calcalist.co.il/calcalistech/article/byh9yt7b7l",
   "https://www.calcalist.co.il/real-estate/article/rjuewgezql",
-  "https://www.calcalist.co.il/local_news/article/hjnxhq4bxe"
+  "https://www.calcalist.co.il/local_news/article/hjnxhq4bxe",
+  "https://www.calcalistech.com/ctechnews/article/sktffnezxg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -17246,7 +17248,6 @@
   "https://www.wattan.net/ar/news/504630.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284544",
   "https://alquds.com/ar/posts/284545",
   "https://alquds.com/ar/posts/284546",
   "https://alquds.com/ar/posts/284547",
@@ -20245,7 +20246,8 @@
   "https://alquds.com/ar/posts/529791",
   "https://alquds.com/ar/posts/529792",
   "https://alquds.com/ar/posts/529793",
-  "https://alquds.com/ar/posts/529794"
+  "https://alquds.com/ar/posts/529794",
+  "https://alquds.com/ar/posts/529795"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796381544",
@@ -23870,8 +23872,5 @@
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/",
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
