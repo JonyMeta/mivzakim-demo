@@ -17087,7 +17087,6 @@
   "https://www.wattan.net/ar/news/504589.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284417",
   "https://alquds.com/ar/posts/284419",
   "https://alquds.com/ar/posts/284424",
   "https://alquds.com/ar/posts/284423",
@@ -20086,13 +20085,10 @@
   "https://alquds.com/ar/posts/529650",
   "https://alquds.com/ar/posts/529651",
   "https://alquds.com/ar/posts/529653",
-  "https://alquds.com/ar/posts/529656"
+  "https://alquds.com/ar/posts/529656",
+  "https://alquds.com/ar/posts/529660"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796328938",
-  "https://www.aljazeera.net/?t=1796330334",
-  "https://www.aljazeera.net/?t=1796330441",
-  "https://www.aljazeera.net/?t=1796332875",
   "https://www.aljazeera.net/?t=1796335680",
   "https://www.aljazeera.net/?t=1796332953",
   "https://www.aljazeera.net/?t=1796325347",
@@ -23088,7 +23084,11 @@
   "https://www.aljazeera.net/?p=10278608",
   "https://www.aljazeera.net/?t=1797662647",
   "https://www.aljazeera.net/?t=1797659904",
-  "https://www.aljazeera.net/?t=1797667470"
+  "https://www.aljazeera.net/?t=1797667470",
+  "https://www.aljazeera.net/?t=1797571702",
+  "https://www.aljazeera.net/?p=10278765",
+  "https://www.aljazeera.net/?t=1797669202",
+  "https://www.aljazeera.net/?t=1797664561"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -23706,5 +23706,8 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
