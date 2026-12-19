@@ -4662,7 +4662,8 @@
   "1400201",
   "1400203",
   "1400209",
-  "1400214"
+  "1400214",
+  "1400221"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -17124,12 +17125,10 @@
   "https://www.wattan.net/ar/news/504606.html",
   "https://www.wattan.net/ar/news/504607.html",
   "https://www.wattan.net/ar/news/504608.html",
-  "https://www.wattan.net/ar/news/504609.html"
+  "https://www.wattan.net/ar/news/504609.html",
+  "https://www.wattan.net/ar/news/504611.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284464",
-  "https://alquds.com/ar/posts/284465",
-  "https://alquds.com/ar/posts/284466",
   "https://alquds.com/ar/posts/284469",
   "https://alquds.com/ar/posts/284470",
   "https://alquds.com/ar/posts/284471",
@@ -20126,10 +20125,12 @@
   "https://alquds.com/ar/posts/529699",
   "https://alquds.com/ar/posts/529700",
   "https://alquds.com/ar/community/5411",
-  "https://alquds.com/ar/posts/529701"
+  "https://alquds.com/ar/posts/529701",
+  "https://alquds.com/ar/community/5412",
+  "https://alquds.com/ar/posts/529702",
+  "https://alquds.com/ar/posts/529703"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796368004",
   "https://www.aljazeera.net/?t=1795963042",
   "https://www.aljazeera.net/?t=1796365016",
   "https://www.aljazeera.net/?t=1796368380",
@@ -23128,7 +23129,8 @@
   "https://www.aljazeera.net/?t=1797670213",
   "https://www.aljazeera.net/?t=1797680628",
   "https://www.aljazeera.net/?t=1797669104",
-  "https://www.aljazeera.net/?t=1797673798"
+  "https://www.aljazeera.net/?t=1797673798",
+  "https://www.aljazeera.net/?t=1797668895"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -23750,7 +23752,5 @@
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/",
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
