@@ -12011,7 +12011,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918701",
   "https://www.jpost.com/israel-news/defense-news/article-918703",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918709",
-  "https://www.jpost.com/israel-news/article-918712"
+  "https://www.jpost.com/israel-news/article-918712",
+  "https://www.jpost.com/israel-news/article-918714"
  ],
  "globes": [
   "1001565252",
@@ -17460,7 +17461,6 @@
   "https://www.wattan.net/ar/news/504644.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284657",
   "https://alquds.com/ar/posts/284660",
   "https://alquds.com/ar/posts/284661",
   "https://alquds.com/ar/posts/284662",
@@ -20459,7 +20459,8 @@
   "https://alquds.com/ar/community/5427",
   "https://alquds.com/ar/community/5428",
   "https://alquds.com/ar/community/5429",
-  "https://alquds.com/ar/posts/529893"
+  "https://alquds.com/ar/posts/529893",
+  "https://alquds.com/ar/community/5430"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796397426",
@@ -24092,5 +24093,7 @@
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
   "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
