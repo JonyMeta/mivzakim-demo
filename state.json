@@ -8013,7 +8013,6 @@
   "https://www.haaretz.co.il/news/dailynews/2026-12-19/ty-article-live/000001a2-8b28-de99-a1bb-8ff901f90000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/localy/article/22001452",
   "https://www.israelhayom.co.il/news/politics/article/22001622",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22001614",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22001029",
@@ -11012,7 +11011,8 @@
   "https://www.israelhayom.co.il/news/world-news/europe/article/22095203",
   "https://www.israelhayom.co.il/culture/tv/article/22095220",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22095235",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22095282"
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22095282",
+  "https://www.israelhayom.co.il/news/defense/article/22095290"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -23573,9 +23573,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1,
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
