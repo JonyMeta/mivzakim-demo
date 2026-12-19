@@ -3229,7 +3229,9 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-lowers-alert-level-in-west-bank-communities-operations-ongoing-near-nablus/",
   "https://www.timesofisrael.com/liveblog_entry/death-toll-from-central-gaza-strike-targeting-terror-operative-rises-to-3/",
   "https://www.timesofisrael.com/liveblog_entry/hamas-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefire/",
-  "https://www.timesofisrael.com/liveblog_entry/idf-narrows-heightened-west-bank-alert-to-specific-area-following-fresh-assessment/"
+  "https://www.timesofisrael.com/liveblog_entry/idf-narrows-heightened-west-bank-alert-to-specific-area-following-fresh-assessment/",
+  "https://www.timesofisrael.com/liveblog_entry/london-gallery-exhibits-israeli-soldiers-dating-app-photos-taken-in-gaza/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-believes-it-disrupted-planned-complex-terror-attack-in-west-bank/"
  ],
  "maariv": [
   "1393456",
@@ -8070,8 +8072,6 @@
   "https://www.haaretz.co.il/news/world/america/2026-12-19/ty-article/000001a2-8d68-de99-a1bb-8ff9e5500000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/22002740",
-  "https://www.israelhayom.co.il/food/recipes/article/22002668",
   "https://www.israelhayom.co.il/opinions/article/22002870",
   "https://www.israelhayom.co.il/horoscopes/aries/article/21992038",
   "https://www.israelhayom.co.il/horoscopes/taurus/article/21992039",
@@ -11069,7 +11069,9 @@
   "https://www.israelhayom.co.il/lifestyle/fashion/article/22088348",
   "https://www.israelhayom.co.il/travel/aviation/article/22095943",
   "https://www.israelhayom.co.il/news/local/article/22095817",
-  "https://www.israelhayom.co.il/tech/tech-news/article/22096068"
+  "https://www.israelhayom.co.il/tech/tech-news/article/22096068",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22096092",
+  "https://www.israelhayom.co.il/news/defense/article/22096171"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -23748,5 +23750,7 @@
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/",
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
