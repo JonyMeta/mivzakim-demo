@@ -1835,7 +1835,8 @@
   "https://www.ynet.co.il/news/article/rka00renzxx",
   "https://www.ynet.co.il/news/article/hje9wnnbmx",
   "https://www.ynet.co.il/news/article/hjrxuvn11qx",
-  "https://www.ynet.co.il/news/article/bydciv4117l"
+  "https://www.ynet.co.il/news/article/bydciv4117l",
+  "https://www.ynet.co.il/news/article/s1pdpvnwqx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4716,7 +4717,9 @@
   "1400282",
   "1400285",
   "1400287",
-  "1400289"
+  "1400289",
+  "1400295",
+  "1400297"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -8136,7 +8139,8 @@
   "https://www.haaretz.co.il/news/world/asia/2026-12-19/ty-article-magazine/.premium/000001a2-8ed7-dbce-a3e2-ffff7f950000",
   "https://www.haaretz.co.il/news/weather/2026-12-19/ty-article/.premium/000001a2-8f08-deb3-adbe-cfcd82140000",
   "https://www.haaretz.co.il/news/picoftheday/2026-12-19/ty-article-magazine/.premium/000001a2-8eee-d329-a1a6-bfee453c0000",
-  "https://www.haaretz.co.il/sport/world-soccer/2026-12-19/ty-article/000001a2-8f28-d329-a1a6-bfaa1bbd0000"
+  "https://www.haaretz.co.il/sport/world-soccer/2026-12-19/ty-article/000001a2-8f28-d329-a1a6-bfaa1bbd0000",
+  "https://www.haaretz.co.il/news/politi/2026-12-19/ty-article-live/.premium/000001a2-8f3c-dbce-a3e2-ff7c44d10000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/crime/article/22003940",
@@ -15025,7 +15029,8 @@
   "2026-12-19 18:11 השר גולן בתום הערכת מצב: \"המשטרה תפעל בנחישות מול ניסיונות לבצע לינצ'ים באזרחים\"",
   "2026-12-19 18:18 שלושה אזרחים ישראלים חולצו מהעיר יריחו במהלך סוף השבוע, אחרי שנכנסו אליה ברכבם",
   "2026-12-19 18:58 מפגינים התאספו מול בית בו התארח במהלך השבת יו\"ר הכנסת כהנא, ביישוב בני דקלים שבלכיש",
-  "2026-12-19 19:15 בן גביר בריאיון: \"לא מצדיק את מי שצועק 'מוות לערבים', זה לא בסדר\""
+  "2026-12-19 19:15 בן גביר בריאיון: \"לא מצדיק את מי שצועק 'מוות לערבים', זה לא בסדר\"",
+  "2026-12-19 19:24 לקראת הפגנת הימין בתל אביב: המשטרה חסמה את נתיבי איילון דרום באזור שדרות רוקח"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -17248,7 +17253,8 @@
   "https://www.wattan.net/ar/news/504627.html",
   "https://www.wattan.net/ar/news/504628.html",
   "https://www.wattan.net/ar/news/504629.html",
-  "https://www.wattan.net/ar/news/504630.html"
+  "https://www.wattan.net/ar/news/504630.html",
+  "https://www.wattan.net/ar/news/504631.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/284547",
@@ -20253,8 +20259,6 @@
   "https://alquds.com/ar/posts/529797"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796381544",
-  "https://www.aljazeera.net/?t=1796373234",
   "https://www.aljazeera.net/?t=1796379239",
   "https://www.aljazeera.net/?t=1796383079",
   "https://www.aljazeera.net/?t=1796026521",
@@ -23252,7 +23256,9 @@
   "https://www.aljazeera.net/?t=1797693473",
   "https://www.aljazeera.net/?t=1797693928",
   "https://www.aljazeera.net/?t=1797678656",
-  "https://www.aljazeera.net/?t=1797692963"
+  "https://www.aljazeera.net/?t=1797692963",
+  "https://www.aljazeera.net/?t=1797165310",
+  "https://www.aljazeera.net/?t=1797699893"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -23877,6 +23883,6 @@
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Calcalist: no pude leer la fuente": 1
  }
 }
