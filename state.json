@@ -8148,7 +8148,8 @@
   "https://www.haaretz.co.il/news/weather/2026-12-19/ty-article/.premium/000001a2-8f08-deb3-adbe-cfcd82140000",
   "https://www.haaretz.co.il/news/picoftheday/2026-12-19/ty-article-magazine/.premium/000001a2-8eee-d329-a1a6-bfee453c0000",
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-19/ty-article/000001a2-8f28-d329-a1a6-bfaa1bbd0000",
-  "https://www.haaretz.co.il/news/politi/2026-12-19/ty-article-live/.premium/000001a2-8f3c-dbce-a3e2-ff7c44d10000"
+  "https://www.haaretz.co.il/news/politi/2026-12-19/ty-article-live/.premium/000001a2-8f3c-dbce-a3e2-ff7c44d10000",
+  "https://www.haaretz.co.il/news/world/europe/2026-12-19/ty-article-magazine/.premium/000001a2-8f46-dbce-a3e2-ff6ea0510000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/sport/world-soccer/article/22004046",
@@ -17269,9 +17270,6 @@
   "https://www.wattan.net/ar/news/504632.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284553",
-  "https://alquds.com/ar/posts/284556",
-  "https://alquds.com/ar/posts/284557",
   "https://alquds.com/ar/posts/284558",
   "https://alquds.com/ar/posts/284559",
   "https://alquds.com/ar/posts/284561",
@@ -20268,7 +20266,10 @@
   "https://alquds.com/ar/posts/529806",
   "https://alquds.com/ar/posts/529807",
   "https://alquds.com/ar/posts/529808",
-  "https://alquds.com/ar/posts/529809"
+  "https://alquds.com/ar/posts/529809",
+  "https://alquds.com/ar/posts/529810",
+  "https://alquds.com/ar/posts/529811",
+  "https://alquds.com/ar/posts/529812"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796026521",
@@ -23894,5 +23895,8 @@
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/",
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
