@@ -4645,7 +4645,8 @@
   "1400171",
   "1400174",
   "1400177",
-  "1400190"
+  "1400190",
+  "1400194"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -8054,7 +8055,6 @@
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-19/ty-article-magazine/.premium/000001a2-8a4b-d329-a1a6-bbcb4bb60000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/local/article/22002100",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22002363",
   "https://www.israelhayom.co.il/tech/animals/article/22002310",
   "https://www.israelhayom.co.il/news/local/article/22002278",
@@ -11053,7 +11053,8 @@
   "https://www.israelhayom.co.il/health/article/22095734",
   "https://www.israelhayom.co.il/tech/tech-news/article/22095659",
   "https://www.israelhayom.co.il/news/defense/article/22095755",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22095828"
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22095828",
+  "https://www.israelhayom.co.il/business/article/22095852"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17084,10 +17085,10 @@
   "https://www.wattan.net/ar/news/504586.html",
   "https://www.wattan.net/ar/news/504587.html",
   "https://www.wattan.net/ar/news/504588.html",
-  "https://www.wattan.net/ar/news/504589.html"
+  "https://www.wattan.net/ar/news/504589.html",
+  "https://www.wattan.net/ar/news/504590.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284419",
   "https://alquds.com/ar/posts/284424",
   "https://alquds.com/ar/posts/284423",
   "https://alquds.com/ar/posts/284422",
@@ -20086,7 +20087,8 @@
   "https://alquds.com/ar/posts/529651",
   "https://alquds.com/ar/posts/529653",
   "https://alquds.com/ar/posts/529656",
-  "https://alquds.com/ar/posts/529660"
+  "https://alquds.com/ar/posts/529660",
+  "https://alquds.com/ar/posts/529661"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796335680",
@@ -23706,8 +23708,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
