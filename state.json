@@ -8107,9 +8107,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-19/ty-article/.premium/000001a2-8e91-d329-a1a6-bf9b95ed0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/article/22003361",
-  "https://www.israelhayom.co.il/news/world-news/article/22003376",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22003400",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22003431",
   "https://www.israelhayom.co.il/weather/article/22002954",
   "https://www.israelhayom.co.il/news/politics/article/22002941",
@@ -11106,7 +11103,10 @@
   "https://www.israelhayom.co.il/culture/internet-culture/article/22096936",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22096902",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22096909",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22097001"
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22097001",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22088618",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22097081",
+  "https://www.israelhayom.co.il/news/article/22096606"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -12625,7 +12625,8 @@
   "1001568120",
   "1001568121",
   "1001567928",
-  "1001567968"
+  "1001567968",
+  "1001567666"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -17199,8 +17200,6 @@
   "https://www.wattan.net/ar/news/504627.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284529",
-  "https://alquds.com/ar/community/5164",
   "https://alquds.com/ar/posts/284530",
   "https://alquds.com/ar/posts/284531",
   "https://alquds.com/ar/posts/284533",
@@ -20198,7 +20197,9 @@
   "https://alquds.com/ar/community/5415",
   "https://alquds.com/ar/community/5416",
   "https://alquds.com/ar/community/5417",
-  "https://alquds.com/ar/community/5418"
+  "https://alquds.com/ar/community/5418",
+  "https://alquds.com/ar/posts/529771",
+  "https://alquds.com/ar/posts/529772"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796370808",
