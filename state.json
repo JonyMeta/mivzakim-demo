@@ -1880,7 +1880,8 @@
   "https://www.ynet.co.il/news/article/bj5aloebqx",
   "https://www.ynet.co.il/news/article/bjqeo00ebxx",
   "https://www.ynet.co.il/news/article/bjrz9dvb7g",
-  "https://www.ynet.co.il/news/article/b1ywou4bmx"
+  "https://www.ynet.co.il/news/article/b1ywou4bmx",
+  "https://www.ynet.co.il/news/article/r1rqjdn11qe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -17421,8 +17422,6 @@
   "https://www.wattan.net/ar/news/504644.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284627",
-  "https://alquds.com/ar/posts/284628",
   "https://alquds.com/ar/posts/284629",
   "https://alquds.com/ar/posts/284630",
   "https://alquds.com/ar/posts/284631",
@@ -20420,7 +20419,9 @@
   "https://alquds.com/ar/posts/529859",
   "https://alquds.com/ar/posts/529860",
   "https://alquds.com/ar/posts/529864",
-  "https://alquds.com/ar/posts/529865"
+  "https://alquds.com/ar/posts/529865",
+  "https://alquds.com/ar/posts/529868",
+  "https://alquds.com/ar/posts/529869"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796396794",
@@ -24052,5 +24053,7 @@
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
   "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
