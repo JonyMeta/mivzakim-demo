@@ -20057,12 +20057,6 @@
   "https://alquds.com/ar/posts/529622"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796325113",
-  "https://www.aljazeera.net/?t=1796306197",
-  "https://www.aljazeera.net/?t=1796323019",
-  "https://www.aljazeera.net/?t=1796327268",
-  "https://www.aljazeera.net/?t=1796327510",
-  "https://www.aljazeera.net/?t=1796322435",
   "https://www.aljazeera.net/?t=1796321356",
   "https://www.aljazeera.net/?t=1796316561",
   "https://www.aljazeera.net/?t=1796326650",
@@ -23056,7 +23050,13 @@
   "https://www.aljazeera.net/?t=1797481436",
   "https://www.aljazeera.net/?t=1797655661",
   "https://www.aljazeera.net/?t=1797655384",
-  "https://www.aljazeera.net/?t=1797657468"
+  "https://www.aljazeera.net/?t=1797657468",
+  "https://www.aljazeera.net/?t=1797663289",
+  "https://www.aljazeera.net/?t=1797664671",
+  "https://www.aljazeera.net/?t=1797661818",
+  "https://www.aljazeera.net/?t=1797656506",
+  "https://www.aljazeera.net/?t=1797511794",
+  "https://www.aljazeera.net/?p=10278414"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -23675,6 +23675,7 @@
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2,
+  "Israel Hayom: no pude leer la fuente": 1
  }
 }
