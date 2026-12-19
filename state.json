@@ -15769,7 +15769,8 @@
   "https://www.sadanews.ps/news/363009.html",
   "https://www.sadanews.ps/articles/363013.html",
   "https://www.sadanews.ps/news/363024.html",
-  "https://www.sadanews.ps/articles/363028.html"
+  "https://www.sadanews.ps/articles/363028.html",
+  "https://www.sadanews.ps/news/363039.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -17098,7 +17099,6 @@
   "https://www.wattan.net/ar/news/504594.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284432",
   "https://alquds.com/ar/posts/284436",
   "https://alquds.com/ar/posts/284439",
   "https://alquds.com/ar/posts/284440",
@@ -20097,7 +20097,8 @@
   "https://alquds.com/ar/posts/529665",
   "https://alquds.com/ar/posts/529667",
   "https://alquds.com/ar/posts/529671",
-  "https://alquds.com/ar/community/5407"
+  "https://alquds.com/ar/community/5407",
+  "https://alquds.com/ar/posts/529678"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796345445",
@@ -23719,7 +23720,5 @@
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/",
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
