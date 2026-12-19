@@ -1841,7 +1841,8 @@
   "https://www.ynet.co.il/news/article/rj2lns4b7l",
   "https://www.ynet.co.il/news/article/s1jqhhnz7e",
   "https://www.ynet.co.il/news/article/h1eldsnwmg",
-  "https://www.ynet.co.il/news/article/hkteornbxg"
+  "https://www.ynet.co.il/news/article/hkteornbxg",
+  "https://www.ynet.co.il/news/article/bjtryhvzmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3272,7 +3273,9 @@
   "https://www.timesofisrael.com/liveblog_entry/protesters-target-knesset-speaker-kahana-during-shabbat-visit-to-southern-community/",
   "https://www.timesofisrael.com/liveblog_entry/police-shutter-ayalon-highways-southbound-route-in-tel-aviv-ahead-of-anti-government-protest/",
   "https://www.timesofisrael.com/liveblog_entry/report-netanyahu-wont-attend-kaplan-protest-will-deliver-address-remotely/",
-  "https://www.timesofisrael.com/liveblog_entry/hundreds-begin-gathering-in-tel-aviv-an-hour-ahead-of-anti-government-protests-chant-against-government-with-terrorists/"
+  "https://www.timesofisrael.com/liveblog_entry/hundreds-begin-gathering-in-tel-aviv-an-hour-ahead-of-anti-government-protests-chant-against-government-with-terrorists/",
+  "https://www.timesofisrael.com/liveblog_entry/raams-entrance-into-government-likely-to-be-delayed-as-it-may-play-into-the-hands-of-netanyahu-report/",
+  "https://www.timesofisrael.com/liveblog_entry/police-working-to-extract-knesset-speaker-kahana-from-protesters-in-southern-community/"
  ],
  "maariv": [
   "1393456",
@@ -4732,7 +4735,9 @@
   "1400304",
   "1400306",
   "1400307",
-  "1400310"
+  "1400310",
+  "1400313",
+  "1400314"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -14018,7 +14023,8 @@
   "https://www.calcalist.co.il/real-estate/article/rjuewgezql",
   "https://www.calcalist.co.il/local_news/article/hjnxhq4bxe",
   "https://www.calcalistech.com/ctechnews/article/sktffnezxg",
-  "https://www.calcalist.co.il/calcalistech/article/hjie2e4w7e"
+  "https://www.calcalist.co.il/calcalistech/article/hjie2e4w7e",
+  "https://www.calcalist.co.il/local_news/article/rysrisvz7l"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
