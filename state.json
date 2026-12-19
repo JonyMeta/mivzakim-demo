@@ -13946,7 +13946,8 @@
   "https://www.calcalist.co.il/world_news/article/hkjf4sm11xg",
   "https://www.calcalist.co.il/calcalistech/article/h13m1n7bqg",
   "https://www.calcalist.co.il/calcalistech/article/bjbgch7b7l",
-  "https://www.calcalist.co.il/calcalistech/article/byh9yt7b7l"
+  "https://www.calcalist.co.il/calcalistech/article/byh9yt7b7l",
+  "https://www.calcalist.co.il/real-estate/article/rjuewgezql"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -17188,11 +17189,6 @@
   "https://www.wattan.net/ar/news/504627.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284517",
-  "https://alquds.com/ar/community/5158",
-  "https://alquds.com/ar/posts/284519",
-  "https://alquds.com/ar/posts/284521",
-  "https://alquds.com/ar/posts/284523",
   "https://alquds.com/ar/posts/284525",
   "https://alquds.com/ar/community/5161",
   "https://alquds.com/ar/community/5163",
@@ -20187,10 +20183,14 @@
   "https://alquds.com/ar/posts/529756",
   "https://alquds.com/ar/posts/529757",
   "https://alquds.com/ar/posts/529762",
-  "https://alquds.com/ar/posts/529763"
+  "https://alquds.com/ar/posts/529763",
+  "https://alquds.com/ar/posts/529766",
+  "https://alquds.com/ar/posts/529767",
+  "https://alquds.com/ar/posts/529768",
+  "https://alquds.com/ar/posts/529769",
+  "https://alquds.com/ar/community/5414"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796373682",
   "https://www.aljazeera.net/?t=1796370808",
   "https://www.aljazeera.net/?t=1796376759",
   "https://www.aljazeera.net/?t=1796372798",
@@ -23189,7 +23189,8 @@
   "https://www.aljazeera.net/?t=1797683643",
   "https://www.aljazeera.net/?t=1797677485",
   "https://www.aljazeera.net/?t=1797690004",
-  "https://www.aljazeera.net/?t=1797686888"
+  "https://www.aljazeera.net/?t=1797686888",
+  "https://www.aljazeera.net/?t=1797679333"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -23667,7 +23668,8 @@
   "https://www.cnn.com/2026/12/18/tv/video/george-piro-interrogation-saddam-hussein-amanpour",
   "https://www.cnn.com/2026/12/18/world/video/israel-syria-nepal-montgomery-cnni-fast-leaf",
   "https://www.cnn.com/2026/12/19/politics/inside-the-security-scramble-triggered-by-rumors-of-an-iranian-dirty-bomb-in-dc",
-  "https://www.cnn.com/2026/12/19/business/iran-widens-attacks-threatening-oil-supplies-prices"
+  "https://www.cnn.com/2026/12/19/business/iran-widens-attacks-threatening-oil-supplies-prices",
+  "https://www.cnn.com/2026/12/19/middleeast/syria-nepal-israel-investigation-intl"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
@@ -23811,5 +23813,7 @@
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/",
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
