@@ -4679,7 +4679,8 @@
   "1400221",
   "1400225",
   "1400226",
-  "1400229"
+  "1400229",
+  "1400242"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -8090,12 +8091,6 @@
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-19/ty-article-magazine/.premium/000001a2-8df4-d92c-a9e3-dff7a1ae0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/horoscopes/libra/article/21992044",
-  "https://www.israelhayom.co.il/horoscopes/scorpio/article/21992045",
-  "https://www.israelhayom.co.il/horoscopes/sagittarius/article/21992046",
-  "https://www.israelhayom.co.il/horoscopes/capricorn/article/21992048",
-  "https://www.israelhayom.co.il/horoscopes/aquarius/article/21992050",
-  "https://www.israelhayom.co.il/horoscopes/pisces/article/21992051",
   "https://www.israelhayom.co.il/opinions/article/22002895",
   "https://www.israelhayom.co.il/news/politics/article/22002572",
   "https://www.israelhayom.co.il/news/politics/article/22003033",
@@ -11089,7 +11084,13 @@
   "https://www.israelhayom.co.il/tech/tech-news/article/22096169",
   "https://www.israelhayom.co.il/news/local/article/22096315",
   "https://www.israelhayom.co.il/forreal/paparazzi/article/22096307",
-  "https://www.israelhayom.co.il/tech/tech-news/article/22096343"
+  "https://www.israelhayom.co.il/tech/tech-news/article/22096343",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22096442",
+  "https://www.israelhayom.co.il/news/politics/article/22096345",
+  "https://www.israelhayom.co.il/news/politics/article/22096494",
+  "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22096543",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22096398",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22096604"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -23793,5 +23794,7 @@
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/",
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
