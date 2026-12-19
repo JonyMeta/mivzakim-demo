@@ -20168,10 +20168,6 @@
   "https://alquds.com/ar/posts/529730"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796369510",
-  "https://www.aljazeera.net/?t=1796199753",
-  "https://www.aljazeera.net/?t=1796372115",
-  "https://www.aljazeera.net/?t=1795944155",
   "https://www.aljazeera.net/?t=1796369971",
   "https://www.aljazeera.net/?t=1796373364",
   "https://www.aljazeera.net/?p=10198592",
@@ -23167,7 +23163,11 @@
   "https://www.aljazeera.net/?t=1797684011",
   "https://www.aljazeera.net/?t=1797678660",
   "https://www.aljazeera.net/?t=1797681410",
-  "https://www.aljazeera.net/?t=1797685256"
+  "https://www.aljazeera.net/?t=1797685256",
+  "https://www.aljazeera.net/?t=1797675606",
+  "https://www.aljazeera.net/?t=1797686177",
+  "https://www.aljazeera.net/?t=1797680617",
+  "https://www.aljazeera.net/?t=1797682662"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -23789,5 +23789,7 @@
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/",
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
