@@ -12609,7 +12609,8 @@
   "1001567729",
   "1001568120",
   "1001568121",
-  "1001567928"
+  "1001567928",
+  "1001567968"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -17173,7 +17174,6 @@
   "https://www.wattan.net/ar/news/504624.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284508",
   "https://alquds.com/ar/posts/284512",
   "https://alquds.com/ar/posts/284513",
   "https://alquds.com/ar/community/5156",
@@ -20172,7 +20172,8 @@
   "https://alquds.com/ar/posts/529751",
   "https://alquds.com/ar/posts/529752",
   "https://alquds.com/ar/posts/529753",
-  "https://alquds.com/ar/posts/529754"
+  "https://alquds.com/ar/posts/529754",
+  "https://alquds.com/ar/posts/529756"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796371614",
@@ -23796,5 +23797,7 @@
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/",
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
