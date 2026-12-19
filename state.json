@@ -1893,7 +1893,9 @@
   "https://www.ynet.co.il/news/article/r1psokvz7e",
   "https://www.ynet.co.il/news/article/sk9khknzmx",
   "https://www.ynet.co.il/news/article/rjl02tezml",
-  "https://www.ynet.co.il/news/article/hjts6t4z7g"
+  "https://www.ynet.co.il/news/article/hjts6t4z7g",
+  "https://www.ynet.co.il/news/article/h1tp754bml",
+  "https://www.ynet.co.il/news/article/sk0qvcnb7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3354,7 +3356,8 @@
   "https://www.timesofisrael.com/liveblog_entry/trains-in-tel-aviv-returning-to-service-after-protesters-cleared-from-tracks/",
   "https://www.timesofisrael.com/liveblog_entry/eighteen-people-hospitalized-from-anti-government-riot-including-five-cops-medics-say/",
   "https://www.timesofisrael.com/liveblog_entry/29-police-officers-hurt-in-tel-aviv-riots-more-than-20-people-arrested-police-say/",
-  "https://www.timesofisrael.com/liveblog_entry/netanyahu-condemns-unprecedented-police-violence-against-demonstrators-urges-non-violent-opposition/"
+  "https://www.timesofisrael.com/liveblog_entry/netanyahu-condemns-unprecedented-police-violence-against-demonstrators-urges-non-violent-opposition/",
+  "https://www.timesofisrael.com/liveblog_entry/mda-updates-number-of-people-taken-to-hospital-from-tel-aviv-protest-to-34-including-9-police-officers/"
  ],
  "maariv": [
   "1393456",
@@ -8293,7 +8296,6 @@
   "https://www.haaretz.co.il/news/politi/2026-12-20/ty-article/000001a2-9040-d92c-a9e3-dac346770000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/tech/tech-news/article/22004329",
   "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22005344",
   "https://www.israelhayom.co.il/lifestyle/fashion/article/22005190",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22005418",
@@ -11292,7 +11294,8 @@
   "https://www.israelhayom.co.il/opinions/article/22099635",
   "https://www.israelhayom.co.il/opinions/article/22099680",
   "https://www.israelhayom.co.il/news/politics/article/22099689",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22099726"
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22099726",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22099778"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17457,8 +17460,6 @@
   "https://www.wattan.net/ar/news/504644.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284655",
-  "https://alquds.com/ar/posts/284656",
   "https://alquds.com/ar/posts/284657",
   "https://alquds.com/ar/posts/284660",
   "https://alquds.com/ar/posts/284661",
@@ -20456,7 +20457,9 @@
   "https://alquds.com/ar/posts/529890",
   "https://alquds.com/ar/community/5426",
   "https://alquds.com/ar/community/5427",
-  "https://alquds.com/ar/community/5428"
+  "https://alquds.com/ar/community/5428",
+  "https://alquds.com/ar/community/5429",
+  "https://alquds.com/ar/posts/529893"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796397426",
@@ -24089,5 +24092,7 @@
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
   "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
