@@ -1827,7 +1827,8 @@
   "https://www.ynet.co.il/news/article/hywn9114wmx",
   "https://www.ynet.co.il/news/article/bklgxmvzqe",
   "https://www.ynet.co.il/news/article/bjglamewxe",
-  "https://www.ynet.co.il/news/article/hyinh74b7e"
+  "https://www.ynet.co.il/news/article/hyinh74b7e",
+  "https://www.ynet.co.il/news/article/bkgbdx411qe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -8113,13 +8114,10 @@
   "https://www.haaretz.co.il/news/world/europe/2026-12-19/ty-article-magazine/.premium/000001a2-8ea9-deb3-adbe-ceed87ad0000",
   "https://www.haaretz.co.il/news/politics/2026-12-19/ty-article/.premium/000001a2-8e91-d329-a1a6-bf9b95ed0000",
   "https://www.haaretz.co.il/gallery/television/2026-12-19/ty-article/000001a2-8ec0-ddcb-adb3-efd19abc0000",
-  "https://www.haaretz.co.il/news/law/2026-12-19/ty-article/.premium/000001a2-8e1c-deb3-adbe-cedd8b520000"
+  "https://www.haaretz.co.il/news/law/2026-12-19/ty-article/.premium/000001a2-8e1c-deb3-adbe-cedd8b520000",
+  "https://www.haaretz.co.il/opinions/2026-12-19/ty-article-opinion/.premium/000001a2-8537-de8a-abe2-9d37fa0d0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/weather/article/22002954",
-  "https://www.israelhayom.co.il/news/politics/article/22002941",
-  "https://www.israelhayom.co.il/news/local/article/22002483",
-  "https://www.israelhayom.co.il/news/defense/article/22002755",
   "https://www.israelhayom.co.il/news/defense/article/22003470",
   "https://www.israelhayom.co.il/food/recipes/article/21991235",
   "https://www.israelhayom.co.il/news/local/article/22003506",
@@ -11115,7 +11113,11 @@
   "https://www.israelhayom.co.il/travel/tourism-news/article/22088618",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22097081",
   "https://www.israelhayom.co.il/news/article/22096606",
-  "https://www.israelhayom.co.il/food/recipes/article/22090326"
+  "https://www.israelhayom.co.il/food/recipes/article/22090326",
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22095302",
+  "https://www.israelhayom.co.il/culture/tv/article/22097177",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22097146",
+  "https://www.israelhayom.co.il/food/recommendations/article/22054476"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -11826,7 +11828,8 @@
   "https://www.jpost.com/israel-news/crime-in-israel/article-918687",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918690",
   "https://www.jpost.com/israel-news/article-918691",
-  "https://www.jpost.com/israel-news/article-918694"
+  "https://www.jpost.com/israel-news/article-918694",
+  "https://www.jpost.com/israel-news/article-918695"
  ],
  "globes": [
   "1001565252",
@@ -14993,7 +14996,8 @@
   "2026-12-19 16:53 בעקבות ההתרעה ביהודה ושומרון: הוקפצו במהלך הלילה היחידות המיוחדות של שב\"כ",
   "2026-12-19 16:59 ליגת העל: הפועל תל אביב והפועל חיפה נפרדו בתיקו 1:1",
   "2026-12-19 17:40 טיבי: הקריאה \"מוות לערבים\" היא קריאה לרצח עם",
-  "2026-12-19 17:57 פורום רבי-ניצבים וניצבים בדימוס למפכ\"ל: בן גביר רמז לשוטרים לסרב לפקודות"
+  "2026-12-19 17:57 פורום רבי-ניצבים וניצבים בדימוס למפכ\"ל: בן גביר רמז לשוטרים לסרב לפקודות",
+  "2026-12-19 18:02 צה\"ל ושב\"כ: בשבוע האחרון נעצרו ביהודה ושומרון 230 מחבלים"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -17213,7 +17217,8 @@
   "https://www.wattan.net/ar/news/504626.html",
   "https://www.wattan.net/ar/news/504627.html",
   "https://www.wattan.net/ar/news/504628.html",
-  "https://www.wattan.net/ar/news/504629.html"
+  "https://www.wattan.net/ar/news/504629.html",
+  "https://www.wattan.net/ar/news/504630.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/284539",
@@ -20218,9 +20223,6 @@
   "https://alquds.com/ar/posts/529782"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796379985",
-  "https://www.aljazeera.net/?t=1796378037",
-  "https://www.aljazeera.net/?t=1796382038",
   "https://www.aljazeera.net/?t=1796380995",
   "https://www.aljazeera.net/?t=1796380148",
   "https://www.aljazeera.net/?t=1796304775",
@@ -23217,7 +23219,10 @@
   "https://www.aljazeera.net/?t=1797691247",
   "https://www.aljazeera.net/?t=1797097845",
   "https://www.aljazeera.net/?t=1797686664",
-  "https://www.aljazeera.net/?t=1797680978"
+  "https://www.aljazeera.net/?t=1797680978",
+  "https://www.aljazeera.net/?t=1797694575",
+  "https://www.aljazeera.net/?t=1797690549",
+  "https://www.aljazeera.net/?t=1797680425"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
