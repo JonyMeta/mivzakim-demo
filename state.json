@@ -8274,8 +8274,6 @@
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-20/ty-article/000001a2-9029-deb3-adbe-d4ed64760000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/tech/tech-news/article/22004324",
-  "https://www.israelhayom.co.il/culture/tv/article/22004895",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22005311",
   "https://www.israelhayom.co.il/news/politics/article/22005102",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22003854",
@@ -11273,7 +11271,9 @@
   "https://www.israelhayom.co.il/horoscopes/aquarius/article/22039944",
   "https://www.israelhayom.co.il/horoscopes/pisces/article/22039945",
   "https://www.israelhayom.co.il/news/politics/article/22099445",
-  "https://www.israelhayom.co.il/sport/offside/article/22099459"
+  "https://www.israelhayom.co.il/sport/offside/article/22099459",
+  "https://www.israelhayom.co.il/opinions/article/22099534",
+  "https://www.israelhayom.co.il/forreal/localy/article/22099552"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15191,7 +15191,8 @@
   "2026-12-19 23:15 איזנקוט בהודעה רשמית: שוחחתי לראשונה עם נשיא איחוד האמירויות בן זאיד",
   "2026-12-19 23:26 תינוקת בת ארבעה חודשים נהרגה בתאונת דרכים בצפון",
   "2026-12-19 23:32 הפגנת הימין בת\"א: יותר מ-10 שוטרים נפצעו, ארבעה מהם פונו לבי\"ח; 11 מפגינים נעצרו",
-  "2026-12-19 23:57 רכבת ישראל: לאחר פינוי המסילה - תנועת הרכבות באזור ת\"א והמרכז חוזרת לסדרה בהדרגה"
+  "2026-12-19 23:57 רכבת ישראל: לאחר פינוי המסילה - תנועת הרכבות באזור ת\"א והמרכז חוזרת לסדרה בהדרגה",
+  "2026-12-20 00:10 מד\"א: 18 פצועים בהפגנות בתל אביב, חמישה מהם שוטרים; שלושה מהנפגעים פונו במצב בינוני"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -24065,7 +24066,5 @@
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
   "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
