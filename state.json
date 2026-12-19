@@ -1860,7 +1860,8 @@
   "https://www.ynet.co.il/news/article/r1wpclv11xg",
   "https://www.ynet.co.il/news/article/s10ggpnbxe",
   "https://www.ynet.co.il/news/article/byvklvnwme",
-  "https://www.ynet.co.il/news/article/hktebvew7x"
+  "https://www.ynet.co.il/news/article/hktebvew7x",
+  "https://www.ynet.co.il/news/article/bkdi11vnbql"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4779,7 +4780,8 @@
   "1400337",
   "1400338",
   "1400341",
-  "1400342"
+  "1400342",
+  "1400343"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -15115,7 +15117,9 @@
   "2026-12-19 20:59 ח\"כ וסרלאוף במכתב התראה למפכ\"ל וליועמ\"שית: \"כשהפגינו מול החלון שלי המשטרה עמדה מהצד\"",
   "2026-12-19 21:24 לאחר כ-4 שעות שהיה נצור: יו\"ר הכנסת מתן כהנא חולץ מבית קרובי משפחתו בבני דקלים",
   "2026-12-19 21:32 תינוקת בת 4 חודשים נפצעה אנוש בתאונת דרכים סמוך למושב יערה",
-  "2026-12-19 19:33 דיווח: המודיעין האמריקני מייחס לרוסיה את הפיצוצים במפעל חומרי הנפץ בסרביה"
+  "2026-12-19 19:33 דיווח: המודיעין האמריקני מייחס לרוסיה את הפיצוצים במפעל חומרי הנפץ בסרביה",
+  "2026-12-19 21:45 נתיבי איילון נחסמו לתנועה משני הכיוונים",
+  "2026-12-19 21:51 רכבת ישראל: תנועת הרכבות באזור תחנת ת\"א השלום הופסקה לאחר שאנשים נכנסו לשטח המסילה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -17349,15 +17353,10 @@
   "https://www.wattan.net/ar/news/504635.html",
   "https://www.wattan.net/ar/news/504636.html",
   "https://www.wattan.net/ar/news/504637.html",
-  "https://www.wattan.net/ar/news/504638.html"
+  "https://www.wattan.net/ar/news/504638.html",
+  "https://www.wattan.net/ar/news/504639.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284585",
-  "https://alquds.com/ar/posts/284589",
-  "https://alquds.com/ar/posts/284593",
-  "https://alquds.com/ar/posts/284594",
-  "https://alquds.com/ar/posts/284595",
-  "https://alquds.com/ar/posts/284596",
   "https://alquds.com/ar/posts/284597",
   "https://alquds.com/ar/posts/284602",
   "https://alquds.com/ar/posts/284603",
@@ -20351,7 +20350,13 @@
   "https://alquds.com/ar/posts/529833",
   "https://alquds.com/ar/community/5420",
   "https://alquds.com/ar/community/5419",
-  "https://alquds.com/ar/posts/529839"
+  "https://alquds.com/ar/posts/529839",
+  "https://alquds.com/ar/posts/529840",
+  "https://alquds.com/ar/posts/529841",
+  "https://alquds.com/ar/posts/529842",
+  "https://alquds.com/ar/posts/529843",
+  "https://alquds.com/ar/posts/529844",
+  "https://alquds.com/ar/posts/529845"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796386042",
@@ -23980,7 +23985,5 @@
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/",
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
