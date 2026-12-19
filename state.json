@@ -3343,7 +3343,9 @@
   "https://www.timesofisrael.com/liveblog_entry/police-say-11-arrested-at-anti-government-riot-on-ayalon-highway-in-tel-aviv-protesters-chant-may-your-village-burn/",
   "https://www.timesofisrael.com/liveblog_entry/footage-shows-police-officer-shoving-child-to-ground-during-eilat-anti-government-protest/",
   "https://www.timesofisrael.com/liveblog_entry/i24news-team-pepper-sprayed-by-rioters-at-anti-government-protest-in-tel-aviv-taken-to-hospital/",
-  "https://www.timesofisrael.com/liveblog_entry/police-using-stun-grenades-water-cannons-to-clear-anti-government-rioters-from-tel-aviv-highway/"
+  "https://www.timesofisrael.com/liveblog_entry/police-using-stun-grenades-water-cannons-to-clear-anti-government-rioters-from-tel-aviv-highway/",
+  "https://www.timesofisrael.com/liveblog_entry/trains-in-tel-aviv-returning-to-service-after-protesters-cleared-from-tracks/",
+  "https://www.timesofisrael.com/liveblog_entry/eighteen-people-hospitalized-from-anti-government-riot-including-five-cops-medics-say/"
  ],
  "maariv": [
   "1393456",
@@ -4839,7 +4841,8 @@
   "1400381",
   "1400382",
   "1400384",
-  "1400386"
+  "1400386",
+  "1400387"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -8278,8 +8281,6 @@
   "https://www.haaretz.co.il/news/dailynews/2026-12-20/ty-article-live/000001a2-905a-d329-a1a6-bbdaaea10000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22005311",
-  "https://www.israelhayom.co.il/news/politics/article/22005102",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22003854",
   "https://www.israelhayom.co.il/health/article/22004909",
   "https://www.israelhayom.co.il/culture/books/article/22005051",
@@ -11277,7 +11278,9 @@
   "https://www.israelhayom.co.il/news/politics/article/22099445",
   "https://www.israelhayom.co.il/sport/offside/article/22099459",
   "https://www.israelhayom.co.il/opinions/article/22099534",
-  "https://www.israelhayom.co.il/forreal/localy/article/22099552"
+  "https://www.israelhayom.co.il/forreal/localy/article/22099552",
+  "https://www.israelhayom.co.il/opinions/article/22099616",
+  "https://www.israelhayom.co.il/opinions/article/22099635"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -11992,7 +11995,8 @@
   "https://www.jpost.com/israel-news/article-918695",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918701",
   "https://www.jpost.com/israel-news/defense-news/article-918703",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918709"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918709",
+  "https://www.jpost.com/israel-news/article-918712"
  ],
  "globes": [
   "1001565252",
@@ -24070,7 +24074,5 @@
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
   "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
