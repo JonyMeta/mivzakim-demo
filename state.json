@@ -4684,7 +4684,8 @@
   "1400229",
   "1400242",
   "1400245",
-  "1400247"
+  "1400247",
+  "1400254"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -8096,9 +8097,6 @@
   "https://www.haaretz.co.il/news/world/america/2026-12-19/ty-article/.premium/000001a2-8e73-de99-a1bb-8efb47950000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/22002572",
-  "https://www.israelhayom.co.il/news/politics/article/22003033",
-  "https://www.israelhayom.co.il/opinions/article/22003149",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22003215",
   "https://www.israelhayom.co.il/opinions/article/22003231",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22003248",
@@ -11095,7 +11093,10 @@
   "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22096543",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22096398",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22096604",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22096620"
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22096620",
+  "https://www.israelhayom.co.il/news/law/article/22096532",
+  "https://www.israelhayom.co.il/forreal/localy/article/22096587",
+  "https://www.israelhayom.co.il/forreal/localy/article/22090488"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17175,7 +17176,8 @@
   "https://www.wattan.net/ar/news/504621.html",
   "https://www.wattan.net/ar/news/504622.html",
   "https://www.wattan.net/ar/news/504623.html",
-  "https://www.wattan.net/ar/news/504624.html"
+  "https://www.wattan.net/ar/news/504624.html",
+  "https://www.wattan.net/ar/news/504625.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/284513",
@@ -23801,8 +23803,5 @@
   "https://www.washingtonpost.com/world/2026/12/17/netanyahu-condemns-violence-he-calls-mass-protests-new-government/",
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
