@@ -8121,11 +8121,6 @@
   "https://www.haaretz.co.il/opinions/2026-12-19/ty-article-opinion/.premium/000001a2-8537-de8a-abe2-9d37fa0d0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/defense/article/22003470",
-  "https://www.israelhayom.co.il/food/recipes/article/21991235",
-  "https://www.israelhayom.co.il/news/local/article/22003506",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22003510",
-  "https://www.israelhayom.co.il/news/politics/article/22003556",
   "https://www.israelhayom.co.il/culture/tv/article/22003563",
   "https://www.israelhayom.co.il/sport/article/22003512",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22003682",
@@ -11120,7 +11115,12 @@
   "https://www.israelhayom.co.il/magazine/shishabat/article/22095302",
   "https://www.israelhayom.co.il/culture/tv/article/22097177",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22097146",
-  "https://www.israelhayom.co.il/food/recommendations/article/22054476"
+  "https://www.israelhayom.co.il/food/recommendations/article/22054476",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22097286",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22097290",
+  "https://www.israelhayom.co.il/news/politics/article/22096811",
+  "https://www.israelhayom.co.il/health/article/22097151",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22097327"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15002,7 +15002,8 @@
   "2026-12-19 17:57 פורום רבי-ניצבים וניצבים בדימוס למפכ\"ל: בן גביר רמז לשוטרים לסרב לפקודות",
   "2026-12-19 18:02 צה\"ל ושב\"כ: בשבוע האחרון נעצרו ביהודה ושומרון 230 מחבלים",
   "2026-12-19 17:57 מפכ\"לים וניצבים בדימוס למפכ\"ל המשטרה: בן גביר רמז לשוטרים לסרב לפקודות",
-  "2026-12-19 18:11 השר גולן בתום הערכת מצב: \"המשטרה תפעל בנחישות מול ניסיונות לבצע לינצ'ים באזרחים\""
+  "2026-12-19 18:11 השר גולן בתום הערכת מצב: \"המשטרה תפעל בנחישות מול ניסיונות לבצע לינצ'ים באזרחים\"",
+  "2026-12-19 18:18 שלושה אזרחים ישראלים חולצו מהעיר יריחו במהלך סוף השבוע, אחרי שנכנסו אליה ברכבם"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
