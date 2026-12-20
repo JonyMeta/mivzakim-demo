@@ -5029,7 +5029,8 @@
   "1400690",
   "1400691",
   "1400699",
-  "1400704"
+  "1400704",
+  "1400710"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -8547,11 +8548,6 @@
   "https://www.haaretz.co.il/news/weather/2026-12-20/ty-article/.premium/000001a2-93f8-df75-a7e7-d3ff00980000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/localy/article/22012267",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22012080",
-  "https://www.israelhayom.co.il/news/education/article/22012309",
-  "https://www.israelhayom.co.il/culture/art/article/22012347",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22012170",
   "https://www.israelhayom.co.il/news/politics/article/22012417",
   "https://www.israelhayom.co.il/forreal/global/article/22012572",
   "https://www.israelhayom.co.il/culture/music/article/22012610",
@@ -11546,7 +11542,12 @@
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22106397",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22106526",
   "https://www.israelhayom.co.il/news/local/article/22106495",
-  "https://www.israelhayom.co.il/forreal/global/article/22106497"
+  "https://www.israelhayom.co.il/forreal/global/article/22106497",
+  "https://www.israelhayom.co.il/news/politics/article/22106536",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22106581",
+  "https://www.israelhayom.co.il/opinions/article/22106330",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22106190",
+  "https://www.israelhayom.co.il/opinions/article/22106678"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -18002,8 +18003,6 @@
   "https://www.wattan.net/ar/news/504706.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284969",
-  "https://alquds.com/ar/posts/284964",
   "https://alquds.com/ar/posts/284974",
   "https://alquds.com/ar/posts/284976",
   "https://alquds.com/ar/posts/284977",
@@ -21001,7 +21000,9 @@
   "https://alquds.com/ar/posts/530196",
   "https://alquds.com/ar/posts/530199",
   "https://alquds.com/ar/posts/530200",
-  "https://alquds.com/ar/posts/530201"
+  "https://alquds.com/ar/posts/530201",
+  "https://alquds.com/ar/posts/530202",
+  "https://alquds.com/ar/posts/530203"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796468506",
@@ -24648,7 +24649,5 @@
   "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/",
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
