@@ -14384,7 +14384,8 @@
   "https://www.calcalist.co.il/article/bjcplnrw7g",
   "https://www.calcalist.co.il/local_news/article/rkjwmvswqx",
   "https://www.calcalist.co.il/conferences/article/s1hs5qebmg",
-  "https://www.calcalist.co.il/conferences/article/rj00fh7nbmg"
+  "https://www.calcalist.co.il/conferences/article/rj00fh7nbmg",
+  "https://www.calcalist.co.il/market/article/hyhmxvhbme"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -16370,7 +16371,8 @@
   "https://www.sadanews.ps/news/363345.html",
   "https://www.sadanews.ps/news/363341.html",
   "https://www.sadanews.ps/news/363349.html",
-  "https://www.sadanews.ps/news/363353.html"
+  "https://www.sadanews.ps/news/363353.html",
+  "https://www.sadanews.ps/business/363357.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -17769,7 +17771,6 @@
   "https://www.wattan.net/ar/news/504669.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284817",
   "https://alquds.com/ar/posts/284818",
   "https://alquds.com/ar/posts/284819",
   "https://alquds.com/ar/posts/284820",
@@ -20768,7 +20769,8 @@
   "https://alquds.com/ar/posts/530045",
   "https://alquds.com/ar/posts/530046",
   "https://alquds.com/ar/posts/530047",
-  "https://alquds.com/ar/posts/530048"
+  "https://alquds.com/ar/posts/530048",
+  "https://alquds.com/ar/posts/530050"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796396737",
@@ -24406,5 +24408,7 @@
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
   "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
