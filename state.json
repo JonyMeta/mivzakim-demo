@@ -5010,7 +5010,8 @@
   "1400634",
   "1400640",
   "1400641",
-  "1400653"
+  "1400653",
+  "1400657"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -14501,7 +14502,8 @@
   "https://www.calcalist.co.il/market/article/3d3j5a0im",
   "https://www.calcalist.co.il/calcalistech/article/rkql8vszqe",
   "https://www.calcalist.co.il/calcalistech/article/b1dg00ds11xx",
-  "https://www.calcalist.co.il/market/article/cvhk8bech"
+  "https://www.calcalist.co.il/market/article/cvhk8bech",
+  "https://www.calcalist.co.il/shopping/article/byjmtvb11me"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -17934,9 +17936,6 @@
   "https://www.wattan.net/ar/news/504693.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284936",
-  "https://alquds.com/ar/posts/284937",
-  "https://alquds.com/ar/posts/284938",
   "https://alquds.com/ar/posts/284939",
   "https://alquds.com/ar/posts/284940",
   "https://alquds.com/ar/posts/284941",
@@ -20933,12 +20932,12 @@
   "https://alquds.com/ar/posts/530150",
   "https://alquds.com/ar/posts/530151",
   "https://alquds.com/ar/posts/530155",
-  "https://alquds.com/ar/posts/530156"
+  "https://alquds.com/ar/posts/530156",
+  "https://alquds.com/ar/posts/530157",
+  "https://alquds.com/ar/posts/530158",
+  "https://alquds.com/ar/posts/530159"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796453550",
-  "https://www.aljazeera.net/?t=1796463357",
-  "https://www.aljazeera.net/?t=1796463578",
   "https://www.aljazeera.net/?t=1796462790",
   "https://www.aljazeera.net/?t=1796458469",
   "https://www.aljazeera.net/?t=1796457531",
@@ -23935,7 +23934,10 @@
   "https://www.aljazeera.net/?t=1797752459",
   "https://www.aljazeera.net/?p=10285605",
   "https://www.aljazeera.net/?t=1797766425",
-  "https://www.aljazeera.net/?t=1797754512"
+  "https://www.aljazeera.net/?t=1797754512",
+  "https://www.aljazeera.net/?t=1797751465",
+  "https://www.aljazeera.net/?t=1797757738",
+  "https://www.aljazeera.net/?t=1797766807"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -24162,7 +24164,8 @@
   "https://www.iranintl.com/en/202612196668",
   "https://www.iranintl.com/en/202612192149",
   "https://www.iranintl.com/en/202612199306",
-  "https://www.iranintl.com/en/202612205635"
+  "https://www.iranintl.com/en/202612205635",
+  "https://www.iranintl.com/en/202612206529"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
