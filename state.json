@@ -3491,7 +3491,8 @@
   "https://www.timesofisrael.com/liveblog_entry/tel-aviv-police-commander-intensity-of-violence-toward-cops-at-protest-highest-in-many-years/",
   "https://www.timesofisrael.com/liveblog_entry/houthis-carry-out-drone-strike-on-saudi-gas-company-in-jeddah/",
   "https://www.timesofisrael.com/liveblog_entry/new-environment-minister-reverses-predecessors-decision-that-paved-way-for-crocodiles-at-prisons/",
-  "https://www.timesofisrael.com/liveblog_entry/reports-settlers-torch-home-and-vehicles-in-west-bank-village-3-palestinians-injured/"
+  "https://www.timesofisrael.com/liveblog_entry/reports-settlers-torch-home-and-vehicles-in-west-bank-village-3-palestinians-injured/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-reportedly-seeking-to-build-joint-iran-strategy-with-trump-hopes-to-visit-us-again-in-coming-weeks/"
  ],
  "maariv": [
   "1393456",
@@ -8579,7 +8580,8 @@
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-20/ty-article/000001a2-94a4-d5b3-a5af-95f7c3cd0000",
   "https://www.haaretz.co.il/food/2026-12-20/ty-article-magazine/.premium/000001a2-91c9-dbce-a3e2-f3edefd60000",
   "https://www.haaretz.co.il/opinions/2026-12-20/ty-article-opinion/.premium/000001a2-94a7-d5b3-a5af-95f7373b0000",
-  "https://www.haaretz.co.il/news/politics/2026-12-20/ty-article/.premium/000001a2-94c2-d329-a1a6-bfca5b6b0000"
+  "https://www.haaretz.co.il/news/politics/2026-12-20/ty-article/.premium/000001a2-94c2-d329-a1a6-bfca5b6b0000",
+  "https://www.haaretz.co.il/sport/basketball/2026-12-20/ty-article/000001a2-94e4-d5b3-a5af-95f7cfa80000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/sport/world-soccer/article/22012881",
@@ -12333,7 +12335,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918813",
   "https://www.jpost.com/israel-news/sports/article-918814",
   "https://www.jpost.com/israel-news/article-918816",
-  "https://www.jpost.com/israel-news/article-918818"
+  "https://www.jpost.com/israel-news/article-918818",
+  "https://www.jpost.com/israel-news/article-918817"
  ],
  "globes": [
   "1001565252",
@@ -18073,10 +18076,6 @@
   "https://www.wattan.net/ar/news/504717.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285001",
-  "https://alquds.com/ar/posts/285002",
-  "https://alquds.com/ar/posts/285003",
-  "https://alquds.com/ar/posts/285004",
   "https://alquds.com/ar/posts/285009",
   "https://alquds.com/ar/posts/285010",
   "https://alquds.com/ar/posts/285013",
@@ -21072,10 +21071,13 @@
   "https://alquds.com/ar/posts/530247",
   "https://alquds.com/ar/posts/530248",
   "https://alquds.com/ar/posts/530250",
-  "https://alquds.com/ar/posts/530251"
+  "https://alquds.com/ar/posts/530251",
+  "https://alquds.com/ar/posts/530252",
+  "https://alquds.com/ar/posts/530253",
+  "https://alquds.com/ar/posts/530254",
+  "https://alquds.com/ar/posts/530255"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796484087",
   "https://www.aljazeera.net/?t=1796483178",
   "https://www.aljazeera.net/?t=1796480519",
   "https://www.aljazeera.net/?t=1796479781",
@@ -24074,7 +24076,8 @@
   "https://www.aljazeera.net/?t=1797782562",
   "https://www.aljazeera.net/?t=1797770321",
   "https://www.aljazeera.net/?t=1797759322",
-  "https://www.aljazeera.net/?t=1797790684"
+  "https://www.aljazeera.net/?t=1797790684",
+  "https://www.aljazeera.net/?t=1797793161"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -24724,5 +24727,8 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
