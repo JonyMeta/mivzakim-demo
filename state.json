@@ -8404,7 +8404,9 @@
   "https://www.haaretz.co.il/news/numofweek/2026-12-20/ty-article/.premium/000001a2-7f13-de8a-abe2-7f1399e40000",
   "https://www.haaretz.co.il/news/world/america/2026-12-20/ty-article/.premium/000001a2-8f99-dbce-a3e2-fffda9c40000",
   "https://www.haaretz.co.il/gallery/cinema/2026-12-20/ty-article/000001a2-9276-db17-afa6-f3ffd6e50000",
-  "https://www.haaretz.co.il/sport/israel-soccer/2026-12-20/ty-article/000001a2-9287-d92c-a9e3-da871cb30000"
+  "https://www.haaretz.co.il/sport/israel-soccer/2026-12-20/ty-article/000001a2-9287-d92c-a9e3-da871cb30000",
+  "https://www.haaretz.co.il/news/world/middle-east/2026-12-20/ty-article/.premium/000001a2-9298-d329-a1a6-bb9afe090000",
+  "https://www.haaretz.co.il/opinions/2026-12-20/ty-article-opinion/.premium/000001a2-9230-d92c-a9e3-dab37ab70000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/world-news/usa/article/22007193",
@@ -14326,7 +14328,8 @@
   "https://www.calcalist.co.il/local_news/article/sk0pzgrbqg",
   "https://www.calcalist.co.il/local_news/article/ryegggswqg",
   "https://www.calcalist.co.il/local_news/article/sj00rkfh117g",
-  "https://www.calcalist.co.il/article/syzo4ghwmx"
+  "https://www.calcalist.co.il/article/syzo4ghwmx",
+  "https://www.calcalistech.com/ctechnews/article/o2l3t75mz"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -16296,7 +16299,8 @@
   "https://www.sadanews.ps/articles/363313.html",
   "https://www.sadanews.ps/articles/363317.html",
   "https://www.sadanews.ps/articles/363325.html",
-  "https://www.sadanews.ps/news/363321.html"
+  "https://www.sadanews.ps/news/363321.html",
+  "https://www.sadanews.ps/articles/363329.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
