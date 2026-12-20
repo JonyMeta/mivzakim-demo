@@ -14574,7 +14574,8 @@
   "https://www.calcalist.co.il/local_news/article/hygxmtb11qx",
   "https://www.calcalist.co.il/local_news/article/ryfodyh11ql",
   "https://www.calcalist.co.il/world_news/article/h1hfuysbme",
-  "https://www.calcalist.co.il/market/article/hkj2rfb11mx"
+  "https://www.calcalist.co.il/market/article/hkj2rfb11mx",
+  "https://www.calcalist.co.il/local_news/article/r100oq5sw7x"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -16605,7 +16606,8 @@
   "https://www.sadanews.ps/news/363414.html",
   "https://www.sadanews.ps/news/363418.html",
   "https://www.sadanews.ps/news/363422.html",
-  "https://www.sadanews.ps/news/363426.html"
+  "https://www.sadanews.ps/news/363426.html",
+  "https://www.sadanews.ps/news/363430.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -24267,7 +24269,8 @@
   "https://www.iranintl.com/en/202612192149",
   "https://www.iranintl.com/en/202612199306",
   "https://www.iranintl.com/en/202612205635",
-  "https://www.iranintl.com/en/202612206529"
+  "https://www.iranintl.com/en/202612206529",
+  "https://www.iranintl.com/en/202612206043"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -24688,5 +24691,7 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
