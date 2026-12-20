@@ -14408,7 +14408,8 @@
   "https://www.calcalist.co.il/local_news/article/hye2perbxx",
   "https://www.calcalist.co.il/local_news/article/rkmci4szqg",
   "https://www.calcalist.co.il/world_news/article/b1fvtesb7g",
-  "https://www.calcalist.co.il/shopping/article/rjfsxrhzmg"
+  "https://www.calcalist.co.il/shopping/article/rjfsxrhzmg",
+  "https://www.calcalist.co.il/local_news/article/hjpbmshw7l"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -20808,9 +20809,6 @@
   "https://alquds.com/ar/posts/530061"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?p=10202429",
-  "https://www.aljazeera.net/?t=1796446913",
-  "https://www.aljazeera.net/?t=1796438592",
   "https://www.aljazeera.net/?t=1796445501",
   "https://www.aljazeera.net/?t=1796039878",
   "https://www.aljazeera.net/?t=1796398615",
@@ -23807,7 +23805,10 @@
   "https://www.aljazeera.net/?t=1797758211",
   "https://www.aljazeera.net/?t=1797756929",
   "https://www.aljazeera.net/?t=1797760684",
-  "https://www.aljazeera.net/?t=1797759709"
+  "https://www.aljazeera.net/?t=1797759709",
+  "https://www.aljazeera.net/?t=1797764477",
+  "https://www.aljazeera.net/?t=1797752002",
+  "https://www.aljazeera.net/?t=1797758958"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -24445,6 +24446,7 @@
   "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2,
+  "Israel Hayom: no pude leer la fuente": 1
  }
 }
