@@ -8336,8 +8336,6 @@
   "https://www.haaretz.co.il/food/2026-12-20/ty-article/.premium/000001a2-5f62-d337-a7a6-df7745e80000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22005813",
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22005695",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22005757",
   "https://www.israelhayom.co.il/news/politics/article/22005761",
   "https://www.israelhayom.co.il/news/article/22005717",
@@ -11335,7 +11333,9 @@
   "https://www.israelhayom.co.il/health/article/22099364",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22098780",
   "https://www.israelhayom.co.il/business/article/22099280",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22099911"
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22099911",
+  "https://www.israelhayom.co.il/travel/travel-abroad/article/22090243",
+  "https://www.israelhayom.co.il/forreal/global/article/22099945"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17536,7 +17536,8 @@
   "https://www.wattan.net/ar/news/504645.html",
   "https://www.wattan.net/ar/news/504646.html",
   "https://www.wattan.net/ar/news/504647.html",
-  "https://www.wattan.net/ar/news/504649.html"
+  "https://www.wattan.net/ar/news/504649.html",
+  "https://www.wattan.net/ar/news/504648.html"
  ],
  "alquds": [
   "https://alquds.com/ar/community/5171",
@@ -24174,8 +24175,5 @@
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
   "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
