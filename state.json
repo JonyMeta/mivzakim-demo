@@ -8567,7 +8567,8 @@
   "https://www.haaretz.co.il/opinions/2026-12-20/ty-article-opinion/.premium/000001a2-945e-dec8-afff-9edf3d250000",
   "https://www.haaretz.co.il/opinions/letters/2026-12-20/ty-article-opinion/.premium/000001a2-939f-deb3-adbe-d7df3fdc0000",
   "https://www.haaretz.co.il/opinions/2026-12-20/ty-article-opinion/.premium/000001a2-9408-dec8-afff-9ecb40200000",
-  "https://www.haaretz.co.il/opinions/2026-12-20/ty-article-opinion/.premium/000001a2-9497-d678-aff2-fffff29b0000"
+  "https://www.haaretz.co.il/opinions/2026-12-20/ty-article-opinion/.premium/000001a2-9497-d678-aff2-fffff29b0000",
+  "https://www.haaretz.co.il/sport/world-soccer/2026-12-20/ty-article/000001a2-94a4-d5b3-a5af-95f7c3cd0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/forreal/localy/article/22008958",
@@ -24702,5 +24703,8 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
