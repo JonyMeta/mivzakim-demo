@@ -8383,13 +8383,6 @@
   "https://www.haaretz.co.il/news/world/europe/2026-12-20/ty-article/.premium/000001a2-9247-deb3-adbe-d6c740760000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/crime/article/22006341",
-  "https://www.israelhayom.co.il/health/article/22006423",
-  "https://www.israelhayom.co.il/forreal/localy/article/22006419",
-  "https://www.israelhayom.co.il/mumlazim/article/22006558",
-  "https://www.israelhayom.co.il/weather/article/22006553",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22006601",
-  "https://www.israelhayom.co.il/business/real-estate/article/22006174",
   "https://www.israelhayom.co.il/food/food-news/article/22005970",
   "https://www.israelhayom.co.il/travel/aviation/article/22006312",
   "https://www.israelhayom.co.il/weather/article/22006680",
@@ -11382,7 +11375,14 @@
   "https://www.israelhayom.co.il/culture/tv/article/22100320",
   "https://www.israelhayom.co.il/forreal/localy/article/22100277",
   "https://www.israelhayom.co.il/lifestyle/fashion/article/22100492",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22100518"
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22100518",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22100567",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22100345",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22100652",
+  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22100690",
+  "https://www.israelhayom.co.il/culture/tv/article/22100529",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22100638",
+  "https://www.israelhayom.co.il/sport/offside/article/22100725"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16252,7 +16252,8 @@
   "https://www.sadanews.ps/news/363264.html",
   "https://www.sadanews.ps/news/363279.html",
   "https://www.sadanews.ps/news/363283.html",
-  "https://www.sadanews.ps/news/363294.html"
+  "https://www.sadanews.ps/news/363294.html",
+  "https://www.sadanews.ps/news/363298.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -17638,8 +17639,6 @@
   "https://www.wattan.net/ar/news/504656.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284736",
-  "https://alquds.com/ar/posts/284737",
   "https://alquds.com/ar/posts/284738",
   "https://alquds.com/ar/posts/284739",
   "https://alquds.com/ar/posts/284740",
@@ -20637,7 +20636,9 @@
   "https://alquds.com/ar/posts/529966",
   "https://alquds.com/ar/posts/529967",
   "https://alquds.com/ar/posts/529968",
-  "https://alquds.com/ar/posts/529969"
+  "https://alquds.com/ar/posts/529969",
+  "https://alquds.com/ar/posts/529970",
+  "https://alquds.com/ar/community/5435"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796401920",
@@ -24273,5 +24274,7 @@
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
   "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
