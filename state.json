@@ -8555,13 +8555,14 @@
   "https://www.haaretz.co.il/digital/daily/2026-12-20/ty-article/.premium/000001a2-9452-d329-a1a6-bfda18530000",
   "https://www.haaretz.co.il/gallery/theater/2026-12-20/ty-article/.premium/000001a2-9452-ddcb-adb3-f5530c9e0000",
   "https://www.haaretz.co.il/news/weather/2026-12-20/ty-article/.premium/000001a2-93f8-df75-a7e7-d3ff00980000",
-  "https://www.haaretz.co.il/news/world/europe/2026-12-20/ty-article/.premium/000001a2-9455-dfdb-a7ba-967f30780000"
+  "https://www.haaretz.co.il/news/world/europe/2026-12-20/ty-article/.premium/000001a2-9455-dfdb-a7ba-967f30780000",
+  "https://www.haaretz.co.il/gallery/literature/2026-12-20/ty-article/.premium/000001a2-92fc-d344-afb3-96fdc9460000",
+  "https://www.haaretz.co.il/opinions/letters/2026-12-20/ty-article-opinion/.premium/000001a2-93af-de99-a1bb-97ffbb9d0000",
+  "https://www.haaretz.co.il/opinions/2026-12-20/ty-article-opinion/.premium/000001a2-945e-dec8-afff-9edf3d250000",
+  "https://www.haaretz.co.il/opinions/letters/2026-12-20/ty-article-opinion/.premium/000001a2-939f-deb3-adbe-d7df3fdc0000",
+  "https://www.haaretz.co.il/opinions/2026-12-20/ty-article-opinion/.premium/000001a2-9408-dec8-afff-9ecb40200000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/global/article/22012572",
-  "https://www.israelhayom.co.il/culture/music/article/22012610",
-  "https://www.israelhayom.co.il/news/crime/article/22012549",
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/22012676",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22012448",
   "https://www.israelhayom.co.il/culture/tv/article/22012465",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22012591",
@@ -11557,7 +11558,11 @@
   "https://www.israelhayom.co.il/opinions/article/22106330",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22106190",
   "https://www.israelhayom.co.il/opinions/article/22106678",
-  "https://www.israelhayom.co.il/news/local/article/22106705"
+  "https://www.israelhayom.co.il/news/local/article/22106705",
+  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22106514",
+  "https://www.israelhayom.co.il/sport/offside/article/22100901",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22106652",
+  "https://www.israelhayom.co.il/news/local/article/22106811"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13161,7 +13166,8 @@
   "1001568232",
   "1001568226",
   "1001568240",
-  "1001568273"
+  "1001568273",
+  "1001568236"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -15669,7 +15675,8 @@
   "2026-12-20 18:32 ראש הממשלה איזנקוט הודיע על מינויים בלשכתו: רונן מנליס ימונה לראש הסגל",
   "2026-12-20 18:41 האקבי על פגישתו עם איזנקוט: \"חמה וידידותית, אני לא רואה אף משוכה ביחסים בין המדינות\"",
   "2026-12-20 18:50 בשל ליקויי בטיחות אש חמורים: צו הפסקה מנהלי הוצא למרכז העולמי של חסידות גור בירושלים",
-  "2026-12-20 18:56 בשל ליקויי בטיחות אש חמורים: צו הפסקה מנהלי נגד בית הכנסת הגדול בעולם"
+  "2026-12-20 18:56 בשל ליקויי בטיחות אש חמורים: צו הפסקה מנהלי נגד בית הכנסת הגדול בעולם",
+  "2026-12-20 19:55 חשוד במעורבות בירי בתל אביב בתחילת החודש הסגיר את עצמו למשטרה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -18020,7 +18027,9 @@
   "https://www.wattan.net/ar/news/504707.html",
   "https://www.wattan.net/ar/news/504708.html",
   "https://www.wattan.net/ar/news/504709.html",
-  "https://www.wattan.net/ar/news/504710.html"
+  "https://www.wattan.net/ar/news/504710.html",
+  "https://www.wattan.net/ar/news/504711.html",
+  "https://www.wattan.net/ar/news/504712.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/284978",
@@ -24673,7 +24682,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
