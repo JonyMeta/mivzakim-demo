@@ -8443,15 +8443,10 @@
   "https://www.haaretz.co.il/news/world/europe/2026-12-20/ty-article/.premium/000001a2-92eb-dbce-a3e2-f3efdcbe0000",
   "https://www.haaretz.co.il/food/2026-12-20/ty-article/.premium/000001a2-884e-deb3-adbe-cccfde430000",
   "https://www.haaretz.co.il/news/law/netanyahutrial/2026-12-20/ty-article/000001a2-92b7-dbce-a3e2-f3ff82ab0000",
-  "https://www.haaretz.co.il/food/soups/2026-12-20/ty-article-magazine/0000017f-ed48-dc91-a17f-fdcd153b0000"
+  "https://www.haaretz.co.il/food/soups/2026-12-20/ty-article-magazine/0000017f-ed48-dc91-a17f-fdcd153b0000",
+  "https://www.haaretz.co.il/news/world/middle-east/2026-12-20/ty-article/.premium/000001a2-931f-deb3-adbe-d7dfd91b0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22008609",
-  "https://www.israelhayom.co.il/news/crime/article/22008945",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22008987",
-  "https://www.israelhayom.co.il/news/law/article/22009024",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22008981",
-  "https://www.israelhayom.co.il/culture/tv/article/22009131",
   "https://www.israelhayom.co.il/forreal/localy/article/22009038",
   "https://www.israelhayom.co.il/news/crime/article/22009133",
   "https://www.israelhayom.co.il/culture/tv/article/22009272",
@@ -11445,7 +11440,13 @@
   "https://www.israelhayom.co.il/news/local/article/22102569",
   "https://www.israelhayom.co.il/news/politics/article/22102328",
   "https://www.israelhayom.co.il/news/world-news/other/article/22102446",
-  "https://www.israelhayom.co.il/sport/offside/article/22100461"
+  "https://www.israelhayom.co.il/sport/offside/article/22100461",
+  "https://www.israelhayom.co.il/news/article/22101620",
+  "https://www.israelhayom.co.il/culture/films/article/22102695",
+  "https://www.israelhayom.co.il/food/recommendations/article/22102630",
+  "https://www.israelhayom.co.il/tech/animals/article/22101213",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22100602",
+  "https://www.israelhayom.co.il/business/real-estate/article/22102443"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -14388,7 +14389,9 @@
   "https://www.calcalist.co.il/local_news/article/rkjwmvswqx",
   "https://www.calcalist.co.il/conferences/article/s1hs5qebmg",
   "https://www.calcalist.co.il/conferences/article/rj00fh7nbmg",
-  "https://www.calcalist.co.il/market/article/hyhmxvhbme"
+  "https://www.calcalist.co.il/market/article/hyhmxvhbme",
+  "https://www.calcalist.co.il/real-estate/article/skx4snh11qe",
+  "https://www.calcalist.co.il/local_news/article/hye2perbxx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
