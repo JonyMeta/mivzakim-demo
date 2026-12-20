@@ -8611,8 +8611,6 @@
   "https://www.haaretz.co.il/news/dailynews/2026-12-21/ty-article-live/000001a2-957c-dec8-afff-9fffdd4c0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/localy/article/22013470",
-  "https://www.israelhayom.co.il/news/world-news/article/22013763",
   "https://www.israelhayom.co.il/forreal/global/article/22013809",
   "https://www.israelhayom.co.il/business/real-estate/article/22014162",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22013820",
@@ -11610,7 +11608,9 @@
   "https://www.israelhayom.co.il/horoscopes/capricorn/article/22039930",
   "https://www.israelhayom.co.il/horoscopes/aquarius/article/22039931",
   "https://www.israelhayom.co.il/horoscopes/pisces/article/22039932",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22107740"
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22107740",
+  "https://www.israelhayom.co.il/forreal/localy/article/22107822",
+  "https://www.israelhayom.co.il/news/geopolitics/article/22107819"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -24781,5 +24781,7 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
