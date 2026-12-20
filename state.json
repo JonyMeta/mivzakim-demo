@@ -8303,7 +8303,6 @@
   "https://www.haaretz.co.il/2026-12-20/ty-article/000001a2-902c-de99-a1bb-96fd80950000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/localy/article/22005552",
   "https://www.israelhayom.co.il/sport/offside/article/22005505",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22005359",
   "https://www.israelhayom.co.il/tech/tech-news/article/22005489",
@@ -11302,7 +11301,8 @@
   "https://www.israelhayom.co.il/news/world-news/usa/article/22099793",
   "https://www.israelhayom.co.il/health/article/22099829",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22099836",
-  "https://www.israelhayom.co.il/culture/tv/article/22088560"
+  "https://www.israelhayom.co.il/culture/tv/article/22088560",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22099853"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -24105,7 +24105,5 @@
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
   "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
