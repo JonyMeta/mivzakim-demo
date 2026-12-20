@@ -1900,7 +1900,8 @@
   "https://www.ynet.co.il/news/article/skq00lne11qx",
   "https://www.ynet.co.il/news/article/hkktgiewqg",
   "https://www.ynet.co.il/news/article/h1vrc64wxl",
-  "https://www.ynet.co.il/news/article/sj0oqavz7x"
+  "https://www.ynet.co.il/news/article/sj0oqavz7x",
+  "https://www.ynet.co.il/news/article/r14q8rnbqg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -8317,7 +8318,13 @@
   "https://www.haaretz.co.il/health/brain/2026-12-20/ty-article-magazine/.premium/000001a2-6011-ddd5-afe6-7bd3236f0000",
   "https://www.haaretz.co.il/family/askingforafriend/2026-12-20/ty-article/.premium/000001a2-74fc-d2a0-a7f3-7ffc51150000",
   "https://www.haaretz.co.il/gallery/television/guide/2026-12-20/ty-article/.premium/000001a2-8459-d61b-a7ef-965b9c050000",
-  "https://www.haaretz.co.il/news/education/2026-12-20/ty-article/.premium/000001a2-90a9-dbce-a3e2-f3ed19700000"
+  "https://www.haaretz.co.il/news/education/2026-12-20/ty-article/.premium/000001a2-90a9-dbce-a3e2-f3ed19700000",
+  "https://www.haaretz.co.il/news/politics/2026-12-20/ty-article-magazine/.premium/000001a2-8f75-d92c-a9e3-dff7ea6d0000",
+  "https://www.haaretz.co.il/news/politics/2026-12-20/ty-article/.highlight/000001a2-8f10-deb3-adbe-cfd5af8c0000",
+  "https://www.haaretz.co.il/news/politics/2026-12-20/ty-article/000001a2-8d6a-de99-a1bb-8ffbac7d0000",
+  "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-20/ty-article/.highlight/000001a2-8f04-deb3-adbe-cfc52fb50000",
+  "https://www.haaretz.co.il/news/numofweek/2026-12-20/ty-article/000001a2-7f13-de8a-abe2-7f1399e40000",
+  "https://www.haaretz.co.il/news/world/america/2026-12-20/ty-article/000001a2-8f99-dbce-a3e2-fffda9c40000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/sport/offside/article/22005826",
@@ -12864,7 +12871,8 @@
   "1001567931",
   "1001568007",
   "1001568035",
-  "1001568003"
+  "1001568003",
+  "1001567559"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -14202,7 +14210,8 @@
   "https://www.calcalist.co.il/local_news/article/sy6uxivb7g",
   "https://www.calcalist.co.il/local_news/article/rj9scivbmx",
   "https://www.calcalist.co.il/style/article/hkwgopnb7l",
-  "https://www.calcalist.co.il/market/article/rkgik84zqx"
+  "https://www.calcalist.co.il/market/article/rkgik84zqx",
+  "https://www.calcalist.co.il/market/article/b1m5obewqe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -24137,7 +24146,5 @@
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
   "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
