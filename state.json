@@ -8476,9 +8476,6 @@
   "https://www.haaretz.co.il/news/world/middle-east/2026-12-20/ty-article/.premium/000001a2-9330-d329-a1a6-bbba3d160000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/opinions/article/22010836",
-  "https://www.israelhayom.co.il/opinions/article/22010878",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22010855",
   "https://www.israelhayom.co.il/news/local/article/22010870",
   "https://www.israelhayom.co.il/horoscopes/aries/article/21992017",
   "https://www.israelhayom.co.il/horoscopes/taurus/article/21992019",
@@ -11475,7 +11472,10 @@
   "https://www.israelhayom.co.il/business/article/22103629",
   "https://www.israelhayom.co.il/news/politics/article/22103900",
   "https://www.israelhayom.co.il/travel/aviation/article/22103989",
-  "https://www.israelhayom.co.il/lifestyle/relationship/article/22103994"
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22103994",
+  "https://www.israelhayom.co.il/news/defense/article/22103964",
+  "https://www.israelhayom.co.il/news/transportation/article/22103990",
+  "https://www.israelhayom.co.il/business/real-estate/article/22102982"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17851,9 +17851,6 @@
   "https://www.wattan.net/ar/news/504684.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284862",
-  "https://alquds.com/ar/posts/284863",
-  "https://alquds.com/ar/posts/284866",
   "https://alquds.com/ar/posts/284867",
   "https://alquds.com/ar/posts/284870",
   "https://alquds.com/ar/posts/284871",
@@ -20850,7 +20847,10 @@
   "https://alquds.com/ar/posts/530090",
   "https://alquds.com/ar/posts/530091",
   "https://alquds.com/ar/posts/530092",
-  "https://alquds.com/ar/posts/530093"
+  "https://alquds.com/ar/posts/530093",
+  "https://alquds.com/ar/posts/530094",
+  "https://alquds.com/ar/posts/530095",
+  "https://alquds.com/ar/posts/530096"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796391968",
@@ -24194,7 +24194,8 @@
   "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html",
   "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
   "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
-  "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html"
+  "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+  "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -24490,5 +24491,7 @@
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
   "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
