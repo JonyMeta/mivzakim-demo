@@ -12100,7 +12100,8 @@
   "https://www.jpost.com/israel-news/article-918710",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918725",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918736",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918738"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918738",
+  "https://www.jpost.com/israel-news/article-918739"
  ],
  "globes": [
   "1001565252",
@@ -14284,7 +14285,8 @@
   "https://www.calcalist.co.il/market/article/sjdntpvwqe",
   "https://www.calcalist.co.il/local_news/article/hyro1bbbqe",
   "https://www.calcalist.co.il/local_news/article/h1kex11rwqe",
-  "https://www.calcalist.co.il/article/skcrjwrbxl"
+  "https://www.calcalist.co.il/article/skcrjwrbxl",
+  "https://www.calcalist.co.il/local_news/article/syxcgzbzmx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -16239,7 +16241,8 @@
   "https://www.sadanews.ps/news/363252.html",
   "https://www.sadanews.ps/news/363256.html",
   "https://www.sadanews.ps/news/363260.html",
-  "https://www.sadanews.ps/news/363264.html"
+  "https://www.sadanews.ps/news/363264.html",
+  "https://www.sadanews.ps/news/363279.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -24260,5 +24263,7 @@
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
   "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
