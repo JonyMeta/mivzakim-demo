@@ -12317,7 +12317,8 @@
   "https://www.jpost.com/israel-news/article-918804",
   "https://www.jpost.com/israel-news/defense-news/article-918810",
   "https://www.jpost.com/israel-news/article-918808",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918811"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918811",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918812"
  ],
  "globes": [
   "1001565252",
@@ -14583,7 +14584,8 @@
   "https://www.calcalist.co.il/local_news/article/ryfodyh11ql",
   "https://www.calcalist.co.il/world_news/article/h1hfuysbme",
   "https://www.calcalist.co.il/market/article/hkj2rfb11mx",
-  "https://www.calcalist.co.il/local_news/article/r100oq5sw7x"
+  "https://www.calcalist.co.il/local_news/article/r100oq5sw7x",
+  "https://www.calcalist.co.il/calcalistech/article/sjt11bor11xx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -21054,8 +21056,6 @@
   "https://alquds.com/ar/posts/530240"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796475900",
-  "https://www.aljazeera.net/?t=1796477754",
   "https://www.aljazeera.net/?t=1796401698",
   "https://www.aljazeera.net/?t=1796296118",
   "https://www.aljazeera.net/?t=1796479319",
@@ -24053,7 +24053,9 @@
   "https://www.aljazeera.net/?t=1797775955",
   "https://www.aljazeera.net/?t=1797783877",
   "https://www.aljazeera.net/?t=1797787721",
-  "https://www.aljazeera.net/?t=1797778770"
+  "https://www.aljazeera.net/?t=1797778770",
+  "https://www.aljazeera.net/?t=1797790882",
+  "https://www.aljazeera.net/?t=1797728067"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -24703,8 +24705,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
