@@ -12971,7 +12971,8 @@
   "1001568136",
   "1001568139",
   "1001568140",
-  "1001567565"
+  "1001567565",
+  "1001568145"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -17702,7 +17703,6 @@
   "https://www.wattan.net/ar/news/504663.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284768",
   "https://alquds.com/ar/posts/284769",
   "https://alquds.com/ar/posts/284770",
   "https://alquds.com/ar/posts/284771",
@@ -20701,7 +20701,8 @@
   "https://alquds.com/ar/posts/530010",
   "https://alquds.com/ar/posts/530013",
   "https://alquds.com/ar/posts/530014",
-  "https://alquds.com/ar/posts/530016"
+  "https://alquds.com/ar/posts/530016",
+  "https://alquds.com/ar/posts/530019"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796416469",
@@ -23929,7 +23930,8 @@
   "https://www.iranintl.com/en/202612193862",
   "https://www.iranintl.com/en/202612196668",
   "https://www.iranintl.com/en/202612192149",
-  "https://www.iranintl.com/en/202612199306"
+  "https://www.iranintl.com/en/202612199306",
+  "https://www.iranintl.com/en/202612205635"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -24337,5 +24339,7 @@
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
   "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
