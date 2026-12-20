@@ -8439,7 +8439,8 @@
   "https://www.haaretz.co.il/food/2026-12-20/ty-article-magazine/.premium/000001a2-83db-d3e4-adb3-f7dbf5d50000",
   "https://www.haaretz.co.il/news/world/europe/2026-12-20/ty-article/.premium/000001a2-92eb-dbce-a3e2-f3efdcbe0000",
   "https://www.haaretz.co.il/food/2026-12-20/ty-article/.premium/000001a2-884e-deb3-adbe-cccfde430000",
-  "https://www.haaretz.co.il/news/law/netanyahutrial/2026-12-20/ty-article/000001a2-92b7-dbce-a3e2-f3ff82ab0000"
+  "https://www.haaretz.co.il/news/law/netanyahutrial/2026-12-20/ty-article/000001a2-92b7-dbce-a3e2-f3ff82ab0000",
+  "https://www.haaretz.co.il/food/soups/2026-12-20/ty-article-magazine/0000017f-ed48-dc91-a17f-fdcd153b0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/culture/tv/article/22008288",
@@ -14379,7 +14380,10 @@
   "https://www.calcalist.co.il/conferences/article/bkfy6ksbxg",
   "https://www.calcalist.co.il/local_news/article/sjs400rjvsbxx",
   "https://www.calcalist.co.il/local_news/article/rylb11vb11mx",
-  "https://www.calcalist.co.il/article/bjcplnrw7g"
+  "https://www.calcalist.co.il/article/bjcplnrw7g",
+  "https://www.calcalist.co.il/local_news/article/rkjwmvswqx",
+  "https://www.calcalist.co.il/conferences/article/s1hs5qebmg",
+  "https://www.calcalist.co.il/conferences/article/rj00fh7nbmg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -17763,9 +17767,6 @@
   "https://www.wattan.net/ar/news/504669.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284808",
-  "https://alquds.com/ar/community/5177",
-  "https://alquds.com/ar/posts/284814",
   "https://alquds.com/ar/posts/284815",
   "https://alquds.com/ar/posts/284816",
   "https://alquds.com/ar/posts/284817",
@@ -20762,7 +20763,10 @@
   "https://alquds.com/ar/posts/530040",
   "https://alquds.com/ar/posts/530041",
   "https://alquds.com/ar/posts/530042",
-  "https://alquds.com/ar/posts/530043"
+  "https://alquds.com/ar/posts/530043",
+  "https://alquds.com/ar/posts/530044",
+  "https://alquds.com/ar/posts/530045",
+  "https://alquds.com/ar/posts/530046"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796396737",
