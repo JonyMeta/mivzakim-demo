@@ -18109,7 +18109,10 @@
   "https://www.wattan.net/ar/news/504722.html",
   "https://www.wattan.net/ar/news/504723.html",
   "https://www.wattan.net/ar/news/504724.html",
-  "https://www.wattan.net/ar/news/504725.html"
+  "https://www.wattan.net/ar/news/504725.html",
+  "https://www.wattan.net/ar/news/504726.html",
+  "https://www.wattan.net/ar/news/504727.html",
+  "https://www.wattan.net/ar/news/504728.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/285046",
@@ -21114,8 +21117,6 @@
   "https://alquds.com/ar/community/5450"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796484459",
-  "https://www.aljazeera.net/?t=1796490721",
   "https://www.aljazeera.net/?t=1796488856",
   "https://www.aljazeera.net/?t=1796483061",
   "https://www.aljazeera.net/?t=1796488428",
@@ -24113,7 +24114,9 @@
   "https://www.aljazeera.net/?t=1797796515",
   "https://www.aljazeera.net/?t=1797798055",
   "https://www.aljazeera.net/?t=1797798642",
-  "https://www.aljazeera.net/?t=1797796111"
+  "https://www.aljazeera.net/?t=1797796111",
+  "https://www.aljazeera.net/?t=1797800475",
+  "https://www.aljazeera.net/?t=1797792300"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -24764,5 +24767,7 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
