@@ -3463,7 +3463,8 @@
   "https://www.timesofisrael.com/liveblog_entry/visiting-jerusalem-french-fm-calls-on-israel-to-withdraw-from-lebanon-says-netanyahu-endangered-israel/",
   "https://www.timesofisrael.com/liveblog_entry/police-2-teens-arrested-for-torching-police-car-during-tel-aviv-anti-government-riot/",
   "https://www.timesofisrael.com/liveblog_entry/at-least-1-killed-in-shooting-near-hezbollah-rally-in-beirut-shooter-arrested/",
-  "https://www.timesofisrael.com/liveblog_entry/nvidia-teams-up-with-sheba-medical-center-to-build-health-ai-lab-in-sderot/"
+  "https://www.timesofisrael.com/liveblog_entry/nvidia-teams-up-with-sheba-medical-center-to-build-health-ai-lab-in-sderot/",
+  "https://www.timesofisrael.com/liveblog_entry/ex-pm-netanyahu-cancels-planned-important-speech-on-iran/"
  ],
  "maariv": [
   "1393456",
@@ -12263,7 +12264,8 @@
   "https://www.jpost.com/israel-news/article-918785",
   "https://www.jpost.com/israel-news/article-918777",
   "https://www.jpost.com/israel-news/defense-news/article-918782",
-  "https://www.jpost.com/israel-news/crime-in-israel/article-918788"
+  "https://www.jpost.com/israel-news/crime-in-israel/article-918788",
+  "https://www.jpost.com/israel-news/crime-in-israel/article-918797"
  ],
  "globes": [
   "1001565252",
@@ -15615,7 +15617,9 @@
   "2026-12-20 16:05 פועל כבן 60 נהרג בתאונת עבודה בקיבוץ גליל ים, המשטרה פתחה בחקירה לבדיקת נסיבות האירוע",
   "2026-12-20 16:34 המשטרה עצרה בן 15 ובן 18 בחשד להצתת הניידת בהפגנה בתל אביב אמש",
   "2026-12-20 16:50 דיווחים בלבנון: אדם נורה למוות בעימותים בין הצבא לתומכי חיזבאללה בהפגנה בביירות",
-  "2026-12-20 17:31 בעקבות האלימות כלפי נהגים ערבים: המאבטחים יוחזרו לאוטובוסים בשש ערים"
+  "2026-12-20 17:31 בעקבות האלימות כלפי נהגים ערבים: המאבטחים יוחזרו לאוטובוסים בשש ערים",
+  "2026-12-20 17:46 פרצת אבטחה בחברת הדיוור אקטיב טרייל: איסתא ומחסני חשמל בין הלקוחות, פרטי נמענים נחשפו",
+  "2026-12-20 17:50 שר הבריאות גינזבורג לעובדים מהחברה הערבית: \"המשרד ינקוט אפס סובלנות לגזענות ואלימות\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -17951,11 +17955,10 @@
   "https://www.wattan.net/ar/news/504693.html",
   "https://www.wattan.net/ar/news/504695.html",
   "https://www.wattan.net/ar/news/504696.html",
-  "https://www.wattan.net/ar/news/504697.html"
+  "https://www.wattan.net/ar/news/504697.html",
+  "https://www.wattan.net/ar/news/504698.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284950",
-  "https://alquds.com/ar/posts/284951",
   "https://alquds.com/ar/posts/284952",
   "https://alquds.com/ar/posts/284953",
   "https://alquds.com/ar/posts/284955",
@@ -20953,7 +20956,9 @@
   "https://alquds.com/ar/posts/530166",
   "https://alquds.com/ar/posts/530170",
   "https://alquds.com/ar/posts/530171",
-  "https://alquds.com/ar/posts/530172"
+  "https://alquds.com/ar/posts/530172",
+  "https://alquds.com/ar/posts/530175",
+  "https://alquds.com/ar/posts/530176"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796461242",
@@ -24597,7 +24602,5 @@
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
   "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
