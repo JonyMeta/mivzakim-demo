@@ -8596,9 +8596,6 @@
   "https://www.haaretz.co.il/sport/israel-soccer/2026-12-20/ty-article/000001a2-950b-d5b3-a5af-955beac60000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/22013110",
-  "https://www.israelhayom.co.il/forreal/localy/article/22013108",
-  "https://www.israelhayom.co.il/food/recipes/article/22013070",
   "https://www.israelhayom.co.il/news/politics/article/22013289",
   "https://www.israelhayom.co.il/sport/offside/article/22013160",
   "https://www.israelhayom.co.il/news/politics/article/22013182",
@@ -11595,7 +11592,10 @@
   "https://www.israelhayom.co.il/news/local/article/22107143",
   "https://www.israelhayom.co.il/news/defense/article/22107405",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22107457",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22107511"
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22107511",
+  "https://www.israelhayom.co.il/culture/tv/article/22107560",
+  "https://www.israelhayom.co.il/news/politics/article/22107491",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22107629"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -18102,10 +18102,11 @@
   "https://www.wattan.net/ar/news/504720.html",
   "https://www.wattan.net/ar/news/504721.html",
   "https://www.wattan.net/ar/news/504722.html",
-  "https://www.wattan.net/ar/news/504723.html"
+  "https://www.wattan.net/ar/news/504723.html",
+  "https://www.wattan.net/ar/news/504724.html",
+  "https://www.wattan.net/ar/news/504725.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285043",
   "https://alquds.com/ar/posts/285044",
   "https://alquds.com/ar/posts/285045",
   "https://alquds.com/ar/posts/285046",
@@ -21104,13 +21105,10 @@
   "https://alquds.com/ar/posts/530283",
   "https://alquds.com/ar/posts/530284",
   "https://alquds.com/ar/posts/530285",
-  "https://alquds.com/ar/posts/530286"
+  "https://alquds.com/ar/posts/530286",
+  "https://alquds.com/ar/posts/530289"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796473553",
-  "https://www.aljazeera.net/?t=1796487522",
-  "https://www.aljazeera.net/?t=1796489144",
-  "https://www.aljazeera.net/?t=1796484186",
   "https://www.aljazeera.net/?t=1796490063",
   "https://www.aljazeera.net/?t=1796484307",
   "https://www.aljazeera.net/?t=1796485539",
@@ -24106,7 +24104,11 @@
   "https://www.aljazeera.net/?t=1797796106",
   "https://www.aljazeera.net/?t=1797785284",
   "https://www.aljazeera.net/?t=1797783884",
-  "https://www.aljazeera.net/?t=1797780069"
+  "https://www.aljazeera.net/?t=1797780069",
+  "https://www.aljazeera.net/?t=1797779777",
+  "https://www.aljazeera.net/?t=1797797513",
+  "https://www.aljazeera.net/?t=1797781064",
+  "https://www.aljazeera.net/?t=1797796515"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -24757,9 +24759,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1,
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
