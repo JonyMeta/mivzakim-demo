@@ -18064,8 +18064,6 @@
   "https://www.wattan.net/ar/news/504717.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284994",
-  "https://alquds.com/ar/posts/284996",
   "https://alquds.com/ar/posts/284995",
   "https://alquds.com/ar/posts/284998",
   "https://alquds.com/ar/posts/284999",
@@ -21063,7 +21061,9 @@
   "https://alquds.com/ar/posts/530224",
   "https://alquds.com/ar/posts/530237",
   "https://alquds.com/ar/posts/530240",
-  "https://alquds.com/ar/posts/530241"
+  "https://alquds.com/ar/posts/530241",
+  "https://alquds.com/ar/posts/530243",
+  "https://alquds.com/ar/posts/530244"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796476189",
@@ -24715,7 +24715,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
