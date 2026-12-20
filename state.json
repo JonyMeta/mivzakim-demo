@@ -3406,7 +3406,8 @@
   "https://www.timesofisrael.com/liveblog_entry/wolf-attacks-3-people-in-northern-kibbutz-one-moderately-wounded/",
   "https://www.timesofisrael.com/liveblog_entry/golan-there-will-not-be-a-netanyahu-intifada/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-anyone-who-urges-violence-to-advance-a-political-agenda-is-doing-something-dangerous/",
-  "https://www.timesofisrael.com/liveblog_entry/french-fm-to-meet-lapid-golan-and-palestinian-authority-vp-on-two-day-visit/"
+  "https://www.timesofisrael.com/liveblog_entry/french-fm-to-meet-lapid-golan-and-palestinian-authority-vp-on-two-day-visit/",
+  "https://www.timesofisrael.com/liveblog_entry/we-can-no-longer-breathe-joint-lists-jabareen-decries-murder-of-umm-al-fahm-psychologist/"
  ],
  "maariv": [
   "1393456",
@@ -14324,7 +14325,8 @@
   "https://www.calcalist.co.il/local_news/article/hju2jzhzxx",
   "https://www.calcalist.co.il/local_news/article/sk0pzgrbqg",
   "https://www.calcalist.co.il/local_news/article/ryegggswqg",
-  "https://www.calcalist.co.il/local_news/article/sj00rkfh117g"
+  "https://www.calcalist.co.il/local_news/article/sj00rkfh117g",
+  "https://www.calcalist.co.il/article/syzo4ghwmx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -16290,7 +16292,8 @@
   "https://www.sadanews.ps/news/363294.html",
   "https://www.sadanews.ps/news/363298.html",
   "https://www.sadanews.ps/business/363302.html",
-  "https://www.sadanews.ps/articles/363313.html"
+  "https://www.sadanews.ps/articles/363313.html",
+  "https://www.sadanews.ps/articles/363317.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -17680,8 +17683,6 @@
   "https://www.wattan.net/ar/news/504660.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284755",
-  "https://alquds.com/ar/posts/284760",
   "https://alquds.com/ar/posts/284761",
   "https://alquds.com/ar/posts/284762",
   "https://alquds.com/ar/posts/284764",
@@ -20679,15 +20680,11 @@
   "https://alquds.com/ar/posts/529983",
   "https://alquds.com/ar/posts/530002",
   "https://alquds.com/ar/posts/530003",
-  "https://alquds.com/ar/posts/530008"
+  "https://alquds.com/ar/posts/530008",
+  "https://alquds.com/ar/posts/530009",
+  "https://alquds.com/ar/posts/530010"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796412527",
-  "https://www.aljazeera.net/?t=1796413874",
-  "https://www.aljazeera.net/?t=1796403223",
-  "https://www.aljazeera.net/?t=1796413661",
-  "https://www.aljazeera.net/?t=1796405750",
-  "https://www.aljazeera.net/?t=1796412204",
   "https://www.aljazeera.net/?t=1796416487",
   "https://www.aljazeera.net/?t=1796414092",
   "https://www.aljazeera.net/?t=1796413723",
@@ -23681,7 +23678,13 @@
   "https://www.aljazeera.net/?t=1797742490",
   "https://www.aljazeera.net/?t=1797754251",
   "https://www.aljazeera.net/?t=1797754515",
-  "https://www.aljazeera.net/?t=1797746035"
+  "https://www.aljazeera.net/?t=1797746035",
+  "https://www.aljazeera.net/?t=1797752867",
+  "https://www.aljazeera.net/?t=1797748254",
+  "https://www.aljazeera.net/?t=1797756279",
+  "https://www.aljazeera.net/?t=1797237640",
+  "https://www.aljazeera.net/?t=1797708813",
+  "https://www.aljazeera.net/?t=1797756382"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -24315,5 +24318,8 @@
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
   "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
