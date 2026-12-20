@@ -3418,7 +3418,8 @@
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-tuesdays-meeting-with-trump-will-be-very-short-and-focused/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-says-he-wont-close-channel-14-or-repeal-nation-state-law-these-are-inventions-to-incite-the-crowd/",
   "https://www.timesofisrael.com/liveblog_entry/cabinet-unanimously-approves-framework-for-advancing-haredi-draft-exemptions/",
-  "https://www.timesofisrael.com/liveblog_entry/new-350-million-navy-base-planned-for-eilat-freeing-up-land-for-beachfront-development/"
+  "https://www.timesofisrael.com/liveblog_entry/new-350-million-navy-base-planned-for-eilat-freeing-up-land-for-beachfront-development/",
+  "https://www.timesofisrael.com/liveblog_entry/liberman-says-hell-work-to-bring-mandatory-service-back-up-to-36-months-as-idf-has-urged/"
  ],
  "maariv": [
   "1393456",
@@ -8443,16 +8444,6 @@
   "https://www.haaretz.co.il/food/soups/2026-12-20/ty-article-magazine/0000017f-ed48-dc91-a17f-fdcd153b0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/tv/article/22008288",
-  "https://www.israelhayom.co.il/news/politics/article/22008328",
-  "https://www.israelhayom.co.il/culture/films/article/22008469",
-  "https://www.israelhayom.co.il/news/politics/article/22008485",
-  "https://www.israelhayom.co.il/news/trending-online/article/22008046",
-  "https://www.israelhayom.co.il/news/local/article/22008646",
-  "https://www.israelhayom.co.il/forreal/localy/article/22008476",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22008677",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22008680",
-  "https://www.israelhayom.co.il/news/defense/article/22008624",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22008609",
   "https://www.israelhayom.co.il/news/crime/article/22008945",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22008987",
@@ -11442,7 +11433,17 @@
   "https://www.israelhayom.co.il/food/recipes/article/21861724",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22102059",
   "https://www.israelhayom.co.il/sport/offside/article/22101779",
-  "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22102397"
+  "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22102397",
+  "https://www.israelhayom.co.il/news/local/article/22102368",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22102526",
+  "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22102491",
+  "https://www.israelhayom.co.il/forreal/localy/article/22102438",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22100604",
+  "https://www.israelhayom.co.il/forreal/localy/article/22102351",
+  "https://www.israelhayom.co.il/news/local/article/22102569",
+  "https://www.israelhayom.co.il/news/politics/article/22102328",
+  "https://www.israelhayom.co.il/news/world-news/other/article/22102446",
+  "https://www.israelhayom.co.il/sport/offside/article/22100461"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16368,7 +16369,8 @@
   "https://www.sadanews.ps/business/363337.html",
   "https://www.sadanews.ps/news/363345.html",
   "https://www.sadanews.ps/news/363341.html",
-  "https://www.sadanews.ps/news/363349.html"
+  "https://www.sadanews.ps/news/363349.html",
+  "https://www.sadanews.ps/news/363353.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -17767,8 +17769,6 @@
   "https://www.wattan.net/ar/news/504669.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284815",
-  "https://alquds.com/ar/posts/284816",
   "https://alquds.com/ar/posts/284817",
   "https://alquds.com/ar/posts/284818",
   "https://alquds.com/ar/posts/284819",
@@ -20766,7 +20766,9 @@
   "https://alquds.com/ar/posts/530043",
   "https://alquds.com/ar/posts/530044",
   "https://alquds.com/ar/posts/530045",
-  "https://alquds.com/ar/posts/530046"
+  "https://alquds.com/ar/posts/530046",
+  "https://alquds.com/ar/posts/530047",
+  "https://alquds.com/ar/posts/530048"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796396737",
