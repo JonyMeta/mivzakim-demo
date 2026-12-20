@@ -8541,7 +8541,10 @@
   "https://www.haaretz.co.il/travel/travel-in-israel/2026-12-20/ty-article-magazine/.premium/000001a2-925c-d92c-a9e3-dadfd5390000",
   "https://www.haaretz.co.il/nature/2026-12-20/ty-article/.premium/000001a2-940e-d5b3-a5af-955fa7680000",
   "https://www.haaretz.co.il/news/politi/2026-12-20/ty-article/.premium/000001a2-944c-d5b3-a5af-955f60580000",
-  "https://www.haaretz.co.il/news/politics/2026-12-20/ty-article/.premium/000001a2-835a-de8a-abe2-9b5ab7e40000"
+  "https://www.haaretz.co.il/news/politics/2026-12-20/ty-article/.premium/000001a2-835a-de8a-abe2-9b5ab7e40000",
+  "https://www.haaretz.co.il/digital/daily/2026-12-20/ty-article/.premium/000001a2-9452-d329-a1a6-bfda18530000",
+  "https://www.haaretz.co.il/gallery/theater/2026-12-20/ty-article/.premium/000001a2-9452-ddcb-adb3-f5530c9e0000",
+  "https://www.haaretz.co.il/news/weather/2026-12-20/ty-article/.premium/000001a2-93f8-df75-a7e7-d3ff00980000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/forreal/localy/article/22012267",
@@ -13141,7 +13144,8 @@
   "1001568261",
   "1001568255",
   "1001568199",
-  "1001568232"
+  "1001568232",
+  "1001568226"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -17998,7 +18002,6 @@
   "https://www.wattan.net/ar/news/504706.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284970",
   "https://alquds.com/ar/posts/284969",
   "https://alquds.com/ar/posts/284964",
   "https://alquds.com/ar/posts/284974",
@@ -20997,7 +21000,8 @@
   "https://alquds.com/ar/posts/530195",
   "https://alquds.com/ar/posts/530196",
   "https://alquds.com/ar/posts/530199",
-  "https://alquds.com/ar/posts/530200"
+  "https://alquds.com/ar/posts/530200",
+  "https://alquds.com/ar/posts/530201"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796468506",
@@ -24644,5 +24648,7 @@
   "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/",
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
