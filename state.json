@@ -8407,12 +8407,6 @@
   "https://www.haaretz.co.il/sport/israel-soccer/2026-12-20/ty-article/000001a2-9287-d92c-a9e3-da871cb30000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/22007032",
-  "https://www.israelhayom.co.il/forreal/localy/article/22006880",
-  "https://www.israelhayom.co.il/food/food-news/article/22005782",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22007239",
-  "https://www.israelhayom.co.il/forreal/global/article/22006984",
-  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22006991",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22007193",
   "https://www.israelhayom.co.il/lifestyle/wellness/article/22007191",
   "https://www.israelhayom.co.il/culture/music/article/22007028",
@@ -11406,7 +11400,13 @@
   "https://www.israelhayom.co.il/sport/opinions-sport/article/22100939",
   "https://www.israelhayom.co.il/news/world-news/other/article/22100459",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22100969",
-  "https://www.israelhayom.co.il/news/crime/article/22101027"
+  "https://www.israelhayom.co.il/news/crime/article/22101027",
+  "https://www.israelhayom.co.il/news/local/article/21577137",
+  "https://www.israelhayom.co.il/forreal/15_minutes/article/22100946",
+  "https://www.israelhayom.co.il/news/transportation/article/22101146",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22101128",
+  "https://www.israelhayom.co.il/news/politics/article/22101165",
+  "https://www.israelhayom.co.il/forreal/localy/article/22088867"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15397,7 +15397,8 @@
   "2026-12-20 09:47 איזנקוט: \"מי שדוחף לאלימות ברחובות כדי לקדם אג'נדה פוליטית עושה דבר מסוכן מאוד\"",
   "2026-12-20 10:04 אגדת הפועל באר שבע מאיר ברד הלך לעולמו בגיל 77",
   "2026-12-20 10:26 דיווח: מספר המעצרים בבריטניה בחשד לעבירות טרור היה גבוה פי 6 מבכל מדינות האיחוד האירופי",
-  "2026-12-20 10:36 חשד לכלבת: זאבה תקפה 3 תושבים בקיבוץ בית קשת בצפון"
+  "2026-12-20 10:36 חשד לכלבת: זאבה תקפה 3 תושבים בקיבוץ בית קשת בצפון",
+  "2026-12-20 10:15 חשד לכלבת: זאבה תקפה 3 תושבים בקיבוץ בית קשת בצפון"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -16293,7 +16294,9 @@
   "https://www.sadanews.ps/news/363298.html",
   "https://www.sadanews.ps/business/363302.html",
   "https://www.sadanews.ps/articles/363313.html",
-  "https://www.sadanews.ps/articles/363317.html"
+  "https://www.sadanews.ps/articles/363317.html",
+  "https://www.sadanews.ps/articles/363325.html",
+  "https://www.sadanews.ps/news/363321.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -24318,8 +24321,5 @@
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
   "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
