@@ -1927,7 +1927,8 @@
   "https://www.ynet.co.il/news/article/rkrmxmbbqe",
   "https://www.ynet.co.il/news/article/b1ogemhzxe",
   "https://www.ynet.co.il/news/article/rkpemgr11mx",
-  "https://www.ynet.co.il/news/article/sjuptzhw7g"
+  "https://www.ynet.co.il/news/article/sjuptzhw7g",
+  "https://www.ynet.co.il/news/article/h1vtfqrwme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3408,7 +3409,8 @@
   "https://www.timesofisrael.com/liveblog_entry/golan-there-will-not-be-a-netanyahu-intifada/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-anyone-who-urges-violence-to-advance-a-political-agenda-is-doing-something-dangerous/",
   "https://www.timesofisrael.com/liveblog_entry/french-fm-to-meet-lapid-golan-and-palestinian-authority-vp-on-two-day-visit/",
-  "https://www.timesofisrael.com/liveblog_entry/we-can-no-longer-breathe-joint-lists-jabareen-decries-murder-of-umm-al-fahm-psychologist/"
+  "https://www.timesofisrael.com/liveblog_entry/we-can-no-longer-breathe-joint-lists-jabareen-decries-murder-of-umm-al-fahm-psychologist/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-tuesdays-meeting-with-trump-will-be-very-short-and-focused/"
  ],
  "maariv": [
   "1393456",
@@ -4931,7 +4933,8 @@
   "1400487",
   "1400489",
   "1400491",
-  "1400502"
+  "1400502",
+  "1400516"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -15411,7 +15414,8 @@
   "2026-12-20 10:36 חשד לכלבת: זאבה תקפה 3 תושבים בקיבוץ בית קשת בצפון",
   "2026-12-20 10:15 חשד לכלבת: זאבה תקפה 3 תושבים בקיבוץ בית קשת בצפון",
   "2026-12-20 10:10 מועצת ישע הודיעה על שביתה כללית ברשויות ביו\"ש במחאה על אי העברת תקציבי הביטחון",
-  "2026-12-20 10:15 חשד לכלבת: זאבה תקפה 4 תושבים בקיבוץ בית קשת בצפון"
+  "2026-12-20 10:15 חשד לכלבת: זאבה תקפה 4 תושבים בקיבוץ בית קשת בצפון",
+  "2026-12-20 11:10 דיווחים בעזה: 3 הרוגים בתקיפות צה\"ל מהבוקר"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -17703,7 +17707,6 @@
   "https://www.wattan.net/ar/news/504663.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284769",
   "https://alquds.com/ar/posts/284770",
   "https://alquds.com/ar/posts/284771",
   "https://alquds.com/ar/posts/284772",
@@ -20702,15 +20705,10 @@
   "https://alquds.com/ar/posts/530013",
   "https://alquds.com/ar/posts/530014",
   "https://alquds.com/ar/posts/530016",
-  "https://alquds.com/ar/posts/530019"
+  "https://alquds.com/ar/posts/530019",
+  "https://alquds.com/ar/community/5436"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796416469",
-  "https://www.aljazeera.net/?t=1796416811",
-  "https://www.aljazeera.net/?t=1796415278",
-  "https://www.aljazeera.net/?t=1796414516",
-  "https://www.aljazeera.net/?t=1796416590",
-  "https://www.aljazeera.net/?t=1796413193",
   "https://www.aljazeera.net/?t=1796412327",
   "https://www.aljazeera.net/?t=1796416090",
   "https://www.aljazeera.net/?t=1796419098",
@@ -23704,7 +23702,13 @@
   "https://www.aljazeera.net/?t=1797748313",
   "https://www.aljazeera.net/?t=1797755041",
   "https://www.aljazeera.net/?t=1797506817",
-  "https://www.aljazeera.net/?t=1797753652"
+  "https://www.aljazeera.net/?t=1797753652",
+  "https://www.aljazeera.net/?t=1797758103",
+  "https://www.aljazeera.net/?t=1797747804",
+  "https://www.aljazeera.net/?t=1797752932",
+  "https://www.aljazeera.net/?t=1797758882",
+  "https://www.aljazeera.net/?t=1797752944",
+  "https://www.aljazeera.net/?t=1797757829"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -24339,7 +24343,5 @@
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
   "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
