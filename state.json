@@ -3398,7 +3398,9 @@
   "https://www.timesofisrael.com/liveblog_entry/doctors-group-calls-on-health-ministry-to-protect-arab-medical-staff-amid-spate-of-attacks/",
   "https://www.timesofisrael.com/liveblog_entry/iran-bans-gta-vi-over-violence-and-nudity-but-enforcement-could-prove-tricky/",
   "https://www.timesofisrael.com/liveblog_entry/golan-netanyahu-is-inciting-against-israel-police-officers-and-endangering-their-lives/",
-  "https://www.timesofisrael.com/liveblog_entry/business-leaders-condemn-violence-and-racism-targeting-arab-israelis/"
+  "https://www.timesofisrael.com/liveblog_entry/business-leaders-condemn-violence-and-racism-targeting-arab-israelis/",
+  "https://www.timesofisrael.com/liveblog_entry/wolf-attacks-3-people-in-northern-kibbutz-one-moderately-wounded/",
+  "https://www.timesofisrael.com/liveblog_entry/golan-there-will-not-be-a-netanyahu-intifada/"
  ],
  "maariv": [
   "1393456",
@@ -4911,7 +4913,8 @@
   "1400429",
   "1400434",
   "1400443",
-  "1400452"
+  "1400452",
+  "1400460"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -8380,7 +8383,8 @@
   "https://www.haaretz.co.il/sport/basketball/2026-12-20/ty-article/000001a2-9244-deb3-adbe-d6c57b090000",
   "https://www.haaretz.co.il/sport/basketball/2026-12-20/ty-article-magazine/.premium/000001a2-80a3-d04e-adbf-c1bb7de30000",
   "https://www.haaretz.co.il/news/politi/2026-12-20/ty-article-magazine/.premium/000001a2-91da-d92c-a9e3-dbdbe9000000",
-  "https://www.haaretz.co.il/news/world/europe/2026-12-20/ty-article/.premium/000001a2-9247-deb3-adbe-d6c740760000"
+  "https://www.haaretz.co.il/news/world/europe/2026-12-20/ty-article/.premium/000001a2-9247-deb3-adbe-d6c740760000",
+  "https://www.haaretz.co.il/blogs/vanleer/2026-12-20/ty-article-magazine/000001a2-7407-d2a0-a7f3-7fa700840000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/food/food-news/article/22005970",
@@ -12106,7 +12110,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918725",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918736",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918738",
-  "https://www.jpost.com/israel-news/article-918739"
+  "https://www.jpost.com/israel-news/article-918739",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918743"
  ],
  "globes": [
   "1001565252",
@@ -15360,7 +15365,8 @@
   "2026-12-20 08:45 השר גולן מאשים את נתניהו באלימות בהפגנות הימין: \"מסית ומסכן את חיי השוטרים, שיתבייש\"",
   "2026-12-20 09:00 הנרצח באום אל פחם - ד\"ר מחמוד כסאב, האחראי על השירות הפסיכולוגי בעיר",
   "2026-12-20 09:32 בעקבות הרצח: עיריית אום אל פחם הודיעה על שביתה כללית",
-  "2026-12-20 09:47 איזנקוט: \"מי שדוחף לאלימות ברחובות כדי לקדם אג'נדה פוליטית עושה דבר מסוכן מאוד\""
+  "2026-12-20 09:47 איזנקוט: \"מי שדוחף לאלימות ברחובות כדי לקדם אג'נדה פוליטית עושה דבר מסוכן מאוד\"",
+  "2026-12-20 10:04 אגדת הפועל באר שבע מאיר ברד הלך לעולמו בגיל 77"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -17636,10 +17642,10 @@
   "https://www.wattan.net/ar/news/504653.html",
   "https://www.wattan.net/ar/news/504654.html",
   "https://www.wattan.net/ar/news/504655.html",
-  "https://www.wattan.net/ar/news/504656.html"
+  "https://www.wattan.net/ar/news/504656.html",
+  "https://www.wattan.net/ar/news/504657.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284738",
   "https://alquds.com/ar/posts/284739",
   "https://alquds.com/ar/posts/284740",
   "https://alquds.com/ar/posts/284741",
@@ -20638,7 +20644,8 @@
   "https://alquds.com/ar/posts/529968",
   "https://alquds.com/ar/posts/529969",
   "https://alquds.com/ar/posts/529970",
-  "https://alquds.com/ar/community/5435"
+  "https://alquds.com/ar/community/5435",
+  "https://alquds.com/ar/posts/529974"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796401920",
@@ -24274,7 +24281,5 @@
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
   "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
