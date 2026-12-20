@@ -8362,8 +8362,6 @@
   "https://www.haaretz.co.il/news/politi/2026-12-20/ty-article/000001a2-9230-deb3-adbe-d6f518270000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/food/recommendations/article/22005712",
-  "https://www.israelhayom.co.il/tech/tech-news/article/22004322",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22006038",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22006187",
   "https://www.israelhayom.co.il/news/crime/article/22006107",
@@ -11361,7 +11359,9 @@
   "https://www.israelhayom.co.il/culture/tv/article/22100115",
   "https://www.israelhayom.co.il/news/politics/article/22100155",
   "https://www.israelhayom.co.il/news/crime/article/22100169",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22100117"
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22100117",
+  "https://www.israelhayom.co.il/culture/films/article/22100230",
+  "https://www.israelhayom.co.il/sport/other-sports/article/22100289"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -12082,7 +12082,8 @@
   "https://www.jpost.com/israel-news/article-918716",
   "https://www.jpost.com/israel-news/article-918721",
   "https://www.jpost.com/israel-news/article-918710",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918725"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918725",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918736"
  ],
  "globes": [
   "1001565252",
@@ -16210,7 +16211,8 @@
   "https://www.sadanews.ps/news/363232.html",
   "https://www.sadanews.ps/news/363236.html",
   "https://www.sadanews.ps/news/363240.html",
-  "https://www.sadanews.ps/news/363244.html"
+  "https://www.sadanews.ps/news/363244.html",
+  "https://www.sadanews.ps/news/363248.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -24231,6 +24233,6 @@
   "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 2
+  "Maariv: no pude leer la fuente": 3
  }
 }
