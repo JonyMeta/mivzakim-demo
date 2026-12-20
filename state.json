@@ -1967,7 +1967,8 @@
   "https://www.ynet.co.il/news/article/bkpenqbzxl",
   "https://www.ynet.co.il/news/article/bywjb9szxe",
   "https://www.ynet.co.il/news/article/rjsz89sbql",
-  "https://www.ynet.co.il/news/article/sk2du5bbmx"
+  "https://www.ynet.co.il/news/article/sk2du5bbmx",
+  "https://www.ynet.co.il/news/article/hje66chwxx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -8565,9 +8566,6 @@
   "https://www.haaretz.co.il/opinions/2026-12-20/ty-article-opinion/.premium/000001a2-9408-dec8-afff-9ecb40200000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/transportation/article/22012773",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22012588",
-  "https://www.israelhayom.co.il/news/politics/article/22012869",
   "https://www.israelhayom.co.il/forreal/localy/article/22008958",
   "https://www.israelhayom.co.il/culture/radio/article/22012829",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22012943",
@@ -11564,7 +11562,10 @@
   "https://www.israelhayom.co.il/sport/world-basketball/article/22106772",
   "https://www.israelhayom.co.il/news/local/article/22106879",
   "https://www.israelhayom.co.il/forreal/localy/article/22106929",
-  "https://www.israelhayom.co.il/news/geopolitics/article/22106854"
+  "https://www.israelhayom.co.il/news/geopolitics/article/22106854",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22107001",
+  "https://www.israelhayom.co.il/news/politics/article/22107049",
+  "https://www.israelhayom.co.il/news/geopolitics/article/22107064"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -18037,10 +18038,12 @@
   "https://www.wattan.net/ar/news/504710.html",
   "https://www.wattan.net/ar/news/504711.html",
   "https://www.wattan.net/ar/news/504712.html",
-  "https://www.wattan.net/ar/news/504713.html"
+  "https://www.wattan.net/ar/news/504713.html",
+  "https://www.wattan.net/ar/news/504714.html",
+  "https://www.wattan.net/ar/news/504715.html",
+  "https://www.wattan.net/ar/news/504716.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284991",
   "https://alquds.com/ar/posts/284992",
   "https://alquds.com/ar/posts/284993",
   "https://alquds.com/ar/posts/284994",
@@ -21039,7 +21042,8 @@
   "https://alquds.com/ar/posts/530222",
   "https://alquds.com/ar/posts/530221",
   "https://alquds.com/ar/posts/530223",
-  "https://alquds.com/ar/posts/530224"
+  "https://alquds.com/ar/posts/530224",
+  "https://alquds.com/ar/posts/530237"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796475900",
@@ -24691,7 +24695,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
