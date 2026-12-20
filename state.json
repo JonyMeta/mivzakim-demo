@@ -3442,7 +3442,8 @@
   "https://www.timesofisrael.com/liveblog_entry/saudi-coalition-reports-houthi-attack-on-jeddah-liquefied-petroleum-gas-firm-yemen-group-says-4-killed-in-saudi-strikes/",
   "https://www.timesofisrael.com/liveblog_entry/iranian-technological-specialist-driver-killed-in-blast-near-tehran-local-news-agency-assassination/",
   "https://www.timesofisrael.com/liveblog_entry/joint-list-mk-demands-fines-for-beitar-jerusalem-maccabi-netanya-soccer-clubs-over-ahmad-tibi-is-dead-chants/",
-  "https://www.timesofisrael.com/liveblog_entry/watchdog-calls-on-ag-prosecutors-to-open-criminal-probe-into-netanyahu-for-incitement-to-violence-sedition/"
+  "https://www.timesofisrael.com/liveblog_entry/watchdog-calls-on-ag-prosecutors-to-open-criminal-probe-into-netanyahu-for-incitement-to-violence-sedition/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-sits-down-with-outgoing-envoy-to-us-ahead-of-trump-meeting/"
  ],
  "maariv": [
   "1393456",
@@ -4983,7 +4984,9 @@
   "1400588",
   "1400591",
   "1400602",
-  "1400606"
+  "1400606",
+  "1400611",
+  "1400615"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -20868,8 +20871,6 @@
   "https://alquds.com/ar/posts/530107"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796447001",
-  "https://www.aljazeera.net/?t=1796456839",
   "https://www.aljazeera.net/?t=1796132257",
   "https://www.aljazeera.net/?t=1796456521",
   "https://www.aljazeera.net/?t=1796454212",
@@ -23867,7 +23868,9 @@
   "https://www.aljazeera.net/?t=1797751148",
   "https://www.aljazeera.net/?t=1797760174",
   "https://www.aljazeera.net/?t=1797765073",
-  "https://www.aljazeera.net/?t=1797773199"
+  "https://www.aljazeera.net/?t=1797773199",
+  "https://www.aljazeera.net/?t=1797762069",
+  "https://www.aljazeera.net/?t=1797711565"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -24507,7 +24510,5 @@
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
   "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
