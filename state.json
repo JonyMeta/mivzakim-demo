@@ -1975,7 +1975,8 @@
   "https://www.ynet.co.il/news/article/rkoNnoHWme",
   "https://www.ynet.co.il/news/article/hymsoobwqg",
   "https://www.ynet.co.il/news/article/hjmpxnr117g",
-  "https://www.ynet.co.il/news/article/s1nvinsbmx"
+  "https://www.ynet.co.il/news/article/s1nvinsbmx",
+  "https://www.ynet.co.il/news/article/rjtqltr11me"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -8595,12 +8596,11 @@
   "https://www.haaretz.co.il/sport/basketball/2026-12-20/ty-article/000001a2-94e4-d5b3-a5af-95f7cfa80000",
   "https://www.haaretz.co.il/news/world/africa/2026-12-20/ty-article-magazine/.premium/000001a2-93c7-d926-afbf-9fcf01d10000",
   "https://www.haaretz.co.il/news/politi/2026-12-20/ty-article/.premium/000001a2-94fc-d329-a1a6-bffefe6b0000",
-  "https://www.haaretz.co.il/sport/israel-soccer/2026-12-20/ty-article/000001a2-950b-d5b3-a5af-955beac60000"
+  "https://www.haaretz.co.il/sport/israel-soccer/2026-12-20/ty-article/000001a2-950b-d5b3-a5af-955beac60000",
+  "https://www.haaretz.co.il/news/politi/2026-12-20/ty-article/.premium/000001a2-9523-d329-a1a6-bfab80640000",
+  "https://www.haaretz.co.il/sport/basketball/2026-12-20/ty-article/000001a2-9544-d5b3-a5af-955714270000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/22013289",
-  "https://www.israelhayom.co.il/sport/offside/article/22013160",
-  "https://www.israelhayom.co.il/news/politics/article/22013182",
   "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22013468",
   "https://www.israelhayom.co.il/culture/music/article/22013049",
   "https://www.israelhayom.co.il/culture/films/article/22013242",
@@ -11597,7 +11597,10 @@
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22107511",
   "https://www.israelhayom.co.il/culture/tv/article/22107560",
   "https://www.israelhayom.co.il/news/politics/article/22107491",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22107629"
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22107629",
+  "https://www.israelhayom.co.il/opinions/article/22106798",
+  "https://www.israelhayom.co.il/opinions/article/22106745",
+  "https://www.israelhayom.co.il/news/geopolitics/article/22107711"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -18109,7 +18112,6 @@
   "https://www.wattan.net/ar/news/504725.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285045",
   "https://alquds.com/ar/posts/285046",
   "https://alquds.com/ar/posts/285052",
   "https://alquds.com/ar/posts/285054",
@@ -21108,7 +21110,8 @@
   "https://alquds.com/ar/posts/530285",
   "https://alquds.com/ar/posts/530286",
   "https://alquds.com/ar/posts/530289",
-  "https://alquds.com/ar/posts/530290"
+  "https://alquds.com/ar/posts/530290",
+  "https://alquds.com/ar/community/5450"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796484459",
@@ -24761,8 +24764,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
