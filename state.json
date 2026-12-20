@@ -12872,7 +12872,8 @@
   "1001568007",
   "1001568035",
   "1001568003",
-  "1001567559"
+  "1001567559",
+  "1001568127"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -14211,7 +14212,8 @@
   "https://www.calcalist.co.il/local_news/article/rj9scivbmx",
   "https://www.calcalist.co.il/style/article/hkwgopnb7l",
   "https://www.calcalist.co.il/market/article/rkgik84zqx",
-  "https://www.calcalist.co.il/market/article/b1m5obewqe"
+  "https://www.calcalist.co.il/market/article/b1m5obewqe",
+  "https://www.calcalist.co.il/local_news/article/byo8pv4bqe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -17508,7 +17510,8 @@
   "https://www.wattan.net/ar/news/504641.html",
   "https://www.wattan.net/ar/news/504642.html",
   "https://www.wattan.net/ar/news/504643.html",
-  "https://www.wattan.net/ar/news/504644.html"
+  "https://www.wattan.net/ar/news/504644.html",
+  "https://www.wattan.net/ar/news/504645.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/284678",
@@ -20513,7 +20516,6 @@
   "https://alquds.com/ar/posts/529920"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796384761",
   "https://www.aljazeera.net/?t=1796383732",
   "https://www.aljazeera.net/?t=1796396591",
   "https://www.aljazeera.net/?t=1796401993",
@@ -23512,7 +23514,8 @@
   "https://www.aljazeera.net/?t=1797723339",
   "https://www.aljazeera.net/?t=1797728384",
   "https://www.aljazeera.net/?t=1797726340",
-  "https://www.aljazeera.net/?t=1797725500"
+  "https://www.aljazeera.net/?t=1797725500",
+  "https://www.aljazeera.net/?t=1797733463"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
