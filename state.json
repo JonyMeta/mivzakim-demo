@@ -14272,7 +14272,9 @@
   "https://www.calcalist.co.il/style/article/rkvnnfe117g",
   "https://www.calcalist.co.il/sport_news/article/hkm00qgvwml",
   "https://www.calcalist.co.il/market/article/sjdntpvwqe",
-  "https://www.calcalist.co.il/local_news/article/hyro1bbbqe"
+  "https://www.calcalist.co.il/local_news/article/hyro1bbbqe",
+  "https://www.calcalist.co.il/local_news/article/h1kex11rwqe",
+  "https://www.calcalist.co.il/article/skcrjwrbxl"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -16225,7 +16227,8 @@
   "https://www.sadanews.ps/news/363244.html",
   "https://www.sadanews.ps/news/363248.html",
   "https://www.sadanews.ps/news/363252.html",
-  "https://www.sadanews.ps/news/363256.html"
+  "https://www.sadanews.ps/news/363256.html",
+  "https://www.sadanews.ps/news/363260.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -17610,8 +17613,6 @@
   "https://www.wattan.net/ar/news/504655.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284719",
-  "https://alquds.com/ar/posts/284718",
   "https://alquds.com/ar/posts/284720",
   "https://alquds.com/ar/posts/284721",
   "https://alquds.com/ar/posts/284722",
@@ -20609,7 +20610,9 @@
   "https://alquds.com/ar/posts/529951",
   "https://alquds.com/ar/posts/529952",
   "https://alquds.com/ar/posts/529953",
-  "https://alquds.com/ar/posts/529954"
+  "https://alquds.com/ar/posts/529954",
+  "https://alquds.com/ar/posts/529957",
+  "https://alquds.com/ar/posts/529958"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796402404",
