@@ -3486,7 +3486,8 @@
   "https://www.timesofisrael.com/liveblog_entry/hamas-run-gaza-health-ministry-says-baby-girl-has-died-of-hypothermia/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-bids-farewell-to-outgoing-military-secretary-markizeno-as-successor-takes-over/",
   "https://www.timesofisrael.com/liveblog_entry/tel-aviv-police-commander-intensity-of-violence-toward-cops-at-protest-highest-in-many-years/",
-  "https://www.timesofisrael.com/liveblog_entry/houthis-carry-out-drone-strike-on-saudi-gas-company-in-jeddah/"
+  "https://www.timesofisrael.com/liveblog_entry/houthis-carry-out-drone-strike-on-saudi-gas-company-in-jeddah/",
+  "https://www.timesofisrael.com/liveblog_entry/new-environment-minister-reverses-predecessors-decision-that-paved-way-for-crocodiles-at-prisons/"
  ],
  "maariv": [
   "1393456",
@@ -8575,10 +8576,6 @@
   "https://www.haaretz.co.il/opinions/2026-12-20/ty-article-opinion/.premium/000001a2-94a7-d5b3-a5af-95f7373b0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/localy/article/22008958",
-  "https://www.israelhayom.co.il/culture/radio/article/22012829",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22012943",
-  "https://www.israelhayom.co.il/culture/tv/article/22012902",
   "https://www.israelhayom.co.il/culture/tv/article/22012301",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22012881",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22013062",
@@ -11574,7 +11571,11 @@
   "https://www.israelhayom.co.il/news/geopolitics/article/22106854",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22107001",
   "https://www.israelhayom.co.il/news/politics/article/22107049",
-  "https://www.israelhayom.co.il/news/geopolitics/article/22107064"
+  "https://www.israelhayom.co.il/news/geopolitics/article/22107064",
+  "https://www.israelhayom.co.il/travel/aviation/article/22107107",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22107083",
+  "https://www.israelhayom.co.il/forreal/localy/article/22106804",
+  "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22107287"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -14590,7 +14591,8 @@
   "https://www.calcalist.co.il/world_news/article/h1hfuysbme",
   "https://www.calcalist.co.il/market/article/hkj2rfb11mx",
   "https://www.calcalist.co.il/local_news/article/r100oq5sw7x",
-  "https://www.calcalist.co.il/calcalistech/article/sjt11bor11xx"
+  "https://www.calcalist.co.il/calcalistech/article/sjt11bor11xx",
+  "https://www.calcalist.co.il/market/article/ryfrnihwxl"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -16623,7 +16625,9 @@
   "https://www.sadanews.ps/news/363422.html",
   "https://www.sadanews.ps/news/363426.html",
   "https://www.sadanews.ps/news/363430.html",
-  "https://www.sadanews.ps/news/363434.html"
+  "https://www.sadanews.ps/news/363434.html",
+  "https://www.sadanews.ps/news/363445.html",
+  "https://www.sadanews.ps/news/363449.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -24711,5 +24715,7 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
