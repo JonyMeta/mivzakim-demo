@@ -4978,7 +4978,8 @@
   "1400578",
   "1400588",
   "1400591",
-  "1400602"
+  "1400602",
+  "1400606"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -8474,7 +8475,8 @@
   "https://www.haaretz.co.il/news/world/middle-east/2026-12-20/ty-article/.premium/000001a2-931f-deb3-adbe-d7dfd91b0000",
   "https://www.haaretz.co.il/gallery/gaming/2026-12-20/ty-article-magazine/.premium/000001a2-7dd5-d61b-a7ef-ffdf9a070000",
   "https://www.haaretz.co.il/nature/2026-12-20/ty-article/.premium/000001a2-9314-d71b-a5ff-9fd53b580000",
-  "https://www.haaretz.co.il/news/world/middle-east/2026-12-20/ty-article/.premium/000001a2-9330-d329-a1a6-bbba3d160000"
+  "https://www.haaretz.co.il/news/world/middle-east/2026-12-20/ty-article/.premium/000001a2-9330-d329-a1a6-bbba3d160000",
+  "https://www.haaretz.co.il/family/2026-12-20/ty-article/.premium/000001a2-92f5-d329-a1a6-bbff883e0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/local/article/22010870",
@@ -12208,7 +12210,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918754",
   "https://www.jpost.com/israel-news/article-918759",
   "https://www.jpost.com/israel-news/defense-news/article-918760",
-  "https://www.jpost.com/israel-news/article-918767"
+  "https://www.jpost.com/israel-news/article-918767",
+  "https://www.jpost.com/israel-news/article-918774"
  ],
  "globes": [
   "1001565252",
@@ -13053,7 +13056,8 @@
   "1001568175",
   "1001568167",
   "1001568173",
-  "1001568163"
+  "1001568163",
+  "1001568183"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -14441,7 +14445,8 @@
   "https://www.calcalist.co.il/market/article/hjbrebhzqe",
   "https://www.calcalist.co.il/local_news/article/sjo8ksbw7x",
   "https://www.calcalist.co.il/real-estate/article/yowi9ft22",
-  "https://www.calcalist.co.il/market/article/ku2qqk6bn"
+  "https://www.calcalist.co.il/market/article/ku2qqk6bn",
+  "https://www.calcalist.co.il/market/article/hj3pslsbqg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -15530,7 +15535,8 @@
   "2026-12-20 14:06 דובר צה\"ל: שני מחבלים חוסלו אמש בדרום הרצועה לאחר שהתקרבו לקו הצהוב",
   "2026-12-20 14:31 הכאוס ברכבת והאלימות נגד הנהגים: שרת התחבורה קיימה דיון חירום עם המשטרה ומשרד המשפטים",
   "2026-12-20 14:25 פרופסור אודי ניסן ימונה למנכ״ל משרד האוצר",
-  "2026-12-20 14:50 קאסם מאיים בהפגנת התמיכה ההמונית בחיזבאללה: ניאבק בתוקפנות של השלטון במה שצריך"
+  "2026-12-20 14:50 קאסם מאיים בהפגנת התמיכה ההמונית בחיזבאללה: ניאבק בתוקפנות של השלטון במה שצריך",
+  "2026-12-20 15:05 חברת התעופה איתיחאד: נעלה ל־8 את מספר הטיסות ביום מנתב\"ג לאבו דאבי, החל מפברואר 2027"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -17852,7 +17858,6 @@
   "https://www.wattan.net/ar/news/504684.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284867",
   "https://alquds.com/ar/posts/284870",
   "https://alquds.com/ar/posts/284871",
   "https://alquds.com/ar/posts/284873",
@@ -20851,11 +20856,10 @@
   "https://alquds.com/ar/posts/530093",
   "https://alquds.com/ar/posts/530094",
   "https://alquds.com/ar/posts/530095",
-  "https://alquds.com/ar/posts/530096"
+  "https://alquds.com/ar/posts/530096",
+  "https://alquds.com/ar/posts/530099"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796391968",
-  "https://www.aljazeera.net/?t=1796451072",
   "https://www.aljazeera.net/?t=1796445949",
   "https://www.aljazeera.net/?t=1796447001",
   "https://www.aljazeera.net/?t=1796456839",
@@ -23853,7 +23857,9 @@
   "https://www.aljazeera.net/?t=1797509909",
   "https://www.aljazeera.net/?t=1797753980",
   "https://www.aljazeera.net/?t=1797763967",
-  "https://www.aljazeera.net/?t=1797751148"
+  "https://www.aljazeera.net/?t=1797751148",
+  "https://www.aljazeera.net/?t=1797760174",
+  "https://www.aljazeera.net/?t=1797765073"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
