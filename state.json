@@ -1938,7 +1938,8 @@
   "https://www.ynet.co.il/news/article/hkvpcvsbql",
   "https://www.ynet.co.il/news/article/ry1xi4r11qe",
   "https://www.ynet.co.il/news/article/b14o3ebz7e",
-  "https://www.ynet.co.il/news/article/s1hnzbhz7x"
+  "https://www.ynet.co.il/news/article/s1hnzbhz7x",
+  "https://www.ynet.co.il/news/article/sjqcnhhwme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4962,7 +4963,8 @@
   "1400562",
   "1400570",
   "1400574",
-  "1400575"
+  "1400575",
+  "1400578"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -15492,7 +15494,8 @@
   "2026-12-20 12:33 שר הביטחון ליברמן: נפעל להאריך את השירות הסדיר ל-3 שנים",
   "2026-12-20 10:10 מועצת יש\"ע הודיעה על שביתה כללית ברשויות ביו\"ש במחאה על אי העברת תקציבי הביטחון",
   "2026-12-20 13:08 \"יו\"ר יהדות התורה על קידום מתווה הפטור מגיוס: \"אפשר לסלול דרך של הסכמות במקום כפייה",
-  "2026-12-20 13:45 דיווחים באיראן: שני חוקרים בחברת טכנולוגיה איראנית נהרגו בפיצוץ רכב בפרברי טהראן"
+  "2026-12-20 13:45 דיווחים באיראן: שני חוקרים בחברת טכנולוגיה איראנית נהרגו בפיצוץ רכב בפרברי טהראן",
+  "2026-12-20 13:59 לוחם המילואים שהוביל את המחאה נגד יו\"ר הכנסת כהנא: \"כל התמונות מעזה חזרו אליי\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -16404,7 +16407,8 @@
   "https://www.sadanews.ps/business/363369.html",
   "https://www.sadanews.ps/business/363373.html",
   "https://www.sadanews.ps/news/363377.html",
-  "https://www.sadanews.ps/business/363381.html"
+  "https://www.sadanews.ps/business/363381.html",
+  "https://www.sadanews.ps/business/363385.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -17804,12 +17808,10 @@
   "https://www.wattan.net/ar/news/504672.html",
   "https://www.wattan.net/ar/news/504673.html",
   "https://www.wattan.net/ar/news/504675.html",
-  "https://www.wattan.net/ar/news/504676.html"
+  "https://www.wattan.net/ar/news/504676.html",
+  "https://www.wattan.net/ar/news/504678.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284829",
-  "https://alquds.com/ar/posts/284830",
-  "https://alquds.com/ar/posts/284831",
   "https://alquds.com/ar/posts/284832",
   "https://alquds.com/ar/posts/284833",
   "https://alquds.com/ar/posts/284834",
@@ -20806,7 +20808,10 @@
   "https://alquds.com/ar/posts/530058",
   "https://alquds.com/ar/posts/530059",
   "https://alquds.com/ar/posts/530060",
-  "https://alquds.com/ar/posts/530061"
+  "https://alquds.com/ar/posts/530061",
+  "https://alquds.com/ar/posts/530064",
+  "https://alquds.com/ar/posts/530065",
+  "https://alquds.com/ar/posts/530066"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796445501",
@@ -24445,8 +24450,5 @@
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
   "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
