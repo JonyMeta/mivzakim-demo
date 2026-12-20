@@ -1944,7 +1944,9 @@
   "https://www.ynet.co.il/news/article/r1ilhhsbqe",
   "https://www.ynet.co.il/news/article/b1kspbrb7x",
   "https://www.ynet.co.il/news/article/b1vkjirwml",
-  "https://www.ynet.co.il/news/article/h11gm8bwxx"
+  "https://www.ynet.co.il/news/article/h11gm8bwxx",
+  "https://www.ynet.co.il/news/article/h1tuv8sbxe",
+  "https://www.ynet.co.il/news/article/sjutdih11xl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3438,7 +3440,8 @@
   "https://www.timesofisrael.com/liveblog_entry/2-cars-explode-west-of-tehran-iranian-news-agency-reports/",
   "https://www.timesofisrael.com/liveblog_entry/saudi-coalition-reports-houthi-attack-on-jeddah-liquefied-petroleum-gas-firm-yemen-group-says-4-killed-in-saudi-strikes/",
   "https://www.timesofisrael.com/liveblog_entry/iranian-technological-specialist-driver-killed-in-blast-near-tehran-local-news-agency-assassination/",
-  "https://www.timesofisrael.com/liveblog_entry/joint-list-mk-demands-fines-for-beitar-jerusalem-maccabi-netanya-soccer-clubs-over-ahmad-tibi-is-dead-chants/"
+  "https://www.timesofisrael.com/liveblog_entry/joint-list-mk-demands-fines-for-beitar-jerusalem-maccabi-netanya-soccer-clubs-over-ahmad-tibi-is-dead-chants/",
+  "https://www.timesofisrael.com/liveblog_entry/watchdog-calls-on-ag-prosecutors-to-open-criminal-probe-into-netanyahu-for-incitement-to-violence-sedition/"
  ],
  "maariv": [
   "1393456",
@@ -8479,11 +8482,6 @@
   "https://www.haaretz.co.il/family/2026-12-20/ty-article/.premium/000001a2-92f5-d329-a1a6-bbff883e0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/local/article/22010870",
-  "https://www.israelhayom.co.il/horoscopes/aries/article/21992017",
-  "https://www.israelhayom.co.il/horoscopes/taurus/article/21992019",
-  "https://www.israelhayom.co.il/horoscopes/gemini/article/21992021",
-  "https://www.israelhayom.co.il/horoscopes/cancer/article/21992023",
   "https://www.israelhayom.co.il/horoscopes/leo/article/21992026",
   "https://www.israelhayom.co.il/horoscopes/virgo/article/21992028",
   "https://www.israelhayom.co.il/horoscopes/libra/article/21992030",
@@ -11478,7 +11476,12 @@
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22103994",
   "https://www.israelhayom.co.il/news/defense/article/22103964",
   "https://www.israelhayom.co.il/news/transportation/article/22103990",
-  "https://www.israelhayom.co.il/business/real-estate/article/22102982"
+  "https://www.israelhayom.co.il/business/real-estate/article/22102982",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22104213",
+  "https://www.israelhayom.co.il/food/recommendations/article/22103500",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22101045",
+  "https://www.israelhayom.co.il/news/politics/article/22104227",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22104314"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13057,7 +13060,8 @@
   "1001568167",
   "1001568173",
   "1001568163",
-  "1001568183"
+  "1001568183",
+  "1001568184"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -14446,7 +14450,9 @@
   "https://www.calcalist.co.il/local_news/article/sjo8ksbw7x",
   "https://www.calcalist.co.il/real-estate/article/yowi9ft22",
   "https://www.calcalist.co.il/market/article/ku2qqk6bn",
-  "https://www.calcalist.co.il/market/article/hj3pslsbqg"
+  "https://www.calcalist.co.il/market/article/hj3pslsbqg",
+  "https://www.calcalist.co.il/local_news/article/sycmv8hwmg",
+  "https://www.calcalist.co.il/market/article/hj8gvirwml"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -15536,7 +15542,8 @@
   "2026-12-20 14:31 הכאוס ברכבת והאלימות נגד הנהגים: שרת התחבורה קיימה דיון חירום עם המשטרה ומשרד המשפטים",
   "2026-12-20 14:25 פרופסור אודי ניסן ימונה למנכ״ל משרד האוצר",
   "2026-12-20 14:50 קאסם מאיים בהפגנת התמיכה ההמונית בחיזבאללה: ניאבק בתוקפנות של השלטון במה שצריך",
-  "2026-12-20 15:05 חברת התעופה איתיחאד: נעלה ל־8 את מספר הטיסות ביום מנתב\"ג לאבו דאבי, החל מפברואר 2027"
+  "2026-12-20 15:05 חברת התעופה איתיחאד: נעלה ל־8 את מספר הטיסות ביום מנתב\"ג לאבו דאבי, החל מפברואר 2027",
+  "2026-12-20 15:31 דיווח: אחד ההרוגים בפיצוץ בטהראן - בכיר בחברה העוסקת בטכנולוגיית הגרעין"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -17858,12 +17865,6 @@
   "https://www.wattan.net/ar/news/504684.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284870",
-  "https://alquds.com/ar/posts/284871",
-  "https://alquds.com/ar/posts/284873",
-  "https://alquds.com/ar/posts/284872",
-  "https://alquds.com/ar/posts/284875",
-  "https://alquds.com/ar/posts/284876",
   "https://alquds.com/ar/posts/284880",
   "https://alquds.com/ar/posts/284879",
   "https://alquds.com/ar/posts/284881",
@@ -20857,7 +20858,13 @@
   "https://alquds.com/ar/posts/530094",
   "https://alquds.com/ar/posts/530095",
   "https://alquds.com/ar/posts/530096",
-  "https://alquds.com/ar/posts/530099"
+  "https://alquds.com/ar/posts/530099",
+  "https://alquds.com/ar/posts/530100",
+  "https://alquds.com/ar/posts/530101",
+  "https://alquds.com/ar/posts/530102",
+  "https://alquds.com/ar/posts/530103",
+  "https://alquds.com/ar/posts/530104",
+  "https://alquds.com/ar/posts/530105"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796445949",
