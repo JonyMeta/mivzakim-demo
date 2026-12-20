@@ -1925,7 +1925,8 @@
   "https://www.ynet.co.il/news/article/skcqubrbxg",
   "https://www.ynet.co.il/news/article/hye7kmrwqx",
   "https://www.ynet.co.il/news/article/rkrmxmbbqe",
-  "https://www.ynet.co.il/news/article/b1ogemhzxe"
+  "https://www.ynet.co.il/news/article/b1ogemhzxe",
+  "https://www.ynet.co.il/news/article/rkpemgr11mx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -14314,7 +14315,8 @@
   "https://www.calcalist.co.il/article/skcrjwrbxl",
   "https://www.calcalist.co.il/local_news/article/syxcgzbzmx",
   "https://www.calcalist.co.il/calcalistech/article/h1ouzzrb7l",
-  "https://www.calcalist.co.il/article/hjcrqyhlml"
+  "https://www.calcalist.co.il/article/hjcrqyhlml",
+  "https://www.calcalist.co.il/local_news/article/hju2jzhzxx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -15383,7 +15385,8 @@
   "2026-12-20 09:00 הנרצח באום אל פחם - ד\"ר מחמוד כסאב, האחראי על השירות הפסיכולוגי בעיר",
   "2026-12-20 09:32 בעקבות הרצח: עיריית אום אל פחם הודיעה על שביתה כללית",
   "2026-12-20 09:47 איזנקוט: \"מי שדוחף לאלימות ברחובות כדי לקדם אג'נדה פוליטית עושה דבר מסוכן מאוד\"",
-  "2026-12-20 10:04 אגדת הפועל באר שבע מאיר ברד הלך לעולמו בגיל 77"
+  "2026-12-20 10:04 אגדת הפועל באר שבע מאיר ברד הלך לעולמו בגיל 77",
+  "2026-12-20 10:26 דיווח: מספר המעצרים בבריטניה בחשד לעבירות טרור היה גבוה פי 6 מבכל מדינות האיחוד האירופי"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -17662,10 +17665,11 @@
   "https://www.wattan.net/ar/news/504655.html",
   "https://www.wattan.net/ar/news/504656.html",
   "https://www.wattan.net/ar/news/504657.html",
-  "https://www.wattan.net/ar/news/504658.html"
+  "https://www.wattan.net/ar/news/504658.html",
+  "https://www.wattan.net/ar/news/504659.html",
+  "https://www.wattan.net/ar/news/504660.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284756",
   "https://alquds.com/ar/posts/284755",
   "https://alquds.com/ar/posts/284760",
   "https://alquds.com/ar/posts/284761",
@@ -20664,7 +20668,8 @@
   "https://alquds.com/ar/posts/529982",
   "https://alquds.com/ar/posts/529983",
   "https://alquds.com/ar/posts/530002",
-  "https://alquds.com/ar/posts/530003"
+  "https://alquds.com/ar/posts/530003",
+  "https://alquds.com/ar/posts/530008"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796412527",
@@ -24300,7 +24305,5 @@
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
   "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
