@@ -3423,7 +3423,8 @@
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-says-he-wont-close-channel-14-or-repeal-nation-state-law-these-are-inventions-to-incite-the-crowd/",
   "https://www.timesofisrael.com/liveblog_entry/cabinet-unanimously-approves-framework-for-advancing-haredi-draft-exemptions/",
   "https://www.timesofisrael.com/liveblog_entry/new-350-million-navy-base-planned-for-eilat-freeing-up-land-for-beachfront-development/",
-  "https://www.timesofisrael.com/liveblog_entry/liberman-says-hell-work-to-bring-mandatory-service-back-up-to-36-months-as-idf-has-urged/"
+  "https://www.timesofisrael.com/liveblog_entry/liberman-says-hell-work-to-bring-mandatory-service-back-up-to-36-months-as-idf-has-urged/",
+  "https://www.timesofisrael.com/liveblog_entry/utj-chief-welcomes-draft-exemption-framework-urges-other-haredi-lawmakers-to-join-effort/"
  ],
  "maariv": [
   "1393456",
@@ -4956,7 +4957,8 @@
   "1400547",
   "1400558",
   "1400560",
-  "1400562"
+  "1400562",
+  "1400570"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -12181,7 +12183,8 @@
   "https://www.jpost.com/israel-news/crime-in-israel/article-918750",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918751",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918754",
-  "https://www.jpost.com/israel-news/article-918759"
+  "https://www.jpost.com/israel-news/article-918759",
+  "https://www.jpost.com/israel-news/defense-news/article-918760"
  ],
  "globes": [
   "1001565252",
@@ -15481,7 +15484,8 @@
   "2026-12-20 12:20 הממשלה אישרה: יעל מזוז הרפז תמונה למנכ\"לית משרד התקשורת",
   "2026-12-20 12:33 שר הביטחון ליברמן: נפעל להאריך את השירות הסדיר ל-3 שנים",
   "2026-12-20 10:10 מועצת יש\"ע הודיעה על שביתה כללית ברשויות ביו\"ש במחאה על אי העברת תקציבי הביטחון",
-  "2026-12-20 13:08 \"יו\"ר יהדות התורה על קידום מתווה הפטור מגיוס: \"אפשר לסלול דרך של הסכמות במקום כפייה"
+  "2026-12-20 13:08 \"יו\"ר יהדות התורה על קידום מתווה הפטור מגיוס: \"אפשר לסלול דרך של הסכמות במקום כפייה",
+  "2026-12-20 13:45 דיווחים באיראן: שני חוקרים בחברת טכנולוגיה איראנית נהרגו בפיצוץ רכב בפרברי טהראן"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -16389,7 +16393,8 @@
   "https://www.sadanews.ps/news/363353.html",
   "https://www.sadanews.ps/business/363357.html",
   "https://www.sadanews.ps/news/363361.html",
-  "https://www.sadanews.ps/news/363365.html"
+  "https://www.sadanews.ps/news/363365.html",
+  "https://www.sadanews.ps/business/363369.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -17791,7 +17796,6 @@
   "https://www.wattan.net/ar/news/504675.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284821",
   "https://alquds.com/ar/posts/284824",
   "https://alquds.com/ar/posts/284825",
   "https://alquds.com/ar/posts/284827",
@@ -20790,12 +20794,10 @@
   "https://alquds.com/ar/posts/530050",
   "https://alquds.com/ar/posts/530051",
   "https://alquds.com/ar/posts/530053",
-  "https://alquds.com/ar/posts/530055"
+  "https://alquds.com/ar/posts/530055",
+  "https://alquds.com/ar/posts/530057"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796395191",
-  "https://www.aljazeera.net/?t=1796432103",
-  "https://www.aljazeera.net/?t=1796433857",
   "https://www.aljazeera.net/?t=1796435561",
   "https://www.aljazeera.net/?t=1796302958",
   "https://www.aljazeera.net/?p=10202429",
@@ -23792,7 +23794,10 @@
   "https://www.aljazeera.net/?t=1797764283",
   "https://www.aljazeera.net/?t=1797764951",
   "https://www.aljazeera.net/?t=1797762199",
-  "https://www.aljazeera.net/?t=1797764612"
+  "https://www.aljazeera.net/?t=1797764612",
+  "https://www.aljazeera.net/?t=1797500578",
+  "https://www.aljazeera.net/?t=1797758211",
+  "https://www.aljazeera.net/?t=1797756929"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -24429,7 +24434,5 @@
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
   "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
