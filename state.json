@@ -8296,8 +8296,6 @@
   "https://www.haaretz.co.il/news/politi/2026-12-20/ty-article/000001a2-9040-d92c-a9e3-dac346770000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22005344",
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/22005190",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22005418",
   "https://www.israelhayom.co.il/food/food-news/article/22005084",
   "https://www.israelhayom.co.il/forreal/localy/article/22005552",
@@ -11295,7 +11293,9 @@
   "https://www.israelhayom.co.il/opinions/article/22099680",
   "https://www.israelhayom.co.il/news/politics/article/22099689",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22099726",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22099778"
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22099778",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22099793",
+  "https://www.israelhayom.co.il/health/article/22099829"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17461,8 +17461,6 @@
   "https://www.wattan.net/ar/news/504644.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284660",
-  "https://alquds.com/ar/posts/284661",
   "https://alquds.com/ar/posts/284662",
   "https://alquds.com/ar/posts/284663",
   "https://alquds.com/ar/posts/284669",
@@ -20460,7 +20458,9 @@
   "https://alquds.com/ar/community/5428",
   "https://alquds.com/ar/community/5429",
   "https://alquds.com/ar/posts/529893",
-  "https://alquds.com/ar/community/5430"
+  "https://alquds.com/ar/community/5430",
+  "https://alquds.com/ar/posts/529896",
+  "https://alquds.com/ar/posts/529897"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796397426",
@@ -24095,7 +24095,5 @@
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
   "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 4
- }
+ "_racha": {}
 }
