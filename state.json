@@ -1950,7 +1950,8 @@
   "https://www.ynet.co.il/news/article/s1b9furzxg",
   "https://www.ynet.co.il/news/article/sy6valr11ql",
   "https://www.ynet.co.il/news/article/s1evlvbw7g",
-  "https://www.ynet.co.il/news/article/hj8qbvsbmx"
+  "https://www.ynet.co.il/news/article/hj8qbvsbmx",
+  "https://www.ynet.co.il/news/article/hjdezvhwme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -8502,10 +8503,6 @@
   "https://www.haaretz.co.il/opinions/2026-12-20/ty-article-opinion/.premium/000001a2-93a6-d92c-a9e3-dba78c570000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/defense/article/22011108",
-  "https://www.israelhayom.co.il/news/politics/article/22011115",
-  "https://www.israelhayom.co.il/culture/tv/article/22007708",
-  "https://www.israelhayom.co.il/news/welfare/article/22011123",
   "https://www.israelhayom.co.il/business/consumers/article/22011138",
   "https://www.israelhayom.co.il/weather/article/22011155",
   "https://www.israelhayom.co.il/news/world-news/other/article/22011163",
@@ -11501,7 +11498,11 @@
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22104686",
   "https://www.israelhayom.co.il/food/food-news/article/22104556",
   "https://www.israelhayom.co.il/forreal/localy/article/22104705",
-  "https://www.israelhayom.co.il/food/food-news/article/22104106"
+  "https://www.israelhayom.co.il/food/food-news/article/22104106",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22104899",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22104865",
+  "https://www.israelhayom.co.il/tech/space/article/22103297",
+  "https://www.israelhayom.co.il/culture/films/article/22103950"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -12236,7 +12237,8 @@
   "https://www.jpost.com/israel-news/article-918767",
   "https://www.jpost.com/israel-news/article-918774",
   "https://www.jpost.com/israel-news/article-918785",
-  "https://www.jpost.com/israel-news/article-918777"
+  "https://www.jpost.com/israel-news/article-918777",
+  "https://www.jpost.com/israel-news/defense-news/article-918782"
  ],
  "globes": [
   "1001565252",
@@ -15574,7 +15576,8 @@
   "2026-12-20 15:31 דיווח: אחד ההרוגים בפיצוץ בטהראן - בכיר בחברה העוסקת בטכנולוגיית הגרעין",
   "2026-12-20 15:51 יו\"ר ועד נהגים בדיון עם שרת התחבורה: יש תחושה של סכנת מוות, רבים חוששים להגיע לעבודה",
   "2026-12-20 16:05 פועל כבן 60 נהרג בתאונת עבודה בקיבוץ גליל ים , המשטרה פתחה בחקירה לבדיקת נסיבות האירוע",
-  "2026-12-20 16:14 שר החוץ לפיד לצד שר החוץ הצרפתי: הסיוע ההומניטרי צריך להגיע לילדי עזה, לא לחמאס"
+  "2026-12-20 16:14 שר החוץ לפיד לצד שר החוץ הצרפתי: הסיוע ההומניטרי צריך להגיע לילדי עזה, לא לחמאס",
+  "2026-12-20 16:32 שר החוץ הצרפתי בארו: \"הממשלה הקודמת חתרה תחת ביטחון ישראל\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -16490,7 +16493,8 @@
   "https://www.sadanews.ps/business/363385.html",
   "https://www.sadanews.ps/quick-video/363389.html",
   "https://www.sadanews.ps/news/363390.html",
-  "https://www.sadanews.ps/business/363394.html"
+  "https://www.sadanews.ps/business/363394.html",
+  "https://www.sadanews.ps/business/363398.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -17900,10 +17904,10 @@
   "https://www.wattan.net/ar/news/504688.html",
   "https://www.wattan.net/ar/news/504689.html",
   "https://www.wattan.net/ar/news/504690.html",
-  "https://www.wattan.net/ar/news/504691.html"
+  "https://www.wattan.net/ar/news/504691.html",
+  "https://www.wattan.net/ar/news/504692.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284907",
   "https://alquds.com/ar/posts/284908",
   "https://alquds.com/ar/posts/284909",
   "https://alquds.com/ar/posts/284910",
@@ -20902,7 +20906,8 @@
   "https://alquds.com/ar/posts/530124",
   "https://alquds.com/ar/posts/530125",
   "https://alquds.com/ar/posts/530127",
-  "https://alquds.com/ar/posts/530129"
+  "https://alquds.com/ar/posts/530129",
+  "https://alquds.com/ar/posts/530133"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796461987",
@@ -24544,5 +24549,7 @@
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
   "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Al Jazeera: no pude leer la fuente": 1
+ }
 }
