@@ -16661,7 +16661,8 @@
   "https://www.sadanews.ps/news/363430.html",
   "https://www.sadanews.ps/news/363434.html",
   "https://www.sadanews.ps/news/363445.html",
-  "https://www.sadanews.ps/news/363449.html"
+  "https://www.sadanews.ps/news/363449.html",
+  "https://www.sadanews.ps/news/363460.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -24756,5 +24757,9 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1,
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
