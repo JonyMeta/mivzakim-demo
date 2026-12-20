@@ -13031,7 +13031,8 @@
   "1001568154",
   "1001568146",
   "1001568159",
-  "1001567811"
+  "1001567811",
+  "1001568166"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -14414,7 +14415,8 @@
   "https://www.calcalist.co.il/world_news/article/b1fvtesb7g",
   "https://www.calcalist.co.il/shopping/article/rjfsxrhzmg",
   "https://www.calcalist.co.il/local_news/article/hjpbmshw7l",
-  "https://www.calcalist.co.il/local_news/article/bjbx7bhbmx"
+  "https://www.calcalist.co.il/local_news/article/bjbx7bhbmx",
+  "https://www.calcalistech.com/ctechnews/article/woczr44et"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -15498,7 +15500,8 @@
   "2026-12-20 10:10 מועצת יש\"ע הודיעה על שביתה כללית ברשויות ביו\"ש במחאה על אי העברת תקציבי הביטחון",
   "2026-12-20 13:08 \"יו\"ר יהדות התורה על קידום מתווה הפטור מגיוס: \"אפשר לסלול דרך של הסכמות במקום כפייה",
   "2026-12-20 13:45 דיווחים באיראן: שני חוקרים בחברת טכנולוגיה איראנית נהרגו בפיצוץ רכב בפרברי טהראן",
-  "2026-12-20 13:59 לוחם המילואים שהוביל את המחאה נגד יו\"ר הכנסת כהנא: \"כל התמונות מעזה חזרו אליי\""
+  "2026-12-20 13:59 לוחם המילואים שהוביל את המחאה נגד יו\"ר הכנסת כהנא: \"כל התמונות מעזה חזרו אליי\"",
+  "2026-12-20 13:59 מוביל המחאה נגד כהנא: \"כשראיתי אותו נכנס לבית הכנסת כל התמונות מעזה חזרו אליי\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -17812,7 +17815,8 @@
   "https://www.wattan.net/ar/news/504673.html",
   "https://www.wattan.net/ar/news/504675.html",
   "https://www.wattan.net/ar/news/504676.html",
-  "https://www.wattan.net/ar/news/504678.html"
+  "https://www.wattan.net/ar/news/504678.html",
+  "https://www.wattan.net/ar/news/504680.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/284833",
@@ -20817,9 +20821,6 @@
   "https://alquds.com/ar/posts/530068"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796445501",
-  "https://www.aljazeera.net/?t=1796039878",
-  "https://www.aljazeera.net/?t=1796398615",
   "https://www.aljazeera.net/?t=1796413437",
   "https://www.aljazeera.net/?t=1796389238",
   "https://www.aljazeera.net/?p=10202716",
@@ -23816,7 +23817,10 @@
   "https://www.aljazeera.net/?t=1797759709",
   "https://www.aljazeera.net/?t=1797764477",
   "https://www.aljazeera.net/?t=1797752002",
-  "https://www.aljazeera.net/?t=1797758958"
+  "https://www.aljazeera.net/?t=1797758958",
+  "https://www.aljazeera.net/?t=1797766413",
+  "https://www.aljazeera.net/?t=1797745990",
+  "https://www.aljazeera.net/?t=1796887320"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
