@@ -8472,13 +8472,6 @@
   "https://www.haaretz.co.il/nature/2026-12-20/ty-article/.premium/000001a2-9314-d71b-a5ff-9fd53b580000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/tv/article/22010372",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22010516",
-  "https://www.israelhayom.co.il/news/politics/article/22010409",
-  "https://www.israelhayom.co.il/opinions/article/22010690",
-  "https://www.israelhayom.co.il/opinions/article/22010732",
-  "https://www.israelhayom.co.il/news/politics/article/22010718",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22010792",
   "https://www.israelhayom.co.il/opinions/article/22010836",
   "https://www.israelhayom.co.il/opinions/article/22010878",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22010855",
@@ -11471,7 +11464,14 @@
   "https://www.israelhayom.co.il/culture/tv/article/22103074",
   "https://www.israelhayom.co.il/lifestyle/design/article/22103598",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22103712",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22103670"
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22103670",
+  "https://www.israelhayom.co.il/you-may-find-interesting/article/22103586",
+  "https://www.israelhayom.co.il/news/defense/article/22103557",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22103885",
+  "https://www.israelhayom.co.il/business/article/22103629",
+  "https://www.israelhayom.co.il/news/politics/article/22103900",
+  "https://www.israelhayom.co.il/travel/aviation/article/22103989",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22103994"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15523,7 +15523,8 @@
   "2026-12-20 13:59 מוביל המחאה נגד כהנא: \"כשראיתי אותו נכנס לבית הכנסת כל התמונות מעזה חזרו אליי\"",
   "2026-12-20 14:06 דובר צה\"ל: שני מחבלים חוסלו אמש בדרום הרצועה לאחר שהתקרבו לקו הצהוב",
   "2026-12-20 14:31 הכאוס ברכבת והאלימות נגד הנהגים: שרת התחבורה קיימה דיון חירום עם המשטרה ומשרד המשפטים",
-  "2026-12-20 14:25 פרופסור אודי ניסן ימונה למנכ״ל משרד האוצר"
+  "2026-12-20 14:25 פרופסור אודי ניסן ימונה למנכ״ל משרד האוצר",
+  "2026-12-20 14:50 קאסם מאיים בהפגנת התמיכה ההמונית בחיזבאללה: ניאבק בתוקפנות של השלטון במה שצריך"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -17839,7 +17840,8 @@
   "https://www.wattan.net/ar/news/504675.html",
   "https://www.wattan.net/ar/news/504676.html",
   "https://www.wattan.net/ar/news/504678.html",
-  "https://www.wattan.net/ar/news/504680.html"
+  "https://www.wattan.net/ar/news/504680.html",
+  "https://www.wattan.net/ar/news/504682.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/284845",
@@ -20844,8 +20846,6 @@
   "https://alquds.com/ar/posts/530078"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796381945",
-  "https://www.aljazeera.net/?t=1796454607",
   "https://www.aljazeera.net/?t=1796391968",
   "https://www.aljazeera.net/?t=1796451072",
   "https://www.aljazeera.net/?t=1796445949",
@@ -23843,7 +23843,9 @@
   "https://www.aljazeera.net/?t=1797760965",
   "https://www.aljazeera.net/?t=1797768215",
   "https://www.aljazeera.net/?t=1797509909",
-  "https://www.aljazeera.net/?t=1797753980"
+  "https://www.aljazeera.net/?t=1797753980",
+  "https://www.aljazeera.net/?t=1797763967",
+  "https://www.aljazeera.net/?t=1797751148"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
