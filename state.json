@@ -4949,7 +4949,9 @@
   "1400534",
   "1400535",
   "1400539",
-  "1400547"
+  "1400547",
+  "1400558",
+  "1400560"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -12172,7 +12174,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918746",
   "https://www.jpost.com/israel-news/crime-in-israel/article-918750",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918751",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918754"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918754",
+  "https://www.jpost.com/israel-news/article-918759"
  ],
  "globes": [
   "1001565252",
@@ -15466,7 +15469,8 @@
   "2026-12-20 12:06 מד\"א: בת 77 מכרמיאל פונתה לבית החולים במצב קשה ולא יציב עקב היפותרמיה",
   "2026-12-20 12:20 הממשלה אישרה: יעל מזוז הרפז תמונה למנכ\"לית משרד התקשורת",
   "2026-12-20 12:33 שר הביטחון ליברמן: נפעל להאריך את השירות הסדיר ל-3 שנים",
-  "2026-12-20 10:10 מועצת יש\"ע הודיעה על שביתה כללית ברשויות ביו\"ש במחאה על אי העברת תקציבי הביטחון"
+  "2026-12-20 10:10 מועצת יש\"ע הודיעה על שביתה כללית ברשויות ביו\"ש במחאה על אי העברת תקציבי הביטחון",
+  "2026-12-20 13:08 \"יו\"ר יהדות התורה על קידום מתווה הפטור מגיוס: \"אפשר לסלול דרך של הסכמות במקום כפייה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -17768,10 +17772,10 @@
   "https://www.wattan.net/ar/news/504666.html",
   "https://www.wattan.net/ar/news/504667.html",
   "https://www.wattan.net/ar/news/504668.html",
-  "https://www.wattan.net/ar/news/504669.html"
+  "https://www.wattan.net/ar/news/504669.html",
+  "https://www.wattan.net/ar/news/504672.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284818",
   "https://alquds.com/ar/posts/284819",
   "https://alquds.com/ar/posts/284820",
   "https://alquds.com/ar/posts/284821",
@@ -20770,15 +20774,10 @@
   "https://alquds.com/ar/posts/530046",
   "https://alquds.com/ar/posts/530047",
   "https://alquds.com/ar/posts/530048",
-  "https://alquds.com/ar/posts/530050"
+  "https://alquds.com/ar/posts/530050",
+  "https://alquds.com/ar/posts/530051"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796396737",
-  "https://www.aljazeera.net/?t=1796421730",
-  "https://www.aljazeera.net/?t=1796418844",
-  "https://www.aljazeera.net/?t=1796417650",
-  "https://www.aljazeera.net/?t=1796423878",
-  "https://www.aljazeera.net/?t=1796424101",
   "https://www.aljazeera.net/?t=1796421966",
   "https://www.aljazeera.net/?t=1796425895",
   "https://www.aljazeera.net/?t=1796423952",
@@ -23772,7 +23771,13 @@
   "https://www.aljazeera.net/?t=1797760316",
   "https://www.aljazeera.net/?t=1797756356",
   "https://www.aljazeera.net/?t=1797755067",
-  "https://www.aljazeera.net/?t=1797747530"
+  "https://www.aljazeera.net/?t=1797747530",
+  "https://www.aljazeera.net/?t=1797762914",
+  "https://www.aljazeera.net/?t=1797763479",
+  "https://www.aljazeera.net/?t=1797760044",
+  "https://www.aljazeera.net/?t=1797755058",
+  "https://www.aljazeera.net/?t=1797756772",
+  "https://www.aljazeera.net/?t=1797761450"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -24408,7 +24413,5 @@
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
   "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
