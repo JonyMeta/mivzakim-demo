@@ -8455,7 +8455,8 @@
   "https://www.haaretz.co.il/food/2026-12-20/ty-article/.premium/000001a2-884e-deb3-adbe-cccfde430000",
   "https://www.haaretz.co.il/news/law/netanyahutrial/2026-12-20/ty-article/000001a2-92b7-dbce-a3e2-f3ff82ab0000",
   "https://www.haaretz.co.il/food/soups/2026-12-20/ty-article-magazine/0000017f-ed48-dc91-a17f-fdcd153b0000",
-  "https://www.haaretz.co.il/news/world/middle-east/2026-12-20/ty-article/.premium/000001a2-931f-deb3-adbe-d7dfd91b0000"
+  "https://www.haaretz.co.il/news/world/middle-east/2026-12-20/ty-article/.premium/000001a2-931f-deb3-adbe-d7dfd91b0000",
+  "https://www.haaretz.co.il/gallery/gaming/2026-12-20/ty-article-magazine/.premium/000001a2-7dd5-d61b-a7ef-ffdf9a070000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/travel/tourism-news/article/22007189",
@@ -16400,7 +16401,9 @@
   "https://www.sadanews.ps/news/363361.html",
   "https://www.sadanews.ps/news/363365.html",
   "https://www.sadanews.ps/business/363369.html",
-  "https://www.sadanews.ps/business/363373.html"
+  "https://www.sadanews.ps/business/363373.html",
+  "https://www.sadanews.ps/news/363377.html",
+  "https://www.sadanews.ps/business/363381.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -17803,10 +17806,6 @@
   "https://www.wattan.net/ar/news/504676.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284824",
-  "https://alquds.com/ar/posts/284825",
-  "https://alquds.com/ar/posts/284827",
-  "https://alquds.com/ar/posts/284828",
   "https://alquds.com/ar/posts/284829",
   "https://alquds.com/ar/posts/284830",
   "https://alquds.com/ar/posts/284831",
@@ -20802,7 +20801,11 @@
   "https://alquds.com/ar/posts/530051",
   "https://alquds.com/ar/posts/530053",
   "https://alquds.com/ar/posts/530055",
-  "https://alquds.com/ar/posts/530057"
+  "https://alquds.com/ar/posts/530057",
+  "https://alquds.com/ar/posts/530058",
+  "https://alquds.com/ar/posts/530059",
+  "https://alquds.com/ar/posts/530060",
+  "https://alquds.com/ar/posts/530061"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?p=10202429",
@@ -24441,5 +24444,7 @@
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
   "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
