@@ -4868,7 +4868,8 @@
   "1400387",
   "1400388",
   "1400389",
-  "1400392"
+  "1400392",
+  "1400394"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -8328,7 +8329,6 @@
   "https://www.haaretz.co.il/sport/nba/2026-12-20/ty-article/000001a2-918a-deb3-adbe-d5cfb4dd0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/offside/article/22005826",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22005813",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22005695",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22005757",
@@ -11327,7 +11327,8 @@
   "https://www.israelhayom.co.il/news/defense/article/22099443",
   "https://www.israelhayom.co.il/health/article/22099364",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22098780",
-  "https://www.israelhayom.co.il/business/article/22099280"
+  "https://www.israelhayom.co.il/business/article/22099280",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22099911"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -14217,7 +14218,8 @@
   "https://www.calcalist.co.il/local_news/article/byo8pv4bqe",
   "https://www.calcalist.co.il/real-estate/article/hkvtlmvzqg",
   "https://www.calcalist.co.il/calcalistech/article/bjk1111b4pnwql",
-  "https://www.calcalist.co.il/local_news/article/bki3jn4wmg"
+  "https://www.calcalist.co.il/local_news/article/bki3jn4wmg",
+  "https://www.calcalist.co.il/local_news/article/bkm11isezxl"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
