@@ -3453,7 +3453,8 @@
   "https://www.timesofisrael.com/liveblog_entry/tanker-struck-by-projectile-while-transiting-south-of-iraq-reports-monitor/",
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-to-give-statement-on-iran-this-evening/",
   "https://www.timesofisrael.com/liveblog_entry/several-wounded-by-gunfire-near-hezbollah-rally-in-beirut-say-officials/",
-  "https://www.timesofisrael.com/liveblog_entry/economist-udi-nisan-tapped-as-director-general-of-finance-ministry/"
+  "https://www.timesofisrael.com/liveblog_entry/economist-udi-nisan-tapped-as-director-general-of-finance-ministry/",
+  "https://www.timesofisrael.com/liveblog_entry/chabad-rabbis-warn-haredi-lawmakers-against-joining-eisenkots-government/"
  ],
  "maariv": [
   "1393456",
@@ -12243,7 +12244,8 @@
   "https://www.jpost.com/israel-news/article-918774",
   "https://www.jpost.com/israel-news/article-918785",
   "https://www.jpost.com/israel-news/article-918777",
-  "https://www.jpost.com/israel-news/defense-news/article-918782"
+  "https://www.jpost.com/israel-news/defense-news/article-918782",
+  "https://www.jpost.com/israel-news/crime-in-israel/article-918788"
  ],
  "globes": [
   "1001565252",
@@ -14487,7 +14489,9 @@
   "https://www.calcalist.co.il/local_news/article/sycmv8hwmg",
   "https://www.calcalist.co.il/market/article/hj8gvirwml",
   "https://www.calcalist.co.il/local_news/article/syjet8rzxg",
-  "https://www.calcalist.co.il/market/article/3d3j5a0im"
+  "https://www.calcalist.co.il/market/article/3d3j5a0im",
+  "https://www.calcalist.co.il/calcalistech/article/rkql8vszqe",
+  "https://www.calcalist.co.il/calcalistech/article/b1dg00ds11xx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -16502,7 +16506,8 @@
   "https://www.sadanews.ps/news/363390.html",
   "https://www.sadanews.ps/business/363394.html",
   "https://www.sadanews.ps/business/363398.html",
-  "https://www.sadanews.ps/news/363402.html"
+  "https://www.sadanews.ps/news/363402.html",
+  "https://www.sadanews.ps/news/363406.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -17917,7 +17922,6 @@
   "https://www.wattan.net/ar/news/504693.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284911",
   "https://alquds.com/ar/posts/284912",
   "https://alquds.com/ar/posts/284913",
   "https://alquds.com/ar/posts/284914",
@@ -20916,7 +20920,8 @@
   "https://alquds.com/ar/posts/530133",
   "https://alquds.com/ar/posts/530134",
   "https://alquds.com/ar/posts/530135",
-  "https://alquds.com/ar/posts/530136"
+  "https://alquds.com/ar/posts/530136",
+  "https://alquds.com/ar/posts/530137"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796453550",
