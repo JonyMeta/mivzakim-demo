@@ -1962,7 +1962,8 @@
   "https://www.ynet.co.il/news/article/sjmi11kbz7l",
   "https://www.ynet.co.il/news/article/b1xtgfr117g",
   "https://www.ynet.co.il/news/article/rygvxkbw7l",
-  "https://www.ynet.co.il/news/article/skm9nfbwqx"
+  "https://www.ynet.co.il/news/article/skm9nfbwqx",
+  "https://www.ynet.co.il/news/article/bk1r00ysbxl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3473,7 +3474,8 @@
   "https://www.timesofisrael.com/liveblog_entry/ex-pm-netanyahu-cancels-planned-important-speech-on-iran/",
   "https://www.timesofisrael.com/liveblog_entry/nepalese-fm-visits-un-peacekeeper-base-following-deadly-israeli-strike/",
   "https://www.timesofisrael.com/liveblog_entry/fire-authority-orders-gur-hasidic-center-shut-down-for-30-days-due-to-safety-deficiencies/",
-  "https://www.timesofisrael.com/liveblog_entry/eisenkot-appoints-former-idf-spokesman-ronen-manelis-as-his-chief-of-staff/"
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-appoints-former-idf-spokesman-ronen-manelis-as-his-chief-of-staff/",
+  "https://www.timesofisrael.com/liveblog_entry/pakistan-says-4-of-its-citizens-killed-in-attack-in-southeast-iran/"
  ],
  "maariv": [
   "1393456",
@@ -12289,7 +12291,8 @@
   "https://www.jpost.com/israel-news/crime-in-israel/article-918788",
   "https://www.jpost.com/israel-news/crime-in-israel/article-918797",
   "https://www.jpost.com/israel-news/article-918796",
-  "https://www.jpost.com/israel-news/defense-news/article-918802"
+  "https://www.jpost.com/israel-news/defense-news/article-918802",
+  "https://www.jpost.com/israel-news/article-918803"
  ],
  "globes": [
   "1001565252",
@@ -14551,7 +14554,7 @@
   "https://www.calcalist.co.il/local_news/article/hygxmtb11qx",
   "https://www.calcalist.co.il/local_news/article/ryfodyh11ql"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
