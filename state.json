@@ -8419,13 +8419,6 @@
   "https://www.haaretz.co.il/sport/israel-soccer/2026-12-20/ty-article/000001a2-92d0-d329-a1a6-bbdae4f60000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/other/article/22007413",
-  "https://www.israelhayom.co.il/food/food-news/article/22007613",
-  "https://www.israelhayom.co.il/news/crime/article/22007605",
-  "https://www.israelhayom.co.il/business/consumers/article/22007771",
-  "https://www.israelhayom.co.il/lifestyle/relationship/article/22007765",
-  "https://www.israelhayom.co.il/travel/aviation/article/22007621",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22007824",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22007711",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22007807",
   "https://www.israelhayom.co.il/food/recipes/article/22006092",
@@ -11418,7 +11411,14 @@
   "https://www.israelhayom.co.il/news/local/article/22101603",
   "https://www.israelhayom.co.il/tech/how-to/article/22100592",
   "https://www.israelhayom.co.il/sport/offside/article/22101354",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22100913"
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22100913",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22100596",
+  "https://www.israelhayom.co.il/health/article/22101620",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22101623",
+  "https://www.israelhayom.co.il/sport/sports-economics/article/22101692",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22101751",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22101917",
+  "https://www.israelhayom.co.il/news/world-news/other/article/22101774"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17718,8 +17718,6 @@
   "https://www.wattan.net/ar/news/504665.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284790",
-  "https://alquds.com/ar/posts/284791",
   "https://alquds.com/ar/posts/284804",
   "https://alquds.com/ar/community/5176",
   "https://alquds.com/ar/posts/284784",
@@ -20717,7 +20715,9 @@
   "https://alquds.com/ar/posts/530024",
   "https://alquds.com/ar/posts/530027",
   "https://alquds.com/ar/posts/530029",
-  "https://alquds.com/ar/posts/530030"
+  "https://alquds.com/ar/posts/530030",
+  "https://alquds.com/ar/posts/530028",
+  "https://alquds.com/ar/posts/530032"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796412327",
@@ -24354,5 +24354,8 @@
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
   "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1,
+  "Sada News: no pude leer la fuente": 1
+ }
 }
