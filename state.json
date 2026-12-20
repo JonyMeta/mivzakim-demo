@@ -14340,7 +14340,9 @@
   "https://www.calcalist.co.il/article/syzo4ghwmx",
   "https://www.calcalistech.com/ctechnews/article/o2l3t75mz",
   "https://www.calcalist.co.il/local_news/article/by6zpzbb7l",
-  "https://www.calcalist.co.il/local_news/article/r1lvlmswmg"
+  "https://www.calcalist.co.il/local_news/article/r1lvlmswmg",
+  "https://www.calcalist.co.il/world_news/article/hjapxqrz7x",
+  "https://www.calcalist.co.il/bkfy6ksbxg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -15415,7 +15417,9 @@
   "2026-12-20 10:15 חשד לכלבת: זאבה תקפה 3 תושבים בקיבוץ בית קשת בצפון",
   "2026-12-20 10:10 מועצת ישע הודיעה על שביתה כללית ברשויות ביו\"ש במחאה על אי העברת תקציבי הביטחון",
   "2026-12-20 10:15 חשד לכלבת: זאבה תקפה 4 תושבים בקיבוץ בית קשת בצפון",
-  "2026-12-20 11:10 דיווחים בעזה: 3 הרוגים בתקיפות צה\"ל מהבוקר"
+  "2026-12-20 11:10 דיווחים בעזה: 3 הרוגים בתקיפות צה\"ל מהבוקר",
+  "2026-12-20 11:20 51 נעצרו במחאת הימין אמש בתל אביב, בהם 24 קטינים",
+  "2026-12-20 11:54 פה אחד: הממשלה אישרה את קידום מתווה הפטור מגיוס"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -17705,7 +17709,8 @@
   "https://www.wattan.net/ar/news/504661.html",
   "https://www.wattan.net/ar/news/504662.html",
   "https://www.wattan.net/ar/news/504663.html",
-  "https://www.wattan.net/ar/news/504664.html"
+  "https://www.wattan.net/ar/news/504664.html",
+  "https://www.wattan.net/ar/news/504665.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/284776",
