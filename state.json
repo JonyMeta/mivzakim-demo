@@ -1960,7 +1960,8 @@
   "https://www.ynet.co.il/news/article/sk2spuhw7x",
   "https://www.ynet.co.il/news/article/rkdp9ur11xl",
   "https://www.ynet.co.il/news/article/sjmi11kbz7l",
-  "https://www.ynet.co.il/news/article/b1xtgfr117g"
+  "https://www.ynet.co.il/news/article/b1xtgfr117g",
+  "https://www.ynet.co.il/news/article/rygvxkbw7l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -8535,7 +8536,8 @@
   "https://www.haaretz.co.il/news/law/2026-12-20/ty-article/.premium/000001a2-9413-d92c-a9e3-de939c350000",
   "https://www.haaretz.co.il/food/meat/2026-12-20/ty-article-recipe/000001a2-8fc4-deb3-adbe-cfc5423f0000",
   "https://www.haaretz.co.il/travel/travel-in-israel/2026-12-20/ty-article-magazine/.premium/000001a2-925c-d92c-a9e3-dadfd5390000",
-  "https://www.haaretz.co.il/nature/2026-12-20/ty-article/.premium/000001a2-940e-d5b3-a5af-955fa7680000"
+  "https://www.haaretz.co.il/nature/2026-12-20/ty-article/.premium/000001a2-940e-d5b3-a5af-955fa7680000",
+  "https://www.haaretz.co.il/news/politi/2026-12-20/ty-article/.premium/000001a2-944c-d5b3-a5af-955f60580000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/weather/article/22012074",
@@ -14532,7 +14534,8 @@
   "https://www.calcalist.co.il/market/article/cvhk8bech",
   "https://www.calcalist.co.il/shopping/article/byjmtvb11me",
   "https://www.calcalistech.com/ctechnews/article/pxbsl7uuq",
-  "https://www.calcalist.co.il/local_news/article/bk5wi00hb7e"
+  "https://www.calcalist.co.il/local_news/article/bk5wi00hb7e",
+  "https://www.calcalist.co.il/local_news/article/hygxmtb11qx"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -15635,7 +15638,8 @@
   "2026-12-20 17:46 פרצת אבטחה בחברת הדיוור אקטיב טרייל: איסתא ומחסני חשמל בין הלקוחות, פרטי נמענים נחשפו",
   "2026-12-20 17:50 שר הבריאות גינזבורג לעובדים מהחברה הערבית: \"המשרד ינקוט אפס סובלנות לגזענות ואלימות\"",
   "2026-12-20 18:13 השר להגנת הסביבה החליט: לא יוצבו תנינים לאבטחת בתי כלא",
-  "2026-12-20 18:32 ראש הממשלה איזנקוט הודיע על מינויים בלשכתו: רונן מנליס ימונה לראש הסגל"
+  "2026-12-20 18:32 ראש הממשלה איזנקוט הודיע על מינויים בלשכתו: רונן מנליס ימונה לראש הסגל",
+  "2026-12-20 18:41 האקבי על פגישתו עם איזנקוט: \"חמה וידידותית, אני לא רואה אף משוכה ביחסים בין המדינות\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -16557,7 +16561,8 @@
   "https://www.sadanews.ps/news/363406.html",
   "https://www.sadanews.ps/business/363410.html",
   "https://www.sadanews.ps/news/363414.html",
-  "https://www.sadanews.ps/news/363418.html"
+  "https://www.sadanews.ps/news/363418.html",
+  "https://www.sadanews.ps/news/363422.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -17982,8 +17987,6 @@
   "https://www.wattan.net/ar/news/504705.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284962",
-  "https://alquds.com/ar/community/5183",
   "https://alquds.com/ar/posts/284965",
   "https://alquds.com/ar/posts/284966",
   "https://alquds.com/ar/posts/284967",
@@ -20981,11 +20984,11 @@
   "https://alquds.com/ar/posts/530184",
   "https://alquds.com/ar/posts/530185",
   "https://alquds.com/ar/posts/530186",
-  "https://alquds.com/ar/posts/530191"
+  "https://alquds.com/ar/posts/530191",
+  "https://alquds.com/ar/posts/530192",
+  "https://alquds.com/ar/posts/530194"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796465483",
-  "https://www.aljazeera.net/?t=1796466022",
   "https://www.aljazeera.net/?t=1796472107",
   "https://www.aljazeera.net/?t=1796466437",
   "https://www.aljazeera.net/?t=1796466648",
@@ -23983,7 +23986,9 @@
   "https://www.aljazeera.net/?t=1797782975",
   "https://www.aljazeera.net/?t=1797777556",
   "https://www.aljazeera.net/?t=1797782152",
-  "https://www.aljazeera.net/?t=1797765884"
+  "https://www.aljazeera.net/?t=1797765884",
+  "https://www.aljazeera.net/?t=1797775525",
+  "https://www.aljazeera.net/?t=1797764972"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
