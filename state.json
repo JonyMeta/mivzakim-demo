@@ -4936,7 +4936,9 @@
   "1400489",
   "1400491",
   "1400502",
-  "1400516"
+  "1400516",
+  "1400526",
+  "1400527"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -8416,7 +8418,10 @@
   "https://www.haaretz.co.il/opinions/2026-12-20/ty-article-opinion/.premium/000001a2-9230-d92c-a9e3-dab37ab70000",
   "https://www.haaretz.co.il/gallery/xword/2026-12-20/ty-article/000001a2-92bb-d329-a1a6-bbbb32130000",
   "https://www.haaretz.co.il/news/politi/2026-12-20/ty-article/.premium/000001a2-92bd-de99-a1bb-96fd68740000",
-  "https://www.haaretz.co.il/sport/israel-soccer/2026-12-20/ty-article/000001a2-92d0-d329-a1a6-bbdae4f60000"
+  "https://www.haaretz.co.il/sport/israel-soccer/2026-12-20/ty-article/000001a2-92d0-d329-a1a6-bbdae4f60000",
+  "https://www.haaretz.co.il/gallery/music/classicalmusic/classicalmusic-review/2026-12-20/ty-article/.premium/000001a2-92ae-d71b-a5ff-9eff10690000",
+  "https://www.haaretz.co.il/sport/world-soccer/2026-12-20/ty-article-magazine/.premium/000001a2-8d87-deb3-adbe-cdc764ba0000",
+  "https://www.haaretz.co.il/gallery/television/2026-12-20/ty-article-static/.premium/000001a2-3232-d4e3-a3a6-f33ba0110000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/world-news/usa/article/22007711",
@@ -15423,7 +15428,8 @@
   "2026-12-20 10:15 חשד לכלבת: זאבה תקפה 4 תושבים בקיבוץ בית קשת בצפון",
   "2026-12-20 11:10 דיווחים בעזה: 3 הרוגים בתקיפות צה\"ל מהבוקר",
   "2026-12-20 11:20 51 נעצרו במחאת הימין אמש בתל אביב, בהם 24 קטינים",
-  "2026-12-20 11:54 פה אחד: הממשלה אישרה את קידום מתווה הפטור מגיוס"
+  "2026-12-20 11:54 פה אחד: הממשלה אישרה את קידום מתווה הפטור מגיוס",
+  "2026-12-20 12:06 מד\"א: בת 77 מכרמיאל פונתה לבית החולים במצב קשה ולא יציב עקב היפותרמיה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -16323,7 +16329,8 @@
   "https://www.sadanews.ps/articles/363325.html",
   "https://www.sadanews.ps/news/363321.html",
   "https://www.sadanews.ps/articles/363329.html",
-  "https://www.sadanews.ps/news/363333.html"
+  "https://www.sadanews.ps/news/363333.html",
+  "https://www.sadanews.ps/business/363337.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -17715,11 +17722,10 @@
   "https://www.wattan.net/ar/news/504662.html",
   "https://www.wattan.net/ar/news/504663.html",
   "https://www.wattan.net/ar/news/504664.html",
-  "https://www.wattan.net/ar/news/504665.html"
+  "https://www.wattan.net/ar/news/504665.html",
+  "https://www.wattan.net/ar/news/504666.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/284804",
-  "https://alquds.com/ar/community/5176",
   "https://alquds.com/ar/posts/284784",
   "https://alquds.com/ar/posts/284786",
   "https://alquds.com/ar/posts/284787",
@@ -20717,7 +20723,9 @@
   "https://alquds.com/ar/posts/530029",
   "https://alquds.com/ar/posts/530030",
   "https://alquds.com/ar/posts/530028",
-  "https://alquds.com/ar/posts/530032"
+  "https://alquds.com/ar/posts/530032",
+  "https://alquds.com/ar/posts/530033",
+  "https://alquds.com/ar/posts/530034"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796412327",
@@ -24354,8 +24362,5 @@
   "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
   "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1,
-  "Sada News: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
