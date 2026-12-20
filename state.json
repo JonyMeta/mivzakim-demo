@@ -8589,7 +8589,6 @@
   "https://www.haaretz.co.il/news/politi/2026-12-20/ty-article/.premium/000001a2-94fc-d329-a1a6-bffefe6b0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22013062",
   "https://www.israelhayom.co.il/news/politics/article/22013043",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22013137",
   "https://www.israelhayom.co.il/news/politics/article/22013110",
@@ -11588,7 +11587,8 @@
   "https://www.israelhayom.co.il/forreal/localy/article/22106804",
   "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22107287",
   "https://www.israelhayom.co.il/news/politics/article/22107279",
-  "https://www.israelhayom.co.il/news/local/article/22107143"
+  "https://www.israelhayom.co.il/news/local/article/22107143",
+  "https://www.israelhayom.co.il/news/defense/article/22107405"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13204,7 +13204,8 @@
   "1001568226",
   "1001568240",
   "1001568273",
-  "1001568236"
+  "1001568236",
+  "1001568276"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -14610,7 +14611,8 @@
   "https://www.calcalist.co.il/market/article/hkj2rfb11mx",
   "https://www.calcalist.co.il/local_news/article/r100oq5sw7x",
   "https://www.calcalist.co.il/calcalistech/article/sjt11bor11xx",
-  "https://www.calcalist.co.il/market/article/ryfrnihwxl"
+  "https://www.calcalist.co.il/market/article/ryfrnihwxl",
+  "https://www.calcalist.co.il/local_news/article/sk114e3r11qx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
