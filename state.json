@@ -21799,7 +21799,6 @@
   "https://alquds.com/ar/posts/530767"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796460159",
   "https://www.aljazeera.net/?t=1796572402",
   "https://www.aljazeera.net/?t=1796489028",
   "https://www.aljazeera.net/?t=1796571372",
@@ -24798,7 +24797,8 @@
   "https://www.aljazeera.net/?t=1797870496",
   "https://www.aljazeera.net/?t=1797866116",
   "https://www.aljazeera.net/?t=1797872108",
-  "https://www.aljazeera.net/?t=1797871775"
+  "https://www.aljazeera.net/?t=1797871775",
+  "https://www.aljazeera.net/?t=1797878233"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -25469,5 +25469,7 @@
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
