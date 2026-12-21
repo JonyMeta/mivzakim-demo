@@ -2013,7 +2013,9 @@
   "https://www.ynet.co.il/news/article/sycjht8b7e",
   "https://www.ynet.co.il/news/article/rkFF6tIWXe",
   "https://www.ynet.co.il/news/article/sjdgv5lwxl",
-  "https://www.ynet.co.il/news/article/rjido98b7e"
+  "https://www.ynet.co.il/news/article/rjido98b7e",
+  "https://www.ynet.co.il/news/article/ryooyclbqe",
+  "https://www.ynet.co.il/news/article/sju1s5811xl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3568,7 +3570,8 @@
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-stresses-his-commitment-to-gaza-plan-in-meeting-with-board-of-peace/",
   "https://www.timesofisrael.com/liveblog_entry/herzog-meets-netanyahu-eisenkot-issues-call-protest-absolutely-violence-absolutely-not/",
   "https://www.timesofisrael.com/liveblog_entry/blast-in-kfar-mordechai-kills-man-wounds-another-in-apparent-work-accident/",
-  "https://www.timesofisrael.com/liveblog_entry/lapid-calls-for-closer-ties-with-cyprus-alongside-visiting-counterpart-makes-veiled-dig-at-turkey/"
+  "https://www.timesofisrael.com/liveblog_entry/lapid-calls-for-closer-ties-with-cyprus-alongside-visiting-counterpart-makes-veiled-dig-at-turkey/",
+  "https://www.timesofisrael.com/liveblog_entry/bank-of-israel-grants-bank-esh-israel-approval-to-become-countrys-second-digital-bank/"
  ],
  "maariv": [
   "1393456",
@@ -5187,7 +5190,8 @@
   "1401001",
   "1401002",
   "1401005",
-  "1401007"
+  "1401007",
+  "1401013"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -14903,7 +14907,8 @@
   "https://www.calcalist.co.il/local_news/article/hkivlqlbqe",
   "https://www.calcalist.co.il/article/hysmx98117g",
   "https://www.calcalist.co.il/style/article/hk4jx5uzmg",
-  "https://www.calcalist.co.il/market/article/r6i2r6ixw"
+  "https://www.calcalist.co.il/market/article/r6i2r6ixw",
+  "https://www.calcalist.co.il/local_news/article/byfhvqlzqg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -16047,7 +16052,8 @@
   "2026-12-21 13:15 דובר משמרות המהפכה איים: בקרוב נשבור את המצור האמריקני באמצעות מבצע מורכב ורב-ממדים",
   "2026-12-21 13:32 מנהל בית החולים זיו: \"רופא מוסלמי אמר לי שהוא חושש לנסוע למרכז כי הוא חושש מציד ערבים\"",
   "2026-12-21 13:47 גבר כבן 70 נהרג בפיצוץ בבית פרטי במושב בית מרדכי בשפלה",
-  "2026-12-21 13:53 ג'יי. קיי. רולינג תפרסם שני ספרים חדשים מסדרת הארי פוטר ב-2027"
+  "2026-12-21 13:53 ג'יי. קיי. רולינג תפרסם שני ספרים חדשים מסדרת הארי פוטר ב-2027",
+  "2026-12-21 14:25 ליברמן: \"מצאתי מזכר סודי שבו נתניהו מתחייב שכוח פלסטיני ייכנס לעזה ויתאמן במצרים\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -17013,7 +17019,8 @@
   "https://www.sadanews.ps/news/363692.html",
   "https://www.sadanews.ps/news/363696.html",
   "https://www.sadanews.ps/news/363700.html",
-  "https://www.sadanews.ps/news/363704.html"
+  "https://www.sadanews.ps/news/363704.html",
+  "https://www.sadanews.ps/quick-video/363708.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -18516,8 +18523,6 @@
   "https://www.wattan.net/ar/news/504790.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285320",
-  "https://alquds.com/ar/posts/285321",
   "https://alquds.com/ar/posts/285322",
   "https://alquds.com/ar/community/5207",
   "https://alquds.com/ar/posts/285323",
@@ -21515,7 +21520,9 @@
   "https://alquds.com/ar/posts/530542",
   "https://alquds.com/ar/posts/530543",
   "https://alquds.com/ar/posts/530545",
-  "https://alquds.com/ar/posts/530546"
+  "https://alquds.com/ar/posts/530546",
+  "https://alquds.com/ar/posts/530547",
+  "https://alquds.com/ar/posts/530549"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796546007",
