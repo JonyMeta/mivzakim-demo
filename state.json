@@ -5135,7 +5135,8 @@
   "1400870",
   "1400884",
   "1400885",
-  "1400887"
+  "1400887",
+  "1400896"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -12470,7 +12471,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918836",
   "https://www.jpost.com/israel-news/crime-in-israel/article-918839",
   "https://www.jpost.com/israel-news/crime-in-israel/article-918842",
-  "https://www.jpost.com/israel-news/article-918843"
+  "https://www.jpost.com/israel-news/article-918843",
+  "https://www.jpost.com/israel-news/article-918844"
  ],
  "globes": [
   "1001565252",
@@ -14791,7 +14793,8 @@
   "https://www.calcalist.co.il/market/article/bka2yllwxx",
   "https://www.calcalist.co.il/local_news/article/rydyjuizxl",
   "https://www.calcalist.co.il/style/article/rjpx0uibxg",
-  "https://www.calcalist.co.il/market/article/b1bilwub7x"
+  "https://www.calcalist.co.il/market/article/b1bilwub7x",
+  "https://www.calcalist.co.il/calcalistech/article/ryhodwlzqx"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -18351,11 +18354,11 @@
   "https://www.wattan.net/ar/news/504755.html",
   "https://www.wattan.net/ar/news/504756.html",
   "https://www.wattan.net/ar/news/504758.html",
-  "https://www.wattan.net/ar/news/504759.html"
+  "https://www.wattan.net/ar/news/504759.html",
+  "https://www.wattan.net/ar/news/504760.html",
+  "https://www.wattan.net/ar/news/504761.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285201",
-  "https://alquds.com/ar/posts/285202",
   "https://alquds.com/ar/posts/285205",
   "https://alquds.com/ar/posts/285206",
   "https://alquds.com/ar/posts/285209",
@@ -21353,7 +21356,9 @@
   "https://alquds.com/ar/posts/530449",
   "https://alquds.com/ar/posts/530450",
   "https://alquds.com/ar/posts/530451",
-  "https://alquds.com/ar/posts/530452"
+  "https://alquds.com/ar/posts/530452",
+  "https://alquds.com/ar/posts/530454",
+  "https://alquds.com/ar/posts/530455"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796520146",
