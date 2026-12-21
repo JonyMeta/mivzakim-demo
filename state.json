@@ -2045,7 +2045,8 @@
   "https://www.ynet.co.il/news/article/Sy00XMCUW7x",
   "https://www.ynet.co.il/news/article/hyktza8zql",
   "https://www.ynet.co.il/news/article/b1i511ribqe",
-  "https://www.ynet.co.il/news/article/hyvro08zml"
+  "https://www.ynet.co.il/news/article/hyvro08zml",
+  "https://www.ynet.co.il/news/article/hkcetcu117l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -8866,7 +8867,8 @@
   "https://www.haaretz.co.il/sport/other/2026-12-21/ty-article-magazine/.premium/000001a2-8f48-dbce-a3e2-ff6c2e180000",
   "https://www.haaretz.co.il/news/world/middle-east/2026-12-21/ty-article/.premium/000001a2-9963-d4c9-a3ef-9d73a4a60000",
   "https://www.haaretz.co.il/news/world/europe/2026-12-21/ty-article/.premium/000001a2-9951-d8db-a7f3-99f154ae0000",
-  "https://www.haaretz.co.il/news/politi/2026-12-21/ty-article/.premium/000001a2-992d-d4c9-a3ef-9d3decb50000"
+  "https://www.haaretz.co.il/news/politi/2026-12-21/ty-article/.premium/000001a2-992d-d4c9-a3ef-9d3decb50000",
+  "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/.premium/000001a2-9954-d3ee-a9eb-bb7563650000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/forreal/global/article/22019554",
@@ -12653,7 +12655,9 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918902",
   "https://www.jpost.com/israel-news/defense-news/article-918900",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918905",
-  "https://www.jpost.com/israel-news/article-918910"
+  "https://www.jpost.com/israel-news/article-918910",
+  "https://www.jpost.com/israel-news/article-918906",
+  "https://www.jpost.com/israel-news/article-918904"
  ],
  "globes": [
   "1001565252",
@@ -15049,7 +15053,7 @@
   "https://www.calcalist.co.il/local_news/article/bk5qir8zxe",
   "https://www.calcalist.co.il/world_news/article/r1lqoplb7x"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -18715,12 +18719,6 @@
   "https://www.wattan.net/ar/news/504814.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285450",
-  "https://alquds.com/ar/posts/285455",
-  "https://alquds.com/ar/posts/285457",
-  "https://alquds.com/ar/posts/285459",
-  "https://alquds.com/ar/posts/285460",
-  "https://alquds.com/ar/posts/285462",
   "https://alquds.com/ar/posts/285463",
   "https://alquds.com/ar/posts/285465",
   "https://alquds.com/ar/posts/285469",
@@ -21714,15 +21712,15 @@
   "https://alquds.com/ar/posts/530675",
   "https://alquds.com/ar/posts/530676",
   "https://alquds.com/ar/posts/530678",
-  "https://alquds.com/ar/posts/530681"
+  "https://alquds.com/ar/posts/530681",
+  "https://alquds.com/ar/posts/530683",
+  "https://alquds.com/ar/posts/530685",
+  "https://alquds.com/ar/posts/530686",
+  "https://alquds.com/ar/posts/530687",
+  "https://alquds.com/ar/posts/530688",
+  "https://alquds.com/ar/posts/530689"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796562537",
-  "https://www.aljazeera.net/?t=1796555753",
-  "https://www.aljazeera.net/?t=1796565359",
-  "https://www.aljazeera.net/?t=1796564317",
-  "https://www.aljazeera.net/?t=1796562098",
-  "https://www.aljazeera.net/?t=1796568500",
   "https://www.aljazeera.net/?t=1796552350",
   "https://www.aljazeera.net/?t=1796485975",
   "https://www.aljazeera.net/?t=1796548089",
@@ -24716,7 +24714,13 @@
   "https://www.aljazeera.net/?t=1797864749",
   "https://www.aljazeera.net/?t=1797857427",
   "https://www.aljazeera.net/?t=1797847893",
-  "https://www.aljazeera.net/?t=1797867873"
+  "https://www.aljazeera.net/?t=1797867873",
+  "https://www.aljazeera.net/?t=1797864217",
+  "https://www.aljazeera.net/?t=1797869653",
+  "https://www.aljazeera.net/?t=1797864722",
+  "https://www.aljazeera.net/?t=1797871580",
+  "https://www.aljazeera.net/?t=1797867188",
+  "https://www.aljazeera.net/?t=1797849918"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -25380,5 +25384,8 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
