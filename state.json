@@ -2037,7 +2037,9 @@
   "https://www.ynet.co.il/news/article/bjxar3i11ql",
   "https://www.ynet.co.il/news/article/bjx00lp8bml",
   "https://www.ynet.co.il/news/article/sjfpqp8117e",
-  "https://www.ynet.co.il/news/article/rkuhsplzqg"
+  "https://www.ynet.co.il/news/article/rkuhsplzqg",
+  "https://www.ynet.co.il/news/article/hjvfi6iwxx",
+  "https://www.ynet.co.il/news/article/bkuxvalwqe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3615,7 +3617,9 @@
   "https://www.timesofisrael.com/liveblog_entry/liberman-discusses-defense-ties-with-visiting-cypriot-fm-stresses-need-to-disarm-hamas-hezbollah/",
   "https://www.timesofisrael.com/liveblog_entry/idf-says-settlers-vandalized-militarys-heavy-engineering-equipment-in-the-west-bank/",
   "https://www.timesofisrael.com/liveblog_entry/herzog-meets-nepal-fm-says-israel-takes-full-responsibility-for-erroneous-killing-of-4-un-peacekeepers/",
-  "https://www.timesofisrael.com/liveblog_entry/five-arrested-in-kiryat-arba-settlement-following-attack-on-arab-workers/"
+  "https://www.timesofisrael.com/liveblog_entry/five-arrested-in-kiryat-arba-settlement-following-attack-on-arab-workers/",
+  "https://www.timesofisrael.com/liveblog_entry/finance-ministry-raises-growth-outlook-for-israels-2026-2027-economy/",
+  "https://www.timesofisrael.com/liveblog_entry/moroccos-king-mohammed-vi-writes-personal-letter-to-eisenkot-as-countries-upgrade-ties/"
  ],
  "maariv": [
   "1393456",
@@ -8838,7 +8842,8 @@
   "https://www.haaretz.co.il/food/nuritpeled/2026-12-21/ty-article-recipe/000001a2-93ce-d92c-a9e3-dbcf85ea0000",
   "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/000001a2-989b-d738-adb7-fefb602c0000",
   "https://www.haaretz.co.il/news/politi/2026-12-21/ty-article/000001a2-98d4-d8db-a7f3-99f51abf0000",
-  "https://www.haaretz.co.il/digital/podcast/2026-12-21/ty-article-podcast/000001a2-9904-d3ee-a9eb-bb2503210000"
+  "https://www.haaretz.co.il/digital/podcast/2026-12-21/ty-article-podcast/000001a2-9904-d3ee-a9eb-bb2503210000",
+  "https://www.haaretz.co.il/news/world/middle-east/2026-12-21/ty-article/.premium/000001a2-990e-df7e-afb3-df1e69160000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/lifestyle/article/22018747",
@@ -13526,7 +13531,8 @@
   "1001568212",
   "1001568346",
   "1001568363",
-  "1001568409"
+  "1001568409",
+  "1001568414"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -15010,7 +15016,7 @@
   "https://www.calcalist.co.il/local_news/article/hyewb68wmg",
   "https://www.calcalist.co.il/world_news/article/sj11i4pibqg"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -18663,9 +18669,6 @@
   "https://www.wattan.net/ar/news/504807.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285401",
-  "https://alquds.com/ar/posts/285404",
-  "https://alquds.com/ar/posts/285405",
   "https://alquds.com/ar/posts/285406",
   "https://alquds.com/ar/posts/285407",
   "https://alquds.com/ar/posts/285408",
@@ -21662,7 +21665,10 @@
   "https://alquds.com/ar/posts/530629",
   "https://alquds.com/ar/posts/530630",
   "https://alquds.com/ar/posts/530631",
-  "https://alquds.com/ar/posts/530632"
+  "https://alquds.com/ar/posts/530632",
+  "https://alquds.com/ar/posts/530633",
+  "https://alquds.com/ar/posts/530634",
+  "https://alquds.com/ar/posts/530635"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796555557",
@@ -25327,7 +25333,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {
-  "Traducción: falló": 6
- }
+ "_racha": {}
 }
