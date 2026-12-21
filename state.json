@@ -1996,7 +1996,8 @@
   "https://www.ynet.co.il/news/article/byfjy8ibxg",
   "https://www.ynet.co.il/news/article/by9oqui11me",
   "https://www.ynet.co.il/news/article/hksfslib7x",
-  "https://www.ynet.co.il/news/article/rky4nl8bxx"
+  "https://www.ynet.co.il/news/article/rky4nl8bxx",
+  "https://www.ynet.co.il/news/article/byybxwuwxg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -8689,11 +8690,6 @@
   "https://www.haaretz.co.il/news/politi/2026-12-21/ty-article/000001a2-97a1-d678-aff2-fffdea440000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/travel/aviation/article/22014711",
-  "https://www.israelhayom.co.il/news/geopolitics/article/22008487",
-  "https://www.israelhayom.co.il/news/article/22014896",
-  "https://www.israelhayom.co.il/news/geopolitics/article/22015260",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22015352",
   "https://www.israelhayom.co.il/news/politics/article/22015493",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22015553",
   "https://www.israelhayom.co.il/business/article/22015578",
@@ -11688,7 +11684,12 @@
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22108451",
   "https://www.israelhayom.co.il/news/politics/article/22108752",
   "https://www.israelhayom.co.il/business/article/21458741",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22108486"
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22108486",
+  "https://www.israelhayom.co.il/business/article/22108687",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22108908",
+  "https://www.israelhayom.co.il/forreal/localy/article/22108873",
+  "https://www.israelhayom.co.il/culture/stage/article/22108994",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22108867"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15898,7 +15899,8 @@
   "2026-12-21 09:29 לנוכח העלייה באיומים הממשיים לרצח: תוגברה האבטחה סביב השר לבט\"פ יאיר גולן",
   "2026-12-21 09:44 גבר כבן 60 נמצא ללא סימני חיים במגדל העמק",
   "2026-12-21 09:45 שר החוץ הקפריסאי נחת בישראל, וייפגש עם שר החוץ לפיד ושר הביטחון ליברמן",
-  "2026-12-21 10:05 השר גולן מקדם חקיקה שעשויה להחזיר את הרוגלות לשימוש המשטרה"
+  "2026-12-21 10:05 השר גולן מקדם חקיקה שעשויה להחזיר את הרוגלות לשימוש המשטרה",
+  "2026-12-21 10:18 ציפי פינס הודיעה על סיום כהונתה כמנכ\"לית וכמנהלת האמנותית של תיאטרון בית ליסין"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -18318,7 +18320,8 @@
   "https://www.wattan.net/ar/news/504750.html",
   "https://www.wattan.net/ar/news/504751.html",
   "https://www.wattan.net/ar/news/504752.html",
-  "https://www.wattan.net/ar/news/504753.html"
+  "https://www.wattan.net/ar/news/504753.html",
+  "https://www.wattan.net/ar/news/504754.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/285183",
@@ -24978,8 +24981,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
