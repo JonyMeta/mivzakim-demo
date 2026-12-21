@@ -2057,7 +2057,8 @@
   "https://www.ynet.co.il/news/article/bkvcqkwbqx",
   "https://www.ynet.co.il/news/article/hkkq61dzxe",
   "https://www.ynet.co.il/news/article/rjktlgpwmg",
-  "https://www.ynet.co.il/news/article/bjmgmlp11qg"
+  "https://www.ynet.co.il/news/article/bjmgmlp11qg",
+  "https://www.ynet.co.il/news/article/rj0y9ewz7g"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -8909,9 +8910,6 @@
   "https://www.haaretz.co.il/news/law/2026-12-21/ty-article/.premium/000001a2-99d3-d4c9-a3ef-9dd303de0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/22020716",
-  "https://www.israelhayom.co.il/maariv-lanoar/zbang/article/22020696",
-  "https://www.israelhayom.co.il/food/recipes/article/22008048",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22020879",
   "https://www.israelhayom.co.il/culture/tv/article/22020792",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22020299",
@@ -11908,7 +11906,10 @@
   "https://www.israelhayom.co.il/sport/world-basketball/article/22114430",
   "https://www.israelhayom.co.il/tech/tech-news/article/22114434",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22114542",
-  "https://www.israelhayom.co.il/news/politics/article/22114574"
+  "https://www.israelhayom.co.il/news/politics/article/22114574",
+  "https://www.israelhayom.co.il/business/article/22114546",
+  "https://www.israelhayom.co.il/news/local/article/22114428",
+  "https://www.israelhayom.co.il/news/politics/article/22114563"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15104,7 +15105,7 @@
   "https://www.calcalist.co.il/local_news/article/b1fa8jvw7x",
   "https://www.calcalist.co.il/shopping/article/rjvzeevb7l"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -18784,8 +18785,6 @@
   "https://www.wattan.net/ar/news/504825.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285527",
-  "https://alquds.com/ar/posts/285533",
   "https://alquds.com/ar/posts/285535",
   "https://alquds.com/ar/posts/285536",
   "https://alquds.com/ar/posts/285537",
@@ -21783,7 +21782,9 @@
   "https://alquds.com/ar/posts/530741",
   "https://alquds.com/ar/posts/530743",
   "https://alquds.com/ar/posts/530744",
-  "https://alquds.com/ar/posts/530747"
+  "https://alquds.com/ar/posts/530747",
+  "https://alquds.com/ar/posts/530748",
+  "https://alquds.com/ar/posts/530749"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796565664",
