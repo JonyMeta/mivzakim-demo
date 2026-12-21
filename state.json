@@ -3679,7 +3679,8 @@
   "https://www.timesofisrael.com/liveblog_entry/finance-minister-says-she-found-multi-billion-shekel-shortfall-in-defense-budget/",
   "https://www.timesofisrael.com/liveblog_entry/iraqi-pm-orders-immediate-investigation-into-drone-strike-that-killed-militia-commander-3-iranians/",
   "https://www.timesofisrael.com/liveblog_entry/fourth-person-arrested-at-jerusalem-anti-government-riot-after-molotov-cocktail-hurled-at-officers/",
-  "https://www.timesofisrael.com/liveblog_entry/security-council-floats-senior-un-official-catherine-pollard-as-caretaker-secretary-general/"
+  "https://www.timesofisrael.com/liveblog_entry/security-council-floats-senior-un-official-catherine-pollard-as-caretaker-secretary-general/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-before-flying-to-us-we-will-discuss-joint-action-to-advance-mutual-interests/"
  ],
  "maariv": [
   "1393456",
@@ -18844,7 +18845,6 @@
   "https://www.wattan.net/ar/news/504832.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5217",
   "https://alquds.com/ar/community/5218",
   "https://alquds.com/ar/community/5219",
   "https://alquds.com/ar/posts/285605",
@@ -21843,10 +21843,10 @@
   "https://alquds.com/ar/posts/530811",
   "https://alquds.com/ar/posts/530812",
   "https://alquds.com/ar/posts/530813",
-  "https://alquds.com/ar/posts/530814"
+  "https://alquds.com/ar/posts/530814",
+  "https://alquds.com/ar/posts/530815"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796573136",
   "https://www.aljazeera.net/?t=1796582744",
   "https://www.aljazeera.net/?t=1796583454",
   "https://www.aljazeera.net/?t=1796569859",
@@ -24845,7 +24845,8 @@
   "https://www.aljazeera.net/?t=1797878385",
   "https://www.aljazeera.net/?t=1797877463",
   "https://www.aljazeera.net/?t=1797878513",
-  "https://www.aljazeera.net/?t=1797882338"
+  "https://www.aljazeera.net/?t=1797882338",
+  "https://www.aljazeera.net/?t=1797888540"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -25518,5 +25519,8 @@
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
