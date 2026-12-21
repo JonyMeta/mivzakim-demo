@@ -8645,11 +8645,10 @@
   "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-21/ty-article/.highlight/000001a2-952e-d92c-a9e3-dfaf8a4c0000",
   "https://www.haaretz.co.il/haaretzabroad/2026-12-21/ty-article-magazine/.premium/000001a2-92d8-dbce-a3e2-f3fceb2a0000",
   "https://www.haaretz.co.il/sport/nba/2026-12-21/ty-article/000001a2-96b0-d329-a1a6-bfbaae9d0000",
-  "https://www.haaretz.co.il/blogs/itamarzohar/2026-12-21/ty-article/000001a2-8a75-dbce-a3e2-fb7d26cf0000"
+  "https://www.haaretz.co.il/blogs/itamarzohar/2026-12-21/ty-article/000001a2-8a75-dbce-a3e2-fb7d26cf0000",
+  "https://www.haaretz.co.il/gallery/music/2026-12-21/ty-article/.premium/00000192-4bca-dfda-ab92-6bef1b7d0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/law/article/22014346",
-  "https://www.israelhayom.co.il/lifestyle/design/article/22013228",
   "https://www.israelhayom.co.il/news/politics/article/22014306",
   "https://www.israelhayom.co.il/news/law/article/22014468",
   "https://www.israelhayom.co.il/forreal/localy/article/22014441",
@@ -11647,7 +11646,9 @@
   "https://www.israelhayom.co.il/travel/travel-in-israel/article/22101366",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22107983",
   "https://www.israelhayom.co.il/forreal/global/article/22108010",
-  "https://www.israelhayom.co.il/food/recipes/article/22105475"
+  "https://www.israelhayom.co.il/food/recipes/article/22105475",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22108049",
+  "https://www.israelhayom.co.il/auto/article/22108110"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -14702,9 +14703,10 @@
   "https://www.calcalist.co.il/style/article/b1yji3bwxl",
   "https://www.calcalist.co.il/market/article/tzrv0tui3",
   "https://www.calcalist.co.il/local_news/article/bksci9bwql",
-  "https://www.calcalist.co.il/calcalistech/article/syrlneiwml"
+  "https://www.calcalist.co.il/calcalistech/article/syrlneiwml",
+  "https://www.calcalist.co.il/market/article/s1oy8e8bxl"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -18193,7 +18195,9 @@
   "https://www.wattan.net/ar/news/504726.html",
   "https://www.wattan.net/ar/news/504727.html",
   "https://www.wattan.net/ar/news/504728.html",
-  "https://www.wattan.net/ar/news/504730.html"
+  "https://www.wattan.net/ar/news/504730.html",
+  "https://www.wattan.net/ar/news/504731.html",
+  "https://www.wattan.net/ar/news/504732.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/285103",
@@ -24853,7 +24857,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
