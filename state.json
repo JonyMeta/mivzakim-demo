@@ -8712,7 +8712,9 @@
   "https://www.haaretz.co.il/gallery/theater/2026-12-21/ty-article/000001a2-97ba-ddb6-a9f7-ffff3fd10000",
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-21/ty-article/000001a2-97bf-dde1-a5b7-ffbfcc770000",
   "https://www.haaretz.co.il/opinions/2026-12-21/ty-article-opinion/.premium/000001a2-9782-d678-aff2-fffe3eaf0000",
-  "https://www.haaretz.co.il/news/world/europe/2026-12-21/ty-article/.premium/000001a2-97ad-dec8-afff-9fefb43f0000"
+  "https://www.haaretz.co.il/news/world/europe/2026-12-21/ty-article/.premium/000001a2-97ad-dec8-afff-9fefb43f0000",
+  "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/000001a2-9805-d9ee-afe3-9845c4040000",
+  "https://www.haaretz.co.il/science/biology/2026-12-21/ty-article-magazine/.premium/000001a2-97af-dbba-a5aa-97ef3d8d0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22016262",
@@ -14815,7 +14817,8 @@
   "https://www.calcalist.co.il/local_news/article/ry8711uu11xe",
   "https://www.calcalist.co.il/market/article/hyqtfo8bxx",
   "https://www.calcalist.co.il/conferences/article/hy511o8ibmg",
-  "https://www.calcalist.co.il/calcalistech/article/hy0cjolzqg"
+  "https://www.calcalist.co.il/calcalistech/article/hy0cjolzqg",
+  "https://www.calcalist.co.il/article/rk7ndd8wxe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -24743,7 +24746,8 @@
   "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
   "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
   "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
-  "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html"
+  "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
+  "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
