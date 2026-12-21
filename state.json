@@ -18851,8 +18851,6 @@
   "https://www.wattan.net/ar/news/504832.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285605",
-  "https://alquds.com/ar/posts/285606",
   "https://alquds.com/ar/posts/285611",
   "https://alquds.com/ar/posts/285612",
   "https://alquds.com/ar/posts/285613",
@@ -21850,7 +21848,9 @@
   "https://alquds.com/ar/posts/530814",
   "https://alquds.com/ar/posts/530815",
   "https://alquds.com/ar/posts/530817",
-  "https://alquds.com/ar/posts/530818"
+  "https://alquds.com/ar/posts/530818",
+  "https://alquds.com/ar/posts/530820",
+  "https://alquds.com/ar/posts/530821"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796583454",
@@ -25525,7 +25525,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
