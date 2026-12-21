@@ -2055,7 +2055,8 @@
   "https://www.ynet.co.il/news/article/syhqkjpwxx",
   "https://www.ynet.co.il/news/article/hyasfjdbme",
   "https://www.ynet.co.il/news/article/bkvcqkwbqx",
-  "https://www.ynet.co.il/news/article/hkkq61dzxe"
+  "https://www.ynet.co.il/news/article/hkkq61dzxe",
+  "https://www.ynet.co.il/news/article/rjktlgpwmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3650,7 +3651,8 @@
   "https://www.timesofisrael.com/liveblog_entry/board-of-peace-drops-demand-for-israel-to-cease-gaza-strikes-from-talking-points-after-meetings-with-new-govt/",
   "https://www.timesofisrael.com/liveblog_entry/us-was-behind-drone-strike-in-iraq-american-official-says/",
   "https://www.timesofisrael.com/liveblog_entry/report-idf-never-received-formal-order-to-prepare-for-imminent-iran-strike-despite-netanyahus-claim/",
-  "https://www.timesofisrael.com/liveblog_entry/netanyahu-didnt-tell-eisenkot-he-had-ordered-preparations-for-iran-strike-during-handover-report/"
+  "https://www.timesofisrael.com/liveblog_entry/netanyahu-didnt-tell-eisenkot-he-had-ordered-preparations-for-iran-strike-during-handover-report/",
+  "https://www.timesofisrael.com/liveblog_entry/white-house-official-said-to-reject-netanyahu-claim-of-planned-mid-december-iran-strike/"
  ],
  "maariv": [
   "1393456",
@@ -12686,7 +12688,8 @@
   "https://www.jpost.com/israel-news/article-918910",
   "https://www.jpost.com/israel-news/article-918906",
   "https://www.jpost.com/israel-news/article-918904",
-  "https://www.jpost.com/israel-news/article-918915"
+  "https://www.jpost.com/israel-news/article-918915",
+  "https://www.jpost.com/israel-news/article-918918"
  ],
  "globes": [
   "1001565252",
@@ -15087,7 +15090,8 @@
   "https://www.calcalist.co.il/world_news/article/r1lqoplb7x",
   "https://www.calcalist.co.il/local_news/article/rkjsk1dbmg",
   "https://www.calcalist.co.il/local_news/article/h1kg30izqg",
-  "https://www.calcalist.co.il/local_news/article/b1fa8jvw7x"
+  "https://www.calcalist.co.il/local_news/article/b1fa8jvw7x",
+  "https://www.calcalist.co.il/shopping/article/rjvzeevb7l"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -18759,15 +18763,10 @@
   "https://www.wattan.net/ar/news/504816.html",
   "https://www.wattan.net/ar/news/504817.html",
   "https://www.wattan.net/ar/news/504818.html",
-  "https://www.wattan.net/ar/news/504819.html"
+  "https://www.wattan.net/ar/news/504819.html",
+  "https://www.wattan.net/ar/news/504820.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285496",
-  "https://alquds.com/ar/posts/285495",
-  "https://alquds.com/ar/posts/285497",
-  "https://alquds.com/ar/community/5212",
-  "https://alquds.com/ar/community/5213",
-  "https://alquds.com/ar/posts/285500",
   "https://alquds.com/ar/posts/285501",
   "https://alquds.com/ar/posts/285502",
   "https://alquds.com/ar/posts/285503",
@@ -21761,11 +21760,15 @@
   "https://alquds.com/ar/posts/530709",
   "https://alquds.com/ar/posts/530710",
   "https://alquds.com/ar/posts/530711",
-  "https://alquds.com/ar/posts/530712"
+  "https://alquds.com/ar/posts/530712",
+  "https://alquds.com/ar/posts/530717",
+  "https://alquds.com/ar/posts/530718",
+  "https://alquds.com/ar/posts/530719",
+  "https://alquds.com/ar/posts/530720",
+  "https://alquds.com/ar/posts/530721",
+  "https://alquds.com/ar/posts/530722"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796570195",
-  "https://www.aljazeera.net/?t=1796569672",
   "https://www.aljazeera.net/?t=1796495968",
   "https://www.aljazeera.net/?t=1796550395",
   "https://www.aljazeera.net/?t=1796566709",
@@ -24763,7 +24766,9 @@
   "https://www.aljazeera.net/?t=1797858861",
   "https://www.aljazeera.net/?t=1797865818",
   "https://www.aljazeera.net/?t=1797874516",
-  "https://www.aljazeera.net/?t=1797864694"
+  "https://www.aljazeera.net/?t=1797864694",
+  "https://www.aljazeera.net/?t=1797838894",
+  "https://www.aljazeera.net/?t=1796889464"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
