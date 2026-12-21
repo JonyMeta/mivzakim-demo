@@ -8792,7 +8792,8 @@
   "https://www.haaretz.co.il/news/politi/2026-12-21/ty-article/.premium/000001a2-988a-d9ec-afe7-d9fe56750000",
   "https://www.haaretz.co.il/science/biology/2026-12-21/ty-article/.premium/000001a2-9834-d738-adb7-fe7ecb0b0000",
   "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/.premium/000001a2-98ad-d8db-a7f3-99ed610e0000",
-  "https://www.haaretz.co.il/gallery/media/2026-12-21/ty-article-magazine/.premium/000001a2-9536-d9f1-a3e6-bd7759290000"
+  "https://www.haaretz.co.il/gallery/media/2026-12-21/ty-article-magazine/.premium/000001a2-9536-d9f1-a3e6-bd7759290000",
+  "https://www.haaretz.co.il/news/world/asia/2026-12-21/ty-article-magazine/.premium/000001a2-988c-d9ec-afe7-d9fc476e0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/world-news/usa/article/22017810",
@@ -18560,8 +18561,6 @@
   "https://www.wattan.net/ar/news/504799.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285343",
-  "https://alquds.com/ar/posts/285346",
   "https://alquds.com/ar/posts/285345",
   "https://alquds.com/ar/posts/285348",
   "https://alquds.com/ar/posts/285349",
@@ -21559,7 +21558,9 @@
   "https://alquds.com/ar/posts/530569",
   "https://alquds.com/ar/posts/530570",
   "https://alquds.com/ar/posts/530573",
-  "https://alquds.com/ar/posts/530575"
+  "https://alquds.com/ar/posts/530575",
+  "https://alquds.com/ar/posts/530576",
+  "https://alquds.com/ar/posts/530577"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796550051",
@@ -25222,5 +25223,7 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
