@@ -1990,7 +1990,8 @@
   "https://www.ynet.co.il/news/article/s1carvuz7l",
   "https://www.ynet.co.il/news/article/bjkylhlbmx",
   "https://www.ynet.co.il/news/article/syza6hibxl",
-  "https://www.ynet.co.il/news/article/r17vrsuzxg"
+  "https://www.ynet.co.il/news/article/r17vrsuzxg",
+  "https://www.ynet.co.il/news/article/bym5m8i11xx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -13307,7 +13308,8 @@
   "1001568286",
   "1001568289",
   "1001568291",
-  "1001568292"
+  "1001568292",
+  "1001568295"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -21273,11 +21275,6 @@
   "https://alquds.com/ar/posts/530420"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796504680",
-  "https://www.aljazeera.net/?t=1796500031",
-  "https://www.aljazeera.net/?t=1796498611",
-  "https://www.aljazeera.net/?t=1796505516",
-  "https://www.aljazeera.net/?t=1796506630",
   "https://www.aljazeera.net/?t=1796505893",
   "https://www.aljazeera.net/?t=1796506648",
   "https://www.aljazeera.net/?t=1796494668",
@@ -24272,7 +24269,12 @@
   "https://www.aljazeera.net/?t=1797828770",
   "https://www.aljazeera.net/?t=1797830100",
   "https://www.aljazeera.net/?t=1797835308",
-  "https://www.aljazeera.net/?t=1797834364"
+  "https://www.aljazeera.net/?t=1797834364",
+  "https://www.aljazeera.net/?t=1797834494",
+  "https://www.aljazeera.net/?t=1797775949",
+  "https://www.aljazeera.net/?t=1797146510",
+  "https://www.aljazeera.net/?t=1797792226",
+  "https://www.aljazeera.net/?t=1797829896"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -24928,7 +24930,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
