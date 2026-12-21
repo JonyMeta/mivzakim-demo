@@ -14875,7 +14875,9 @@
   "https://www.calcalist.co.il/local_news/article/s1jz47stlwml",
   "https://www.calcalist.co.il/market/article/r14kvf8zqe",
   "https://www.calcalistech.com/ctechnews/article/y3ughyry2",
-  "https://www.calcalist.co.il/calcalistech/article/sjzuytlwmx"
+  "https://www.calcalist.co.il/calcalistech/article/sjzuytlwmx",
+  "https://www.calcalistech.com/ctechnews/article/lr1gpccga",
+  "https://www.calcalist.co.il/local_news/article/hkivlqlbqe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -16017,7 +16019,8 @@
   "2026-12-21 12:06 שר החוץ של צרפת ביקר בגבול עזה והכריז כי \"נשבר המצור\"",
   "2026-12-21 12:59 13 מתוך 17 הערים הגדולות בישראל ירדו בדירוג החברתי-כלכלי, אף אחת לא עלתה",
   "2026-12-21 13:15 דובר משמרות המהפכה איים: בקרוב נשבור את המצור האמריקני באמצעות מבצע מורכב ורב-ממדים",
-  "2026-12-21 13:32 מנהל בית החולים זיו: \"רופא מוסלמי אמר לי שהוא חושש לנסוע למרכז כי הוא חושש מציד ערבים\""
+  "2026-12-21 13:32 מנהל בית החולים זיו: \"רופא מוסלמי אמר לי שהוא חושש לנסוע למרכז כי הוא חושש מציד ערבים\"",
+  "2026-12-21 13:47 גבר כבן 70 נהרג בפיצוץ בבית פרטי במושב בית מרדכי בשפלה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -21480,8 +21483,6 @@
   "https://alquds.com/ar/posts/530523"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796540038",
-  "https://www.aljazeera.net/?t=1796538588",
   "https://www.aljazeera.net/?t=1796539005",
   "https://www.aljazeera.net/?t=1796544385",
   "https://www.aljazeera.net/?t=1796545000",
@@ -24479,7 +24480,9 @@
   "https://www.aljazeera.net/?t=1797772091",
   "https://www.aljazeera.net/?t=1797847666",
   "https://www.aljazeera.net/?t=1797836873",
-  "https://www.aljazeera.net/?t=1797848028"
+  "https://www.aljazeera.net/?t=1797848028",
+  "https://www.aljazeera.net/?t=1797852464",
+  "https://www.aljazeera.net/?t=1797851226"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
