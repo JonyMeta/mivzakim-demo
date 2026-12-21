@@ -1988,7 +1988,8 @@
   "https://www.ynet.co.il/news/article/h13zhxlw7g",
   "https://www.ynet.co.il/news/article/bjjdvvubxe",
   "https://www.ynet.co.il/news/article/s1carvuz7l",
-  "https://www.ynet.co.il/news/article/bjkylhlbmx"
+  "https://www.ynet.co.il/news/article/bjkylhlbmx",
+  "https://www.ynet.co.il/news/article/syza6hibxl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5102,7 +5103,8 @@
   "1400820",
   "1400823",
   "1400824",
-  "1400827"
+  "1400827",
+  "1400832"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -15849,7 +15851,9 @@
   "2026-12-21 07:42 ח\"כ כ\"ץ מהליכוד: אנחנו נגד בעד ההפגנות - זו ממשלה שתלויה בח\"כים הערבים הקיצוניים ביותר",
   "2026-12-21 07:27 קוריאה הדרומית: לא התקיימו שיחות עם ארה\"ב על צמצום או הוצאת הכוחות האמריקניים מהמדינה",
   "2026-12-21 07:42 ח\"כ כ\"ץ מהליכוד: אנחנו בעד ההפגנות - זו ממשלה שתלויה בח\"כים הערבים הקיצוניים ביותר",
-  "2026-12-21 08:28 דיווח: OpenAI עצרה ניסוי אחרי שסוכני AI חרגו ממשימותיהם"
+  "2026-12-21 08:28 דיווח: OpenAI עצרה ניסוי אחרי שסוכני AI חרגו ממשימותיהם",
+  "2026-12-21 08:48 לפני נסיעת איזנקוט לארה\"ב: הממשלה צפויה לאשר אחה\"צ את מינוי ניצן אלון לראש המל\"ל",
+  "2026-12-21 08:59 ח\"כ יצחק קרויזר מעוצמה יהודית הגיש הצעת אי אמון בממשלה - הראשונה בכנסת ה-26"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -16791,7 +16795,9 @@
   "https://www.sadanews.ps/news/363515.html",
   "https://www.sadanews.ps/news/363511.html",
   "https://www.sadanews.ps/news/363519.html",
-  "https://www.sadanews.ps/news/363523.html"
+  "https://www.sadanews.ps/news/363523.html",
+  "https://www.sadanews.ps/news/363527.html",
+  "https://www.sadanews.ps/news/363531.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -18247,7 +18253,9 @@
   "https://www.wattan.net/ar/news/504737.html",
   "https://www.wattan.net/ar/news/504738.html",
   "https://www.wattan.net/ar/news/504739.html",
-  "https://www.wattan.net/ar/news/504740.html"
+  "https://www.wattan.net/ar/news/504740.html",
+  "https://www.wattan.net/ar/news/504741.html",
+  "https://www.wattan.net/ar/news/504742.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/285151",
@@ -21252,9 +21260,6 @@
   "https://alquds.com/ar/community/5455"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796498233",
-  "https://www.aljazeera.net/?t=1796493035",
-  "https://www.aljazeera.net/?t=1796501502",
   "https://www.aljazeera.net/?t=1796502273",
   "https://www.aljazeera.net/?t=1796501671",
   "https://www.aljazeera.net/?t=1796504680",
@@ -24251,7 +24256,10 @@
   "https://www.aljazeera.net/?t=1797828890",
   "https://www.aljazeera.net/?t=1797520996",
   "https://www.aljazeera.net/?t=1797828005",
-  "https://www.aljazeera.net/?t=1797484180"
+  "https://www.aljazeera.net/?t=1797484180",
+  "https://www.aljazeera.net/?t=1797833861",
+  "https://www.aljazeera.net/?t=1797828770",
+  "https://www.aljazeera.net/?t=1797830100"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -24907,7 +24915,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2
- }
+ "_racha": {}
 }
