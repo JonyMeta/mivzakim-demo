@@ -2011,7 +2011,9 @@
   "https://www.ynet.co.il/news/article/skhbkkibmg",
   "https://www.ynet.co.il/news/article/hkrq5tizql",
   "https://www.ynet.co.il/news/article/sycjht8b7e",
-  "https://www.ynet.co.il/news/article/rkFF6tIWXe"
+  "https://www.ynet.co.il/news/article/rkFF6tIWXe",
+  "https://www.ynet.co.il/news/article/sjdgv5lwxl",
+  "https://www.ynet.co.il/news/article/rjido98b7e"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -8762,13 +8764,6 @@
   "https://www.haaretz.co.il/sport/basketball/2026-12-21/ty-article/000001a2-987d-d3ee-a9eb-bb7de7740000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22017458",
-  "https://www.israelhayom.co.il/business/article/22017410",
-  "https://www.israelhayom.co.il/news/local/article/22017486",
-  "https://www.israelhayom.co.il/culture/tv/article/22017468",
-  "https://www.israelhayom.co.il/news/local/article/22017585",
-  "https://www.israelhayom.co.il/horoscopes/aries/article/21992004",
-  "https://www.israelhayom.co.il/horoscopes/taurus/article/21992005",
   "https://www.israelhayom.co.il/horoscopes/gemini/article/21992006",
   "https://www.israelhayom.co.il/horoscopes/cancer/article/21992007",
   "https://www.israelhayom.co.il/horoscopes/leo/article/21992008",
@@ -11761,7 +11756,14 @@
   "https://www.israelhayom.co.il/forreal/localy/article/22110734",
   "https://www.israelhayom.co.il/news/politics/article/22110426",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22110859",
-  "https://www.israelhayom.co.il/news/crime/article/22110928"
+  "https://www.israelhayom.co.il/news/crime/article/22110928",
+  "https://www.israelhayom.co.il/business/real-estate/article/22110134",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22108615",
+  "https://www.israelhayom.co.il/news/local/article/21393960",
+  "https://www.israelhayom.co.il/news/politics/article/22110879",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22111050",
+  "https://www.israelhayom.co.il/forreal/global/article/22110954",
+  "https://www.israelhayom.co.il/travel/aviation/article/22110931"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -18506,11 +18508,6 @@
   "https://www.wattan.net/ar/news/504790.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285315",
-  "https://alquds.com/ar/posts/285316",
-  "https://alquds.com/ar/posts/285318",
-  "https://alquds.com/ar/posts/285317",
-  "https://alquds.com/ar/posts/285319",
   "https://alquds.com/ar/posts/285320",
   "https://alquds.com/ar/posts/285321",
   "https://alquds.com/ar/posts/285322",
@@ -21505,7 +21502,12 @@
   "https://alquds.com/ar/posts/530537",
   "https://alquds.com/ar/posts/530539",
   "https://alquds.com/ar/posts/530540",
-  "https://alquds.com/ar/community/5458"
+  "https://alquds.com/ar/community/5458",
+  "https://alquds.com/ar/posts/530541",
+  "https://alquds.com/ar/posts/530542",
+  "https://alquds.com/ar/posts/530543",
+  "https://alquds.com/ar/posts/530545",
+  "https://alquds.com/ar/posts/530546"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796539005",
@@ -24739,7 +24741,8 @@
   "https://www.iranintl.com/en/202612206043",
   "https://www.iranintl.com/en/202612213671",
   "https://www.iranintl.com/en/202612212278",
-  "https://www.iranintl.com/en/202612191780"
+  "https://www.iranintl.com/en/202612191780",
+  "https://www.iranintl.com/en/202612214690"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -25166,5 +25169,7 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
