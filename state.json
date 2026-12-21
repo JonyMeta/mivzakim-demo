@@ -3540,7 +3540,8 @@
   "https://www.timesofisrael.com/liveblog_entry/ex-hostage-rom-braslavski-admits-he-lied-about-leaving-israel-i-did-it-to-draw-attention/",
   "https://www.timesofisrael.com/liveblog_entry/3700-tons-of-military-equipment-including-helicopter-arrive-in-israel/",
   "https://www.timesofisrael.com/liveblog_entry/3-reported-killed-in-israeli-airstrike-on-gaza-city/",
-  "https://www.timesofisrael.com/liveblog_entry/yair-golan-to-receive-highest-security-level-due-to-concrete-threats-of-assassination/"
+  "https://www.timesofisrael.com/liveblog_entry/yair-golan-to-receive-highest-security-level-due-to-concrete-threats-of-assassination/",
+  "https://www.timesofisrael.com/liveblog_entry/lebanon-arrests-ex-army-chief-over-2020-beirut-port-blast/"
  ],
  "maariv": [
   "1393456",
@@ -8687,7 +8688,8 @@
   "https://www.haaretz.co.il/sport/other/2026-12-21/ty-article-magazine/.premium/000001a2-9338-deb3-adbe-d7fd13b60000",
   "https://www.haaretz.co.il/blogs/taliherutisover/2026-12-21/ty-article/000001a2-8441-de8a-abe2-9c51a3f00000",
   "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/000001a2-9744-dec8-afff-9fc7f3be0000",
-  "https://www.haaretz.co.il/news/politi/2026-12-21/ty-article/000001a2-97a1-d678-aff2-fffdea440000"
+  "https://www.haaretz.co.il/news/politi/2026-12-21/ty-article/000001a2-97a1-d678-aff2-fffdea440000",
+  "https://www.haaretz.co.il/riddles/2026-12-21/ty-article-static/000001a1-9bf8-de48-abb1-dff958440000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/politics/article/22015493",
@@ -14771,9 +14773,10 @@
   "https://www.calcalist.co.il/local_news/article/sjlam8iwmx",
   "https://www.calcalist.co.il/market/article/bka2yllwxx",
   "https://www.calcalist.co.il/local_news/article/rydyjuizxl",
-  "https://www.calcalist.co.il/style/article/rjpx0uibxg"
+  "https://www.calcalist.co.il/style/article/rjpx0uibxg",
+  "https://www.calcalist.co.il/market/article/b1bilwub7x"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -15900,7 +15903,8 @@
   "2026-12-21 09:44 גבר כבן 60 נמצא ללא סימני חיים במגדל העמק",
   "2026-12-21 09:45 שר החוץ הקפריסאי נחת בישראל, וייפגש עם שר החוץ לפיד ושר הביטחון ליברמן",
   "2026-12-21 10:05 השר גולן מקדם חקיקה שעשויה להחזיר את הרוגלות לשימוש המשטרה",
-  "2026-12-21 10:18 ציפי פינס הודיעה על סיום כהונתה כמנכ\"לית וכמנהלת האמנותית של תיאטרון בית ליסין"
+  "2026-12-21 10:18 ציפי פינס הודיעה על סיום כהונתה כמנכ\"לית וכמנהלת האמנותית של תיאטרון בית ליסין",
+  "2026-12-21 10:05 השר גולן מקדם חקיקה שתחזיר את הרוגלות לשימוש המשטרה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -16852,7 +16856,8 @@
   "https://www.sadanews.ps/news/363558.html",
   "https://www.sadanews.ps/news/363562.html",
   "https://www.sadanews.ps/news/363598.html",
-  "https://www.sadanews.ps/news/363606.html"
+  "https://www.sadanews.ps/news/363606.html",
+  "https://www.sadanews.ps/news/363617.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -18322,10 +18327,10 @@
   "https://www.wattan.net/ar/news/504751.html",
   "https://www.wattan.net/ar/news/504752.html",
   "https://www.wattan.net/ar/news/504753.html",
-  "https://www.wattan.net/ar/news/504754.html"
+  "https://www.wattan.net/ar/news/504754.html",
+  "https://www.wattan.net/ar/news/504755.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285184",
   "https://alquds.com/ar/community/5191",
   "https://alquds.com/ar/posts/285186",
   "https://alquds.com/ar/posts/285189",
@@ -21324,7 +21329,8 @@
   "https://alquds.com/ar/posts/530435",
   "https://alquds.com/ar/posts/530436",
   "https://alquds.com/ar/posts/530437",
-  "https://alquds.com/ar/community/5456"
+  "https://alquds.com/ar/community/5456",
+  "https://alquds.com/ar/posts/530440"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796502163",
