@@ -5289,7 +5289,8 @@
   "1401103",
   "1401108",
   "1401110",
-  "1401113"
+  "1401113",
+  "1401119"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -18755,12 +18756,6 @@
   "https://www.wattan.net/ar/news/504818.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285484",
-  "https://alquds.com/ar/posts/285487",
-  "https://alquds.com/ar/posts/285490",
-  "https://alquds.com/ar/posts/285491",
-  "https://alquds.com/ar/posts/285492",
-  "https://alquds.com/ar/posts/285493",
   "https://alquds.com/ar/posts/285494",
   "https://alquds.com/ar/posts/285496",
   "https://alquds.com/ar/posts/285495",
@@ -21754,13 +21749,15 @@
   "https://alquds.com/ar/posts/530700",
   "https://alquds.com/ar/posts/530701",
   "https://alquds.com/ar/posts/530703",
-  "https://alquds.com/ar/community/5468"
+  "https://alquds.com/ar/community/5468",
+  "https://alquds.com/ar/posts/530706",
+  "https://alquds.com/ar/posts/530707",
+  "https://alquds.com/ar/posts/530708",
+  "https://alquds.com/ar/posts/530709",
+  "https://alquds.com/ar/posts/530710",
+  "https://alquds.com/ar/posts/530711"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796561874",
-  "https://www.aljazeera.net/?t=1796563416",
-  "https://www.aljazeera.net/?t=1796569704",
-  "https://www.aljazeera.net/?t=1796559489",
   "https://www.aljazeera.net/?t=1796570195",
   "https://www.aljazeera.net/?t=1796569672",
   "https://www.aljazeera.net/?t=1796495968",
@@ -24756,7 +24753,11 @@
   "https://www.aljazeera.net/?t=1797853552",
   "https://www.aljazeera.net/?t=1797848224",
   "https://www.aljazeera.net/?t=1797871349",
-  "https://www.aljazeera.net/?t=1797871480"
+  "https://www.aljazeera.net/?t=1797871480",
+  "https://www.aljazeera.net/?t=1797858861",
+  "https://www.aljazeera.net/?t=1797865818",
+  "https://www.aljazeera.net/?t=1797874516",
+  "https://www.aljazeera.net/?t=1797864694"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -25423,5 +25424,7 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
