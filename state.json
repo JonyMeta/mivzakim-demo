@@ -2069,7 +2069,8 @@
   "https://www.ynet.co.il/news/article/hjazozd11xl",
   "https://www.ynet.co.il/news/article/hjga8bp11qx",
   "https://www.ynet.co.il/news/article/ry11yygwwqe",
-  "https://www.ynet.co.il/news/article/hjpfmzvbxe"
+  "https://www.ynet.co.il/news/article/hjpfmzvbxe",
+  "https://www.ynet.co.il/news/article/byhm4mwzxl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -18825,10 +18826,6 @@
   "https://www.wattan.net/ar/news/504830.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285577",
-  "https://alquds.com/ar/community/5216",
-  "https://alquds.com/ar/posts/285578",
-  "https://alquds.com/ar/posts/285579",
   "https://alquds.com/ar/posts/285580",
   "https://alquds.com/ar/posts/285581",
   "https://alquds.com/ar/posts/285582",
@@ -21824,7 +21821,11 @@
   "https://alquds.com/ar/posts/530784",
   "https://alquds.com/ar/posts/530785",
   "https://alquds.com/ar/community/5480",
-  "https://alquds.com/ar/posts/530787"
+  "https://alquds.com/ar/posts/530787",
+  "https://alquds.com/ar/posts/530789",
+  "https://alquds.com/ar/posts/530791",
+  "https://alquds.com/ar/posts/530793",
+  "https://alquds.com/ar/posts/530794"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796579170",
@@ -25498,7 +25499,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
