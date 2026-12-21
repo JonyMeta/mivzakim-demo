@@ -8949,7 +8949,6 @@
   "https://www.haaretz.co.il/opinions/caricatures/2026-12-22/ty-article-opinion/000001a2-9a47-d4c9-a3ef-9e5733b80000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22021495",
   "https://www.israelhayom.co.il/news/local/article/22021552",
   "https://www.israelhayom.co.il/food/food-news/article/22021517",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22021586",
@@ -11948,7 +11947,8 @@
   "https://www.israelhayom.co.il/horoscopes/sagittarius/article/22039912",
   "https://www.israelhayom.co.il/horoscopes/capricorn/article/22039913",
   "https://www.israelhayom.co.il/horoscopes/aquarius/article/22039915",
-  "https://www.israelhayom.co.il/horoscopes/pisces/article/22039917"
+  "https://www.israelhayom.co.il/horoscopes/pisces/article/22039917",
+  "https://www.israelhayom.co.il/news/local/article/22114974"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16322,7 +16322,8 @@
   "2026-12-21 21:50 משרד התחבורה הציע לבטל את \"חוק החניונים\"",
   "2026-12-21 21:50 משרד התחבורה דוחה בחצי שנה את כניסתה לתוקף של החקיקה בתחום החנייה בכחול לבן",
   "2026-12-22 00:07 כוויית: מערכות ההגנה האווירית הופעלו בעקבות מתקפת טילים על המדינה",
-  "2026-12-22 00:46 רוכב אופנוע בן 55 נפצע קשה בהתנגשות עם רכב סמוך לאלפי מנשה"
+  "2026-12-22 00:46 רוכב אופנוע בן 55 נפצע קשה בהתנגשות עם רכב סמוך לאלפי מנשה",
+  "2026-12-22 01:02 שר הביטחון ליברמן ימלא את מקום רה\"מ בזמן ביקורו בארה\"ב; השניים שוחחו בטלפון לפני ההמראה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -25519,8 +25520,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
