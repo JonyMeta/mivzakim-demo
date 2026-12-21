@@ -12504,7 +12504,8 @@
   "https://www.jpost.com/israel-news/article-918850",
   "https://www.jpost.com/israel-news/crime-in-israel/article-918852",
   "https://www.jpost.com/israel-news/article-918857",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918861"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918861",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918867"
  ],
  "globes": [
   "1001565252",
@@ -14852,7 +14853,8 @@
   "https://www.calcalist.co.il/local_news/article/bjikmwlwxg",
   "https://www.calcalist.co.il/conferences/article/hkz0zcrwql",
   "https://www.calcalist.co.il/conferences/article/hywvk5rwmg",
-  "https://www.calcalist.co.il/local_news/article/s1jz47stlwml"
+  "https://www.calcalist.co.il/local_news/article/s1jz47stlwml",
+  "https://www.calcalist.co.il/market/article/r14kvf8zqe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -25107,5 +25109,7 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
