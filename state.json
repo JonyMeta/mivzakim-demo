@@ -3614,7 +3614,8 @@
   "https://www.timesofisrael.com/liveblog_entry/knesset-speaker-kahana-tells-lawmakers-to-calm-tensions-in-israeli-society-not-stoke-them/",
   "https://www.timesofisrael.com/liveblog_entry/liberman-discusses-defense-ties-with-visiting-cypriot-fm-stresses-need-to-disarm-hamas-hezbollah/",
   "https://www.timesofisrael.com/liveblog_entry/idf-says-settlers-vandalized-militarys-heavy-engineering-equipment-in-the-west-bank/",
-  "https://www.timesofisrael.com/liveblog_entry/herzog-meets-nepal-fm-says-israel-takes-full-responsibility-for-erroneous-killing-of-4-un-peacekeepers/"
+  "https://www.timesofisrael.com/liveblog_entry/herzog-meets-nepal-fm-says-israel-takes-full-responsibility-for-erroneous-killing-of-4-un-peacekeepers/",
+  "https://www.timesofisrael.com/liveblog_entry/five-arrested-in-kiryat-arba-settlement-following-attack-on-arab-workers/"
  ],
  "maariv": [
   "1393456",
@@ -12620,7 +12621,8 @@
   "https://www.jpost.com/israel-news/defense-news/article-918885",
   "https://www.jpost.com/israel-news/article-918866",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918891",
-  "https://www.jpost.com/israel-news/article-918898"
+  "https://www.jpost.com/israel-news/article-918898",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918902"
  ],
  "globes": [
   "1001565252",
@@ -13523,7 +13525,8 @@
   "1001568342",
   "1001568212",
   "1001568346",
-  "1001568363"
+  "1001568363",
+  "1001568409"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -15004,7 +15007,8 @@
   "https://www.calcalist.co.il/calcalistech/article/hkvyf2l117e",
   "https://www.calcalist.co.il/local_news/article/bygu53uz7l",
   "https://www.calcalist.co.il/market/article/rkcd7iuz7l",
-  "https://www.calcalist.co.il/local_news/article/hyewb68wmg"
+  "https://www.calcalist.co.il/local_news/article/hyewb68wmg",
+  "https://www.calcalist.co.il/world_news/article/sj11i4pibqg"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -18659,9 +18663,6 @@
   "https://www.wattan.net/ar/news/504807.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285397",
-  "https://alquds.com/ar/posts/285400",
-  "https://alquds.com/ar/posts/285399",
   "https://alquds.com/ar/posts/285401",
   "https://alquds.com/ar/posts/285404",
   "https://alquds.com/ar/posts/285405",
@@ -21658,13 +21659,12 @@
   "https://alquds.com/ar/posts/530623",
   "https://alquds.com/ar/posts/530624",
   "https://alquds.com/ar/posts/530625",
-  "https://alquds.com/ar/posts/530629"
+  "https://alquds.com/ar/posts/530629",
+  "https://alquds.com/ar/posts/530630",
+  "https://alquds.com/ar/posts/530631",
+  "https://alquds.com/ar/posts/530632"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796550769",
-  "https://www.aljazeera.net/?t=1796557990",
-  "https://www.aljazeera.net/?t=1796553742",
-  "https://www.aljazeera.net/?t=1796549121",
   "https://www.aljazeera.net/?t=1796555557",
   "https://www.aljazeera.net/?t=1796185115",
   "https://www.aljazeera.net/?t=1796556104",
@@ -24660,7 +24660,11 @@
   "https://www.aljazeera.net/?t=1797862829",
   "https://www.aljazeera.net/?t=1797594687",
   "https://www.aljazeera.net/?t=1797865107",
-  "https://www.aljazeera.net/?t=1797865514"
+  "https://www.aljazeera.net/?t=1797865514",
+  "https://www.aljazeera.net/?t=1797842647",
+  "https://www.aljazeera.net/?t=1797858712",
+  "https://www.aljazeera.net/?t=1797865086",
+  "https://www.aljazeera.net/?t=1797865819"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -25168,7 +25172,8 @@
   "https://www.cnn.com/2026/12/20/middleeast/iran-gta-vi-ban-intl",
   "https://www.cnn.com/2026/12/20/middleeast/iran-car-bombing-assassination-intl",
   "https://www.cnn.com/2026/12/20/middleeast/two-killed-after-hezbollah-stages-largest-anti-government-rally-yet-in-beirut",
-  "https://www.cnn.com/2026/12/20/middleeast/lebanon-killed-hezbollah-beirut-intl"
+  "https://www.cnn.com/2026/12/20/middleeast/lebanon-killed-hezbollah-beirut-intl",
+  "https://www.cnn.com/2026/12/21/middleeast/eisenkot-trump-meeting-intl"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
@@ -25323,7 +25328,6 @@
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
  "_racha": {
-  "Calcalist: no pude leer la fuente": 1,
-  "Traducción: falló": 4
+  "Traducción: falló": 5
  }
 }
