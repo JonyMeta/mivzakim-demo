@@ -12420,7 +12420,8 @@
   "https://www.jpost.com/israel-news/article-918825",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918827",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918830",
-  "https://www.jpost.com/israel-news/article-918834"
+  "https://www.jpost.com/israel-news/article-918834",
+  "https://www.jpost.com/israel-news/article-918835"
  ],
  "globes": [
   "1001565252",
@@ -14718,7 +14719,8 @@
   "https://www.calcalist.co.il/local_news/article/bksci9bwql",
   "https://www.calcalist.co.il/calcalistech/article/syrlneiwml",
   "https://www.calcalist.co.il/market/article/s1oy8e8bxl",
-  "https://www.calcalist.co.il/local_news/article/hkauce8w7e"
+  "https://www.calcalist.co.il/local_news/article/hkauce8w7e",
+  "https://www.calcalist.co.il/market/article/s1pqxsuzml"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -15839,7 +15841,8 @@
   "2026-12-21 08:03 ח\"כ כ\"ץ מהליכוד: אנחנו נגד בעד ההפגנות - זו ממשלה שתלויה בח\"כים הערבים הקיצוניים ביותר",
   "2026-12-21 07:42 ח\"כ כ\"ץ מהליכוד: אנחנו נגד בעד ההפגנות - זו ממשלה שתלויה בח\"כים הערבים הקיצוניים ביותר",
   "2026-12-21 07:27 קוריאה הדרומית: לא התקיימו שיחות עם ארה\"ב על צמצום או הוצאת הכוחות האמריקניים מהמדינה",
-  "2026-12-21 07:42 ח\"כ כ\"ץ מהליכוד: אנחנו בעד ההפגנות - זו ממשלה שתלויה בח\"כים הערבים הקיצוניים ביותר"
+  "2026-12-21 07:42 ח\"כ כ\"ץ מהליכוד: אנחנו בעד ההפגנות - זו ממשלה שתלויה בח\"כים הערבים הקיצוניים ביותר",
+  "2026-12-21 08:28 דיווח: OpenAI עצרה ניסוי אחרי שסוכני AI חרגו ממשימותיהם"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -18233,14 +18236,6 @@
   "https://www.wattan.net/ar/news/504740.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285119",
-  "https://alquds.com/ar/posts/285121",
-  "https://alquds.com/ar/posts/285122",
-  "https://alquds.com/ar/posts/285139",
-  "https://alquds.com/ar/posts/285140",
-  "https://alquds.com/ar/posts/285141",
-  "https://alquds.com/ar/posts/285142",
-  "https://alquds.com/ar/posts/285143",
   "https://alquds.com/ar/posts/285144",
   "https://alquds.com/ar/posts/285145",
   "https://alquds.com/ar/posts/285149",
@@ -21232,7 +21227,15 @@
   "https://alquds.com/ar/posts/530383",
   "https://alquds.com/ar/posts/530384",
   "https://alquds.com/ar/posts/530385",
-  "https://alquds.com/ar/posts/530386"
+  "https://alquds.com/ar/posts/530386",
+  "https://alquds.com/ar/posts/530387",
+  "https://alquds.com/ar/posts/530388",
+  "https://alquds.com/ar/posts/530389",
+  "https://alquds.com/ar/posts/530390",
+  "https://alquds.com/ar/posts/530391",
+  "https://alquds.com/ar/posts/530392",
+  "https://alquds.com/ar/posts/530393",
+  "https://alquds.com/ar/posts/530394"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796496369",
