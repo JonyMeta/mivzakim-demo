@@ -2042,7 +2042,8 @@
   "https://www.ynet.co.il/news/article/bkuxvalwqe",
   "https://www.ynet.co.il/news/article/r1of96l117x",
   "https://www.ynet.co.il/news/article/s1avy0u117x",
-  "https://www.ynet.co.il/news/article/Sy00XMCUW7x"
+  "https://www.ynet.co.il/news/article/Sy00XMCUW7x",
+  "https://www.ynet.co.il/news/article/hyktza8zql"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3623,7 +3624,8 @@
   "https://www.timesofisrael.com/liveblog_entry/five-arrested-in-kiryat-arba-settlement-following-attack-on-arab-workers/",
   "https://www.timesofisrael.com/liveblog_entry/finance-ministry-raises-growth-outlook-for-israels-2026-2027-economy/",
   "https://www.timesofisrael.com/liveblog_entry/moroccos-king-mohammed-vi-writes-personal-letter-to-eisenkot-as-countries-upgrade-ties/",
-  "https://www.timesofisrael.com/liveblog_entry/at-least-300-cranes-at-hula-valley-nature-reserve-agmon-lake-park-die-of-bird-flu/"
+  "https://www.timesofisrael.com/liveblog_entry/at-least-300-cranes-at-hula-valley-nature-reserve-agmon-lake-park-die-of-bird-flu/",
+  "https://www.timesofisrael.com/liveblog_entry/us-state-department-imposes-visa-restrictions-on-4-members-of-uks-palestine-action/"
  ],
  "maariv": [
   "1393456",
@@ -5259,7 +5261,8 @@
   "1401077",
   "1401086",
   "1401087",
-  "1401089"
+  "1401089",
+  "1401092"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -8853,11 +8856,10 @@
   "https://www.haaretz.co.il/news/world/middle-east/2026-12-21/ty-article/.premium/000001a2-990e-df7e-afb3-df1e69160000",
   "https://www.haaretz.co.il/news/weather/2026-12-21/ty-article/.premium/000001a2-98e3-d8db-a7f3-99e36e620000",
   "https://www.haaretz.co.il/sport/other/2026-12-21/ty-article-magazine/.premium/000001a2-8f48-dbce-a3e2-ff6c2e180000",
-  "https://www.haaretz.co.il/news/world/middle-east/2026-12-21/ty-article/.premium/000001a2-9963-d4c9-a3ef-9d73a4a60000"
+  "https://www.haaretz.co.il/news/world/middle-east/2026-12-21/ty-article/.premium/000001a2-9963-d4c9-a3ef-9d73a4a60000",
+  "https://www.haaretz.co.il/news/world/europe/2026-12-21/ty-article/.premium/000001a2-9951-d8db-a7f3-99f154ae0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/business/real-estate/article/22019353",
-  "https://www.israelhayom.co.il/news/crime/article/22019242",
   "https://www.israelhayom.co.il/forreal/global/article/22019320",
   "https://www.israelhayom.co.il/business/real-estate/article/22019414",
   "https://www.israelhayom.co.il/news/trending-online/article/22019164",
@@ -11855,7 +11857,9 @@
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22113331",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22113329",
   "https://www.israelhayom.co.il/news/local/article/22113365",
-  "https://www.israelhayom.co.il/culture/tv/article/22113327"
+  "https://www.israelhayom.co.il/culture/tv/article/22113327",
+  "https://www.israelhayom.co.il/news/welfare/article/22113434",
+  "https://www.israelhayom.co.il/news/politics/article/22113453"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13544,7 +13548,8 @@
   "1001568363",
   "1001568409",
   "1001568414",
-  "1001568372"
+  "1001568372",
+  "1001568421"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -15029,7 +15034,7 @@
   "https://www.calcalist.co.il/world_news/article/sj11i4pibqg",
   "https://www.calcalist.co.il/calcalistech/article/by00v96uzxg"
  ],
- "_model": "gemini-3.1-flash-lite-preview",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -16187,7 +16192,8 @@
   "2026-12-21 17:13 צה\"ל: פורעים השחיתו כלי הנדסי צבאי ביהודה ושומרון אתמול, המשטרה פתחה בחקירה",
   "2026-12-21 17:15 בת 8 נהרגה מפגיעת אוטובוס בבית שמש; תינוקת נפצעה בינוני",
   "2026-12-21 17:28 מלך מרוקו במסר לרה\"מ איזנקוט: \"מקווה שהשבעתך תסמן יום חדש ביחסי המדינות\"",
-  "2026-12-21 18:12 דיווחים בעיראק: שני איראנים נהרגו בפיצוץ רכב שנסע בדרום המדינה"
+  "2026-12-21 18:12 דיווחים בעיראק: שני איראנים נהרגו בפיצוץ רכב שנסע בדרום המדינה",
+  "2026-12-21 18:22 איזנקוט על הפגישה הקרובה עם טראמפ: הנושא המרכזי - איראן; נעשה הכול כדי למנוע נשק גרעיני"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -18685,13 +18691,10 @@
   "https://www.wattan.net/ar/news/504805.html",
   "https://www.wattan.net/ar/news/504806.html",
   "https://www.wattan.net/ar/news/504807.html",
-  "https://www.wattan.net/ar/news/504808.html"
+  "https://www.wattan.net/ar/news/504808.html",
+  "https://www.wattan.net/ar/news/504811.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285429",
-  "https://alquds.com/ar/posts/285430",
-  "https://alquds.com/ar/posts/285431",
-  "https://alquds.com/ar/community/5211",
   "https://alquds.com/ar/posts/285437",
   "https://alquds.com/ar/posts/285438",
   "https://alquds.com/ar/posts/285443",
@@ -21687,10 +21690,13 @@
   "https://alquds.com/ar/posts/530662",
   "https://alquds.com/ar/posts/530663",
   "https://alquds.com/ar/posts/530664",
-  "https://alquds.com/ar/posts/530665"
+  "https://alquds.com/ar/posts/530665",
+  "https://alquds.com/ar/posts/530667",
+  "https://alquds.com/ar/posts/530668",
+  "https://alquds.com/ar/posts/530671",
+  "https://alquds.com/ar/posts/530670"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796561333",
   "https://www.aljazeera.net/?t=1796563493",
   "https://www.aljazeera.net/?t=1796562992",
   "https://www.aljazeera.net/?t=1796547904",
@@ -24689,7 +24695,8 @@
   "https://www.aljazeera.net/?p=10291816",
   "https://www.aljazeera.net/?t=1797834537",
   "https://www.aljazeera.net/?t=1797850270",
-  "https://www.aljazeera.net/?t=1797857411"
+  "https://www.aljazeera.net/?t=1797857411",
+  "https://www.aljazeera.net/?t=1797868458"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -25353,7 +25360,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {
-  "Traducción: falló": 1
- }
+ "_racha": {}
 }
