@@ -2023,7 +2023,9 @@
   "https://www.ynet.co.il/news/article/bjcrpol117x",
   "https://www.ynet.co.il/news/article/ry11kqslzxx",
   "https://www.ynet.co.il/news/article/r1fojolwmg",
-  "https://www.ynet.co.il/news/article/byyqpilbqx"
+  "https://www.ynet.co.il/news/article/byyqpilbqx",
+  "https://www.ynet.co.il/news/article/rkozkhuw7g",
+  "https://www.ynet.co.il/news/article/bkf11b3uwxx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3590,7 +3592,10 @@
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-claims-eisenkot-liberman-canceled-planned-major-strike-on-iran/",
   "https://www.timesofisrael.com/liveblog_entry/he-lies-as-easily-as-he-breathes-eisenkots-party-denies-netanyahus-claim-that-he-canceled-planned-attack-on-iran/",
   "https://www.timesofisrael.com/liveblog_entry/ben-gvir-claims-government-wants-to-shoot-children-murder-protesters/",
-  "https://www.timesofisrael.com/liveblog_entry/woman-who-allegedly-punched-police-officer-during-riot-breaking-her-tooth-released-to-house-arrest/"
+  "https://www.timesofisrael.com/liveblog_entry/woman-who-allegedly-punched-police-officer-during-riot-breaking-her-tooth-released-to-house-arrest/",
+  "https://www.timesofisrael.com/liveblog_entry/abbas-urges-government-to-declare-special-state-of-emergency-over-anti-arab-incitement/",
+  "https://www.timesofisrael.com/liveblog_entry/government-unanimously-approves-nitzan-alons-appointment-as-national-security-adviser/",
+  "https://www.timesofisrael.com/liveblog_entry/arrest-warrant-issued-for-lebanese-ex-pm-over-2020-beirut-port-blast-judicial-source/"
  ],
  "maariv": [
   "1393456",
@@ -13482,7 +13487,9 @@
   "1001568155",
   "1001568325",
   "1001568330",
-  "1001568345"
+  "1001568345",
+  "1001568323",
+  "1001568201"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -14951,7 +14958,8 @@
   "https://www.calcalist.co.il/market/article/h117mjuwxg",
   "https://www.calcalist.co.il/world_news/article/s19cci811qx",
   "https://www.calcalist.co.il/local_news/article/hj2jpju11me",
-  "https://www.calcalist.co.il/market/article/hjpf3jubqx"
+  "https://www.calcalist.co.il/market/article/hjpf3jubqx",
+  "https://www.calcalist.co.il/calcalistech/article/h12anf8z7x"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -17080,7 +17088,8 @@
   "https://www.sadanews.ps/business/363743.html",
   "https://www.sadanews.ps/news/363747.html",
   "https://www.sadanews.ps/news/363748.html",
-  "https://www.sadanews.ps/business/363755.html"
+  "https://www.sadanews.ps/business/363755.html",
+  "https://www.sadanews.ps/news/363766.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -25251,7 +25260,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {
-  "Traducción: falló": 1
- }
+ "_racha": {}
 }
