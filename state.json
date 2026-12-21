@@ -3541,7 +3541,8 @@
   "https://www.timesofisrael.com/liveblog_entry/3700-tons-of-military-equipment-including-helicopter-arrive-in-israel/",
   "https://www.timesofisrael.com/liveblog_entry/3-reported-killed-in-israeli-airstrike-on-gaza-city/",
   "https://www.timesofisrael.com/liveblog_entry/yair-golan-to-receive-highest-security-level-due-to-concrete-threats-of-assassination/",
-  "https://www.timesofisrael.com/liveblog_entry/lebanon-arrests-ex-army-chief-over-2020-beirut-port-blast/"
+  "https://www.timesofisrael.com/liveblog_entry/lebanon-arrests-ex-army-chief-over-2020-beirut-port-blast/",
+  "https://www.timesofisrael.com/liveblog_entry/french-fm-briefly-enters-gaza-becoming-first-foreign-minister-to-do-so-since-oct-7/"
  ],
  "maariv": [
   "1393456",
@@ -8692,8 +8693,6 @@
   "https://www.haaretz.co.il/riddles/2026-12-21/ty-article-static/000001a1-9bf8-de48-abb1-dff958440000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/22015493",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22015553",
   "https://www.israelhayom.co.il/business/article/22015578",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22015376",
   "https://www.israelhayom.co.il/lifestyle/design/article/22015426",
@@ -11691,7 +11690,9 @@
   "https://www.israelhayom.co.il/lifestyle/fashion/article/22108908",
   "https://www.israelhayom.co.il/forreal/localy/article/22108873",
   "https://www.israelhayom.co.il/culture/stage/article/22108994",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22108867"
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22108867",
+  "https://www.israelhayom.co.il/news/local/article/22109063",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22108891"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13338,7 +13339,8 @@
   "1001568295",
   "1001568294",
   "1001568298",
-  "1001568302"
+  "1001568302",
+  "1001568296"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -14776,7 +14778,7 @@
   "https://www.calcalist.co.il/style/article/rjpx0uibxg",
   "https://www.calcalist.co.il/market/article/b1bilwub7x"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -16857,7 +16859,8 @@
   "https://www.sadanews.ps/news/363562.html",
   "https://www.sadanews.ps/news/363598.html",
   "https://www.sadanews.ps/news/363606.html",
-  "https://www.sadanews.ps/news/363617.html"
+  "https://www.sadanews.ps/news/363617.html",
+  "https://www.sadanews.ps/news/363628.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -18328,14 +18331,10 @@
   "https://www.wattan.net/ar/news/504752.html",
   "https://www.wattan.net/ar/news/504753.html",
   "https://www.wattan.net/ar/news/504754.html",
-  "https://www.wattan.net/ar/news/504755.html"
+  "https://www.wattan.net/ar/news/504755.html",
+  "https://www.wattan.net/ar/news/504756.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5191",
-  "https://alquds.com/ar/posts/285186",
-  "https://alquds.com/ar/posts/285189",
-  "https://alquds.com/ar/posts/285190",
-  "https://alquds.com/ar/posts/285191",
   "https://alquds.com/ar/posts/285193",
   "https://alquds.com/ar/posts/285194",
   "https://alquds.com/ar/posts/285195",
@@ -21330,7 +21329,12 @@
   "https://alquds.com/ar/posts/530436",
   "https://alquds.com/ar/posts/530437",
   "https://alquds.com/ar/community/5456",
-  "https://alquds.com/ar/posts/530440"
+  "https://alquds.com/ar/posts/530440",
+  "https://alquds.com/ar/posts/530442",
+  "https://alquds.com/ar/posts/530443",
+  "https://alquds.com/ar/posts/530444",
+  "https://alquds.com/ar/posts/530446",
+  "https://alquds.com/ar/posts/530447"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796502163",
