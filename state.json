@@ -8869,7 +8869,8 @@
   "https://www.haaretz.co.il/news/world/middle-east/2026-12-21/ty-article/.premium/000001a2-9963-d4c9-a3ef-9d73a4a60000",
   "https://www.haaretz.co.il/news/world/europe/2026-12-21/ty-article/.premium/000001a2-9951-d8db-a7f3-99f154ae0000",
   "https://www.haaretz.co.il/news/politi/2026-12-21/ty-article/.premium/000001a2-992d-d4c9-a3ef-9d3decb50000",
-  "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/.premium/000001a2-9954-d3ee-a9eb-bb7563650000"
+  "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/.premium/000001a2-9954-d3ee-a9eb-bb7563650000",
+  "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/.premium/000001a2-9920-d3ee-a9eb-bb25c3810000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/travel/tourism-news/article/22019587",
@@ -13567,7 +13568,8 @@
   "1001568372",
   "1001568421",
   "1001568400",
-  "1001568386"
+  "1001568386",
+  "1001568354"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -15054,7 +15056,7 @@
   "https://www.calcalist.co.il/local_news/article/bk5qir8zxe",
   "https://www.calcalist.co.il/world_news/article/r1lqoplb7x"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -25385,5 +25387,7 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
