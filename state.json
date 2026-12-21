@@ -2068,7 +2068,8 @@
   "https://www.ynet.co.il/news/article/sjfz8wdwql",
   "https://www.ynet.co.il/news/article/hjazozd11xl",
   "https://www.ynet.co.il/news/article/hjga8bp11qx",
-  "https://www.ynet.co.il/news/article/ry11yygwwqe"
+  "https://www.ynet.co.il/news/article/ry11yygwwqe",
+  "https://www.ynet.co.il/news/article/hjpfmzvbxe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -18822,7 +18823,6 @@
   "https://www.wattan.net/ar/news/504828.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285576",
   "https://alquds.com/ar/posts/285577",
   "https://alquds.com/ar/community/5216",
   "https://alquds.com/ar/posts/285578",
@@ -21821,14 +21821,10 @@
   "https://alquds.com/ar/posts/530782",
   "https://alquds.com/ar/posts/530784",
   "https://alquds.com/ar/posts/530785",
-  "https://alquds.com/ar/community/5480"
+  "https://alquds.com/ar/community/5480",
+  "https://alquds.com/ar/posts/530787"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796571032",
-  "https://www.aljazeera.net/?t=1796578352",
-  "https://www.aljazeera.net/?t=1796576563",
-  "https://www.aljazeera.net/?t=1796571067",
-  "https://www.aljazeera.net/?t=1796559298",
   "https://www.aljazeera.net/?t=1796465299",
   "https://www.aljazeera.net/?t=1796571693",
   "https://www.aljazeera.net/?t=1796556103",
@@ -24823,7 +24819,12 @@
   "https://www.aljazeera.net/?t=1797880119",
   "https://www.aljazeera.net/?t=1797854749",
   "https://www.aljazeera.net/?t=1797731942",
-  "https://www.aljazeera.net/?t=1797872066"
+  "https://www.aljazeera.net/?t=1797872066",
+  "https://www.aljazeera.net/?t=1797877155",
+  "https://www.aljazeera.net/?t=1797886098",
+  "https://www.aljazeera.net/?t=1797885701",
+  "https://www.aljazeera.net/?t=1797883731",
+  "https://www.aljazeera.net/?t=1797884437"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -25495,5 +25496,7 @@
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
