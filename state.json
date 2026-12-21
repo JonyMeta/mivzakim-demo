@@ -21138,8 +21138,6 @@
   "https://alquds.com/ar/posts/530328"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796487195",
-  "https://www.aljazeera.net/?t=1796496931",
   "https://www.aljazeera.net/?t=1796497019",
   "https://www.aljazeera.net/?t=1796497040",
   "https://www.aljazeera.net/?t=1796492094",
@@ -24137,7 +24135,9 @@
   "https://www.aljazeera.net/?t=1797778548",
   "https://www.aljazeera.net/?t=1797809162",
   "https://www.aljazeera.net/?t=1797805030",
-  "https://www.aljazeera.net/?t=1797763025"
+  "https://www.aljazeera.net/?t=1797763025",
+  "https://www.aljazeera.net/?t=1797807020",
+  "https://www.aljazeera.net/?t=1797808409"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -24789,7 +24789,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
