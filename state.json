@@ -2061,7 +2061,9 @@
   "https://www.ynet.co.il/news/article/rj0y9ewz7g",
   "https://www.ynet.co.il/news/article/sy11otlwzqx",
   "https://www.ynet.co.il/news/article/b1gjrldbqx",
-  "https://www.ynet.co.il/news/article/b18og11w11xx"
+  "https://www.ynet.co.il/news/article/b18og11w11xx",
+  "https://www.ynet.co.il/news/article/hyem7wwwxg",
+  "https://www.ynet.co.il/news/article/byymvzwwmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -8917,7 +8919,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/.premium/000001a2-9a17-d8db-a7f3-9bf7063a0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22020879",
   "https://www.israelhayom.co.il/culture/tv/article/22020792",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22020299",
   "https://www.israelhayom.co.il/news/transportation/article/22020626",
@@ -11916,7 +11917,8 @@
   "https://www.israelhayom.co.il/news/politics/article/22114574",
   "https://www.israelhayom.co.il/business/article/22114546",
   "https://www.israelhayom.co.il/news/local/article/22114428",
-  "https://www.israelhayom.co.il/news/politics/article/22114563"
+  "https://www.israelhayom.co.il/news/politics/article/22114563",
+  "https://www.israelhayom.co.il/health/article/22114698"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -12707,7 +12709,8 @@
   "https://www.jpost.com/israel-news/article-918915",
   "https://www.jpost.com/israel-news/article-918918",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918917",
-  "https://www.jpost.com/israel-news/article-918919"
+  "https://www.jpost.com/israel-news/article-918919",
+  "https://www.jpost.com/israel-news/defense-news/article-918922"
  ],
  "globes": [
   "1001565252",
@@ -16280,7 +16283,8 @@
   "2026-12-21 19:02 בלשכת רה\"מ איזנקוט מעריכים: ביקור נוסף בארה\"ב יתקיים בשבועות הקרובים",
   "2026-12-21 20:32 גורמים במערכת הביטחון זועמים על נתניהו: \"יש נושאים שאמורים להישאר בחדרים הסגורים\"",
   "2026-12-21 20:33 לשכת איזנקוט נגד נתניהו: \"לא עצרנו היערכות לתקיפה, אלה משחקי תודעה\"",
-  "2026-12-21 21:04 לשכת נתניהו: ליברמן ידע על התקיפה שתוכננה באיראן, הרמטכ\"ל עדכן אותו"
+  "2026-12-21 21:04 לשכת נתניהו: ליברמן ידע על התקיפה שתוכננה באיראן, הרמטכ\"ל עדכן אותו",
+  "2026-12-21 21:50 משרד התחבורה הציע לבטל את \"חוק החניונים\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -18797,8 +18801,6 @@
   "https://www.wattan.net/ar/news/504827.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285546",
-  "https://alquds.com/ar/posts/285547",
   "https://alquds.com/ar/posts/285548",
   "https://alquds.com/ar/posts/285553",
   "https://alquds.com/ar/posts/285554",
@@ -21796,7 +21798,9 @@
   "https://alquds.com/ar/posts/530755",
   "https://alquds.com/ar/posts/530756",
   "https://alquds.com/ar/posts/530766",
-  "https://alquds.com/ar/posts/530767"
+  "https://alquds.com/ar/posts/530767",
+  "https://alquds.com/ar/community/5479",
+  "https://alquds.com/ar/posts/530769"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796572402",
@@ -25469,7 +25473,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
