@@ -5322,7 +5322,8 @@
   "1401137",
   "1401138",
   "1401148",
-  "1401153"
+  "1401153",
+  "1401163"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -21832,10 +21833,6 @@
   "https://alquds.com/ar/community/5481"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796556550",
-  "https://www.aljazeera.net/?t=1796570443",
-  "https://www.aljazeera.net/?t=1796550168",
-  "https://www.aljazeera.net/?t=1796579097",
   "https://www.aljazeera.net/?t=1796547723",
   "https://www.aljazeera.net/?t=1796576247",
   "https://www.aljazeera.net/?t=1796581605",
@@ -24831,7 +24828,11 @@
   "https://www.aljazeera.net/?t=1797875477",
   "https://www.aljazeera.net/?t=1797883232",
   "https://www.aljazeera.net/?t=1797770402",
-  "https://www.aljazeera.net/?t=1797880576"
+  "https://www.aljazeera.net/?t=1797880576",
+  "https://www.aljazeera.net/?t=1797856853",
+  "https://www.aljazeera.net/?t=1797889555",
+  "https://www.aljazeera.net/?t=1797880451",
+  "https://www.aljazeera.net/?t=1797878385"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -25504,7 +25505,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
