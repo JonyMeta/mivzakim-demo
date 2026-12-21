@@ -2047,7 +2047,8 @@
   "https://www.ynet.co.il/news/article/b1i511ribqe",
   "https://www.ynet.co.il/news/article/hyvro08zml",
   "https://www.ynet.co.il/news/article/hkcetcu117l",
-  "https://www.ynet.co.il/news/article/rkd2r0l11me"
+  "https://www.ynet.co.il/news/article/rkd2r0l11me",
+  "https://www.ynet.co.il/news/article/hkvfekvwxx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -15056,9 +15057,11 @@
   "https://www.calcalist.co.il/world_news/article/sj11i4pibqg",
   "https://www.calcalist.co.il/calcalistech/article/by00v96uzxg",
   "https://www.calcalist.co.il/local_news/article/bk5qir8zxe",
-  "https://www.calcalist.co.il/world_news/article/r1lqoplb7x"
+  "https://www.calcalist.co.il/world_news/article/r1lqoplb7x",
+  "https://www.calcalist.co.il/local_news/article/rkjsk1dbmg",
+  "https://www.calcalist.co.il/local_news/article/h1kg30izqg"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -18724,8 +18727,6 @@
   "https://www.wattan.net/ar/news/504814.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285465",
-  "https://alquds.com/ar/posts/285469",
   "https://alquds.com/ar/posts/285471",
   "https://alquds.com/ar/posts/285472",
   "https://alquds.com/ar/posts/285473",
@@ -21723,12 +21724,11 @@
   "https://alquds.com/ar/posts/530687",
   "https://alquds.com/ar/posts/530688",
   "https://alquds.com/ar/posts/530689",
-  "https://alquds.com/ar/posts/530690"
+  "https://alquds.com/ar/posts/530690",
+  "https://alquds.com/ar/posts/530691",
+  "https://alquds.com/ar/posts/530692"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796552350",
-  "https://www.aljazeera.net/?t=1796485975",
-  "https://www.aljazeera.net/?t=1796548089",
   "https://www.aljazeera.net/?t=1796565273",
   "https://www.aljazeera.net/?t=1796568710",
   "https://www.aljazeera.net/?t=1796561874",
@@ -24725,7 +24725,10 @@
   "https://www.aljazeera.net/?t=1797864722",
   "https://www.aljazeera.net/?t=1797871580",
   "https://www.aljazeera.net/?t=1797867188",
-  "https://www.aljazeera.net/?t=1797849918"
+  "https://www.aljazeera.net/?t=1797849918",
+  "https://www.aljazeera.net/?t=1797862097",
+  "https://www.aljazeera.net/?t=1797853552",
+  "https://www.aljazeera.net/?t=1797848224"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -25109,7 +25112,8 @@
   "https://www.axios.com/2026/12/13/trump-eisenkot-israel-mar-a-lago-iran",
   "https://www.axios.com/2026/12/16/iran-srivastava-negotiations-vance-bessent-trump",
   "https://www.axios.com/2026/12/19/trump-eisenkot-meeting-agenda",
-  "https://www.axios.com/2026/12/20/eisenkots-message-to-trump-first-meeting"
+  "https://www.axios.com/2026/12/20/eisenkots-message-to-trump-first-meeting",
+  "https://www.axios.com/2026/12/21/netanyahu-claims-ordered-iran-strike-eisenkot"
  ],
  "cnn": [
   "https://www.cnn.com/2026/11/30/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk",
@@ -25389,5 +25393,8 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
