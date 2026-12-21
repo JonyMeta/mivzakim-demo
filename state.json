@@ -15015,9 +15015,10 @@
   "https://www.calcalist.co.il/local_news/article/bygu53uz7l",
   "https://www.calcalist.co.il/market/article/rkcd7iuz7l",
   "https://www.calcalist.co.il/local_news/article/hyewb68wmg",
-  "https://www.calcalist.co.il/world_news/article/sj11i4pibqg"
+  "https://www.calcalist.co.il/world_news/article/sj11i4pibqg",
+  "https://www.calcalist.co.il/calcalistech/article/by00v96uzxg"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -18671,8 +18672,6 @@
   "https://www.wattan.net/ar/news/504807.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285408",
-  "https://alquds.com/ar/posts/285411",
   "https://alquds.com/ar/posts/285410",
   "https://alquds.com/ar/posts/285412",
   "https://alquds.com/ar/posts/285417",
@@ -21670,7 +21669,9 @@
   "https://alquds.com/ar/posts/530634",
   "https://alquds.com/ar/posts/530635",
   "https://alquds.com/ar/posts/530636",
-  "https://alquds.com/ar/posts/530637"
+  "https://alquds.com/ar/posts/530637",
+  "https://alquds.com/ar/posts/530638",
+  "https://alquds.com/ar/posts/530639"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796555557",
@@ -25335,7 +25336,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
