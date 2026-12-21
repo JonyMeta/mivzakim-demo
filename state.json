@@ -2008,7 +2008,8 @@
   "https://www.ynet.co.il/news/article/r1qyf00ibxg",
   "https://www.ynet.co.il/news/article/r1yw9di11ql",
   "https://www.ynet.co.il/news/article/r1lg2u811xe",
-  "https://www.ynet.co.il/news/article/skhbkkibmg"
+  "https://www.ynet.co.il/news/article/skhbkkibmg",
+  "https://www.ynet.co.il/news/article/hkrq5tizql"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3557,7 +3558,8 @@
   "https://www.timesofisrael.com/liveblog_entry/saudi-arabia-says-one-killed-two-wounded-in-houthi-attack-on-jazan-port/",
   "https://www.timesofisrael.com/liveblog_entry/ag-says-state-cannot-currently-legally-fund-yeshivas-where-students-do-not-enlist/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-speaks-with-egypts-sissi-stresses-joint-interest-in-disarming-hamas/",
-  "https://www.timesofisrael.com/liveblog_entry/lapid-taps-moroccan-native-meir-cohen-as-israels-first-ambassador-to-rabat/"
+  "https://www.timesofisrael.com/liveblog_entry/lapid-taps-moroccan-native-meir-cohen-as-israels-first-ambassador-to-rabat/",
+  "https://www.timesofisrael.com/liveblog_entry/israel-responds-to-french-fm-he-didnt-break-any-blockade-and-he-never-left-kerem-shalom-crossing/"
  ],
  "maariv": [
   "1393456",
@@ -5156,7 +5158,8 @@
   "1400934",
   "1400942",
   "1400949",
-  "1400953"
+  "1400953",
+  "1400956"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -14855,7 +14858,9 @@
   "https://www.calcalist.co.il/conferences/article/hkz0zcrwql",
   "https://www.calcalist.co.il/conferences/article/hywvk5rwmg",
   "https://www.calcalist.co.il/local_news/article/s1jz47stlwml",
-  "https://www.calcalist.co.il/market/article/r14kvf8zqe"
+  "https://www.calcalist.co.il/market/article/r14kvf8zqe",
+  "https://www.calcalistech.com/ctechnews/article/y3ughyry2",
+  "https://www.calcalist.co.il/calcalistech/article/sjzuytlwmx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -15995,7 +16000,8 @@
   "2026-12-21 07:46 פרנקי ואלי, סולן להקת \"ארבע העונות\", הלך לעולמו בגיל 92",
   "2026-12-21 12:53 זעם בישראל על שר החוץ הצרפתי: \"התנהג בגסות לקצינים כי לא אפשרו לו להיכנס לעזה\"",
   "2026-12-21 12:06 שר החוץ של צרפת ביקר בגבול עזה והכריז כי \"נשבר המצור\"",
-  "2026-12-21 12:59 13 מתוך 17 הערים הגדולות בישראל ירדו בדירוג החברתי-כלכלי, אף אחת לא עלתה"
+  "2026-12-21 12:59 13 מתוך 17 הערים הגדולות בישראל ירדו בדירוג החברתי-כלכלי, אף אחת לא עלתה",
+  "2026-12-21 13:15 דובר משמרות המהפכה איים: בקרוב נשבור את המצור האמריקני באמצעות מבצע מורכב ורב-ממדים"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -16958,7 +16964,8 @@
   "https://www.sadanews.ps/news/363666.html",
   "https://www.sadanews.ps/news/363677.html",
   "https://www.sadanews.ps/news/363688.html",
-  "https://www.sadanews.ps/news/363692.html"
+  "https://www.sadanews.ps/news/363692.html",
+  "https://www.sadanews.ps/news/363696.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -18447,12 +18454,11 @@
   "https://www.wattan.net/ar/news/504771.html",
   "https://www.wattan.net/ar/news/504775.html",
   "https://www.wattan.net/ar/news/504776.html",
-  "https://www.wattan.net/ar/news/504777.html"
+  "https://www.wattan.net/ar/news/504777.html",
+  "https://www.wattan.net/ar/news/504779.html",
+  "https://www.wattan.net/ar/news/504780.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285275",
-  "https://alquds.com/ar/posts/285276",
-  "https://alquds.com/ar/posts/285277",
   "https://alquds.com/ar/posts/285278",
   "https://alquds.com/ar/posts/285281",
   "https://alquds.com/ar/posts/285282",
@@ -21449,7 +21455,10 @@
   "https://alquds.com/ar/posts/530507",
   "https://alquds.com/ar/posts/530509",
   "https://alquds.com/ar/posts/530510",
-  "https://alquds.com/ar/posts/530511"
+  "https://alquds.com/ar/posts/530511",
+  "https://alquds.com/ar/posts/530513",
+  "https://alquds.com/ar/posts/530515",
+  "https://alquds.com/ar/posts/530516"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796543694",
@@ -25110,8 +25119,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2,
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
