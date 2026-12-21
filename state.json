@@ -2040,7 +2040,9 @@
   "https://www.ynet.co.il/news/article/rkuhsplzqg",
   "https://www.ynet.co.il/news/article/hjvfi6iwxx",
   "https://www.ynet.co.il/news/article/bkuxvalwqe",
-  "https://www.ynet.co.il/news/article/r1of96l117x"
+  "https://www.ynet.co.il/news/article/r1of96l117x",
+  "https://www.ynet.co.il/news/article/s1avy0u117x",
+  "https://www.ynet.co.il/news/article/Sy00XMCUW7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5254,7 +5256,10 @@
   "1401056",
   "1401070",
   "1401071",
-  "1401077"
+  "1401077",
+  "1401086",
+  "1401087",
+  "1401089"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -17164,7 +17169,8 @@
   "https://www.sadanews.ps/news/363778.html",
   "https://www.sadanews.ps/news/363782.html",
   "https://www.sadanews.ps/news/363786.html",
-  "https://www.sadanews.ps/articles/363790.html"
+  "https://www.sadanews.ps/articles/363790.html",
+  "https://www.sadanews.ps/articles/363794.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -24915,7 +24921,8 @@
   "https://www.iranintl.com/en/202612213671",
   "https://www.iranintl.com/en/202612212278",
   "https://www.iranintl.com/en/202612191780",
-  "https://www.iranintl.com/en/202612214690"
+  "https://www.iranintl.com/en/202612214690",
+  "https://www.iranintl.com/en/202612211238"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -25345,7 +25352,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {
-  "Traducción: falló": 2
- }
+ "_racha": {}
 }
