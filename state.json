@@ -2033,7 +2033,8 @@
   "https://www.ynet.co.il/news/article/hjjwfh8zqx",
   "https://www.ynet.co.il/news/article/s1hit3uz7g",
   "https://www.ynet.co.il/news/article/hjkesh8zme",
-  "https://www.ynet.co.il/news/article/rkikrhi11ml"
+  "https://www.ynet.co.il/news/article/rkikrhi11ml",
+  "https://www.ynet.co.il/news/article/bjxar3i11ql"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -14994,9 +14995,10 @@
   "https://www.calcalist.co.il/market/article/hyjhunlbmg",
   "https://www.calcalist.co.il/calcalistech/article/b1lxd38wxe",
   "https://www.calcalist.co.il/calcalistech/article/hkvyf2l117e",
-  "https://www.calcalist.co.il/local_news/article/bygu53uz7l"
+  "https://www.calcalist.co.il/local_news/article/bygu53uz7l",
+  "https://www.calcalist.co.il/market/article/rkcd7iuz7l"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3-flash-preview",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -18643,7 +18645,6 @@
   "https://www.wattan.net/ar/news/504806.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285382",
   "https://alquds.com/ar/posts/285383",
   "https://alquds.com/ar/posts/285386",
   "https://alquds.com/ar/posts/285388",
@@ -21642,7 +21643,8 @@
   "https://alquds.com/ar/posts/530606",
   "https://alquds.com/ar/posts/530612",
   "https://alquds.com/ar/posts/530613",
-  "https://alquds.com/ar/posts/530614"
+  "https://alquds.com/ar/posts/530614",
+  "https://alquds.com/ar/posts/530626"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796550202",
@@ -25306,6 +25308,6 @@
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
  "_racha": {
-  "Traducción: falló": 1
+  "Traducción: falló": 2
  }
 }
