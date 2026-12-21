@@ -2059,7 +2059,8 @@
   "https://www.ynet.co.il/news/article/rjktlgpwmg",
   "https://www.ynet.co.il/news/article/bjmgmlp11qg",
   "https://www.ynet.co.il/news/article/rj0y9ewz7g",
-  "https://www.ynet.co.il/news/article/sy11otlwzqx"
+  "https://www.ynet.co.il/news/article/sy11otlwzqx",
+  "https://www.ynet.co.il/news/article/b1gjrldbqx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5299,7 +5300,9 @@
   "1401110",
   "1401113",
   "1401119",
-  "1401127"
+  "1401127",
+  "1401137",
+  "1401138"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -15107,7 +15110,7 @@
   "https://www.calcalist.co.il/shopping/article/rjvzeevb7l",
   "https://www.calcalist.co.il/calcalistech/article/r1o8opi11xl"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -18784,13 +18787,11 @@
   "https://www.wattan.net/ar/news/504822.html",
   "https://www.wattan.net/ar/news/504823.html",
   "https://www.wattan.net/ar/news/504824.html",
-  "https://www.wattan.net/ar/news/504825.html"
+  "https://www.wattan.net/ar/news/504825.html",
+  "https://www.wattan.net/ar/news/504826.html",
+  "https://www.wattan.net/ar/news/504827.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285537",
-  "https://alquds.com/ar/posts/285538",
-  "https://alquds.com/ar/posts/285540",
-  "https://alquds.com/ar/posts/285541",
   "https://alquds.com/ar/posts/285543",
   "https://alquds.com/ar/posts/285545",
   "https://alquds.com/ar/posts/285546",
@@ -21786,7 +21787,11 @@
   "https://alquds.com/ar/posts/530748",
   "https://alquds.com/ar/posts/530749",
   "https://alquds.com/ar/posts/530750",
-  "https://alquds.com/ar/posts/530751"
+  "https://alquds.com/ar/posts/530751",
+  "https://alquds.com/ar/posts/530753",
+  "https://alquds.com/ar/posts/530754",
+  "https://alquds.com/ar/posts/530755",
+  "https://alquds.com/ar/posts/530756"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796565664",
@@ -25143,7 +25148,8 @@
   "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
   "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
   "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
-  "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html"
+  "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html",
+  "https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
