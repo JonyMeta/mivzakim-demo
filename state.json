@@ -5122,7 +5122,8 @@
   "1400853",
   "1400855",
   "1400859",
-  "1400868"
+  "1400868",
+  "1400870"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -8681,7 +8682,10 @@
   "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/000001a2-974d-d678-aff2-fffdf7590000",
   "https://www.haaretz.co.il/health/2026-12-20/ty-article/.premium/000001a2-940e-d5b3-a5af-955fa7680000",
   "https://www.haaretz.co.il/news/world/america/2026-12-21/ty-article/.premium/000001a2-977b-d92c-a9e3-dffbb8120000",
-  "https://www.haaretz.co.il/sport/world-soccer/2026-12-21/ty-article/000001a2-9792-df35-abb6-dffe2b220000"
+  "https://www.haaretz.co.il/sport/world-soccer/2026-12-21/ty-article/000001a2-9792-df35-abb6-dffe2b220000",
+  "https://www.haaretz.co.il/sport/other/2026-12-21/ty-article-magazine/.premium/000001a2-9338-deb3-adbe-d7fd13b60000",
+  "https://www.haaretz.co.il/blogs/taliherutisover/2026-12-21/ty-article/000001a2-8441-de8a-abe2-9c51a3f00000",
+  "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/000001a2-9744-dec8-afff-9fc7f3be0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/travel/aviation/article/22014711",
@@ -14760,7 +14764,10 @@
   "https://www.calcalist.co.il/local_news/article/bkst11lu117g",
   "https://www.calcalist.co.il/local_news/article/rkpfz88bml",
   "https://www.calcalist.co.il/local_news/article/hjuxq8uwxe",
-  "https://www.calcalist.co.il/local_news/article/s1pa8l8bxe"
+  "https://www.calcalist.co.il/local_news/article/s1pa8l8bxe",
+  "https://www.calcalist.co.il/local_news/article/sjlam8iwmx",
+  "https://www.calcalist.co.il/market/article/bka2yllwxx",
+  "https://www.calcalist.co.il/local_news/article/rydyjuizxl"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -15887,7 +15894,8 @@
   "2026-12-21 08:59 ח\"כ יצחק קרויזר מעוצמה יהודית הגיש הצעת אי אמון בממשלה - הראשונה בכנסת ה-26",
   "2026-12-21 09:29 לנוכח העלייה באיומים הממשיים לרצח: תוגברה האבטחה סביב השר לבט\"פ יאיר גולן",
   "2026-12-21 09:44 גבר כבן 60 נמצא ללא סימני חיים במגדל העמק",
-  "2026-12-21 09:45 שר החוץ הקפריסאי נחת בישראל, וייפגש עם שר החוץ לפיד ושר הביטחון ליברמן"
+  "2026-12-21 09:45 שר החוץ הקפריסאי נחת בישראל, וייפגש עם שר החוץ לפיד ושר הביטחון ליברמן",
+  "2026-12-21 10:05 השר גולן מקדם חקיקה שעשויה להחזיר את הרוגלות לשימוש המשטרה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -18305,7 +18313,8 @@
   "https://www.wattan.net/ar/news/504749.html",
   "https://www.wattan.net/ar/news/504750.html",
   "https://www.wattan.net/ar/news/504751.html",
-  "https://www.wattan.net/ar/news/504752.html"
+  "https://www.wattan.net/ar/news/504752.html",
+  "https://www.wattan.net/ar/news/504753.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/285171",
