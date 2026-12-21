@@ -13247,7 +13247,8 @@
   "1001568273",
   "1001568236",
   "1001568276",
-  "1001568277"
+  "1001568277",
+  "1001568278"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -18146,7 +18147,6 @@
   "https://www.wattan.net/ar/news/504728.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285090",
   "https://alquds.com/ar/community/5188",
   "https://alquds.com/ar/posts/285092",
   "https://alquds.com/ar/posts/285093",
@@ -21145,7 +21145,8 @@
   "https://alquds.com/ar/posts/530339",
   "https://alquds.com/ar/posts/530343",
   "https://alquds.com/ar/posts/530344",
-  "https://alquds.com/ar/posts/530348"
+  "https://alquds.com/ar/posts/530348",
+  "https://alquds.com/ar/posts/530350"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796492094",
@@ -24802,5 +24803,7 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
