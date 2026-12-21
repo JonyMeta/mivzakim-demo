@@ -5271,7 +5271,8 @@
   "1401086",
   "1401087",
   "1401089",
-  "1401092"
+  "1401092",
+  "1401103"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -8871,9 +8872,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/.premium/000001a2-9954-d3ee-a9eb-bb7563650000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/global/article/22019554",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22019589",
-  "https://www.israelhayom.co.il/news/local/article/22019471",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22019587",
   "https://www.israelhayom.co.il/lifestyle/fashion/article/22019258",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22018743",
@@ -11870,7 +11868,10 @@
   "https://www.israelhayom.co.il/lifestyle/fashion/article/22104567",
   "https://www.israelhayom.co.il/forreal/localy/article/22113616",
   "https://www.israelhayom.co.il/news/politics/article/22113739",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22113772"
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22113772",
+  "https://www.israelhayom.co.il/news/geopolitics/article/22113765",
+  "https://www.israelhayom.co.il/culture/films/article/22113813",
+  "https://www.israelhayom.co.il/news/politics/article/22113910"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15053,7 +15054,7 @@
   "https://www.calcalist.co.il/local_news/article/bk5qir8zxe",
   "https://www.calcalist.co.il/world_news/article/r1lqoplb7x"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -25384,8 +25385,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
