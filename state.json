@@ -3579,7 +3579,8 @@
   "https://www.timesofisrael.com/liveblog_entry/liberman-says-documents-recording-prove-netanyahu-approved-gaza-plans-he-now-denounces/",
   "https://www.timesofisrael.com/liveblog_entry/golan-netanyahu-putting-police-officers-lives-at-risk-liberman-backs-intifada-label/",
   "https://www.timesofisrael.com/liveblog_entry/macron-lands-in-lebanon-to-celebrate-christmas-with-french-peacekeepers/",
-  "https://www.timesofisrael.com/liveblog_entry/liberman-accuses-unifil-of-collaborating-with-hezbollah-rules-out-extending-mandate/"
+  "https://www.timesofisrael.com/liveblog_entry/liberman-accuses-unifil-of-collaborating-with-hezbollah-rules-out-extending-mandate/",
+  "https://www.timesofisrael.com/liveblog_entry/joint-lists-tibi-compares-attacks-on-arabs-to-pogroms-against-jews-in-russia/"
  ],
  "maariv": [
   "1393456",
@@ -8784,7 +8785,10 @@
   "https://www.haaretz.co.il/news/world/europe/2026-12-21/ty-article-magazine/.premium/000001a2-97bc-d678-aff2-fffcdf4b0000",
   "https://www.haaretz.co.il/gallery/art/2026-12-21/ty-article-magazine/.premium/000001a2-97a3-ddcb-adb3-f7b390e30000",
   "https://www.haaretz.co.il/sport/basketball/2026-12-21/ty-article/000001a2-987d-d3ee-a9eb-bb7de7740000",
-  "https://www.haaretz.co.il/news/politi/2026-12-21/ty-article/000001a2-988a-d9ec-afe7-d9fe56750000"
+  "https://www.haaretz.co.il/news/politi/2026-12-21/ty-article/000001a2-988a-d9ec-afe7-d9fe56750000",
+  "https://www.haaretz.co.il/news/politi/2026-12-21/ty-article/.premium/000001a2-988a-d9ec-afe7-d9fe56750000",
+  "https://www.haaretz.co.il/science/biology/2026-12-21/ty-article/.premium/000001a2-9834-d738-adb7-fe7ecb0b0000",
+  "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/.premium/000001a2-98ad-d8db-a7f3-99ed610e0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/horoscopes/capricorn/article/21992013",
@@ -13458,7 +13462,8 @@
   "1001568319",
   "1001568248",
   "1001568155",
-  "1001568325"
+  "1001568325",
+  "1001568330"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -14923,7 +14928,8 @@
   "https://www.calcalist.co.il/article/hysmx98117g",
   "https://www.calcalist.co.il/style/article/hk4jx5uzmg",
   "https://www.calcalist.co.il/market/article/r6i2r6ixw",
-  "https://www.calcalist.co.il/local_news/article/byfhvqlzqg"
+  "https://www.calcalist.co.il/local_news/article/byfhvqlzqg",
+  "https://www.calcalist.co.il/market/article/h117mjuwxg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -16068,7 +16074,8 @@
   "2026-12-21 13:32 מנהל בית החולים זיו: \"רופא מוסלמי אמר לי שהוא חושש לנסוע למרכז כי הוא חושש מציד ערבים\"",
   "2026-12-21 13:47 גבר כבן 70 נהרג בפיצוץ בבית פרטי במושב בית מרדכי בשפלה",
   "2026-12-21 13:53 ג'יי. קיי. רולינג תפרסם שני ספרים חדשים מסדרת הארי פוטר ב-2027",
-  "2026-12-21 14:25 ליברמן: \"מצאתי מזכר סודי שבו נתניהו מתחייב שכוח פלסטיני ייכנס לעזה ויתאמן במצרים\""
+  "2026-12-21 14:25 ליברמן: \"מצאתי מזכר סודי שבו נתניהו מתחייב שכוח פלסטיני ייכנס לעזה ויתאמן במצרים\"",
+  "2026-12-21 15:13 נתניהו בהצהרה: נערכנו לתקיפה באיראן, אך איזנקוט וליברמן ביטלו אותה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -17039,7 +17046,8 @@
   "https://www.sadanews.ps/news/363709.html",
   "https://www.sadanews.ps/news/363713.html",
   "https://www.sadanews.ps/news/363717.html",
-  "https://www.sadanews.ps/business/363721.html"
+  "https://www.sadanews.ps/business/363721.html",
+  "https://www.sadanews.ps/news/363739.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -18543,7 +18551,8 @@
   "https://www.wattan.net/ar/news/504793.html",
   "https://www.wattan.net/ar/news/504794.html",
   "https://www.wattan.net/ar/news/504796.html",
-  "https://www.wattan.net/ar/news/504797.html"
+  "https://www.wattan.net/ar/news/504797.html",
+  "https://www.wattan.net/ar/news/504799.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/285333",
@@ -21548,10 +21557,6 @@
   "https://alquds.com/ar/posts/530565"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796543422",
-  "https://www.aljazeera.net/?t=1796532391",
-  "https://www.aljazeera.net/?t=1796542973",
-  "https://www.aljazeera.net/?t=1796540052",
   "https://www.aljazeera.net/?t=1796544303",
   "https://www.aljazeera.net/?t=1796539305",
   "https://www.aljazeera.net/?t=1796551393",
@@ -24547,7 +24552,11 @@
   "https://www.aljazeera.net/?t=1797849989",
   "https://www.aljazeera.net/?t=1797844314",
   "https://www.aljazeera.net/?t=1797854490",
-  "https://www.aljazeera.net/?t=1797852148"
+  "https://www.aljazeera.net/?t=1797852148",
+  "https://www.aljazeera.net/?t=1797848000",
+  "https://www.aljazeera.net/?t=1797857367",
+  "https://www.aljazeera.net/?p=10290848",
+  "https://www.aljazeera.net/?t=1797845789"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -25207,7 +25216,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
