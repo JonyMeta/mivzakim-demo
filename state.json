@@ -8732,11 +8732,6 @@
   "https://www.haaretz.co.il/food/10-recipes/2026-12-21/ty-article-magazine/000001a2-97eb-df5c-a7af-d7ff2d0e0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/travel/israelisabroad/article/22016881",
-  "https://www.israelhayom.co.il/news/politics/article/22016837",
-  "https://www.israelhayom.co.il/news/transportation/article/22016976",
-  "https://www.israelhayom.co.il/news/world-news/other/article/22016950",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22016984",
   "https://www.israelhayom.co.il/news/defense/article/22016969",
   "https://www.israelhayom.co.il/news/local/article/22017060",
   "https://www.israelhayom.co.il/news/politics/article/22017084",
@@ -11731,7 +11726,12 @@
   "https://www.israelhayom.co.il/food/recommendations/article/22109834",
   "https://www.israelhayom.co.il/news/geopolitics/article/22110117",
   "https://www.israelhayom.co.il/lifestyle/wellness/article/22109929",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22110119"
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22110119",
+  "https://www.israelhayom.co.il/news/politics/article/21406467",
+  "https://www.israelhayom.co.il/travel/israelisabroad/article/22110218",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22110333",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22109290",
+  "https://www.israelhayom.co.il/news/municipal/article/22110167"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -14848,7 +14848,11 @@
   "https://www.calcalist.co.il/market/article/s1i1ov811qg",
   "https://www.calcalist.co.il/style/article/h1x11ltu11qe",
   "https://www.calcalist.co.il/local_news/article/bk0mooibqe",
-  "https://www.calcalist.co.il/style/article/r1kmmfubqe"
+  "https://www.calcalist.co.il/style/article/r1kmmfubqe",
+  "https://www.calcalist.co.il/local_news/article/bjikmwlwxg",
+  "https://www.calcalist.co.il/conferences/article/hkz0zcrwql",
+  "https://www.calcalist.co.il/conferences/article/hywvk5rwmg",
+  "https://www.calcalist.co.il/local_news/article/s1jz47stlwml"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -15986,7 +15990,9 @@
   "2026-12-21 12:06 שר החוץ של צרפת ביקר בגבול עזה והכריז כי \"נשבר המצור\", על אף שהסיוע ההומניטרי לא פסק",
   "2026-12-21 12:20 השר לשעבר מאיר כהן מונה לשגריר ישראל במרוקו",
   "2026-12-21 07:46 פרנקי ואלי, סולן להקת \"ארבע העונות\", הלך לעולמו בגיל 92",
-  "2026-12-21 12:53 זעם בישראל על שר החוץ הצרפתי: \"התנהג בגסות לקצינים כי לא אפשרו לו להיכנס לעזה\""
+  "2026-12-21 12:53 זעם בישראל על שר החוץ הצרפתי: \"התנהג בגסות לקצינים כי לא אפשרו לו להיכנס לעזה\"",
+  "2026-12-21 12:06 שר החוץ של צרפת ביקר בגבול עזה והכריז כי \"נשבר המצור\"",
+  "2026-12-21 12:59 13 מתוך 17 הערים הגדולות בישראל ירדו בדירוג החברתי-כלכלי, אף אחת לא עלתה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
