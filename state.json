@@ -2007,7 +2007,8 @@
   "https://www.ynet.co.il/news/article/hyw4vu8117x",
   "https://www.ynet.co.il/news/article/r1qyf00ibxg",
   "https://www.ynet.co.il/news/article/r1yw9di11ql",
-  "https://www.ynet.co.il/news/article/r1lg2u811xe"
+  "https://www.ynet.co.il/news/article/r1lg2u811xe",
+  "https://www.ynet.co.il/news/article/skhbkkibmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -8732,14 +8733,6 @@
   "https://www.haaretz.co.il/food/10-recipes/2026-12-21/ty-article-magazine/000001a2-97eb-df5c-a7af-d7ff2d0e0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/defense/article/22016969",
-  "https://www.israelhayom.co.il/news/local/article/22017060",
-  "https://www.israelhayom.co.il/news/politics/article/22017084",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22017138",
-  "https://www.israelhayom.co.il/culture/music/article/22016740",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22017181",
-  "https://www.israelhayom.co.il/forreal/15_minutes/article/22017177",
-  "https://www.israelhayom.co.il/lifestyle/relationship/article/22017179",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22017130",
   "https://www.israelhayom.co.il/weather/article/22017270",
   "https://www.israelhayom.co.il/news/politics/article/22017022",
@@ -11731,7 +11724,15 @@
   "https://www.israelhayom.co.il/travel/israelisabroad/article/22110218",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22110333",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22109290",
-  "https://www.israelhayom.co.il/news/municipal/article/22110167"
+  "https://www.israelhayom.co.il/news/municipal/article/22110167",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22110478",
+  "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22110264",
+  "https://www.israelhayom.co.il/forreal/localy/article/22110505",
+  "https://www.israelhayom.co.il/sport/other-sports/article/22110524",
+  "https://www.israelhayom.co.il/food/recommendations/article/22110419",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22109823",
+  "https://www.israelhayom.co.il/news/local/article/22110458",
+  "https://www.israelhayom.co.il/forreal/localy/article/22110408"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -18449,10 +18450,6 @@
   "https://www.wattan.net/ar/news/504777.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285271",
-  "https://alquds.com/ar/posts/285272",
-  "https://alquds.com/ar/posts/285273",
-  "https://alquds.com/ar/posts/285274",
   "https://alquds.com/ar/posts/285275",
   "https://alquds.com/ar/posts/285276",
   "https://alquds.com/ar/posts/285277",
@@ -21448,11 +21445,13 @@
   "https://alquds.com/ar/posts/530498",
   "https://alquds.com/ar/posts/530500",
   "https://alquds.com/ar/posts/530502",
-  "https://alquds.com/ar/posts/530503"
+  "https://alquds.com/ar/posts/530503",
+  "https://alquds.com/ar/posts/530507",
+  "https://alquds.com/ar/posts/530509",
+  "https://alquds.com/ar/posts/530510",
+  "https://alquds.com/ar/posts/530511"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796543220",
-  "https://www.aljazeera.net/?t=1796328361",
   "https://www.aljazeera.net/?t=1796543694",
   "https://www.aljazeera.net/?t=1796541200",
   "https://www.aljazeera.net/?t=1796544246",
@@ -24450,7 +24449,9 @@
   "https://www.aljazeera.net/?t=1797842722",
   "https://www.aljazeera.net/?t=1797848281",
   "https://www.aljazeera.net/?t=1797839623",
-  "https://www.aljazeera.net/?t=1797848893"
+  "https://www.aljazeera.net/?t=1797848893",
+  "https://www.aljazeera.net/?t=1797774980",
+  "https://www.aljazeera.net/?t=1797843281"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -25110,6 +25111,7 @@
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2,
+  "Calcalist: no pude leer la fuente": 1
  }
 }
