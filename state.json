@@ -14735,7 +14735,9 @@
   "https://www.calcalist.co.il/market/article/s1pqxsuzml",
   "https://www.calcalist.co.il/world_news/article/bjobkrlb7g",
   "https://www.calcalist.co.il/market/article/s1hg00hubxx",
-  "https://www.calcalist.co.il/local_news/article/bkst11lu117g"
+  "https://www.calcalist.co.il/local_news/article/bkst11lu117g",
+  "https://www.calcalist.co.il/local_news/article/rkpfz88bml",
+  "https://www.calcalist.co.il/local_news/article/hjuxq8uwxe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -18269,8 +18271,6 @@
   "https://www.wattan.net/ar/news/504744.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285162",
-  "https://alquds.com/ar/posts/285163",
   "https://alquds.com/ar/posts/285164",
   "https://alquds.com/ar/posts/285165",
   "https://alquds.com/ar/posts/285166",
@@ -21268,7 +21268,9 @@
   "https://alquds.com/ar/posts/530410",
   "https://alquds.com/ar/posts/530411",
   "https://alquds.com/ar/posts/530413",
-  "https://alquds.com/ar/posts/530416"
+  "https://alquds.com/ar/posts/530416",
+  "https://alquds.com/ar/posts/530419",
+  "https://alquds.com/ar/posts/530420"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796504680",
@@ -24926,5 +24928,7 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
