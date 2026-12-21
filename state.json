@@ -8715,9 +8715,6 @@
   "https://www.haaretz.co.il/news/world/europe/2026-12-21/ty-article/.premium/000001a2-97ad-dec8-afff-9fefb43f0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/local/article/22016251",
-  "https://www.israelhayom.co.il/tech/animals/article/22016077",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22016194",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22016262",
   "https://www.israelhayom.co.il/forreal/localy/article/21981122",
   "https://www.israelhayom.co.il/news/local/article/22016387",
@@ -11714,7 +11711,10 @@
   "https://www.israelhayom.co.il/news/defense/article/22109577",
   "https://www.israelhayom.co.il/business/real-estate/article/22104957",
   "https://www.israelhayom.co.il/forreal/paparazzi/article/22109605",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22109069"
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22109069",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22109665",
+  "https://www.israelhayom.co.il/news/article/22108707",
+  "https://www.israelhayom.co.il/news/politics/article/21419788"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -12484,7 +12484,8 @@
   "https://www.jpost.com/israel-news/article-918843",
   "https://www.jpost.com/israel-news/article-918844",
   "https://www.jpost.com/israel-news/culture/article-918848",
-  "https://www.jpost.com/israel-news/article-918850"
+  "https://www.jpost.com/israel-news/article-918850",
+  "https://www.jpost.com/israel-news/crime-in-israel/article-918852"
  ],
  "globes": [
   "1001565252",
@@ -14812,7 +14813,9 @@
   "https://www.calcalist.co.il/local_news/article/hkuwqpizql",
   "https://www.calcalist.co.il/article/s11w6vibxe",
   "https://www.calcalist.co.il/local_news/article/ry8711uu11xe",
-  "https://www.calcalist.co.il/market/article/hyqtfo8bxx"
+  "https://www.calcalist.co.il/market/article/hyqtfo8bxx",
+  "https://www.calcalist.co.il/conferences/article/hy511o8ibmg",
+  "https://www.calcalist.co.il/calcalistech/article/hy0cjolzqg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -15945,7 +15948,8 @@
   "2026-12-21 10:05 השר גולן מקדם חקיקה שתחזיר את הרוגלות לשימוש המשטרה",
   "2026-12-21 10:45 נתניהו ימסור הצהרה \"מדינית-ביטחונית\" בישיבת סיעת הליכוד",
   "2026-12-21 10:45 נתניהו: \"אמסור הצהרה מדינית-ביטחונית בישיבת סיעת הליכוד\"",
-  "2026-12-21 11:05 דיווחים בלבנון על תקיפה בנבטיה שבדרום המדינה"
+  "2026-12-21 11:05 דיווחים בלבנון על תקיפה בנבטיה שבדרום המדינה",
+  "2026-12-21 11:56 ראש הממשלה איזנקוט שוחח עם נשיא מצרים א-סיסי"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -16902,7 +16906,8 @@
   "https://www.sadanews.ps/news/363628.html",
   "https://www.sadanews.ps/business/363632.html",
   "https://www.sadanews.ps/news/363650.html",
-  "https://www.sadanews.ps/news/363654.html"
+  "https://www.sadanews.ps/news/363654.html",
+  "https://www.sadanews.ps/news/363658.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -18384,7 +18389,8 @@
   "https://www.wattan.net/ar/news/504764.html",
   "https://www.wattan.net/ar/news/504765.html",
   "https://www.wattan.net/ar/news/504766.html",
-  "https://www.wattan.net/ar/news/504767.html"
+  "https://www.wattan.net/ar/news/504767.html",
+  "https://www.wattan.net/ar/news/504768.html"
  ],
  "alquds": [
   "https://alquds.com/ar/community/5198",
@@ -21389,11 +21395,6 @@
   "https://alquds.com/ar/posts/530477"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796358483",
-  "https://www.aljazeera.net/?t=1796521013",
-  "https://www.aljazeera.net/?t=1796537976",
-  "https://www.aljazeera.net/?t=1796288459",
-  "https://www.aljazeera.net/?t=1796485054",
   "https://www.aljazeera.net/?t=1796461235",
   "https://www.aljazeera.net/?t=1796531227",
   "https://www.aljazeera.net/?t=1796539109",
@@ -24388,7 +24389,12 @@
   "https://www.aljazeera.net/?t=1797837348",
   "https://www.aljazeera.net/?t=1797831782",
   "https://www.aljazeera.net/?t=1797843491",
-  "https://www.aljazeera.net/?t=1797829905"
+  "https://www.aljazeera.net/?t=1797829905",
+  "https://www.aljazeera.net/?t=1797841074",
+  "https://www.aljazeera.net/?t=1797841395",
+  "https://www.aljazeera.net/?t=1797845729",
+  "https://www.aljazeera.net/?t=1797845686",
+  "https://www.aljazeera.net/?t=1797846051"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
