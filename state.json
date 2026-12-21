@@ -3548,7 +3548,8 @@
   "https://www.timesofisrael.com/liveblog_entry/yair-golan-to-receive-highest-security-level-due-to-concrete-threats-of-assassination/",
   "https://www.timesofisrael.com/liveblog_entry/lebanon-arrests-ex-army-chief-over-2020-beirut-port-blast/",
   "https://www.timesofisrael.com/liveblog_entry/french-fm-briefly-enters-gaza-becoming-first-foreign-minister-to-do-so-since-oct-7/",
-  "https://www.timesofisrael.com/liveblog_entry/saudi-arabia-says-one-killed-two-wounded-in-houthi-attack-on-jazan-port/"
+  "https://www.timesofisrael.com/liveblog_entry/saudi-arabia-says-one-killed-two-wounded-in-houthi-attack-on-jazan-port/",
+  "https://www.timesofisrael.com/liveblog_entry/ag-says-state-cannot-currently-legally-fund-yeshivas-where-students-do-not-enlist/"
  ],
  "maariv": [
   "1393456",
@@ -14802,7 +14803,8 @@
   "https://www.calcalist.co.il/market/article/b1bilwub7x",
   "https://www.calcalist.co.il/calcalistech/article/ryhodwlzqx",
   "https://www.calcalist.co.il/local_news/article/hkuwqpizql",
-  "https://www.calcalist.co.il/article/s11w6vibxe"
+  "https://www.calcalist.co.il/article/s11w6vibxe",
+  "https://www.calcalist.co.il/local_news/article/ry8711uu11xe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -18373,8 +18375,6 @@
   "https://www.wattan.net/ar/news/504764.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285224",
-  "https://alquds.com/ar/posts/285222",
   "https://alquds.com/ar/community/5197",
   "https://alquds.com/ar/posts/285236",
   "https://alquds.com/ar/community/5198",
@@ -21372,7 +21372,9 @@
   "https://alquds.com/ar/posts/530467",
   "https://alquds.com/ar/posts/530469",
   "https://alquds.com/ar/posts/530470",
-  "https://alquds.com/ar/posts/530471"
+  "https://alquds.com/ar/posts/530471",
+  "https://alquds.com/ar/posts/530473",
+  "https://alquds.com/ar/posts/530475"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796358483",
