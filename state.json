@@ -3587,7 +3587,9 @@
   "https://www.timesofisrael.com/liveblog_entry/joint-lists-tibi-compares-attacks-on-arabs-to-pogroms-against-jews-in-russia/",
   "https://www.timesofisrael.com/liveblog_entry/likud-mk-threatens-protests-will-reach-ags-home-warns-of-live-fire-and-civil-war/",
   "https://www.timesofisrael.com/liveblog_entry/committee-tasked-with-formulating-new-conscription-law-invites-submissions-from-public/",
-  "https://www.timesofisrael.com/liveblog_entry/netanyahu-claims-eisenkot-liberman-canceled-planned-major-strike-on-iran/"
+  "https://www.timesofisrael.com/liveblog_entry/netanyahu-claims-eisenkot-liberman-canceled-planned-major-strike-on-iran/",
+  "https://www.timesofisrael.com/liveblog_entry/he-lies-as-easily-as-he-breathes-eisenkots-party-denies-netanyahus-claim-that-he-canceled-planned-attack-on-iran/",
+  "https://www.timesofisrael.com/liveblog_entry/ben-gvir-claims-government-wants-to-shoot-children-murder-protesters/"
  ],
  "maariv": [
   "1393456",
@@ -5212,7 +5214,9 @@
   "1401019",
   "1401025",
   "1401027",
-  "1401036"
+  "1401036",
+  "1401044",
+  "1401047"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -14948,7 +14952,7 @@
   "https://www.calcalist.co.il/local_news/article/hj2jpju11me",
   "https://www.calcalist.co.il/market/article/hjpf3jubqx"
  ],
- "_model": "gemini-3.8-flash",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -16094,7 +16098,11 @@
   "2026-12-21 14:25 ליברמן: \"מצאתי מזכר סודי שבו נתניהו מתחייב שכוח פלסטיני ייכנס לעזה ויתאמן במצרים\"",
   "2026-12-21 15:13 נתניהו בהצהרה: נערכנו לתקיפה באיראן, אך איזנקוט וליברמן ביטלו אותה",
   "2026-12-21 15:34 ישר: \"נתניהו מפיץ שקרים כמו שהוא נושם, שום תקיפה לא בוטלה על ידי איזנקוט\"",
-  "2026-12-21 15:48 הממשלה אישרה את מינוי ניצן אלון לראש המל\"ל"
+  "2026-12-21 15:48 הממשלה אישרה את מינוי ניצן אלון לראש המל\"ל",
+  "2026-12-21 06:13 דיווח: איזנקוט צפוי לומר לטראמפ בפגישתם כי בכוונתו \"לבנות אמון ביניהם ולהיות גלוי איתו\"",
+  "2026-12-21 07:27 קוריאה הדרומית: לא התקיימו שיחות עם ארה\"ב על צמצום או הוצאת הכוחות האמריקנים מהמדינה",
+  "2026-12-21 15:53 סמוטריץ': \"פולקמן הודה שרע\"ם והרשימה המשותפת נספרות בקואליציה\"",
+  "2026-12-21 15:56 שר החוץ לפיד נפגש עם מלדנוב ובלייר: \"יש לפעול לפירוק חמאס מנשקו מהר ככל הניתן\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -18579,8 +18587,6 @@
   "https://www.wattan.net/ar/news/504800.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285361",
-  "https://alquds.com/ar/posts/285362",
   "https://alquds.com/ar/posts/285363",
   "https://alquds.com/ar/posts/285364",
   "https://alquds.com/ar/posts/285365",
@@ -21578,7 +21584,9 @@
   "https://alquds.com/ar/community/5459",
   "https://alquds.com/ar/posts/530586",
   "https://alquds.com/ar/posts/530587",
-  "https://alquds.com/ar/posts/530588"
+  "https://alquds.com/ar/posts/530588",
+  "https://alquds.com/ar/posts/530589",
+  "https://alquds.com/ar/posts/530590"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796034807",
@@ -25241,7 +25249,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
