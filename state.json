@@ -2039,7 +2039,8 @@
   "https://www.ynet.co.il/news/article/sjfpqp8117e",
   "https://www.ynet.co.il/news/article/rkuhsplzqg",
   "https://www.ynet.co.il/news/article/hjvfi6iwxx",
-  "https://www.ynet.co.il/news/article/bkuxvalwqe"
+  "https://www.ynet.co.il/news/article/bkuxvalwqe",
+  "https://www.ynet.co.il/news/article/r1of96l117x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -8847,14 +8848,6 @@
   "https://www.haaretz.co.il/news/world/middle-east/2026-12-21/ty-article/.premium/000001a2-990e-df7e-afb3-df1e69160000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/lifestyle/article/22018747",
-  "https://www.israelhayom.co.il/business/consumers/article/22018497",
-  "https://www.israelhayom.co.il/lifestyle/relationship/article/22018881",
-  "https://www.israelhayom.co.il/news/education/article/22018639",
-  "https://www.israelhayom.co.il/forreal/localy/article/22018820",
-  "https://www.israelhayom.co.il/forreal/localy/article/22018904",
-  "https://www.israelhayom.co.il/news/defense/article/22018921",
-  "https://www.israelhayom.co.il/culture/tv/article/22018929",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22018779",
   "https://www.israelhayom.co.il/forreal/localy/article/22019043",
   "https://www.israelhayom.co.il/forreal/localy/article/22019032",
@@ -11846,7 +11839,15 @@
   "https://www.israelhayom.co.il/travel/tourism-news/article/22112645",
   "https://www.israelhayom.co.il/sport/opinions-sport/article/22112616",
   "https://www.israelhayom.co.il/forreal/localy/article/22112648",
-  "https://www.israelhayom.co.il/lifestyle/relationship/article/22112922"
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22112922",
+  "https://www.israelhayom.co.il/food/new-products/article/22112499",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22112838",
+  "https://www.israelhayom.co.il/news/geopolitics/article/22112914",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22113006",
+  "https://www.israelhayom.co.il/business/consumers/article/22113040",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22113083",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22113081",
+  "https://www.israelhayom.co.il/news/local/article/22113022"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -12628,7 +12629,8 @@
   "https://www.jpost.com/israel-news/article-918866",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918891",
   "https://www.jpost.com/israel-news/article-918898",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918902"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918902",
+  "https://www.jpost.com/israel-news/defense-news/article-918900"
  ],
  "globes": [
   "1001565252",
@@ -15018,7 +15020,7 @@
   "https://www.calcalist.co.il/world_news/article/sj11i4pibqg",
   "https://www.calcalist.co.il/calcalistech/article/by00v96uzxg"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -17156,7 +17158,9 @@
   "https://www.sadanews.ps/news/363770.html",
   "https://www.sadanews.ps/news/363774.html",
   "https://www.sadanews.ps/news/363778.html",
-  "https://www.sadanews.ps/news/363782.html"
+  "https://www.sadanews.ps/news/363782.html",
+  "https://www.sadanews.ps/news/363786.html",
+  "https://www.sadanews.ps/articles/363790.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -18669,7 +18673,8 @@
   "https://www.wattan.net/ar/news/504804.html",
   "https://www.wattan.net/ar/news/504805.html",
   "https://www.wattan.net/ar/news/504806.html",
-  "https://www.wattan.net/ar/news/504807.html"
+  "https://www.wattan.net/ar/news/504807.html",
+  "https://www.wattan.net/ar/news/504808.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/285410",
@@ -25336,7 +25341,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {
-  "Traducción: falló": 1
- }
+ "_racha": {}
 }
