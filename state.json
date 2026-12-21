@@ -2002,7 +2002,9 @@
   "https://www.ynet.co.il/news/article/sk9lbwuwql",
   "https://www.ynet.co.il/news/article/rkgx00v8zme",
   "https://www.ynet.co.il/news/article/bytcdpl11qg",
-  "https://www.ynet.co.il/news/article/sygx9diwql"
+  "https://www.ynet.co.il/news/article/sygx9diwql",
+  "https://www.ynet.co.il/news/article/h1dqvu8zxe",
+  "https://www.ynet.co.il/news/article/hyw4vu8117x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5141,7 +5143,8 @@
   "1400901",
   "1400908",
   "1400911",
-  "1400915"
+  "1400915",
+  "1400919"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -12480,7 +12483,8 @@
   "https://www.jpost.com/israel-news/crime-in-israel/article-918842",
   "https://www.jpost.com/israel-news/article-918843",
   "https://www.jpost.com/israel-news/article-918844",
-  "https://www.jpost.com/israel-news/culture/article-918848"
+  "https://www.jpost.com/israel-news/culture/article-918848",
+  "https://www.jpost.com/israel-news/article-918850"
  ],
  "globes": [
   "1001565252",
@@ -13366,7 +13370,8 @@
   "1001568296",
   "1001568303",
   "1001568307",
-  "1001568204"
+  "1001568204",
+  "1001568313"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -14806,7 +14811,8 @@
   "https://www.calcalist.co.il/calcalistech/article/ryhodwlzqx",
   "https://www.calcalist.co.il/local_news/article/hkuwqpizql",
   "https://www.calcalist.co.il/article/s11w6vibxe",
-  "https://www.calcalist.co.il/local_news/article/ry8711uu11xe"
+  "https://www.calcalist.co.il/local_news/article/ry8711uu11xe",
+  "https://www.calcalist.co.il/market/article/hyqtfo8bxx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -16895,7 +16901,8 @@
   "https://www.sadanews.ps/news/363617.html",
   "https://www.sadanews.ps/news/363628.html",
   "https://www.sadanews.ps/business/363632.html",
-  "https://www.sadanews.ps/news/363650.html"
+  "https://www.sadanews.ps/news/363650.html",
+  "https://www.sadanews.ps/news/363654.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -18374,7 +18381,10 @@
   "https://www.wattan.net/ar/news/504761.html",
   "https://www.wattan.net/ar/news/504762.html",
   "https://www.wattan.net/ar/news/504763.html",
-  "https://www.wattan.net/ar/news/504764.html"
+  "https://www.wattan.net/ar/news/504764.html",
+  "https://www.wattan.net/ar/news/504765.html",
+  "https://www.wattan.net/ar/news/504766.html",
+  "https://www.wattan.net/ar/news/504767.html"
  ],
  "alquds": [
   "https://alquds.com/ar/community/5198",
