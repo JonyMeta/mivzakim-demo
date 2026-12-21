@@ -2018,7 +2018,8 @@
   "https://www.ynet.co.il/news/article/sju1s5811xl",
   "https://www.ynet.co.il/news/article/rkurt9lw7l",
   "https://www.ynet.co.il/news/article/b1k2bjiwql",
-  "https://www.ynet.co.il/news/article/hyxbxolbqe"
+  "https://www.ynet.co.il/news/article/hyxbxolbqe",
+  "https://www.ynet.co.il/news/article/hjisejlbqe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3577,7 +3578,8 @@
   "https://www.timesofisrael.com/liveblog_entry/bank-of-israel-grants-bank-esh-israel-approval-to-become-countrys-second-digital-bank/",
   "https://www.timesofisrael.com/liveblog_entry/liberman-says-documents-recording-prove-netanyahu-approved-gaza-plans-he-now-denounces/",
   "https://www.timesofisrael.com/liveblog_entry/golan-netanyahu-putting-police-officers-lives-at-risk-liberman-backs-intifada-label/",
-  "https://www.timesofisrael.com/liveblog_entry/macron-lands-in-lebanon-to-celebrate-christmas-with-french-peacekeepers/"
+  "https://www.timesofisrael.com/liveblog_entry/macron-lands-in-lebanon-to-celebrate-christmas-with-french-peacekeepers/",
+  "https://www.timesofisrael.com/liveblog_entry/liberman-accuses-unifil-of-collaborating-with-hezbollah-rules-out-extending-mandate/"
  ],
  "maariv": [
   "1393456",
@@ -5199,7 +5201,9 @@
   "1401007",
   "1401013",
   "1401018",
-  "1401019"
+  "1401019",
+  "1401025",
+  "1401027"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -25203,5 +25207,7 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
