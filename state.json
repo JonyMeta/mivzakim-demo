@@ -3607,7 +3607,9 @@
   "https://www.timesofisrael.com/liveblog_entry/lapid-stresses-commitment-to-trumps-gaza-plan-need-to-disarm-hamas-in-meeting-with-board-of-peace-officials/",
   "https://www.timesofisrael.com/liveblog_entry/us-college-democrats-lean-toward-el-sayed-as-preferred-2028-presidential-nominee-poll/",
   "https://www.timesofisrael.com/liveblog_entry/defense-ministry-says-work-begun-on-new-east-jerusalem-court-complex-for-trying-oct-7-terrorists/",
-  "https://www.timesofisrael.com/liveblog_entry/knesset-speaker-kahana-tells-lawmakers-to-calm-tensions-in-israeli-society-not-stoke-them/"
+  "https://www.timesofisrael.com/liveblog_entry/knesset-speaker-kahana-tells-lawmakers-to-calm-tensions-in-israeli-society-not-stoke-them/",
+  "https://www.timesofisrael.com/liveblog_entry/liberman-discusses-defense-ties-with-visiting-cypriot-fm-stresses-need-to-disarm-hamas-hezbollah/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-says-settlers-vandalized-militarys-heavy-engineering-equipment-in-the-west-bank/"
  ],
  "maariv": [
   "1393456",
@@ -13512,7 +13514,8 @@
   "1001568201",
   "1001568342",
   "1001568212",
-  "1001568346"
+  "1001568346",
+  "1001568363"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -21642,7 +21645,6 @@
   "https://alquds.com/ar/posts/530614"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796556094",
   "https://www.aljazeera.net/?t=1796550202",
   "https://www.aljazeera.net/?t=1796558307",
   "https://www.aljazeera.net/?t=1796554730",
@@ -24641,7 +24643,8 @@
   "https://www.aljazeera.net/?t=1797860653",
   "https://www.aljazeera.net/?t=1797863765",
   "https://www.aljazeera.net/?t=1797863761",
-  "https://www.aljazeera.net/?t=1797858931"
+  "https://www.aljazeera.net/?t=1797858931",
+  "https://www.aljazeera.net/?t=1797854044"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -25302,5 +25305,7 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
