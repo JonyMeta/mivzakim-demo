@@ -8824,8 +8824,6 @@
   "https://www.haaretz.co.il/news/politi/2026-12-21/ty-article/000001a2-98d4-d8db-a7f3-99f51abf0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/22018184",
-  "https://www.israelhayom.co.il/news/politics/article/22018182",
   "https://www.israelhayom.co.il/news/politics/article/22018254",
   "https://www.israelhayom.co.il/news/politics/article/22018297",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22018303",
@@ -11823,7 +11821,9 @@
   "https://www.israelhayom.co.il/news/local/article/22112258",
   "https://www.israelhayom.co.il/news/politics/article/22111995",
   "https://www.israelhayom.co.il/mumlazim/article/22112400",
-  "https://www.israelhayom.co.il/mumlazim/article/22112397"
+  "https://www.israelhayom.co.il/mumlazim/article/22112397",
+  "https://www.israelhayom.co.il/mumlazim/article/22112408",
+  "https://www.israelhayom.co.il/sport/article/22112046"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16135,7 +16135,8 @@
   "2026-12-21 15:53 סמוטריץ': \"פולקמן הודה שרע\"ם והרשימה המשותפת נספרות בקואליציה\"",
   "2026-12-21 15:56 שר החוץ לפיד נפגש עם מלדנוב ובלייר: \"יש לפעול לפירוק חמאס מנשקו מהר ככל הניתן\"",
   "2026-12-21 10:18 אחרי 33 שנה: ציפי פינס פרשה מתפקידה כמנכ\"לית וכמנהלת האמנותית של תיאטרון בית ליסין",
-  "2026-12-21 16:26 שגרירות צרפת על סערת התנהלות שר החוץ בארו: \"כניסתו לעזה סמלית; בישראל הסכימו לכך מראש\""
+  "2026-12-21 16:26 שגרירות צרפת על סערת התנהלות שר החוץ בארו: \"כניסתו לעזה סמלית; בישראל הסכימו לכך מראש\"",
+  "2026-12-21 16:15 בת 8 נפצעה אנוש ותינוקת במצב בינוני מפגיעת אוטובוס בבית שמש"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -21628,15 +21629,6 @@
   "https://alquds.com/ar/posts/530605"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796550714",
-  "https://www.aljazeera.net/?t=1796548805",
-  "https://www.aljazeera.net/?t=1796546967",
-  "https://www.aljazeera.net/?t=1796552743",
-  "https://www.aljazeera.net/?t=1796547794",
-  "https://www.aljazeera.net/?t=1796552152",
-  "https://www.aljazeera.net/?t=1796554711",
-  "https://www.aljazeera.net/?t=1796551952",
-  "https://www.aljazeera.net/?t=1796557761",
   "https://www.aljazeera.net/?t=1796556094",
   "https://www.aljazeera.net/?t=1796550202",
   "https://www.aljazeera.net/?t=1796558307",
@@ -24627,7 +24619,16 @@
   "https://www.aljazeera.net/?t=1797847164",
   "https://www.aljazeera.net/?t=1797839424",
   "https://www.aljazeera.net/?t=1797840208",
-  "https://www.aljazeera.net/?t=1797819295"
+  "https://www.aljazeera.net/?t=1797819295",
+  "https://www.aljazeera.net/?t=1797852394",
+  "https://www.aljazeera.net/?t=1797862153",
+  "https://www.aljazeera.net/?t=1797854417",
+  "https://www.aljazeera.net/?t=1797850322",
+  "https://www.aljazeera.net/?t=1797851547",
+  "https://www.aljazeera.net/?t=1797860653",
+  "https://www.aljazeera.net/?t=1797863765",
+  "https://www.aljazeera.net/?t=1797863761",
+  "https://www.aljazeera.net/?t=1797858931"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -25289,8 +25290,6 @@
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 3,
-  "Israel Hayom: no pude leer la fuente": 1,
-  "Traducción: falló": 4
+  "Traducción: falló": 5
  }
 }
