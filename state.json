@@ -8660,17 +8660,10 @@
   "https://www.haaretz.co.il/gallery/music/2026-12-21/ty-article/.premium/00000192-4bca-dfda-ab92-6bef1b7d0000",
   "https://www.haaretz.co.il/news/world/america/2026-12-21/ty-article/.premium/000001a2-950c-d344-afb3-953d15c30000",
   "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-21/ty-article-review/.highlight/000001a2-95b9-db17-afa6-f5bd76850000",
-  "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/000001a2-974d-d678-aff2-fffdf7590000"
+  "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/000001a2-974d-d678-aff2-fffdf7590000",
+  "https://www.haaretz.co.il/health/2026-12-20/ty-article/.premium/000001a2-940e-d5b3-a5af-955fa7680000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22014617",
-  "https://www.israelhayom.co.il/forreal/localy/article/22014552",
-  "https://www.israelhayom.co.il/food/food-news/article/22014321",
-  "https://www.israelhayom.co.il/business/article/22014668",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22014540",
-  "https://www.israelhayom.co.il/culture/tv/article/22014518",
-  "https://www.israelhayom.co.il/forreal/localy/article/22014769",
-  "https://www.israelhayom.co.il/news/politics/article/22014721",
   "https://www.israelhayom.co.il/weather/article/22014863",
   "https://www.israelhayom.co.il/culture/tv/article/22014699",
   "https://www.israelhayom.co.il/lifestyle/design/article/22014847",
@@ -11662,7 +11655,15 @@
   "https://www.israelhayom.co.il/news/article/22108184",
   "https://www.israelhayom.co.il/news/politics/article/22108224",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22108196",
-  "https://www.israelhayom.co.il/culture/music/article/22108245"
+  "https://www.israelhayom.co.il/culture/music/article/22108245",
+  "https://www.israelhayom.co.il/news/local/article/21481328",
+  "https://www.israelhayom.co.il/news/politics/article/22108304",
+  "https://www.israelhayom.co.il/culture/music/article/22108352",
+  "https://www.israelhayom.co.il/forreal/localy/article/22108358",
+  "https://www.israelhayom.co.il/news/world-news/other/article/22080641",
+  "https://www.israelhayom.co.il/culture/tv/article/22108438",
+  "https://www.israelhayom.co.il/culture/tv/article/22108484",
+  "https://www.israelhayom.co.il/news/crime/article/22108497"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16797,7 +16798,8 @@
   "https://www.sadanews.ps/news/363519.html",
   "https://www.sadanews.ps/news/363523.html",
   "https://www.sadanews.ps/news/363527.html",
-  "https://www.sadanews.ps/news/363531.html"
+  "https://www.sadanews.ps/news/363531.html",
+  "https://www.sadanews.ps/news/363535.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -21260,8 +21262,6 @@
   "https://alquds.com/ar/community/5455"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796502273",
-  "https://www.aljazeera.net/?t=1796501671",
   "https://www.aljazeera.net/?t=1796504680",
   "https://www.aljazeera.net/?t=1796500031",
   "https://www.aljazeera.net/?t=1796498611",
@@ -24259,7 +24259,9 @@
   "https://www.aljazeera.net/?t=1797484180",
   "https://www.aljazeera.net/?t=1797833861",
   "https://www.aljazeera.net/?t=1797828770",
-  "https://www.aljazeera.net/?t=1797830100"
+  "https://www.aljazeera.net/?t=1797830100",
+  "https://www.aljazeera.net/?t=1797835308",
+  "https://www.aljazeera.net/?t=1797834364"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -24915,5 +24917,7 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
