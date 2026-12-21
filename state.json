@@ -1982,7 +1982,8 @@
   "https://www.ynet.co.il/news/article/rkmxlcbz7x",
   "https://www.ynet.co.il/news/article/h1ag1y8wmg",
   "https://www.ynet.co.il/news/article/rklwtxi11me",
-  "https://www.ynet.co.il/news/article/ry1134wuwqx"
+  "https://www.ynet.co.il/news/article/ry1134wuwqx",
+  "https://www.ynet.co.il/news/article/ry1111szlzmx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3519,7 +3520,8 @@
   "https://www.timesofisrael.com/liveblog_entry/bulk-carrier-strike-by-fire-in-hormuz-uk-maritime-agency-says/",
   "https://www.timesofisrael.com/liveblog_entry/saudis-say-houthis-attacked-pier-at-southern-port/",
   "https://www.timesofisrael.com/liveblog_entry/macron-to-visit-french-un-peacekeepers-in-lebanon-today-sources-say/",
-  "https://www.timesofisrael.com/liveblog_entry/white-house-schedule-shows-eisenkot-trump-meeting-to-be-held-at-5-p-m-local-time-in-florida/"
+  "https://www.timesofisrael.com/liveblog_entry/white-house-schedule-shows-eisenkot-trump-meeting-to-be-held-at-5-p-m-local-time-in-florida/",
+  "https://www.timesofisrael.com/liveblog_entry/rfk-may-back-vance-for-2028-us-presidential-run-report/"
  ],
  "maariv": [
   "1393456",
@@ -14655,7 +14657,7 @@
   "https://www.calcalist.co.il/local_news/article/rykcp3rbxl",
   "https://www.calcalist.co.il/calcalistech/article/b1jw8tcnsbml"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
