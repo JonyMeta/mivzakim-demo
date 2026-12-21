@@ -3666,7 +3666,8 @@
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-doubles-down-on-claim-that-liberman-overruled-order-to-attack-iran-upon-entering-defense-ministry/",
   "https://www.timesofisrael.com/liveblog_entry/liberman-says-netanyahu-gave-manifestly-illegal-order-to-idf-would-have-meant-the-killing-of-thousands-of-civilians-and-idf-soldiers-after-ex-pm-claims-his-plan-to-attack-iran-was-canceled/",
   "https://www.timesofisrael.com/liveblog_entry/two-minors-detained-for-disturbing-public-order-after-protest-near-golans-home/",
-  "https://www.timesofisrael.com/liveblog_entry/three-arrested-for-throwing-rocks-molotov-cocktail-at-jerusalem-anti-government-riot/"
+  "https://www.timesofisrael.com/liveblog_entry/three-arrested-for-throwing-rocks-molotov-cocktail-at-jerusalem-anti-government-riot/",
+  "https://www.timesofisrael.com/liveblog_entry/report-eisenkot-to-ask-trump-to-extend-us-military-aid-for-up-to-a-decade/"
  ],
  "maariv": [
   "1393456",
@@ -8923,7 +8924,8 @@
   "https://www.haaretz.co.il/news/world/asia/2026-12-21/ty-article/.premium/000001a2-99d1-d970-a5ae-fdffbc440000",
   "https://www.haaretz.co.il/news/law/2026-12-21/ty-article/.premium/000001a2-99d3-d4c9-a3ef-9dd303de0000",
   "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/.premium/000001a2-9a17-d8db-a7f3-9bf7063a0000",
-  "https://www.haaretz.co.il/news/world/america/2026-12-21/ty-article/.premium/000001a2-98de-dad8-adbf-b8dff8930000"
+  "https://www.haaretz.co.il/news/world/america/2026-12-21/ty-article/.premium/000001a2-98de-dad8-adbf-b8dff8930000",
+  "https://www.haaretz.co.il/sport/israel-soccer/2026-12-21/ty-article/000001a2-9a3a-d3ee-a9eb-bb3f35150000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/transportation/article/22020626",
@@ -15123,9 +15125,10 @@
   "https://www.calcalist.co.il/local_news/article/h1kg30izqg",
   "https://www.calcalist.co.il/local_news/article/b1fa8jvw7x",
   "https://www.calcalist.co.il/shopping/article/rjvzeevb7l",
-  "https://www.calcalist.co.il/calcalistech/article/r1o8opi11xl"
+  "https://www.calcalist.co.il/calcalistech/article/r1o8opi11xl",
+  "https://www.calcalist.co.il/market/article/hji00ozpwmg"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -21813,13 +21816,6 @@
   "https://alquds.com/ar/posts/530776"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796571372",
-  "https://www.aljazeera.net/?t=1796572917",
-  "https://www.aljazeera.net/?t=1796569632",
-  "https://www.aljazeera.net/?t=1796569290",
-  "https://www.aljazeera.net/?t=1796572132",
-  "https://www.aljazeera.net/?t=1796573309",
-  "https://www.aljazeera.net/?t=1796561283",
   "https://www.aljazeera.net/?t=1796560579",
   "https://www.aljazeera.net/?t=1796574299",
   "https://www.aljazeera.net/?t=1796574470",
@@ -24812,7 +24808,14 @@
   "https://www.aljazeera.net/?t=1797871775",
   "https://www.aljazeera.net/?t=1797878233",
   "https://www.aljazeera.net/?t=1797874708",
-  "https://www.aljazeera.net/?t=1797873473"
+  "https://www.aljazeera.net/?t=1797873473",
+  "https://www.aljazeera.net/?t=1797860110",
+  "https://www.aljazeera.net/?t=1797847272",
+  "https://www.aljazeera.net/?t=1797867710",
+  "https://www.aljazeera.net/?t=1797868573",
+  "https://www.aljazeera.net/?t=1797881407",
+  "https://www.aljazeera.net/?t=1797872220",
+  "https://www.aljazeera.net/?t=1797880119"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
