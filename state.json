@@ -8936,7 +8936,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/000001a2-9797-d678-aff2-ffffd0740000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22020991",
   "https://www.israelhayom.co.il/forreal/15_minutes/article/22021165",
   "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22018550",
   "https://www.israelhayom.co.il/business/consumers/article/22019552",
@@ -11935,7 +11934,8 @@
   "https://www.israelhayom.co.il/news/politics/article/22114801",
   "https://www.israelhayom.co.il/culture/tv/article/22114827",
   "https://www.israelhayom.co.il/opinions/article/22112092",
-  "https://www.israelhayom.co.il/opinions/article/22112184"
+  "https://www.israelhayom.co.il/opinions/article/22112184",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22114882"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -25498,5 +25498,7 @@
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
