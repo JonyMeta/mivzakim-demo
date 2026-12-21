@@ -8637,7 +8637,6 @@
   "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-21/ty-article/.highlight/000001a2-952e-d92c-a9e3-dfaf8a4c0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/business/consumers/article/22014214",
   "https://www.israelhayom.co.il/health/article/22014047",
   "https://www.israelhayom.co.il/food/food-news/article/22014164",
   "https://www.israelhayom.co.il/business/real-estate/article/22014159",
@@ -11636,7 +11635,8 @@
   "https://www.israelhayom.co.il/news/world-news/other/article/22107917",
   "https://www.israelhayom.co.il/news/local/article/22107924",
   "https://www.israelhayom.co.il/news/geopolitics/article/22107649",
-  "https://www.israelhayom.co.il/tech/article/22107943"
+  "https://www.israelhayom.co.il/tech/article/22107943",
+  "https://www.israelhayom.co.il/travel/travel-in-israel/article/22101366"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15802,7 +15802,8 @@
   "2026-12-20 23:54 היועמ\"שית: המדינה לא רשאית לממן לימודים לחייבי גיוס; המתווה שאושר - הסדרה היסטורית",
   "2026-12-21 00:11 המשטרה: 3 חשודים, בהם שני קטינים, נעצרו בהפגנה מול ביתו של השר לביטחון פנים יאיר גולן",
   "2026-12-21 00:52 עשרות מפגינים בכניסה למודיעין עילית, מספר חשודים הציתו פח וניסו לשבש את התנועה",
-  "2026-12-21 05:50 דיווחים ברצועה: שלושה הרוגים ומספר פצועים בתקיפה ישראלית בדרום העיר עזה"
+  "2026-12-21 05:50 דיווחים ברצועה: שלושה הרוגים ומספר פצועים בתקיפה ישראלית בדרום העיר עזה",
+  "2026-12-21 06:13 דיווח: ראש הממשלה איזנקוט צפוי לומר לטראמפ בפגישתם מחר כי בכוונתו להיות גלוי עמו"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -24836,7 +24837,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
