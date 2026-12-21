@@ -2046,7 +2046,8 @@
   "https://www.ynet.co.il/news/article/hyktza8zql",
   "https://www.ynet.co.il/news/article/b1i511ribqe",
   "https://www.ynet.co.il/news/article/hyvro08zml",
-  "https://www.ynet.co.il/news/article/hkcetcu117l"
+  "https://www.ynet.co.il/news/article/hkcetcu117l",
+  "https://www.ynet.co.il/news/article/rkd2r0l11me"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3634,7 +3635,8 @@
   "https://www.timesofisrael.com/liveblog_entry/reports-car-carrying-iraqi-militia-commander-several-iranians-hit-in-drone-strike-in-iraq/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-to-meet-trump-hegseth-tomorrow-pm-will-likely-return-to-us-in-coming-weeks-for-follow-up/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkots-office-there-was-no-attack-planned-against-iran-we-hope-netanyahu-doesnt-sabotage-us-visit/",
-  "https://www.timesofisrael.com/liveblog_entry/anti-government-protesters-blocking-traffic-at-entrance-to-jerusalem-police/"
+  "https://www.timesofisrael.com/liveblog_entry/anti-government-protesters-blocking-traffic-at-entrance-to-jerusalem-police/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-trump-meeting-will-focus-on-irans-nuclear-program-options-for-action-but-regime-cant-be-toppled-from-the-air-pms-office/"
  ],
  "maariv": [
   "1393456",
@@ -8873,10 +8875,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/.premium/000001a2-9920-d3ee-a9eb-bb25c3810000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22019587",
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/22019258",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22018743",
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22019702",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22019735",
   "https://www.israelhayom.co.il/business/consumers/article/22019640",
   "https://www.israelhayom.co.il/culture/tv/article/22019819",
@@ -11872,7 +11870,11 @@
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22113772",
   "https://www.israelhayom.co.il/news/geopolitics/article/22113765",
   "https://www.israelhayom.co.il/culture/films/article/22113813",
-  "https://www.israelhayom.co.il/news/politics/article/22113910"
+  "https://www.israelhayom.co.il/news/politics/article/22113910",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22113912",
+  "https://www.israelhayom.co.il/news/politics/article/22113897",
+  "https://www.israelhayom.co.il/news/local/article/22113904",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22113983"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -18722,7 +18724,6 @@
   "https://www.wattan.net/ar/news/504814.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285463",
   "https://alquds.com/ar/posts/285465",
   "https://alquds.com/ar/posts/285469",
   "https://alquds.com/ar/posts/285471",
@@ -21721,7 +21722,8 @@
   "https://alquds.com/ar/posts/530686",
   "https://alquds.com/ar/posts/530687",
   "https://alquds.com/ar/posts/530688",
-  "https://alquds.com/ar/posts/530689"
+  "https://alquds.com/ar/posts/530689",
+  "https://alquds.com/ar/posts/530690"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796552350",
@@ -25387,7 +25389,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
