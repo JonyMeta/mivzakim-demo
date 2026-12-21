@@ -8852,7 +8852,8 @@
   "https://www.haaretz.co.il/digital/podcast/2026-12-21/ty-article-podcast/000001a2-9904-d3ee-a9eb-bb2503210000",
   "https://www.haaretz.co.il/news/world/middle-east/2026-12-21/ty-article/.premium/000001a2-990e-df7e-afb3-df1e69160000",
   "https://www.haaretz.co.il/news/weather/2026-12-21/ty-article/.premium/000001a2-98e3-d8db-a7f3-99e36e620000",
-  "https://www.haaretz.co.il/sport/other/2026-12-21/ty-article-magazine/.premium/000001a2-8f48-dbce-a3e2-ff6c2e180000"
+  "https://www.haaretz.co.il/sport/other/2026-12-21/ty-article-magazine/.premium/000001a2-8f48-dbce-a3e2-ff6c2e180000",
+  "https://www.haaretz.co.il/news/world/middle-east/2026-12-21/ty-article/.premium/000001a2-9963-d4c9-a3ef-9d73a4a60000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/business/real-estate/article/22019353",
@@ -15028,7 +15029,7 @@
   "https://www.calcalist.co.il/world_news/article/sj11i4pibqg",
   "https://www.calcalist.co.il/calcalistech/article/by00v96uzxg"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -18687,11 +18688,6 @@
   "https://www.wattan.net/ar/news/504808.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285422",
-  "https://alquds.com/ar/posts/285424",
-  "https://alquds.com/ar/posts/285423",
-  "https://alquds.com/ar/posts/285425",
-  "https://alquds.com/ar/posts/285426",
   "https://alquds.com/ar/posts/285429",
   "https://alquds.com/ar/posts/285430",
   "https://alquds.com/ar/posts/285431",
@@ -21686,10 +21682,14 @@
   "https://alquds.com/ar/community/5465",
   "https://alquds.com/ar/posts/530658",
   "https://alquds.com/ar/posts/530659",
-  "https://alquds.com/ar/posts/530660"
+  "https://alquds.com/ar/posts/530660",
+  "https://alquds.com/ar/posts/530661",
+  "https://alquds.com/ar/posts/530662",
+  "https://alquds.com/ar/posts/530663",
+  "https://alquds.com/ar/posts/530664",
+  "https://alquds.com/ar/posts/530665"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796554484",
   "https://www.aljazeera.net/?t=1796561333",
   "https://www.aljazeera.net/?t=1796563493",
   "https://www.aljazeera.net/?t=1796562992",
@@ -24688,7 +24688,8 @@
   "https://www.aljazeera.net/?t=1797865819",
   "https://www.aljazeera.net/?p=10291816",
   "https://www.aljazeera.net/?t=1797834537",
-  "https://www.aljazeera.net/?t=1797850270"
+  "https://www.aljazeera.net/?t=1797850270",
+  "https://www.aljazeera.net/?t=1797857411"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -25352,5 +25353,7 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
