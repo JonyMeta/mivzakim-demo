@@ -2053,7 +2053,8 @@
   "https://www.ynet.co.il/news/article/h1yzukd11qe",
   "https://www.ynet.co.il/news/article/bjkju1v11me",
   "https://www.ynet.co.il/news/article/syhqkjpwxx",
-  "https://www.ynet.co.il/news/article/hyasfjdbme"
+  "https://www.ynet.co.il/news/article/hyasfjdbme",
+  "https://www.ynet.co.il/news/article/bkvcqkwbqx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3646,7 +3647,8 @@
   "https://www.timesofisrael.com/liveblog_entry/adl-blasts-anti-arab-racism-during-israel-protests/",
   "https://www.timesofisrael.com/liveblog_entry/idf-at-least-3-hamas-operatives-killed-in-gaza-over-the-weekend/",
   "https://www.timesofisrael.com/liveblog_entry/board-of-peace-drops-demand-for-israel-to-cease-gaza-strikes-from-talking-points-after-meetings-with-new-govt/",
-  "https://www.timesofisrael.com/liveblog_entry/us-was-behind-drone-strike-in-iraq-american-official-says/"
+  "https://www.timesofisrael.com/liveblog_entry/us-was-behind-drone-strike-in-iraq-american-official-says/",
+  "https://www.timesofisrael.com/liveblog_entry/report-idf-never-received-formal-order-to-prepare-for-imminent-iran-strike-despite-netanyahus-claim/"
  ],
  "maariv": [
   "1393456",
@@ -8893,10 +8895,6 @@
   "https://www.haaretz.co.il/opinions/nurit/2026-12-21/ty-article/.premium/000001a2-9944-d78e-a3b6-bbff0b4c0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/22020230",
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/22020251",
-  "https://www.israelhayom.co.il/sport/opinions-sport/article/22019306",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22019030",
   "https://www.israelhayom.co.il/news/world-news/other/article/22020411",
   "https://www.israelhayom.co.il/food/food-news/article/22019726",
   "https://www.israelhayom.co.il/news/law/article/22019975",
@@ -11892,7 +11890,11 @@
   "https://www.israelhayom.co.il/culture/films/article/22110481",
   "https://www.israelhayom.co.il/news/geopolitics/article/22114131",
   "https://www.israelhayom.co.il/forreal/localy/article/22114122",
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22114171"
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22114171",
+  "https://www.israelhayom.co.il/news/politics/article/22114184",
+  "https://www.israelhayom.co.il/culture/films/article/22111377",
+  "https://www.israelhayom.co.il/news/defense/article/22114305",
+  "https://www.israelhayom.co.il/news/politics/article/22114295"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15083,7 +15085,7 @@
   "https://www.calcalist.co.il/local_news/article/h1kg30izqg",
   "https://www.calcalist.co.il/local_news/article/b1fa8jvw7x"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
