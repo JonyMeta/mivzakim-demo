@@ -3582,7 +3582,8 @@
   "https://www.timesofisrael.com/liveblog_entry/macron-lands-in-lebanon-to-celebrate-christmas-with-french-peacekeepers/",
   "https://www.timesofisrael.com/liveblog_entry/liberman-accuses-unifil-of-collaborating-with-hezbollah-rules-out-extending-mandate/",
   "https://www.timesofisrael.com/liveblog_entry/joint-lists-tibi-compares-attacks-on-arabs-to-pogroms-against-jews-in-russia/",
-  "https://www.timesofisrael.com/liveblog_entry/likud-mk-threatens-protests-will-reach-ags-home-warns-of-live-fire-and-civil-war/"
+  "https://www.timesofisrael.com/liveblog_entry/likud-mk-threatens-protests-will-reach-ags-home-warns-of-live-fire-and-civil-war/",
+  "https://www.timesofisrael.com/liveblog_entry/committee-tasked-with-formulating-new-conscription-law-invites-submissions-from-public/"
  ],
  "maariv": [
   "1393456",
@@ -8794,10 +8795,6 @@
   "https://www.haaretz.co.il/gallery/media/2026-12-21/ty-article-magazine/.premium/000001a2-9536-d9f1-a3e6-bd7759290000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/other/article/22017754",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22017770",
-  "https://www.israelhayom.co.il/culture/tv/article/22013128",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22017791",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22017810",
   "https://www.israelhayom.co.il/news/world-news/other/article/22017850",
   "https://www.israelhayom.co.il/weather/article/22017657",
@@ -11793,7 +11790,11 @@
   "https://www.israelhayom.co.il/culture/films/article/22104911",
   "https://www.israelhayom.co.il/news/environment/article/22111422",
   "https://www.israelhayom.co.il/news/politics/article/22111498",
-  "https://www.israelhayom.co.il/sport/sports-economics/article/22111274"
+  "https://www.israelhayom.co.il/sport/sports-economics/article/22111274",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22111304",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22111372",
+  "https://www.israelhayom.co.il/news/crime/article/22111460",
+  "https://www.israelhayom.co.il/news/geopolitics/article/22108970"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -18559,7 +18560,6 @@
   "https://www.wattan.net/ar/news/504799.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285344",
   "https://alquds.com/ar/posts/285343",
   "https://alquds.com/ar/posts/285346",
   "https://alquds.com/ar/posts/285345",
@@ -21558,12 +21558,10 @@
   "https://alquds.com/ar/posts/530568",
   "https://alquds.com/ar/posts/530569",
   "https://alquds.com/ar/posts/530570",
-  "https://alquds.com/ar/posts/530573"
+  "https://alquds.com/ar/posts/530573",
+  "https://alquds.com/ar/posts/530575"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796544303",
-  "https://www.aljazeera.net/?t=1796539305",
-  "https://www.aljazeera.net/?t=1796551393",
   "https://www.aljazeera.net/?t=1796550051",
   "https://www.aljazeera.net/?t=1796539182",
   "https://www.aljazeera.net/?p=10209007",
@@ -24560,7 +24558,10 @@
   "https://www.aljazeera.net/?t=1797848000",
   "https://www.aljazeera.net/?t=1797857367",
   "https://www.aljazeera.net/?p=10290848",
-  "https://www.aljazeera.net/?t=1797845789"
+  "https://www.aljazeera.net/?t=1797845789",
+  "https://www.aljazeera.net/?t=1797851133",
+  "https://www.aljazeera.net/?t=1797853961",
+  "https://www.aljazeera.net/?t=1797854539"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
