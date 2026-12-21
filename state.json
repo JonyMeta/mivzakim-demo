@@ -2035,7 +2035,9 @@
   "https://www.ynet.co.il/news/article/hjkesh8zme",
   "https://www.ynet.co.il/news/article/rkikrhi11ml",
   "https://www.ynet.co.il/news/article/bjxar3i11ql",
-  "https://www.ynet.co.il/news/article/bjx00lp8bml"
+  "https://www.ynet.co.il/news/article/bjx00lp8bml",
+  "https://www.ynet.co.il/news/article/sjfpqp8117e",
+  "https://www.ynet.co.il/news/article/rkuhsplzqg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5244,7 +5246,8 @@
   "1401055",
   "1401056",
   "1401070",
-  "1401071"
+  "1401071",
+  "1401077"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -8837,7 +8840,6 @@
   "https://www.haaretz.co.il/digital/podcast/2026-12-21/ty-article-podcast/000001a2-9904-d3ee-a9eb-bb2503210000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/localy/article/22018651",
   "https://www.israelhayom.co.il/lifestyle/article/22018747",
   "https://www.israelhayom.co.il/business/consumers/article/22018497",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22018881",
@@ -11836,7 +11838,8 @@
   "https://www.israelhayom.co.il/news/geopolitics/article/22112650",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22112645",
   "https://www.israelhayom.co.il/sport/opinions-sport/article/22112616",
-  "https://www.israelhayom.co.il/forreal/localy/article/22112648"
+  "https://www.israelhayom.co.il/forreal/localy/article/22112648",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22112922"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15003,7 +15006,7 @@
   "https://www.calcalist.co.il/market/article/rkcd7iuz7l",
   "https://www.calcalist.co.il/local_news/article/hyewb68wmg"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -16159,7 +16162,8 @@
   "2026-12-21 16:15 בת 8 נפצעה אנוש ותינוקת במצב בינוני מפגיעת אוטובוס בבית שמש",
   "2026-12-21 16:51 משרד הביטחון וצה\"ל: החלה הקמת בית המשפט בירושלים שישמש להעמדה לדין של מחבלי 7 באוקטובר",
   "2026-12-21 17:13 צה\"ל: פורעים השחיתו כלי הנדסי צבאי ביהודה ושומרון אתמול, המשטרה פתחה בחקירה",
-  "2026-12-21 17:15 בת 8 נהרגה מפגיעת אוטובוס בבית שמש; תינוקת נפצעה בינוני"
+  "2026-12-21 17:15 בת 8 נהרגה מפגיעת אוטובוס בבית שמש; תינוקת נפצעה בינוני",
+  "2026-12-21 17:28 מלך מרוקו במסר לרה\"מ איזנקוט: \"מקווה שהשבעתך תסמן יום חדש ביחסי המדינות\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -17138,7 +17142,8 @@
   "https://www.sadanews.ps/business/363755.html",
   "https://www.sadanews.ps/news/363766.html",
   "https://www.sadanews.ps/news/363770.html",
-  "https://www.sadanews.ps/news/363774.html"
+  "https://www.sadanews.ps/news/363774.html",
+  "https://www.sadanews.ps/news/363778.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -18650,10 +18655,10 @@
   "https://www.wattan.net/ar/news/504803.html",
   "https://www.wattan.net/ar/news/504804.html",
   "https://www.wattan.net/ar/news/504805.html",
-  "https://www.wattan.net/ar/news/504806.html"
+  "https://www.wattan.net/ar/news/504806.html",
+  "https://www.wattan.net/ar/news/504807.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285396",
   "https://alquds.com/ar/posts/285397",
   "https://alquds.com/ar/posts/285400",
   "https://alquds.com/ar/posts/285399",
@@ -21652,13 +21657,10 @@
   "https://alquds.com/ar/posts/530622",
   "https://alquds.com/ar/posts/530623",
   "https://alquds.com/ar/posts/530624",
-  "https://alquds.com/ar/posts/530625"
+  "https://alquds.com/ar/posts/530625",
+  "https://alquds.com/ar/posts/530629"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796550202",
-  "https://www.aljazeera.net/?t=1796558307",
-  "https://www.aljazeera.net/?t=1796554730",
-  "https://www.aljazeera.net/?t=1796458511",
   "https://www.aljazeera.net/?t=1796550769",
   "https://www.aljazeera.net/?t=1796557990",
   "https://www.aljazeera.net/?t=1796553742",
@@ -24654,7 +24656,11 @@
   "https://www.aljazeera.net/?t=1797863765",
   "https://www.aljazeera.net/?t=1797863761",
   "https://www.aljazeera.net/?t=1797858931",
-  "https://www.aljazeera.net/?t=1797854044"
+  "https://www.aljazeera.net/?t=1797854044",
+  "https://www.aljazeera.net/?t=1797862829",
+  "https://www.aljazeera.net/?t=1797594687",
+  "https://www.aljazeera.net/?t=1797865107",
+  "https://www.aljazeera.net/?t=1797865514"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -25317,6 +25323,7 @@
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
  "_racha": {
-  "Traducción: falló": 3
+  "Calcalist: no pude leer la fuente": 1,
+  "Traducción: falló": 4
  }
 }
