@@ -8861,7 +8861,8 @@
   "https://www.haaretz.co.il/news/weather/2026-12-21/ty-article/.premium/000001a2-98e3-d8db-a7f3-99e36e620000",
   "https://www.haaretz.co.il/sport/other/2026-12-21/ty-article-magazine/.premium/000001a2-8f48-dbce-a3e2-ff6c2e180000",
   "https://www.haaretz.co.il/news/world/middle-east/2026-12-21/ty-article/.premium/000001a2-9963-d4c9-a3ef-9d73a4a60000",
-  "https://www.haaretz.co.il/news/world/europe/2026-12-21/ty-article/.premium/000001a2-9951-d8db-a7f3-99f154ae0000"
+  "https://www.haaretz.co.il/news/world/europe/2026-12-21/ty-article/.premium/000001a2-9951-d8db-a7f3-99f154ae0000",
+  "https://www.haaretz.co.il/news/politi/2026-12-21/ty-article/.premium/000001a2-992d-d4c9-a3ef-9d3decb50000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/forreal/global/article/22019320",
@@ -21706,13 +21707,6 @@
   "https://alquds.com/ar/posts/530673"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796563285",
-  "https://www.aljazeera.net/?t=1796561992",
-  "https://www.aljazeera.net/?t=1796042755",
-  "https://www.aljazeera.net/?t=1796559590",
-  "https://www.aljazeera.net/?t=1796500597",
-  "https://www.aljazeera.net/?t=1796563920",
-  "https://www.aljazeera.net/?t=1796565905",
   "https://www.aljazeera.net/?t=1796558203",
   "https://www.aljazeera.net/?t=1796562537",
   "https://www.aljazeera.net/?t=1796555753",
@@ -24705,7 +24699,14 @@
   "https://www.aljazeera.net/?t=1797847698",
   "https://www.aljazeera.net/?t=1797855151",
   "https://www.aljazeera.net/?t=1797842913",
-  "https://www.aljazeera.net/?t=1797866785"
+  "https://www.aljazeera.net/?t=1797866785",
+  "https://www.aljazeera.net/?t=1797758008",
+  "https://www.aljazeera.net/?t=1797838663",
+  "https://www.aljazeera.net/?t=1797867602",
+  "https://www.aljazeera.net/?t=1797865500",
+  "https://www.aljazeera.net/?t=1797864749",
+  "https://www.aljazeera.net/?t=1797857427",
+  "https://www.aljazeera.net/?t=1797847893"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -25369,5 +25370,8 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
