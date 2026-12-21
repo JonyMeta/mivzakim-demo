@@ -18817,7 +18817,6 @@
   "https://www.wattan.net/ar/news/504828.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285568",
   "https://alquds.com/ar/posts/285571",
   "https://alquds.com/ar/posts/285572",
   "https://alquds.com/ar/community/5215",
@@ -21816,11 +21815,10 @@
   "https://alquds.com/ar/posts/530778",
   "https://alquds.com/ar/posts/530779",
   "https://alquds.com/ar/posts/530780",
-  "https://alquds.com/ar/posts/530781"
+  "https://alquds.com/ar/posts/530781",
+  "https://alquds.com/ar/posts/530782"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796560579",
-  "https://www.aljazeera.net/?t=1796574299",
   "https://www.aljazeera.net/?t=1796574470",
   "https://www.aljazeera.net/?t=1796571032",
   "https://www.aljazeera.net/?t=1796578352",
@@ -24818,7 +24816,9 @@
   "https://www.aljazeera.net/?t=1797868573",
   "https://www.aljazeera.net/?t=1797881407",
   "https://www.aljazeera.net/?t=1797872220",
-  "https://www.aljazeera.net/?t=1797880119"
+  "https://www.aljazeera.net/?t=1797880119",
+  "https://www.aljazeera.net/?t=1797854749",
+  "https://www.aljazeera.net/?t=1797731942"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -25490,5 +25490,7 @@
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
