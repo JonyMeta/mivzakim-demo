@@ -3561,7 +3561,8 @@
   "https://www.timesofisrael.com/liveblog_entry/ag-says-state-cannot-currently-legally-fund-yeshivas-where-students-do-not-enlist/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-speaks-with-egypts-sissi-stresses-joint-interest-in-disarming-hamas/",
   "https://www.timesofisrael.com/liveblog_entry/lapid-taps-moroccan-native-meir-cohen-as-israels-first-ambassador-to-rabat/",
-  "https://www.timesofisrael.com/liveblog_entry/israel-responds-to-french-fm-he-didnt-break-any-blockade-and-he-never-left-kerem-shalom-crossing/"
+  "https://www.timesofisrael.com/liveblog_entry/israel-responds-to-french-fm-he-didnt-break-any-blockade-and-he-never-left-kerem-shalom-crossing/",
+  "https://www.timesofisrael.com/liveblog_entry/israeli-shelling-said-to-kill-3-including-child-in-former-unrwa-facility-in-gaza-city-idf-looking-into-reports/"
  ],
  "maariv": [
   "1393456",
@@ -5167,7 +5168,8 @@
   "1400966",
   "1400967",
   "1400970",
-  "1400971"
+  "1400971",
+  "1400977"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -16976,7 +16978,8 @@
   "https://www.sadanews.ps/news/363677.html",
   "https://www.sadanews.ps/news/363688.html",
   "https://www.sadanews.ps/news/363692.html",
-  "https://www.sadanews.ps/news/363696.html"
+  "https://www.sadanews.ps/news/363696.html",
+  "https://www.sadanews.ps/news/363700.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -18467,13 +18470,10 @@
   "https://www.wattan.net/ar/news/504776.html",
   "https://www.wattan.net/ar/news/504777.html",
   "https://www.wattan.net/ar/news/504779.html",
-  "https://www.wattan.net/ar/news/504780.html"
+  "https://www.wattan.net/ar/news/504780.html",
+  "https://www.wattan.net/ar/news/504781.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285282",
-  "https://alquds.com/ar/posts/285285",
-  "https://alquds.com/ar/posts/285286",
-  "https://alquds.com/ar/posts/285288",
   "https://alquds.com/ar/posts/285289",
   "https://alquds.com/ar/posts/285290",
   "https://alquds.com/ar/posts/285291",
@@ -21469,7 +21469,11 @@
   "https://alquds.com/ar/posts/530515",
   "https://alquds.com/ar/posts/530516",
   "https://alquds.com/ar/posts/530517",
-  "https://alquds.com/ar/community/5457"
+  "https://alquds.com/ar/community/5457",
+  "https://alquds.com/ar/posts/530518",
+  "https://alquds.com/ar/posts/530519",
+  "https://alquds.com/ar/posts/530520",
+  "https://alquds.com/ar/posts/530521"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796544565",
@@ -25130,7 +25134,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
