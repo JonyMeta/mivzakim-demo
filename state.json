@@ -2043,7 +2043,8 @@
   "https://www.ynet.co.il/news/article/r1of96l117x",
   "https://www.ynet.co.il/news/article/s1avy0u117x",
   "https://www.ynet.co.il/news/article/Sy00XMCUW7x",
-  "https://www.ynet.co.il/news/article/hyktza8zql"
+  "https://www.ynet.co.il/news/article/hyktza8zql",
+  "https://www.ynet.co.il/news/article/b1i511ribqe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3625,7 +3626,10 @@
   "https://www.timesofisrael.com/liveblog_entry/finance-ministry-raises-growth-outlook-for-israels-2026-2027-economy/",
   "https://www.timesofisrael.com/liveblog_entry/moroccos-king-mohammed-vi-writes-personal-letter-to-eisenkot-as-countries-upgrade-ties/",
   "https://www.timesofisrael.com/liveblog_entry/at-least-300-cranes-at-hula-valley-nature-reserve-agmon-lake-park-die-of-bird-flu/",
-  "https://www.timesofisrael.com/liveblog_entry/us-state-department-imposes-visa-restrictions-on-4-members-of-uks-palestine-action/"
+  "https://www.timesofisrael.com/liveblog_entry/us-state-department-imposes-visa-restrictions-on-4-members-of-uks-palestine-action/",
+  "https://www.timesofisrael.com/liveblog_entry/green-orgs-divided-over-proposal-to-split-knesset-internal-affairs-and-environment-committee-into-two/",
+  "https://www.timesofisrael.com/liveblog_entry/ahead-of-us-trip-eisenkot-says-iran-will-be-main-focus-in-talks-with-trump/",
+  "https://www.timesofisrael.com/liveblog_entry/reports-car-carrying-iraqi-militia-commander-several-iranians-hit-in-drone-strike-in-iraq/"
  ],
  "maariv": [
   "1393456",
@@ -13549,7 +13553,9 @@
   "1001568409",
   "1001568414",
   "1001568372",
-  "1001568421"
+  "1001568421",
+  "1001568400",
+  "1001568386"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -15032,7 +15038,8 @@
   "https://www.calcalist.co.il/market/article/rkcd7iuz7l",
   "https://www.calcalist.co.il/local_news/article/hyewb68wmg",
   "https://www.calcalist.co.il/world_news/article/sj11i4pibqg",
-  "https://www.calcalist.co.il/calcalistech/article/by00v96uzxg"
+  "https://www.calcalist.co.il/calcalistech/article/by00v96uzxg",
+  "https://www.calcalist.co.il/local_news/article/bk5qir8zxe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -18697,8 +18704,6 @@
   "https://www.wattan.net/ar/news/504812.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285437",
-  "https://alquds.com/ar/posts/285438",
   "https://alquds.com/ar/posts/285443",
   "https://alquds.com/ar/posts/285444",
   "https://alquds.com/ar/posts/285445",
@@ -21696,7 +21701,9 @@
   "https://alquds.com/ar/posts/530667",
   "https://alquds.com/ar/posts/530668",
   "https://alquds.com/ar/posts/530671",
-  "https://alquds.com/ar/posts/530670"
+  "https://alquds.com/ar/posts/530670",
+  "https://alquds.com/ar/posts/530672",
+  "https://alquds.com/ar/posts/530673"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796563285",
