@@ -12647,7 +12647,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918891",
   "https://www.jpost.com/israel-news/article-918898",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918902",
-  "https://www.jpost.com/israel-news/defense-news/article-918900"
+  "https://www.jpost.com/israel-news/defense-news/article-918900",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918905"
  ],
  "globes": [
   "1001565252",
@@ -18707,7 +18708,6 @@
   "https://www.wattan.net/ar/news/504814.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285445",
   "https://alquds.com/ar/posts/285449",
   "https://alquds.com/ar/posts/285450",
   "https://alquds.com/ar/posts/285455",
@@ -21706,7 +21706,8 @@
   "https://alquds.com/ar/posts/530672",
   "https://alquds.com/ar/posts/530673",
   "https://alquds.com/ar/posts/530675",
-  "https://alquds.com/ar/posts/530676"
+  "https://alquds.com/ar/posts/530676",
+  "https://alquds.com/ar/posts/530678"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796558203",
@@ -25372,7 +25373,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
