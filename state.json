@@ -2016,7 +2016,9 @@
   "https://www.ynet.co.il/news/article/rjido98b7e",
   "https://www.ynet.co.il/news/article/ryooyclbqe",
   "https://www.ynet.co.il/news/article/sju1s5811xl",
-  "https://www.ynet.co.il/news/article/rkurt9lw7l"
+  "https://www.ynet.co.il/news/article/rkurt9lw7l",
+  "https://www.ynet.co.il/news/article/b1k2bjiwql",
+  "https://www.ynet.co.il/news/article/hyxbxolbqe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -8781,11 +8783,6 @@
   "https://www.haaretz.co.il/news/politi/2026-12-21/ty-article/000001a2-988a-d9ec-afe7-d9fe56750000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/horoscopes/leo/article/21992008",
-  "https://www.israelhayom.co.il/horoscopes/virgo/article/21992009",
-  "https://www.israelhayom.co.il/horoscopes/libra/article/21992010",
-  "https://www.israelhayom.co.il/horoscopes/scorpio/article/21992011",
-  "https://www.israelhayom.co.il/horoscopes/sagittarius/article/21992012",
   "https://www.israelhayom.co.il/horoscopes/capricorn/article/21992013",
   "https://www.israelhayom.co.il/horoscopes/aquarius/article/21992014",
   "https://www.israelhayom.co.il/horoscopes/pisces/article/21992015",
@@ -11780,7 +11777,12 @@
   "https://www.israelhayom.co.il/forreal/global/article/22110954",
   "https://www.israelhayom.co.il/travel/aviation/article/22110931",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22111080",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22110767"
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22110767",
+  "https://www.israelhayom.co.il/food/recipes/article/22110699",
+  "https://www.israelhayom.co.il/culture/music/article/22110371",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22111272",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22111281",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22111363"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -18536,12 +18538,10 @@
   "https://www.wattan.net/ar/news/504790.html",
   "https://www.wattan.net/ar/news/504793.html",
   "https://www.wattan.net/ar/news/504794.html",
-  "https://www.wattan.net/ar/news/504796.html"
+  "https://www.wattan.net/ar/news/504796.html",
+  "https://www.wattan.net/ar/news/504797.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5208",
-  "https://alquds.com/ar/posts/285330",
-  "https://alquds.com/ar/posts/285331",
   "https://alquds.com/ar/posts/285333",
   "https://alquds.com/ar/posts/285334",
   "https://alquds.com/ar/posts/285336",
@@ -21538,7 +21538,10 @@
   "https://alquds.com/ar/posts/530556",
   "https://alquds.com/ar/posts/530557",
   "https://alquds.com/ar/posts/530560",
-  "https://alquds.com/ar/posts/530561"
+  "https://alquds.com/ar/posts/530561",
+  "https://alquds.com/ar/posts/530563",
+  "https://alquds.com/ar/posts/530564",
+  "https://alquds.com/ar/posts/530565"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796543422",
