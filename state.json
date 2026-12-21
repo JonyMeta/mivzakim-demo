@@ -2026,7 +2026,11 @@
   "https://www.ynet.co.il/news/article/byyqpilbqx",
   "https://www.ynet.co.il/news/article/rkozkhuw7g",
   "https://www.ynet.co.il/news/article/bkf11b3uwxx",
-  "https://www.ynet.co.il/news/article/bygnqnlbqe"
+  "https://www.ynet.co.il/news/article/bygnqnlbqe",
+  "https://www.ynet.co.il/news/article/hjxr42lwql",
+  "https://www.ynet.co.il/news/article/bkv2i3uzxe",
+  "https://www.ynet.co.il/news/article/sjlednubxl",
+  "https://www.ynet.co.il/news/article/hjjwfh8zqx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -8816,14 +8820,10 @@
   "https://www.haaretz.co.il/gallery/media/2026-12-21/ty-article-magazine/.premium/000001a2-9536-d9f1-a3e6-bd7759290000",
   "https://www.haaretz.co.il/news/world/asia/2026-12-21/ty-article-magazine/.premium/000001a2-988c-d9ec-afe7-d9fc476e0000",
   "https://www.haaretz.co.il/food/nuritpeled/2026-12-21/ty-article-recipe/000001a2-93ce-d92c-a9e3-dbcf85ea0000",
-  "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/000001a2-989b-d738-adb7-fefb602c0000"
+  "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/000001a2-989b-d738-adb7-fefb602c0000",
+  "https://www.haaretz.co.il/news/politi/2026-12-21/ty-article/000001a2-98d4-d8db-a7f3-99f51abf0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/crime/article/22018042",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22018006",
-  "https://www.israelhayom.co.il/news/local/article/22018090",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22018092",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22018136",
   "https://www.israelhayom.co.il/news/politics/article/22018184",
   "https://www.israelhayom.co.il/news/politics/article/22018182",
   "https://www.israelhayom.co.il/news/politics/article/22018254",
@@ -11818,7 +11818,12 @@
   "https://www.israelhayom.co.il/lifestyle/article/22111904",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22111990",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22112096",
-  "https://www.israelhayom.co.il/news/environment/article/22112123"
+  "https://www.israelhayom.co.il/news/environment/article/22112123",
+  "https://www.israelhayom.co.il/sport/other-sports/article/22112143",
+  "https://www.israelhayom.co.il/news/local/article/22112258",
+  "https://www.israelhayom.co.il/news/politics/article/22111995",
+  "https://www.israelhayom.co.il/mumlazim/article/22112400",
+  "https://www.israelhayom.co.il/mumlazim/article/22112397"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13497,7 +13502,9 @@
   "1001568330",
   "1001568345",
   "1001568323",
-  "1001568201"
+  "1001568201",
+  "1001568342",
+  "1001568212"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -14971,9 +14978,12 @@
   "https://www.calcalist.co.il/conferences/article/hkivlqlbqe",
   "https://www.calcalist.co.il/conferences/article/byfhvqlzqg",
   "https://www.calcalist.co.il/real-estate/article/ry8oxhub7x",
-  "https://www.calcalist.co.il/local_news/article/rjt543izxl"
+  "https://www.calcalist.co.il/local_news/article/rjt543izxl",
+  "https://www.calcalist.co.il/local_news/article/s19s42uzqg",
+  "https://www.calcalist.co.il/market/article/hyjhunlbmg",
+  "https://www.calcalist.co.il/calcalistech/article/b1lxd38wxe"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -16124,7 +16134,8 @@
   "2026-12-21 07:27 קוריאה הדרומית: לא התקיימו שיחות עם ארה\"ב על צמצום או הוצאת הכוחות האמריקנים מהמדינה",
   "2026-12-21 15:53 סמוטריץ': \"פולקמן הודה שרע\"ם והרשימה המשותפת נספרות בקואליציה\"",
   "2026-12-21 15:56 שר החוץ לפיד נפגש עם מלדנוב ובלייר: \"יש לפעול לפירוק חמאס מנשקו מהר ככל הניתן\"",
-  "2026-12-21 10:18 אחרי 33 שנה: ציפי פינס פרשה מתפקידה כמנכ\"לית וכמנהלת האמנותית של תיאטרון בית ליסין"
+  "2026-12-21 10:18 אחרי 33 שנה: ציפי פינס פרשה מתפקידה כמנכ\"לית וכמנהלת האמנותית של תיאטרון בית ליסין",
+  "2026-12-21 16:26 שגרירות צרפת על סערת התנהלות שר החוץ בארו: \"כניסתו לעזה סמלית; בישראל הסכימו לכך מראש\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -18610,14 +18621,11 @@
   "https://www.wattan.net/ar/news/504800.html",
   "https://www.wattan.net/ar/news/504801.html",
   "https://www.wattan.net/ar/news/504802.html",
-  "https://www.wattan.net/ar/news/504803.html"
+  "https://www.wattan.net/ar/news/504803.html",
+  "https://www.wattan.net/ar/news/504804.html",
+  "https://www.wattan.net/ar/news/504805.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285368",
-  "https://alquds.com/ar/posts/285370",
-  "https://alquds.com/ar/posts/285372",
-  "https://alquds.com/ar/posts/285374",
-  "https://alquds.com/ar/posts/285377",
   "https://alquds.com/ar/posts/285376",
   "https://alquds.com/ar/posts/285375",
   "https://alquds.com/ar/posts/285381",
@@ -21612,7 +21620,12 @@
   "https://alquds.com/ar/posts/530592",
   "https://alquds.com/ar/posts/530595",
   "https://alquds.com/ar/posts/530596",
-  "https://alquds.com/ar/posts/530597"
+  "https://alquds.com/ar/posts/530597",
+  "https://alquds.com/ar/posts/530598",
+  "https://alquds.com/ar/posts/530600",
+  "https://alquds.com/ar/posts/530601",
+  "https://alquds.com/ar/posts/530604",
+  "https://alquds.com/ar/posts/530605"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796550714",
@@ -25275,7 +25288,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {
-  "Traducción: falló": 2
- }
+ "_racha": {}
 }
