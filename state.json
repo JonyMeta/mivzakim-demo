@@ -2075,7 +2075,8 @@
   "https://www.ynet.co.il/news/article/skca7qvb7g",
   "https://www.ynet.co.il/news/article/hkndwqv11qg",
   "https://www.ynet.co.il/news/article/hjyetmvz7l",
-  "https://www.ynet.co.il/news/article/hjlwbnp117e"
+  "https://www.ynet.co.il/news/article/hjlwbnp117e",
+  "https://www.ynet.co.il/news/article/skq5qvvbxg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -18851,7 +18852,6 @@
   "https://www.wattan.net/ar/news/504832.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285614",
   "https://alquds.com/ar/posts/285617",
   "https://alquds.com/ar/posts/285618",
   "https://alquds.com/ar/posts/285623",
@@ -21850,10 +21850,10 @@
   "https://alquds.com/ar/posts/530821",
   "https://alquds.com/ar/posts/530822",
   "https://alquds.com/ar/posts/530823",
-  "https://alquds.com/ar/posts/530824"
+  "https://alquds.com/ar/posts/530824",
+  "https://alquds.com/ar/posts/530825"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796569859",
   "https://www.aljazeera.net/?t=1796574510",
   "https://www.aljazeera.net/?t=1796579096",
   "https://www.aljazeera.net/?t=1796583870",
@@ -24852,7 +24852,8 @@
   "https://www.aljazeera.net/?t=1797882338",
   "https://www.aljazeera.net/?t=1797888540",
   "https://www.aljazeera.net/?t=1797884159",
-  "https://www.aljazeera.net/?t=1797888035"
+  "https://www.aljazeera.net/?t=1797888035",
+  "https://www.aljazeera.net/?t=1797888418"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -25526,6 +25527,6 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2
  }
 }
