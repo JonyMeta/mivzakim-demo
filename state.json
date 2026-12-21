@@ -8623,8 +8623,6 @@
   "https://www.haaretz.co.il/riddles/sikum-riddles/2026-12-21/ty-article-opinion/.premium/000001a2-95b1-d329-a1a6-bfbba2b70000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/local/article/22014216",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22014019",
   "https://www.israelhayom.co.il/travel/aviation/article/22013944",
   "https://www.israelhayom.co.il/news/local/article/22014238",
   "https://www.israelhayom.co.il/business/consumers/article/22014214",
@@ -11622,7 +11620,9 @@
   "https://www.israelhayom.co.il/news/world-news/other/article/22107884",
   "https://www.israelhayom.co.il/news/world-news/other/article/22107891",
   "https://www.israelhayom.co.il/culture/tv/article/22102011",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22107906"
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22107906",
+  "https://www.israelhayom.co.il/news/world-news/other/article/22107917",
+  "https://www.israelhayom.co.il/news/local/article/22107924"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -18144,7 +18144,6 @@
   "https://www.wattan.net/ar/news/504728.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285087",
   "https://alquds.com/ar/posts/285088",
   "https://alquds.com/ar/community/5187",
   "https://alquds.com/ar/posts/285090",
@@ -21143,11 +21142,10 @@
   "https://alquds.com/ar/posts/530336",
   "https://alquds.com/ar/posts/530337",
   "https://alquds.com/ar/posts/530338",
-  "https://alquds.com/ar/posts/530339"
+  "https://alquds.com/ar/posts/530339",
+  "https://alquds.com/ar/posts/530343"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796497019",
-  "https://www.aljazeera.net/?t=1796497040",
   "https://www.aljazeera.net/?t=1796492094",
   "https://www.aljazeera.net/?t=1796494193",
   "https://www.aljazeera.net/?t=1796498541",
@@ -24145,7 +24143,9 @@
   "https://www.aljazeera.net/?t=1797805030",
   "https://www.aljazeera.net/?t=1797763025",
   "https://www.aljazeera.net/?t=1797807020",
-  "https://www.aljazeera.net/?t=1797808409"
+  "https://www.aljazeera.net/?t=1797808409",
+  "https://www.aljazeera.net/?t=1797810370",
+  "https://www.aljazeera.net/?t=1797814403"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -24800,5 +24800,7 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
