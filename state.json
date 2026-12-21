@@ -2020,7 +2020,9 @@
   "https://www.ynet.co.il/news/article/b1k2bjiwql",
   "https://www.ynet.co.il/news/article/hyxbxolbqe",
   "https://www.ynet.co.il/news/article/hjisejlbqe",
-  "https://www.ynet.co.il/news/article/bjcrpol117x"
+  "https://www.ynet.co.il/news/article/bjcrpol117x",
+  "https://www.ynet.co.il/news/article/ry11kqslzxx",
+  "https://www.ynet.co.il/news/article/r1fojolwmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3583,7 +3585,8 @@
   "https://www.timesofisrael.com/liveblog_entry/liberman-accuses-unifil-of-collaborating-with-hezbollah-rules-out-extending-mandate/",
   "https://www.timesofisrael.com/liveblog_entry/joint-lists-tibi-compares-attacks-on-arabs-to-pogroms-against-jews-in-russia/",
   "https://www.timesofisrael.com/liveblog_entry/likud-mk-threatens-protests-will-reach-ags-home-warns-of-live-fire-and-civil-war/",
-  "https://www.timesofisrael.com/liveblog_entry/committee-tasked-with-formulating-new-conscription-law-invites-submissions-from-public/"
+  "https://www.timesofisrael.com/liveblog_entry/committee-tasked-with-formulating-new-conscription-law-invites-submissions-from-public/",
+  "https://www.timesofisrael.com/liveblog_entry/netanyahu-claims-eisenkot-liberman-canceled-planned-major-strike-on-iran/"
  ],
  "maariv": [
   "1393456",
@@ -5207,7 +5210,8 @@
   "1401018",
   "1401019",
   "1401025",
-  "1401027"
+  "1401027",
+  "1401036"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -14937,7 +14941,7 @@
   "https://www.calcalist.co.il/local_news/article/byfhvqlzqg",
   "https://www.calcalist.co.il/market/article/h117mjuwxg"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -16081,7 +16085,8 @@
   "2026-12-21 13:47 גבר כבן 70 נהרג בפיצוץ בבית פרטי במושב בית מרדכי בשפלה",
   "2026-12-21 13:53 ג'יי. קיי. רולינג תפרסם שני ספרים חדשים מסדרת הארי פוטר ב-2027",
   "2026-12-21 14:25 ליברמן: \"מצאתי מזכר סודי שבו נתניהו מתחייב שכוח פלסטיני ייכנס לעזה ויתאמן במצרים\"",
-  "2026-12-21 15:13 נתניהו בהצהרה: נערכנו לתקיפה באיראן, אך איזנקוט וליברמן ביטלו אותה"
+  "2026-12-21 15:13 נתניהו בהצהרה: נערכנו לתקיפה באיראן, אך איזנקוט וליברמן ביטלו אותה",
+  "2026-12-21 15:34 ישר: \"נתניהו מפיץ שקרים כמו שהוא נושם, שום תקיפה לא בוטלה על ידי איזנקוט\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -18558,14 +18563,10 @@
   "https://www.wattan.net/ar/news/504794.html",
   "https://www.wattan.net/ar/news/504796.html",
   "https://www.wattan.net/ar/news/504797.html",
-  "https://www.wattan.net/ar/news/504799.html"
+  "https://www.wattan.net/ar/news/504799.html",
+  "https://www.wattan.net/ar/news/504800.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285345",
-  "https://alquds.com/ar/posts/285348",
-  "https://alquds.com/ar/posts/285349",
-  "https://alquds.com/ar/posts/285350",
-  "https://alquds.com/ar/posts/285351",
   "https://alquds.com/ar/posts/285352",
   "https://alquds.com/ar/posts/285353",
   "https://alquds.com/ar/posts/285354",
@@ -21560,7 +21561,12 @@
   "https://alquds.com/ar/posts/530573",
   "https://alquds.com/ar/posts/530575",
   "https://alquds.com/ar/posts/530576",
-  "https://alquds.com/ar/posts/530577"
+  "https://alquds.com/ar/posts/530577",
+  "https://alquds.com/ar/posts/530580",
+  "https://alquds.com/ar/posts/530581",
+  "https://alquds.com/ar/posts/530582",
+  "https://alquds.com/ar/posts/530583",
+  "https://alquds.com/ar/posts/530584"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796550051",
@@ -25223,7 +25229,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/eisenkot-condemns-violence-anti-government-protests/",
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
