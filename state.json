@@ -2149,7 +2149,8 @@
   "https://www.ynet.co.il/news/article/hjaxqhuz7x",
   "https://www.ynet.co.il/news/article/r1gxhsoz7l",
   "https://www.ynet.co.il/news/article/r1hyx8dzmx",
-  "https://www.ynet.co.il/news/article/hkpield11xl"
+  "https://www.ynet.co.il/news/article/hkpield11xl",
+  "https://www.ynet.co.il/news/article/h12sd8dwxg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3808,7 +3809,8 @@
   "https://www.timesofisrael.com/liveblog_entry/white-house-not-paying-attention-to-netanyahus-claims-about-iran-attack-focused-on-work-with-current-pm-us-official-to-toi/",
   "https://www.timesofisrael.com/liveblog_entry/police-two-arrested-for-vandalism-arson-after-anti-government-protest-in-ashdod/",
   "https://www.timesofisrael.com/liveblog_entry/beirut-blast-indictment-accuses-more-than-50-former-officials-of-murder/",
-  "https://www.timesofisrael.com/liveblog_entry/police-10-more-minors-arrested-for-vandalism-after-anti-government-protest-in-ashdod/"
+  "https://www.timesofisrael.com/liveblog_entry/police-10-more-minors-arrested-for-vandalism-after-anti-government-protest-in-ashdod/",
+  "https://www.timesofisrael.com/liveblog_entry/herzog-rides-on-bus-with-arab-driver-attacked-during-right-wing-protest/"
  ],
  "maariv": [
   "1393456",
@@ -15589,7 +15591,7 @@
   "https://www.calcalist.co.il/local_news/article/b1u8ls00w7l",
   "https://www.calcalist.co.il/world_news/article/h1g3f4ozme"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -19448,7 +19450,9 @@
   "https://www.wattan.net/ar/news/504925.html",
   "https://www.wattan.net/ar/news/504926.html",
   "https://www.wattan.net/ar/news/504927.html",
-  "https://www.wattan.net/ar/news/504928.html"
+  "https://www.wattan.net/ar/news/504928.html",
+  "https://www.wattan.net/ar/news/504929.html",
+  "https://www.wattan.net/ar/news/504930.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/286081",
@@ -22453,9 +22457,6 @@
   "https://alquds.com/ar/posts/531304"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796654381",
-  "https://www.aljazeera.net/?t=1796659190",
-  "https://www.aljazeera.net/?t=1796649143",
   "https://www.aljazeera.net/?t=1796651473",
   "https://www.aljazeera.net/?t=1796638098",
   "https://www.aljazeera.net/?t=1796484964",
@@ -25452,7 +25453,10 @@
   "https://www.aljazeera.net/?t=1797965379",
   "https://www.aljazeera.net/?t=1797964306",
   "https://www.aljazeera.net/?t=1797796373",
-  "https://www.aljazeera.net/?t=1797960904"
+  "https://www.aljazeera.net/?t=1797960904",
+  "https://www.aljazeera.net/?t=1797962836",
+  "https://www.aljazeera.net/?t=1797964542",
+  "https://www.aljazeera.net/?t=1797950005"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
