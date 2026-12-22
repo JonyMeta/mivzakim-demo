@@ -2078,7 +2078,8 @@
   "https://www.ynet.co.il/news/article/hjlwbnp117e",
   "https://www.ynet.co.il/news/article/skq5qvvbxg",
   "https://www.ynet.co.il/news/article/syawjhpbql",
-  "https://www.ynet.co.il/news/article/ryiutlp11xl"
+  "https://www.ynet.co.il/news/article/ryiutlp11xl",
+  "https://www.ynet.co.il/news/article/sk2vipwb7g"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -8959,8 +8960,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/000001a2-9b0a-dc5c-ada3-dfbb043e0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/music/article/22021380",
-  "https://www.israelhayom.co.il/news/crime/article/22021994",
   "https://www.israelhayom.co.il/forreal/global/article/22022015",
   "https://www.israelhayom.co.il/culture/music/article/22022043",
   "https://www.israelhayom.co.il/food/food-news/article/22020997",
@@ -11958,7 +11957,9 @@
   "https://www.israelhayom.co.il/culture/tv/article/22111570",
   "https://www.israelhayom.co.il/opinions/article/22115055",
   "https://www.israelhayom.co.il/opinions/article/22115062",
-  "https://www.israelhayom.co.il/weather/article/22115073"
+  "https://www.israelhayom.co.il/weather/article/22115073",
+  "https://www.israelhayom.co.il/news/world-news/article/22115084",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22115094"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15166,7 +15167,8 @@
   "https://www.calcalist.co.il/local_news/article/b1fa8jvw7x",
   "https://www.calcalist.co.il/shopping/article/rjvzeevb7l",
   "https://www.calcalist.co.il/calcalistech/article/r1o8opi11xl",
-  "https://www.calcalist.co.il/market/article/hji00ozpwmg"
+  "https://www.calcalist.co.il/market/article/hji00ozpwmg",
+  "https://www.calcalist.co.il/local_news/article/rjuz00lz7g"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
