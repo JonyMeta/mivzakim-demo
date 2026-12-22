@@ -13719,7 +13719,8 @@
   "1001568161",
   "1001568438",
   "1001568420",
-  "1001568439"
+  "1001568439",
+  "1001568440"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -17391,7 +17392,8 @@
   "https://www.sadanews.ps/articles/363794.html",
   "https://www.sadanews.ps/news/363798.html",
   "https://www.sadanews.ps/news/363802.html",
-  "https://www.sadanews.ps/business/363806.html"
+  "https://www.sadanews.ps/business/363806.html",
+  "https://www.sadanews.ps/news/363810.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -25618,5 +25620,7 @@
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
