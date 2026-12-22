@@ -2144,7 +2144,8 @@
   "https://www.ynet.co.il/news/article/hkf47400zql",
   "https://www.ynet.co.il/news/article/skvxaeuzqx",
   "https://www.ynet.co.il/news/article/hkqowsowxe",
-  "https://www.ynet.co.il/news/article/rkbvqr00zqe"
+  "https://www.ynet.co.il/news/article/rkbvqr00zqe",
+  "https://www.ynet.co.il/news/article/b1kburoz7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -9198,10 +9199,6 @@
   "https://www.haaretz.co.il/news/politi/2026-12-22/ty-article/000001a2-9efc-dcd0-adbf-9efdee780000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/food/restaurant-reviews/article/22021855",
-  "https://www.israelhayom.co.il/sport/offside/article/22028674",
-  "https://www.israelhayom.co.il/culture/tv/article/22028620",
-  "https://www.israelhayom.co.il/news/local/article/22028531",
   "https://www.israelhayom.co.il/forreal/localy/article/22028672",
   "https://www.israelhayom.co.il/news/defense/article/22028748",
   "https://www.israelhayom.co.il/news/politics/article/22028963",
@@ -12197,7 +12194,11 @@
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22120789",
   "https://www.israelhayom.co.il/news/local/article/22119922",
   "https://www.israelhayom.co.il/news/geopolitics/article/22119878",
-  "https://www.israelhayom.co.il/news/defense/article/21280810"
+  "https://www.israelhayom.co.il/news/defense/article/21280810",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22120934",
+  "https://www.israelhayom.co.il/news/geopolitics/article/22121043",
+  "https://www.israelhayom.co.il/culture/tv/article/22120889",
+  "https://www.israelhayom.co.il/news/politics/article/22121001"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -14002,7 +14003,8 @@
   "1001568631",
   "1001568587",
   "1001568539",
-  "1001568491"
+  "1001568491",
+  "1001568581"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -15562,7 +15564,8 @@
   "https://www.calcalist.co.il/world_news/article/s16woqdwmg",
   "https://www.calcalist.co.il/market/article/sypiv4u11me",
   "https://www.calcalist.co.il/local_news/article/r1r1gvuwxe",
-  "https://www.calcalist.co.il/calcalistech/article/s1ekbsdbql"
+  "https://www.calcalist.co.il/calcalistech/article/s1ekbsdbql",
+  "https://www.calcalist.co.il/local_news/article/b1u8ls00w7l"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19413,7 +19416,6 @@
   "https://www.wattan.net/ar/news/504921.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286048",
   "https://alquds.com/ar/posts/286049",
   "https://alquds.com/ar/posts/286050",
   "https://alquds.com/ar/posts/286051",
@@ -22412,7 +22414,8 @@
   "https://alquds.com/ar/posts/531267",
   "https://alquds.com/ar/posts/531268",
   "https://alquds.com/ar/posts/531269",
-  "https://alquds.com/ar/posts/531271"
+  "https://alquds.com/ar/posts/531271",
+  "https://alquds.com/ar/posts/531272"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796655157",
@@ -26107,7 +26110,6 @@
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2
  }
 }
