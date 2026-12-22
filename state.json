@@ -15292,7 +15292,8 @@
   "https://www.calcalist.co.il/local_news/article/ryeftowzmg",
   "https://www.calcalist.co.il/calcalistech/article/rywj1nvwqe",
   "https://www.calcalist.co.il/local_news/article/hkusrspwql",
-  "https://www.calcalist.co.il/world_news/article/r1s1p2pwxe"
+  "https://www.calcalist.co.il/world_news/article/r1s1p2pwxe",
+  "https://www.calcalist.co.il/shopping/article/rj4njes11mx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19053,8 +19054,6 @@
   "https://www.wattan.net/ar/news/504860.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285738",
-  "https://alquds.com/ar/posts/285740",
   "https://alquds.com/ar/posts/285742",
   "https://alquds.com/ar/posts/285743",
   "https://alquds.com/ar/posts/285746",
@@ -22052,7 +22051,9 @@
   "https://alquds.com/ar/posts/530959",
   "https://alquds.com/ar/posts/530961",
   "https://alquds.com/ar/posts/530962",
-  "https://alquds.com/ar/posts/530963"
+  "https://alquds.com/ar/posts/530963",
+  "https://alquds.com/ar/posts/530964",
+  "https://alquds.com/ar/posts/530966"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?p=10213083",
@@ -25732,5 +25733,7 @@
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
