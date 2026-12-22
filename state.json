@@ -5342,7 +5342,8 @@
   "1401153",
   "1401163",
   "1401167",
-  "1401168"
+  "1401168",
+  "1401177"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -8959,12 +8960,21 @@
   "https://www.haaretz.co.il/news/dailynews/2026-12-22/ty-article-live/000001a2-9a9b-d8db-a7f3-9bfb198e0000",
   "https://www.haaretz.co.il/opinions/editorial-articles/2026-12-22/ty-article-opinion/000001a2-9992-d738-adb7-fffa56600000",
   "https://www.haaretz.co.il/opinions/caricatures/2026-12-22/ty-article-opinion/000001a2-9a47-d4c9-a3ef-9e5733b80000",
-  "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/000001a2-9b0a-dc5c-ada3-dfbb043e0000"
+  "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/000001a2-9b0a-dc5c-ada3-dfbb043e0000",
+  "https://www.haaretz.co.il/opinions/2026-12-22/ty-article-opinion/.premium/000001a2-9803-da7d-a1b7-9b072b830000",
+  "https://www.haaretz.co.il/opinions/2026-12-22/ty-article-opinion/.premium/000001a2-992e-d3ee-a9eb-bb2fe99a0000",
+  "https://www.haaretz.co.il/opinions/2026-12-22/ty-article-opinion/.premium/000001a2-99cb-d9ee-afe3-99cf153f0000",
+  "https://www.haaretz.co.il/opinions/2026-12-22/ty-article-opinion/.premium/000001a2-99ba-d3ee-a9eb-bbbfe3790000",
+  "https://www.haaretz.co.il/gallery/television/guide/2026-12-22/ty-article/.premium/000001a2-9861-dde2-ade6-fbed5e670000",
+  "https://www.haaretz.co.il/gallery/galleryfriday/badculture/2026-12-22/ty-article-magazine/.highlight/000001a2-98f3-d738-adb7-fefb5c3d0000",
+  "https://www.haaretz.co.il/health/2026-12-22/ty-article-magazine/.premium/000001a2-6f59-d6e4-a3e3-6fdb34100000",
+  "https://www.haaretz.co.il/travel/2026-12-22/ty-article-magazine/.premium/000001a2-98e0-d4c9-a3ef-9cf07c850000",
+  "https://www.haaretz.co.il/news/politi/2026-12-22/ty-article/.highlight/000001a2-9977-d9ee-afe3-9977a05c0000",
+  "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/.highlight/000001a2-9a5a-d738-adb7-fe7a48520000",
+  "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-22/ty-article/.premium/000001a2-9a14-d738-adb7-fe7ea3b90000",
+  "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/.premium/000001a2-9a5a-d9ee-afe3-9a5f61ac0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/music/article/22022043",
-  "https://www.israelhayom.co.il/food/food-news/article/22020997",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22022299",
   "https://www.israelhayom.co.il/news/world-news/other/article/22022151",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22022327",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22022373",
@@ -11961,7 +11971,10 @@
   "https://www.israelhayom.co.il/weather/article/22115073",
   "https://www.israelhayom.co.il/news/world-news/article/22115084",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22115094",
-  "https://www.israelhayom.co.il/sport/article/22115113"
+  "https://www.israelhayom.co.il/sport/article/22115113",
+  "https://www.israelhayom.co.il/news/geopolitics/article/22114303",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22113033",
+  "https://www.israelhayom.co.il/business/article/22114333"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13682,7 +13695,10 @@
   "1001568411",
   "1001568433",
   "1001568407",
-  "1001568388"
+  "1001568388",
+  "1001568378",
+  "1001568419",
+  "1001568394"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
