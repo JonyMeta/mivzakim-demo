@@ -2130,7 +2130,8 @@
   "https://www.ynet.co.il/news/article/hjd1qgozmx",
   "https://www.ynet.co.il/news/article/hjpiuedz7e",
   "https://www.ynet.co.il/news/article/r16yqbuwml",
-  "https://www.ynet.co.il/news/article/rjkrdz0011xg"
+  "https://www.ynet.co.il/news/article/rjkrdz0011xg",
+  "https://www.ynet.co.il/news/article/sysji11db7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3772,7 +3773,8 @@
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-greeted-in-florida-by-israels-consul-general-heads-to-hotel-before-trump-meeting/",
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-defends-right-wing-protests-calls-reports-of-violence-a-misrepresentation/",
   "https://www.timesofisrael.com/liveblog_entry/iran-warns-attack-on-its-nationals-and-interests-in-iraq-will-not-go-unanswered/",
-  "https://www.timesofisrael.com/liveblog_entry/us-defense-secretary-hegseth-called-to-testify-in-senate-on-iran-next-month/"
+  "https://www.timesofisrael.com/liveblog_entry/us-defense-secretary-hegseth-called-to-testify-in-senate-on-iran-next-month/",
+  "https://www.timesofisrael.com/liveblog_entry/lapid-slams-netanyahu-for-fox-interview-before-eisenkot-trump-meeting-trying-to-harm-the-country/"
  ],
  "maariv": [
   "1393456",
@@ -9132,7 +9134,8 @@
   "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/000001a2-9de2-d1d0-a7b7-ddfa764b0000",
   "https://www.haaretz.co.il/food/service/2026-12-22/ty-article-recipe/000001a2-9402-de55-a1eb-d44f3b400000",
   "https://www.haaretz.co.il/food/2026-12-22/ty-article-magazine/.premium/000001a2-50eb-dee8-a5be-f4ef26340000",
-  "https://www.haaretz.co.il/digital/2026-12-22/ty-article-static/.premium/000001a2-55be-d15a-a9ba-ffbee55b0000"
+  "https://www.haaretz.co.il/digital/2026-12-22/ty-article-static/.premium/000001a2-55be-d15a-a9ba-ffbee55b0000",
+  "https://www.haaretz.co.il/news/world/europe/2026-12-22/ty-article-magazine/.premium/000001a2-9e00-dcd0-adbf-9e158f660000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/world-news/europe/article/22026866",
@@ -15466,7 +15469,7 @@
   "https://www.calcalist.co.il/market/article/bythmz00bqe",
   "https://www.calcalist.co.il/calcalistech/article/bjone1100z7l"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
