@@ -5527,7 +5527,8 @@
   "1401496",
   "1401504",
   "1401508",
-  "1401509"
+  "1401509",
+  "1401512"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9207,14 +9208,10 @@
   "https://www.haaretz.co.il/opinions/2026-12-22/ty-article-opinion/.premium/000001a2-9e8d-dcd0-adbf-9e9d99b90000",
   "https://www.haaretz.co.il/gallery/2026-12-22/ty-article/.premium/000001a2-9eed-da91-afeb-feff7d3f0000",
   "https://www.haaretz.co.il/news/world/america/2026-12-22/ty-article/.premium/000001a2-9eeb-d1d0-a7b7-dffbab500000",
-  "https://www.haaretz.co.il/news/politi/2026-12-22/ty-article/000001a2-9efc-dcd0-adbf-9efdee780000"
+  "https://www.haaretz.co.il/news/politi/2026-12-22/ty-article/000001a2-9efc-dcd0-adbf-9efdee780000",
+  "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/.premium/000001a2-9e8a-dba8-a5f6-bfda4f760000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/global/article/22028829",
-  "https://www.israelhayom.co.il/culture/tv/article/22028733",
-  "https://www.israelhayom.co.il/culture/films/article/22028906",
-  "https://www.israelhayom.co.il/news/politics/article/22028985",
-  "https://www.israelhayom.co.il/food/recipes/article/22028478",
   "https://www.israelhayom.co.il/forreal/localy/article/22028851",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22028222",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22029147",
@@ -12209,7 +12206,12 @@
   "https://www.israelhayom.co.il/news/politics/article/22121001",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22121100",
   "https://www.israelhayom.co.il/news/welfare/article/22121146",
-  "https://www.israelhayom.co.il/culture/stage/article/22121105"
+  "https://www.israelhayom.co.il/culture/stage/article/22121105",
+  "https://www.israelhayom.co.il/news/local/article/22121236",
+  "https://www.israelhayom.co.il/health/article/22121116",
+  "https://www.israelhayom.co.il/culture/films/article/22121266",
+  "https://www.israelhayom.co.il/news/defense/article/21183505",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22121400"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16796,7 +16798,8 @@
   "2026-12-22 21:02 ליברמן לזמיר בפגישתם: \"הפקודה לדרוך את המערכת לתקיפה באיראן לא חוקית, תתעלם ממנה\"",
   "2026-12-22 21:04 שני מפגינים עוכבו לחקירה בחשד שביצעו מעשי ונדליזם והצתה בהפגנה נגד הממשלה באשדוד",
   "2026-12-22 21:34 השר תיבון לכאן מורשת: \"אחזיר את המס על הכלים החד-פעמיים\"; ש\"ס תקפה: פגיעה מכוונת בחרדים",
-  "2026-12-22 21:45 נהג אוטובוס ערבי הותקף על ידי קבוצת צעירים בחיפה ונזקק לטיפול רפואי"
+  "2026-12-22 21:45 נהג אוטובוס ערבי הותקף על ידי קבוצת צעירים בחיפה ונזקק לטיפול רפואי",
+  "2026-12-22 22:02 פעולות החייאה בגבר כבן 40 שנורה ביפו, מצבו אנוש"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -22447,8 +22450,6 @@
   "https://alquds.com/ar/posts/531300"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796652875",
-  "https://www.aljazeera.net/?t=1796650644",
   "https://www.aljazeera.net/?t=1796654381",
   "https://www.aljazeera.net/?t=1796659190",
   "https://www.aljazeera.net/?t=1796649143",
@@ -25446,7 +25447,9 @@
   "https://www.aljazeera.net/?t=1797951514",
   "https://www.aljazeera.net/?t=1797953378",
   "https://www.aljazeera.net/?t=1797965379",
-  "https://www.aljazeera.net/?t=1797964306"
+  "https://www.aljazeera.net/?t=1797964306",
+  "https://www.aljazeera.net/?t=1797796373",
+  "https://www.aljazeera.net/?t=1797960904"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -26140,7 +26143,5 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
