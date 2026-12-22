@@ -3777,7 +3777,8 @@
   "https://www.timesofisrael.com/liveblog_entry/us-defense-secretary-hegseth-called-to-testify-in-senate-on-iran-next-month/",
   "https://www.timesofisrael.com/liveblog_entry/lapid-slams-netanyahu-for-fox-interview-before-eisenkot-trump-meeting-trying-to-harm-the-country/",
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-vows-to-appear-with-katz-former-aides-at-knesset-hearing-on-disputed-iran-strike-plan/",
-  "https://www.timesofisrael.com/liveblog_entry/cogat-commander-meets-with-jerusalem-church-leaders-to-coordinate-christmas-preparations/"
+  "https://www.timesofisrael.com/liveblog_entry/cogat-commander-meets-with-jerusalem-church-leaders-to-coordinate-christmas-preparations/",
+  "https://www.timesofisrael.com/liveblog_entry/17-reported-killed-in-strike-on-sanaa-that-houthis-blame-on-saudi-arabia/"
  ],
  "maariv": [
   "1393456",
@@ -15483,7 +15484,7 @@
   "https://www.calcalist.co.il/world_news/article/hyk7pzdzml",
   "https://www.calcalist.co.il/real-estate/article/b1t0az00bqe"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -19310,11 +19311,6 @@
   "https://www.wattan.net/ar/news/504911.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285928",
-  "https://alquds.com/ar/posts/285929",
-  "https://alquds.com/ar/posts/285930",
-  "https://alquds.com/ar/posts/285932",
-  "https://alquds.com/ar/posts/285931",
   "https://alquds.com/ar/posts/285933",
   "https://alquds.com/ar/posts/285934",
   "https://alquds.com/ar/posts/285938",
@@ -22309,10 +22305,14 @@
   "https://alquds.com/ar/posts/531164",
   "https://alquds.com/ar/posts/531172",
   "https://alquds.com/ar/posts/531173",
-  "https://alquds.com/ar/posts/531175"
+  "https://alquds.com/ar/posts/531175",
+  "https://alquds.com/ar/posts/531176",
+  "https://alquds.com/ar/posts/531177",
+  "https://alquds.com/ar/posts/531178",
+  "https://alquds.com/ar/posts/531179",
+  "https://alquds.com/ar/posts/531180"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796629357",
   "https://www.aljazeera.net/?t=1796640173",
   "https://www.aljazeera.net/?p=10215075",
   "https://www.aljazeera.net/?t=1796642308",
@@ -25311,7 +25311,8 @@
   "https://www.aljazeera.net/?t=1797944236",
   "https://www.aljazeera.net/?t=1797941355",
   "https://www.aljazeera.net/?t=1797943648",
-  "https://www.aljazeera.net/?t=1797945361"
+  "https://www.aljazeera.net/?t=1797945361",
+  "https://www.aljazeera.net/?t=1797950640"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
