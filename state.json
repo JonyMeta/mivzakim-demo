@@ -2141,7 +2141,8 @@
   "https://www.ynet.co.il/news/article/hy246mdzxe",
   "https://www.ynet.co.il/news/article/hy00fymow7l",
   "https://www.ynet.co.il/news/article/hy39xe00zxg",
-  "https://www.ynet.co.il/news/article/hkf47400zql"
+  "https://www.ynet.co.il/news/article/hkf47400zql",
+  "https://www.ynet.co.il/news/article/skvxaeuzqx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -9185,9 +9186,6 @@
   "https://www.haaretz.co.il/opinions/2026-12-22/ty-article-opinion/.premium/000001a2-9e8d-dcd0-adbf-9e9d99b90000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/22028016",
-  "https://www.israelhayom.co.il/maariv-lanoar/teen-magazine/article/22028329",
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22028611",
   "https://www.israelhayom.co.il/food/restaurant-reviews/article/22021855",
   "https://www.israelhayom.co.il/sport/offside/article/22028674",
   "https://www.israelhayom.co.il/culture/tv/article/22028620",
@@ -12184,7 +12182,10 @@
   "https://www.israelhayom.co.il/news/politics/article/21295363",
   "https://www.israelhayom.co.il/forreal/localy/article/22120663",
   "https://www.israelhayom.co.il/business/consumers/article/22120793",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22120789"
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22120789",
+  "https://www.israelhayom.co.il/news/local/article/22119922",
+  "https://www.israelhayom.co.il/news/geopolitics/article/22119878",
+  "https://www.israelhayom.co.il/news/defense/article/21280810"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -19390,8 +19391,6 @@
   "https://www.wattan.net/ar/news/504919.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286022",
-  "https://alquds.com/ar/posts/286023",
   "https://alquds.com/ar/posts/286027",
   "https://alquds.com/ar/posts/286028",
   "https://alquds.com/ar/posts/286029",
@@ -22389,15 +22388,11 @@
   "https://alquds.com/ar/posts/531249",
   "https://alquds.com/ar/posts/531250",
   "https://alquds.com/ar/posts/531251",
-  "https://alquds.com/ar/posts/531252"
+  "https://alquds.com/ar/posts/531252",
+  "https://alquds.com/ar/posts/531253",
+  "https://alquds.com/ar/posts/531254"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796641419",
-  "https://www.aljazeera.net/?t=1796390950",
-  "https://www.aljazeera.net/?t=1796648668",
-  "https://www.aljazeera.net/?t=1796650240",
-  "https://www.aljazeera.net/?t=1796571831",
-  "https://www.aljazeera.net/?t=1796635158",
   "https://www.aljazeera.net/?t=1796629202",
   "https://www.aljazeera.net/?t=1796649478",
   "https://www.aljazeera.net/?t=1796633411",
@@ -25391,7 +25386,13 @@
   "https://www.aljazeera.net/?t=1797936908",
   "https://www.aljazeera.net/?t=1797958822",
   "https://www.aljazeera.net/?t=1797940568",
-  "https://www.aljazeera.net/?t=1797961763"
+  "https://www.aljazeera.net/?t=1797961763",
+  "https://www.aljazeera.net/?t=1797935571",
+  "https://www.aljazeera.net/?t=1797957401",
+  "https://www.aljazeera.net/?t=1797940250",
+  "https://www.aljazeera.net/?t=1797952122",
+  "https://www.aljazeera.net/?p=10297529",
+  "https://www.aljazeera.net/?t=1797949620"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -26082,5 +26083,7 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
