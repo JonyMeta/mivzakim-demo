@@ -2135,7 +2135,8 @@
   "https://www.ynet.co.il/news/article/byek6zuwqe",
   "https://www.ynet.co.il/news/article/rj1vumdbqe",
   "https://www.ynet.co.il/news/article/rkuexqowme",
-  "https://www.ynet.co.il/news/article/r1gby700wme"
+  "https://www.ynet.co.il/news/article/r1gby700wme",
+  "https://www.ynet.co.il/news/article/sky4fxd117l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -15505,7 +15506,8 @@
   "https://www.calcalist.co.il/calcalistech/article/bygudmu11mg",
   "https://www.calcalist.co.il/local_news/article/bjxpkxdbml",
   "https://www.calcalist.co.il/local_news/article/r1u9pm00wxg",
-  "https://www.calcalist.co.il/style/article/h139qqdz7l"
+  "https://www.calcalist.co.il/style/article/h139qqdz7l",
+  "https://www.calcalist.co.il/local_news/article/rjhpu7uzxl"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19340,9 +19342,6 @@
   "https://www.wattan.net/ar/news/504914.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5245",
-  "https://alquds.com/ar/posts/285988",
-  "https://alquds.com/ar/posts/285989",
   "https://alquds.com/ar/posts/285992",
   "https://alquds.com/ar/posts/285993",
   "https://alquds.com/ar/posts/285996",
@@ -22339,11 +22338,12 @@
   "https://alquds.com/ar/posts/531209",
   "https://alquds.com/ar/posts/531211",
   "https://alquds.com/ar/posts/531212",
-  "https://alquds.com/ar/posts/531213"
+  "https://alquds.com/ar/posts/531213",
+  "https://alquds.com/ar/posts/531219",
+  "https://alquds.com/ar/posts/531220",
+  "https://alquds.com/ar/posts/531221"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796642477",
-  "https://www.aljazeera.net/?t=1796646054",
   "https://www.aljazeera.net/?t=1796640722",
   "https://www.aljazeera.net/?t=1796643529",
   "https://www.aljazeera.net/?t=1796210960",
@@ -25341,7 +25341,9 @@
   "https://www.aljazeera.net/?t=1797952491",
   "https://www.aljazeera.net/?t=1797952138",
   "https://www.aljazeera.net/?t=1797950498",
-  "https://www.aljazeera.net/?t=1797941443"
+  "https://www.aljazeera.net/?t=1797941443",
+  "https://www.aljazeera.net/?t=1797956980",
+  "https://www.aljazeera.net/?t=1797958043"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -25869,7 +25871,8 @@
   "https://www.cnn.com/2026/12/21/middleeast/eisenkot-trump-meeting-intl",
   "https://www.cnn.com/2026/12/21/politics/trump-eisenkot-diplomatic-opportunity-mcgurk",
   "https://www.cnn.com/2026/12/22/middleeast/iraq-iran-drone-strike-us-intl",
-  "https://www.cnn.com/2026/12/22/politics/hegseth-summoned-testify-congress-iran-war"
+  "https://www.cnn.com/2026/12/22/politics/hegseth-summoned-testify-congress-iran-war",
+  "https://www.cnn.com/2026/12/22/middleeast/iran-women-motorcycle-license-authorization-intl"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
