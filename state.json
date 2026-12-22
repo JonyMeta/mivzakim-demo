@@ -2139,7 +2139,8 @@
   "https://www.ynet.co.il/news/article/sky4fxd117l",
   "https://www.ynet.co.il/news/article/h16iomub7g",
   "https://www.ynet.co.il/news/article/hy246mdzxe",
-  "https://www.ynet.co.il/news/article/hy00fymow7l"
+  "https://www.ynet.co.il/news/article/hy00fymow7l",
+  "https://www.ynet.co.il/news/article/hy39xe00zxg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3788,7 +3789,8 @@
   "https://www.timesofisrael.com/liveblog_entry/17-reported-killed-in-strike-on-sanaa-that-houthis-blame-on-saudi-arabia/",
   "https://www.timesofisrael.com/liveblog_entry/several-tankers-hit-off-coasts-of-iraq-and-uae-in-latest-gulf-escalation/",
   "https://www.timesofisrael.com/liveblog_entry/us-military-carrying-out-exercises-in-caribbean-sea-near-cuba/",
-  "https://www.timesofisrael.com/liveblog_entry/hamas-moneyman-killed-in-central-gaza-airstrike-says-idf/"
+  "https://www.timesofisrael.com/liveblog_entry/hamas-moneyman-killed-in-central-gaza-airstrike-says-idf/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-to-gift-trump-olive-tree-crafted-from-hamas-rockets-atop-rock-from-gaza/"
  ],
  "maariv": [
   "1393456",
@@ -9169,7 +9171,9 @@
   "https://www.haaretz.co.il/digital/daily/2026-12-22/ty-article/.premium/000001a2-9e5a-dcd0-adbf-9e5f55680000",
   "https://www.haaretz.co.il/news/politi/2026-12-22/ty-article/000001a2-9eae-da8c-a9e3-defe78cf0000",
   "https://www.haaretz.co.il/news/local/2026-12-22/ty-article/000001a2-9e49-d1d0-a7b7-df59f69b0000",
-  "https://www.haaretz.co.il/sport/world-soccer/2026-12-22/ty-article/000001a2-9ebb-de27-adf6-dfbb4eb50000"
+  "https://www.haaretz.co.il/sport/world-soccer/2026-12-22/ty-article/000001a2-9ebb-de27-adf6-dfbb4eb50000",
+  "https://www.haaretz.co.il/news/politi/2026-12-22/ty-article/.premium/000001a2-9eb8-d1d0-a7b7-dfb8747d0000",
+  "https://www.haaretz.co.il/news/weather/2026-12-22/ty-article/.premium/000001a2-9e4f-dcc4-a7b7-be6f43570000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/you-may-find-interesting/article/22028092",
@@ -15530,7 +15534,7 @@
   "https://www.calcalist.co.il/market/article/lgg3oqbsu",
   "https://www.calcalist.co.il/local_news/article/ryzv2xozqx"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -19367,10 +19371,10 @@
   "https://www.wattan.net/ar/news/504914.html",
   "https://www.wattan.net/ar/news/504915.html",
   "https://www.wattan.net/ar/news/504916.html",
-  "https://www.wattan.net/ar/news/504917.html"
+  "https://www.wattan.net/ar/news/504917.html",
+  "https://www.wattan.net/ar/news/504918.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286014",
   "https://alquds.com/ar/posts/286015",
   "https://alquds.com/ar/posts/286016",
   "https://alquds.com/ar/posts/286017",
@@ -22369,7 +22373,8 @@
   "https://alquds.com/ar/posts/531236",
   "https://alquds.com/ar/posts/531237",
   "https://alquds.com/ar/posts/531238",
-  "https://alquds.com/ar/posts/531239"
+  "https://alquds.com/ar/posts/531239",
+  "https://alquds.com/ar/community/5493"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796632272",
@@ -26062,7 +26067,6 @@
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Calcalist: no pude leer la fuente": 2
+  "Calcalist: no pude leer la fuente": 3
  }
 }
