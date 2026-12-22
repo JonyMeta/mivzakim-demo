@@ -5356,7 +5356,8 @@
   "1401181",
   "1401184",
   "1401186",
-  "1401195"
+  "1401195",
+  "1401202"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -16406,7 +16407,8 @@
   "2026-12-22 05:49 הופעלו אזעקות בגליל המערבי; צה\"ל: הפרטים בבדיקה",
   "2026-12-22 06:14 צה\"ל: ההתרעות בגליל המערבי - בשל זיהוי שווא",
   "2026-12-22 07:00 איזנקוט: נתניהו לא עדכן אותי על הכוונה לתקוף באיראן",
-  "2026-12-22 07:41 תושב אשקלון חשוד שאיים לרצוח את ח\"כ יונתן שלו"
+  "2026-12-22 07:41 תושב אשקלון חשוד שאיים לרצוח את ח\"כ יונתן שלו",
+  "2026-12-22 07:37 יו\"ר ועדת החוץ והביטחון דחה את טענת נתניהו: \"איזנקוט לא ביטל תקיפה באיראן\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -17399,7 +17401,8 @@
   "https://www.sadanews.ps/news/363825.html",
   "https://www.sadanews.ps/news/363829.html",
   "https://www.sadanews.ps/news/363833.html",
-  "https://www.sadanews.ps/business/363837.html"
+  "https://www.sadanews.ps/business/363837.html",
+  "https://www.sadanews.ps/news/363841.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -18946,7 +18949,9 @@
   "https://www.wattan.net/ar/news/504841.html",
   "https://www.wattan.net/ar/news/504842.html",
   "https://www.wattan.net/ar/news/504843.html",
-  "https://www.wattan.net/ar/news/504844.html"
+  "https://www.wattan.net/ar/news/504844.html",
+  "https://www.wattan.net/ar/news/504845.html",
+  "https://www.wattan.net/ar/news/504846.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/285657",
@@ -25627,7 +25632,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
