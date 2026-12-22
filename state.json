@@ -15298,7 +15298,7 @@
   "https://www.calcalist.co.il/world_news/article/r1s1p2pwxe",
   "https://www.calcalist.co.il/shopping/article/rj4njes11mx"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -19061,9 +19061,6 @@
   "https://www.wattan.net/ar/news/504863.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285746",
-  "https://alquds.com/ar/posts/285747",
-  "https://alquds.com/ar/posts/285748",
   "https://alquds.com/ar/posts/285749",
   "https://alquds.com/ar/posts/285750",
   "https://alquds.com/ar/posts/285751",
@@ -22060,11 +22057,12 @@
   "https://alquds.com/ar/posts/530964",
   "https://alquds.com/ar/posts/530966",
   "https://alquds.com/ar/posts/530969",
-  "https://alquds.com/ar/posts/530970"
+  "https://alquds.com/ar/posts/530970",
+  "https://alquds.com/ar/posts/530984",
+  "https://alquds.com/ar/posts/530985",
+  "https://alquds.com/ar/posts/530986"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?p=10213083",
-  "https://www.aljazeera.net/?t=1796596109",
   "https://www.aljazeera.net/?t=1796585745",
   "https://www.aljazeera.net/?t=1796595174",
   "https://www.aljazeera.net/?t=1796596728",
@@ -25062,7 +25060,9 @@
   "https://www.aljazeera.net/?t=1797922263",
   "https://www.aljazeera.net/?t=1797927594",
   "https://www.aljazeera.net/?t=1797917369",
-  "https://www.aljazeera.net/?t=1797926563"
+  "https://www.aljazeera.net/?t=1797926563",
+  "https://www.aljazeera.net/?t=1797929319",
+  "https://www.aljazeera.net/?t=1797923891"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -25740,5 +25740,7 @@
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
