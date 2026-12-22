@@ -5443,7 +5443,8 @@
   "1401355",
   "1401357",
   "1401359",
-  "1401363"
+  "1401363",
+  "1401368"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -15413,7 +15414,8 @@
   "https://www.calcalist.co.il/article/bjq8by00bqe",
   "https://www.calcalist.co.il/market/article/bjk2vyobxl",
   "https://www.calcalist.co.il/local_news/article/rybgy1uzxe",
-  "https://www.calcalist.co.il/local_news/article/bjtec1uzqx"
+  "https://www.calcalist.co.il/local_news/article/bjtec1uzqx",
+  "https://www.calcalist.co.il/calcalistech/article/rkxknjubqg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -17626,7 +17628,8 @@
   "https://www.sadanews.ps/news/363968.html",
   "https://www.sadanews.ps/business/363972.html",
   "https://www.sadanews.ps/business/363976.html",
-  "https://www.sadanews.ps/business/363980.html"
+  "https://www.sadanews.ps/business/363980.html",
+  "https://www.sadanews.ps/news/363984.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -22217,7 +22220,6 @@
   "https://alquds.com/ar/posts/531068"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796624204",
   "https://www.aljazeera.net/?t=1796623749",
   "https://www.aljazeera.net/?t=1796630236",
   "https://www.aljazeera.net/?t=1796629228",
@@ -25216,7 +25218,8 @@
   "https://www.aljazeera.net/?t=1797757572",
   "https://www.aljazeera.net/?t=1797930006",
   "https://www.aljazeera.net/?t=1797941979",
-  "https://www.aljazeera.net/?t=1797935204"
+  "https://www.aljazeera.net/?t=1797935204",
+  "https://www.aljazeera.net/?t=1797922204"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -25457,7 +25460,9 @@
   "https://www.iranintl.com/en/202612227969",
   "https://www.iranintl.com/en/202612218615",
   "https://www.iranintl.com/en/202612224682",
-  "https://www.iranintl.com/en/202612191764"
+  "https://www.iranintl.com/en/202612191764",
+  "https://www.iranintl.com/en/202612222726",
+  "https://www.iranintl.com/en/202612220134"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
