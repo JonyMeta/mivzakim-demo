@@ -3710,7 +3710,9 @@
   "https://www.timesofisrael.com/liveblog_entry/knesset-defense-panel-head-denies-netanyahu-claim-of-canceled-iran-attack-simply-not-true/",
   "https://www.timesofisrael.com/liveblog_entry/report-idf-chief-balked-at-netanyahu-order-to-prepare-for-iran-strike-within-days-as-new-government-sworn-in/",
   "https://www.timesofisrael.com/liveblog_entry/tanker-hit-off-iraqs-faw-says-maritime-agency-no-injuries-reported/",
-  "https://www.timesofisrael.com/liveblog_entry/germanys-merz-says-bundesrat-free-to-submit-motion-on-afd-ban-no-need-for-working-group/"
+  "https://www.timesofisrael.com/liveblog_entry/germanys-merz-says-bundesrat-free-to-submit-motion-on-afd-ban-no-need-for-working-group/",
+  "https://www.timesofisrael.com/liveblog_entry/irans-security-chief-promises-revenge-for-hasty-assassinations/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-denies-it-hit-un-site-in-gaza-yesterday-but-acknowledges-civilians-may-have-been-harmed-in-strike/"
  ],
  "maariv": [
   "1393456",
@@ -5370,7 +5372,8 @@
   "1401202",
   "1401206",
   "1401211",
-  "1401215"
+  "1401215",
+  "1401226"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -15249,7 +15252,8 @@
   "https://www.calcalist.co.il/local_news/article/rkkc7ed117e",
   "https://www.calcalist.co.il/market/article/w7c2afuua",
   "https://www.calcalist.co.il/sport_news/article/skp11kvwxx",
-  "https://www.calcalist.co.il/market/article/ivlzl9h0y"
+  "https://www.calcalist.co.il/market/article/ivlzl9h0y",
+  "https://www.calcalist.co.il/article/bj11amjdzxx"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -21992,7 +21996,6 @@
   "https://alquds.com/ar/posts/530907"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796585112",
   "https://www.aljazeera.net/?t=1796592510",
   "https://www.aljazeera.net/?t=1794996948",
   "https://www.aljazeera.net/?t=1796592912",
@@ -24991,7 +24994,8 @@
   "https://www.aljazeera.net/?t=1797851957",
   "https://www.aljazeera.net/?t=1797884330",
   "https://www.aljazeera.net/?t=1797915710",
-  "https://www.aljazeera.net/?t=1797876754"
+  "https://www.aljazeera.net/?t=1797876754",
+  "https://www.aljazeera.net/?t=1797922092"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
