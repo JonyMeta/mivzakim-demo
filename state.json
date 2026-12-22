@@ -2103,7 +2103,8 @@
   "https://www.ynet.co.il/news/article/s1rmrnd11mx",
   "https://www.ynet.co.il/news/article/hjgxsnww7l",
   "https://www.ynet.co.il/news/article/ry6itnww7g",
-  "https://www.ynet.co.il/news/article/s1t1d3pzqg"
+  "https://www.ynet.co.il/news/article/s1t1d3pzqg",
+  "https://www.ynet.co.il/news/article/s1yrxtvwxx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -12851,7 +12852,10 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918970",
   "https://www.jpost.com/israel-news/article-918982",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918985",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918984"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918984",
+  "https://www.jpost.com/israel-news/article-918986",
+  "https://www.jpost.com/israel-news/article-918988",
+  "https://www.jpost.com/israel-news/article-918989"
  ],
  "globes": [
   "1001565252",
@@ -15310,7 +15314,9 @@
   "https://www.calcalist.co.il/shopping/article/rj4njes11mx",
   "https://www.calcalist.co.il/market/article/bken7pvb7l",
   "https://www.calcalist.co.il/calcalistech/article/bjbtv6w117x",
-  "https://www.calcalist.co.il/calcalistech/article/r1devpvzqe"
+  "https://www.calcalist.co.il/calcalistech/article/r1devpvzqe",
+  "https://www.calcalist.co.il/conferences/article/skqdl2dzql",
+  "https://www.calcalist.co.il/conferences/article/rkklqap11mx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19085,10 +19091,6 @@
   "https://www.wattan.net/ar/news/504870.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285759",
-  "https://alquds.com/ar/posts/285761",
-  "https://alquds.com/ar/posts/285762",
-  "https://alquds.com/ar/posts/285767",
   "https://alquds.com/ar/posts/285768",
   "https://alquds.com/ar/posts/285772",
   "https://alquds.com/ar/posts/285773",
@@ -22084,10 +22086,13 @@
   "https://alquds.com/ar/posts/530989",
   "https://alquds.com/ar/posts/530992",
   "https://alquds.com/ar/posts/530993",
-  "https://alquds.com/ar/posts/530994"
+  "https://alquds.com/ar/posts/530994",
+  "https://alquds.com/ar/posts/530995",
+  "https://alquds.com/ar/posts/530997",
+  "https://alquds.com/ar/posts/530998",
+  "https://alquds.com/ar/posts/530999"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796596728",
   "https://www.aljazeera.net/?t=1796596041",
   "https://www.aljazeera.net/?t=1796597509",
   "https://www.aljazeera.net/?t=1796595195",
@@ -25086,7 +25091,8 @@
   "https://www.aljazeera.net/?t=1797929319",
   "https://www.aljazeera.net/?t=1797923891",
   "https://www.aljazeera.net/?t=1797918833",
-  "https://www.aljazeera.net/?t=1797883818"
+  "https://www.aljazeera.net/?t=1797883818",
+  "https://www.aljazeera.net/?t=1797926044"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -25765,5 +25771,8 @@
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
