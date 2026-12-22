@@ -3726,7 +3726,8 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-denies-it-hit-un-site-in-gaza-yesterday-but-acknowledges-civilians-may-have-been-harmed-in-strike/",
   "https://www.timesofisrael.com/liveblog_entry/assassinated-iranian-scientist-was-leading-tehrans-chemical-weapons-program-report/",
   "https://www.timesofisrael.com/liveblog_entry/as-settlers-riot-security-forces-evacuate-illegal-outpost-in-area-a-of-west-bank/",
-  "https://www.timesofisrael.com/liveblog_entry/tehran-says-us-behind-terrorist-attack-that-killed-3-iranians-in-iraq/"
+  "https://www.timesofisrael.com/liveblog_entry/tehran-says-us-behind-terrorist-attack-that-killed-3-iranians-in-iraq/",
+  "https://www.timesofisrael.com/liveblog_entry/reports-palestinian-boy-14-injured-in-head-when-settlers-threw-rocks-at-car-in-west-bank/"
  ],
  "maariv": [
   "1393456",
@@ -9037,8 +9038,6 @@
   "https://www.haaretz.co.il/news/world/europe/2026-12-22/ty-article/.premium/000001a2-9cfd-d9ee-afe3-9cfd49810000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/food/food-news/article/22024483",
-  "https://www.israelhayom.co.il/news/politics/article/22024521",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22024607",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22024576",
   "https://www.israelhayom.co.il/news/politics/article/22024645",
@@ -12036,7 +12035,9 @@
   "https://www.israelhayom.co.il/news/crime/article/22116182",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22116169",
   "https://www.israelhayom.co.il/sport/other-sports/article/22116328",
-  "https://www.israelhayom.co.il/travel/travel-in-israel/article/22116368"
+  "https://www.israelhayom.co.il/travel/travel-in-israel/article/22116368",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22115347",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22116257"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13782,7 +13783,9 @@
   "1001568366",
   "1001568450",
   "1001568446",
-  "1001568449"
+  "1001568449",
+  "1001568459",
+  "1001568460"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -15301,7 +15304,7 @@
   "https://www.calcalist.co.il/world_news/article/r1s1p2pwxe",
   "https://www.calcalist.co.il/shopping/article/rj4njes11mx"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -16487,7 +16490,8 @@
   "2026-12-22 10:29 עובדי בתי המשפט הכריזו על שביתה: \"ההנהלה פועלת במחשכים ובכוחניות\"",
   "2026-12-22 10:59 שגריר ישראל בצרפת על ביקור שר החוץ הצרפתי בגבול עזה: \"הוא התכוון לבצע מחווה סמלית\"",
   "2026-12-22 10:59 שגריר ישראל בצרפת על ביקור שר החוץ הצרפתי: \"נכנס לשטח הרצועה כחלק ממחווה סמלית\"",
-  "2026-12-22 11:25 השעה העמוסה בכבישים ומוקדי הדיווח על תאונות: ווייז פרסמה את סיכום 2026"
+  "2026-12-22 11:25 השעה העמוסה בכבישים ומוקדי הדיווח על תאונות: ווייז פרסמה את סיכום 2026",
+  "2026-12-22 11:25 השעה העמוסה בכבישים ומוקדי הדיווח על תאונות: Waze פרסמה את סיכום 2026"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -19064,12 +19068,10 @@
   "https://www.wattan.net/ar/news/504862.html",
   "https://www.wattan.net/ar/news/504863.html",
   "https://www.wattan.net/ar/news/504864.html",
-  "https://www.wattan.net/ar/news/504865.html"
+  "https://www.wattan.net/ar/news/504865.html",
+  "https://www.wattan.net/ar/news/504866.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285750",
-  "https://alquds.com/ar/posts/285751",
-  "https://alquds.com/ar/posts/285753",
   "https://alquds.com/ar/posts/285754",
   "https://alquds.com/ar/posts/285758",
   "https://alquds.com/ar/posts/285759",
@@ -22066,7 +22068,10 @@
   "https://alquds.com/ar/posts/530984",
   "https://alquds.com/ar/posts/530985",
   "https://alquds.com/ar/posts/530986",
-  "https://alquds.com/ar/posts/530987"
+  "https://alquds.com/ar/posts/530987",
+  "https://alquds.com/ar/posts/530988",
+  "https://alquds.com/ar/posts/530989",
+  "https://alquds.com/ar/posts/530992"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796585745",
