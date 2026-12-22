@@ -15498,7 +15498,8 @@
   "https://www.calcalist.co.il/real-estate/article/b1t0az00bqe",
   "https://www.calcalist.co.il/calcalistech/article/bygudmu11mg",
   "https://www.calcalist.co.il/local_news/article/bjxpkxdbml",
-  "https://www.calcalist.co.il/local_news/article/r1u9pm00wxg"
+  "https://www.calcalist.co.il/local_news/article/r1u9pm00wxg",
+  "https://www.calcalist.co.il/style/article/h139qqdz7l"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -22333,7 +22334,6 @@
   "https://alquds.com/ar/posts/531208"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796639027",
   "https://www.aljazeera.net/?t=1796639359",
   "https://www.aljazeera.net/?t=1796642100",
   "https://www.aljazeera.net/?t=1796642477",
@@ -25332,7 +25332,8 @@
   "https://www.aljazeera.net/?t=1797950049",
   "https://www.aljazeera.net/?t=1797952989",
   "https://www.aljazeera.net/?t=1797955399",
-  "https://www.aljazeera.net/?t=1797952491"
+  "https://www.aljazeera.net/?t=1797952491",
+  "https://www.aljazeera.net/?t=1797952138"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
