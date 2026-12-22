@@ -9240,20 +9240,6 @@
   "https://www.haaretz.co.il/sport/basketball/2026-12-22/ty-article/000001a2-9f7a-da8c-a9e3-dffe59360000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/other/article/22028208",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22028735",
-  "https://www.israelhayom.co.il/tech/tech-news/article/22029473",
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/22029413",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22029384",
-  "https://www.israelhayom.co.il/business/real-estate/article/22029487",
-  "https://www.israelhayom.co.il/forreal/localy/article/22029492",
-  "https://www.israelhayom.co.il/news/politics/article/22029519",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22029353",
-  "https://www.israelhayom.co.il/food/recipes/article/22029118",
-  "https://www.israelhayom.co.il/forreal/localy/article/22029707",
-  "https://www.israelhayom.co.il/news/geopolitics/article/22029597",
-  "https://www.israelhayom.co.il/business/real-estate/article/22029759",
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22029798",
   "https://www.israelhayom.co.il/news/politics/article/22029928",
   "https://www.israelhayom.co.il/news/crime/article/22030104",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22029819",
@@ -12239,7 +12225,21 @@
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22121261",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22121567",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22121657",
-  "https://www.israelhayom.co.il/news/geopolitics/article/22121504"
+  "https://www.israelhayom.co.il/news/geopolitics/article/22121504",
+  "https://www.israelhayom.co.il/horoscopes/aries/article/22040360",
+  "https://www.israelhayom.co.il/horoscopes/taurus/article/22040362",
+  "https://www.israelhayom.co.il/horoscopes/gemini/article/22040363",
+  "https://www.israelhayom.co.il/horoscopes/cancer/article/22040364",
+  "https://www.israelhayom.co.il/horoscopes/leo/article/22040365",
+  "https://www.israelhayom.co.il/horoscopes/virgo/article/22040366",
+  "https://www.israelhayom.co.il/horoscopes/libra/article/22040367",
+  "https://www.israelhayom.co.il/horoscopes/scorpio/article/22040368",
+  "https://www.israelhayom.co.il/horoscopes/sagittarius/article/22040369",
+  "https://www.israelhayom.co.il/horoscopes/capricorn/article/22040371",
+  "https://www.israelhayom.co.il/horoscopes/aquarius/article/22040373",
+  "https://www.israelhayom.co.il/horoscopes/pisces/article/22040374",
+  "https://www.israelhayom.co.il/news/local/article/22121745",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22121786"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -19500,7 +19500,6 @@
   "https://www.wattan.net/ar/news/504941.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286121",
   "https://alquds.com/ar/posts/286122",
   "https://alquds.com/ar/posts/286123",
   "https://alquds.com/ar/community/5249",
@@ -22499,10 +22498,10 @@
   "https://alquds.com/ar/posts/531323",
   "https://alquds.com/ar/posts/531325",
   "https://alquds.com/ar/posts/531331",
-  "https://alquds.com/ar/posts/531332"
+  "https://alquds.com/ar/posts/531332",
+  "https://alquds.com/ar/posts/531335"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796648559",
   "https://www.aljazeera.net/?t=1796656697",
   "https://www.aljazeera.net/?t=1796638764",
   "https://www.aljazeera.net/?t=1796653427",
@@ -25501,7 +25500,8 @@
   "https://www.aljazeera.net/?t=1797970735",
   "https://www.aljazeera.net/?t=1797969645",
   "https://www.aljazeera.net/?t=1797970285",
-  "https://www.aljazeera.net/?t=1797963980"
+  "https://www.aljazeera.net/?t=1797963980",
+  "https://www.aljazeera.net/?t=1797970955"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
