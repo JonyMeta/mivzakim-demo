@@ -2134,7 +2134,8 @@
   "https://www.ynet.co.il/news/article/sysji11db7x",
   "https://www.ynet.co.il/news/article/byek6zuwqe",
   "https://www.ynet.co.il/news/article/rj1vumdbqe",
-  "https://www.ynet.co.il/news/article/rkuexqowme"
+  "https://www.ynet.co.il/news/article/rkuexqowme",
+  "https://www.ynet.co.il/news/article/r1gby700wme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -12985,7 +12986,8 @@
   "https://www.jpost.com/israel-news/article-919028",
   "https://www.jpost.com/israel-news/defense-news/article-919035",
   "https://www.jpost.com/israel-news/sports/article-918972",
-  "https://www.jpost.com/israel-news/article-919038"
+  "https://www.jpost.com/israel-news/article-919038",
+  "https://www.jpost.com/israel-news/article-919039"
  ],
  "globes": [
   "1001565252",
@@ -19334,7 +19336,8 @@
   "https://www.wattan.net/ar/news/504910.html",
   "https://www.wattan.net/ar/news/504911.html",
   "https://www.wattan.net/ar/news/504912.html",
-  "https://www.wattan.net/ar/news/504913.html"
+  "https://www.wattan.net/ar/news/504913.html",
+  "https://www.wattan.net/ar/news/504914.html"
  ],
  "alquds": [
   "https://alquds.com/ar/community/5245",
@@ -22339,8 +22342,6 @@
   "https://alquds.com/ar/posts/531213"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796639359",
-  "https://www.aljazeera.net/?t=1796642100",
   "https://www.aljazeera.net/?t=1796642477",
   "https://www.aljazeera.net/?t=1796646054",
   "https://www.aljazeera.net/?t=1796640722",
@@ -25338,7 +25339,9 @@
   "https://www.aljazeera.net/?t=1797952989",
   "https://www.aljazeera.net/?t=1797955399",
   "https://www.aljazeera.net/?t=1797952491",
-  "https://www.aljazeera.net/?t=1797952138"
+  "https://www.aljazeera.net/?t=1797952138",
+  "https://www.aljazeera.net/?t=1797950498",
+  "https://www.aljazeera.net/?t=1797941443"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -26026,7 +26029,5 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
