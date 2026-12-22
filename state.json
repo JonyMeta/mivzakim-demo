@@ -15464,7 +15464,7 @@
   "https://www.calcalist.co.il/market/article/bythmz00bqe",
   "https://www.calcalist.co.il/calcalistech/article/bjone1100z7l"
  ],
- "_model": "gemini-3.1-flash-lite-preview",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -16661,7 +16661,8 @@
   "2026-12-22 14:58 שר הביטחון ליברמן סייר עם הרמטכ\"ל ברצועת עזה",
   "2026-12-22 15:16 דיווחים ברצועה: 3 הרוגים בתקיפת רכב מהאוויר",
   "2026-12-22 15:24 לקראת פגישתו עם טראמפ: רה\"מ איזנקוט נחת בארה\"ב",
-  "2026-12-22 15:31 במקביל לנחיתת איזנקוט בארה\"ב, נתניהו התראיין לפוקס ניוז: \"אם יחליטו לפעול באיראן אתמוך\""
+  "2026-12-22 15:31 במקביל לנחיתת איזנקוט בארה\"ב, נתניהו התראיין לפוקס ניוז: \"אם יחליטו לפעול באיראן אתמוך\"",
+  "2026-12-22 16:25 נתניהו: אגיע לוועדת החוץ והביטחון, אעמיד את חבריה על חומרת השלכות ביטול התקיפה באיראן"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -19284,7 +19285,6 @@
   "https://www.wattan.net/ar/news/504908.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5238",
   "https://alquds.com/ar/posts/285887",
   "https://alquds.com/ar/posts/285888",
   "https://alquds.com/ar/posts/285889",
@@ -22283,14 +22283,10 @@
   "https://alquds.com/ar/community/5489",
   "https://alquds.com/ar/posts/531124",
   "https://alquds.com/ar/posts/531125",
-  "https://alquds.com/ar/posts/531127"
+  "https://alquds.com/ar/posts/531127",
+  "https://alquds.com/ar/posts/531129"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796630499",
-  "https://www.aljazeera.net/?t=1796636282",
-  "https://www.aljazeera.net/?t=1796633788",
-  "https://www.aljazeera.net/?t=1795611989",
-  "https://www.aljazeera.net/?t=1796637396",
   "https://www.aljazeera.net/?t=1796634317",
   "https://www.aljazeera.net/?t=1796632008",
   "https://www.aljazeera.net/?t=1796632908",
@@ -25285,7 +25281,12 @@
   "https://www.aljazeera.net/?t=1797941305",
   "https://www.aljazeera.net/?t=1797937325",
   "https://www.aljazeera.net/?t=1797940570",
-  "https://www.aljazeera.net/?t=1797926748"
+  "https://www.aljazeera.net/?t=1797926748",
+  "https://www.aljazeera.net/?t=1797938970",
+  "https://www.aljazeera.net/?t=1797944310",
+  "https://www.aljazeera.net/?t=1797879576",
+  "https://www.aljazeera.net/?t=1797931660",
+  "https://www.aljazeera.net/?t=1791042179"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
