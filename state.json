@@ -2088,7 +2088,8 @@
   "https://www.ynet.co.il/news/article/hywpnfwbxx",
   "https://www.ynet.co.il/news/article/sknndkdbxl",
   "https://www.ynet.co.il/news/article/sksvwcvwxe",
-  "https://www.ynet.co.il/news/article/hkba00fd11xe"
+  "https://www.ynet.co.il/news/article/hkba00fd11xe",
+  "https://www.ynet.co.il/news/article/h1nahqvwqe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -8994,7 +8995,8 @@
   "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/.highlight/000001a2-9a5a-d738-adb7-fe7a48520000",
   "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-22/ty-article/.premium/000001a2-9a14-d738-adb7-fe7ea3b90000",
   "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/.premium/000001a2-9a5a-d9ee-afe3-9a5f61ac0000",
-  "https://www.haaretz.co.il/family/2026-12-22/ty-article/.premium/000001a2-938d-de99-a1bb-97fd8ee20000"
+  "https://www.haaretz.co.il/family/2026-12-22/ty-article/.premium/000001a2-938d-de99-a1bb-97fd8ee20000",
+  "https://www.haaretz.co.il/sport/nba/2026-12-22/ty-article/000001a2-9c57-d7a9-a1b6-ddd7cc840000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22022698",
@@ -17421,7 +17423,8 @@
   "https://www.sadanews.ps/news/363875.html",
   "https://www.sadanews.ps/news/363879.html",
   "https://www.sadanews.ps/news/363883.html",
-  "https://www.sadanews.ps/business/363887.html"
+  "https://www.sadanews.ps/business/363887.html",
+  "https://www.sadanews.ps/videos/363898.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -18976,17 +18979,6 @@
   "https://www.wattan.net/ar/news/504849.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285667",
-  "https://alquds.com/ar/posts/285668",
-  "https://alquds.com/ar/community/5223",
-  "https://alquds.com/ar/posts/285684",
-  "https://alquds.com/ar/posts/285686",
-  "https://alquds.com/ar/posts/285687",
-  "https://alquds.com/ar/posts/285688",
-  "https://alquds.com/ar/posts/285689",
-  "https://alquds.com/ar/posts/285691",
-  "https://alquds.com/ar/posts/285692",
-  "https://alquds.com/ar/community/5224",
   "https://alquds.com/ar/posts/285696",
   "https://alquds.com/ar/posts/285695",
   "https://alquds.com/ar/community/5225",
@@ -21975,7 +21967,18 @@
   "https://alquds.com/ar/posts/530887",
   "https://alquds.com/ar/posts/530888",
   "https://alquds.com/ar/posts/530890",
-  "https://alquds.com/ar/posts/530892"
+  "https://alquds.com/ar/posts/530892",
+  "https://alquds.com/ar/posts/530896",
+  "https://alquds.com/ar/posts/530893",
+  "https://alquds.com/ar/posts/530897",
+  "https://alquds.com/ar/posts/530898",
+  "https://alquds.com/ar/posts/530899",
+  "https://alquds.com/ar/posts/530900",
+  "https://alquds.com/ar/posts/530901",
+  "https://alquds.com/ar/posts/530902",
+  "https://alquds.com/ar/posts/530903",
+  "https://alquds.com/ar/posts/530904",
+  "https://alquds.com/ar/posts/530905"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796590128",
@@ -25654,5 +25657,7 @@
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
