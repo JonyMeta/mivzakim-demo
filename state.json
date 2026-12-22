@@ -13072,7 +13072,8 @@
   "https://www.jpost.com/israel-news/crime-in-israel/article-919050",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919057",
   "https://www.jpost.com/israel-news/crime-in-israel/article-919060",
-  "https://www.jpost.com/israel-news/crime-in-israel/article-919061"
+  "https://www.jpost.com/israel-news/crime-in-israel/article-919061",
+  "https://www.jpost.com/israel-news/sports/article-919063"
  ],
  "globes": [
   "1001565252",
@@ -19482,10 +19483,6 @@
   "https://www.wattan.net/ar/news/504937.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286084",
-  "https://alquds.com/ar/posts/286087",
-  "https://alquds.com/ar/posts/286086",
-  "https://alquds.com/ar/posts/286088",
   "https://alquds.com/ar/posts/286089",
   "https://alquds.com/ar/posts/286090",
   "https://alquds.com/ar/posts/286091",
@@ -22481,7 +22478,11 @@
   "https://alquds.com/ar/posts/531303",
   "https://alquds.com/ar/posts/531304",
   "https://alquds.com/ar/posts/531306",
-  "https://alquds.com/ar/community/5495"
+  "https://alquds.com/ar/community/5495",
+  "https://alquds.com/ar/posts/531309",
+  "https://alquds.com/ar/posts/531310",
+  "https://alquds.com/ar/posts/531311",
+  "https://alquds.com/ar/posts/531312"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796652603",
@@ -25854,7 +25855,8 @@
   "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
   "https://www.nytimes.com/2026/12/22/world/middleeast/iran-ban-female-motorcyclists.html",
   "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
-  "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html"
+  "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+  "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -26177,5 +26179,7 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
