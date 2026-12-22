@@ -9156,11 +9156,6 @@
   "https://www.haaretz.co.il/digital/daily/2026-12-22/ty-article/.premium/000001a2-9e5a-dcd0-adbf-9e5f55680000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22027357",
-  "https://www.israelhayom.co.il/forreal/global/article/22027279",
-  "https://www.israelhayom.co.il/news/politics/article/22027455",
-  "https://www.israelhayom.co.il/lifestyle/relationship/article/22027467",
-  "https://www.israelhayom.co.il/culture/films/article/22027508",
   "https://www.israelhayom.co.il/business/real-estate/article/22026361",
   "https://www.israelhayom.co.il/news/local/article/22027431",
   "https://www.israelhayom.co.il/magazine/shishabat/article/22019959",
@@ -12155,7 +12150,12 @@
   "https://www.israelhayom.co.il/forreal/localy/article/22118912",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22119724",
   "https://www.israelhayom.co.il/news/crime/article/22119696",
-  "https://www.israelhayom.co.il/news/education/article/22119949"
+  "https://www.israelhayom.co.il/news/education/article/22119949",
+  "https://www.israelhayom.co.il/news/crime/article/22119369",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/21391356",
+  "https://www.israelhayom.co.il/food/recipes/article/22118768",
+  "https://www.israelhayom.co.il/culture/films/article/22119710",
+  "https://www.israelhayom.co.il/opinions/article/22120110"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13944,7 +13944,9 @@
   "1001568490",
   "1001568384",
   "1001568595",
-  "1001568356"
+  "1001568356",
+  "1001568543",
+  "1001568527"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -19325,7 +19327,8 @@
   "https://www.wattan.net/ar/news/504909.html",
   "https://www.wattan.net/ar/news/504910.html",
   "https://www.wattan.net/ar/news/504911.html",
-  "https://www.wattan.net/ar/news/504912.html"
+  "https://www.wattan.net/ar/news/504912.html",
+  "https://www.wattan.net/ar/news/504913.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/285980",
@@ -25856,7 +25859,8 @@
   "https://www.cnn.com/2026/12/20/middleeast/lebanon-killed-hezbollah-beirut-intl",
   "https://www.cnn.com/2026/12/21/middleeast/eisenkot-trump-meeting-intl",
   "https://www.cnn.com/2026/12/21/politics/trump-eisenkot-diplomatic-opportunity-mcgurk",
-  "https://www.cnn.com/2026/12/22/middleeast/iraq-iran-drone-strike-us-intl"
+  "https://www.cnn.com/2026/12/22/middleeast/iraq-iran-drone-strike-us-intl",
+  "https://www.cnn.com/2026/12/22/politics/hegseth-summoned-testify-congress-iran-war"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
