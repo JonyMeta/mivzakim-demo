@@ -2108,7 +2108,8 @@
   "https://www.ynet.co.il/news/article/b1xzuav117l",
   "https://www.ynet.co.il/news/article/b1npyapwme",
   "https://www.ynet.co.il/news/article/h1ruvtdz7l",
-  "https://www.ynet.co.il/news/article/b1dr3aw11qx"
+  "https://www.ynet.co.il/news/article/b1dr3aw11qx",
+  "https://www.ynet.co.il/news/article/rykj1apwmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -15341,7 +15342,8 @@
   "https://www.calcalist.co.il/conferences/article/skqdl2dzql",
   "https://www.calcalist.co.il/conferences/article/rkklqap11mx",
   "https://www.calcalist.co.il/market/article/byjpftpzqg",
-  "https://www.calcalist.co.il/article/sychz6vbql"
+  "https://www.calcalist.co.il/article/sychz6vbql",
+  "https://www.calcalist.co.il/local_news/article/b1da11rwzxe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -25805,5 +25807,7 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
