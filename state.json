@@ -3812,7 +3812,8 @@
   "https://www.timesofisrael.com/liveblog_entry/beirut-blast-indictment-accuses-more-than-50-former-officials-of-murder/",
   "https://www.timesofisrael.com/liveblog_entry/police-10-more-minors-arrested-for-vandalism-after-anti-government-protest-in-ashdod/",
   "https://www.timesofisrael.com/liveblog_entry/herzog-rides-on-bus-with-arab-driver-attacked-during-right-wing-protest/",
-  "https://www.timesofisrael.com/liveblog_entry/anti-government-protesters-block-traffic-at-entrance-to-jerusalem/"
+  "https://www.timesofisrael.com/liveblog_entry/anti-government-protesters-block-traffic-at-entrance-to-jerusalem/",
+  "https://www.timesofisrael.com/liveblog_entry/uae-blasts-israeli-politicians-for-racist-statements-against-arab-israelis/"
  ],
  "maariv": [
   "1393456",
@@ -13060,7 +13061,9 @@
   "https://www.jpost.com/israel-news/crime-in-israel/article-919051",
   "https://www.jpost.com/israel-news/article-919052",
   "https://www.jpost.com/israel-news/sports/article-919054",
-  "https://www.jpost.com/israel-news/article-919055"
+  "https://www.jpost.com/israel-news/article-919055",
+  "https://www.jpost.com/israel-news/crime-in-israel/article-919050",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919057"
  ],
  "globes": [
   "1001565252",
@@ -19463,10 +19466,11 @@
   "https://www.wattan.net/ar/news/504931.html",
   "https://www.wattan.net/ar/news/504932.html",
   "https://www.wattan.net/ar/news/504933.html",
-  "https://www.wattan.net/ar/news/504934.html"
+  "https://www.wattan.net/ar/news/504934.html",
+  "https://www.wattan.net/ar/news/504935.html",
+  "https://www.wattan.net/ar/news/504936.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286081",
   "https://alquds.com/ar/posts/286082",
   "https://alquds.com/ar/posts/286084",
   "https://alquds.com/ar/posts/286087",
@@ -22465,7 +22469,8 @@
   "https://alquds.com/ar/posts/531299",
   "https://alquds.com/ar/posts/531300",
   "https://alquds.com/ar/posts/531303",
-  "https://alquds.com/ar/posts/531304"
+  "https://alquds.com/ar/posts/531304",
+  "https://alquds.com/ar/posts/531306"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796659699",
@@ -26161,5 +26166,7 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
