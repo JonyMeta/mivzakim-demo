@@ -3775,7 +3775,8 @@
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-defends-right-wing-protests-calls-reports-of-violence-a-misrepresentation/",
   "https://www.timesofisrael.com/liveblog_entry/iran-warns-attack-on-its-nationals-and-interests-in-iraq-will-not-go-unanswered/",
   "https://www.timesofisrael.com/liveblog_entry/us-defense-secretary-hegseth-called-to-testify-in-senate-on-iran-next-month/",
-  "https://www.timesofisrael.com/liveblog_entry/lapid-slams-netanyahu-for-fox-interview-before-eisenkot-trump-meeting-trying-to-harm-the-country/"
+  "https://www.timesofisrael.com/liveblog_entry/lapid-slams-netanyahu-for-fox-interview-before-eisenkot-trump-meeting-trying-to-harm-the-country/",
+  "https://www.timesofisrael.com/liveblog_entry/netanyahu-vows-to-appear-with-katz-former-aides-at-knesset-hearing-on-disputed-iran-strike-plan/"
  ],
  "maariv": [
   "1393456",
@@ -5476,7 +5477,9 @@
   "1401385",
   "1401396",
   "1401400",
-  "1401415"
+  "1401415",
+  "1401418",
+  "1401419"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9141,22 +9144,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/.premium/000001a2-9cfc-de06-a9f3-dffdb61a0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22026866",
-  "https://www.israelhayom.co.il/business/real-estate/article/22006835",
-  "https://www.israelhayom.co.il/business/real-estate/article/22007097",
-  "https://www.israelhayom.co.il/business/real-estate/article/22007932",
-  "https://www.israelhayom.co.il/business/real-estate/article/22008368",
-  "https://www.israelhayom.co.il/business/real-estate/article/22008604",
-  "https://www.israelhayom.co.il/business/real-estate/article/22011974",
-  "https://www.israelhayom.co.il/business/real-estate/article/22008687",
-  "https://www.israelhayom.co.il/business/real-estate/article/22012492",
-  "https://www.israelhayom.co.il/business/real-estate/article/22013538",
-  "https://www.israelhayom.co.il/business/real-estate/article/22013759",
-  "https://www.israelhayom.co.il/business/real-estate/article/22013951",
-  "https://www.israelhayom.co.il/business/real-estate/article/22019348",
-  "https://www.israelhayom.co.il/business/real-estate/article/22019679",
-  "https://www.israelhayom.co.il/business/real-estate/article/22019562",
-  "https://www.israelhayom.co.il/business/real-estate/article/22020742",
   "https://www.israelhayom.co.il/business/real-estate/article/22021310",
   "https://www.israelhayom.co.il/business/real-estate/article/22021398",
   "https://www.israelhayom.co.il/business/real-estate/article/22021810",
@@ -12140,7 +12127,23 @@
   "https://www.israelhayom.co.il/business/real-estate/article/22119125",
   "https://www.israelhayom.co.il/lifestyle/beauty/article/22118994",
   "https://www.israelhayom.co.il/business/real-estate/article/22117977",
-  "https://www.israelhayom.co.il/mumlazim/article/22119275"
+  "https://www.israelhayom.co.il/mumlazim/article/22119275",
+  "https://www.israelhayom.co.il/mumlazim/article/22119303",
+  "https://www.israelhayom.co.il/mumlazim/article/22119300",
+  "https://www.israelhayom.co.il/mumlazim/article/22119297",
+  "https://www.israelhayom.co.il/mumlazim/article/22119294",
+  "https://www.israelhayom.co.il/mumlazim/article/22119285",
+  "https://www.israelhayom.co.il/mumlazim/article/22119279",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22119244",
+  "https://www.israelhayom.co.il/business/article/22119001",
+  "https://www.israelhayom.co.il/business/real-estate/article/22119246",
+  "https://www.israelhayom.co.il/news/crime/article/22119262",
+  "https://www.israelhayom.co.il/lifestyle/design/article/22119229",
+  "https://www.israelhayom.co.il/news/local/article/22119464",
+  "https://www.israelhayom.co.il/forreal/global/article/22119177",
+  "https://www.israelhayom.co.il/sport/other-sports/article/22119015",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22119462",
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22119098"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15474,7 +15477,7 @@
   "https://www.calcalist.co.il/calcalistech/article/bjone1100z7l",
   "https://www.calcalist.co.il/world_news/article/hyk7pzdzml"
  ],
- "_model": "gemini-3.1-flash-lite-preview",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -22300,11 +22303,6 @@
   "https://alquds.com/ar/posts/531156"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796591757",
-  "https://www.aljazeera.net/?t=1796636506",
-  "https://www.aljazeera.net/?t=1796641515",
-  "https://www.aljazeera.net/?t=1796639378",
-  "https://www.aljazeera.net/?t=1796642490",
   "https://www.aljazeera.net/?t=1796629357",
   "https://www.aljazeera.net/?t=1796640173",
   "https://www.aljazeera.net/?p=10215075",
@@ -25299,7 +25297,12 @@
   "https://www.aljazeera.net/?t=1797936678",
   "https://www.aljazeera.net/?t=1797938076",
   "https://www.aljazeera.net/?t=1797941825",
-  "https://www.aljazeera.net/?t=1797950044"
+  "https://www.aljazeera.net/?t=1797950044",
+  "https://www.aljazeera.net/?t=1797944879",
+  "https://www.aljazeera.net/?t=1797944236",
+  "https://www.aljazeera.net/?t=1797941355",
+  "https://www.aljazeera.net/?t=1797943648",
+  "https://www.aljazeera.net/?t=1797945361"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
