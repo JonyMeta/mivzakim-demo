@@ -2133,7 +2133,8 @@
   "https://www.ynet.co.il/news/article/rjkrdz0011xg",
   "https://www.ynet.co.il/news/article/sysji11db7x",
   "https://www.ynet.co.il/news/article/byek6zuwqe",
-  "https://www.ynet.co.il/news/article/rj1vumdbqe"
+  "https://www.ynet.co.il/news/article/rj1vumdbqe",
+  "https://www.ynet.co.il/news/article/rkuexqowme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3779,7 +3780,8 @@
   "https://www.timesofisrael.com/liveblog_entry/lapid-slams-netanyahu-for-fox-interview-before-eisenkot-trump-meeting-trying-to-harm-the-country/",
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-vows-to-appear-with-katz-former-aides-at-knesset-hearing-on-disputed-iran-strike-plan/",
   "https://www.timesofisrael.com/liveblog_entry/cogat-commander-meets-with-jerusalem-church-leaders-to-coordinate-christmas-preparations/",
-  "https://www.timesofisrael.com/liveblog_entry/17-reported-killed-in-strike-on-sanaa-that-houthis-blame-on-saudi-arabia/"
+  "https://www.timesofisrael.com/liveblog_entry/17-reported-killed-in-strike-on-sanaa-that-houthis-blame-on-saudi-arabia/",
+  "https://www.timesofisrael.com/liveblog_entry/several-tankers-hit-off-coasts-of-iraq-and-uae-in-latest-gulf-escalation/"
  ],
  "maariv": [
   "1393456",
@@ -9150,7 +9152,8 @@
   "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/.premium/000001a2-9cfc-de06-a9f3-dffdb61a0000",
   "https://www.haaretz.co.il/opinions/2026-12-22/ty-article-opinion/.highlight/000001a2-9d9f-d1d0-a7b7-dd9f49df0000",
   "https://www.haaretz.co.il/sport/basketball/2026-12-22/ty-article-magazine/.premium/000001a2-9df4-da91-afeb-fdffe2c60000",
-  "https://www.haaretz.co.il/news/world/america/2026-12-22/ty-article-magazine/.premium/000001a2-9e37-dba8-a5f6-bfff78b00000"
+  "https://www.haaretz.co.il/news/world/america/2026-12-22/ty-article-magazine/.premium/000001a2-9e37-dba8-a5f6-bfff78b00000",
+  "https://www.haaretz.co.il/digital/daily/2026-12-22/ty-article/.premium/000001a2-9e5a-dcd0-adbf-9e5f55680000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/business/real-estate/article/22022049",
@@ -13939,7 +13942,9 @@
   "1001568487",
   "1001568390",
   "1001568490",
-  "1001568384"
+  "1001568384",
+  "1001568595",
+  "1001568356"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -15489,7 +15494,9 @@
   "https://www.calcalist.co.il/calcalistech/article/bjone1100z7l",
   "https://www.calcalist.co.il/world_news/article/hyk7pzdzml",
   "https://www.calcalist.co.il/real-estate/article/b1t0az00bqe",
-  "https://www.calcalist.co.il/calcalistech/article/bygudmu11mg"
+  "https://www.calcalist.co.il/calcalistech/article/bygudmu11mg",
+  "https://www.calcalist.co.il/local_news/article/bjxpkxdbml",
+  "https://www.calcalist.co.il/local_news/article/r1u9pm00wxg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19320,12 +19327,6 @@
   "https://www.wattan.net/ar/news/504912.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285958",
-  "https://alquds.com/ar/posts/285961",
-  "https://alquds.com/ar/posts/285963",
-  "https://alquds.com/ar/posts/285964",
-  "https://alquds.com/ar/posts/285967",
-  "https://alquds.com/ar/posts/285970",
   "https://alquds.com/ar/posts/285971",
   "https://alquds.com/ar/posts/285974",
   "https://alquds.com/ar/posts/285979",
@@ -22319,7 +22320,13 @@
   "https://alquds.com/ar/posts/531196",
   "https://alquds.com/ar/posts/531197",
   "https://alquds.com/ar/posts/531198",
-  "https://alquds.com/ar/community/5490"
+  "https://alquds.com/ar/community/5490",
+  "https://alquds.com/ar/community/5491",
+  "https://alquds.com/ar/posts/531199",
+  "https://alquds.com/ar/posts/531200",
+  "https://alquds.com/ar/posts/531201",
+  "https://alquds.com/ar/posts/531202",
+  "https://alquds.com/ar/posts/531203"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796638053",
