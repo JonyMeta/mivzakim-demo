@@ -2089,7 +2089,8 @@
   "https://www.ynet.co.il/news/article/sknndkdbxl",
   "https://www.ynet.co.il/news/article/sksvwcvwxe",
   "https://www.ynet.co.il/news/article/hkba00fd11xe",
-  "https://www.ynet.co.il/news/article/h1nahqvwqe"
+  "https://www.ynet.co.il/news/article/h1nahqvwqe",
+  "https://www.ynet.co.il/news/article/bypya9vwmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3706,7 +3707,8 @@
   "https://www.timesofisrael.com/liveblog_entry/anthropic-updates-claudes-rules-in-move-aimed-at-better-policing-of-ai/",
   "https://www.timesofisrael.com/liveblog_entry/knesset-defense-panel-head-denies-netanyahu-claim-of-canceled-iran-attack-simply-not-true/",
   "https://www.timesofisrael.com/liveblog_entry/report-idf-chief-balked-at-netanyahu-order-to-prepare-for-iran-strike-within-days-as-new-government-sworn-in/",
-  "https://www.timesofisrael.com/liveblog_entry/tanker-hit-off-iraqs-faw-says-maritime-agency-no-injuries-reported/"
+  "https://www.timesofisrael.com/liveblog_entry/tanker-hit-off-iraqs-faw-says-maritime-agency-no-injuries-reported/",
+  "https://www.timesofisrael.com/liveblog_entry/germanys-merz-says-bundesrat-free-to-submit-motion-on-afd-ban-no-need-for-working-group/"
  ],
  "maariv": [
   "1393456",
@@ -8996,7 +8998,8 @@
   "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-22/ty-article/.premium/000001a2-9a14-d738-adb7-fe7ea3b90000",
   "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/.premium/000001a2-9a5a-d9ee-afe3-9a5f61ac0000",
   "https://www.haaretz.co.il/family/2026-12-22/ty-article/.premium/000001a2-938d-de99-a1bb-97fd8ee20000",
-  "https://www.haaretz.co.il/sport/nba/2026-12-22/ty-article/000001a2-9c57-d7a9-a1b6-ddd7cc840000"
+  "https://www.haaretz.co.il/sport/nba/2026-12-22/ty-article/000001a2-9c57-d7a9-a1b6-ddd7cc840000",
+  "https://www.haaretz.co.il/gallery/art/2026-12-22/ty-article-magazine/.premium/000001a2-9825-dfa3-a1e3-bc350db20000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22022698",
@@ -18979,8 +18982,6 @@
   "https://www.wattan.net/ar/news/504849.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285696",
-  "https://alquds.com/ar/posts/285695",
   "https://alquds.com/ar/community/5225",
   "https://alquds.com/ar/posts/285697",
   "https://alquds.com/ar/posts/285699",
@@ -21978,7 +21979,9 @@
   "https://alquds.com/ar/posts/530902",
   "https://alquds.com/ar/posts/530903",
   "https://alquds.com/ar/posts/530904",
-  "https://alquds.com/ar/posts/530905"
+  "https://alquds.com/ar/posts/530905",
+  "https://alquds.com/ar/posts/530906",
+  "https://alquds.com/ar/posts/530907"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796590128",
@@ -25657,7 +25660,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
