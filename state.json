@@ -5423,7 +5423,8 @@
   "1401319",
   "1401325",
   "1401326",
-  "1401330"
+  "1401330",
+  "1401334"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -17571,7 +17572,8 @@
   "https://www.sadanews.ps/articles/363941.html",
   "https://www.sadanews.ps/news/363945.html",
   "https://www.sadanews.ps/news/363960.html",
-  "https://www.sadanews.ps/news/363964.html"
+  "https://www.sadanews.ps/news/363964.html",
+  "https://www.sadanews.ps/news/363968.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -19148,11 +19150,10 @@
   "https://www.wattan.net/ar/news/504874.html",
   "https://www.wattan.net/ar/news/504875.html",
   "https://www.wattan.net/ar/news/504876.html",
-  "https://www.wattan.net/ar/news/504877.html"
+  "https://www.wattan.net/ar/news/504877.html",
+  "https://www.wattan.net/ar/news/504878.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285790",
-  "https://alquds.com/ar/posts/285791",
   "https://alquds.com/ar/posts/285792",
   "https://alquds.com/ar/posts/285798",
   "https://alquds.com/ar/posts/285800",
@@ -22150,7 +22151,9 @@
   "https://alquds.com/ar/posts/531018",
   "https://alquds.com/ar/posts/531019",
   "https://alquds.com/ar/posts/531020",
-  "https://alquds.com/ar/posts/531022"
+  "https://alquds.com/ar/posts/531022",
+  "https://alquds.com/ar/posts/531024",
+  "https://alquds.com/ar/posts/531027"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796624827",
@@ -25834,7 +25837,5 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
