@@ -13041,7 +13041,8 @@
   "https://www.jpost.com/israel-news/article-919049",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919046",
   "https://www.jpost.com/israel-news/crime-in-israel/article-919051",
-  "https://www.jpost.com/israel-news/article-919052"
+  "https://www.jpost.com/israel-news/article-919052",
+  "https://www.jpost.com/israel-news/sports/article-919054"
  ],
  "globes": [
   "1001565252",
@@ -19435,7 +19436,6 @@
   "https://www.wattan.net/ar/news/504927.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286062",
   "https://alquds.com/ar/posts/286063",
   "https://alquds.com/ar/posts/286064",
   "https://alquds.com/ar/posts/286066",
@@ -22434,7 +22434,8 @@
   "https://alquds.com/ar/posts/531276",
   "https://alquds.com/ar/posts/531277",
   "https://alquds.com/ar/posts/531282",
-  "https://alquds.com/ar/posts/531283"
+  "https://alquds.com/ar/posts/531283",
+  "https://alquds.com/ar/posts/531284"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796657299",
@@ -26129,5 +26130,8 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
