@@ -3803,7 +3803,8 @@
   "https://www.timesofisrael.com/liveblog_entry/us-embassies-in-mideast-reissue-security-alerts-warning-of-possible-iran-attacks/",
   "https://www.timesofisrael.com/liveblog_entry/palestinian-teen-shot-dead-by-idf-in-west-bank-military-says-he-threw-explosive-at-troops/",
   "https://www.timesofisrael.com/liveblog_entry/report-netanyahu-ordered-idf-to-prepare-to-attack-iran-without-us-zamir-scuttled-plan-after-centcom-opposition/",
-  "https://www.timesofisrael.com/liveblog_entry/white-house-not-paying-attention-to-netanyahus-claims-about-iran-attack-focused-on-work-with-current-pm-us-official-to-toi/"
+  "https://www.timesofisrael.com/liveblog_entry/white-house-not-paying-attention-to-netanyahus-claims-about-iran-attack-focused-on-work-with-current-pm-us-official-to-toi/",
+  "https://www.timesofisrael.com/liveblog_entry/police-two-arrested-for-vandalism-arson-after-anti-government-protest-in-ashdod/"
  ],
  "maariv": [
   "1393456",
@@ -15575,7 +15576,7 @@
   "https://www.calcalist.co.il/calcalistech/article/s1ekbsdbql",
   "https://www.calcalist.co.il/local_news/article/b1u8ls00w7l"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -16785,7 +16786,8 @@
   "2026-12-22 20:32 חשיפה: איזנקוט יציע לטראמפ להקים פורום לדיון אסטרטגי משותף בסוגיה האיראנית",
   "2026-12-22 20:45 בסעודיה תולים עיניים בממשלת איזנקוט: \"מקווים שיהיה כמו רבין\"",
   "2026-12-22 21:02 ליברמן לזמיר בפגישתם: \"הפקודה לדרוך את המערכת לתקיפה באיראן לא חוקית, תתעלם ממנה\"",
-  "2026-12-22 21:04 שני מפגינים עוכבו לחקירה בחשד שביצעו מעשי ונדליזם והצתה בהפגנה נגד הממשלה באשדוד"
+  "2026-12-22 21:04 שני מפגינים עוכבו לחקירה בחשד שביצעו מעשי ונדליזם והצתה בהפגנה נגד הממשלה באשדוד",
+  "2026-12-22 21:34 השר תיבון לכאן מורשת: \"אחזיר את המס על הכלים החד-פעמיים\"; ש\"ס תקפה: פגיעה מכוונת בחרדים"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -19433,8 +19435,6 @@
   "https://www.wattan.net/ar/news/504927.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286060",
-  "https://alquds.com/ar/posts/286061",
   "https://alquds.com/ar/posts/286062",
   "https://alquds.com/ar/posts/286063",
   "https://alquds.com/ar/posts/286064",
@@ -22432,11 +22432,11 @@
   "https://alquds.com/ar/posts/531274",
   "https://alquds.com/ar/posts/531275",
   "https://alquds.com/ar/posts/531276",
-  "https://alquds.com/ar/posts/531277"
+  "https://alquds.com/ar/posts/531277",
+  "https://alquds.com/ar/posts/531282",
+  "https://alquds.com/ar/posts/531283"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796656026",
-  "https://www.aljazeera.net/?t=1796638428",
   "https://www.aljazeera.net/?t=1796657299",
   "https://www.aljazeera.net/?t=1796652632",
   "https://www.aljazeera.net/?t=1796652875",
@@ -25434,7 +25434,9 @@
   "https://www.aljazeera.net/?t=1797953692",
   "https://www.aljazeera.net/?t=1797947641",
   "https://www.aljazeera.net/?t=1797931618",
-  "https://www.aljazeera.net/?t=1797954240"
+  "https://www.aljazeera.net/?t=1797954240",
+  "https://www.aljazeera.net/?t=1797951514",
+  "https://www.aljazeera.net/?t=1797953378"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -26127,7 +26129,5 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
