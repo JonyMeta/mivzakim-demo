@@ -9204,7 +9204,6 @@
   "https://www.haaretz.co.il/news/politi/2026-12-22/ty-article/000001a2-9efc-dcd0-adbf-9efdee780000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/22028963",
   "https://www.israelhayom.co.il/forreal/global/article/22028829",
   "https://www.israelhayom.co.il/culture/tv/article/22028733",
   "https://www.israelhayom.co.il/culture/films/article/22028906",
@@ -12203,7 +12202,8 @@
   "https://www.israelhayom.co.il/culture/tv/article/22120889",
   "https://www.israelhayom.co.il/news/politics/article/22121001",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22121100",
-  "https://www.israelhayom.co.il/news/welfare/article/22121146"
+  "https://www.israelhayom.co.il/news/welfare/article/22121146",
+  "https://www.israelhayom.co.il/culture/stage/article/22121105"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -14011,7 +14011,8 @@
   "1001568587",
   "1001568539",
   "1001568491",
-  "1001568581"
+  "1001568581",
+  "1001568639"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -15574,7 +15575,7 @@
   "https://www.calcalist.co.il/calcalistech/article/s1ekbsdbql",
   "https://www.calcalist.co.il/local_news/article/b1u8ls00w7l"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -26068,7 +26069,8 @@
   "https://www.wsj.com/opinion/the-iran-war-will-raise-your-grocery-bill-209a09d2",
   "https://www.wsj.com/opinion/dont-let-the-saudis-subvert-the-abraham-accords-69dd755b",
   "https://www.wsj.com/business/energy-oil/oil-prices-rise-as-escalating-middle-east-shipping-risks-threaten-flows-5e0bae13",
-  "https://www.wsj.com/world/middle-east/attacks-spread-across-persian-gulf-as-targets-in-iraq-and-kuwait-are-hit-0b97816d"
+  "https://www.wsj.com/world/middle-east/attacks-spread-across-persian-gulf-as-targets-in-iraq-and-kuwait-are-hit-0b97816d",
+  "https://www.wsj.com/politics/national-security/hegseth-called-to-testify-on-iran-war-as-democrats-prepare-to-take-senate-control-77eac695"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
@@ -26125,5 +26127,7 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
