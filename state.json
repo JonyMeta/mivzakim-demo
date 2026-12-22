@@ -2123,7 +2123,8 @@
   "https://www.ynet.co.il/news/article/rkpi4kowqg",
   "https://www.ynet.co.il/news/article/H1Kk3100bme",
   "https://www.ynet.co.il/news/article/hkanje00zxl",
-  "https://www.ynet.co.il/news/article/bkx5mg00b7x"
+  "https://www.ynet.co.il/news/article/bkx5mg00b7x",
+  "https://www.ynet.co.il/news/article/rkzwdk00zxl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5448,7 +5449,9 @@
   "1401357",
   "1401359",
   "1401363",
-  "1401368"
+  "1401368",
+  "1401373",
+  "1401374"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9100,17 +9103,10 @@
   "https://www.haaretz.co.il/science/archeology/2026-12-22/ty-article-magazine/.premium/000001a2-9ce0-d1ae-a3fb-9fec31160000",
   "https://www.haaretz.co.il/gallery/cinema/2026-12-22/ty-article/.premium/000001a2-9d83-dc5c-ada3-dfb3deea0000",
   "https://www.haaretz.co.il/news/law/2026-12-22/ty-article/.premium/000001a2-9d60-d738-adb7-ff6af7a20000",
-  "https://www.haaretz.co.il/news/law/2026-12-22/ty-article/000001a2-9d6b-d3ee-a9eb-bf6ff52b0000"
+  "https://www.haaretz.co.il/news/law/2026-12-22/ty-article/000001a2-9d6b-d3ee-a9eb-bf6ff52b0000",
+  "https://www.haaretz.co.il/opinions/2026-12-22/ty-article-opinion/.premium/000001a2-9dae-d1d0-a7b7-ddbe35a80000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/mumlazim/article/22026195",
-  "https://www.israelhayom.co.il/lifestyle/faith-and-tradition/article/22025941",
-  "https://www.israelhayom.co.il/culture/films/article/22026044",
-  "https://www.israelhayom.co.il/news/world-news/other/article/22025930",
-  "https://www.israelhayom.co.il/news/politics/article/22026020",
-  "https://www.israelhayom.co.il/news/local/article/22025974",
-  "https://www.israelhayom.co.il/sport/offside/article/22026184",
-  "https://www.israelhayom.co.il/forreal/localy/article/22026295",
   "https://www.israelhayom.co.il/business/consumers/article/22026297",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22026277",
   "https://www.israelhayom.co.il/weather/article/22026323",
@@ -12102,7 +12098,15 @@
   "https://www.israelhayom.co.il/forreal/localy/article/22117984",
   "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22117962",
   "https://www.israelhayom.co.il/news/geopolitics/article/22117887",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22118118"
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22118118",
+  "https://www.israelhayom.co.il/news/politics/article/22118069",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22118152",
+  "https://www.israelhayom.co.il/sport/offside/article/22115505",
+  "https://www.israelhayom.co.il/forreal/paparazzi/article/22118131",
+  "https://www.israelhayom.co.il/news/politics/article/22118150",
+  "https://www.israelhayom.co.il/food/recipes/article/22117397",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22118351",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22118338"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15419,7 +15423,8 @@
   "https://www.calcalist.co.il/market/article/bjk2vyobxl",
   "https://www.calcalist.co.il/local_news/article/rybgy1uzxe",
   "https://www.calcalist.co.il/local_news/article/bjtec1uzqx",
-  "https://www.calcalist.co.il/calcalistech/article/rkxknjubqg"
+  "https://www.calcalist.co.il/calcalistech/article/rkxknjubqg",
+  "https://www.calcalist.co.il/calcalistech/article/h1tm2jp11qx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -16614,7 +16619,8 @@
   "2026-12-22 12:46 נתניהו דחה את דברי רה\"מ איזנקוט וטען: \"תוכנית התקיפה באיראן הוצגה לו באריכות ובפירוט\"",
   "2026-12-22 13:17 איזנקוט ליו\"ר ועדת החוץ והביטחון: \"זמן דיון דחוף לבירור העובדות בנוגע לתוכנית התקיפה\"",
   "2026-12-22 13:17 איזנקוט לרם בן ברק: \"מבקש לזמן דיון דחוף לבירור העובדות בנוגע לתוכנית התקיפה באיראן\"",
-  "2026-12-22 13:56 יו\"ר ועדת החוץ והביטחון על תוכנית התקיפה באיראן: \"הגורמים הרלוונטיים יזומנו לדיון\""
+  "2026-12-22 13:56 יו\"ר ועדת החוץ והביטחון על תוכנית התקיפה באיראן: \"הגורמים הרלוונטיים יזומנו לדיון\"",
+  "2026-12-22 14:58 שר הביטחון ליברמן סייר עם הרמטכ\"ל ברצועת עזה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -17634,7 +17640,8 @@
   "https://www.sadanews.ps/business/363976.html",
   "https://www.sadanews.ps/business/363980.html",
   "https://www.sadanews.ps/news/363984.html",
-  "https://www.sadanews.ps/news/363988.html"
+  "https://www.sadanews.ps/news/363988.html",
+  "https://www.sadanews.ps/news/363992.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -19223,9 +19230,6 @@
   "https://www.wattan.net/ar/news/504895.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285860",
-  "https://alquds.com/ar/posts/285859",
-  "https://alquds.com/ar/posts/285862",
   "https://alquds.com/ar/posts/285864",
   "https://alquds.com/ar/posts/285863",
   "https://alquds.com/ar/community/5233",
@@ -22222,7 +22226,10 @@
   "https://alquds.com/ar/posts/531077",
   "https://alquds.com/ar/posts/531078",
   "https://alquds.com/ar/posts/531080",
-  "https://alquds.com/ar/posts/531082"
+  "https://alquds.com/ar/posts/531082",
+  "https://alquds.com/ar/posts/531085",
+  "https://alquds.com/ar/posts/531086",
+  "https://alquds.com/ar/posts/531087"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796623749",
@@ -25908,7 +25915,5 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2
- }
+ "_racha": {}
 }
