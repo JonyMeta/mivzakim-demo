@@ -3750,7 +3750,8 @@
   "https://www.timesofisrael.com/liveblog_entry/golan-denounces-anti-arab-mobs-jewish-supremacism-in-response-to-jerusalem-taxi-incident/",
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-presents-his-version-of-events-over-iran-attack-plan-liberman-his-mental-state-is-affecting-the-pace-of-his-lies/",
   "https://www.timesofisrael.com/liveblog_entry/1-arrested-at-demonstration-for-release-of-palestinian-student-activist-at-hebrew-university/",
-  "https://www.timesofisrael.com/liveblog_entry/eisenkot-tells-knesset-panel-to-investigate-claims-over-iran-attack-plan-amid-spat-with-netanyahu/"
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-tells-knesset-panel-to-investigate-claims-over-iran-attack-plan-amid-spat-with-netanyahu/",
+  "https://www.timesofisrael.com/liveblog_entry/knesset-defense-panel-chair-says-hell-hold-a-hearing-on-netanyahus-alleged-iran-strike-order-urges-end-to-public-comments/"
  ],
  "maariv": [
   "1393456",
@@ -9085,20 +9086,11 @@
   "https://www.haaretz.co.il/sport/opinions/2026-12-22/ty-article-magazine/.premium/000001a2-9d3b-dc5c-ada3-dfbb423b0000",
   "https://www.haaretz.co.il/news/world/europe/2026-12-22/ty-article/.premium/000001a2-9d81-d3ee-a9eb-bfa58aee0000",
   "https://www.haaretz.co.il/gallery/2026-12-22/ty-article/.premium/000001a2-9d83-dc5c-ada3-dfb3deea0000",
-  "https://www.haaretz.co.il/science/archeology/2026-12-22/ty-article-magazine/.premium/000001a2-9ce0-d1ae-a3fb-9fec31160000"
+  "https://www.haaretz.co.il/science/archeology/2026-12-22/ty-article-magazine/.premium/000001a2-9ce0-d1ae-a3fb-9fec31160000",
+  "https://www.haaretz.co.il/gallery/cinema/2026-12-22/ty-article/.premium/000001a2-9d83-dc5c-ada3-dfb3deea0000",
+  "https://www.haaretz.co.il/news/law/2026-12-22/ty-article/.premium/000001a2-9d60-d738-adb7-ff6af7a20000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/localy/article/22024552",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22025543",
-  "https://www.israelhayom.co.il/food/recipes/article/22020568",
-  "https://www.israelhayom.co.il/food/recipes/article/21875051",
-  "https://www.israelhayom.co.il/news/politics/article/22025600",
-  "https://www.israelhayom.co.il/news/transportation/article/22020689",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22025607",
-  "https://www.israelhayom.co.il/sport/article/22025672",
-  "https://www.israelhayom.co.il/magazine/shishabat/article/22022129",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22025737",
-  "https://www.israelhayom.co.il/news/law/article/22025793",
   "https://www.israelhayom.co.il/news/politics/article/22025730",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22025778",
   "https://www.israelhayom.co.il/culture/tv/article/22025780",
@@ -12087,7 +12079,18 @@
   "https://www.israelhayom.co.il/sport/other-sports/article/22117250",
   "https://www.israelhayom.co.il/business/real-estate/article/22116766",
   "https://www.israelhayom.co.il/health/article/22117532",
-  "https://www.israelhayom.co.il/forreal/localy/article/22117267"
+  "https://www.israelhayom.co.il/forreal/localy/article/22117267",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22117713",
+  "https://www.israelhayom.co.il/tech/gaming/article/22116995",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22117574",
+  "https://www.israelhayom.co.il/news/politics/article/22117760",
+  "https://www.israelhayom.co.il/news/local/article/22117709",
+  "https://www.israelhayom.co.il/news/world-news/other/article/22117377",
+  "https://www.israelhayom.co.il/sport/sports-economics/article/22117571",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22116997",
+  "https://www.israelhayom.co.il/forreal/localy/article/22117736",
+  "https://www.israelhayom.co.il/business/real-estate/article/22117688",
+  "https://www.israelhayom.co.il/food/recommendations/article/22111814"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15399,7 +15402,8 @@
   "https://www.calcalist.co.il/market/article/s18xncdzqe",
   "https://www.calcalist.co.il/local_news/article/rjrszjd117x",
   "https://www.calcalist.co.il/market/article/v1zt1piuf",
-  "https://www.calcalist.co.il/article/bjq8by00bqe"
+  "https://www.calcalist.co.il/article/bjq8by00bqe",
+  "https://www.calcalist.co.il/market/article/bjk2vyobxl"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19199,8 +19203,6 @@
   "https://www.wattan.net/ar/news/504893.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285833",
-  "https://alquds.com/ar/posts/285838",
   "https://alquds.com/ar/posts/285837",
   "https://alquds.com/ar/community/5232",
   "https://alquds.com/ar/posts/285839",
@@ -22198,12 +22200,11 @@
   "https://alquds.com/ar/posts/531051",
   "https://alquds.com/ar/posts/531052",
   "https://alquds.com/ar/posts/531053",
-  "https://alquds.com/ar/posts/531054"
+  "https://alquds.com/ar/posts/531054",
+  "https://alquds.com/ar/posts/531055",
+  "https://alquds.com/ar/posts/531059"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796498756",
-  "https://www.aljazeera.net/?t=1796628518",
-  "https://www.aljazeera.net/?t=1796625238",
   "https://www.aljazeera.net/?t=1796463345",
   "https://www.aljazeera.net/?t=1796621464",
   "https://www.aljazeera.net/?t=1796616998",
@@ -25200,7 +25201,10 @@
   "https://www.aljazeera.net/?t=1797931876",
   "https://www.aljazeera.net/?t=1797937855",
   "https://www.aljazeera.net/?t=1797933052",
-  "https://www.aljazeera.net/?t=1797938274"
+  "https://www.aljazeera.net/?t=1797938274",
+  "https://www.aljazeera.net/?t=1797934133",
+  "https://www.aljazeera.net/?t=1797930865",
+  "https://www.aljazeera.net/?t=1797935641"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -25882,5 +25886,7 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
