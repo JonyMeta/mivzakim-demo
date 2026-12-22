@@ -3818,7 +3818,8 @@
   "https://www.timesofisrael.com/liveblog_entry/anti-government-protesters-block-traffic-at-entrance-to-jerusalem/",
   "https://www.timesofisrael.com/liveblog_entry/uae-blasts-israeli-politicians-for-racist-statements-against-arab-israelis/",
   "https://www.timesofisrael.com/liveblog_entry/man-shot-dead-in-jaffa-circumstances-under-investigation/",
-  "https://www.timesofisrael.com/liveblog_entry/un-reports-productive-talks-with-iran-on-strait-of-hormuz/"
+  "https://www.timesofisrael.com/liveblog_entry/un-reports-productive-talks-with-iran-on-strait-of-hormuz/",
+  "https://www.timesofisrael.com/liveblog_entry/us-military-says-it-disabled-commercial-vessel-in-gulf-of-oman-attempting-to-breach-blockade/"
  ],
  "maariv": [
   "1393456",
@@ -15615,7 +15616,7 @@
   "https://www.calcalist.co.il/world_news/article/h1g3f4ozme",
   "https://www.calcalist.co.il/market/article/skiokddwxg"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -22493,12 +22494,6 @@
   "https://alquds.com/ar/posts/531320"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796653953",
-  "https://www.aljazeera.net/?t=1796651635",
-  "https://www.aljazeera.net/?t=1796659115",
-  "https://www.aljazeera.net/?t=1796639591",
-  "https://www.aljazeera.net/?t=1796653486",
-  "https://www.aljazeera.net/?t=1796662597",
   "https://www.aljazeera.net/?t=1796654040",
   "https://www.aljazeera.net/?t=1796638585",
   "https://www.aljazeera.net/?t=1796648559",
@@ -25492,7 +25487,13 @@
   "https://www.aljazeera.net/?t=1797966907",
   "https://www.aljazeera.net/?t=1797937647",
   "https://www.aljazeera.net/?t=1797967185",
-  "https://www.aljazeera.net/?t=1797967070"
+  "https://www.aljazeera.net/?t=1797967070",
+  "https://www.aljazeera.net/?t=1797971961",
+  "https://www.aljazeera.net/?t=1797853137",
+  "https://www.aljazeera.net/?t=1797966273",
+  "https://www.aljazeera.net/?t=1797962141",
+  "https://www.aljazeera.net/?t=1797970735",
+  "https://www.aljazeera.net/?t=1797969645"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
