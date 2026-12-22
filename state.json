@@ -13787,7 +13787,8 @@
   "1001568446",
   "1001568449",
   "1001568459",
-  "1001568460"
+  "1001568460",
+  "1001568405"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -15304,9 +15305,10 @@
   "https://www.calcalist.co.il/calcalistech/article/rywj1nvwqe",
   "https://www.calcalist.co.il/local_news/article/hkusrspwql",
   "https://www.calcalist.co.il/world_news/article/r1s1p2pwxe",
-  "https://www.calcalist.co.il/shopping/article/rj4njes11mx"
+  "https://www.calcalist.co.il/shopping/article/rj4njes11mx",
+  "https://www.calcalist.co.il/market/article/bken7pvb7l"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -25318,7 +25320,8 @@
   "https://www.iranintl.com/en/202612218682",
   "https://www.iranintl.com/en/202612217216",
   "https://www.iranintl.com/en/202612227969",
-  "https://www.iranintl.com/en/202612218615"
+  "https://www.iranintl.com/en/202612218615",
+  "https://www.iranintl.com/en/202612224682"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -25757,5 +25760,7 @@
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
