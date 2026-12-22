@@ -2092,7 +2092,8 @@
   "https://www.ynet.co.il/news/article/h1nahqvwqe",
   "https://www.ynet.co.il/news/article/bypya9vwmg",
   "https://www.ynet.co.il/news/article/h1315qwwxg",
-  "https://www.ynet.co.il/news/article/h100yyspzxl"
+  "https://www.ynet.co.il/news/article/h100yyspzxl",
+  "https://www.ynet.co.il/news/article/rjz11sspbqx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -9005,12 +9006,11 @@
   "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/.premium/000001a2-9a5a-d9ee-afe3-9a5f61ac0000",
   "https://www.haaretz.co.il/family/2026-12-22/ty-article/.premium/000001a2-938d-de99-a1bb-97fd8ee20000",
   "https://www.haaretz.co.il/sport/nba/2026-12-22/ty-article/000001a2-9c57-d7a9-a1b6-ddd7cc840000",
-  "https://www.haaretz.co.il/gallery/art/2026-12-22/ty-article-magazine/.premium/000001a2-9825-dfa3-a1e3-bc350db20000"
+  "https://www.haaretz.co.il/gallery/art/2026-12-22/ty-article-magazine/.premium/000001a2-9825-dfa3-a1e3-bc350db20000",
+  "https://www.haaretz.co.il/sport/nba/2026-12-22/ty-article/000001a2-9c7e-d1af-abbf-de7e83580000",
+  "https://www.haaretz.co.il/news/world/middle-east/2026-12-22/ty-article/000001a2-9c9f-d8db-a7f3-9dff95fc0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/opinions/article/22022729",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22022776",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22023118",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22022022",
   "https://www.israelhayom.co.il/news/crime/article/22022767",
   "https://www.israelhayom.co.il/news/politics/article/22023424",
@@ -12007,7 +12007,10 @@
   "https://www.israelhayom.co.il/culture/tv/article/22115320",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22115364",
   "https://www.israelhayom.co.il/magazine/shishabat/article/22112808",
-  "https://www.israelhayom.co.il/news/education/article/22115446"
+  "https://www.israelhayom.co.il/news/education/article/22115446",
+  "https://www.israelhayom.co.il/sport/offside/article/22115400",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22111719",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22115569"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -12814,7 +12817,8 @@
   "https://www.jpost.com/israel-news/article-918953",
   "https://www.jpost.com/israel-news/crime-in-israel/article-918955",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918958",
-  "https://www.jpost.com/israel-news/article-918962"
+  "https://www.jpost.com/israel-news/article-918962",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918967"
  ],
  "globes": [
   "1001565252",
@@ -13744,7 +13748,8 @@
   "1001568420",
   "1001568439",
   "1001568440",
-  "1001568403"
+  "1001568403",
+  "1001568368"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -15255,7 +15260,7 @@
   "https://www.calcalist.co.il/market/article/ivlzl9h0y",
   "https://www.calcalist.co.il/article/bj11amjdzxx"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -18994,9 +18999,6 @@
   "https://www.wattan.net/ar/news/504850.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285699",
-  "https://alquds.com/ar/community/5226",
-  "https://alquds.com/ar/community/5227",
   "https://alquds.com/ar/posts/285701",
   "https://alquds.com/ar/posts/285702",
   "https://alquds.com/ar/posts/285703",
@@ -21993,7 +21995,10 @@
   "https://alquds.com/ar/posts/530906",
   "https://alquds.com/ar/posts/530907",
   "https://alquds.com/ar/posts/530914",
-  "https://alquds.com/ar/posts/530915"
+  "https://alquds.com/ar/posts/530915",
+  "https://alquds.com/ar/posts/530917",
+  "https://alquds.com/ar/posts/530919",
+  "https://alquds.com/ar/posts/530920"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796592510",
