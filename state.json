@@ -3764,7 +3764,8 @@
   "https://www.timesofisrael.com/liveblog_entry/dozens-of-retired-judges-including-former-supreme-court-justice-condemn-displays-of-racism-violence-hatred/",
   "https://www.timesofisrael.com/liveblog_entry/footage-shows-16-year-old-throwing-molotov-cocktail-at-police-during-jerusalem-anti-government-protest/",
   "https://www.timesofisrael.com/liveblog_entry/liberman-tours-gaza-vows-hamas-will-not-be-allowed-to-pose-a-threat-to-israel/",
-  "https://www.timesofisrael.com/liveblog_entry/reports-three-killed-in-idf-strike-in-gaza-city/"
+  "https://www.timesofisrael.com/liveblog_entry/reports-three-killed-in-idf-strike-in-gaza-city/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-lands-in-florida-ahead-of-meeting-at-mar-a-lago-with-trump/"
  ],
  "maariv": [
   "1393456",
@@ -13897,7 +13898,8 @@
   "1001568482",
   "1001568488",
   "1001568489",
-  "1001568487"
+  "1001568487",
+  "1001568390"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -19255,9 +19257,6 @@
   "https://www.wattan.net/ar/news/504904.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285869",
-  "https://alquds.com/ar/posts/285870",
-  "https://alquds.com/ar/posts/285872",
   "https://alquds.com/ar/community/5234",
   "https://alquds.com/ar/community/5235",
   "https://alquds.com/ar/posts/285877",
@@ -22254,7 +22253,10 @@
   "https://alquds.com/ar/posts/531091",
   "https://alquds.com/ar/posts/531092",
   "https://alquds.com/ar/community/5488",
-  "https://alquds.com/ar/posts/531096"
+  "https://alquds.com/ar/posts/531096",
+  "https://alquds.com/ar/posts/531099",
+  "https://alquds.com/ar/posts/531100",
+  "https://alquds.com/ar/posts/531102"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796631534",
@@ -25941,5 +25943,8 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
