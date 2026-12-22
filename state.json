@@ -3701,7 +3701,8 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-says-interceptor-in-north-was-launched-at-false-target/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-netanyahu-didnt-inform-me-of-iran-attack-plans-during-handover/",
   "https://www.timesofisrael.com/liveblog_entry/anthropic-updates-claudes-rules-in-move-aimed-at-better-policing-of-ai/",
-  "https://www.timesofisrael.com/liveblog_entry/knesset-defense-panel-head-denies-netanyahu-claim-of-canceled-iran-attack-simply-not-true/"
+  "https://www.timesofisrael.com/liveblog_entry/knesset-defense-panel-head-denies-netanyahu-claim-of-canceled-iran-attack-simply-not-true/",
+  "https://www.timesofisrael.com/liveblog_entry/report-idf-chief-balked-at-netanyahu-order-to-prepare-for-iran-strike-within-days-as-new-government-sworn-in/"
  ],
  "maariv": [
   "1393456",
@@ -17407,7 +17408,8 @@
   "https://www.sadanews.ps/business/363837.html",
   "https://www.sadanews.ps/news/363841.html",
   "https://www.sadanews.ps/news/363853.html",
-  "https://www.sadanews.ps/news/363849.html"
+  "https://www.sadanews.ps/news/363849.html",
+  "https://www.sadanews.ps/news/363864.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -18957,11 +18959,10 @@
   "https://www.wattan.net/ar/news/504844.html",
   "https://www.wattan.net/ar/news/504845.html",
   "https://www.wattan.net/ar/news/504846.html",
-  "https://www.wattan.net/ar/news/504847.html"
+  "https://www.wattan.net/ar/news/504847.html",
+  "https://www.wattan.net/ar/news/504848.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285659",
-  "https://alquds.com/ar/posts/285661",
   "https://alquds.com/ar/posts/285663",
   "https://alquds.com/ar/posts/285665",
   "https://alquds.com/ar/posts/285666",
@@ -21959,7 +21960,9 @@
   "https://alquds.com/ar/posts/530882",
   "https://alquds.com/ar/posts/530883",
   "https://alquds.com/ar/posts/530884",
-  "https://alquds.com/ar/posts/530885"
+  "https://alquds.com/ar/posts/530885",
+  "https://alquds.com/ar/posts/530886",
+  "https://alquds.com/ar/posts/530887"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796588915",
@@ -25638,8 +25641,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
