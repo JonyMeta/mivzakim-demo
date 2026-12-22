@@ -3794,7 +3794,8 @@
   "https://www.timesofisrael.com/liveblog_entry/hamas-moneyman-killed-in-central-gaza-airstrike-says-idf/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-to-gift-trump-olive-tree-crafted-from-hamas-rockets-atop-rock-from-gaza/",
   "https://www.timesofisrael.com/liveblog_entry/police-chief-pledges-to-crack-down-on-anti-government-rioters-attacks-on-arabs/",
-  "https://www.timesofisrael.com/liveblog_entry/trump-i-didnt-watch-netanyahu-on-fox-clear-ex-pm-is-trying-to-sabotage-new-government/"
+  "https://www.timesofisrael.com/liveblog_entry/trump-i-didnt-watch-netanyahu-on-fox-clear-ex-pm-is-trying-to-sabotage-new-government/",
+  "https://www.timesofisrael.com/liveblog_entry/us-embassies-in-mideast-reissue-security-alerts-warning-of-possible-iran-attacks/"
  ],
  "maariv": [
   "1393456",
@@ -9184,7 +9185,8 @@
   "https://www.haaretz.co.il/opinions/letters/2026-12-22/ty-article-opinion/.premium/000001a2-9d42-d3ee-a9eb-bf676d0a0000",
   "https://www.haaretz.co.il/opinions/2026-12-22/ty-article-opinion/.premium/000001a2-9e6f-da8c-a9e3-deff62ab0000",
   "https://www.haaretz.co.il/opinions/letters/2026-12-22/ty-article-opinion/.premium/000001a2-9d74-d738-adb7-ff7e89700000",
-  "https://www.haaretz.co.il/opinions/2026-12-22/ty-article-opinion/.premium/000001a2-9e8d-dcd0-adbf-9e9d99b90000"
+  "https://www.haaretz.co.il/opinions/2026-12-22/ty-article-opinion/.premium/000001a2-9e8d-dcd0-adbf-9e9d99b90000",
+  "https://www.haaretz.co.il/gallery/2026-12-22/ty-article/.premium/000001a2-9eed-da91-afeb-feff7d3f0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/food/restaurant-reviews/article/22021855",
@@ -19395,7 +19397,6 @@
   "https://www.wattan.net/ar/news/504920.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286031",
   "https://alquds.com/ar/posts/286032",
   "https://alquds.com/ar/posts/286033",
   "https://alquds.com/ar/posts/286037",
@@ -22394,10 +22395,10 @@
   "https://alquds.com/ar/posts/531255",
   "https://alquds.com/ar/posts/531256",
   "https://alquds.com/ar/posts/531257",
-  "https://alquds.com/ar/posts/531258"
+  "https://alquds.com/ar/posts/531258",
+  "https://alquds.com/ar/posts/531259"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796629202",
   "https://www.aljazeera.net/?t=1796649478",
   "https://www.aljazeera.net/?t=1796633411",
   "https://www.aljazeera.net/?t=1796648517",
@@ -25396,7 +25397,8 @@
   "https://www.aljazeera.net/?t=1797940250",
   "https://www.aljazeera.net/?t=1797952122",
   "https://www.aljazeera.net/?p=10297529",
-  "https://www.aljazeera.net/?t=1797949620"
+  "https://www.aljazeera.net/?t=1797949620",
+  "https://www.aljazeera.net/?t=1797942577"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -25765,7 +25767,8 @@
   "https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html",
   "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
   "https://www.nytimes.com/2026/12/22/world/middleeast/iran-ban-female-motorcyclists.html",
-  "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html"
+  "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
+  "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -26087,5 +26090,7 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
