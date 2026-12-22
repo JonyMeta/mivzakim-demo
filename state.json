@@ -2138,7 +2138,8 @@
   "https://www.ynet.co.il/news/article/r1gby700wme",
   "https://www.ynet.co.il/news/article/sky4fxd117l",
   "https://www.ynet.co.il/news/article/h16iomub7g",
-  "https://www.ynet.co.il/news/article/hy246mdzxe"
+  "https://www.ynet.co.il/news/article/hy246mdzxe",
+  "https://www.ynet.co.il/news/article/hy00fymow7l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -13968,7 +13969,9 @@
   "1001568529",
   "1001568625",
   "1001568626",
-  "1001568631"
+  "1001568631",
+  "1001568587",
+  "1001568539"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -15526,7 +15529,7 @@
   "https://www.calcalist.co.il/market/article/lgg3oqbsu",
   "https://www.calcalist.co.il/local_news/article/ryzv2xozqx"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -16728,7 +16731,8 @@
   "2026-12-22 16:51 גבר כבן 30 נהרג נפצע קשה וצעיר נוסף נפצע קשה בהתהפכות באגי בשטח סמוך לביר הדאג'",
   "2026-12-22 17:37 רופאו של מראדונה הורשע בגרימת מותו; בית המשפט בארגנטינה גזר עליו 10 שנות מאסר",
   "2026-12-22 18:40 בשל חשש של סטודנטיות ערביות: שיעורים באוניברסיטת בן גוריון עברו לזום",
-  "2026-12-22 19:03 המפכ\"ל בפגישה עם ראשי רשויות ערביות: \"נפעל בכל האמצעים נגד מי שיעז לתקוף אזרחים ערבים\""
+  "2026-12-22 19:03 המפכ\"ל בפגישה עם ראשי רשויות ערביות: \"נפעל בכל האמצעים נגד מי שיעז לתקוף אזרחים ערבים\"",
+  "2026-12-22 19:41 איזנקוט יעניק לטראמפ בפגישתם מתנה המסמלת את בנו גל, ועשויה בין היתר מרקטות ששיגר חמאס"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -19365,7 +19369,6 @@
   "https://www.wattan.net/ar/news/504917.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286009",
   "https://alquds.com/ar/posts/286010",
   "https://alquds.com/ar/posts/286011",
   "https://alquds.com/ar/posts/286012",
@@ -22364,7 +22367,8 @@
   "https://alquds.com/ar/posts/531228",
   "https://alquds.com/ar/posts/531229",
   "https://alquds.com/ar/posts/531230",
-  "https://alquds.com/ar/posts/531234"
+  "https://alquds.com/ar/posts/531234",
+  "https://alquds.com/ar/posts/531235"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796646786",
@@ -25609,7 +25613,8 @@
   "https://www.iranintl.com/en/202612224682",
   "https://www.iranintl.com/en/202612191764",
   "https://www.iranintl.com/en/202612222726",
-  "https://www.iranintl.com/en/202612220134"
+  "https://www.iranintl.com/en/202612220134",
+  "https://www.iranintl.com/en/202612228154"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -26055,5 +26060,7 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
