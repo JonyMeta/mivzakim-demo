@@ -12961,7 +12961,8 @@
   "https://www.jpost.com/israel-news/article-918981",
   "https://www.jpost.com/israel-news/defense-news/article-919020",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919021",
-  "https://www.jpost.com/israel-news/defense-news/article-919022"
+  "https://www.jpost.com/israel-news/defense-news/article-919022",
+  "https://www.jpost.com/israel-news/crime-in-israel/article-919009"
  ],
  "globes": [
   "1001565252",
@@ -19292,10 +19293,6 @@
   "https://www.wattan.net/ar/news/504909.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285893",
-  "https://alquds.com/ar/posts/285894",
-  "https://alquds.com/ar/posts/285895",
-  "https://alquds.com/ar/posts/285897",
   "https://alquds.com/ar/posts/285900",
   "https://alquds.com/ar/posts/285901",
   "https://alquds.com/ar/posts/285902",
@@ -22291,11 +22288,13 @@
   "https://alquds.com/ar/posts/531135",
   "https://alquds.com/ar/posts/531136",
   "https://alquds.com/ar/posts/531137",
-  "https://alquds.com/ar/posts/531138"
+  "https://alquds.com/ar/posts/531138",
+  "https://alquds.com/ar/posts/531139",
+  "https://alquds.com/ar/posts/531140",
+  "https://alquds.com/ar/posts/531143",
+  "https://alquds.com/ar/posts/531145"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796634317",
-  "https://www.aljazeera.net/?t=1796632008",
   "https://www.aljazeera.net/?t=1796632908",
   "https://www.aljazeera.net/?t=1796631941",
   "https://www.aljazeera.net/?t=1796474006",
@@ -25293,7 +25292,9 @@
   "https://www.aljazeera.net/?t=1797944310",
   "https://www.aljazeera.net/?t=1797879576",
   "https://www.aljazeera.net/?t=1797931660",
-  "https://www.aljazeera.net/?t=1791042179"
+  "https://www.aljazeera.net/?t=1791042179",
+  "https://www.aljazeera.net/?t=1797947948",
+  "https://www.aljazeera.net/?t=1797944930"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -25979,5 +25980,8 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
