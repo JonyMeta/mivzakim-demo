@@ -5563,7 +5563,8 @@
   "1401526",
   "1401535",
   "1401537",
-  "1401539"
+  "1401539",
+  "1401543"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9254,7 +9255,6 @@
   "https://www.haaretz.co.il/news/dailynews/2026-12-23/ty-article-live/000001a2-9fc3-dba8-a5f6-bfdba0a60000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22029819",
   "https://www.israelhayom.co.il/magazine/shishabat/article/22028650",
   "https://www.israelhayom.co.il/news/local/article/22029986",
   "https://www.israelhayom.co.il/forreal/global/article/22030080",
@@ -12253,7 +12253,8 @@
   "https://www.israelhayom.co.il/news/local/article/22121745",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22121786",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22121840",
-  "https://www.israelhayom.co.il/magazine/hashavua/article/22121971"
+  "https://www.israelhayom.co.il/magazine/hashavua/article/22121971",
+  "https://www.israelhayom.co.il/news/local/article/22122040"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -26221,7 +26222,5 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
