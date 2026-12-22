@@ -9148,7 +9148,9 @@
   "https://www.haaretz.co.il/digital/2026-12-22/ty-article-static/.premium/000001a2-55be-d15a-a9ba-ffbee55b0000",
   "https://www.haaretz.co.il/news/world/europe/2026-12-22/ty-article-magazine/.premium/000001a2-9e00-dcd0-adbf-9e158f660000",
   "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/.premium/000001a2-9cfc-de06-a9f3-dffdb61a0000",
-  "https://www.haaretz.co.il/opinions/2026-12-22/ty-article-opinion/.highlight/000001a2-9d9f-d1d0-a7b7-dd9f49df0000"
+  "https://www.haaretz.co.il/opinions/2026-12-22/ty-article-opinion/.highlight/000001a2-9d9f-d1d0-a7b7-dd9f49df0000",
+  "https://www.haaretz.co.il/sport/basketball/2026-12-22/ty-article-magazine/.premium/000001a2-9df4-da91-afeb-fdffe2c60000",
+  "https://www.haaretz.co.il/news/world/america/2026-12-22/ty-article-magazine/.premium/000001a2-9e37-dba8-a5f6-bfff78b00000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/business/real-estate/article/22022049",
@@ -19311,10 +19313,10 @@
   "https://www.wattan.net/ar/news/504908.html",
   "https://www.wattan.net/ar/news/504909.html",
   "https://www.wattan.net/ar/news/504910.html",
-  "https://www.wattan.net/ar/news/504911.html"
+  "https://www.wattan.net/ar/news/504911.html",
+  "https://www.wattan.net/ar/news/504912.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285950",
   "https://alquds.com/ar/posts/285951",
   "https://alquds.com/ar/posts/285952",
   "https://alquds.com/ar/posts/285953",
@@ -22313,7 +22315,8 @@
   "https://alquds.com/ar/posts/531189",
   "https://alquds.com/ar/posts/531191",
   "https://alquds.com/ar/posts/531192",
-  "https://alquds.com/ar/posts/531193"
+  "https://alquds.com/ar/posts/531193",
+  "https://alquds.com/ar/posts/531194"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796638053",
@@ -26002,5 +26005,7 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
