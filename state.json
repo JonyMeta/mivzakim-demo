@@ -9094,7 +9094,8 @@
   "https://www.haaretz.co.il/gallery/2026-12-22/ty-article/.premium/000001a2-9d83-dc5c-ada3-dfb3deea0000",
   "https://www.haaretz.co.il/science/archeology/2026-12-22/ty-article-magazine/.premium/000001a2-9ce0-d1ae-a3fb-9fec31160000",
   "https://www.haaretz.co.il/gallery/cinema/2026-12-22/ty-article/.premium/000001a2-9d83-dc5c-ada3-dfb3deea0000",
-  "https://www.haaretz.co.il/news/law/2026-12-22/ty-article/.premium/000001a2-9d60-d738-adb7-ff6af7a20000"
+  "https://www.haaretz.co.il/news/law/2026-12-22/ty-article/.premium/000001a2-9d60-d738-adb7-ff6af7a20000",
+  "https://www.haaretz.co.il/news/law/2026-12-22/ty-article/000001a2-9d6b-d3ee-a9eb-bf6ff52b0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/mumlazim/article/22026195",
@@ -19214,9 +19215,6 @@
   "https://www.wattan.net/ar/news/504895.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285841",
-  "https://alquds.com/ar/posts/285842",
-  "https://alquds.com/ar/posts/285843",
   "https://alquds.com/ar/posts/285844",
   "https://alquds.com/ar/posts/285845",
   "https://alquds.com/ar/posts/285847",
@@ -22213,7 +22211,10 @@
   "https://alquds.com/ar/posts/531060",
   "https://alquds.com/ar/posts/531061",
   "https://alquds.com/ar/posts/531062",
-  "https://alquds.com/ar/posts/531063"
+  "https://alquds.com/ar/posts/531063",
+  "https://alquds.com/ar/posts/531066",
+  "https://alquds.com/ar/posts/531067",
+  "https://alquds.com/ar/posts/531068"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796624204",
@@ -25897,7 +25898,5 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
