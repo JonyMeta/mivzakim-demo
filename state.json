@@ -2128,7 +2128,8 @@
   "https://www.ynet.co.il/news/article/h1004beob7x",
   "https://www.ynet.co.il/news/article/sk00bseob7x",
   "https://www.ynet.co.il/news/article/hjd1qgozmx",
-  "https://www.ynet.co.il/news/article/hjpiuedz7e"
+  "https://www.ynet.co.il/news/article/hjpiuedz7e",
+  "https://www.ynet.co.il/news/article/r16yqbuwml"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5466,7 +5467,8 @@
   "1401379",
   "1401381",
   "1401385",
-  "1401396"
+  "1401396",
+  "1401400"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -15456,7 +15458,7 @@
   "https://www.calcalist.co.il/real-estate/article/rkzu01dw7g",
   "https://www.calcalist.co.il/article/bknar5s17g"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -19272,7 +19274,6 @@
   "https://www.wattan.net/ar/news/504905.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285886",
   "https://alquds.com/ar/community/5237",
   "https://alquds.com/ar/community/5238",
   "https://alquds.com/ar/posts/285887",
@@ -22271,13 +22272,10 @@
   "https://alquds.com/ar/posts/531120",
   "https://alquds.com/ar/posts/531121",
   "https://alquds.com/ar/community/5489",
-  "https://alquds.com/ar/posts/531124"
+  "https://alquds.com/ar/posts/531124",
+  "https://alquds.com/ar/posts/531125"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796635746",
-  "https://www.aljazeera.net/?t=1796635439",
-  "https://www.aljazeera.net/?t=1796631859",
-  "https://www.aljazeera.net/?t=1796633022",
   "https://www.aljazeera.net/?t=1796630499",
   "https://www.aljazeera.net/?t=1796636282",
   "https://www.aljazeera.net/?t=1796633788",
@@ -25273,7 +25271,11 @@
   "https://www.aljazeera.net/?t=1797941016",
   "https://www.aljazeera.net/?t=1797885761",
   "https://www.aljazeera.net/?t=1797934098",
-  "https://www.aljazeera.net/?t=1797942908"
+  "https://www.aljazeera.net/?t=1797942908",
+  "https://www.aljazeera.net/?t=1797941305",
+  "https://www.aljazeera.net/?t=1797937325",
+  "https://www.aljazeera.net/?t=1797940570",
+  "https://www.aljazeera.net/?t=1797926748"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
