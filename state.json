@@ -2097,7 +2097,8 @@
   "https://www.ynet.co.il/news/article/b1wzqiwwqe",
   "https://www.ynet.co.il/news/article/s1juyodb7g",
   "https://www.ynet.co.il/news/article/ry2pkjd11qe",
-  "https://www.ynet.co.il/news/article/sk4gzhp11ml"
+  "https://www.ynet.co.il/news/article/sk4gzhp11ml",
+  "https://www.ynet.co.il/news/article/hkiuznw117x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5382,7 +5383,8 @@
   "1401215",
   "1401226",
   "1401244",
-  "1401248"
+  "1401248",
+  "1401255"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9017,7 +9019,8 @@
   "https://www.haaretz.co.il/gallery/art/2026-12-22/ty-article-magazine/.premium/000001a2-9825-dfa3-a1e3-bc350db20000",
   "https://www.haaretz.co.il/sport/nba/2026-12-22/ty-article/000001a2-9c7e-d1af-abbf-de7e83580000",
   "https://www.haaretz.co.il/news/world/middle-east/2026-12-22/ty-article/000001a2-9c9f-d8db-a7f3-9dff95fc0000",
-  "https://www.haaretz.co.il/blogs/fromthearchives/2026-12-22/ty-article/000001a2-99db-d4c9-a3ef-9ddbbc9d0000"
+  "https://www.haaretz.co.il/blogs/fromthearchives/2026-12-22/ty-article/000001a2-99db-d4c9-a3ef-9ddbbc9d0000",
+  "https://www.haaretz.co.il/news/politi/2026-12-22/ty-article/000001a2-9c6d-d738-adb7-fe6fa3ea0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/weather/article/22023727",
@@ -15275,9 +15278,10 @@
   "https://www.calcalist.co.il/local_news/article/bjr700sv11qe",
   "https://www.calcalist.co.il/local_news/article/skvtoop11me",
   "https://www.calcalist.co.il/local_news/article/ryeftowzmg",
-  "https://www.calcalist.co.il/calcalistech/article/rywj1nvwqe"
+  "https://www.calcalist.co.il/calcalistech/article/rywj1nvwqe",
+  "https://www.calcalist.co.il/local_news/article/hkusrspwql"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
