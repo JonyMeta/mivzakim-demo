@@ -9005,10 +9005,6 @@
   "https://www.haaretz.co.il/gallery/art/2026-12-22/ty-article-magazine/.premium/000001a2-9825-dfa3-a1e3-bc350db20000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22022909",
-  "https://www.israelhayom.co.il/news/local/article/22022822",
-  "https://www.israelhayom.co.il/business/consumers/article/22022458",
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/22022976",
   "https://www.israelhayom.co.il/opinions/article/22022729",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22022776",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22023118",
@@ -12004,7 +12000,11 @@
   "https://www.israelhayom.co.il/culture/music/article/22115310",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22115233",
   "https://www.israelhayom.co.il/news/politics/article/22115352",
-  "https://www.israelhayom.co.il/news/law/article/22115384"
+  "https://www.israelhayom.co.il/news/law/article/22115384",
+  "https://www.israelhayom.co.il/culture/tv/article/22115320",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22115364",
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22112808",
+  "https://www.israelhayom.co.il/news/education/article/22115446"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16430,7 +16430,8 @@
   "2026-12-22 07:41 תושב אשקלון חשוד שאיים לרצוח את ח\"כ יונתן שלו",
   "2026-12-22 07:37 יו\"ר ועדת החוץ והביטחון דחה את טענת נתניהו: \"איזנקוט לא ביטל תקיפה באיראן\"",
   "2026-12-22 08:21 ביהמ\"ש העליון הורה על שחרורו המיידי של הנאשם ברצח ספיר נחום ב-2022",
-  "2026-12-22 09:02 בכיר איראני מאיים: ננקום את החיסול בשטחנו"
+  "2026-12-22 09:02 בכיר איראני מאיים: ננקום את החיסול בשטחנו",
+  "2026-12-22 09:14 דיווח: אחד המדענים שחוסלו בפיצוץ המכונית ליד טהראן היה אחראי על תוכנית הנשק הכימי"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
