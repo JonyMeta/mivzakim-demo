@@ -3821,7 +3821,9 @@
   "https://www.timesofisrael.com/liveblog_entry/uae-blasts-israeli-politicians-for-racist-statements-against-arab-israelis/",
   "https://www.timesofisrael.com/liveblog_entry/man-shot-dead-in-jaffa-circumstances-under-investigation/",
   "https://www.timesofisrael.com/liveblog_entry/un-reports-productive-talks-with-iran-on-strait-of-hormuz/",
-  "https://www.timesofisrael.com/liveblog_entry/us-military-says-it-disabled-commercial-vessel-in-gulf-of-oman-attempting-to-breach-blockade/"
+  "https://www.timesofisrael.com/liveblog_entry/us-military-says-it-disabled-commercial-vessel-in-gulf-of-oman-attempting-to-breach-blockade/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-heads-toward-rainy-mar-a-lago-from-hotel/",
+  "https://www.timesofisrael.com/liveblog_entry/watch-eisenkot-set-to-arrive-at-trumps-mar-a-lago-resort-for-first-meeting-with-us-president/"
  ],
  "maariv": [
   "1393456",
@@ -15618,7 +15620,8 @@
   "https://www.calcalist.co.il/calcalistech/article/s1ekbsdbql",
   "https://www.calcalist.co.il/local_news/article/b1u8ls00w7l",
   "https://www.calcalist.co.il/world_news/article/h1g3f4ozme",
-  "https://www.calcalist.co.il/market/article/skiokddwxg"
+  "https://www.calcalist.co.il/market/article/skiokddwxg",
+  "https://www.calcalist.co.il/calcalistech/article/s11cvudbql"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19493,7 +19496,8 @@
   "https://www.wattan.net/ar/news/504937.html",
   "https://www.wattan.net/ar/news/504938.html",
   "https://www.wattan.net/ar/news/504939.html",
-  "https://www.wattan.net/ar/news/504940.html"
+  "https://www.wattan.net/ar/news/504940.html",
+  "https://www.wattan.net/ar/news/504941.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/286121",
@@ -26195,7 +26199,5 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
