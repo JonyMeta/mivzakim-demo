@@ -2096,7 +2096,8 @@
   "https://www.ynet.co.il/news/article/rjz11sspbqx",
   "https://www.ynet.co.il/news/article/b1wzqiwwqe",
   "https://www.ynet.co.il/news/article/s1juyodb7g",
-  "https://www.ynet.co.il/news/article/ry2pkjd11qe"
+  "https://www.ynet.co.il/news/article/ry2pkjd11qe",
+  "https://www.ynet.co.il/news/article/sk4gzhp11ml"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -9019,12 +9020,6 @@
   "https://www.haaretz.co.il/blogs/fromthearchives/2026-12-22/ty-article/000001a2-99db-d4c9-a3ef-9ddbbc9d0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/mumlazim/article/22023627",
-  "https://www.israelhayom.co.il/mumlazim/article/22023624",
-  "https://www.israelhayom.co.il/culture/books/article/22023531",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22022731",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22023326",
-  "https://www.israelhayom.co.il/sport/article/22023700",
   "https://www.israelhayom.co.il/weather/article/22023727",
   "https://www.israelhayom.co.il/mumlazim/article/22023885",
   "https://www.israelhayom.co.il/culture/tv/article/22023353",
@@ -12018,7 +12013,13 @@
   "https://www.israelhayom.co.il/news/law/article/22115631",
   "https://www.israelhayom.co.il/culture/tv/article/22115350",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22112854",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22115699"
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22115699",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22114895",
+  "https://www.israelhayom.co.il/sport/sports-economics/article/22115702",
+  "https://www.israelhayom.co.il/culture/stage/article/22115614",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22115789",
+  "https://www.israelhayom.co.il/news/local/article/22115782",
+  "https://www.israelhayom.co.il/business/consumers/article/22112652"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16457,7 +16458,8 @@
   "2026-12-22 08:21 ביהמ\"ש העליון הורה על שחרורו המיידי של הנאשם ברצח ספיר נחום ב-2022",
   "2026-12-22 09:02 בכיר איראני מאיים: ננקום את החיסול בשטחנו",
   "2026-12-22 09:14 דיווח: אחד המדענים שחוסלו בפיצוץ המכונית ליד טהראן היה אחראי על תוכנית הנשק הכימי",
-  "2026-12-22 09:02 בכיר איראני מאיים בתגובה לחיסולים: תהיה \"נקמה כואבת\""
+  "2026-12-22 09:02 בכיר איראני מאיים בתגובה לחיסולים: תהיה \"נקמה כואבת\"",
+  "2026-12-22 10:14 אנת'רופיק מעריכה: \"כבר בקיץ הבא - בינה מלאכותית תשפר את עצמה ללא מעורבות אנושית\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -17463,7 +17465,8 @@
   "https://www.sadanews.ps/news/363902.html",
   "https://www.sadanews.ps/news/363906.html",
   "https://www.sadanews.ps/news/363910.html",
-  "https://www.sadanews.ps/news/363914.html"
+  "https://www.sadanews.ps/news/363914.html",
+  "https://www.sadanews.ps/news/363918.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -25701,7 +25704,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
