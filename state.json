@@ -13912,7 +13912,8 @@
   "1001568489",
   "1001568487",
   "1001568390",
-  "1001568490"
+  "1001568490",
+  "1001568384"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -15457,7 +15458,8 @@
   "https://www.calcalist.co.il/calcalistech/article/rkxknjubqg",
   "https://www.calcalist.co.il/calcalistech/article/h1tm2jp11qx",
   "https://www.calcalist.co.il/real-estate/article/rkzu01dw7g",
-  "https://www.calcalist.co.il/article/bknar5s17g"
+  "https://www.calcalist.co.il/article/bknar5s17g",
+  "https://www.calcalist.co.il/market/article/bythmz00bqe"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -17679,7 +17681,8 @@
   "https://www.sadanews.ps/news/363988.html",
   "https://www.sadanews.ps/news/363992.html",
   "https://www.sadanews.ps/news/363996.html",
-  "https://www.sadanews.ps/news/364007.html"
+  "https://www.sadanews.ps/news/364007.html",
+  "https://www.sadanews.ps/news/364011.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -25963,5 +25966,8 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
