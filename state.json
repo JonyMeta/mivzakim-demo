@@ -9118,14 +9118,12 @@
   "https://www.haaretz.co.il/news/law/2026-12-22/ty-article/000001a2-9d6b-d3ee-a9eb-bf6ff52b0000",
   "https://www.haaretz.co.il/opinions/2026-12-22/ty-article-opinion/.premium/000001a2-9dae-d1d0-a7b7-ddbe35a80000",
   "https://www.haaretz.co.il/digital/podcast/weekly/2026-12-22/ty-article-podcast/000001a2-9dc1-d1d0-a7b7-ddd9b6a00000",
-  "https://www.haaretz.co.il/gallery/music/2026-12-22/ty-article/.premium/000001a2-9dc8-d93f-a5ee-dfea4d270000"
+  "https://www.haaretz.co.il/gallery/music/2026-12-22/ty-article/.premium/000001a2-9dc8-d93f-a5ee-dfea4d270000",
+  "https://www.haaretz.co.il/food/10-recipes/2026-12-22/ty-article-magazine/0000017f-debd-d3ff-a7ff-ffbdeb330000",
+  "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/000001a2-9de2-d1d0-a7b7-ddfa764b0000",
+  "https://www.haaretz.co.il/food/service/2026-12-22/ty-article-recipe/000001a2-9402-de55-a1eb-d44f3b400000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/tv/article/22026200",
-  "https://www.israelhayom.co.il/forreal/localy/article/22026327",
-  "https://www.israelhayom.co.il/news/politics/article/22026265",
-  "https://www.israelhayom.co.il/health/article/22026405",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22026468",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22026562",
   "https://www.israelhayom.co.il/news/politics/article/22026542",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22024573",
@@ -12120,7 +12118,12 @@
   "https://www.israelhayom.co.il/news/local/article/22118276",
   "https://www.israelhayom.co.il/forreal/localy/article/22118428",
   "https://www.israelhayom.co.il/sport/opinions-sport/article/22118362",
-  "https://www.israelhayom.co.il/lifestyle/relationship/article/22118433"
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22118433",
+  "https://www.israelhayom.co.il/food/recipes/article/22118257",
+  "https://www.israelhayom.co.il/business/article/22118446",
+  "https://www.israelhayom.co.il/forreal/localy/article/22118510",
+  "https://www.israelhayom.co.il/travel/aviation/article/22118540",
+  "https://www.israelhayom.co.il/food/food-news/article/22118512"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15442,7 +15445,9 @@
   "https://www.calcalist.co.il/local_news/article/rybgy1uzxe",
   "https://www.calcalist.co.il/local_news/article/bjtec1uzqx",
   "https://www.calcalist.co.il/calcalistech/article/rkxknjubqg",
-  "https://www.calcalist.co.il/calcalistech/article/h1tm2jp11qx"
+  "https://www.calcalist.co.il/calcalistech/article/h1tm2jp11qx",
+  "https://www.calcalist.co.il/real-estate/article/rkzu01dw7g",
+  "https://www.calcalist.co.il/article/bknar5s17g"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -16640,7 +16645,8 @@
   "2026-12-22 13:56 יו\"ר ועדת החוץ והביטחון על תוכנית התקיפה באיראן: \"הגורמים הרלוונטיים יזומנו לדיון\"",
   "2026-12-22 14:58 שר הביטחון ליברמן סייר עם הרמטכ\"ל ברצועת עזה",
   "2026-12-22 15:16 דיווחים ברצועה: 3 הרוגים בתקיפת רכב מהאוויר",
-  "2026-12-22 15:24 לקראת פגישתו עם טראמפ: רה\"מ איזנקוט נחת בארה\"ב"
+  "2026-12-22 15:24 לקראת פגישתו עם טראמפ: רה\"מ איזנקוט נחת בארה\"ב",
+  "2026-12-22 15:31 במקביל לנחיתת איזנקוט בארה\"ב, נתניהו התראיין לפוקס ניוז: \"אם יחליטו לפעול באיראן אתמוך\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -19254,7 +19260,8 @@
   "https://www.wattan.net/ar/news/504900.html",
   "https://www.wattan.net/ar/news/504902.html",
   "https://www.wattan.net/ar/news/504903.html",
-  "https://www.wattan.net/ar/news/504904.html"
+  "https://www.wattan.net/ar/news/504904.html",
+  "https://www.wattan.net/ar/news/504905.html"
  ],
  "alquds": [
   "https://alquds.com/ar/community/5234",
@@ -22259,9 +22266,6 @@
   "https://alquds.com/ar/posts/531102"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796631534",
-  "https://www.aljazeera.net/?t=1796634152",
-  "https://www.aljazeera.net/?t=1796471135",
   "https://www.aljazeera.net/?t=1796632411",
   "https://www.aljazeera.net/?t=1796559148",
   "https://www.aljazeera.net/?t=1796635746",
@@ -25258,7 +25262,10 @@
   "https://www.aljazeera.net/?t=1797932795",
   "https://www.aljazeera.net/?t=1797932617",
   "https://www.aljazeera.net/?t=1797930086",
-  "https://www.aljazeera.net/?t=1797849001"
+  "https://www.aljazeera.net/?t=1797849001",
+  "https://www.aljazeera.net/?t=1797943126",
+  "https://www.aljazeera.net/?t=1797941016",
+  "https://www.aljazeera.net/?t=1797885761"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -25943,8 +25950,5 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
