@@ -2106,7 +2106,9 @@
   "https://www.ynet.co.il/news/article/s1t1d3pzqg",
   "https://www.ynet.co.il/news/article/s1yrxtvwxx",
   "https://www.ynet.co.il/news/article/b1xzuav117l",
-  "https://www.ynet.co.il/news/article/b1npyapwme"
+  "https://www.ynet.co.il/news/article/b1npyapwme",
+  "https://www.ynet.co.il/news/article/h1ruvtdz7l",
+  "https://www.ynet.co.il/news/article/b1dr3aw11qx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5403,7 +5405,8 @@
   "1401301",
   "1401303",
   "1401304",
-  "1401306"
+  "1401306",
+  "1401308"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9048,14 +9051,6 @@
   "https://www.haaretz.co.il/news/politi/2026-12-22/ty-article/000001a2-9cfe-d738-adb7-fefe86eb0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/22024919",
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/22020744",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22024974",
-  "https://www.israelhayom.co.il/news/politics/article/22024955",
-  "https://www.israelhayom.co.il/news/defense/article/22024992",
-  "https://www.israelhayom.co.il/opinions/article/22024953",
-  "https://www.israelhayom.co.il/horoscopes/taurus/article/21991991",
-  "https://www.israelhayom.co.il/horoscopes/aries/article/21991990",
   "https://www.israelhayom.co.il/horoscopes/gemini/article/21991993",
   "https://www.israelhayom.co.il/horoscopes/cancer/article/21991995",
   "https://www.israelhayom.co.il/horoscopes/leo/article/21991996",
@@ -12047,7 +12042,15 @@
   "https://www.israelhayom.co.il/sport/offside/article/22115689",
   "https://www.israelhayom.co.il/forreal/global/article/22115935",
   "https://www.israelhayom.co.il/tech/tech-news/article/22116576",
-  "https://www.israelhayom.co.il/news/local/article/22116641"
+  "https://www.israelhayom.co.il/news/local/article/22116641",
+  "https://www.israelhayom.co.il/culture/tv/article/22115857",
+  "https://www.israelhayom.co.il/news/defense/article/22116569",
+  "https://www.israelhayom.co.il/business/article/22116717",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22116469",
+  "https://www.israelhayom.co.il/news/trending-online/article/22115981",
+  "https://www.israelhayom.co.il/news/world-news/other/article/22116381",
+  "https://www.israelhayom.co.il/news/politics/article/22116750",
+  "https://www.israelhayom.co.il/sport/offside/article/22116824"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -19105,7 +19108,8 @@
   "https://www.wattan.net/ar/news/504869.html",
   "https://www.wattan.net/ar/news/504870.html",
   "https://www.wattan.net/ar/news/504871.html",
-  "https://www.wattan.net/ar/news/504872.html"
+  "https://www.wattan.net/ar/news/504872.html",
+  "https://www.wattan.net/ar/news/504873.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/285777",
@@ -25732,7 +25736,8 @@
   "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-concerns-over-supply-disruptions-in-middle-east-1890561c",
   "https://www.wsj.com/finance/commodities-futures/gold-rises-on-improving-sentiment-7302c930",
   "https://www.wsj.com/opinion/the-iran-war-will-raise-your-grocery-bill-209a09d2",
-  "https://www.wsj.com/opinion/dont-let-the-saudis-subvert-the-abraham-accords-69dd755b"
+  "https://www.wsj.com/opinion/dont-let-the-saudis-subvert-the-abraham-accords-69dd755b",
+  "https://www.wsj.com/business/energy-oil/oil-prices-rise-as-escalating-middle-east-shipping-risks-threaten-flows-5e0bae13"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
@@ -25789,7 +25794,5 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
