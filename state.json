@@ -2105,7 +2105,8 @@
   "https://www.ynet.co.il/news/article/ry6itnww7g",
   "https://www.ynet.co.il/news/article/s1t1d3pzqg",
   "https://www.ynet.co.il/news/article/s1yrxtvwxx",
-  "https://www.ynet.co.il/news/article/b1xzuav117l"
+  "https://www.ynet.co.il/news/article/b1xzuav117l",
+  "https://www.ynet.co.il/news/article/b1npyapwme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -13804,7 +13805,8 @@
   "1001568457",
   "1001568466",
   "1001568455",
-  "1001568463"
+  "1001568463",
+  "1001568443"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -15327,7 +15329,8 @@
   "https://www.calcalist.co.il/calcalistech/article/r1devpvzqe",
   "https://www.calcalist.co.il/conferences/article/skqdl2dzql",
   "https://www.calcalist.co.il/conferences/article/rkklqap11mx",
-  "https://www.calcalist.co.il/market/article/byjpftpzqg"
+  "https://www.calcalist.co.il/market/article/byjpftpzqg",
+  "https://www.calcalist.co.il/article/sychz6vbql"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19105,9 +19108,6 @@
   "https://www.wattan.net/ar/news/504872.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285772",
-  "https://alquds.com/ar/posts/285773",
-  "https://alquds.com/ar/posts/285775",
   "https://alquds.com/ar/posts/285777",
   "https://alquds.com/ar/posts/285778",
   "https://alquds.com/ar/posts/285779",
@@ -22104,7 +22104,10 @@
   "https://alquds.com/ar/posts/530997",
   "https://alquds.com/ar/posts/530998",
   "https://alquds.com/ar/posts/530999",
-  "https://alquds.com/ar/posts/531000"
+  "https://alquds.com/ar/posts/531000",
+  "https://alquds.com/ar/posts/531002",
+  "https://alquds.com/ar/posts/531003",
+  "https://alquds.com/ar/posts/531005"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796595195",
@@ -25786,5 +25789,7 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
