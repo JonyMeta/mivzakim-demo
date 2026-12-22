@@ -2153,7 +2153,8 @@
   "https://www.ynet.co.il/news/article/h12sd8dwxg",
   "https://www.ynet.co.il/news/article/bji00j800w7g",
   "https://www.ynet.co.il/news/article/hyfztldzqe",
-  "https://www.ynet.co.il/news/article/syn11rld11me"
+  "https://www.ynet.co.il/news/article/syn11rld11me",
+  "https://www.ynet.co.il/news/article/b1su8vu11qx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -19490,7 +19491,6 @@
   "https://www.wattan.net/ar/news/504940.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286108",
   "https://alquds.com/ar/posts/286110",
   "https://alquds.com/ar/posts/286111",
   "https://alquds.com/ar/posts/286112",
@@ -22489,7 +22489,8 @@
   "https://alquds.com/ar/posts/531314",
   "https://alquds.com/ar/posts/531315",
   "https://alquds.com/ar/posts/531316",
-  "https://alquds.com/ar/posts/531317"
+  "https://alquds.com/ar/posts/531317",
+  "https://alquds.com/ar/posts/531320"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796653953",
@@ -26189,5 +26190,7 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
