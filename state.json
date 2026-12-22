@@ -8953,7 +8953,6 @@
   "https://www.haaretz.co.il/opinions/caricatures/2026-12-22/ty-article-opinion/000001a2-9a47-d4c9-a3ef-9e5733b80000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22021586",
   "https://www.israelhayom.co.il/travel/bizarre/article/22021338",
   "https://www.israelhayom.co.il/lifestyle/fashion/article/22021689",
   "https://www.israelhayom.co.il/news/politics/article/22021692",
@@ -11952,7 +11951,8 @@
   "https://www.israelhayom.co.il/horoscopes/pisces/article/22039917",
   "https://www.israelhayom.co.il/news/local/article/22114974",
   "https://www.israelhayom.co.il/news/geopolitics/article/22114994",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22115018"
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22115018",
+  "https://www.israelhayom.co.il/news/world-news/article/22115026"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -12749,7 +12749,8 @@
   "https://www.jpost.com/international/article-918934",
   "https://www.jpost.com/israel-news/article-918932",
   "https://www.jpost.com/israel-news/article-918935",
-  "https://www.jpost.com/israel-news/article-918929"
+  "https://www.jpost.com/israel-news/article-918929",
+  "https://www.jpost.com/israel-news/article-918936"
  ],
  "globes": [
   "1001565252",
@@ -25529,7 +25530,6 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2
  }
 }
