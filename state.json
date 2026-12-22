@@ -8955,7 +8955,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/000001a2-9b0a-dc5c-ada3-dfbb043e0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/22021930",
   "https://www.israelhayom.co.il/culture/music/article/22021882",
   "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22021713",
   "https://www.israelhayom.co.il/culture/music/article/22021380",
@@ -11954,7 +11953,8 @@
   "https://www.israelhayom.co.il/news/world-news/article/22115026",
   "https://www.israelhayom.co.il/news/world-news/article/22115033",
   "https://www.israelhayom.co.il/news/local/article/22115041",
-  "https://www.israelhayom.co.il/culture/tv/article/22111570"
+  "https://www.israelhayom.co.il/culture/tv/article/22111570",
+  "https://www.israelhayom.co.il/opinions/article/22115055"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -25096,7 +25096,8 @@
   "https://www.iranintl.com/en/202612211238",
   "https://www.iranintl.com/en/202612211687",
   "https://www.iranintl.com/en/202612218682",
-  "https://www.iranintl.com/en/202612217216"
+  "https://www.iranintl.com/en/202612217216",
+  "https://www.iranintl.com/en/202612227969"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -25532,7 +25533,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
