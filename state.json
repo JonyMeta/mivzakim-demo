@@ -3792,7 +3792,8 @@
   "https://www.timesofisrael.com/liveblog_entry/us-military-carrying-out-exercises-in-caribbean-sea-near-cuba/",
   "https://www.timesofisrael.com/liveblog_entry/hamas-moneyman-killed-in-central-gaza-airstrike-says-idf/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-to-gift-trump-olive-tree-crafted-from-hamas-rockets-atop-rock-from-gaza/",
-  "https://www.timesofisrael.com/liveblog_entry/police-chief-pledges-to-crack-down-on-anti-government-rioters-attacks-on-arabs/"
+  "https://www.timesofisrael.com/liveblog_entry/police-chief-pledges-to-crack-down-on-anti-government-rioters-attacks-on-arabs/",
+  "https://www.timesofisrael.com/liveblog_entry/trump-i-didnt-watch-netanyahu-on-fox-clear-ex-pm-is-trying-to-sabotage-new-government/"
  ],
  "maariv": [
   "1393456",
@@ -9176,7 +9177,12 @@
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-22/ty-article/000001a2-9ebb-de27-adf6-dfbb4eb50000",
   "https://www.haaretz.co.il/news/politi/2026-12-22/ty-article/.premium/000001a2-9eb8-d1d0-a7b7-dfb8747d0000",
   "https://www.haaretz.co.il/news/weather/2026-12-22/ty-article/.premium/000001a2-9e4f-dcc4-a7b7-be6f43570000",
-  "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/.premium/000001a2-9c82-d9ee-afe3-9cc7a1770000"
+  "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/.premium/000001a2-9c82-d9ee-afe3-9cc7a1770000",
+  "https://www.haaretz.co.il/opinions/orly/2026-12-22/ty-article-opinion/.premium/000001a2-9eaa-dba8-a5f6-bffae1f60000",
+  "https://www.haaretz.co.il/opinions/letters/2026-12-22/ty-article-opinion/.premium/000001a2-9d42-d3ee-a9eb-bf676d0a0000",
+  "https://www.haaretz.co.il/opinions/2026-12-22/ty-article-opinion/.premium/000001a2-9e6f-da8c-a9e3-deff62ab0000",
+  "https://www.haaretz.co.il/opinions/letters/2026-12-22/ty-article-opinion/.premium/000001a2-9d74-d738-adb7-ff7e89700000",
+  "https://www.haaretz.co.il/opinions/2026-12-22/ty-article-opinion/.premium/000001a2-9e8d-dcd0-adbf-9e9d99b90000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/politics/article/22028016",
@@ -13009,7 +13015,8 @@
   "https://www.jpost.com/israel-news/sports/article-918972",
   "https://www.jpost.com/israel-news/article-919038",
   "https://www.jpost.com/israel-news/article-919039",
-  "https://www.jpost.com/israel-news/article-919040"
+  "https://www.jpost.com/israel-news/article-919040",
+  "https://www.jpost.com/israel-news/article-919047"
  ],
  "globes": [
   "1001565252",
@@ -15540,7 +15547,7 @@
   "https://www.calcalist.co.il/market/article/sypiv4u11me",
   "https://www.calcalist.co.il/local_news/article/r1r1gvuwxe"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
