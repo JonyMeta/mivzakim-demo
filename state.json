@@ -5455,7 +5455,8 @@
   "1401374",
   "1401376",
   "1401377",
-  "1401379"
+  "1401379",
+  "1401381"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9112,10 +9113,6 @@
   "https://www.haaretz.co.il/digital/podcast/weekly/2026-12-22/ty-article-podcast/000001a2-9dc1-d1d0-a7b7-ddd9b6a00000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/business/consumers/article/22026297",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22026277",
-  "https://www.israelhayom.co.il/weather/article/22026323",
-  "https://www.israelhayom.co.il/lifestyle/faith-and-tradition/article/22026422",
   "https://www.israelhayom.co.il/culture/tv/article/22026200",
   "https://www.israelhayom.co.il/forreal/localy/article/22026327",
   "https://www.israelhayom.co.il/news/politics/article/22026265",
@@ -12111,7 +12108,11 @@
   "https://www.israelhayom.co.il/news/politics/article/22118150",
   "https://www.israelhayom.co.il/food/recipes/article/22117397",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22118351",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22118338"
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22118338",
+  "https://www.israelhayom.co.il/news/local/article/22118276",
+  "https://www.israelhayom.co.il/forreal/localy/article/22118428",
+  "https://www.israelhayom.co.il/sport/opinions-sport/article/22118362",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22118433"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16625,7 +16626,8 @@
   "2026-12-22 13:17 איזנקוט ליו\"ר ועדת החוץ והביטחון: \"זמן דיון דחוף לבירור העובדות בנוגע לתוכנית התקיפה\"",
   "2026-12-22 13:17 איזנקוט לרם בן ברק: \"מבקש לזמן דיון דחוף לבירור העובדות בנוגע לתוכנית התקיפה באיראן\"",
   "2026-12-22 13:56 יו\"ר ועדת החוץ והביטחון על תוכנית התקיפה באיראן: \"הגורמים הרלוונטיים יזומנו לדיון\"",
-  "2026-12-22 14:58 שר הביטחון ליברמן סייר עם הרמטכ\"ל ברצועת עזה"
+  "2026-12-22 14:58 שר הביטחון ליברמן סייר עם הרמטכ\"ל ברצועת עזה",
+  "2026-12-22 15:16 דיווחים ברצועה: 3 הרוגים בתקיפת רכב מהאוויר"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -19238,8 +19240,6 @@
   "https://www.wattan.net/ar/news/504900.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285865",
-  "https://alquds.com/ar/posts/285867",
   "https://alquds.com/ar/posts/285868",
   "https://alquds.com/ar/posts/285869",
   "https://alquds.com/ar/posts/285870",
@@ -22237,7 +22237,9 @@
   "https://alquds.com/ar/posts/531087",
   "https://alquds.com/ar/posts/531089",
   "https://alquds.com/ar/posts/531090",
-  "https://alquds.com/ar/posts/531091"
+  "https://alquds.com/ar/posts/531091",
+  "https://alquds.com/ar/posts/531092",
+  "https://alquds.com/ar/community/5488"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796631534",
