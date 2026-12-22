@@ -9151,13 +9151,6 @@
   "https://www.haaretz.co.il/opinions/2026-12-22/ty-article-opinion/.highlight/000001a2-9d9f-d1d0-a7b7-dd9f49df0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/business/real-estate/article/22021938",
-  "https://www.israelhayom.co.il/business/real-estate/article/22026048",
-  "https://www.israelhayom.co.il/lifestyle/article/22027009",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22027113",
-  "https://www.israelhayom.co.il/news/crime/article/22027083",
-  "https://www.israelhayom.co.il/news/law/article/22026952",
-  "https://www.israelhayom.co.il/culture/music/article/22026627",
   "https://www.israelhayom.co.il/business/real-estate/article/22022049",
   "https://www.israelhayom.co.il/travel/aviation/article/22027081",
   "https://www.israelhayom.co.il/culture/tv/article/22026724",
@@ -12150,7 +12143,14 @@
   "https://www.israelhayom.co.il/magazine/shishabat/article/22119098",
   "https://www.israelhayom.co.il/sport/opinions-sport/article/22119559",
   "https://www.israelhayom.co.il/forreal/localy/article/22119636",
-  "https://www.israelhayom.co.il/business/article/22119645"
+  "https://www.israelhayom.co.il/business/article/22119645",
+  "https://www.israelhayom.co.il/travel/aviation/article/22119649",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22119715",
+  "https://www.israelhayom.co.il/news/local/article/22119700",
+  "https://www.israelhayom.co.il/news/local/article/22119707",
+  "https://www.israelhayom.co.il/sport/other-sports/article/22119675",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22119824",
+  "https://www.israelhayom.co.il/forreal/localy/article/22118912"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -26002,8 +26002,5 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
