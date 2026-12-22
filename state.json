@@ -12791,7 +12791,8 @@
   "https://www.jpost.com/israel-news/culture/article-918946",
   "https://www.jpost.com/israel-news/article-918941",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918950",
-  "https://www.jpost.com/israel-news/article-918953"
+  "https://www.jpost.com/israel-news/article-918953",
+  "https://www.jpost.com/israel-news/crime-in-israel/article-918955"
  ],
  "globes": [
   "1001565252",
@@ -17397,7 +17398,8 @@
   "https://www.sadanews.ps/news/363814.html",
   "https://www.sadanews.ps/news/363825.html",
   "https://www.sadanews.ps/news/363829.html",
-  "https://www.sadanews.ps/news/363833.html"
+  "https://www.sadanews.ps/news/363833.html",
+  "https://www.sadanews.ps/business/363837.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -25625,5 +25627,7 @@
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
