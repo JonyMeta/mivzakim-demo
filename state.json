@@ -2082,7 +2082,8 @@
   "https://www.ynet.co.il/news/article/sk2vipwb7g",
   "https://www.ynet.co.il/news/article/rJicf00wZXl",
   "https://www.ynet.co.il/news/article/ryvzrowz7e",
-  "https://www.ynet.co.il/news/article/by00yuuwbml"
+  "https://www.ynet.co.il/news/article/by00yuuwbml",
+  "https://www.ynet.co.il/news/article/hkpiyudw7e"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -8976,7 +8977,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/.premium/000001a2-9a5a-d9ee-afe3-9a5f61ac0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/other/article/22022151",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22022327",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22022373",
   "https://www.israelhayom.co.il/news/local/article/22022149",
@@ -11975,7 +11975,8 @@
   "https://www.israelhayom.co.il/sport/article/22115113",
   "https://www.israelhayom.co.il/news/geopolitics/article/22114303",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22113033",
-  "https://www.israelhayom.co.il/business/article/22114333"
+  "https://www.israelhayom.co.il/business/article/22114333",
+  "https://www.israelhayom.co.il/forreal/global/article/22115138"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -25582,5 +25583,7 @@
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
