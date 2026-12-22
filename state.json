@@ -5390,7 +5390,8 @@
   "1401248",
   "1401255",
   "1401258",
-  "1401264"
+  "1401264",
+  "1401279"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9031,18 +9032,6 @@
   "https://www.haaretz.co.il/news/world/2026-12-22/ty-article/.premium/000001a2-9cb9-d738-adb7-fefb5a3f0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/law/article/22023953",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22023929",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22023804",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22023925",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22024085",
-  "https://www.israelhayom.co.il/culture/tv/article/22023818",
-  "https://www.israelhayom.co.il/news/politics/article/22024142",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22023922",
-  "https://www.israelhayom.co.il/news/politics/article/22024197",
-  "https://www.israelhayom.co.il/news/law/article/22024121",
-  "https://www.israelhayom.co.il/lifestyle/relationship/article/22024276",
-  "https://www.israelhayom.co.il/news/politics/article/22024284",
   "https://www.israelhayom.co.il/news/politics/article/22024279",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22024117",
   "https://www.israelhayom.co.il/forreal/localy/article/22024409",
@@ -12030,7 +12019,19 @@
   "https://www.israelhayom.co.il/business/consumers/article/22112652",
   "https://www.israelhayom.co.il/maariv-lanoar/teen-magazine/article/22115865",
   "https://www.israelhayom.co.il/news/politics/article/22115847",
-  "https://www.israelhayom.co.il/forreal/localy/article/22115839"
+  "https://www.israelhayom.co.il/forreal/localy/article/22115839",
+  "https://www.israelhayom.co.il/forreal/localy/article/22115841",
+  "https://www.israelhayom.co.il/news/geopolitics/article/22115869",
+  "https://www.israelhayom.co.il/news/crime/article/22115864",
+  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22116020",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22115891",
+  "https://www.israelhayom.co.il/business/article/22115962",
+  "https://www.israelhayom.co.il/sport/opinions-sport/article/22116037",
+  "https://www.israelhayom.co.il/forreal/localy/article/22116002",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22116118",
+  "https://www.israelhayom.co.il/forreal/localy/article/22116195",
+  "https://www.israelhayom.co.il/business/article/22116039",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22115881"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13774,7 +13775,8 @@
   "1001568368",
   "1001568366",
   "1001568450",
-  "1001568446"
+  "1001568446",
+  "1001568449"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -16475,7 +16477,8 @@
   "2026-12-22 09:14 דיווח: אחד המדענים שחוסלו בפיצוץ המכונית ליד טהראן היה אחראי על תוכנית הנשק הכימי",
   "2026-12-22 09:02 בכיר איראני מאיים בתגובה לחיסולים: תהיה \"נקמה כואבת\"",
   "2026-12-22 10:14 אנת'רופיק מעריכה: \"כבר בקיץ הבא - בינה מלאכותית תשפר את עצמה ללא מעורבות אנושית\"",
-  "2026-12-22 10:29 עובדי בתי המשפט הכריזו על שביתה: \"ההנהלה פועלת במחשכים ובכוחניות\""
+  "2026-12-22 10:29 עובדי בתי המשפט הכריזו על שביתה: \"ההנהלה פועלת במחשכים ובכוחניות\"",
+  "2026-12-22 10:59 שגריר ישראל בצרפת על ביקור שר החוץ הצרפתי בגבול עזה: \"הוא התכוון לבצע מחווה סמלית\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -19046,12 +19049,10 @@
   "https://www.wattan.net/ar/news/504856.html",
   "https://www.wattan.net/ar/news/504857.html",
   "https://www.wattan.net/ar/news/504858.html",
-  "https://www.wattan.net/ar/news/504859.html"
+  "https://www.wattan.net/ar/news/504859.html",
+  "https://www.wattan.net/ar/news/504860.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285734",
-  "https://alquds.com/ar/posts/285735",
-  "https://alquds.com/ar/posts/285736",
   "https://alquds.com/ar/posts/285738",
   "https://alquds.com/ar/posts/285740",
   "https://alquds.com/ar/posts/285742",
@@ -22048,7 +22049,10 @@
   "https://alquds.com/ar/community/5487",
   "https://alquds.com/ar/posts/530957",
   "https://alquds.com/ar/posts/530958",
-  "https://alquds.com/ar/posts/530959"
+  "https://alquds.com/ar/posts/530959",
+  "https://alquds.com/ar/posts/530961",
+  "https://alquds.com/ar/posts/530962",
+  "https://alquds.com/ar/posts/530963"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?p=10213083",
