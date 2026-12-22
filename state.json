@@ -17449,7 +17449,8 @@
   "https://www.sadanews.ps/videos/363898.html",
   "https://www.sadanews.ps/news/363902.html",
   "https://www.sadanews.ps/news/363906.html",
-  "https://www.sadanews.ps/news/363910.html"
+  "https://www.sadanews.ps/news/363910.html",
+  "https://www.sadanews.ps/news/363914.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -19007,8 +19008,6 @@
   "https://www.wattan.net/ar/news/504854.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285702",
-  "https://alquds.com/ar/posts/285703",
   "https://alquds.com/ar/posts/285704",
   "https://alquds.com/ar/posts/285705",
   "https://alquds.com/ar/posts/285706",
@@ -22006,10 +22005,11 @@
   "https://alquds.com/ar/posts/530917",
   "https://alquds.com/ar/posts/530919",
   "https://alquds.com/ar/posts/530920",
-  "https://alquds.com/ar/posts/530923"
+  "https://alquds.com/ar/posts/530923",
+  "https://alquds.com/ar/posts/530925",
+  "https://alquds.com/ar/posts/530926"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1794996948",
   "https://www.aljazeera.net/?t=1796592912",
   "https://www.aljazeera.net/?t=1796593277",
   "https://www.aljazeera.net/?t=1796593608",
@@ -25008,7 +25008,8 @@
   "https://www.aljazeera.net/?t=1797915710",
   "https://www.aljazeera.net/?t=1797876754",
   "https://www.aljazeera.net/?t=1797922092",
-  "https://www.aljazeera.net/?t=1797840878"
+  "https://www.aljazeera.net/?t=1797840878",
+  "https://www.aljazeera.net/?t=1797857920"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -25685,5 +25686,7 @@
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
