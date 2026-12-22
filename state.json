@@ -3810,7 +3810,8 @@
   "https://www.timesofisrael.com/liveblog_entry/police-two-arrested-for-vandalism-arson-after-anti-government-protest-in-ashdod/",
   "https://www.timesofisrael.com/liveblog_entry/beirut-blast-indictment-accuses-more-than-50-former-officials-of-murder/",
   "https://www.timesofisrael.com/liveblog_entry/police-10-more-minors-arrested-for-vandalism-after-anti-government-protest-in-ashdod/",
-  "https://www.timesofisrael.com/liveblog_entry/herzog-rides-on-bus-with-arab-driver-attacked-during-right-wing-protest/"
+  "https://www.timesofisrael.com/liveblog_entry/herzog-rides-on-bus-with-arab-driver-attacked-during-right-wing-protest/",
+  "https://www.timesofisrael.com/liveblog_entry/anti-government-protesters-block-traffic-at-entrance-to-jerusalem/"
  ],
  "maariv": [
   "1393456",
@@ -5532,7 +5533,8 @@
   "1401508",
   "1401509",
   "1401512",
-  "1401513"
+  "1401513",
+  "1401516"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9217,7 +9219,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/000001a2-9e8a-dba8-a5f6-bfda4f760000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/localy/article/22028851",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22028222",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22029147",
   "https://www.israelhayom.co.il/news/politics/article/22029254",
@@ -12216,7 +12217,8 @@
   "https://www.israelhayom.co.il/health/article/22121116",
   "https://www.israelhayom.co.il/culture/films/article/22121266",
   "https://www.israelhayom.co.il/news/defense/article/21183505",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22121400"
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22121400",
+  "https://www.israelhayom.co.il/news/crime/article/22121429"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15591,7 +15593,7 @@
   "https://www.calcalist.co.il/local_news/article/b1u8ls00w7l",
   "https://www.calcalist.co.il/world_news/article/h1g3f4ozme"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -16804,7 +16806,9 @@
   "2026-12-22 21:04 שני מפגינים עוכבו לחקירה בחשד שביצעו מעשי ונדליזם והצתה בהפגנה נגד הממשלה באשדוד",
   "2026-12-22 21:34 השר תיבון לכאן מורשת: \"אחזיר את המס על הכלים החד-פעמיים\"; ש\"ס תקפה: פגיעה מכוונת בחרדים",
   "2026-12-22 21:45 נהג אוטובוס ערבי הותקף על ידי קבוצת צעירים בחיפה ונזקק לטיפול רפואי",
-  "2026-12-22 22:02 פעולות החייאה בגבר כבן 40 שנורה ביפו, מצבו אנוש"
+  "2026-12-22 22:02 פעולות החייאה בגבר כבן 40 שנורה ביפו, מצבו אנוש",
+  "2026-12-22 22:15 נקבע מותו של הגבר כבן ה-40 שנורה ביפו",
+  "2026-12-22 22:17 איחוד האמירויות מגנה התבטאויות של פוליטיקאים בארץ נגד ערבים: \"הסתה ומעשה של קיצוניות\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -19452,7 +19456,9 @@
   "https://www.wattan.net/ar/news/504927.html",
   "https://www.wattan.net/ar/news/504928.html",
   "https://www.wattan.net/ar/news/504929.html",
-  "https://www.wattan.net/ar/news/504930.html"
+  "https://www.wattan.net/ar/news/504930.html",
+  "https://www.wattan.net/ar/news/504931.html",
+  "https://www.wattan.net/ar/news/504932.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/286081",
