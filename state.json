@@ -2076,7 +2076,8 @@
   "https://www.ynet.co.il/news/article/hkndwqv11qg",
   "https://www.ynet.co.il/news/article/hjyetmvz7l",
   "https://www.ynet.co.il/news/article/hjlwbnp117e",
-  "https://www.ynet.co.il/news/article/skq5qvvbxg"
+  "https://www.ynet.co.il/news/article/skq5qvvbxg",
+  "https://www.ynet.co.il/news/article/syawjhpbql"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -8950,12 +8951,10 @@
   "https://www.haaretz.co.il/news/politics/2026-12-21/ty-article/000001a2-9797-d678-aff2-ffffd0740000",
   "https://www.haaretz.co.il/news/dailynews/2026-12-22/ty-article-live/000001a2-9a9b-d8db-a7f3-9bfb198e0000",
   "https://www.haaretz.co.il/opinions/editorial-articles/2026-12-22/ty-article-opinion/000001a2-9992-d738-adb7-fffa56600000",
-  "https://www.haaretz.co.il/opinions/caricatures/2026-12-22/ty-article-opinion/000001a2-9a47-d4c9-a3ef-9e5733b80000"
+  "https://www.haaretz.co.il/opinions/caricatures/2026-12-22/ty-article-opinion/000001a2-9a47-d4c9-a3ef-9e5733b80000",
+  "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/000001a2-9b0a-dc5c-ada3-dfbb043e0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/travel/bizarre/article/22021338",
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/22021689",
-  "https://www.israelhayom.co.il/news/politics/article/22021692",
   "https://www.israelhayom.co.il/news/politics/article/22021930",
   "https://www.israelhayom.co.il/culture/music/article/22021882",
   "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22021713",
@@ -11952,7 +11951,10 @@
   "https://www.israelhayom.co.il/news/local/article/22114974",
   "https://www.israelhayom.co.il/news/geopolitics/article/22114994",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22115018",
-  "https://www.israelhayom.co.il/news/world-news/article/22115026"
+  "https://www.israelhayom.co.il/news/world-news/article/22115026",
+  "https://www.israelhayom.co.il/news/world-news/article/22115033",
+  "https://www.israelhayom.co.il/news/local/article/22115041",
+  "https://www.israelhayom.co.il/culture/tv/article/22111570"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -25530,6 +25532,6 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2
  }
 }
