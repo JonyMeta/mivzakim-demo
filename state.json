@@ -2131,7 +2131,8 @@
   "https://www.ynet.co.il/news/article/hjpiuedz7e",
   "https://www.ynet.co.il/news/article/r16yqbuwml",
   "https://www.ynet.co.il/news/article/rjkrdz0011xg",
-  "https://www.ynet.co.il/news/article/sysji11db7x"
+  "https://www.ynet.co.il/news/article/sysji11db7x",
+  "https://www.ynet.co.il/news/article/byek6zuwqe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -15470,7 +15471,7 @@
   "https://www.calcalist.co.il/market/article/bythmz00bqe",
   "https://www.calcalist.co.il/calcalistech/article/bjone1100z7l"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -16668,7 +16669,8 @@
   "2026-12-22 15:16 דיווחים ברצועה: 3 הרוגים בתקיפת רכב מהאוויר",
   "2026-12-22 15:24 לקראת פגישתו עם טראמפ: רה\"מ איזנקוט נחת בארה\"ב",
   "2026-12-22 15:31 במקביל לנחיתת איזנקוט בארה\"ב, נתניהו התראיין לפוקס ניוז: \"אם יחליטו לפעול באיראן אתמוך\"",
-  "2026-12-22 16:25 נתניהו: אגיע לוועדת החוץ והביטחון, אעמיד את חבריה על חומרת השלכות ביטול התקיפה באיראן"
+  "2026-12-22 16:25 נתניהו: אגיע לוועדת החוץ והביטחון, אעמיד את חבריה על חומרת השלכות ביטול התקיפה באיראן",
+  "2026-12-22 16:51 גבר כבן 30 נהרג נפצע קשה וצעיר נוסף נפצע קשה בהתהפכות באגי בשטח סמוך לביר הדאג'"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -22295,7 +22297,6 @@
   "https://alquds.com/ar/posts/531145"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796632908",
   "https://www.aljazeera.net/?t=1796631941",
   "https://www.aljazeera.net/?t=1796474006",
   "https://www.aljazeera.net/?t=1796639769",
@@ -25294,7 +25295,8 @@
   "https://www.aljazeera.net/?t=1797931660",
   "https://www.aljazeera.net/?t=1791042179",
   "https://www.aljazeera.net/?t=1797947948",
-  "https://www.aljazeera.net/?t=1797944930"
+  "https://www.aljazeera.net/?t=1797944930",
+  "https://www.aljazeera.net/?t=1797941712"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -25980,8 +25982,5 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
