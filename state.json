@@ -5522,7 +5522,8 @@
   "1401491",
   "1401494",
   "1401496",
-  "1401504"
+  "1401504",
+  "1401508"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -15575,7 +15576,8 @@
   "https://www.calcalist.co.il/market/article/sypiv4u11me",
   "https://www.calcalist.co.il/local_news/article/r1r1gvuwxe",
   "https://www.calcalist.co.il/calcalistech/article/s1ekbsdbql",
-  "https://www.calcalist.co.il/local_news/article/b1u8ls00w7l"
+  "https://www.calcalist.co.il/local_news/article/b1u8ls00w7l",
+  "https://www.calcalist.co.il/world_news/article/h1g3f4ozme"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -16788,7 +16790,8 @@
   "2026-12-22 20:45 בסעודיה תולים עיניים בממשלת איזנקוט: \"מקווים שיהיה כמו רבין\"",
   "2026-12-22 21:02 ליברמן לזמיר בפגישתם: \"הפקודה לדרוך את המערכת לתקיפה באיראן לא חוקית, תתעלם ממנה\"",
   "2026-12-22 21:04 שני מפגינים עוכבו לחקירה בחשד שביצעו מעשי ונדליזם והצתה בהפגנה נגד הממשלה באשדוד",
-  "2026-12-22 21:34 השר תיבון לכאן מורשת: \"אחזיר את המס על הכלים החד-פעמיים\"; ש\"ס תקפה: פגיעה מכוונת בחרדים"
+  "2026-12-22 21:34 השר תיבון לכאן מורשת: \"אחזיר את המס על הכלים החד-פעמיים\"; ש\"ס תקפה: פגיעה מכוונת בחרדים",
+  "2026-12-22 21:45 נהג אוטובוס ערבי הותקף על ידי קבוצת צעירים בחיפה ונזקק לטיפול רפואי"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -19433,14 +19436,10 @@
   "https://www.wattan.net/ar/news/504924.html",
   "https://www.wattan.net/ar/news/504925.html",
   "https://www.wattan.net/ar/news/504926.html",
-  "https://www.wattan.net/ar/news/504927.html"
+  "https://www.wattan.net/ar/news/504927.html",
+  "https://www.wattan.net/ar/news/504928.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286063",
-  "https://alquds.com/ar/posts/286064",
-  "https://alquds.com/ar/posts/286066",
-  "https://alquds.com/ar/posts/286067",
-  "https://alquds.com/ar/posts/286068",
   "https://alquds.com/ar/posts/286069",
   "https://alquds.com/ar/posts/286070",
   "https://alquds.com/ar/posts/286071",
@@ -22435,7 +22434,12 @@
   "https://alquds.com/ar/posts/531277",
   "https://alquds.com/ar/posts/531282",
   "https://alquds.com/ar/posts/531283",
-  "https://alquds.com/ar/posts/531284"
+  "https://alquds.com/ar/posts/531284",
+  "https://alquds.com/ar/posts/531285",
+  "https://alquds.com/ar/posts/531287",
+  "https://alquds.com/ar/posts/531288",
+  "https://alquds.com/ar/posts/531289",
+  "https://alquds.com/ar/posts/531290"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796657299",
