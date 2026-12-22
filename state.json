@@ -3769,7 +3769,8 @@
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-lands-in-florida-ahead-of-meeting-at-mar-a-lago-with-trump/",
   "https://www.timesofisrael.com/liveblog_entry/hours-before-trump-eisenkot-meeting-netanyahu-repeats-iran-strike-claim-to-fox-news/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-greeted-in-florida-by-israels-consul-general-heads-to-hotel-before-trump-meeting/",
-  "https://www.timesofisrael.com/liveblog_entry/netanyahu-defends-right-wing-protests-calls-reports-of-violence-a-misrepresentation/"
+  "https://www.timesofisrael.com/liveblog_entry/netanyahu-defends-right-wing-protests-calls-reports-of-violence-a-misrepresentation/",
+  "https://www.timesofisrael.com/liveblog_entry/iran-warns-attack-on-its-nationals-and-interests-in-iraq-will-not-go-unanswered/"
  ],
  "maariv": [
   "1393456",
@@ -9128,14 +9129,10 @@
   "https://www.haaretz.co.il/food/10-recipes/2026-12-22/ty-article-magazine/0000017f-debd-d3ff-a7ff-ffbdeb330000",
   "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/000001a2-9de2-d1d0-a7b7-ddfa764b0000",
   "https://www.haaretz.co.il/food/service/2026-12-22/ty-article-recipe/000001a2-9402-de55-a1eb-d44f3b400000",
-  "https://www.haaretz.co.il/food/2026-12-22/ty-article-magazine/.premium/000001a2-50eb-dee8-a5be-f4ef26340000"
+  "https://www.haaretz.co.il/food/2026-12-22/ty-article-magazine/.premium/000001a2-50eb-dee8-a5be-f4ef26340000",
+  "https://www.haaretz.co.il/digital/2026-12-22/ty-article-static/.premium/000001a2-55be-d15a-a9ba-ffbee55b0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/education/article/22026579",
-  "https://www.israelhayom.co.il/news/law/article/22026674",
-  "https://www.israelhayom.co.il/news/geopolitics/article/22021718",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22026501",
-  "https://www.israelhayom.co.il/culture/music/article/22026909",
   "https://www.israelhayom.co.il/forreal/localy/article/22026582",
   "https://www.israelhayom.co.il/forreal/localy/article/22026875",
   "https://www.israelhayom.co.il/news/local/article/22026584",
@@ -12130,7 +12127,12 @@
   "https://www.israelhayom.co.il/sport/world-basketball/article/22118739",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22118458",
   "https://www.israelhayom.co.il/news/defense/article/22118412",
-  "https://www.israelhayom.co.il/food/recommendations/article/22118549"
+  "https://www.israelhayom.co.il/food/recommendations/article/22118549",
+  "https://www.israelhayom.co.il/lifestyle/design/article/22118799",
+  "https://www.israelhayom.co.il/news/transportation/article/22118874",
+  "https://www.israelhayom.co.il/news/law/article/22118853",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22118987",
+  "https://www.israelhayom.co.il/news/local/article/22118931"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15459,7 +15461,8 @@
   "https://www.calcalist.co.il/calcalistech/article/h1tm2jp11qx",
   "https://www.calcalist.co.il/real-estate/article/rkzu01dw7g",
   "https://www.calcalist.co.il/article/bknar5s17g",
-  "https://www.calcalist.co.il/market/article/bythmz00bqe"
+  "https://www.calcalist.co.il/market/article/bythmz00bqe",
+  "https://www.calcalist.co.il/calcalistech/article/bjone1100z7l"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -19276,7 +19279,9 @@
   "https://www.wattan.net/ar/news/504903.html",
   "https://www.wattan.net/ar/news/504904.html",
   "https://www.wattan.net/ar/news/504905.html",
-  "https://www.wattan.net/ar/news/504906.html"
+  "https://www.wattan.net/ar/news/504906.html",
+  "https://www.wattan.net/ar/news/504907.html",
+  "https://www.wattan.net/ar/news/504908.html"
  ],
  "alquds": [
   "https://alquds.com/ar/community/5238",
@@ -25966,8 +25971,5 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
