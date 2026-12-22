@@ -2122,7 +2122,8 @@
   "https://www.ynet.co.il/news/article/hkfbgj00wxx",
   "https://www.ynet.co.il/news/article/rkpi4kowqg",
   "https://www.ynet.co.il/news/article/H1Kk3100bme",
-  "https://www.ynet.co.il/news/article/hkanje00zxl"
+  "https://www.ynet.co.il/news/article/hkanje00zxl",
+  "https://www.ynet.co.il/news/article/bkx5mg00b7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3755,7 +3756,8 @@
   "https://www.timesofisrael.com/liveblog_entry/1-arrested-at-demonstration-for-release-of-palestinian-student-activist-at-hebrew-university/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-tells-knesset-panel-to-investigate-claims-over-iran-attack-plan-amid-spat-with-netanyahu/",
   "https://www.timesofisrael.com/liveblog_entry/knesset-defense-panel-chair-says-hell-hold-a-hearing-on-netanyahus-alleged-iran-strike-order-urges-end-to-public-comments/",
-  "https://www.timesofisrael.com/liveblog_entry/dozens-of-retired-judges-including-former-supreme-court-justice-condemn-displays-of-racism-violence-hatred/"
+  "https://www.timesofisrael.com/liveblog_entry/dozens-of-retired-judges-including-former-supreme-court-justice-condemn-displays-of-racism-violence-hatred/",
+  "https://www.timesofisrael.com/liveblog_entry/footage-shows-16-year-old-throwing-molotov-cocktail-at-police-during-jerusalem-anti-government-protest/"
  ],
  "maariv": [
   "1393456",
@@ -17631,7 +17633,8 @@
   "https://www.sadanews.ps/business/363972.html",
   "https://www.sadanews.ps/business/363976.html",
   "https://www.sadanews.ps/business/363980.html",
-  "https://www.sadanews.ps/news/363984.html"
+  "https://www.sadanews.ps/news/363984.html",
+  "https://www.sadanews.ps/news/363988.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -19220,14 +19223,6 @@
   "https://www.wattan.net/ar/news/504895.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285848",
-  "https://alquds.com/ar/posts/285849",
-  "https://alquds.com/ar/posts/285850",
-  "https://alquds.com/ar/posts/285851",
-  "https://alquds.com/ar/posts/285852",
-  "https://alquds.com/ar/posts/285854",
-  "https://alquds.com/ar/posts/285855",
-  "https://alquds.com/ar/posts/285856",
   "https://alquds.com/ar/posts/285860",
   "https://alquds.com/ar/posts/285859",
   "https://alquds.com/ar/posts/285862",
@@ -22219,7 +22214,15 @@
   "https://alquds.com/ar/posts/531068",
   "https://alquds.com/ar/posts/531070",
   "https://alquds.com/ar/posts/531071",
-  "https://alquds.com/ar/posts/531072"
+  "https://alquds.com/ar/posts/531072",
+  "https://alquds.com/ar/posts/531073",
+  "https://alquds.com/ar/posts/531074",
+  "https://alquds.com/ar/posts/531075",
+  "https://alquds.com/ar/posts/531076",
+  "https://alquds.com/ar/posts/531077",
+  "https://alquds.com/ar/posts/531078",
+  "https://alquds.com/ar/posts/531080",
+  "https://alquds.com/ar/posts/531082"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796623749",
@@ -25906,7 +25909,6 @@
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2
  }
 }
