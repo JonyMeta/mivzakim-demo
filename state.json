@@ -9026,9 +9026,6 @@
   "https://www.haaretz.co.il/gallery/art/2026-12-22/ty-article-magazine/.premium/000001a2-97d4-d664-a1eb-9ffd30210004"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/weather/article/22023727",
-  "https://www.israelhayom.co.il/mumlazim/article/22023885",
-  "https://www.israelhayom.co.il/culture/tv/article/22023353",
   "https://www.israelhayom.co.il/news/law/article/22023953",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22023929",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22023804",
@@ -12025,7 +12022,10 @@
   "https://www.israelhayom.co.il/culture/stage/article/22115614",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22115789",
   "https://www.israelhayom.co.il/news/local/article/22115782",
-  "https://www.israelhayom.co.il/business/consumers/article/22112652"
+  "https://www.israelhayom.co.il/business/consumers/article/22112652",
+  "https://www.israelhayom.co.il/maariv-lanoar/teen-magazine/article/22115865",
+  "https://www.israelhayom.co.il/news/politics/article/22115847",
+  "https://www.israelhayom.co.il/forreal/localy/article/22115839"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16466,7 +16466,8 @@
   "2026-12-22 09:02 בכיר איראני מאיים: ננקום את החיסול בשטחנו",
   "2026-12-22 09:14 דיווח: אחד המדענים שחוסלו בפיצוץ המכונית ליד טהראן היה אחראי על תוכנית הנשק הכימי",
   "2026-12-22 09:02 בכיר איראני מאיים בתגובה לחיסולים: תהיה \"נקמה כואבת\"",
-  "2026-12-22 10:14 אנת'רופיק מעריכה: \"כבר בקיץ הבא - בינה מלאכותית תשפר את עצמה ללא מעורבות אנושית\""
+  "2026-12-22 10:14 אנת'רופיק מעריכה: \"כבר בקיץ הבא - בינה מלאכותית תשפר את עצמה ללא מעורבות אנושית\"",
+  "2026-12-22 10:29 עובדי בתי המשפט הכריזו על שביתה: \"ההנהלה פועלת במחשכים ובכוחניות\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -19031,13 +19032,10 @@
   "https://www.wattan.net/ar/news/504852.html",
   "https://www.wattan.net/ar/news/504854.html",
   "https://www.wattan.net/ar/news/504855.html",
-  "https://www.wattan.net/ar/news/504856.html"
+  "https://www.wattan.net/ar/news/504856.html",
+  "https://www.wattan.net/ar/news/504857.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285711",
-  "https://alquds.com/ar/posts/285719",
-  "https://alquds.com/ar/posts/285724",
-  "https://alquds.com/ar/posts/285729",
   "https://alquds.com/ar/posts/285728",
   "https://alquds.com/ar/posts/285727",
   "https://alquds.com/ar/community/5228",
@@ -22033,7 +22031,11 @@
   "https://alquds.com/ar/posts/530939",
   "https://alquds.com/ar/posts/530943",
   "https://alquds.com/ar/posts/530944",
-  "https://alquds.com/ar/posts/530945"
+  "https://alquds.com/ar/posts/530945",
+  "https://alquds.com/ar/posts/530946",
+  "https://alquds.com/ar/posts/530947",
+  "https://alquds.com/ar/posts/530948",
+  "https://alquds.com/ar/posts/530951"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796593290",
