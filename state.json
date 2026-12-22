@@ -2132,7 +2132,8 @@
   "https://www.ynet.co.il/news/article/r16yqbuwml",
   "https://www.ynet.co.il/news/article/rjkrdz0011xg",
   "https://www.ynet.co.il/news/article/sysji11db7x",
-  "https://www.ynet.co.il/news/article/byek6zuwqe"
+  "https://www.ynet.co.il/news/article/byek6zuwqe",
+  "https://www.ynet.co.il/news/article/rj1vumdbqe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -15485,7 +15486,7 @@
   "https://www.calcalist.co.il/world_news/article/hyk7pzdzml",
   "https://www.calcalist.co.il/real-estate/article/b1t0az00bqe"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -19313,8 +19314,6 @@
   "https://www.wattan.net/ar/news/504911.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285949",
-  "https://alquds.com/ar/community/5239",
   "https://alquds.com/ar/posts/285950",
   "https://alquds.com/ar/posts/285951",
   "https://alquds.com/ar/posts/285952",
@@ -22312,12 +22311,11 @@
   "https://alquds.com/ar/posts/531187",
   "https://alquds.com/ar/posts/531188",
   "https://alquds.com/ar/posts/531189",
-  "https://alquds.com/ar/posts/531191"
+  "https://alquds.com/ar/posts/531191",
+  "https://alquds.com/ar/posts/531192",
+  "https://alquds.com/ar/posts/531193"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796636857",
-  "https://www.aljazeera.net/?t=1796637196",
-  "https://www.aljazeera.net/?t=1796638083",
   "https://www.aljazeera.net/?t=1796638053",
   "https://www.aljazeera.net/?t=1796640561",
   "https://www.aljazeera.net/?t=1796635763",
@@ -25314,7 +25312,10 @@
   "https://www.aljazeera.net/?t=1797947477",
   "https://www.aljazeera.net/?t=1797931868",
   "https://www.aljazeera.net/?t=1797882737",
-  "https://www.aljazeera.net/?t=1797950938"
+  "https://www.aljazeera.net/?t=1797950938",
+  "https://www.aljazeera.net/?t=1797945711",
+  "https://www.aljazeera.net/?t=1797947873",
+  "https://www.aljazeera.net/?t=1797949556"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -26001,5 +26002,8 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
