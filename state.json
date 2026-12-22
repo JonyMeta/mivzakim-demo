@@ -9149,8 +9149,6 @@
   "https://www.haaretz.co.il/opinions/2026-12-22/ty-article-opinion/.highlight/000001a2-9d9f-d1d0-a7b7-dd9f49df0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/business/real-estate/article/22021398",
-  "https://www.israelhayom.co.il/business/real-estate/article/22021810",
   "https://www.israelhayom.co.il/business/real-estate/article/22021938",
   "https://www.israelhayom.co.il/business/real-estate/article/22026048",
   "https://www.israelhayom.co.il/lifestyle/article/22027009",
@@ -12148,7 +12146,9 @@
   "https://www.israelhayom.co.il/sport/other-sports/article/22119015",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22119462",
   "https://www.israelhayom.co.il/magazine/shishabat/article/22119098",
-  "https://www.israelhayom.co.il/sport/opinions-sport/article/22119559"
+  "https://www.israelhayom.co.il/sport/opinions-sport/article/22119559",
+  "https://www.israelhayom.co.il/forreal/localy/article/22119636",
+  "https://www.israelhayom.co.il/business/article/22119645"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15484,7 +15484,7 @@
   "https://www.calcalist.co.il/world_news/article/hyk7pzdzml",
   "https://www.calcalist.co.il/real-estate/article/b1t0az00bqe"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -22313,7 +22313,6 @@
   "https://alquds.com/ar/posts/531180"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796640173",
   "https://www.aljazeera.net/?p=10215075",
   "https://www.aljazeera.net/?t=1796642308",
   "https://www.aljazeera.net/?t=1796641367",
@@ -25312,7 +25311,8 @@
   "https://www.aljazeera.net/?t=1797941355",
   "https://www.aljazeera.net/?t=1797943648",
   "https://www.aljazeera.net/?t=1797945361",
-  "https://www.aljazeera.net/?t=1797950640"
+  "https://www.aljazeera.net/?t=1797950640",
+  "https://www.aljazeera.net/?t=1797947481"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
