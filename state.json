@@ -2080,7 +2080,8 @@
   "https://www.ynet.co.il/news/article/syawjhpbql",
   "https://www.ynet.co.il/news/article/ryiutlp11xl",
   "https://www.ynet.co.il/news/article/sk2vipwb7g",
-  "https://www.ynet.co.il/news/article/rJicf00wZXl"
+  "https://www.ynet.co.il/news/article/rJicf00wZXl",
+  "https://www.ynet.co.il/news/article/ryvzrowz7e"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -12761,7 +12762,8 @@
   "https://www.jpost.com/israel-news/article-918936",
   "https://www.jpost.com/israel-news/article-918939",
   "https://www.jpost.com/israel-news/culture/article-918943",
-  "https://www.jpost.com/israel-news/culture/article-918946"
+  "https://www.jpost.com/israel-news/culture/article-918946",
+  "https://www.jpost.com/israel-news/article-918941"
  ],
  "globes": [
   "1001565252",
@@ -15170,7 +15172,20 @@
   "https://www.calcalist.co.il/shopping/article/rjvzeevb7l",
   "https://www.calcalist.co.il/calcalistech/article/r1o8opi11xl",
   "https://www.calcalist.co.il/market/article/hji00ozpwmg",
-  "https://www.calcalist.co.il/local_news/article/rjuz00lz7g"
+  "https://www.calcalist.co.il/local_news/article/rjuz00lz7g",
+  "https://www.calcalist.co.il/local_news/article/s1lx068z7g",
+  "https://www.calcalist.co.il/style/article/rk37mcizmx",
+  "https://www.calcalist.co.il/calcalistech/article/ry9lv1pzmx",
+  "https://www.calcalist.co.il/calcalistech/article/bki2gjv11mg",
+  "https://www.calcalist.co.il/local_news/article/ryjarywwxx",
+  "https://www.calcalist.co.il/market/article/dg5ra3kp0",
+  "https://www.calcalist.co.il/market/article/ckfrtzv81",
+  "https://www.calcalist.co.il/market/article/cvlvanhkn",
+  "https://www.calcalist.co.il/market/article/r1xam5iwqx",
+  "https://www.calcalist.co.il/local_news/article/bkdz5jd11xg",
+  "https://www.calcalist.co.il/shopping/article/rydshkvb7x",
+  "https://www.calcalist.co.il/local_news/article/h1hyoyd11me",
+  "https://www.calcalist.co.il/local_news/article/rkkc7ed117e"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -25545,5 +25560,7 @@
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
