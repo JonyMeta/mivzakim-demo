@@ -2112,7 +2112,9 @@
   "https://www.ynet.co.il/news/article/rykj1apwmg",
   "https://www.ynet.co.il/news/article/hy3jkrdbmg",
   "https://www.ynet.co.il/news/article/skujrapbqg",
-  "https://www.ynet.co.il/news/article/hkv1scwwmg"
+  "https://www.ynet.co.il/news/article/hkv1scwwmg",
+  "https://www.ynet.co.il/news/article/rjejfrvbxx",
+  "https://www.ynet.co.il/news/article/sjzqyrw11qg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -9063,7 +9065,8 @@
   "https://www.haaretz.co.il/gallery/opinion/2026-12-22/ty-article-opinion/.premium/000001a2-9824-df7e-afb3-de3480800000",
   "https://www.haaretz.co.il/news/world/europe/2026-12-22/ty-article/.premium/000001a2-9cfd-d9ee-afe3-9cfd49810000",
   "https://www.haaretz.co.il/sport/nba/2026-12-22/ty-article/000001a2-9d18-d3ee-a9eb-bf3db7fd0000",
-  "https://www.haaretz.co.il/news/politi/2026-12-22/ty-article/000001a2-9cfe-d738-adb7-fefe86eb0000"
+  "https://www.haaretz.co.il/news/politi/2026-12-22/ty-article/000001a2-9cfe-d738-adb7-fefe86eb0000",
+  "https://www.haaretz.co.il/news/world/africa/2026-12-22/ty-article/.premium/000001a2-9d53-d9ee-afe3-9d57e58e0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/weather/article/22025087",
@@ -13830,7 +13833,9 @@
   "1001568458",
   "1001568477",
   "1001568472",
-  "1001568474"
+  "1001568474",
+  "1001568471",
+  "1001568480"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -22148,7 +22153,6 @@
   "https://alquds.com/ar/posts/531022"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796569568",
   "https://www.aljazeera.net/?t=1796624827",
   "https://www.aljazeera.net/?t=1796586488",
   "https://www.aljazeera.net/?t=1796620062",
@@ -25147,7 +25151,8 @@
   "https://www.aljazeera.net/?t=1797921884",
   "https://www.aljazeera.net/?t=1797921972",
   "https://www.aljazeera.net/?t=1797932158",
-  "https://www.aljazeera.net/?t=1797920635"
+  "https://www.aljazeera.net/?t=1797920635",
+  "https://www.aljazeera.net/?t=1797936920"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -25829,5 +25834,7 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
