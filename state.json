@@ -13971,7 +13971,8 @@
   "1001568626",
   "1001568631",
   "1001568587",
-  "1001568539"
+  "1001568539",
+  "1001568491"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -19369,10 +19370,6 @@
   "https://www.wattan.net/ar/news/504917.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286010",
-  "https://alquds.com/ar/posts/286011",
-  "https://alquds.com/ar/posts/286012",
-  "https://alquds.com/ar/posts/286013",
   "https://alquds.com/ar/posts/286014",
   "https://alquds.com/ar/posts/286015",
   "https://alquds.com/ar/posts/286016",
@@ -22368,11 +22365,13 @@
   "https://alquds.com/ar/posts/531229",
   "https://alquds.com/ar/posts/531230",
   "https://alquds.com/ar/posts/531234",
-  "https://alquds.com/ar/posts/531235"
+  "https://alquds.com/ar/posts/531235",
+  "https://alquds.com/ar/posts/531236",
+  "https://alquds.com/ar/posts/531237",
+  "https://alquds.com/ar/posts/531238",
+  "https://alquds.com/ar/posts/531239"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796646786",
-  "https://www.aljazeera.net/?t=1796645708",
   "https://www.aljazeera.net/?t=1796632272",
   "https://www.aljazeera.net/?t=1796644029",
   "https://www.aljazeera.net/?t=1796648259",
@@ -25370,7 +25369,9 @@
   "https://www.aljazeera.net/?t=1797958043",
   "https://www.aljazeera.net/?t=1797940576",
   "https://www.aljazeera.net/?t=1797958954",
-  "https://www.aljazeera.net/?t=1797957824"
+  "https://www.aljazeera.net/?t=1797957824",
+  "https://www.aljazeera.net/?t=1797955141",
+  "https://www.aljazeera.net/?t=1797956475"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -26061,6 +26062,7 @@
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
  "_racha": {
-  "Calcalist: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 1,
+  "Calcalist: no pude leer la fuente": 2
  }
 }
