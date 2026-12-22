@@ -9146,7 +9146,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/.premium/000001a2-9cfc-de06-a9f3-dffdb61a0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/business/real-estate/article/22021310",
   "https://www.israelhayom.co.il/business/real-estate/article/22021398",
   "https://www.israelhayom.co.il/business/real-estate/article/22021810",
   "https://www.israelhayom.co.il/business/real-estate/article/22021938",
@@ -12145,7 +12144,8 @@
   "https://www.israelhayom.co.il/forreal/global/article/22119177",
   "https://www.israelhayom.co.il/sport/other-sports/article/22119015",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22119462",
-  "https://www.israelhayom.co.il/magazine/shishabat/article/22119098"
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22119098",
+  "https://www.israelhayom.co.il/sport/opinions-sport/article/22119559"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -12970,7 +12970,8 @@
   "https://www.jpost.com/israel-news/defense-news/article-919020",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919021",
   "https://www.jpost.com/israel-news/defense-news/article-919022",
-  "https://www.jpost.com/israel-news/crime-in-israel/article-919009"
+  "https://www.jpost.com/israel-news/crime-in-israel/article-919009",
+  "https://www.jpost.com/israel-news/article-919028"
  ],
  "globes": [
   "1001565252",
@@ -15477,9 +15478,10 @@
   "https://www.calcalist.co.il/article/bknar5s17g",
   "https://www.calcalist.co.il/market/article/bythmz00bqe",
   "https://www.calcalist.co.il/calcalistech/article/bjone1100z7l",
-  "https://www.calcalist.co.il/world_news/article/hyk7pzdzml"
+  "https://www.calcalist.co.il/world_news/article/hyk7pzdzml",
+  "https://www.calcalist.co.il/real-estate/article/b1t0az00bqe"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -19304,8 +19306,6 @@
   "https://www.wattan.net/ar/news/504909.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285921",
-  "https://alquds.com/ar/posts/285925",
   "https://alquds.com/ar/posts/285927",
   "https://alquds.com/ar/posts/285928",
   "https://alquds.com/ar/posts/285929",
@@ -22303,7 +22303,9 @@
   "https://alquds.com/ar/posts/531161",
   "https://alquds.com/ar/posts/531163",
   "https://alquds.com/ar/posts/531162",
-  "https://alquds.com/ar/posts/531164"
+  "https://alquds.com/ar/posts/531164",
+  "https://alquds.com/ar/posts/531172",
+  "https://alquds.com/ar/posts/531173"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796629357",
