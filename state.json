@@ -2148,7 +2148,8 @@
   "https://www.ynet.co.il/news/article/b1kburoz7x",
   "https://www.ynet.co.il/news/article/hjaxqhuz7x",
   "https://www.ynet.co.il/news/article/r1gxhsoz7l",
-  "https://www.ynet.co.il/news/article/r1hyx8dzmx"
+  "https://www.ynet.co.il/news/article/r1hyx8dzmx",
+  "https://www.ynet.co.il/news/article/hkpield11xl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3805,7 +3806,8 @@
   "https://www.timesofisrael.com/liveblog_entry/palestinian-teen-shot-dead-by-idf-in-west-bank-military-says-he-threw-explosive-at-troops/",
   "https://www.timesofisrael.com/liveblog_entry/report-netanyahu-ordered-idf-to-prepare-to-attack-iran-without-us-zamir-scuttled-plan-after-centcom-opposition/",
   "https://www.timesofisrael.com/liveblog_entry/white-house-not-paying-attention-to-netanyahus-claims-about-iran-attack-focused-on-work-with-current-pm-us-official-to-toi/",
-  "https://www.timesofisrael.com/liveblog_entry/police-two-arrested-for-vandalism-arson-after-anti-government-protest-in-ashdod/"
+  "https://www.timesofisrael.com/liveblog_entry/police-two-arrested-for-vandalism-arson-after-anti-government-protest-in-ashdod/",
+  "https://www.timesofisrael.com/liveblog_entry/beirut-blast-indictment-accuses-more-than-50-former-officials-of-murder/"
  ],
  "maariv": [
   "1393456",
@@ -13045,7 +13047,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919046",
   "https://www.jpost.com/israel-news/crime-in-israel/article-919051",
   "https://www.jpost.com/israel-news/article-919052",
-  "https://www.jpost.com/israel-news/sports/article-919054"
+  "https://www.jpost.com/israel-news/sports/article-919054",
+  "https://www.jpost.com/israel-news/article-919055"
  ],
  "globes": [
   "1001565252",
@@ -19442,11 +19445,6 @@
   "https://www.wattan.net/ar/news/504928.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286072",
-  "https://alquds.com/ar/community/5246",
-  "https://alquds.com/ar/community/5247",
-  "https://alquds.com/ar/posts/286077",
-  "https://alquds.com/ar/posts/286076",
   "https://alquds.com/ar/posts/286080",
   "https://alquds.com/ar/posts/286079",
   "https://alquds.com/ar/posts/286081",
@@ -22441,11 +22439,14 @@
   "https://alquds.com/ar/posts/531290",
   "https://alquds.com/ar/posts/531291",
   "https://alquds.com/ar/posts/531293",
-  "https://alquds.com/ar/posts/531294"
+  "https://alquds.com/ar/posts/531294",
+  "https://alquds.com/ar/posts/531296",
+  "https://alquds.com/ar/posts/531297",
+  "https://alquds.com/ar/posts/531298",
+  "https://alquds.com/ar/posts/531299",
+  "https://alquds.com/ar/posts/531300"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796657299",
-  "https://www.aljazeera.net/?t=1796652632",
   "https://www.aljazeera.net/?t=1796652875",
   "https://www.aljazeera.net/?t=1796650644",
   "https://www.aljazeera.net/?t=1796654381",
@@ -25443,7 +25444,9 @@
   "https://www.aljazeera.net/?t=1797931618",
   "https://www.aljazeera.net/?t=1797954240",
   "https://www.aljazeera.net/?t=1797951514",
-  "https://www.aljazeera.net/?t=1797953378"
+  "https://www.aljazeera.net/?t=1797953378",
+  "https://www.aljazeera.net/?t=1797965379",
+  "https://www.aljazeera.net/?t=1797964306"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -26137,5 +26140,7 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
