@@ -5481,7 +5481,8 @@
   "1401415",
   "1401418",
   "1401419",
-  "1401423"
+  "1401423",
+  "1401425"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9143,7 +9144,8 @@
   "https://www.haaretz.co.il/food/2026-12-22/ty-article-magazine/.premium/000001a2-50eb-dee8-a5be-f4ef26340000",
   "https://www.haaretz.co.il/digital/2026-12-22/ty-article-static/.premium/000001a2-55be-d15a-a9ba-ffbee55b0000",
   "https://www.haaretz.co.il/news/world/europe/2026-12-22/ty-article-magazine/.premium/000001a2-9e00-dcd0-adbf-9e158f660000",
-  "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/.premium/000001a2-9cfc-de06-a9f3-dffdb61a0000"
+  "https://www.haaretz.co.il/news/politics/2026-12-22/ty-article/.premium/000001a2-9cfc-de06-a9f3-dffdb61a0000",
+  "https://www.haaretz.co.il/opinions/2026-12-22/ty-article-opinion/.highlight/000001a2-9d9f-d1d0-a7b7-dd9f49df0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/business/real-estate/article/22021398",
@@ -15481,7 +15483,7 @@
   "https://www.calcalist.co.il/world_news/article/hyk7pzdzml",
   "https://www.calcalist.co.il/real-estate/article/b1t0az00bqe"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -19303,10 +19305,11 @@
   "https://www.wattan.net/ar/news/504906.html",
   "https://www.wattan.net/ar/news/504907.html",
   "https://www.wattan.net/ar/news/504908.html",
-  "https://www.wattan.net/ar/news/504909.html"
+  "https://www.wattan.net/ar/news/504909.html",
+  "https://www.wattan.net/ar/news/504910.html",
+  "https://www.wattan.net/ar/news/504911.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285927",
   "https://alquds.com/ar/posts/285928",
   "https://alquds.com/ar/posts/285929",
   "https://alquds.com/ar/posts/285930",
@@ -22305,7 +22308,8 @@
   "https://alquds.com/ar/posts/531162",
   "https://alquds.com/ar/posts/531164",
   "https://alquds.com/ar/posts/531172",
-  "https://alquds.com/ar/posts/531173"
+  "https://alquds.com/ar/posts/531173",
+  "https://alquds.com/ar/posts/531175"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796629357",
