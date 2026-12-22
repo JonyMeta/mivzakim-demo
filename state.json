@@ -3781,7 +3781,8 @@
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-vows-to-appear-with-katz-former-aides-at-knesset-hearing-on-disputed-iran-strike-plan/",
   "https://www.timesofisrael.com/liveblog_entry/cogat-commander-meets-with-jerusalem-church-leaders-to-coordinate-christmas-preparations/",
   "https://www.timesofisrael.com/liveblog_entry/17-reported-killed-in-strike-on-sanaa-that-houthis-blame-on-saudi-arabia/",
-  "https://www.timesofisrael.com/liveblog_entry/several-tankers-hit-off-coasts-of-iraq-and-uae-in-latest-gulf-escalation/"
+  "https://www.timesofisrael.com/liveblog_entry/several-tankers-hit-off-coasts-of-iraq-and-uae-in-latest-gulf-escalation/",
+  "https://www.timesofisrael.com/liveblog_entry/us-military-carrying-out-exercises-in-caribbean-sea-near-cuba/"
  ],
  "maariv": [
   "1393456",
@@ -13948,7 +13949,8 @@
   "1001568356",
   "1001568543",
   "1001568527",
-  "1001568529"
+  "1001568529",
+  "1001568625"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -19335,10 +19337,6 @@
   "https://www.wattan.net/ar/news/504913.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285980",
-  "https://alquds.com/ar/posts/285982",
-  "https://alquds.com/ar/community/5242",
-  "https://alquds.com/ar/posts/285987",
   "https://alquds.com/ar/community/5245",
   "https://alquds.com/ar/posts/285988",
   "https://alquds.com/ar/posts/285989",
@@ -22334,7 +22332,11 @@
   "https://alquds.com/ar/posts/531203",
   "https://alquds.com/ar/posts/531205",
   "https://alquds.com/ar/posts/531206",
-  "https://alquds.com/ar/posts/531208"
+  "https://alquds.com/ar/posts/531208",
+  "https://alquds.com/ar/posts/531209",
+  "https://alquds.com/ar/posts/531211",
+  "https://alquds.com/ar/posts/531212",
+  "https://alquds.com/ar/posts/531213"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796639359",
@@ -26024,5 +26026,7 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
