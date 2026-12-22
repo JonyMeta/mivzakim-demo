@@ -3715,7 +3715,8 @@
   "https://www.timesofisrael.com/liveblog_entry/germanys-merz-says-bundesrat-free-to-submit-motion-on-afd-ban-no-need-for-working-group/",
   "https://www.timesofisrael.com/liveblog_entry/irans-security-chief-promises-revenge-for-hasty-assassinations/",
   "https://www.timesofisrael.com/liveblog_entry/idf-denies-it-hit-un-site-in-gaza-yesterday-but-acknowledges-civilians-may-have-been-harmed-in-strike/",
-  "https://www.timesofisrael.com/liveblog_entry/assassinated-iranian-scientist-was-leading-tehrans-chemical-weapons-program-report/"
+  "https://www.timesofisrael.com/liveblog_entry/assassinated-iranian-scientist-was-leading-tehrans-chemical-weapons-program-report/",
+  "https://www.timesofisrael.com/liveblog_entry/as-settlers-riot-security-forces-evacuate-illegal-outpost-in-area-a-of-west-bank/"
  ],
  "maariv": [
   "1393456",
@@ -13751,7 +13752,8 @@
   "1001568439",
   "1001568440",
   "1001568403",
-  "1001568368"
+  "1001568368",
+  "1001568366"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -15261,7 +15263,8 @@
   "https://www.calcalist.co.il/sport_news/article/skp11kvwxx",
   "https://www.calcalist.co.il/market/article/ivlzl9h0y",
   "https://www.calcalist.co.il/article/bj11amjdzxx",
-  "https://www.calcalist.co.il/market/article/b1zorjv11mx"
+  "https://www.calcalist.co.il/market/article/b1zorjv11mx",
+  "https://www.calcalist.co.il/local_news/article/bjr700sv11qe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19005,11 +19008,10 @@
   "https://www.wattan.net/ar/news/504849.html",
   "https://www.wattan.net/ar/news/504850.html",
   "https://www.wattan.net/ar/news/504852.html",
-  "https://www.wattan.net/ar/news/504854.html"
+  "https://www.wattan.net/ar/news/504854.html",
+  "https://www.wattan.net/ar/news/504855.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/285704",
-  "https://alquds.com/ar/posts/285705",
   "https://alquds.com/ar/posts/285706",
   "https://alquds.com/ar/posts/285709",
   "https://alquds.com/ar/posts/285713",
@@ -22007,7 +22009,9 @@
   "https://alquds.com/ar/posts/530920",
   "https://alquds.com/ar/posts/530923",
   "https://alquds.com/ar/posts/530925",
-  "https://alquds.com/ar/posts/530926"
+  "https://alquds.com/ar/posts/530926",
+  "https://alquds.com/ar/posts/530934",
+  "https://alquds.com/ar/posts/530935"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796592912",
@@ -25686,7 +25690,5 @@
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
