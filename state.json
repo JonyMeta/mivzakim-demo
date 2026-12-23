@@ -14199,7 +14199,8 @@
   "1001568651",
   "1001568603",
   "1001568659",
-  "1001568660"
+  "1001568660",
+  "1001568661"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -15781,9 +15782,10 @@
   "https://www.calcalist.co.il/calcalistech/article/s1jffmdbxx",
   "https://www.calcalist.co.il/world_news/article/sybzyxkwxx",
   "https://www.calcalist.co.il/calcalistech/article/sybzyxkwxx",
-  "https://www.calcalist.co.il/local_news/article/hkqmhlywmg"
+  "https://www.calcalist.co.il/local_news/article/hkqmhlywmg",
+  "https://www.calcalist.co.il/local_news/article/sjmedey11qe"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -19722,9 +19724,6 @@
   "https://www.wattan.net/ar/news/504958.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286219",
-  "https://alquds.com/ar/community/5255",
-  "https://alquds.com/ar/posts/286222",
   "https://alquds.com/ar/posts/286223",
   "https://alquds.com/ar/community/5256",
   "https://alquds.com/ar/posts/286224",
@@ -22721,7 +22720,10 @@
   "https://alquds.com/ar/posts/531451",
   "https://alquds.com/ar/posts/531453",
   "https://alquds.com/ar/posts/531454",
-  "https://alquds.com/ar/posts/531455"
+  "https://alquds.com/ar/posts/531455",
+  "https://alquds.com/ar/posts/531458",
+  "https://alquds.com/ar/posts/531459",
+  "https://alquds.com/ar/posts/531460"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796658548",
@@ -26428,7 +26430,5 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
