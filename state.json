@@ -9565,11 +9565,6 @@
   "https://www.haaretz.co.il/news/world/middle-east/2026-12-23/ty-article/.premium/000001a2-a39f-df37-aff6-bbbf5b3e0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22036062",
-  "https://www.israelhayom.co.il/news/crime/article/22036268",
-  "https://www.israelhayom.co.il/forreal/localy/article/22036277",
-  "https://www.israelhayom.co.il/tech/tech-news/article/22035651",
-  "https://www.israelhayom.co.il/culture/music/article/22035610",
   "https://www.israelhayom.co.il/news/politics/article/22035390",
   "https://www.israelhayom.co.il/forreal/localy/article/22035664",
   "https://www.israelhayom.co.il/news/politics/article/22035856",
@@ -12564,7 +12559,12 @@
   "https://www.israelhayom.co.il/opinions/article/22129460",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22129504",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22129391",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22129548"
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22129548",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22129636",
+  "https://www.israelhayom.co.il/news/local/article/22129682",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22129773",
+  "https://www.israelhayom.co.il/news/law/article/22129815",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22129767"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13447,7 +13447,8 @@
   "https://www.jpost.com/israel-news/crime-in-israel/article-919176",
   "https://www.jpost.com/israel-news/crime-in-israel/article-919177",
   "https://www.jpost.com/israel-news/article-919179",
-  "https://www.jpost.com/israel-news/article-919181"
+  "https://www.jpost.com/israel-news/article-919181",
+  "https://www.jpost.com/israel-news/article-919178"
  ],
  "globes": [
   "1001565252",
@@ -14462,7 +14463,8 @@
   "1001568736",
   "1001568774",
   "1001568734",
-  "1001568709"
+  "1001568709",
+  "1001568719"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -16099,7 +16101,7 @@
   "https://www.calcalist.co.il/local_news/article/skidjftwxg",
   "https://www.calcalist.co.il/style/article/hjbbgckbxe"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -17360,7 +17362,8 @@
   "2026-12-23 18:20 גבר בן 28 נפצע קשה מירי בנגב",
   "2026-12-23 19:13 בדרך לשביתה מ-10 בינואר: ההסתדרות הכריזה על סכסוך עבודה בתחבורה הציבורית",
   "2026-12-23 19:47 2,000 שוטרים, מאות סמויים, בניהול מפקד המחוז: המשטרה תכפיל את הכוחות בהפגנה במוצ\"ש",
-  "2026-12-23 20:24 לאחר מינוי ח\"כ טיבי: בקואליציה שוקלים הקמת ועדת משנה כדי שלא ידון בענייני ביטחון"
+  "2026-12-23 20:24 לאחר מינוי ח\"כ טיבי: בקואליציה שוקלים הקמת ועדת משנה כדי שלא ידון בענייני ביטחון",
+  "2026-12-23 21:03 איזנקוט שוחח עם ר\"מ בריטניה: \"הממשלה תפעל למגר את הפשיעה הלאומנית ביו\"ש\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -20149,7 +20152,6 @@
   "https://www.wattan.net/ar/news/505026.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286594",
   "https://alquds.com/ar/community/5279",
   "https://alquds.com/ar/posts/286595",
   "https://alquds.com/ar/posts/286596",
@@ -23148,7 +23150,8 @@
   "https://alquds.com/ar/posts/531758",
   "https://alquds.com/ar/posts/531759",
   "https://alquds.com/ar/posts/531761",
-  "https://alquds.com/ar/posts/531762"
+  "https://alquds.com/ar/posts/531762",
+  "https://alquds.com/ar/posts/531764"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796722953",
