@@ -14133,7 +14133,8 @@
   "1001568553",
   "1001568541",
   "1001568583",
-  "1001568644"
+  "1001568644",
+  "1001568645"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -19605,9 +19606,6 @@
   "https://www.wattan.net/ar/news/504945.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286174",
-  "https://alquds.com/ar/posts/286175",
-  "https://alquds.com/ar/posts/286176",
   "https://alquds.com/ar/community/5254",
   "https://alquds.com/ar/posts/286183",
   "https://alquds.com/ar/posts/286184",
@@ -22604,7 +22602,10 @@
   "https://alquds.com/ar/posts/531393",
   "https://alquds.com/ar/posts/531395",
   "https://alquds.com/ar/posts/531398",
-  "https://alquds.com/ar/posts/531399"
+  "https://alquds.com/ar/posts/531399",
+  "https://alquds.com/ar/posts/531400",
+  "https://alquds.com/ar/posts/531401",
+  "https://alquds.com/ar/posts/531402"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796669517",
@@ -26310,6 +26311,7 @@
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
  "_racha": {
-  "Calcalist: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
  }
 }
