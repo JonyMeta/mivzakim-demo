@@ -2174,7 +2174,8 @@
   "https://www.ynet.co.il/news/article/s1q2haob7e",
   "https://www.ynet.co.il/news/article/bji070db7e",
   "https://www.ynet.co.il/news/article/bjmdvr00bqg",
-  "https://www.ynet.co.il/news/article/rjmq00rdzmg"
+  "https://www.ynet.co.il/news/article/rjmq00rdzmg",
+  "https://www.ynet.co.il/news/article/hkvhfcob7g"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3866,7 +3867,8 @@
   "https://www.timesofisrael.com/liveblog_entry/clint-eastwood-dies-at-96-nyt-reports/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-leaves-us-after-13-hour-visit-meeting-with-trump/",
   "https://www.timesofisrael.com/liveblog_entry/iran-vows-decisive-and-harsh-response-after-deadly-attack-in-iraq-blames-us/",
-  "https://www.timesofisrael.com/liveblog_entry/eisenkot-tells-reporters-he-denounced-anti-arab-riots-to-inquisitive-trump/"
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-tells-reporters-he-denounced-anti-arab-riots-to-inquisitive-trump/",
+  "https://www.timesofisrael.com/liveblog_entry/pm-says-he-and-trump-agreed-to-work-together-on-thwarting-iranian-wmds/"
  ],
  "maariv": [
   "1393456",
@@ -13162,7 +13164,8 @@
   "https://www.jpost.com/israel-news/defense-news/article-919056",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919066",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919068",
-  "https://www.jpost.com/israel-news/article-919071"
+  "https://www.jpost.com/israel-news/article-919071",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919075"
  ],
  "globes": [
   "1001565252",
@@ -26331,5 +26334,8 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
