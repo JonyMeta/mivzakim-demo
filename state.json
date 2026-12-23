@@ -2227,7 +2227,8 @@
   "https://www.ynet.co.il/news/article/bjbqhwybqx",
   "https://www.ynet.co.il/news/article/hkz0ipkb7e",
   "https://www.ynet.co.il/news/article/rj00jbwfbxl",
-  "https://www.ynet.co.il/news/article/rk0l5dk117l"
+  "https://www.ynet.co.il/news/article/rk0l5dk117l",
+  "https://www.ynet.co.il/news/article/rycgk00yzmx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5744,7 +5745,8 @@
   "1401779",
   "1401781",
   "1401787",
-  "1401788"
+  "1401788",
+  "1401791"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9511,7 +9513,8 @@
   "https://www.haaretz.co.il/news/world/europe/2026-12-23/ty-article-magazine/.premium/000001a2-a332-dcd0-adbf-bf37a0f10000",
   "https://www.haaretz.co.il/sport/other/2026-12-23/ty-article-magazine/.premium/000001a2-9cd8-d8db-a7f3-9df9d1120000",
   "https://www.haaretz.co.il/magazine/ayelet-shani/2026-12-23/ty-article-magazine/.highlight/000001a2-a35f-df37-aff6-bbffff360000",
-  "https://www.haaretz.co.il/news/politics/2026-12-23/ty-article/.premium/000001a2-a326-d07c-a3aa-a7bff2830000"
+  "https://www.haaretz.co.il/news/politics/2026-12-23/ty-article/.premium/000001a2-a326-d07c-a3aa-a7bff2830000",
+  "https://www.haaretz.co.il/opinions/2026-12-23/ty-article-opinion/.premium/000001a2-a375-df37-aff6-bbf780ca0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/welfare/article/22035281",
@@ -17282,7 +17285,8 @@
   "2026-12-23 16:43 הכאוס בדרך להפגנות: ברכבת התלוננו למשטרה בין היתר על הפעלת בלמי החירום והירידה למסילה",
   "2026-12-23 17:13 היערכות רכבת ישראל להפגנות במוצ\"ש: הרכבות יוקדמו בשעה, יתוגברו, ויפעלו בשיטת \"מלא וסע\"",
   "2026-12-23 17:15 חפץ חשוד אותר ברכב שניסה לפרוץ את מעבר א-זעים בירושלים, שנחסם לתנועה; פקקי ענק במקום",
-  "2026-12-23 17:40 איזנקוט לאחר הפגישה עם טראמפ: \"ישנם דברים חשובים בפגישה שלא פורסמו\""
+  "2026-12-23 17:40 איזנקוט לאחר הפגישה עם טראמפ: \"ישנם דברים חשובים בפגישה שלא פורסמו\"",
+  "2026-12-23 18:08 האירוע במעבר א-זעים: הוסר החשד להימצאות מטען, אין אירוע פח\"ע; הכביש נפתח לתנועה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -18365,7 +18369,8 @@
   "https://www.sadanews.ps/news/364376.html",
   "https://www.sadanews.ps/news/364380.html",
   "https://www.sadanews.ps/articles/364384.html",
-  "https://www.sadanews.ps/news/364388.html"
+  "https://www.sadanews.ps/news/364388.html",
+  "https://www.sadanews.ps/news/364392.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -20055,10 +20060,10 @@
   "https://www.wattan.net/ar/news/505016.html",
   "https://www.wattan.net/ar/news/505017.html",
   "https://www.wattan.net/ar/news/505018.html",
-  "https://www.wattan.net/ar/news/505019.html"
+  "https://www.wattan.net/ar/news/505019.html",
+  "https://www.wattan.net/ar/news/505020.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286511",
   "https://alquds.com/ar/posts/286513",
   "https://alquds.com/ar/posts/286515",
   "https://alquds.com/ar/posts/286516",
@@ -23057,7 +23062,8 @@
   "https://alquds.com/ar/posts/531687",
   "https://alquds.com/ar/posts/531688",
   "https://alquds.com/ar/posts/531689",
-  "https://alquds.com/ar/posts/531690"
+  "https://alquds.com/ar/posts/531690",
+  "https://alquds.com/ar/community/5521"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796719540",
@@ -26778,5 +26784,7 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
