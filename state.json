@@ -9385,12 +9385,6 @@
   "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-23/ty-article/.highlight/000001a2-a225-df19-ade3-e63d77ea0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/localy/article/22032635",
-  "https://www.israelhayom.co.il/news/politics/article/22032271",
-  "https://www.israelhayom.co.il/news/politics/article/22032555",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22032772",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22032770",
-  "https://www.israelhayom.co.il/news/geopolitics/article/22032978",
   "https://www.israelhayom.co.il/sport/offside/article/22032944",
   "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22032781",
   "https://www.israelhayom.co.il/news/politics/article/22033053",
@@ -12384,7 +12378,13 @@
   "https://www.israelhayom.co.il/sport/world-basketball/article/22118909",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22124464",
   "https://www.israelhayom.co.il/news/environment/article/22124440",
-  "https://www.israelhayom.co.il/news/crime/article/22124544"
+  "https://www.israelhayom.co.il/news/crime/article/22124544",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22124591",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22124367",
+  "https://www.israelhayom.co.il/news/world-news/article/22124330",
+  "https://www.israelhayom.co.il/news/local/article/22124784",
+  "https://www.israelhayom.co.il/magazine/hashavua/article/22124595",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22124716"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13243,7 +13243,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919094",
   "https://www.jpost.com/israel-news/article-919091",
   "https://www.jpost.com/israel-news/crime-in-israel/article-919096",
-  "https://www.jpost.com/israel-news/article-919103"
+  "https://www.jpost.com/israel-news/article-919103",
+  "https://www.jpost.com/israel-news/article-919107"
  ],
  "globes": [
   "1001565252",
@@ -14238,7 +14239,8 @@
   "1001568547",
   "1001568668",
   "1001568665",
-  "1001568671"
+  "1001568671",
+  "1001568557"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -19800,9 +19802,6 @@
   "https://www.wattan.net/ar/news/504972.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286289",
-  "https://alquds.com/ar/posts/286291",
-  "https://alquds.com/ar/posts/286292",
   "https://alquds.com/ar/posts/286293",
   "https://alquds.com/ar/posts/286294",
   "https://alquds.com/ar/posts/286298",
@@ -22799,7 +22798,10 @@
   "https://alquds.com/ar/posts/531525",
   "https://alquds.com/ar/posts/531527",
   "https://alquds.com/ar/posts/531529",
-  "https://alquds.com/ar/posts/531530"
+  "https://alquds.com/ar/posts/531530",
+  "https://alquds.com/ar/posts/531531",
+  "https://alquds.com/ar/posts/531532",
+  "https://alquds.com/ar/posts/531534"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796669751",
@@ -26177,7 +26179,8 @@
   "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
   "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
   "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
-  "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html"
+  "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+  "https://www.nytimes.com/2026/12/23/world/middleeast/syrias-rich-diversity-a-source-of-strength-or-strife.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -26509,7 +26512,6 @@
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2
  }
 }
