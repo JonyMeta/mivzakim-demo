@@ -3900,7 +3900,8 @@
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-says-he-wont-reflexively-fire-netanyahu-appointees-heading-shin-bet-mossad/",
   "https://www.timesofisrael.com/liveblog_entry/bus-service-suspended-in-haifa-neighborhood-after-attack-on-druze-driver/",
   "https://www.timesofisrael.com/liveblog_entry/bodies-of-four-peacekeepers-killed-in-israeli-strike-arrive-in-nepal-israels-deputy-fm-to-visit-kathmandu/",
-  "https://www.timesofisrael.com/liveblog_entry/three-gazans-reported-killed-in-israeli-strikes/"
+  "https://www.timesofisrael.com/liveblog_entry/three-gazans-reported-killed-in-israeli-strikes/",
+  "https://www.timesofisrael.com/liveblog_entry/healthcare-workers-call-one-hour-strike-to-protest-attacks-on-arabs/"
  ],
  "maariv": [
   "1393456",
@@ -9369,18 +9370,10 @@
   "https://www.haaretz.co.il/gallery/television/2026-12-23/ty-article-magazine/.premium/000001a2-9d82-de08-a7f6-bdca6ff30000",
   "https://www.haaretz.co.il/gallery/literature/2026-12-23/ty-article/000001a2-a1cc-d43f-a1ae-a1ec1dc70000",
   "https://www.haaretz.co.il/family/2026-12-23/ty-article-magazine/.premium/000001a2-7947-d2a0-a7f3-7be708c00000",
-  "https://www.haaretz.co.il/news/law/2026-12-23/ty-article/000001a2-a1ce-df37-aff6-bbfe07480000"
+  "https://www.haaretz.co.il/news/law/2026-12-23/ty-article/000001a2-a1ce-df37-aff6-bbfe07480000",
+  "https://www.haaretz.co.il/gallery/art/artreview/2026-12-23/ty-article-magazine/.premium/000001a2-9c33-d473-a5eb-fcffec060000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22032251",
-  "https://www.israelhayom.co.il/forreal/localy/article/22032260",
-  "https://www.israelhayom.co.il/sport/offside/article/22032263",
-  "https://www.israelhayom.co.il/news/defense/article/22032291",
-  "https://www.israelhayom.co.il/forreal/localy/article/22032372",
-  "https://www.israelhayom.co.il/culture/tv/article/22032438",
-  "https://www.israelhayom.co.il/forreal/localy/article/22032492",
-  "https://www.israelhayom.co.il/news/defense/article/22032461",
-  "https://www.israelhayom.co.il/culture/films/article/22032376",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22032459",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22032605",
   "https://www.israelhayom.co.il/sport/offside/article/22032572",
@@ -12371,7 +12364,16 @@
   "https://www.israelhayom.co.il/business/article/22124067",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22124210",
   "https://www.israelhayom.co.il/forreal/localy/article/22123911",
-  "https://www.israelhayom.co.il/business/consumers/article/22124167"
+  "https://www.israelhayom.co.il/business/consumers/article/22124167",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22124303",
+  "https://www.israelhayom.co.il/news/trending-online/article/22124235",
+  "https://www.israelhayom.co.il/news/local/article/22118174",
+  "https://www.israelhayom.co.il/you-may-find-interesting/article/22112704",
+  "https://www.israelhayom.co.il/travel/aviation/article/22124412",
+  "https://www.israelhayom.co.il/news/transportation/article/22124233",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22124164",
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22111192",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22118909"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -14222,7 +14224,8 @@
   "1001568661",
   "1001568547",
   "1001568668",
-  "1001568665"
+  "1001568665",
+  "1001568671"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -15815,7 +15818,8 @@
   "https://www.calcalistech.com/ctechnews/article/rqdthp7q8",
   "https://www.calcalist.co.il/shopping/article/xdx3swby3",
   "https://www.calcalist.co.il/article/b1tbuztw7x",
-  "https://www.calcalist.co.il/local_news/article/rkg7ibkb7l"
+  "https://www.calcalist.co.il/local_news/article/rkg7ibkb7l",
+  "https://www.calcalist.co.il/market/article/xdx3swby3"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19774,7 +19778,6 @@
   "https://www.wattan.net/ar/news/504969.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286264",
   "https://alquds.com/ar/posts/286263",
   "https://alquds.com/ar/posts/286267",
   "https://alquds.com/ar/posts/286266",
@@ -22773,11 +22776,10 @@
   "https://alquds.com/ar/posts/531501",
   "https://alquds.com/ar/posts/531502",
   "https://alquds.com/ar/posts/531503",
-  "https://alquds.com/ar/posts/531504"
+  "https://alquds.com/ar/posts/531504",
+  "https://alquds.com/ar/posts/531505"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796655150",
-  "https://www.aljazeera.net/?t=1796663923",
   "https://www.aljazeera.net/?t=1796673271",
   "https://www.aljazeera.net/?t=1796673272",
   "https://www.aljazeera.net/?t=1796674861",
@@ -25775,7 +25777,9 @@
   "https://www.aljazeera.net/?t=1798010211",
   "https://www.aljazeera.net/?t=1797937130",
   "https://www.aljazeera.net/?t=1798010045",
-  "https://www.aljazeera.net/?t=1798015471"
+  "https://www.aljazeera.net/?t=1798015471",
+  "https://www.aljazeera.net/?t=1798010985",
+  "https://www.aljazeera.net/?t=1798009488"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
