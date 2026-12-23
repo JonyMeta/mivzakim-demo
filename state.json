@@ -5707,7 +5707,8 @@
   "1401696",
   "1401721",
   "1401726",
-  "1401735"
+  "1401735",
+  "1401736"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9455,14 +9456,10 @@
   "https://www.haaretz.co.il/opinions/2026-12-23/ty-article-opinion/.premium/000001a2-a2d5-da91-afeb-eadf96c80000",
   "https://www.haaretz.co.il/gallery/fashion/2026-12-23/ty-article-timeline/.premium/000001a2-99e1-df7e-afb3-dff553f80000",
   "https://www.haaretz.co.il/news/education/2026-12-23/ty-article/.premium/000001a2-a2ab-dcd0-adbf-bebfee2d0000",
-  "https://www.haaretz.co.il/news/2026-12-23/ty-article/000001a2-a300-da8c-a9e3-fbfef9850000"
+  "https://www.haaretz.co.il/news/2026-12-23/ty-article/000001a2-a300-da8c-a9e3-fbfef9850000",
+  "https://www.haaretz.co.il/news/law/2026-12-23/ty-article/.premium/000001a2-a300-da8c-a9e3-fbfef9850000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/tv/article/22028919",
-  "https://www.israelhayom.co.il/opinions/article/22033797",
-  "https://www.israelhayom.co.il/opinions/article/22033804",
-  "https://www.israelhayom.co.il/opinions/article/22033824",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22034058",
   "https://www.israelhayom.co.il/opinions/article/22033847",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22034077",
   "https://www.israelhayom.co.il/food/recipes/article/22014733",
@@ -12457,7 +12454,12 @@
   "https://www.israelhayom.co.il/travel/tourism-news/article/22126268",
   "https://www.israelhayom.co.il/sport/offside/article/22126591",
   "https://www.israelhayom.co.il/forreal/localy/article/22126570",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22126534"
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22126534",
+  "https://www.israelhayom.co.il/news/crime/article/22126560",
+  "https://www.israelhayom.co.il/news/politics/article/22126716",
+  "https://www.israelhayom.co.il/news/crime/article/22126899",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22126333",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22126936"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15942,7 +15944,8 @@
   "https://www.calcalist.co.il/local_news/article/bjqkfrtbql",
   "https://www.calcalist.co.il/local_news/article/bjwrmsybml",
   "https://www.calcalist.co.il/local_news/article/skskgstb7e",
-  "https://www.calcalist.co.il/local_news/article/hjxjigfz7x"
+  "https://www.calcalist.co.il/local_news/article/hjxjigfz7x",
+  "https://www.calcalistech.com/ctechnews/article/gz3yvapz7"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -17187,7 +17190,8 @@
   "2026-12-23 12:15 שוטר מג\"ב נאשם בביצוע מעשה מגונה בחיילת בזמן שישנה",
   "2026-12-23 12:52 פעם נוספת: ספרד הודיעה שתחרים את אירוויזיון 2027 במחאה על השתתפות ישראל",
   "2026-12-23 13:18 תושב קריית אתא יואשם שאיים לרצוח את רה\"מ איזנקוט",
-  "2026-12-23 14:17 חבר כנסת מש\"ס: איזנקוט לא יהסס לרמות את שותפיו, לא נצטרף לממשלה"
+  "2026-12-23 14:17 חבר כנסת מש\"ס: איזנקוט לא יהסס לרמות את שותפיו, לא נצטרף לממשלה",
+  "2026-12-23 15:17 הרמטכ\"ל בטקס סיום קורס טיס: \"ייתכן שכבר בתקופה הקרובה תמצאו את עצמכם במשימות חשובות\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -18261,7 +18265,9 @@
   "https://www.sadanews.ps/news/364319.html",
   "https://www.sadanews.ps/news/364323.html",
   "https://www.sadanews.ps/quick-video/364327.html",
-  "https://www.sadanews.ps/business/364328.html"
+  "https://www.sadanews.ps/business/364328.html",
+  "https://www.sadanews.ps/business/364332.html",
+  "https://www.sadanews.ps/business/364336.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -19941,11 +19947,11 @@
   "https://www.wattan.net/ar/news/504998.html",
   "https://www.wattan.net/ar/news/505000.html",
   "https://www.wattan.net/ar/news/505001.html",
-  "https://www.wattan.net/ar/news/505003.html"
+  "https://www.wattan.net/ar/news/505003.html",
+  "https://www.wattan.net/ar/news/505007.html",
+  "https://www.wattan.net/ar/news/505008.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286390",
-  "https://alquds.com/ar/posts/286396",
   "https://alquds.com/ar/community/5267",
   "https://alquds.com/ar/posts/286399",
   "https://alquds.com/ar/posts/286400",
@@ -22943,14 +22949,11 @@
   "https://alquds.com/ar/posts/531603",
   "https://alquds.com/ar/posts/531604",
   "https://alquds.com/ar/posts/531606",
-  "https://alquds.com/ar/posts/531607"
+  "https://alquds.com/ar/posts/531607",
+  "https://alquds.com/ar/posts/531610",
+  "https://alquds.com/ar/posts/531611"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796711078",
-  "https://www.aljazeera.net/?t=1796709288",
-  "https://www.aljazeera.net/?t=1796707535",
-  "https://www.aljazeera.net/?t=1796639975",
-  "https://www.aljazeera.net/?t=1796712286",
   "https://www.aljazeera.net/?t=1796548720",
   "https://www.aljazeera.net/?t=1796583498",
   "https://www.aljazeera.net/?t=1796667147",
@@ -25945,7 +25948,12 @@
   "https://www.aljazeera.net/?t=1798009622",
   "https://www.aljazeera.net/?t=1797766416",
   "https://www.aljazeera.net/?t=1798018332",
-  "https://www.aljazeera.net/?t=1798021847"
+  "https://www.aljazeera.net/?t=1798021847",
+  "https://www.aljazeera.net/?t=1798016429",
+  "https://www.aljazeera.net/?t=1798029576",
+  "https://www.aljazeera.net/?t=1797972561",
+  "https://www.aljazeera.net/?t=1798030966",
+  "https://www.aljazeera.net/?t=1798028688"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -26659,7 +26667,5 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
