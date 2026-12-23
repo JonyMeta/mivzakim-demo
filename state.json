@@ -9437,9 +9437,6 @@
   "https://www.haaretz.co.il/gallery/xword/2026-12-23/ty-article/000001a2-a2ba-dba8-a5f6-affa6e380000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/22033918",
-  "https://www.israelhayom.co.il/news/politics/article/22033931",
-  "https://www.israelhayom.co.il/weather/article/22033943",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22033951",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22033965",
   "https://www.israelhayom.co.il/news/politics/article/22033972",
@@ -12436,7 +12433,10 @@
   "https://www.israelhayom.co.il/forreal/localy/article/22125893",
   "https://www.israelhayom.co.il/news/local/article/22125903",
   "https://www.israelhayom.co.il/sport/offside/article/22123247",
-  "https://www.israelhayom.co.il/news/local/article/22125900"
+  "https://www.israelhayom.co.il/news/local/article/22125900",
+  "https://www.israelhayom.co.il/forreal/global/article/22126097",
+  "https://www.israelhayom.co.il/news/politics/article/22126092",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22126013"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17158,7 +17158,8 @@
   "2026-12-23 11:43 שרת התחבורה הורתה לרכבת ישראל לתגבר קווים ולהקדים את פעילותה לפני הפגנות הימין במוצ\"ש",
   "2026-12-23 12:15 שוטר מג\"ב נאשם בביצוע מעשה מגונה בחיילת בזמן שישנה",
   "2026-12-23 12:52 פעם נוספת: ספרד הודיעה שתחרים את אירוויזיון 2027 במחאה על השתתפות ישראל",
-  "2026-12-23 13:18 תושב קריית אתא יואשם שאיים לרצוח את רה\"מ איזנקוט"
+  "2026-12-23 13:18 תושב קריית אתא יואשם שאיים לרצוח את רה\"מ איזנקוט",
+  "2026-12-23 14:17 חבר כנסת מש\"ס: איזנקוט לא יהסס לרמות את שותפיו, לא נצטרף לממשלה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -19907,7 +19908,6 @@
   "https://www.wattan.net/ar/news/504997.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5261",
   "https://alquds.com/ar/community/5262",
   "https://alquds.com/ar/posts/286366",
   "https://alquds.com/ar/posts/286367",
@@ -22906,7 +22906,8 @@
   "https://alquds.com/ar/posts/531583",
   "https://alquds.com/ar/posts/531584",
   "https://alquds.com/ar/posts/531586",
-  "https://alquds.com/ar/posts/531587"
+  "https://alquds.com/ar/posts/531587",
+  "https://alquds.com/ar/posts/531588"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796669242",
