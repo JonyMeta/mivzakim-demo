@@ -3957,7 +3957,9 @@
   "https://www.timesofisrael.com/liveblog_entry/deputy-public-security-minister-vows-to-uphold-mk-prison-visits-amid-scabies-outbreak/",
   "https://www.timesofisrael.com/liveblog_entry/police-man-3-teens-arrested-for-allegedly-torching-cop-car-near-tel-aviv-anti-government-riot/",
   "https://www.timesofisrael.com/liveblog_entry/french-presidential-election-brought-forward-to-april-11-and-25-presidency-says/",
-  "https://www.timesofisrael.com/liveblog_entry/reports-settlers-torch-vehicle-in-southern-west-bank-no-reports-of-injuries/"
+  "https://www.timesofisrael.com/liveblog_entry/reports-settlers-torch-vehicle-in-southern-west-bank-no-reports-of-injuries/",
+  "https://www.timesofisrael.com/liveblog_entry/greek-court-orders-ex-aide-of-pm-mitsotakis-detained-in-connection-with-israeli-founded-spyware-scandal/",
+  "https://www.timesofisrael.com/liveblog_entry/israeli-airstrike-kills-man-in-gaza-reports-idf-yet-to-comment/"
  ],
  "maariv": [
   "1393456",
@@ -5738,7 +5740,8 @@
   "1401763",
   "1401774",
   "1401778",
-  "1401779"
+  "1401779",
+  "1401781"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -16020,7 +16023,7 @@
   "https://www.calcalist.co.il/local_news/article/skxyrut117g",
   "https://www.calcalist.co.il/real-estate/article/skqdepf11xg"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -20039,7 +20042,9 @@
   "https://www.wattan.net/ar/news/505012.html",
   "https://www.wattan.net/ar/news/505013.html",
   "https://www.wattan.net/ar/news/505014.html",
-  "https://www.wattan.net/ar/news/505016.html"
+  "https://www.wattan.net/ar/news/505016.html",
+  "https://www.wattan.net/ar/news/505017.html",
+  "https://www.wattan.net/ar/news/505018.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/286501",
@@ -23044,19 +23049,6 @@
   "https://alquds.com/ar/posts/531681"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796715350",
-  "https://www.aljazeera.net/?t=1796716001",
-  "https://www.aljazeera.net/?t=1796680344",
-  "https://www.aljazeera.net/?t=1796713041",
-  "https://www.aljazeera.net/?t=1796674129",
-  "https://www.aljazeera.net/?t=1796711946",
-  "https://www.aljazeera.net/?t=1796711091",
-  "https://www.aljazeera.net/?t=1796718846",
-  "https://www.aljazeera.net/?t=1796671821",
-  "https://www.aljazeera.net/?t=1796719050",
-  "https://www.aljazeera.net/?t=1796719218",
-  "https://www.aljazeera.net/?t=1796713548",
-  "https://www.aljazeera.net/?t=1796703681",
   "https://www.aljazeera.net/?t=1796719540",
   "https://www.aljazeera.net/?t=1796556522",
   "https://www.aljazeera.net/?t=1796395844",
@@ -26043,7 +26035,20 @@
   "https://www.aljazeera.net/?t=1798030121",
   "https://www.aljazeera.net/?t=1798035112",
   "https://www.aljazeera.net/?t=1798033606",
-  "https://www.aljazeera.net/?t=1798036860"
+  "https://www.aljazeera.net/?t=1798036860",
+  "https://www.aljazeera.net/?t=1798023508",
+  "https://www.aljazeera.net/?t=1798031568",
+  "https://www.aljazeera.net/?t=1798031858",
+  "https://www.aljazeera.net/?t=1798032190",
+  "https://www.aljazeera.net/?t=1798010984",
+  "https://www.aljazeera.net/?t=1798018716",
+  "https://www.aljazeera.net/?t=1798012299",
+  "https://www.aljazeera.net/?t=1798031296",
+  "https://www.aljazeera.net/?t=1798035743",
+  "https://www.aljazeera.net/?t=1798024527",
+  "https://www.aljazeera.net/?t=1798037369",
+  "https://www.aljazeera.net/?t=1798027466",
+  "https://www.aljazeera.net/?t=1798038552"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -26761,7 +26766,5 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
