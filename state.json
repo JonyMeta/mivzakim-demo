@@ -3998,7 +3998,9 @@
   "https://www.timesofisrael.com/liveblog_entry/nvidia-chips-found-in-iranian-drones-that-attacked-us-troops-nyt/",
   "https://www.timesofisrael.com/liveblog_entry/high-court-chief-violence-against-arab-citizens-incompatible-with-israels-values-must-be-eradicated/",
   "https://www.timesofisrael.com/liveblog_entry/golan-anti-arab-violence-is-a-disgrace-hamas-style-masked-protesters-to-be-banned/",
-  "https://www.timesofisrael.com/liveblog_entry/former-netanyahu-chief-of-staff-braverman-withdraws-his-appointment-as-envoy-to-uk/"
+  "https://www.timesofisrael.com/liveblog_entry/former-netanyahu-chief-of-staff-braverman-withdraws-his-appointment-as-envoy-to-uk/",
+  "https://www.timesofisrael.com/liveblog_entry/golan-says-he-isnt-looking-to-fire-police-commissioner/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-tells-uk-pm-burnham-that-hamas-must-disarm-pledges-to-end-west-bank-settler-violence/"
  ],
  "maariv": [
   "1393456",
@@ -5792,7 +5794,8 @@
   "1401814",
   "1401825",
   "1401831",
-  "1401852"
+  "1401852",
+  "1401854"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9575,7 +9578,8 @@
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-23/ty-article/000001a2-a41d-da8c-a9e3-fefff53a0000",
   "https://www.haaretz.co.il/news/world/middle-east/2026-12-23/ty-article/.premium/000001a2-a39f-df37-aff6-bbbf5b3e0000",
   "https://www.haaretz.co.il/news/politi/2026-12-23/ty-article/.premium/000001a2-a455-dba8-a5f6-addfc76f0000",
-  "https://www.haaretz.co.il/news/2026-12-23/ty-article/000001a2-a48d-dcd0-adbf-bc9dfdd50000"
+  "https://www.haaretz.co.il/news/2026-12-23/ty-article/000001a2-a48d-dcd0-adbf-bc9dfdd50000",
+  "https://www.haaretz.co.il/news/law/2026-12-23/ty-article/.premium/000001a2-a48d-dcd0-adbf-bc9dfdd50000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/research/article/22036855",
@@ -17385,7 +17389,8 @@
   "2026-12-23 21:03 איזנקוט שוחח עם ר\"מ בריטניה: \"הממשלה תפעל למגר את הפשיעה הלאומנית ביו\"ש\"",
   "2026-12-23 21:06 צחי ברוורמן הודיע ליאיר לפיד: מוותר על המינוי שלי לשגריר ישראל בלונדון",
   "2026-12-23 21:35 מפגינים נגד הממשלה חוסמים את צומת נהריה",
-  "2026-12-23 20:52 המפגש עם מנליס והודעות הוואטסאפ: פרטים חדשים מחקירת החשוד בתכנון רצח איזנקוט"
+  "2026-12-23 20:52 המפגש עם מנליס והודעות הוואטסאפ: פרטים חדשים מחקירת החשוד בתכנון רצח איזנקוט",
+  "2026-12-23 22:19 נעצרו 14 חשודים שהציתו פחים ויידו אבנים לעבר שוטרים באופקים, שוטרת אחת נפצעה קל"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -20178,11 +20183,10 @@
   "https://www.wattan.net/ar/news/505026.html",
   "https://www.wattan.net/ar/news/505027.html",
   "https://www.wattan.net/ar/news/505028.html",
-  "https://www.wattan.net/ar/news/505029.html"
+  "https://www.wattan.net/ar/news/505029.html",
+  "https://www.wattan.net/ar/news/505030.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286620",
-  "https://alquds.com/ar/posts/286622",
   "https://alquds.com/ar/posts/286623",
   "https://alquds.com/ar/posts/286626",
   "https://alquds.com/ar/posts/286627",
@@ -23180,7 +23184,9 @@
   "https://alquds.com/ar/posts/531779",
   "https://alquds.com/ar/community/5526",
   "https://alquds.com/ar/posts/531782",
-  "https://alquds.com/ar/posts/531785"
+  "https://alquds.com/ar/posts/531785",
+  "https://alquds.com/ar/posts/531786",
+  "https://alquds.com/ar/posts/531787"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796712635",
@@ -26903,7 +26909,5 @@
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2
- }
+ "_racha": {}
 }
