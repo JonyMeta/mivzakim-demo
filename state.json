@@ -9543,7 +9543,12 @@
   "https://www.haaretz.co.il/news/politics/2026-12-23/ty-article/.premium/000001a2-a364-dba8-a5f6-affee4160000",
   "https://www.haaretz.co.il/digital/daily/2026-12-23/ty-article/.premium/000001a2-a3ba-dba8-a5f6-affa24f20000",
   "https://www.haaretz.co.il/gallery/cinema/2026-12-23/ty-article-magazine/.premium/000001a2-a3cf-d93f-a5ee-f7ef9d1b0000",
-  "https://www.haaretz.co.il/food/dining/2026-12-23/ty-article-magazine/.highlight/000001a2-a31d-da8c-a9e3-fbffe47b0000"
+  "https://www.haaretz.co.il/food/dining/2026-12-23/ty-article-magazine/.highlight/000001a2-a31d-da8c-a9e3-fbffe47b0000",
+  "https://www.haaretz.co.il/opinions/zafrir/2026-12-23/ty-article-opinion/.premium/000001a2-a316-dcd0-adbf-bf17d3380000",
+  "https://www.haaretz.co.il/opinions/2026-12-23/ty-article-opinion/.premium/000001a2-a333-df78-a5f6-fbb7d2ed0000",
+  "https://www.haaretz.co.il/opinions/2026-12-23/ty-article-opinion/.premium/000001a2-a38f-dcd0-adbf-bf9f29080000",
+  "https://www.haaretz.co.il/opinions/letters/2026-12-23/ty-article-opinion/.premium/000001a2-a28a-da8c-a9e3-fafe71e70000",
+  "https://www.haaretz.co.il/opinions/letters/2026-12-23/ty-article-opinion/.premium/000001a2-a283-dba8-a5f6-afdba56e0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/culture/films/article/22035492",
@@ -16074,7 +16079,8 @@
   "https://www.calcalist.co.il/local_news/article/bkwmdwkwqe",
   "https://www.calcalist.co.il/calcalistech/article/r1fcj00yzmg",
   "https://www.calcalist.co.il/world_news/article/s1szvktzme",
-  "https://www.calcalist.co.il/local_news/article/bymdadt11xg"
+  "https://www.calcalist.co.il/local_news/article/bymdadt11xg",
+  "https://www.calcalist.co.il/local_news/article/skidjftwxg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -20123,13 +20129,6 @@
   "https://www.wattan.net/ar/news/505025.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286570",
-  "https://alquds.com/ar/posts/286573",
-  "https://alquds.com/ar/posts/286574",
-  "https://alquds.com/ar/posts/286575",
-  "https://alquds.com/ar/posts/286577",
-  "https://alquds.com/ar/posts/286580",
-  "https://alquds.com/ar/posts/286579",
   "https://alquds.com/ar/posts/286581",
   "https://alquds.com/ar/posts/286582",
   "https://alquds.com/ar/posts/286584",
@@ -23122,7 +23121,14 @@
   "https://alquds.com/ar/posts/531730",
   "https://alquds.com/ar/posts/531732",
   "https://alquds.com/ar/posts/531734",
-  "https://alquds.com/ar/posts/531736"
+  "https://alquds.com/ar/posts/531736",
+  "https://alquds.com/ar/posts/531740",
+  "https://alquds.com/ar/posts/531741",
+  "https://alquds.com/ar/posts/531742",
+  "https://alquds.com/ar/posts/531745",
+  "https://alquds.com/ar/posts/531744",
+  "https://alquds.com/ar/posts/531746",
+  "https://alquds.com/ar/posts/531747"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796716399",
