@@ -4013,7 +4013,8 @@
   "https://www.timesofisrael.com/liveblog_entry/un-appoints-senior-insider-catherine-pollard-as-caretaker-chief-after-deadlock/",
   "https://www.timesofisrael.com/liveblog_entry/report-us-officials-see-major-difference-between-netanyahu-eisenkot-on-gaza/",
   "https://www.timesofisrael.com/liveblog_entry/golan-denies-hell-change-policy-on-palestinian-security-prisoners-nonsense/",
-  "https://www.timesofisrael.com/liveblog_entry/iranian-consul-says-iraq-drone-attack-victims-targeted-for-their-nationality/"
+  "https://www.timesofisrael.com/liveblog_entry/iranian-consul-says-iraq-drone-attack-victims-targeted-for-their-nationality/",
+  "https://www.timesofisrael.com/liveblog_entry/uks-burnham-after-conversation-with-eisenkot-hopes-for-more-constructive-ties/"
  ],
  "maariv": [
   "1393456",
@@ -20211,7 +20212,6 @@
   "https://www.wattan.net/ar/news/505033.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286652",
   "https://alquds.com/ar/posts/286653",
   "https://alquds.com/ar/posts/286654",
   "https://alquds.com/ar/posts/286655",
@@ -23210,10 +23210,10 @@
   "https://alquds.com/ar/posts/531812",
   "https://alquds.com/ar/posts/531813",
   "https://alquds.com/ar/posts/531816",
-  "https://alquds.com/ar/posts/531817"
+  "https://alquds.com/ar/posts/531817",
+  "https://alquds.com/ar/posts/531818"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796728202",
   "https://www.aljazeera.net/?t=1796732499",
   "https://www.aljazeera.net/?t=1796720812",
   "https://www.aljazeera.net/?t=1796714985",
@@ -26212,7 +26212,8 @@
   "https://www.aljazeera.net/?t=1798055693",
   "https://www.aljazeera.net/?t=1798052772",
   "https://www.aljazeera.net/?t=1798057934",
-  "https://www.aljazeera.net/?t=1798056108"
+  "https://www.aljazeera.net/?t=1798056108",
+  "https://www.aljazeera.net/?t=1798060233"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -26462,7 +26463,8 @@
   "https://www.iranintl.com/en/202612223757",
   "https://www.iranintl.com/en/202612231428",
   "https://www.iranintl.com/en/202612236026",
-  "https://www.iranintl.com/en/202612236003"
+  "https://www.iranintl.com/en/202612236003",
+  "https://www.iranintl.com/en/202612239717"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -26933,5 +26935,7 @@
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
