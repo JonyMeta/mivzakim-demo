@@ -9339,12 +9339,10 @@
   "https://www.haaretz.co.il/blogs/photoblog/2026-12-23/ty-article-magazine/000001a2-9c6a-d738-adb7-fe6a893c0000",
   "https://www.haaretz.co.il/news/politics/2026-12-23/ty-article/000001a2-a11b-df37-aff6-bbbb47860000",
   "https://www.haaretz.co.il/gallery/cinema/2026-12-23/ty-article-magazine/.premium/000001a2-a096-dec4-a3a3-bd9fa31f0000",
-  "https://www.haaretz.co.il/news/politics/2026-12-23/ty-article/.premium/000001a2-a11b-df37-aff6-bbbb47860000"
+  "https://www.haaretz.co.il/news/politics/2026-12-23/ty-article/.premium/000001a2-a11b-df37-aff6-bbbb47860000",
+  "https://www.haaretz.co.il/sport/nba/2026-12-23/ty-article/000001a2-a1b1-dba8-a5f6-adfb4be40000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/geopolitics/article/22030792",
-  "https://www.israelhayom.co.il/travel/aviation/article/22031018",
-  "https://www.israelhayom.co.il/news/politics/article/22031177",
   "https://www.israelhayom.co.il/magazine/hashavua/article/22031084",
   "https://www.israelhayom.co.il/sport/offside/article/22028336",
   "https://www.israelhayom.co.il/forreal/localy/article/22031444",
@@ -12341,7 +12339,10 @@
   "https://www.israelhayom.co.il/sport/article/22123019",
   "https://www.israelhayom.co.il/news/geopolitics/article/22122839",
   "https://www.israelhayom.co.il/news/world-news/article/22122714",
-  "https://www.israelhayom.co.il/culture/tv/article/22123051"
+  "https://www.israelhayom.co.il/culture/tv/article/22123051",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22122470",
+  "https://www.israelhayom.co.il/culture/films/article/22122918",
+  "https://www.israelhayom.co.il/travel/aviation/article/22122382"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -19696,7 +19697,6 @@
   "https://www.wattan.net/ar/news/504957.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286216",
   "https://alquds.com/ar/posts/286217",
   "https://alquds.com/ar/posts/286218",
   "https://alquds.com/ar/posts/286220",
@@ -22695,10 +22695,10 @@
   "https://alquds.com/ar/posts/531447",
   "https://alquds.com/ar/posts/531449",
   "https://alquds.com/ar/posts/531448",
-  "https://alquds.com/ar/posts/531450"
+  "https://alquds.com/ar/posts/531450",
+  "https://alquds.com/ar/posts/531451"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796648973",
   "https://www.aljazeera.net/?t=1796672872",
   "https://www.aljazeera.net/?t=1796658739",
   "https://www.aljazeera.net/?t=1796658548",
@@ -25697,7 +25697,8 @@
   "https://www.aljazeera.net/?t=1797753747",
   "https://www.aljazeera.net/?t=1798003047",
   "https://www.aljazeera.net/?t=1798001308",
-  "https://www.aljazeera.net/?t=1797999693"
+  "https://www.aljazeera.net/?t=1797999693",
+  "https://www.aljazeera.net/?t=1798008670"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -26403,6 +26404,6 @@
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2
  }
 }
