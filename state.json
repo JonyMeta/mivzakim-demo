@@ -9377,7 +9377,8 @@
   "https://www.haaretz.co.il/family/2026-12-23/ty-article-magazine/.premium/000001a2-7947-d2a0-a7f3-7be708c00000",
   "https://www.haaretz.co.il/news/law/2026-12-23/ty-article/000001a2-a1ce-df37-aff6-bbfe07480000",
   "https://www.haaretz.co.il/gallery/art/artreview/2026-12-23/ty-article-magazine/.premium/000001a2-9c33-d473-a5eb-fcffec060000",
-  "https://www.haaretz.co.il/news/politics/2026-12-23/ty-article/000001a2-a212-da91-afeb-ea9f58b80000"
+  "https://www.haaretz.co.il/news/politics/2026-12-23/ty-article/000001a2-a212-da91-afeb-ea9f58b80000",
+  "https://www.haaretz.co.il/nature/2026-12-23/ty-article/.premium/000001a2-a200-d43f-a1ae-a2ec8a960000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/forreal/localy/article/22032635",
@@ -19791,11 +19792,6 @@
   "https://www.wattan.net/ar/news/504970.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286276",
-  "https://alquds.com/ar/posts/286278",
-  "https://alquds.com/ar/posts/286277",
-  "https://alquds.com/ar/posts/286279",
-  "https://alquds.com/ar/posts/286280",
   "https://alquds.com/ar/posts/286281",
   "https://alquds.com/ar/community/5259",
   "https://alquds.com/ar/posts/286286",
@@ -22790,7 +22786,12 @@
   "https://alquds.com/ar/posts/531510",
   "https://alquds.com/ar/posts/531514",
   "https://alquds.com/ar/posts/531517",
-  "https://alquds.com/ar/community/5511"
+  "https://alquds.com/ar/community/5511",
+  "https://alquds.com/ar/posts/531518",
+  "https://alquds.com/ar/posts/531520",
+  "https://alquds.com/ar/posts/531521",
+  "https://alquds.com/ar/posts/531522",
+  "https://alquds.com/ar/posts/531524"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796670461",
@@ -26499,5 +26500,7 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
