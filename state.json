@@ -9290,7 +9290,17 @@
   "https://www.haaretz.co.il/opinions/editorial-articles/2026-12-23/ty-article-opinion/000001a2-9ed8-da8c-a9e3-defeaafd0000",
   "https://www.haaretz.co.il/opinions/caricatures/2026-12-23/ty-article-opinion/000001a2-9ed2-da91-afeb-fedf71f40000",
   "https://www.haaretz.co.il/news/dailynews/2026-12-23/ty-article-live/000001a2-9fc3-dba8-a5f6-bfdba0a60000",
-  "https://www.haaretz.co.il/gallery/2026-12-23/ty-article/.premium/000001a2-a096-dec4-a3a3-bd9fa31f0000"
+  "https://www.haaretz.co.il/gallery/2026-12-23/ty-article/.premium/000001a2-a096-dec4-a3a3-bd9fa31f0000",
+  "https://www.haaretz.co.il/opinions/2026-12-23/ty-article-opinion/.premium/000001a2-9db1-d1d0-a7b7-ddb9fc900000",
+  "https://www.haaretz.co.il/opinions/2026-12-23/ty-article-opinion/.premium/000001a2-9eac-da91-afeb-febfab870000",
+  "https://www.haaretz.co.il/opinions/2026-12-23/ty-article-opinion/.premium/000001a2-9ef8-da91-afeb-feff22a80000",
+  "https://www.haaretz.co.il/opinions/2026-12-23/ty-article-opinion/.highlight/000001a2-9ecf-da8c-a9e3-deffb8ba0000",
+  "https://www.haaretz.co.il/health/2026-12-23/ty-article/.premium/000001a2-97e3-d861-afa2-fff7d8610000",
+  "https://www.haaretz.co.il/gallery/theater/2026-12-23/ty-article-magazine/.premium/000001a2-9d02-d6f6-abe3-bd02cb640000",
+  "https://www.haaretz.co.il/gallery/television/guide/2026-12-23/ty-article/.premium/000001a2-9db1-d93f-a5ee-dffbb7370000",
+  "https://www.haaretz.co.il/news/politics/2026-12-23/ty-article/.premium/000001a2-9e6c-da8c-a9e3-defe54540000",
+  "https://www.haaretz.co.il/news/magazine/2026-12-23/ty-article-magazine/.premium/000001a2-97c8-d3d4-affa-d7ed5ff80000",
+  "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-23/ty-article/.premium/000001a2-9f6b-dcd0-adbf-9f7f97ee0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/law/article/22030428",
@@ -15683,7 +15693,11 @@
   "https://www.calcalist.co.il/local_news/article/b1u8ls00w7l",
   "https://www.calcalist.co.il/world_news/article/h1g3f4ozme",
   "https://www.calcalist.co.il/market/article/skiokddwxg",
-  "https://www.calcalist.co.il/calcalistech/article/s11cvudbql"
+  "https://www.calcalist.co.il/calcalistech/article/s11cvudbql",
+  "https://www.calcalist.co.il/market/article/rkoxa4dw7e",
+  "https://www.calcalist.co.il/market/article/hjdadmuw7g",
+  "https://www.calcalist.co.il/local_news/article/r15jss00z7e",
+  "https://www.calcalist.co.il/calcalistech/article/hyicvhobxg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19579,7 +19593,6 @@
   "https://www.wattan.net/ar/news/504943.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286167",
   "https://alquds.com/ar/posts/286166",
   "https://alquds.com/ar/posts/286169",
   "https://alquds.com/ar/posts/286173",
@@ -22578,7 +22591,8 @@
   "https://alquds.com/ar/posts/531387",
   "https://alquds.com/ar/posts/531388",
   "https://alquds.com/ar/posts/531391",
-  "https://alquds.com/ar/posts/531392"
+  "https://alquds.com/ar/posts/531392",
+  "https://alquds.com/ar/posts/531393"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796665139",
@@ -26283,7 +26297,5 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
