@@ -2226,7 +2226,8 @@
   "https://www.ynet.co.il/news/article/rjp00ypywmg",
   "https://www.ynet.co.il/news/article/bjbqhwybqx",
   "https://www.ynet.co.il/news/article/hkz0ipkb7e",
-  "https://www.ynet.co.il/news/article/rj00jbwfbxl"
+  "https://www.ynet.co.il/news/article/rj00jbwfbxl",
+  "https://www.ynet.co.il/news/article/rk0l5dk117l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -9502,7 +9503,8 @@
   "https://www.haaretz.co.il/magazine/letters/2026-12-23/ty-article/000001a2-a368-d375-a1be-bb78eebe0000",
   "https://www.haaretz.co.il/magazine/2026-12-23/ty-article-magazine/.highlight/000001a2-a274-d041-a3a3-bb7f83dd0000",
   "https://www.haaretz.co.il/news/world/europe/2026-12-23/ty-article-magazine/.premium/000001a2-a332-dcd0-adbf-bf37a0f10000",
-  "https://www.haaretz.co.il/sport/other/2026-12-23/ty-article-magazine/.premium/000001a2-9cd8-d8db-a7f3-9df9d1120000"
+  "https://www.haaretz.co.il/sport/other/2026-12-23/ty-article-magazine/.premium/000001a2-9cd8-d8db-a7f3-9df9d1120000",
+  "https://www.haaretz.co.il/magazine/ayelet-shani/2026-12-23/ty-article-magazine/.highlight/000001a2-a35f-df37-aff6-bbffff360000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22035019",
@@ -16018,7 +16020,7 @@
   "https://www.calcalist.co.il/local_news/article/skxyrut117g",
   "https://www.calcalist.co.il/real-estate/article/skqdepf11xg"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -20040,8 +20042,6 @@
   "https://www.wattan.net/ar/news/505016.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286494",
-  "https://alquds.com/ar/posts/286498",
   "https://alquds.com/ar/posts/286501",
   "https://alquds.com/ar/posts/286502",
   "https://alquds.com/ar/posts/286503",
@@ -23039,7 +23039,9 @@
   "https://alquds.com/ar/posts/531672",
   "https://alquds.com/ar/posts/531673",
   "https://alquds.com/ar/posts/531674",
-  "https://alquds.com/ar/posts/531679"
+  "https://alquds.com/ar/posts/531679",
+  "https://alquds.com/ar/posts/531680",
+  "https://alquds.com/ar/posts/531681"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796715350",
@@ -26759,5 +26761,7 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {}
+ "_racha": {
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
