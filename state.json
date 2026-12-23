@@ -2228,7 +2228,9 @@
   "https://www.ynet.co.il/news/article/hkz0ipkb7e",
   "https://www.ynet.co.il/news/article/rj00jbwfbxl",
   "https://www.ynet.co.il/news/article/rk0l5dk117l",
-  "https://www.ynet.co.il/news/article/rycgk00yzmx"
+  "https://www.ynet.co.il/news/article/rycgk00yzmx",
+  "https://www.ynet.co.il/news/article/rykmb00twmx",
+  "https://www.ynet.co.il/news/article/sjlhs00tzmx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5747,7 +5749,9 @@
   "1401781",
   "1401787",
   "1401788",
-  "1401791"
+  "1401791",
+  "1401794",
+  "1401795"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9516,11 +9520,10 @@
   "https://www.haaretz.co.il/magazine/ayelet-shani/2026-12-23/ty-article-magazine/.highlight/000001a2-a35f-df37-aff6-bbffff360000",
   "https://www.haaretz.co.il/news/politics/2026-12-23/ty-article/.premium/000001a2-a326-d07c-a3aa-a7bff2830000",
   "https://www.haaretz.co.il/opinions/2026-12-23/ty-article-opinion/.premium/000001a2-a375-df37-aff6-bbf780ca0000",
-  "https://www.haaretz.co.il/magazine/2026-12-23/ty-article-magazine/.highlight/000001a2-a2e2-da91-afeb-eaff07c10000"
+  "https://www.haaretz.co.il/magazine/2026-12-23/ty-article-magazine/.highlight/000001a2-a2e2-da91-afeb-eaff07c10000",
+  "https://www.haaretz.co.il/news/weather/2026-12-23/ty-article/.premium/000001a2-a36b-dec4-a3a3-bf7bce140000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22035400",
-  "https://www.israelhayom.co.il/magazine/shishabat/article/22023344",
   "https://www.israelhayom.co.il/forreal/localy/article/22035427",
   "https://www.israelhayom.co.il/news/local/article/22035459",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22035172",
@@ -12518,7 +12521,9 @@
   "https://www.israelhayom.co.il/culture/tv/article/22128548",
   "https://www.israelhayom.co.il/news/politics/article/22128620",
   "https://www.israelhayom.co.il/tech/tech-news/article/22128577",
-  "https://www.israelhayom.co.il/sport/offside/article/22123672"
+  "https://www.israelhayom.co.il/sport/offside/article/22123672",
+  "https://www.israelhayom.co.il/culture/tv/article/22128830",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22128645"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13393,7 +13398,8 @@
   "https://www.jpost.com/israel-news/crime-in-israel/article-919152",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919154",
   "https://www.jpost.com/israel-news/article-919160",
-  "https://www.jpost.com/israel-news/defense-news/article-919156"
+  "https://www.jpost.com/israel-news/defense-news/article-919156",
+  "https://www.jpost.com/israel-news/article-919167"
  ],
  "globes": [
   "1001565252",
@@ -20069,12 +20075,6 @@
   "https://www.wattan.net/ar/news/505021.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286519",
-  "https://alquds.com/ar/posts/286522",
-  "https://alquds.com/ar/posts/286525",
-  "https://alquds.com/ar/posts/286526",
-  "https://alquds.com/ar/posts/286527",
-  "https://alquds.com/ar/posts/286528",
   "https://alquds.com/ar/posts/286529",
   "https://alquds.com/ar/posts/286532",
   "https://alquds.com/ar/posts/286533",
@@ -23068,7 +23068,13 @@
   "https://alquds.com/ar/posts/531691",
   "https://alquds.com/ar/posts/531692",
   "https://alquds.com/ar/community/5522",
-  "https://alquds.com/ar/posts/531693"
+  "https://alquds.com/ar/posts/531693",
+  "https://alquds.com/ar/posts/531694",
+  "https://alquds.com/ar/posts/531695",
+  "https://alquds.com/ar/posts/531696",
+  "https://alquds.com/ar/community/5523",
+  "https://alquds.com/ar/posts/531701",
+  "https://alquds.com/ar/posts/531702"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796565971",
@@ -26789,7 +26795,5 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {
-  "Traducción: falló": 1
- }
+ "_racha": {}
 }
