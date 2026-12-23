@@ -9568,7 +9568,8 @@
   "https://www.haaretz.co.il/opinions/letters/2026-12-23/ty-article-opinion/.premium/000001a2-a28a-da8c-a9e3-fafe71e70000",
   "https://www.haaretz.co.il/opinions/letters/2026-12-23/ty-article-opinion/.premium/000001a2-a283-dba8-a5f6-afdba56e0000",
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-23/ty-article/000001a2-a41d-da8c-a9e3-fefff53a0000",
-  "https://www.haaretz.co.il/news/world/middle-east/2026-12-23/ty-article/.premium/000001a2-a39f-df37-aff6-bbbf5b3e0000"
+  "https://www.haaretz.co.il/news/world/middle-east/2026-12-23/ty-article/.premium/000001a2-a39f-df37-aff6-bbbf5b3e0000",
+  "https://www.haaretz.co.il/news/politi/2026-12-23/ty-article/.premium/000001a2-a455-dba8-a5f6-addfc76f0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/business/real-estate/article/22035741",
@@ -18466,7 +18467,9 @@
   "https://www.sadanews.ps/news/364429.html",
   "https://www.sadanews.ps/news/364433.html",
   "https://www.sadanews.ps/videos/364438.html",
-  "https://www.sadanews.ps/videos/364437.html"
+  "https://www.sadanews.ps/videos/364437.html",
+  "https://www.sadanews.ps/news/364484.html",
+  "https://www.sadanews.ps/news/364480.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -20163,7 +20166,9 @@
   "https://www.wattan.net/ar/news/505023.html",
   "https://www.wattan.net/ar/news/505024.html",
   "https://www.wattan.net/ar/news/505025.html",
-  "https://www.wattan.net/ar/news/505026.html"
+  "https://www.wattan.net/ar/news/505026.html",
+  "https://www.wattan.net/ar/news/505027.html",
+  "https://www.wattan.net/ar/news/505028.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/286600",
@@ -23168,10 +23173,6 @@
   "https://alquds.com/ar/posts/531770"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796727002",
-  "https://www.aljazeera.net/?t=1796727972",
-  "https://www.aljazeera.net/?t=1796726404",
-  "https://www.aljazeera.net/?t=1796728534",
   "https://www.aljazeera.net/?t=1796725293",
   "https://www.aljazeera.net/?t=1796725154",
   "https://www.aljazeera.net/?t=1796727213",
@@ -26167,7 +26168,11 @@
   "https://www.aljazeera.net/?t=1798042656",
   "https://www.aljazeera.net/?t=1798043713",
   "https://www.aljazeera.net/?t=1798047122",
-  "https://www.aljazeera.net/?t=1798029473"
+  "https://www.aljazeera.net/?t=1798029473",
+  "https://www.aljazeera.net/?t=1798047593",
+  "https://www.aljazeera.net/?t=1798047119",
+  "https://www.aljazeera.net/?t=1798053233",
+  "https://www.aljazeera.net/?t=1798052655"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -26887,7 +26892,5 @@
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
