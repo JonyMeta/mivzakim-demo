@@ -9388,15 +9388,10 @@
   "https://www.haaretz.co.il/news/politics/2026-12-23/ty-article/000001a2-a212-da91-afeb-ea9f58b80000",
   "https://www.haaretz.co.il/nature/2026-12-23/ty-article/.premium/000001a2-a200-d43f-a1ae-a2ec8a960000",
   "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-23/ty-article/.highlight/000001a2-a225-df19-ade3-e63d77ea0000",
-  "https://www.haaretz.co.il/gallery/music/classicalmusic/classicalmusic-review/2026-12-23/ty-article/.premium/000001a2-a1f8-da90-afb3-f3f945100000"
+  "https://www.haaretz.co.il/gallery/music/classicalmusic/classicalmusic-review/2026-12-23/ty-article/.premium/000001a2-a1f8-da90-afb3-f3f945100000",
+  "https://www.haaretz.co.il/food/recipes/2026-12-23/ty-article-recipe/.premium/000001a2-9dd3-d1d0-a7b7-dddba91f0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/offside/article/22032944",
-  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22032781",
-  "https://www.israelhayom.co.il/news/politics/article/22033053",
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/22032902",
-  "https://www.israelhayom.co.il/forreal/localy/article/22033108",
-  "https://www.israelhayom.co.il/news/law/article/22033156",
   "https://www.israelhayom.co.il/forreal/localy/article/22030305",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22033290",
   "https://www.israelhayom.co.il/culture/music/article/22033292",
@@ -12390,7 +12385,13 @@
   "https://www.israelhayom.co.il/news/world-news/article/22124330",
   "https://www.israelhayom.co.il/news/local/article/22124784",
   "https://www.israelhayom.co.il/magazine/hashavua/article/22124595",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22124716"
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22124716",
+  "https://www.israelhayom.co.il/culture/music/article/22124054",
+  "https://www.israelhayom.co.il/news/politics/article/22124907",
+  "https://www.israelhayom.co.il/forreal/global/article/22124424",
+  "https://www.israelhayom.co.il/business/article/22124629",
+  "https://www.israelhayom.co.il/sport/other-sports/article/22123565",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22124615"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15843,9 +15844,10 @@
   "https://www.calcalist.co.il/market/article/xdx3swby3",
   "https://www.calcalist.co.il/local_news/article/b13erzkzqg",
   "https://www.calcalist.co.il/market/article/h1ve1zkzme",
-  "https://www.calcalist.co.il/conferences/article/hjusflyzxe"
+  "https://www.calcalist.co.il/conferences/article/hjusflyzxe",
+  "https://www.calcalistech.com/ctechnews/article/cb4687tpa"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -17084,7 +17086,8 @@
   "2026-12-23 09:32 המשטרה עצרה שני נהגים שהותקפו בחיפה בשני מקרים שונים",
   "2026-12-23 10:06 חשד לעוקץ של מיליוני שקלים בירושלים: 18 חשודים נעצרו, בהם 3 עובדי עירייה בהווה ובעבר",
   "2026-12-23 10:19 גננת מבית שמש נעצרה בחשד להתעללות בפעוטות",
-  "2026-12-23 11:43 שרת התחבורה הורתה לרכבת ישראל לתגבר קווים ולהקדים את פעילותה לפני הפגנות הימין במוצ\"ש"
+  "2026-12-23 11:43 שרת התחבורה הורתה לרכבת ישראל לתגבר קווים ולהקדים את פעילותה לפני הפגנות הימין במוצ\"ש",
+  "2026-12-23 12:15 שוטר מג\"ב נאשם בביצוע מעשה מגונה בחיילת בזמן שישנה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -18149,7 +18152,8 @@
   "https://www.sadanews.ps/business/364251.html",
   "https://www.sadanews.ps/news/364255.html",
   "https://www.sadanews.ps/news/364259.html",
-  "https://www.sadanews.ps/business/364263.html"
+  "https://www.sadanews.ps/business/364263.html",
+  "https://www.sadanews.ps/news/364267.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -19814,9 +19818,6 @@
   "https://www.wattan.net/ar/news/504983.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286308",
-  "https://alquds.com/ar/posts/286309",
-  "https://alquds.com/ar/posts/286312",
   "https://alquds.com/ar/posts/286313",
   "https://alquds.com/ar/posts/286314",
   "https://alquds.com/ar/posts/286315",
@@ -22813,7 +22814,10 @@
   "https://alquds.com/ar/posts/531539",
   "https://alquds.com/ar/posts/531540",
   "https://alquds.com/ar/posts/531541",
-  "https://alquds.com/ar/posts/531543"
+  "https://alquds.com/ar/posts/531543",
+  "https://alquds.com/ar/posts/531544",
+  "https://alquds.com/ar/posts/531545",
+  "https://alquds.com/ar/posts/531546"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796673035",
