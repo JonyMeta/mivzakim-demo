@@ -5657,7 +5657,8 @@
   "1401607",
   "1401620",
   "1401629",
-  "1401634"
+  "1401634",
+  "1401643"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -13231,7 +13232,8 @@
   "https://www.jpost.com/israel-news/article-919086",
   "https://www.jpost.com/israel-news/defense-news/article-919088",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919094",
-  "https://www.jpost.com/israel-news/article-919091"
+  "https://www.jpost.com/israel-news/article-919091",
+  "https://www.jpost.com/israel-news/crime-in-israel/article-919096"
  ],
  "globes": [
   "1001565252",
@@ -18122,7 +18124,8 @@
   "https://www.sadanews.ps/articles/364228.html",
   "https://www.sadanews.ps/business/364232.html",
   "https://www.sadanews.ps/news/364236.html",
-  "https://www.sadanews.ps/news/364247.html"
+  "https://www.sadanews.ps/news/364247.html",
+  "https://www.sadanews.ps/business/364251.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -19781,9 +19784,6 @@
   "https://www.wattan.net/ar/news/504970.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286263",
-  "https://alquds.com/ar/posts/286267",
-  "https://alquds.com/ar/posts/286266",
   "https://alquds.com/ar/posts/286268",
   "https://alquds.com/ar/posts/286273",
   "https://alquds.com/ar/posts/286274",
@@ -22780,11 +22780,12 @@
   "https://alquds.com/ar/posts/531502",
   "https://alquds.com/ar/posts/531503",
   "https://alquds.com/ar/posts/531504",
-  "https://alquds.com/ar/posts/531505"
+  "https://alquds.com/ar/posts/531505",
+  "https://alquds.com/ar/posts/531507",
+  "https://alquds.com/ar/posts/531508",
+  "https://alquds.com/ar/posts/531509"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796673271",
-  "https://www.aljazeera.net/?t=1796673272",
   "https://www.aljazeera.net/?t=1796674861",
   "https://www.aljazeera.net/?t=1796674168",
   "https://www.aljazeera.net/?t=1796664467",
@@ -25782,7 +25783,9 @@
   "https://www.aljazeera.net/?t=1798010045",
   "https://www.aljazeera.net/?t=1798015471",
   "https://www.aljazeera.net/?t=1798010985",
-  "https://www.aljazeera.net/?t=1798009488"
+  "https://www.aljazeera.net/?t=1798009488",
+  "https://www.aljazeera.net/?t=1797948563",
+  "https://www.aljazeera.net/?t=1798016912"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -26489,5 +26492,7 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
