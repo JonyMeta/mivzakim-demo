@@ -2182,7 +2182,8 @@
   "https://www.ynet.co.il/news/article/r1lbgjkzmx",
   "https://www.ynet.co.il/news/article/rkchh0dbmg",
   "https://www.ynet.co.il/news/article/hkh4ukf11ql",
-  "https://www.ynet.co.il/news/article/hkqktkkwxg"
+  "https://www.ynet.co.il/news/article/hkqktkkwxg",
+  "https://www.ynet.co.il/news/article/ryro3jkb7l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3883,7 +3884,8 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-will-disarm-hamas-by-force-if-board-of-peace-plans-fail-pm-says-he-told-trump/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-says-settler-violence-undermining-west-bank-security-didnt-discuss-issue-with-trump/",
   "https://www.timesofisrael.com/liveblog_entry/large-christmas-tree-in-central-beirut-goes-up-in-flames/",
-  "https://www.timesofisrael.com/liveblog_entry/hezbollah-backers-intensify-fiery-protests-across-beirut-clash-with-army/"
+  "https://www.timesofisrael.com/liveblog_entry/hezbollah-backers-intensify-fiery-protests-across-beirut-clash-with-army/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-says-abrupt-end-to-us-military-aid-would-create-serious-problem/"
  ],
  "maariv": [
   "1393456",
@@ -15759,7 +15761,8 @@
   "https://www.calcalist.co.il/world_news/article/by6wijtb7g",
   "https://www.calcalist.co.il/calcalistech/article/by6wijtb7g",
   "https://www.calcalist.co.il/calcalistech/article/s1jffmdbxx",
-  "https://www.calcalist.co.il/world_news/article/sybzyxkwxx"
+  "https://www.calcalist.co.il/world_news/article/sybzyxkwxx",
+  "https://www.calcalist.co.il/calcalistech/article/sybzyxkwxx"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
@@ -18045,7 +18048,9 @@
   "https://www.sadanews.ps/news/364152.html",
   "https://www.sadanews.ps/news/364159.html",
   "https://www.sadanews.ps/news/364153.html",
-  "https://www.sadanews.ps/articles/364158.html"
+  "https://www.sadanews.ps/articles/364158.html",
+  "https://www.sadanews.ps/business/364179.html",
+  "https://www.sadanews.ps/videos/364183.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -19691,14 +19696,6 @@
   "https://www.wattan.net/ar/news/504957.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286202",
-  "https://alquds.com/ar/posts/286207",
-  "https://alquds.com/ar/posts/286208",
-  "https://alquds.com/ar/posts/286209",
-  "https://alquds.com/ar/posts/286210",
-  "https://alquds.com/ar/posts/286211",
-  "https://alquds.com/ar/posts/286214",
-  "https://alquds.com/ar/posts/286215",
   "https://alquds.com/ar/posts/286216",
   "https://alquds.com/ar/posts/286217",
   "https://alquds.com/ar/posts/286218",
@@ -22690,7 +22687,15 @@
   "https://alquds.com/ar/community/5508",
   "https://alquds.com/ar/posts/531438",
   "https://alquds.com/ar/community/5509",
-  "https://alquds.com/ar/posts/531442"
+  "https://alquds.com/ar/posts/531442",
+  "https://alquds.com/ar/posts/531443",
+  "https://alquds.com/ar/posts/531444",
+  "https://alquds.com/ar/posts/531445",
+  "https://alquds.com/ar/posts/531446",
+  "https://alquds.com/ar/posts/531447",
+  "https://alquds.com/ar/posts/531449",
+  "https://alquds.com/ar/posts/531448",
+  "https://alquds.com/ar/posts/531450"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796648973",
@@ -26397,5 +26402,7 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
