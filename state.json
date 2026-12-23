@@ -3978,7 +3978,8 @@
   "https://www.timesofisrael.com/liveblog_entry/bbc-files-un-appeal-against-iran-after-being-called-military-target/",
   "https://www.timesofisrael.com/liveblog_entry/irgc-says-4-oil-tankers-on-fire-near-strait-of-hormuz-state-media-reports/",
   "https://www.timesofisrael.com/liveblog_entry/ottawa-summons-russia-envoy-after-canada-diplomatic-building-struck-in-kyiv/",
-  "https://www.timesofisrael.com/liveblog_entry/union-declares-labor-dispute-following-string-of-attacks-on-arab-bus-drivers/"
+  "https://www.timesofisrael.com/liveblog_entry/union-declares-labor-dispute-following-string-of-attacks-on-arab-bus-drivers/",
+  "https://www.timesofisrael.com/liveblog_entry/tibi-becomes-first-arab-mk-to-chair-health-committee-drawing-right-wing-ire/"
  ],
  "maariv": [
   "1393456",
@@ -16080,7 +16081,8 @@
   "https://www.calcalist.co.il/calcalistech/article/r1fcj00yzmg",
   "https://www.calcalist.co.il/world_news/article/s1szvktzme",
   "https://www.calcalist.co.il/local_news/article/bymdadt11xg",
-  "https://www.calcalist.co.il/local_news/article/skidjftwxg"
+  "https://www.calcalist.co.il/local_news/article/skidjftwxg",
+  "https://www.calcalist.co.il/style/article/hjbbgckbxe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -20129,9 +20131,6 @@
   "https://www.wattan.net/ar/news/505025.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286581",
-  "https://alquds.com/ar/posts/286582",
-  "https://alquds.com/ar/posts/286584",
   "https://alquds.com/ar/community/5276",
   "https://alquds.com/ar/posts/286587",
   "https://alquds.com/ar/posts/286589",
@@ -23128,13 +23127,12 @@
   "https://alquds.com/ar/posts/531745",
   "https://alquds.com/ar/posts/531744",
   "https://alquds.com/ar/posts/531746",
-  "https://alquds.com/ar/posts/531747"
+  "https://alquds.com/ar/posts/531747",
+  "https://alquds.com/ar/posts/531752",
+  "https://alquds.com/ar/posts/531753",
+  "https://alquds.com/ar/posts/531754"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796716399",
-  "https://www.aljazeera.net/?t=1796715521",
-  "https://www.aljazeera.net/?t=1796642127",
-  "https://www.aljazeera.net/?t=1796727454",
   "https://www.aljazeera.net/?t=1796725459",
   "https://www.aljazeera.net/?t=1796726786",
   "https://www.aljazeera.net/?t=1796727451",
@@ -26130,7 +26128,11 @@
   "https://www.aljazeera.net/?t=1798038937",
   "https://www.aljazeera.net/?t=1798039479",
   "https://www.aljazeera.net/?t=1798036163",
-  "https://www.aljazeera.net/?t=1798041529"
+  "https://www.aljazeera.net/?t=1798041529",
+  "https://www.aljazeera.net/?t=1798025745",
+  "https://www.aljazeera.net/?t=1798048534",
+  "https://www.aljazeera.net/?t=1798042844",
+  "https://www.aljazeera.net/?t=1798045260"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
