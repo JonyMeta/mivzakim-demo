@@ -3910,7 +3910,8 @@
   "https://www.timesofisrael.com/liveblog_entry/healthcare-workers-call-one-hour-strike-to-protest-attacks-on-arabs/",
   "https://www.timesofisrael.com/liveblog_entry/eu-moves-to-revive-ties-with-israel-citing-new-governments-policy-shifts/",
   "https://www.timesofisrael.com/liveblog_entry/israeli-strike-reported-in-lebanons-beqaa-valley-2/",
-  "https://www.timesofisrael.com/liveblog_entry/idf-confirms-strike-on-underground-hezbollah-missile-plant-deep-inside-lebanon/"
+  "https://www.timesofisrael.com/liveblog_entry/idf-confirms-strike-on-underground-hezbollah-missile-plant-deep-inside-lebanon/",
+  "https://www.timesofisrael.com/liveblog_entry/report-israel-warned-beirut-it-could-resume-war-if-hezbollah-protests-threaten-to-overrun-regime/"
  ],
  "maariv": [
   "1393456",
@@ -5674,7 +5675,11 @@
   "1401667",
   "1401670",
   "1401674",
-  "1401681"
+  "1401681",
+  "1401683",
+  "1401686",
+  "1401687",
+  "1401688"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -17115,7 +17120,8 @@
   "2026-12-23 10:06 חשד לעוקץ של מיליוני שקלים בירושלים: 18 חשודים נעצרו, בהם 3 עובדי עירייה בהווה ובעבר",
   "2026-12-23 10:19 גננת מבית שמש נעצרה בחשד להתעללות בפעוטות",
   "2026-12-23 11:43 שרת התחבורה הורתה לרכבת ישראל לתגבר קווים ולהקדים את פעילותה לפני הפגנות הימין במוצ\"ש",
-  "2026-12-23 12:15 שוטר מג\"ב נאשם בביצוע מעשה מגונה בחיילת בזמן שישנה"
+  "2026-12-23 12:15 שוטר מג\"ב נאשם בביצוע מעשה מגונה בחיילת בזמן שישנה",
+  "2026-12-23 12:52 פעם נוספת: ספרד הודיעה שתחרים את אירוויזיון 2027 במחאה על השתתפות ישראל"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -19847,7 +19853,8 @@
   "https://www.wattan.net/ar/news/504983.html",
   "https://www.wattan.net/ar/news/504984.html",
   "https://www.wattan.net/ar/news/504985.html",
-  "https://www.wattan.net/ar/news/504986.html"
+  "https://www.wattan.net/ar/news/504986.html",
+  "https://www.wattan.net/ar/news/504987.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/286321",
@@ -26562,7 +26569,5 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
