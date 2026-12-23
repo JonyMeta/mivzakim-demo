@@ -9381,7 +9381,8 @@
   "https://www.haaretz.co.il/news/law/2026-12-23/ty-article/000001a2-a1ce-df37-aff6-bbfe07480000",
   "https://www.haaretz.co.il/gallery/art/artreview/2026-12-23/ty-article-magazine/.premium/000001a2-9c33-d473-a5eb-fcffec060000",
   "https://www.haaretz.co.il/news/politics/2026-12-23/ty-article/000001a2-a212-da91-afeb-ea9f58b80000",
-  "https://www.haaretz.co.il/nature/2026-12-23/ty-article/.premium/000001a2-a200-d43f-a1ae-a2ec8a960000"
+  "https://www.haaretz.co.il/nature/2026-12-23/ty-article/.premium/000001a2-a200-d43f-a1ae-a2ec8a960000",
+  "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-23/ty-article/.highlight/000001a2-a225-df19-ade3-e63d77ea0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/forreal/localy/article/22032635",
@@ -15833,7 +15834,8 @@
   "https://www.calcalist.co.il/local_news/article/rkg7ibkb7l",
   "https://www.calcalist.co.il/market/article/xdx3swby3",
   "https://www.calcalist.co.il/local_news/article/b13erzkzqg",
-  "https://www.calcalist.co.il/market/article/h1ve1zkzme"
+  "https://www.calcalist.co.il/market/article/h1ve1zkzme",
+  "https://www.calcalist.co.il/conferences/article/hjusflyzxe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -18137,7 +18139,8 @@
   "https://www.sadanews.ps/news/364236.html",
   "https://www.sadanews.ps/news/364247.html",
   "https://www.sadanews.ps/business/364251.html",
-  "https://www.sadanews.ps/news/364255.html"
+  "https://www.sadanews.ps/news/364255.html",
+  "https://www.sadanews.ps/news/364259.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -19797,9 +19800,6 @@
   "https://www.wattan.net/ar/news/504972.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5259",
-  "https://alquds.com/ar/posts/286286",
-  "https://alquds.com/ar/posts/286287",
   "https://alquds.com/ar/posts/286289",
   "https://alquds.com/ar/posts/286291",
   "https://alquds.com/ar/posts/286292",
@@ -22796,10 +22796,12 @@
   "https://alquds.com/ar/posts/531521",
   "https://alquds.com/ar/posts/531522",
   "https://alquds.com/ar/posts/531524",
-  "https://alquds.com/ar/posts/531525"
+  "https://alquds.com/ar/posts/531525",
+  "https://alquds.com/ar/posts/531527",
+  "https://alquds.com/ar/posts/531529",
+  "https://alquds.com/ar/posts/531530"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796670461",
   "https://www.aljazeera.net/?t=1796669751",
   "https://www.aljazeera.net/?t=1796672957",
   "https://www.aljazeera.net/?t=1796670334",
@@ -25798,7 +25800,8 @@
   "https://www.aljazeera.net/?t=1798016912",
   "https://www.aljazeera.net/?t=1797885961",
   "https://www.aljazeera.net/?t=1798011851",
-  "https://www.aljazeera.net/?t=1798010687"
+  "https://www.aljazeera.net/?t=1798010687",
+  "https://www.aljazeera.net/?t=1798013032"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -26505,5 +26508,8 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
