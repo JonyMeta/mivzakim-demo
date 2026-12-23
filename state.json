@@ -20064,9 +20064,6 @@
   "https://www.wattan.net/ar/news/505020.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286513",
-  "https://alquds.com/ar/posts/286515",
-  "https://alquds.com/ar/posts/286516",
   "https://alquds.com/ar/community/5274",
   "https://alquds.com/ar/posts/286519",
   "https://alquds.com/ar/posts/286522",
@@ -23063,15 +23060,12 @@
   "https://alquds.com/ar/posts/531688",
   "https://alquds.com/ar/posts/531689",
   "https://alquds.com/ar/posts/531690",
-  "https://alquds.com/ar/community/5521"
+  "https://alquds.com/ar/community/5521",
+  "https://alquds.com/ar/posts/531691",
+  "https://alquds.com/ar/posts/531692",
+  "https://alquds.com/ar/community/5522"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796719540",
-  "https://www.aljazeera.net/?t=1796556522",
-  "https://www.aljazeera.net/?t=1796395844",
-  "https://www.aljazeera.net/?t=1796721965",
-  "https://www.aljazeera.net/?t=1796716626",
-  "https://www.aljazeera.net/?t=1796720288",
   "https://www.aljazeera.net/?t=1796565971",
   "https://www.aljazeera.net/?p=10220597",
   "https://www.aljazeera.net/?t=1796722352",
@@ -26065,7 +26059,13 @@
   "https://www.aljazeera.net/?t=1798024527",
   "https://www.aljazeera.net/?t=1798037369",
   "https://www.aljazeera.net/?t=1798027466",
-  "https://www.aljazeera.net/?t=1798038552"
+  "https://www.aljazeera.net/?t=1798038552",
+  "https://www.aljazeera.net/?t=1798036562",
+  "https://www.aljazeera.net/?t=1798035718",
+  "https://www.aljazeera.net/?t=1798031076",
+  "https://www.aljazeera.net/?t=1798030585",
+  "https://www.aljazeera.net/?t=1798013531",
+  "https://www.aljazeera.net/?t=1798008650"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -26784,7 +26784,5 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
