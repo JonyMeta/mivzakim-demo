@@ -23229,7 +23229,6 @@
   "https://alquds.com/ar/community/5540"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796642591",
   "https://www.aljazeera.net/?t=1796678780",
   "https://www.aljazeera.net/?t=1796726312",
   "https://www.aljazeera.net/?t=1796675077",
@@ -26228,7 +26227,8 @@
   "https://www.aljazeera.net/?t=1798043226",
   "https://www.aljazeera.net/?t=1798064938",
   "https://www.aljazeera.net/?t=1798062345",
-  "https://www.aljazeera.net/?t=1798061297"
+  "https://www.aljazeera.net/?t=1798061297",
+  "https://www.aljazeera.net/?t=1798065131"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -26951,6 +26951,6 @@
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/"
  ],
  "_racha": {
-  "Calcalist: no pude leer la fuente": 2
+  "Maariv: no pude leer la fuente": 1
  }
 }
