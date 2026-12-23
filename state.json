@@ -9293,8 +9293,6 @@
   "https://www.haaretz.co.il/gallery/2026-12-23/ty-article/.premium/000001a2-a096-dec4-a3a3-bd9fa31f0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22030396",
-  "https://www.israelhayom.co.il/news/crime/article/22030264",
   "https://www.israelhayom.co.il/news/law/article/22030428",
   "https://www.israelhayom.co.il/business/real-estate/article/22030533",
   "https://www.israelhayom.co.il/news/politics/article/22030432",
@@ -12292,7 +12290,9 @@
   "https://www.israelhayom.co.il/weather/article/22122223",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22122230",
   "https://www.israelhayom.co.il/forreal/global/article/22122260",
-  "https://www.israelhayom.co.il/news/geopolitics/article/22121173"
+  "https://www.israelhayom.co.il/news/geopolitics/article/22121173",
+  "https://www.israelhayom.co.il/news/local/article/22120051",
+  "https://www.israelhayom.co.il/culture/music/article/22121431"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -14116,7 +14116,10 @@
   "1001568585",
   "1001568535",
   "1001568551",
-  "1001568519"
+  "1001568519",
+  "1001568553",
+  "1001568541",
+  "1001568583"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -26280,5 +26283,7 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
