@@ -9290,7 +9290,6 @@
   "https://www.haaretz.co.il/gallery/2026-12-23/ty-article/.premium/000001a2-a096-dec4-a3a3-bd9fa31f0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/22030171",
   "https://www.israelhayom.co.il/culture/films/article/22029664",
   "https://www.israelhayom.co.il/lifestyle/wellness/article/22030146",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22030396",
@@ -12289,7 +12288,8 @@
   "https://www.israelhayom.co.il/culture/tv/article/22117331",
   "https://www.israelhayom.co.il/news/world-news/other/article/22122207",
   "https://www.israelhayom.co.il/news/world-news/other/article/22122215",
-  "https://www.israelhayom.co.il/weather/article/22122223"
+  "https://www.israelhayom.co.il/weather/article/22122223",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22122230"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -22568,7 +22568,6 @@
   "https://alquds.com/ar/posts/531383"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796665028",
   "https://www.aljazeera.net/?t=1796645753",
   "https://www.aljazeera.net/?t=1796642292",
   "https://www.aljazeera.net/?t=1796665139",
@@ -25567,7 +25566,8 @@
   "https://www.aljazeera.net/?t=1797973846",
   "https://www.aljazeera.net/?t=1797974299",
   "https://www.aljazeera.net/?t=1797970885",
-  "https://www.aljazeera.net/?t=1797934221"
+  "https://www.aljazeera.net/?t=1797934221",
+  "https://www.aljazeera.net/?t=1797971656"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -26270,7 +26270,5 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
