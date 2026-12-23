@@ -15810,7 +15810,8 @@
   "https://www.calcalist.co.il/local_news/article/rydqlnlbt11me",
   "https://www.calcalistech.com/ctechnews/article/rqdthp7q8",
   "https://www.calcalist.co.il/shopping/article/xdx3swby3",
-  "https://www.calcalist.co.il/article/b1tbuztw7x"
+  "https://www.calcalist.co.il/article/b1tbuztw7x",
+  "https://www.calcalist.co.il/local_news/article/rkg7ibkb7l"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -18109,7 +18110,8 @@
   "https://www.sadanews.ps/news/364199.html",
   "https://www.sadanews.ps/news/364203.html",
   "https://www.sadanews.ps/articles/364228.html",
-  "https://www.sadanews.ps/business/364232.html"
+  "https://www.sadanews.ps/business/364232.html",
+  "https://www.sadanews.ps/news/364236.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -19766,8 +19768,6 @@
   "https://www.wattan.net/ar/news/504968.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286258",
-  "https://alquds.com/ar/posts/286259",
   "https://alquds.com/ar/community/5258",
   "https://alquds.com/ar/posts/286264",
   "https://alquds.com/ar/posts/286263",
@@ -22765,7 +22765,9 @@
   "https://alquds.com/ar/posts/531498",
   "https://alquds.com/ar/posts/531499",
   "https://alquds.com/ar/posts/531500",
-  "https://alquds.com/ar/posts/531501"
+  "https://alquds.com/ar/posts/531501",
+  "https://alquds.com/ar/posts/531502",
+  "https://alquds.com/ar/posts/531503"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796670939",
@@ -26310,7 +26312,8 @@
   "https://www.cnn.com/2026/12/22/middleeast/iran-women-motorcycle-license-authorization-intl",
   "https://www.cnn.com/2026/12/22/world/video/president-trump-meets-with-new-israeli-prime-minister-eisenkot-lead-tapper",
   "https://www.cnn.com/2026/12/22/politics/trump-eisenkot-meeting-iran",
-  "https://www.cnn.com/2026/12/23/politics/trump-cuba-foreign-policy-russia-iran"
+  "https://www.cnn.com/2026/12/23/politics/trump-cuba-foreign-policy-russia-iran",
+  "https://www.cnn.com/2026/12/23/investing/wall-street-2026"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
@@ -26473,5 +26476,7 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
