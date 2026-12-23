@@ -3876,7 +3876,9 @@
   "https://www.timesofisrael.com/liveblog_entry/pm-says-he-and-trump-agreed-to-work-together-on-thwarting-iranian-wmds/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-tells-reporters-awkward-silence-was-due-to-unfamiliarity-with-some-subjects-not-english-proficiency/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-says-air-campaign-wont-bring-down-iranian-regime-tempering-predecessors-war-goals/",
-  "https://www.timesofisrael.com/liveblog_entry/eisenkot-says-netanyahu-claims-of-planned-iran-attack-fictitious/"
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-says-netanyahu-claims-of-planned-iran-attack-fictitious/",
+  "https://www.timesofisrael.com/liveblog_entry/trump-didnt-press-for-syria-pullback-at-meeting-eisenkot-says/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-will-disarm-hamas-by-force-if-board-of-peace-plans-fail-pm-says-he-told-trump/"
  ],
  "maariv": [
   "1393456",
@@ -5625,7 +5627,8 @@
   "1401574",
   "1401577",
   "1401578",
-  "1401580"
+  "1401580",
+  "1401581"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9332,7 +9335,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-23/ty-article/.premium/000001a2-a11b-df37-aff6-bbbb47860000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/business/real-estate/article/22030984",
   "https://www.israelhayom.co.il/business/real-estate/article/22030978",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22030681",
   "https://www.israelhayom.co.il/news/politics/article/22030370",
@@ -12331,7 +12333,8 @@
   "https://www.israelhayom.co.il/sport/world-soccer/article/22122545",
   "https://www.israelhayom.co.il/news/local/article/22122636",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22122051",
-  "https://www.israelhayom.co.il/news/crime/article/22122643"
+  "https://www.israelhayom.co.il/news/crime/article/22122643",
+  "https://www.israelhayom.co.il/health/article/22122724"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15747,7 +15750,8 @@
   "https://www.calcalist.co.il/style/article/syv00wwdzmg",
   "https://www.calcalist.co.il/market/article/jdn04ur5t",
   "https://www.calcalist.co.il/local_news/article/hkheq000zmx",
-  "https://www.calcalist.co.il/world_news/article/by6wijtb7g"
+  "https://www.calcalist.co.il/world_news/article/by6wijtb7g",
+  "https://www.calcalist.co.il/calcalistech/article/by6wijtb7g"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19662,7 +19666,8 @@
   "https://www.wattan.net/ar/news/504949.html",
   "https://www.wattan.net/ar/news/504950.html",
   "https://www.wattan.net/ar/news/504951.html",
-  "https://www.wattan.net/ar/news/504952.html"
+  "https://www.wattan.net/ar/news/504952.html",
+  "https://www.wattan.net/ar/news/504953.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/286198",
@@ -22667,7 +22672,6 @@
   "https://alquds.com/ar/community/5505"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796657758",
   "https://www.aljazeera.net/?t=1796661585",
   "https://www.aljazeera.net/?t=1796658476",
   "https://www.aljazeera.net/?t=1796673277",
@@ -25666,7 +25670,8 @@
   "https://www.aljazeera.net/?t=1798002935",
   "https://www.aljazeera.net/?t=1797597691",
   "https://www.aljazeera.net/?t=1797717054",
-  "https://www.aljazeera.net/?t=1798002361"
+  "https://www.aljazeera.net/?t=1798002361",
+  "https://www.aljazeera.net/?t=1797753747"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
