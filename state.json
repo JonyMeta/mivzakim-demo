@@ -2225,7 +2225,8 @@
   "https://www.ynet.co.il/news/article/hk6qo8kwml",
   "https://www.ynet.co.il/news/article/rjp00ypywmg",
   "https://www.ynet.co.il/news/article/bjbqhwybqx",
-  "https://www.ynet.co.il/news/article/hkz0ipkb7e"
+  "https://www.ynet.co.il/news/article/hkz0ipkb7e",
+  "https://www.ynet.co.il/news/article/rj00jbwfbxl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3954,7 +3955,8 @@
   "https://www.timesofisrael.com/liveblog_entry/man-who-allegedly-threatened-to-kill-eisenkot-went-to-protests-outside-his-home-reports/",
   "https://www.timesofisrael.com/liveblog_entry/deputy-public-security-minister-vows-to-uphold-mk-prison-visits-amid-scabies-outbreak/",
   "https://www.timesofisrael.com/liveblog_entry/police-man-3-teens-arrested-for-allegedly-torching-cop-car-near-tel-aviv-anti-government-riot/",
-  "https://www.timesofisrael.com/liveblog_entry/french-presidential-election-brought-forward-to-april-11-and-25-presidency-says/"
+  "https://www.timesofisrael.com/liveblog_entry/french-presidential-election-brought-forward-to-april-11-and-25-presidency-says/",
+  "https://www.timesofisrael.com/liveblog_entry/reports-settlers-torch-vehicle-in-southern-west-bank-no-reports-of-injuries/"
  ],
  "maariv": [
   "1393456",
@@ -9497,7 +9499,8 @@
   "https://www.haaretz.co.il/travel/travel-europe/montenegro/2026-12-23/ty-article-magazine/.premium/000001a2-98be-ddc3-ade7-fafe28250000",
   "https://www.haaretz.co.il/magazine/letters/2026-12-23/ty-article/000001a2-a368-d375-a1be-bb78eebe0000",
   "https://www.haaretz.co.il/magazine/2026-12-23/ty-article-magazine/.highlight/000001a2-a274-d041-a3a3-bb7f83dd0000",
-  "https://www.haaretz.co.il/news/world/europe/2026-12-23/ty-article-magazine/.premium/000001a2-a332-dcd0-adbf-bf37a0f10000"
+  "https://www.haaretz.co.il/news/world/europe/2026-12-23/ty-article-magazine/.premium/000001a2-a332-dcd0-adbf-bf37a0f10000",
+  "https://www.haaretz.co.il/sport/other/2026-12-23/ty-article-magazine/.premium/000001a2-9cd8-d8db-a7f3-9df9d1120000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22034830",
@@ -14381,7 +14384,8 @@
   "1001568713",
   "1001568712",
   "1001568723",
-  "1001568724"
+  "1001568724",
+  "1001568731"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -16012,7 +16016,7 @@
   "https://www.calcalist.co.il/local_news/article/skxyrut117g",
   "https://www.calcalist.co.il/real-estate/article/skqdepf11xg"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -17261,7 +17265,8 @@
   "2026-12-23 16:06 דיווח: מניין ההרוגים במפולת הבוץ בפרו עלה ל-34, חשש ללכודים נוספים",
   "2026-12-23 16:17 פועל בניין כבן 20 נפצע קשה מקריסת מנוף בירושלים, המשטרה פתחה בחקירה",
   "2026-12-23 16:33 \"פאלו אלטו נטוורקס\" הודיעה על כוונתה לרכוש את חברת הסייבר הישראלית \"טרה סקיוריטי\"",
-  "2026-12-23 16:43 הכאוס בדרך להפגנות: ברכבת התלוננו למשטרה בין היתר על הפעלת בלמי החירום והירידה למסילה"
+  "2026-12-23 16:43 הכאוס בדרך להפגנות: ברכבת התלוננו למשטרה בין היתר על הפעלת בלמי החירום והירידה למסילה",
+  "2026-12-23 17:13 היערכות רכבת ישראל להפגנות במוצ\"ש: הרכבות יוקדמו בשעה, יתוגברו, ויפעלו בשיטת \"מלא וסע\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -20029,10 +20034,10 @@
   "https://www.wattan.net/ar/news/505011.html",
   "https://www.wattan.net/ar/news/505012.html",
   "https://www.wattan.net/ar/news/505013.html",
-  "https://www.wattan.net/ar/news/505014.html"
+  "https://www.wattan.net/ar/news/505014.html",
+  "https://www.wattan.net/ar/news/505016.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286492",
   "https://alquds.com/ar/posts/286493",
   "https://alquds.com/ar/posts/286494",
   "https://alquds.com/ar/posts/286498",
@@ -23031,7 +23036,8 @@
   "https://alquds.com/ar/posts/531670",
   "https://alquds.com/ar/posts/531671",
   "https://alquds.com/ar/posts/531672",
-  "https://alquds.com/ar/posts/531673"
+  "https://alquds.com/ar/posts/531673",
+  "https://alquds.com/ar/posts/531674"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796715350",
