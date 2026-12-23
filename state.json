@@ -2243,7 +2243,8 @@
   "https://www.ynet.co.il/news/article/hy48nctw7e",
   "https://www.ynet.co.il/news/article/h1y11ucyz7x",
   "https://www.ynet.co.il/news/article/B1EPKcKZQl",
-  "https://www.ynet.co.il/news/article/hkb195k11xl"
+  "https://www.ynet.co.il/news/article/hkb195k11xl",
+  "https://www.ynet.co.il/news/article/rjhheifbme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3992,7 +3993,8 @@
   "https://www.timesofisrael.com/liveblog_entry/trump-says-eisenkot-netanyahu-like-twins-when-it-comes-to-iran-report/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-holding-off-on-adding-raam-to-coalition-amid-anti-government-riots-report/",
   "https://www.timesofisrael.com/liveblog_entry/police-set-to-send-2000-cops-to-highway-war-zone-for-expected-right-wing-protest-reports/",
-  "https://www.timesofisrael.com/liveblog_entry/nvidia-chips-found-in-iranian-drones-that-attacked-us-troops-nyt/"
+  "https://www.timesofisrael.com/liveblog_entry/nvidia-chips-found-in-iranian-drones-that-attacked-us-troops-nyt/",
+  "https://www.timesofisrael.com/liveblog_entry/high-court-chief-violence-against-arab-citizens-incompatible-with-israels-values-must-be-eradicated/"
  ],
  "maariv": [
   "1393456",
@@ -9569,8 +9571,6 @@
   "https://www.haaretz.co.il/news/world/middle-east/2026-12-23/ty-article/.premium/000001a2-a39f-df37-aff6-bbbf5b3e0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/offside/article/22036404",
-  "https://www.israelhayom.co.il/food/food-news/article/22035952",
   "https://www.israelhayom.co.il/business/real-estate/article/22035741",
   "https://www.israelhayom.co.il/news/crime/article/22036558",
   "https://www.israelhayom.co.il/culture/radio/article/22035858",
@@ -12568,7 +12568,9 @@
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22129767",
   "https://www.israelhayom.co.il/news/defense/article/22129843",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22129942",
-  "https://www.israelhayom.co.il/news/geopolitics/article/22129938"
+  "https://www.israelhayom.co.il/news/geopolitics/article/22129938",
+  "https://www.israelhayom.co.il/culture/films/article/22129956",
+  "https://www.israelhayom.co.il/news/world-news/other/article/22129837"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13453,7 +13455,8 @@
   "https://www.jpost.com/israel-news/article-919179",
   "https://www.jpost.com/israel-news/article-919181",
   "https://www.jpost.com/israel-news/article-919178",
-  "https://www.jpost.com/israel-news/article-919182"
+  "https://www.jpost.com/israel-news/article-919182",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919185"
  ],
  "globes": [
   "1001565252",
@@ -14469,7 +14472,8 @@
   "1001568774",
   "1001568734",
   "1001568709",
-  "1001568719"
+  "1001568719",
+  "1001568796"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -26883,5 +26887,7 @@
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
