@@ -19601,10 +19601,10 @@
   "https://www.wattan.net/ar/news/504941.html",
   "https://www.wattan.net/ar/news/504942.html",
   "https://www.wattan.net/ar/news/504943.html",
-  "https://www.wattan.net/ar/news/504944.html"
+  "https://www.wattan.net/ar/news/504944.html",
+  "https://www.wattan.net/ar/news/504945.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286173",
   "https://alquds.com/ar/posts/286174",
   "https://alquds.com/ar/posts/286175",
   "https://alquds.com/ar/posts/286176",
@@ -22603,7 +22603,8 @@
   "https://alquds.com/ar/posts/531392",
   "https://alquds.com/ar/posts/531393",
   "https://alquds.com/ar/posts/531395",
-  "https://alquds.com/ar/posts/531398"
+  "https://alquds.com/ar/posts/531398",
+  "https://alquds.com/ar/posts/531399"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796669517",
@@ -26308,5 +26309,7 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
