@@ -16022,7 +16022,8 @@
   "https://www.calcalist.co.il/local_news/article/s1sstutbmx",
   "https://www.calcalist.co.il/local_news/article/rkt8k8kwxg",
   "https://www.calcalist.co.il/local_news/article/skxyrut117g",
-  "https://www.calcalist.co.il/real-estate/article/skqdepf11xg"
+  "https://www.calcalist.co.il/real-estate/article/skqdepf11xg",
+  "https://www.calcalist.co.il/local_news/article/bkwmdwkwqe"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -17274,7 +17275,9 @@
   "2026-12-23 16:17 פועל בניין כבן 20 נפצע קשה מקריסת מנוף בירושלים, המשטרה פתחה בחקירה",
   "2026-12-23 16:33 \"פאלו אלטו נטוורקס\" הודיעה על כוונתה לרכוש את חברת הסייבר הישראלית \"טרה סקיוריטי\"",
   "2026-12-23 16:43 הכאוס בדרך להפגנות: ברכבת התלוננו למשטרה בין היתר על הפעלת בלמי החירום והירידה למסילה",
-  "2026-12-23 17:13 היערכות רכבת ישראל להפגנות במוצ\"ש: הרכבות יוקדמו בשעה, יתוגברו, ויפעלו בשיטת \"מלא וסע\""
+  "2026-12-23 17:13 היערכות רכבת ישראל להפגנות במוצ\"ש: הרכבות יוקדמו בשעה, יתוגברו, ויפעלו בשיטת \"מלא וסע\"",
+  "2026-12-23 17:15 חפץ חשוד אותר ברכב שניסה לפרוץ את מעבר א-זעים בירושלים, שנחסם לתנועה; פקקי ענק במקום",
+  "2026-12-23 17:40 איזנקוט לאחר הפגישה עם טראמפ: \"ישנם דברים חשובים בפגישה שלא פורסמו\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -20049,9 +20052,6 @@
   "https://www.wattan.net/ar/news/505019.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286501",
-  "https://alquds.com/ar/posts/286502",
-  "https://alquds.com/ar/posts/286503",
   "https://alquds.com/ar/community/5273",
   "https://alquds.com/ar/posts/286510",
   "https://alquds.com/ar/posts/286512",
@@ -23048,7 +23048,10 @@
   "https://alquds.com/ar/posts/531674",
   "https://alquds.com/ar/posts/531679",
   "https://alquds.com/ar/posts/531680",
-  "https://alquds.com/ar/posts/531681"
+  "https://alquds.com/ar/posts/531681",
+  "https://alquds.com/ar/posts/531686",
+  "https://alquds.com/ar/posts/531685",
+  "https://alquds.com/ar/posts/531687"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796719540",
