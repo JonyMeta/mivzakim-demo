@@ -9490,13 +9490,6 @@
   "https://www.haaretz.co.il/magazine/blacklist/2026-12-23/ty-article/.highlight/000001a2-a33f-dcd0-adbf-bf3f32c40000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/local/article/22034547",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22034448",
-  "https://www.israelhayom.co.il/culture/books/article/22027441",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22034683",
-  "https://www.israelhayom.co.il/culture/films/article/22034600",
-  "https://www.israelhayom.co.il/forreal/localy/article/22034681",
-  "https://www.israelhayom.co.il/news/local/article/22034785",
   "https://www.israelhayom.co.il/culture/books/article/22026704",
   "https://www.israelhayom.co.il/news/local/article/22034777",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22034943",
@@ -12489,7 +12482,14 @@
   "https://www.israelhayom.co.il/news/municipal/article/22127290",
   "https://www.israelhayom.co.il/food/food-news/article/22126419",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22127629",
-  "https://www.israelhayom.co.il/news/local/article/22127739"
+  "https://www.israelhayom.co.il/news/local/article/22127739",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22127798",
+  "https://www.israelhayom.co.il/news/local/article/22127800",
+  "https://www.israelhayom.co.il/business/article/22127786",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22127870",
+  "https://www.israelhayom.co.il/news/local/article/22127852",
+  "https://www.israelhayom.co.il/news/local/article/22127909",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22118184"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15996,9 +15996,10 @@
   "https://www.calcalist.co.il/article/r1l11kuy117g",
   "https://www.calcalist.co.il/local_news/article/rjgei8tbxx",
   "https://www.calcalist.co.il/local_news/article/s1sstutbmx",
-  "https://www.calcalist.co.il/local_news/article/rkt8k8kwxg"
+  "https://www.calcalist.co.il/local_news/article/rkt8k8kwxg",
+  "https://www.calcalist.co.il/local_news/article/skxyrut117g"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -20017,12 +20018,6 @@
   "https://www.wattan.net/ar/news/505014.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286474",
-  "https://alquds.com/ar/posts/286475",
-  "https://alquds.com/ar/posts/286476",
-  "https://alquds.com/ar/posts/286477",
-  "https://alquds.com/ar/posts/286478",
-  "https://alquds.com/ar/posts/286479",
   "https://alquds.com/ar/posts/286482",
   "https://alquds.com/ar/community/5272",
   "https://alquds.com/ar/posts/286486",
@@ -23016,12 +23011,15 @@
   "https://alquds.com/ar/posts/531655",
   "https://alquds.com/ar/posts/531656",
   "https://alquds.com/ar/posts/531657",
-  "https://alquds.com/ar/posts/531658"
+  "https://alquds.com/ar/posts/531658",
+  "https://alquds.com/ar/posts/531660",
+  "https://alquds.com/ar/posts/531664",
+  "https://alquds.com/ar/posts/531665",
+  "https://alquds.com/ar/posts/531666",
+  "https://alquds.com/ar/posts/531667",
+  "https://alquds.com/ar/posts/531668"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796711984",
-  "https://www.aljazeera.net/?t=1796714747",
-  "https://www.aljazeera.net/?t=1796683964",
   "https://www.aljazeera.net/?t=1796457360",
   "https://www.aljazeera.net/?t=1796715350",
   "https://www.aljazeera.net/?t=1796716001",
@@ -26018,7 +26016,10 @@
   "https://www.aljazeera.net/?t=1798033913",
   "https://www.aljazeera.net/?t=1798020183",
   "https://www.aljazeera.net/?t=1798027765",
-  "https://www.aljazeera.net/?t=1798032323"
+  "https://www.aljazeera.net/?t=1798032323",
+  "https://www.aljazeera.net/?t=1798030121",
+  "https://www.aljazeera.net/?t=1798035112",
+  "https://www.aljazeera.net/?t=1798033606"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -26735,7 +26736,5 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
