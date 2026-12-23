@@ -2209,7 +2209,9 @@
   "https://www.ynet.co.il/news/article/sk7snntzmx",
   "https://www.ynet.co.il/news/article/rk05tnkzqg",
   "https://www.ynet.co.il/news/article/byrrnnfwqe",
-  "https://www.ynet.co.il/news/article/ry0b1bybxx"
+  "https://www.ynet.co.il/news/article/ry0b1bybxx",
+  "https://www.ynet.co.il/news/article/hjxgbhkbxe",
+  "https://www.ynet.co.il/news/article/rycrwrtwmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3926,7 +3928,8 @@
   "https://www.timesofisrael.com/liveblog_entry/spain-says-its-staying-out-of-eurovision-to-protest-israel/",
   "https://www.timesofisrael.com/liveblog_entry/defense-ministry-director-baram-steps-down-after-two-years/",
   "https://www.timesofisrael.com/liveblog_entry/kiryat-ata-man-to-be-indicted-for-allegedly-threatening-to-kill-eisenkot/",
-  "https://www.timesofisrael.com/liveblog_entry/coalition-lawmakers-hail-revival-of-eu-ties/"
+  "https://www.timesofisrael.com/liveblog_entry/coalition-lawmakers-hail-revival-of-eu-ties/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-to-make-straight-for-defense-ministry-after-landing/"
  ],
  "maariv": [
   "1393456",
@@ -15924,7 +15927,8 @@
   "https://www.calcalist.co.il/market/article/bjghsekzqx",
   "https://www.calcalist.co.il/article/h1beks8zmx",
   "https://www.calcalist.co.il/local_news/article/syn8lnyw7x",
-  "https://www.calcalist.co.il/local_news/article/s1n034tb7l"
+  "https://www.calcalist.co.il/local_news/article/s1n034tb7l",
+  "https://www.calcalist.co.il/calcalistech/article/rychgrtwqe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19924,8 +19928,6 @@
   "https://www.wattan.net/ar/news/505003.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5263",
-  "https://alquds.com/ar/posts/286377",
   "https://alquds.com/ar/posts/286379",
   "https://alquds.com/ar/posts/286381",
   "https://alquds.com/ar/posts/286383",
@@ -22923,7 +22925,9 @@
   "https://alquds.com/ar/posts/531594",
   "https://alquds.com/ar/posts/531596",
   "https://alquds.com/ar/posts/531597",
-  "https://alquds.com/ar/posts/531598"
+  "https://alquds.com/ar/posts/531598",
+  "https://alquds.com/ar/posts/531600",
+  "https://alquds.com/ar/community/5514"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796637283",
