@@ -2184,7 +2184,8 @@
   "https://www.ynet.co.il/news/article/hkh4ukf11ql",
   "https://www.ynet.co.il/news/article/hkqktkkwxg",
   "https://www.ynet.co.il/news/article/ryro3jkb7l",
-  "https://www.ynet.co.il/news/article/s1jojjybqx"
+  "https://www.ynet.co.il/news/article/s1jojjybqx",
+  "https://www.ynet.co.il/news/article/hkx5vlf117l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -9342,7 +9343,9 @@
   "https://www.haaretz.co.il/news/politics/2026-12-23/ty-article/000001a2-a11b-df37-aff6-bbbb47860000",
   "https://www.haaretz.co.il/gallery/cinema/2026-12-23/ty-article-magazine/.premium/000001a2-a096-dec4-a3a3-bd9fa31f0000",
   "https://www.haaretz.co.il/news/politics/2026-12-23/ty-article/.premium/000001a2-a11b-df37-aff6-bbbb47860000",
-  "https://www.haaretz.co.il/sport/nba/2026-12-23/ty-article/000001a2-a1b1-dba8-a5f6-adfb4be40000"
+  "https://www.haaretz.co.il/sport/nba/2026-12-23/ty-article/000001a2-a1b1-dba8-a5f6-adfb4be40000",
+  "https://www.haaretz.co.il/sport/basketball/2026-12-23/ty-article-magazine/.premium/000001a2-9f7c-da8c-a9e3-dffeeede0000",
+  "https://www.haaretz.co.il/gallery/trip/shabbat/2026-12-23/ty-article-magazine/.premium/000001a2-9230-db17-afa6-f3bd5f6e0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/magazine/hashavua/article/22031084",
@@ -15768,7 +15771,8 @@
   "https://www.calcalist.co.il/calcalistech/article/by6wijtb7g",
   "https://www.calcalist.co.il/calcalistech/article/s1jffmdbxx",
   "https://www.calcalist.co.il/world_news/article/sybzyxkwxx",
-  "https://www.calcalist.co.il/calcalistech/article/sybzyxkwxx"
+  "https://www.calcalist.co.il/calcalistech/article/sybzyxkwxx",
+  "https://www.calcalist.co.il/local_news/article/hkqmhlywmg"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
@@ -18059,7 +18063,8 @@
   "https://www.sadanews.ps/business/364179.html",
   "https://www.sadanews.ps/videos/364183.html",
   "https://www.sadanews.ps/news/364187.html",
-  "https://www.sadanews.ps/news/364191.html"
+  "https://www.sadanews.ps/news/364191.html",
+  "https://www.sadanews.ps/business/364195.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -26411,5 +26416,7 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
