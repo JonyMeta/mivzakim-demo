@@ -3945,7 +3945,8 @@
   "https://www.timesofisrael.com/liveblog_entry/court-rules-man-who-killed-7-year-old-boy-mentally-unfit-for-trial/",
   "https://www.timesofisrael.com/liveblog_entry/syria-sentences-ex-prison-commander-to-death-for-atrocities/",
   "https://www.timesofisrael.com/liveblog_entry/top-islamic-jihad-commander-killed-in-gaza-city-strike-idf/",
-  "https://www.timesofisrael.com/liveblog_entry/iraq-orders-team-to-iran-implying-blame-for-tanker-attacks-in-gulf/"
+  "https://www.timesofisrael.com/liveblog_entry/iraq-orders-team-to-iran-implying-blame-for-tanker-attacks-in-gulf/",
+  "https://www.timesofisrael.com/liveblog_entry/jerusalems-latin-patriarch-welcomes-governments-change-of-language-on-gaza-west-bank/"
  ],
  "maariv": [
   "1393456",
@@ -5722,7 +5723,8 @@
   "1401736",
   "1401746",
   "1401752",
-  "1401758"
+  "1401758",
+  "1401763"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -15982,9 +15984,11 @@
   "https://www.calcalist.co.il/article/h18kvhkbxl",
   "https://www.calcalist.co.il/article/ryx7m8fbml",
   "https://www.calcalist.co.il/calcalistech/article/rk5ehlfzqe",
-  "https://www.calcalist.co.il/market/article/r1lllutbqe"
+  "https://www.calcalist.co.il/market/article/r1lllutbqe",
+  "https://www.calcalist.co.il/article/r1l11kuy117g",
+  "https://www.calcalist.co.il/local_news/article/rjgei8tbxx"
  ],
- "_model": "gemini-3.1-flash-lite-preview",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -20000,7 +20004,6 @@
   "https://www.wattan.net/ar/news/505014.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5271",
   "https://alquds.com/ar/posts/286467",
   "https://alquds.com/ar/posts/286468",
   "https://alquds.com/ar/posts/286469",
@@ -22999,14 +23002,10 @@
   "https://alquds.com/ar/posts/531648",
   "https://alquds.com/ar/posts/531649",
   "https://alquds.com/ar/posts/531650",
-  "https://alquds.com/ar/posts/531651"
+  "https://alquds.com/ar/posts/531651",
+  "https://alquds.com/ar/posts/531652"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796710174",
-  "https://www.aljazeera.net/?t=1796713441",
-  "https://www.aljazeera.net/?t=1796714140",
-  "https://www.aljazeera.net/?t=1796709913",
-  "https://www.aljazeera.net/?t=1796711357",
   "https://www.aljazeera.net/?t=1796711984",
   "https://www.aljazeera.net/?t=1796714747",
   "https://www.aljazeera.net/?t=1796683964",
@@ -26001,7 +26000,12 @@
   "https://www.aljazeera.net/?p=10301367",
   "https://www.aljazeera.net/?t=1798017432",
   "https://www.aljazeera.net/?t=1798021850",
-  "https://www.aljazeera.net/?t=1798026095"
+  "https://www.aljazeera.net/?t=1798026095",
+  "https://www.aljazeera.net/?t=1797934916",
+  "https://www.aljazeera.net/?t=1798033913",
+  "https://www.aljazeera.net/?t=1798020183",
+  "https://www.aljazeera.net/?t=1798027765",
+  "https://www.aljazeera.net/?t=1798032323"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -26660,7 +26664,8 @@
   "https://www.wsj.com/world/middle-east/attacks-spread-across-persian-gulf-as-targets-in-iraq-and-kuwait-are-hit-0b97816d",
   "https://www.wsj.com/politics/national-security/hegseth-called-to-testify-on-iran-war-as-democrats-prepare-to-take-senate-control-77eac695",
   "https://www.wsj.com/finance/commodities-futures/oil-futures-mixed-as-markets-face-escalating-geopolitical-risks-6703af7f",
-  "https://www.wsj.com/business/energy-oil/oil-prices-fall-as-trump-plays-down-prospect-of-imminent-military-action-against-iran-09508b52"
+  "https://www.wsj.com/business/energy-oil/oil-prices-fall-as-trump-plays-down-prospect-of-imminent-military-action-against-iran-09508b52",
+  "https://www.wsj.com/finance/commodities-futures/oil-prices-mixed-supply-surplus-likely-to-limit-gains-in-2027-d4f9f77a"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
