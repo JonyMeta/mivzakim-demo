@@ -2220,7 +2220,8 @@
   "https://www.ynet.co.il/news/article/s1rgibkbxl",
   "https://www.ynet.co.il/news/article/rkeveikbqx",
   "https://www.ynet.co.il/news/article/rk3uqikwqe",
-  "https://www.ynet.co.il/news/article/skqjduf117l"
+  "https://www.ynet.co.il/news/article/skqjduf117l",
+  "https://www.ynet.co.il/news/article/skcsyiybmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -9483,7 +9484,6 @@
   "https://www.haaretz.co.il/magazine/the-edge/2026-12-23/ty-article/.highlight/000001a2-a2cd-da91-afeb-eadf53680000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22034572",
   "https://www.israelhayom.co.il/news/local/article/22034547",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22034448",
   "https://www.israelhayom.co.il/culture/books/article/22027441",
@@ -12482,7 +12482,8 @@
   "https://www.israelhayom.co.il/sport/world-soccer/article/22127530",
   "https://www.israelhayom.co.il/news/municipal/article/22127290",
   "https://www.israelhayom.co.il/food/food-news/article/22126419",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22127629"
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22127629",
+  "https://www.israelhayom.co.il/news/local/article/22127739"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15980,7 +15981,8 @@
   "https://www.calcalist.co.il/calcalistech/article/r1nrjltzxe",
   "https://www.calcalist.co.il/article/h18kvhkbxl",
   "https://www.calcalist.co.il/article/ryx7m8fbml",
-  "https://www.calcalist.co.il/calcalistech/article/rk5ehlfzqe"
+  "https://www.calcalist.co.il/calcalistech/article/rk5ehlfzqe",
+  "https://www.calcalist.co.il/market/article/r1lllutbqe"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -17229,7 +17231,8 @@
   "2026-12-23 15:17 הרמטכ\"ל בטקס סיום קורס טיס: \"ייתכן שכבר בתקופה הקרובה תמצאו את עצמכם במשימות חשובות\"",
   "2026-12-23 15:51 צה\"ל ושב\"כ: חיסלנו את ראש המערך הימי של הג'יהאד האסלאמי, ששימש גם כסגן מפקד העיר עזה",
   "2026-12-23 16:06 דיווח: מניין ההרוגים במפולת הבוץ בפרו עלה ל-34, חשש ללכודים נוספים",
-  "2026-12-23 16:17 פועל בניין כבן 20 נפצע קשה מקריסת מנוף בירושלים, המשטרה פתחה בחקירה"
+  "2026-12-23 16:17 פועל בניין כבן 20 נפצע קשה מקריסת מנוף בירושלים, המשטרה פתחה בחקירה",
+  "2026-12-23 16:33 \"פאלו אלטו נטוורקס\" הודיעה על כוונתה לרכוש את חברת הסייבר הישראלית \"טרה סקיוריטי\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -19997,7 +20000,6 @@
   "https://www.wattan.net/ar/news/505014.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286463",
   "https://alquds.com/ar/community/5271",
   "https://alquds.com/ar/posts/286467",
   "https://alquds.com/ar/posts/286468",
@@ -22996,7 +22998,8 @@
   "https://alquds.com/ar/posts/531646",
   "https://alquds.com/ar/posts/531648",
   "https://alquds.com/ar/posts/531649",
-  "https://alquds.com/ar/posts/531650"
+  "https://alquds.com/ar/posts/531650",
+  "https://alquds.com/ar/posts/531651"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796710174",
