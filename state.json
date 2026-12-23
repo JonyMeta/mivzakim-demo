@@ -9480,12 +9480,6 @@
   "https://www.haaretz.co.il/magazine/2026-12-23/ty-article/.highlight/000001a2-a336-df37-aff6-bbb60b0b0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/tv/article/22034330",
-  "https://www.israelhayom.co.il/news/local/article/22034345",
-  "https://www.israelhayom.co.il/culture/tv/article/22034378",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22034348",
-  "https://www.israelhayom.co.il/news/politics/article/22034281",
-  "https://www.israelhayom.co.il/culture/tv/article/22034521",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22034572",
   "https://www.israelhayom.co.il/news/local/article/22034547",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22034448",
@@ -12479,7 +12473,13 @@
   "https://www.israelhayom.co.il/sport/world-basketball/article/22127331",
   "https://www.israelhayom.co.il/news/politics/article/22127319",
   "https://www.israelhayom.co.il/forreal/localy/article/22127107",
-  "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22127439"
+  "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22127439",
+  "https://www.israelhayom.co.il/news/trending-online/article/22127033",
+  "https://www.israelhayom.co.il/news/local/article/22127478",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22127530",
+  "https://www.israelhayom.co.il/news/municipal/article/22127290",
+  "https://www.israelhayom.co.il/food/food-news/article/22126419",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22127629"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15975,7 +15975,8 @@
   "https://www.calcalist.co.il/article/b1gh5rbbmx",
   "https://www.calcalist.co.il/calcalistech/article/r1nrjltzxe",
   "https://www.calcalist.co.il/article/h18kvhkbxl",
-  "https://www.calcalist.co.il/article/ryx7m8fbml"
+  "https://www.calcalist.co.il/article/ryx7m8fbml",
+  "https://www.calcalist.co.il/calcalistech/article/rk5ehlfzqe"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -17223,7 +17224,8 @@
   "2026-12-23 14:17 חבר כנסת מש\"ס: איזנקוט לא יהסס לרמות את שותפיו, לא נצטרף לממשלה",
   "2026-12-23 15:17 הרמטכ\"ל בטקס סיום קורס טיס: \"ייתכן שכבר בתקופה הקרובה תמצאו את עצמכם במשימות חשובות\"",
   "2026-12-23 15:51 צה\"ל ושב\"כ: חיסלנו את ראש המערך הימי של הג'יהאד האסלאמי, ששימש גם כסגן מפקד העיר עזה",
-  "2026-12-23 16:06 דיווח: מניין ההרוגים במפולת הבוץ בפרו עלה ל-34, חשש ללכודים נוספים"
+  "2026-12-23 16:06 דיווח: מניין ההרוגים במפולת הבוץ בפרו עלה ל-34, חשש ללכודים נוספים",
+  "2026-12-23 16:17 פועל בניין כבן 20 נפצע קשה מקריסת מנוף בירושלים, המשטרה פתחה בחקירה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -19986,10 +19988,10 @@
   "https://www.wattan.net/ar/news/505007.html",
   "https://www.wattan.net/ar/news/505008.html",
   "https://www.wattan.net/ar/news/505011.html",
-  "https://www.wattan.net/ar/news/505012.html"
+  "https://www.wattan.net/ar/news/505012.html",
+  "https://www.wattan.net/ar/news/505013.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5269",
   "https://alquds.com/ar/posts/286458",
   "https://alquds.com/ar/posts/286460",
   "https://alquds.com/ar/community/5270",
@@ -22988,7 +22990,8 @@
   "https://alquds.com/ar/posts/531642",
   "https://alquds.com/ar/posts/531643",
   "https://alquds.com/ar/posts/531644",
-  "https://alquds.com/ar/posts/531645"
+  "https://alquds.com/ar/posts/531645",
+  "https://alquds.com/ar/posts/531646"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796710174",
