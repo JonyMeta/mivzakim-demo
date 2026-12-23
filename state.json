@@ -2217,7 +2217,8 @@
   "https://www.ynet.co.il/news/article/hyei8bfb7e",
   "https://www.ynet.co.il/news/article/ryemphf11me",
   "https://www.ynet.co.il/news/article/byumdskwmg",
-  "https://www.ynet.co.il/news/article/s1rgibkbxl"
+  "https://www.ynet.co.il/news/article/s1rgibkbxl",
+  "https://www.ynet.co.il/news/article/rkeveikbqx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5714,7 +5715,8 @@
   "1401726",
   "1401735",
   "1401736",
-  "1401746"
+  "1401746",
+  "1401752"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9474,14 +9476,6 @@
   "https://www.haaretz.co.il/magazine/the-edge/2026-12-23/ty-article/.highlight/000001a2-a2fc-da8c-a9e3-fafe833a0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/22034070",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22034111",
-  "https://www.israelhayom.co.il/news/trending-online/article/22034183",
-  "https://www.israelhayom.co.il/culture/films/article/22034155",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22034190",
-  "https://www.israelhayom.co.il/news/local/article/22034255",
-  "https://www.israelhayom.co.il/news/politics/article/22034152",
-  "https://www.israelhayom.co.il/culture/tv/article/22034242",
   "https://www.israelhayom.co.il/culture/tv/article/22034330",
   "https://www.israelhayom.co.il/news/local/article/22034345",
   "https://www.israelhayom.co.il/culture/tv/article/22034378",
@@ -12473,7 +12467,15 @@
   "https://www.israelhayom.co.il/business/article/22127011",
   "https://www.israelhayom.co.il/lifestyle/faith-and-tradition/article/22127081",
   "https://www.israelhayom.co.il/food/restaurant-reviews/article/22019775",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22126971"
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22126971",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22126109",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22126631",
+  "https://www.israelhayom.co.il/forreal/localy/article/22126955",
+  "https://www.israelhayom.co.il/forreal/top_secret/article/22127175",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22127331",
+  "https://www.israelhayom.co.il/news/politics/article/22127319",
+  "https://www.israelhayom.co.il/forreal/localy/article/22127107",
+  "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22127439"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13340,7 +13342,8 @@
   "https://www.jpost.com/israel-news/article-919128",
   "https://www.jpost.com/israel-news/article-919129",
   "https://www.jpost.com/israel-news/article-919138",
-  "https://www.jpost.com/israel-news/defense-news/article-919144"
+  "https://www.jpost.com/israel-news/defense-news/article-919144",
+  "https://www.jpost.com/israel-news/defense-news/article-919148"
  ],
  "globes": [
   "1001565252",
@@ -15964,9 +15967,10 @@
   "https://www.calcalistech.com/ctechnews/article/gz3yvapz7",
   "https://www.calcalist.co.il/article/b1gh5rbbmx",
   "https://www.calcalist.co.il/calcalistech/article/r1nrjltzxe",
-  "https://www.calcalist.co.il/article/h18kvhkbxl"
+  "https://www.calcalist.co.il/article/h18kvhkbxl",
+  "https://www.calcalist.co.il/article/ryx7m8fbml"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -17210,7 +17214,8 @@
   "2026-12-23 12:52 פעם נוספת: ספרד הודיעה שתחרים את אירוויזיון 2027 במחאה על השתתפות ישראל",
   "2026-12-23 13:18 תושב קריית אתא יואשם שאיים לרצוח את רה\"מ איזנקוט",
   "2026-12-23 14:17 חבר כנסת מש\"ס: איזנקוט לא יהסס לרמות את שותפיו, לא נצטרף לממשלה",
-  "2026-12-23 15:17 הרמטכ\"ל בטקס סיום קורס טיס: \"ייתכן שכבר בתקופה הקרובה תמצאו את עצמכם במשימות חשובות\""
+  "2026-12-23 15:17 הרמטכ\"ל בטקס סיום קורס טיס: \"ייתכן שכבר בתקופה הקרובה תמצאו את עצמכם במשימות חשובות\"",
+  "2026-12-23 15:51 צה\"ל ושב\"כ: חיסלנו את ראש המערך הימי של הג'יהאד האסלאמי, ששימש גם כסגן מפקד העיר עזה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -19976,11 +19981,6 @@
   "https://www.wattan.net/ar/news/505012.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286436",
-  "https://alquds.com/ar/posts/286439",
-  "https://alquds.com/ar/posts/286440",
-  "https://alquds.com/ar/posts/286443",
-  "https://alquds.com/ar/posts/286447",
   "https://alquds.com/ar/posts/286448",
   "https://alquds.com/ar/posts/286449",
   "https://alquds.com/ar/posts/286451",
@@ -22975,7 +22975,12 @@
   "https://alquds.com/ar/posts/531623",
   "https://alquds.com/ar/posts/531624",
   "https://alquds.com/ar/posts/531625",
-  "https://alquds.com/ar/posts/531626"
+  "https://alquds.com/ar/posts/531626",
+  "https://alquds.com/ar/posts/531627",
+  "https://alquds.com/ar/posts/531628",
+  "https://alquds.com/ar/posts/531631",
+  "https://alquds.com/ar/posts/531632",
+  "https://alquds.com/ar/posts/531633"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796668210",
