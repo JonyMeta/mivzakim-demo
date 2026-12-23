@@ -5760,7 +5760,9 @@
   "1401788",
   "1401791",
   "1401794",
-  "1401795"
+  "1401795",
+  "1401809",
+  "1401810"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -18402,7 +18404,8 @@
   "https://www.sadanews.ps/news/364388.html",
   "https://www.sadanews.ps/news/364392.html",
   "https://www.sadanews.ps/business/364396.html",
-  "https://www.sadanews.ps/business/364400.html"
+  "https://www.sadanews.ps/business/364400.html",
+  "https://www.sadanews.ps/news/364425.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -20100,8 +20103,6 @@
   "https://www.wattan.net/ar/news/505024.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286552",
-  "https://alquds.com/ar/posts/286553",
   "https://alquds.com/ar/posts/286554",
   "https://alquds.com/ar/posts/286560",
   "https://alquds.com/ar/posts/286561",
@@ -23099,12 +23100,11 @@
   "https://alquds.com/ar/posts/531715",
   "https://alquds.com/ar/posts/531716",
   "https://alquds.com/ar/posts/531717",
-  "https://alquds.com/ar/posts/531718"
+  "https://alquds.com/ar/posts/531718",
+  "https://alquds.com/ar/posts/531721",
+  "https://alquds.com/ar/posts/531723"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796725864",
-  "https://www.aljazeera.net/?t=1796722968",
-  "https://www.aljazeera.net/?t=1796562235",
   "https://www.aljazeera.net/?t=1796702743",
   "https://www.aljazeera.net/?t=1796723645",
   "https://www.aljazeera.net/?t=1796725413",
@@ -26101,7 +26101,10 @@
   "https://www.aljazeera.net/?p=10302500",
   "https://www.aljazeera.net/?t=1798027438",
   "https://www.aljazeera.net/?t=1798037979",
-  "https://www.aljazeera.net/?t=1798043431"
+  "https://www.aljazeera.net/?t=1798043431",
+  "https://www.aljazeera.net/?t=1798035911",
+  "https://www.aljazeera.net/?t=1798038041",
+  "https://www.aljazeera.net/?t=1798030338"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
