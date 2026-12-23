@@ -5742,7 +5742,9 @@
   "1401774",
   "1401778",
   "1401779",
-  "1401781"
+  "1401781",
+  "1401787",
+  "1401788"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9508,7 +9510,8 @@
   "https://www.haaretz.co.il/magazine/2026-12-23/ty-article-magazine/.highlight/000001a2-a274-d041-a3a3-bb7f83dd0000",
   "https://www.haaretz.co.il/news/world/europe/2026-12-23/ty-article-magazine/.premium/000001a2-a332-dcd0-adbf-bf37a0f10000",
   "https://www.haaretz.co.il/sport/other/2026-12-23/ty-article-magazine/.premium/000001a2-9cd8-d8db-a7f3-9df9d1120000",
-  "https://www.haaretz.co.il/magazine/ayelet-shani/2026-12-23/ty-article-magazine/.highlight/000001a2-a35f-df37-aff6-bbffff360000"
+  "https://www.haaretz.co.il/magazine/ayelet-shani/2026-12-23/ty-article-magazine/.highlight/000001a2-a35f-df37-aff6-bbffff360000",
+  "https://www.haaretz.co.il/news/politics/2026-12-23/ty-article/.premium/000001a2-a326-d07c-a3aa-a7bff2830000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22035019",
@@ -18359,7 +18362,8 @@
   "https://www.sadanews.ps/news/364372.html",
   "https://www.sadanews.ps/news/364376.html",
   "https://www.sadanews.ps/news/364380.html",
-  "https://www.sadanews.ps/articles/364384.html"
+  "https://www.sadanews.ps/articles/364384.html",
+  "https://www.sadanews.ps/news/364388.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -20052,8 +20056,6 @@
   "https://www.wattan.net/ar/news/505019.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5273",
-  "https://alquds.com/ar/posts/286510",
   "https://alquds.com/ar/posts/286512",
   "https://alquds.com/ar/posts/286511",
   "https://alquds.com/ar/posts/286513",
@@ -23051,7 +23053,9 @@
   "https://alquds.com/ar/posts/531681",
   "https://alquds.com/ar/posts/531686",
   "https://alquds.com/ar/posts/531685",
-  "https://alquds.com/ar/posts/531687"
+  "https://alquds.com/ar/posts/531687",
+  "https://alquds.com/ar/posts/531688",
+  "https://alquds.com/ar/posts/531689"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796719540",
