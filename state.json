@@ -5649,7 +5649,8 @@
   "1401581",
   "1401606",
   "1401607",
-  "1401620"
+  "1401620",
+  "1401629"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9361,13 +9362,11 @@
   "https://www.haaretz.co.il/news/world/middle-east/2026-12-23/ty-article-magazine/.premium/000001a2-a1ce-dba8-a5f6-addea2730000",
   "https://www.haaretz.co.il/gallery/cinema/2026-12-23/ty-article/000001a2-a1df-db9b-a1ae-e9df64920000",
   "https://www.haaretz.co.il/gallery/television/2026-12-23/ty-article-magazine/.premium/000001a2-9d82-de08-a7f6-bdca6ff30000",
-  "https://www.haaretz.co.il/gallery/literature/2026-12-23/ty-article/000001a2-a1cc-d43f-a1ae-a1ec1dc70000"
+  "https://www.haaretz.co.il/gallery/literature/2026-12-23/ty-article/000001a2-a1cc-d43f-a1ae-a1ec1dc70000",
+  "https://www.haaretz.co.il/family/2026-12-23/ty-article-magazine/.premium/000001a2-7947-d2a0-a7f3-7be708c00000",
+  "https://www.haaretz.co.il/news/law/2026-12-23/ty-article/000001a2-a1ce-df37-aff6-bbfe07480000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22031965",
-  "https://www.israelhayom.co.il/magazine/hashavua/article/22031788",
-  "https://www.israelhayom.co.il/news/local/article/22031824",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22032025",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22032105",
   "https://www.israelhayom.co.il/news/law/article/22031787",
   "https://www.israelhayom.co.il/magazine/hashavua/article/22031511",
@@ -12363,7 +12362,11 @@
   "https://www.israelhayom.co.il/news/law/article/22123732",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22123628",
   "https://www.israelhayom.co.il/business/consumers/article/22123795",
-  "https://www.israelhayom.co.il/culture/tv/article/22123100"
+  "https://www.israelhayom.co.il/culture/tv/article/22123100",
+  "https://www.israelhayom.co.il/forreal/localy/article/22123742",
+  "https://www.israelhayom.co.il/news/trending-online/article/22123624",
+  "https://www.israelhayom.co.il/news/politics/article/22123938",
+  "https://www.israelhayom.co.il/news/politics/article/22123953"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15801,7 +15804,10 @@
   "https://www.calcalist.co.il/local_news/article/b1zznxk11qg",
   "https://www.calcalist.co.il/calcalistech/article/r1vzw11twqx",
   "https://www.calcalist.co.il/local_news/article/skutxwfzql",
-  "https://www.calcalist.co.il/calcalistech/article/sjtw711fw7l"
+  "https://www.calcalist.co.il/calcalistech/article/sjtw711fw7l",
+  "https://www.calcalist.co.il/local_news/article/rydqlnlbt11me",
+  "https://www.calcalistech.com/ctechnews/article/rqdthp7q8",
+  "https://www.calcalist.co.il/shopping/article/xdx3swby3"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19757,7 +19763,6 @@
   "https://www.wattan.net/ar/news/504968.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286241",
   "https://alquds.com/ar/posts/286242",
   "https://alquds.com/ar/posts/286243",
   "https://alquds.com/ar/posts/286249",
@@ -22756,7 +22761,8 @@
   "https://alquds.com/ar/posts/531474",
   "https://alquds.com/ar/posts/531478",
   "https://alquds.com/ar/community/5510",
-  "https://alquds.com/ar/posts/531479"
+  "https://alquds.com/ar/posts/531479",
+  "https://alquds.com/ar/posts/531490"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796670357",
@@ -26463,8 +26469,5 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
