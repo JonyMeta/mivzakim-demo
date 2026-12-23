@@ -2222,7 +2222,8 @@
   "https://www.ynet.co.il/news/article/rk3uqikwqe",
   "https://www.ynet.co.il/news/article/skqjduf117l",
   "https://www.ynet.co.il/news/article/skcsyiybmg",
-  "https://www.ynet.co.il/news/article/hk6qo8kwml"
+  "https://www.ynet.co.il/news/article/hk6qo8kwml",
+  "https://www.ynet.co.il/news/article/rjp00ypywmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -9485,7 +9486,8 @@
   "https://www.haaretz.co.il/food/2026-12-23/ty-article-magazine/.premium/000001a2-a163-da91-afeb-e9ffff760000",
   "https://www.haaretz.co.il/magazine/the-edge/2026-12-23/ty-article/.highlight/000001a2-a2fc-da8c-a9e3-fafe833a0000",
   "https://www.haaretz.co.il/magazine/2026-12-23/ty-article/.highlight/000001a2-a336-df37-aff6-bbb60b0b0000",
-  "https://www.haaretz.co.il/magazine/the-edge/2026-12-23/ty-article/.highlight/000001a2-a2cd-da91-afeb-eadf53680000"
+  "https://www.haaretz.co.il/magazine/the-edge/2026-12-23/ty-article/.highlight/000001a2-a2cd-da91-afeb-eadf53680000",
+  "https://www.haaretz.co.il/magazine/blacklist/2026-12-23/ty-article/.highlight/000001a2-a33f-dcd0-adbf-bf3f32c40000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/local/article/22034547",
@@ -18325,7 +18327,8 @@
   "https://www.sadanews.ps/news/364332.html",
   "https://www.sadanews.ps/business/364368.html",
   "https://www.sadanews.ps/news/364372.html",
-  "https://www.sadanews.ps/news/364376.html"
+  "https://www.sadanews.ps/news/364376.html",
+  "https://www.sadanews.ps/news/364380.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -20014,8 +20017,6 @@
   "https://www.wattan.net/ar/news/505014.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286472",
-  "https://alquds.com/ar/posts/286473",
   "https://alquds.com/ar/posts/286474",
   "https://alquds.com/ar/posts/286475",
   "https://alquds.com/ar/posts/286476",
@@ -23013,7 +23014,9 @@
   "https://alquds.com/ar/posts/531653",
   "https://alquds.com/ar/posts/531654",
   "https://alquds.com/ar/posts/531655",
-  "https://alquds.com/ar/posts/531656"
+  "https://alquds.com/ar/posts/531656",
+  "https://alquds.com/ar/posts/531657",
+  "https://alquds.com/ar/posts/531658"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796711984",
@@ -26732,5 +26735,7 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
