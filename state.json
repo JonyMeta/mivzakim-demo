@@ -2196,7 +2196,8 @@
   "https://www.ynet.co.il/news/article/h1xlgff11ml",
   "https://www.ynet.co.il/news/article/sjkhzmfbmg",
   "https://www.ynet.co.il/news/article/hjxfsgfbxl",
-  "https://www.ynet.co.il/news/article/byubfmkbme"
+  "https://www.ynet.co.il/news/article/byubfmkbme",
+  "https://www.ynet.co.il/news/article/byuu7mfb7g"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5664,7 +5665,10 @@
   "1401634",
   "1401643",
   "1401656",
-  "1401659"
+  "1401659",
+  "1401663",
+  "1401665",
+  "1401667"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9382,7 +9386,8 @@
   "https://www.haaretz.co.il/gallery/art/artreview/2026-12-23/ty-article-magazine/.premium/000001a2-9c33-d473-a5eb-fcffec060000",
   "https://www.haaretz.co.il/news/politics/2026-12-23/ty-article/000001a2-a212-da91-afeb-ea9f58b80000",
   "https://www.haaretz.co.il/nature/2026-12-23/ty-article/.premium/000001a2-a200-d43f-a1ae-a2ec8a960000",
-  "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-23/ty-article/.highlight/000001a2-a225-df19-ade3-e63d77ea0000"
+  "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-23/ty-article/.highlight/000001a2-a225-df19-ade3-e63d77ea0000",
+  "https://www.haaretz.co.il/gallery/music/classicalmusic/classicalmusic-review/2026-12-23/ty-article/.premium/000001a2-a1f8-da90-afb3-f3f945100000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/sport/offside/article/22032944",
@@ -18142,7 +18147,8 @@
   "https://www.sadanews.ps/news/364247.html",
   "https://www.sadanews.ps/business/364251.html",
   "https://www.sadanews.ps/news/364255.html",
-  "https://www.sadanews.ps/news/364259.html"
+  "https://www.sadanews.ps/news/364259.html",
+  "https://www.sadanews.ps/business/364263.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -19799,11 +19805,12 @@
   "https://www.wattan.net/ar/news/504968.html",
   "https://www.wattan.net/ar/news/504969.html",
   "https://www.wattan.net/ar/news/504970.html",
-  "https://www.wattan.net/ar/news/504972.html"
+  "https://www.wattan.net/ar/news/504972.html",
+  "https://www.wattan.net/ar/news/504973.html",
+  "https://www.wattan.net/ar/news/504975.html",
+  "https://www.wattan.net/ar/news/504981.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286293",
-  "https://alquds.com/ar/posts/286294",
   "https://alquds.com/ar/posts/286298",
   "https://alquds.com/ar/posts/286299",
   "https://alquds.com/ar/posts/286300",
@@ -22801,7 +22808,9 @@
   "https://alquds.com/ar/posts/531530",
   "https://alquds.com/ar/posts/531531",
   "https://alquds.com/ar/posts/531532",
-  "https://alquds.com/ar/posts/531534"
+  "https://alquds.com/ar/posts/531534",
+  "https://alquds.com/ar/posts/531535",
+  "https://alquds.com/ar/posts/531536"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796669751",
@@ -26511,7 +26520,5 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2
- }
+ "_racha": {}
 }
