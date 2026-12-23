@@ -2242,7 +2242,8 @@
   "https://www.ynet.co.il/news/article/hjzi79kbqe",
   "https://www.ynet.co.il/news/article/hy48nctw7e",
   "https://www.ynet.co.il/news/article/h1y11ucyz7x",
-  "https://www.ynet.co.il/news/article/B1EPKcKZQl"
+  "https://www.ynet.co.il/news/article/B1EPKcKZQl",
+  "https://www.ynet.co.il/news/article/hkb195k11xl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3988,7 +3989,8 @@
   "https://www.timesofisrael.com/liveblog_entry/report-trump-eisenkot-agree-on-red-lines-for-iran-that-would-trigger-military-action/",
   "https://www.timesofisrael.com/liveblog_entry/icrc-strongly-condemns-drone-strike-on-kyiv-hq/",
   "https://www.timesofisrael.com/liveblog_entry/uae-investors-are-pulling-stake-in-trump-family-linked-crypto-firm/",
-  "https://www.timesofisrael.com/liveblog_entry/trump-says-eisenkot-netanyahu-like-twins-when-it-comes-to-iran-report/"
+  "https://www.timesofisrael.com/liveblog_entry/trump-says-eisenkot-netanyahu-like-twins-when-it-comes-to-iran-report/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-holding-off-on-adding-raam-to-coalition-amid-anti-government-riots-report/"
  ],
  "maariv": [
   "1393456",
@@ -13448,7 +13450,8 @@
   "https://www.jpost.com/israel-news/crime-in-israel/article-919177",
   "https://www.jpost.com/israel-news/article-919179",
   "https://www.jpost.com/israel-news/article-919181",
-  "https://www.jpost.com/israel-news/article-919178"
+  "https://www.jpost.com/israel-news/article-919178",
+  "https://www.jpost.com/israel-news/article-919182"
  ],
  "globes": [
   "1001565252",
@@ -16099,7 +16102,8 @@
   "https://www.calcalist.co.il/world_news/article/s1szvktzme",
   "https://www.calcalist.co.il/local_news/article/bymdadt11xg",
   "https://www.calcalist.co.il/local_news/article/skidjftwxg",
-  "https://www.calcalist.co.il/style/article/hjbbgckbxe"
+  "https://www.calcalist.co.il/style/article/hjbbgckbxe",
+  "https://www.calcalist.co.il/calcalistech/article/hjetnqtzxl"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
@@ -17363,7 +17367,8 @@
   "2026-12-23 19:13 בדרך לשביתה מ-10 בינואר: ההסתדרות הכריזה על סכסוך עבודה בתחבורה הציבורית",
   "2026-12-23 19:47 2,000 שוטרים, מאות סמויים, בניהול מפקד המחוז: המשטרה תכפיל את הכוחות בהפגנה במוצ\"ש",
   "2026-12-23 20:24 לאחר מינוי ח\"כ טיבי: בקואליציה שוקלים הקמת ועדת משנה כדי שלא ידון בענייני ביטחון",
-  "2026-12-23 21:03 איזנקוט שוחח עם ר\"מ בריטניה: \"הממשלה תפעל למגר את הפשיעה הלאומנית ביו\"ש\""
+  "2026-12-23 21:03 איזנקוט שוחח עם ר\"מ בריטניה: \"הממשלה תפעל למגר את הפשיעה הלאומנית ביו\"ש\"",
+  "2026-12-23 21:06 צחי ברוורמן הודיע ליאיר לפיד: מוותר על המינוי שלי לשגריר ישראל בלונדון"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -20152,8 +20157,6 @@
   "https://www.wattan.net/ar/news/505026.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5279",
-  "https://alquds.com/ar/posts/286595",
   "https://alquds.com/ar/posts/286596",
   "https://alquds.com/ar/posts/286597",
   "https://alquds.com/ar/posts/286601",
@@ -23151,7 +23154,9 @@
   "https://alquds.com/ar/posts/531759",
   "https://alquds.com/ar/posts/531761",
   "https://alquds.com/ar/posts/531762",
-  "https://alquds.com/ar/posts/531764"
+  "https://alquds.com/ar/posts/531764",
+  "https://alquds.com/ar/posts/531765",
+  "https://alquds.com/ar/posts/531766"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796722953",
