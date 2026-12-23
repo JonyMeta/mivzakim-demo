@@ -5695,7 +5695,8 @@
   "1401688",
   "1401691",
   "1401696",
-  "1401721"
+  "1401721",
+  "1401726"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9442,10 +9443,6 @@
   "https://www.haaretz.co.il/magazine/2026-12-23/ty-article-magazine/.highlight/000001a2-a200-d17c-a1b2-b7384c250000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22033951",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22033965",
-  "https://www.israelhayom.co.il/news/politics/article/22033972",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22033984",
   "https://www.israelhayom.co.il/news/world-news/article/22033995",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22034007",
   "https://www.israelhayom.co.il/news/world-news/article/22034018",
@@ -12441,7 +12438,11 @@
   "https://www.israelhayom.co.il/news/local/article/22125900",
   "https://www.israelhayom.co.il/forreal/global/article/22126097",
   "https://www.israelhayom.co.il/news/politics/article/22126092",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22126013"
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22126013",
+  "https://www.israelhayom.co.il/news/law/article/22125984",
+  "https://www.israelhayom.co.il/food/recipes/article/22125999",
+  "https://www.israelhayom.co.il/news/defense/article/22126128",
+  "https://www.israelhayom.co.il/news/local/article/22126348"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15920,7 +15921,8 @@
   "https://www.calcalist.co.il/calcalistech/article/syvm2xyzql",
   "https://www.calcalist.co.il/market/article/bjghsekzqx",
   "https://www.calcalist.co.il/article/h1beks8zmx",
-  "https://www.calcalist.co.il/local_news/article/syn8lnyw7x"
+  "https://www.calcalist.co.il/local_news/article/syn8lnyw7x",
+  "https://www.calcalist.co.il/local_news/article/s1n034tb7l"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19916,8 +19918,6 @@
   "https://www.wattan.net/ar/news/504998.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286368",
-  "https://alquds.com/ar/posts/286369",
   "https://alquds.com/ar/posts/286370",
   "https://alquds.com/ar/posts/286371",
   "https://alquds.com/ar/posts/286372",
@@ -22915,12 +22915,11 @@
   "https://alquds.com/ar/posts/531588",
   "https://alquds.com/ar/posts/531589",
   "https://alquds.com/ar/posts/531590",
-  "https://alquds.com/ar/posts/531591"
+  "https://alquds.com/ar/posts/531591",
+  "https://alquds.com/ar/posts/531592",
+  "https://alquds.com/ar/posts/531593"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796669242",
-  "https://www.aljazeera.net/?t=1796693953",
-  "https://www.aljazeera.net/?t=1796667251",
   "https://www.aljazeera.net/?t=1796637283",
   "https://www.aljazeera.net/?t=1796704165",
   "https://www.aljazeera.net/?t=1796657481",
@@ -25917,7 +25916,10 @@
   "https://www.aljazeera.net/?t=1798018116",
   "https://www.aljazeera.net/?t=1798017484",
   "https://www.aljazeera.net/?t=1798021997",
-  "https://www.aljazeera.net/?t=1798014520"
+  "https://www.aljazeera.net/?t=1798014520",
+  "https://www.aljazeera.net/?t=1798014611",
+  "https://www.aljazeera.net/?t=1798014869",
+  "https://www.aljazeera.net/?t=1798014116"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -26467,7 +26469,8 @@
   "https://www.cnn.com/2026/12/22/world/video/president-trump-meets-with-new-israeli-prime-minister-eisenkot-lead-tapper",
   "https://www.cnn.com/2026/12/22/politics/trump-eisenkot-meeting-iran",
   "https://www.cnn.com/2026/12/23/politics/trump-cuba-foreign-policy-russia-iran",
-  "https://www.cnn.com/2026/12/23/investing/wall-street-2026"
+  "https://www.cnn.com/2026/12/23/investing/wall-street-2026",
+  "https://www.cnn.com/2026/12/23/middleeast/gadi-eisenkot-donald-trump-first-meeting-intl"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
