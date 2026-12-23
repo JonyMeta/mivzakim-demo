@@ -9602,7 +9602,9 @@
   "https://www.haaretz.co.il/news/politi/2026-12-23/ty-article/.premium/000001a2-a4bc-da91-afeb-ecbf58d70000",
   "https://www.haaretz.co.il/opinions/caricatures/2026-12-24/ty-article-opinion/000001a2-a3d4-dba8-a5f6-afded8ce0000",
   "https://www.haaretz.co.il/opinions/editorial-articles/2026-12-24/ty-article-opinion/000001a2-a3fe-da91-afeb-ebffc26e0000",
-  "https://www.haaretz.co.il/news/dailynews/2026-12-24/ty-article-live/000001a2-a4ff-dba8-a5f6-adff99490000"
+  "https://www.haaretz.co.il/news/dailynews/2026-12-24/ty-article-live/000001a2-a4ff-dba8-a5f6-adff99490000",
+  "https://www.haaretz.co.il/gallery/art/2026-12-24/ty-article-magazine/000001a2-8eee-d329-a1a6-bfee5da00000",
+  "https://www.haaretz.co.il/gallery/music/classicalmusic/2026-12-24/ty-article/000001a2-9d17-de08-a7f6-bddfcdd50000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22037736",
@@ -20220,9 +20222,6 @@
   "https://www.wattan.net/ar/news/505034.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286668",
-  "https://alquds.com/ar/posts/286670",
-  "https://alquds.com/ar/community/5281",
   "https://alquds.com/ar/posts/286674",
   "https://alquds.com/ar/posts/286675",
   "https://alquds.com/ar/posts/286676",
@@ -23219,7 +23218,10 @@
   "https://alquds.com/ar/posts/531825",
   "https://alquds.com/ar/posts/531826",
   "https://alquds.com/ar/posts/531829",
-  "https://alquds.com/ar/posts/531830"
+  "https://alquds.com/ar/posts/531830",
+  "https://alquds.com/ar/community/5533",
+  "https://alquds.com/ar/community/5534",
+  "https://alquds.com/ar/posts/531832"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796731893",
@@ -26944,6 +26946,6 @@
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2
  }
 }
