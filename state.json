@@ -22568,7 +22568,6 @@
   "https://alquds.com/ar/posts/531384"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796645753",
   "https://www.aljazeera.net/?t=1796642292",
   "https://www.aljazeera.net/?t=1796665139",
   "https://www.aljazeera.net/?t=1796579422",
@@ -25567,7 +25566,8 @@
   "https://www.aljazeera.net/?t=1797974299",
   "https://www.aljazeera.net/?t=1797970885",
   "https://www.aljazeera.net/?t=1797934221",
-  "https://www.aljazeera.net/?t=1797971656"
+  "https://www.aljazeera.net/?t=1797971656",
+  "https://www.aljazeera.net/?t=1797974439"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -26270,8 +26270,5 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
