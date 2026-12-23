@@ -2200,7 +2200,8 @@
   "https://www.ynet.co.il/news/article/byuu7mfb7g",
   "https://www.ynet.co.il/news/article/bjl8y7kwml",
   "https://www.ynet.co.il/news/article/ryntbmtwxe",
-  "https://www.ynet.co.il/news/article/bkuuoxf117e"
+  "https://www.ynet.co.il/news/article/bkuuoxf117e",
+  "https://www.ynet.co.il/news/article/bkexi7ywql"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -3912,7 +3913,8 @@
   "https://www.timesofisrael.com/liveblog_entry/eu-moves-to-revive-ties-with-israel-citing-new-governments-policy-shifts/",
   "https://www.timesofisrael.com/liveblog_entry/israeli-strike-reported-in-lebanons-beqaa-valley-2/",
   "https://www.timesofisrael.com/liveblog_entry/idf-confirms-strike-on-underground-hezbollah-missile-plant-deep-inside-lebanon/",
-  "https://www.timesofisrael.com/liveblog_entry/report-israel-warned-beirut-it-could-resume-war-if-hezbollah-protests-threaten-to-overrun-regime/"
+  "https://www.timesofisrael.com/liveblog_entry/report-israel-warned-beirut-it-could-resume-war-if-hezbollah-protests-threaten-to-overrun-regime/",
+  "https://www.timesofisrael.com/liveblog_entry/finance-ministry-okays-nis-100-million-for-settlement-security-delayed-by-previous-government/"
  ],
  "maariv": [
   "1393456",
@@ -14280,7 +14282,10 @@
   "1001568665",
   "1001568671",
   "1001568557",
-  "1001568675"
+  "1001568675",
+  "1001568680",
+  "1001568555",
+  "1001568549"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -15885,7 +15890,8 @@
   "https://www.calcalist.co.il/conferences/article/bkpzreobmx",
   "https://www.calcalist.co.il/conferences/article/bjfdxhu11qg",
   "https://www.calcalist.co.il/conferences/article/ry0e4b00wxe",
-  "https://www.calcalist.co.il/conferences/article/sybwibdbmg"
+  "https://www.calcalist.co.il/conferences/article/sybwibdbmg",
+  "https://www.calcalist.co.il/article/byrwtxfzmg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19864,9 +19870,6 @@
   "https://www.wattan.net/ar/news/504987.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286323",
-  "https://alquds.com/ar/posts/286324",
-  "https://alquds.com/ar/posts/286325",
   "https://alquds.com/ar/posts/286326",
   "https://alquds.com/ar/posts/286327",
   "https://alquds.com/ar/posts/286332",
@@ -22863,12 +22866,12 @@
   "https://alquds.com/ar/posts/531559",
   "https://alquds.com/ar/posts/531561",
   "https://alquds.com/ar/posts/531562",
-  "https://alquds.com/ar/posts/531563"
+  "https://alquds.com/ar/posts/531563",
+  "https://alquds.com/ar/posts/531565",
+  "https://alquds.com/ar/posts/531566",
+  "https://alquds.com/ar/posts/531567"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796679936",
-  "https://www.aljazeera.net/?t=1796664863",
-  "https://www.aljazeera.net/?t=1796683315",
   "https://www.aljazeera.net/?t=1796634882",
   "https://www.aljazeera.net/?t=1796677546",
   "https://www.aljazeera.net/?t=1796659182",
@@ -25865,7 +25868,10 @@
   "https://www.aljazeera.net/?t=1798011163",
   "https://www.aljazeera.net/?t=1797937885",
   "https://www.aljazeera.net/?t=1798020079",
-  "https://www.aljazeera.net/?t=1798012624"
+  "https://www.aljazeera.net/?t=1798012624",
+  "https://www.aljazeera.net/?t=1798012931",
+  "https://www.aljazeera.net/?t=1797882876",
+  "https://www.aljazeera.net/?t=1798021996"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
