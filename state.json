@@ -5648,7 +5648,8 @@
   "1401580",
   "1401581",
   "1401606",
-  "1401607"
+  "1401607",
+  "1401620"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -13217,7 +13218,8 @@
   "https://www.jpost.com/israel-news/culture/article-919079",
   "https://www.jpost.com/israel-news/article-919084",
   "https://www.jpost.com/israel-news/article-919086",
-  "https://www.jpost.com/israel-news/defense-news/article-919088"
+  "https://www.jpost.com/israel-news/defense-news/article-919088",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919094"
  ],
  "globes": [
   "1001565252",
@@ -15795,7 +15797,9 @@
   "https://www.calcalist.co.il/local_news/article/sjmedey11qe",
   "https://www.calcalist.co.il/market/article/s1redltwqg",
   "https://www.calcalist.co.il/local_news/article/b1zznxk11qg",
-  "https://www.calcalist.co.il/calcalistech/article/r1vzw11twqx"
+  "https://www.calcalist.co.il/calcalistech/article/r1vzw11twqx",
+  "https://www.calcalist.co.il/local_news/article/skutxwfzql",
+  "https://www.calcalist.co.il/calcalistech/article/sjtw711fw7l"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -17034,7 +17038,8 @@
   "2026-12-23 08:47 בשל תקיפת נהג אוטובוס: ההסתדרות מאיימת להשבית את התחבורה הציבורית בחיפה",
   "2026-12-23 09:17 מחדשים את היחסים: האיחוד האירופי הודיע על שורת מחוות כלפי ישראל",
   "2026-12-23 09:32 המשטרה עצרה שני נהגים שהותקפו בחיפה בשני מקרים שונים",
-  "2026-12-23 10:06 חשד לעוקץ של מיליוני שקלים בירושלים: 18 חשודים נעצרו, בהם 3 עובדי עירייה בהווה ובעבר"
+  "2026-12-23 10:06 חשד לעוקץ של מיליוני שקלים בירושלים: 18 חשודים נעצרו, בהם 3 עובדי עירייה בהווה ובעבר",
+  "2026-12-23 10:19 גננת מבית שמש נעצרה בחשד להתעללות בפעוטות"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -19742,11 +19747,10 @@
   "https://www.wattan.net/ar/news/504961.html",
   "https://www.wattan.net/ar/news/504962.html",
   "https://www.wattan.net/ar/news/504963.html",
-  "https://www.wattan.net/ar/news/504964.html"
+  "https://www.wattan.net/ar/news/504964.html",
+  "https://www.wattan.net/ar/news/504965.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286239",
-  "https://alquds.com/ar/posts/286240",
   "https://alquds.com/ar/posts/286241",
   "https://alquds.com/ar/posts/286242",
   "https://alquds.com/ar/posts/286243",
@@ -22744,7 +22748,9 @@
   "https://alquds.com/ar/posts/531472",
   "https://alquds.com/ar/posts/531473",
   "https://alquds.com/ar/posts/531474",
-  "https://alquds.com/ar/posts/531478"
+  "https://alquds.com/ar/posts/531478",
+  "https://alquds.com/ar/community/5510",
+  "https://alquds.com/ar/posts/531479"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796670357",
@@ -26451,7 +26457,5 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2
- }
+ "_racha": {}
 }
