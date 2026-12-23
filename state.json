@@ -2248,7 +2248,9 @@
   "https://www.ynet.co.il/news/article/hkyrdsy11qe",
   "https://www.ynet.co.il/news/article/bkzeijtwqg",
   "https://www.ynet.co.il/news/article/h1mi6sf11qe",
-  "https://www.ynet.co.il/news/article/bje1142k11mg"
+  "https://www.ynet.co.il/news/article/bje1142k11mg",
+  "https://www.ynet.co.il/news/article/b1edw3twql",
+  "https://www.ynet.co.il/news/article/bytp00hkzml"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4005,7 +4007,8 @@
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-tells-uk-pm-burnham-that-hamas-must-disarm-pledges-to-end-west-bank-settler-violence/",
   "https://www.timesofisrael.com/liveblog_entry/greeting-eisenkot-witkoff-said-to-whisper-if-you-get-it-you-get-it-and-to-note-both-he-and-pm-lost-a-son/",
   "https://www.timesofisrael.com/liveblog_entry/14-arrested-for-blocking-roads-throwing-stones-at-cops-setting-trash-fires-police/",
-  "https://www.timesofisrael.com/liveblog_entry/un-appoints-senior-insider-catherine-pollard-as-caretaker-chief-after-deadlock/"
+  "https://www.timesofisrael.com/liveblog_entry/un-appoints-senior-insider-catherine-pollard-as-caretaker-chief-after-deadlock/",
+  "https://www.timesofisrael.com/liveblog_entry/report-us-officials-see-major-difference-between-netanyahu-eisenkot-on-gaza/"
  ],
  "maariv": [
   "1393456",
@@ -9587,9 +9590,6 @@
   "https://www.haaretz.co.il/news/law/2026-12-23/ty-article/.premium/000001a2-a48d-dcd0-adbf-bc9dfdd50000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22037089",
-  "https://www.israelhayom.co.il/tech/tech-news/article/22036923",
-  "https://www.israelhayom.co.il/food/recommendations/article/22028928",
   "https://www.israelhayom.co.il/tech/animals/article/22037255",
   "https://www.israelhayom.co.il/forreal/localy/article/22037236",
   "https://www.israelhayom.co.il/weather/article/22037206",
@@ -12586,7 +12586,10 @@
   "https://www.israelhayom.co.il/news/trending-online/article/22130544",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22130614",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22130635",
-  "https://www.israelhayom.co.il/news/local/article/22130621"
+  "https://www.israelhayom.co.il/news/local/article/22130621",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22130657",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22130650",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22130523"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -20196,7 +20199,6 @@
   "https://www.wattan.net/ar/news/505031.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286643",
   "https://alquds.com/ar/posts/286644",
   "https://alquds.com/ar/posts/286646",
   "https://alquds.com/ar/posts/286647",
@@ -23195,10 +23197,10 @@
   "https://alquds.com/ar/posts/531800",
   "https://alquds.com/ar/posts/531801",
   "https://alquds.com/ar/posts/531802",
-  "https://alquds.com/ar/posts/531803"
+  "https://alquds.com/ar/posts/531803",
+  "https://alquds.com/ar/posts/531806"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796733205",
   "https://www.aljazeera.net/?t=1796637544",
   "https://www.aljazeera.net/?t=1796722271",
   "https://www.aljazeera.net/?t=1796724417",
@@ -26197,7 +26199,8 @@
   "https://www.aljazeera.net/?t=1798054309",
   "https://www.aljazeera.net/?t=1798058678",
   "https://www.aljazeera.net/?t=1798053722",
-  "https://www.aljazeera.net/?t=1798053494"
+  "https://www.aljazeera.net/?t=1798053494",
+  "https://www.aljazeera.net/?t=1798052770"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -26919,6 +26922,6 @@
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2
  }
 }
