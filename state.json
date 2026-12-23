@@ -3964,7 +3964,8 @@
   "https://www.timesofisrael.com/liveblog_entry/greek-court-orders-ex-aide-of-pm-mitsotakis-detained-in-connection-with-israeli-founded-spyware-scandal/",
   "https://www.timesofisrael.com/liveblog_entry/israeli-airstrike-kills-man-in-gaza-reports-idf-yet-to-comment/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-lands-in-israel-following-meeting-with-trump-thanks-us-president-for-unwavering-support/",
-  "https://www.timesofisrael.com/liveblog_entry/knesset-speaker-urges-constitution-committee-to-push-judicial-reform-with-broad-consensus/"
+  "https://www.timesofisrael.com/liveblog_entry/knesset-speaker-urges-constitution-committee-to-push-judicial-reform-with-broad-consensus/",
+  "https://www.timesofisrael.com/liveblog_entry/israeli-forces-evacuate-illegal-outpost-in-west-banks-area-b-amid-riots-security-agencies/"
  ],
  "maariv": [
   "1393456",
@@ -16042,7 +16043,7 @@
   "https://www.calcalist.co.il/local_news/article/bkwmdwkwqe",
   "https://www.calcalist.co.il/calcalistech/article/r1fcj00yzmg"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -20072,11 +20073,10 @@
   "https://www.wattan.net/ar/news/505018.html",
   "https://www.wattan.net/ar/news/505019.html",
   "https://www.wattan.net/ar/news/505020.html",
-  "https://www.wattan.net/ar/news/505021.html"
+  "https://www.wattan.net/ar/news/505021.html",
+  "https://www.wattan.net/ar/news/505022.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286529",
-  "https://alquds.com/ar/posts/286532",
   "https://alquds.com/ar/posts/286533",
   "https://alquds.com/ar/posts/286534",
   "https://alquds.com/ar/posts/286535",
@@ -23074,7 +23074,9 @@
   "https://alquds.com/ar/posts/531696",
   "https://alquds.com/ar/community/5523",
   "https://alquds.com/ar/posts/531701",
-  "https://alquds.com/ar/posts/531702"
+  "https://alquds.com/ar/posts/531702",
+  "https://alquds.com/ar/posts/531703",
+  "https://alquds.com/ar/posts/531704"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796565971",
