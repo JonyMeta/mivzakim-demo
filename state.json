@@ -13171,7 +13171,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919068",
   "https://www.jpost.com/israel-news/article-919071",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919075",
-  "https://www.jpost.com/israel-news/culture/article-919077"
+  "https://www.jpost.com/israel-news/culture/article-919077",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919078"
  ],
  "globes": [
   "1001565252",
@@ -19636,10 +19637,11 @@
   "https://www.wattan.net/ar/news/504947.html",
   "https://www.wattan.net/ar/news/504948.html",
   "https://www.wattan.net/ar/news/504949.html",
-  "https://www.wattan.net/ar/news/504950.html"
+  "https://www.wattan.net/ar/news/504950.html",
+  "https://www.wattan.net/ar/news/504951.html",
+  "https://www.wattan.net/ar/news/504952.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286185",
   "https://alquds.com/ar/posts/286186",
   "https://alquds.com/ar/posts/286187",
   "https://alquds.com/ar/posts/286189",
@@ -22638,7 +22640,8 @@
   "https://alquds.com/ar/posts/531402",
   "https://alquds.com/ar/community/5501",
   "https://alquds.com/ar/community/5504",
-  "https://alquds.com/ar/posts/531423"
+  "https://alquds.com/ar/posts/531423",
+  "https://alquds.com/ar/posts/531424"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796669947",
@@ -26345,8 +26348,5 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
