@@ -2254,7 +2254,8 @@
   "https://www.ynet.co.il/news/article/sji00k2yzme",
   "https://www.ynet.co.il/news/article/sjxv6nyb7l",
   "https://www.ynet.co.il/news/article/hynewtkz7l",
-  "https://www.ynet.co.il/news/article/rkemypybml"
+  "https://www.ynet.co.il/news/article/rkemypybml",
+  "https://www.ynet.co.il/news/article/byau80k11mx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -16154,7 +16155,7 @@
   "https://www.calcalist.co.il/local_news/article/skxs25t11me",
   "https://www.calcalist.co.il/world_news/article/hkq4khy11qx"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -17421,7 +17422,8 @@
   "2026-12-23 21:35 מפגינים נגד הממשלה חוסמים את צומת נהריה",
   "2026-12-23 20:52 המפגש עם מנליס והודעות הוואטסאפ: פרטים חדשים מחקירת החשוד בתכנון רצח איזנקוט",
   "2026-12-23 22:19 נעצרו 14 חשודים שהציתו פחים ויידו אבנים לעבר שוטרים באופקים, שוטרת אחת נפצעה קל",
-  "2026-12-24 00:20 רוכבת אופנוע כבת 30 נהרגה בכביש 60 סמוך לעומר"
+  "2026-12-24 00:20 רוכבת אופנוע כבת 30 נהרגה בכביש 60 סמוך לעומר",
+  "2026-12-24 01:21 מד\"א: אדם נמצא ללא רוח חיים בבית בכפר סבא"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23224,8 +23226,6 @@
   "https://alquds.com/ar/community/5540"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796734103",
-  "https://www.aljazeera.net/?t=1796737005",
   "https://www.aljazeera.net/?t=1796642591",
   "https://www.aljazeera.net/?t=1796678780",
   "https://www.aljazeera.net/?t=1796726312",
@@ -26223,7 +26223,9 @@
   "https://www.aljazeera.net/?t=1797887687",
   "https://www.aljazeera.net/?t=1797969076",
   "https://www.aljazeera.net/?t=1798043226",
-  "https://www.aljazeera.net/?t=1798064938"
+  "https://www.aljazeera.net/?t=1798064938",
+  "https://www.aljazeera.net/?t=1798062345",
+  "https://www.aljazeera.net/?t=1798061297"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
