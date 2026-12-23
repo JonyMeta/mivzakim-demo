@@ -15807,7 +15807,8 @@
   "https://www.calcalist.co.il/calcalistech/article/sjtw711fw7l",
   "https://www.calcalist.co.il/local_news/article/rydqlnlbt11me",
   "https://www.calcalistech.com/ctechnews/article/rqdthp7q8",
-  "https://www.calcalist.co.il/shopping/article/xdx3swby3"
+  "https://www.calcalist.co.il/shopping/article/xdx3swby3",
+  "https://www.calcalist.co.il/article/b1tbuztw7x"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19763,10 +19764,6 @@
   "https://www.wattan.net/ar/news/504968.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286242",
-  "https://alquds.com/ar/posts/286243",
-  "https://alquds.com/ar/posts/286249",
-  "https://alquds.com/ar/posts/286250",
   "https://alquds.com/ar/posts/286251",
   "https://alquds.com/ar/posts/286252",
   "https://alquds.com/ar/posts/286254",
@@ -22762,7 +22759,11 @@
   "https://alquds.com/ar/posts/531478",
   "https://alquds.com/ar/community/5510",
   "https://alquds.com/ar/posts/531479",
-  "https://alquds.com/ar/posts/531490"
+  "https://alquds.com/ar/posts/531490",
+  "https://alquds.com/ar/posts/531491",
+  "https://alquds.com/ar/posts/531492",
+  "https://alquds.com/ar/posts/531494",
+  "https://alquds.com/ar/posts/531495"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796670357",
@@ -26469,5 +26470,7 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
