@@ -3990,7 +3990,8 @@
   "https://www.timesofisrael.com/liveblog_entry/icrc-strongly-condemns-drone-strike-on-kyiv-hq/",
   "https://www.timesofisrael.com/liveblog_entry/uae-investors-are-pulling-stake-in-trump-family-linked-crypto-firm/",
   "https://www.timesofisrael.com/liveblog_entry/trump-says-eisenkot-netanyahu-like-twins-when-it-comes-to-iran-report/",
-  "https://www.timesofisrael.com/liveblog_entry/eisenkot-holding-off-on-adding-raam-to-coalition-amid-anti-government-riots-report/"
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-holding-off-on-adding-raam-to-coalition-amid-anti-government-riots-report/",
+  "https://www.timesofisrael.com/liveblog_entry/police-set-to-send-2000-cops-to-highway-war-zone-for-expected-right-wing-protest-reports/"
  ],
  "maariv": [
   "1393456",
@@ -9567,9 +9568,6 @@
   "https://www.haaretz.co.il/news/world/middle-east/2026-12-23/ty-article/.premium/000001a2-a39f-df37-aff6-bbbf5b3e0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/22035390",
-  "https://www.israelhayom.co.il/forreal/localy/article/22035664",
-  "https://www.israelhayom.co.il/news/politics/article/22035856",
   "https://www.israelhayom.co.il/sport/offside/article/22036404",
   "https://www.israelhayom.co.il/food/food-news/article/22035952",
   "https://www.israelhayom.co.il/business/real-estate/article/22035741",
@@ -12566,7 +12564,10 @@
   "https://www.israelhayom.co.il/news/local/article/22129682",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22129773",
   "https://www.israelhayom.co.il/news/law/article/22129815",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22129767"
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22129767",
+  "https://www.israelhayom.co.il/news/defense/article/22129843",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22129942",
+  "https://www.israelhayom.co.il/news/geopolitics/article/22129938"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16105,7 +16106,7 @@
   "https://www.calcalist.co.il/style/article/hjbbgckbxe",
   "https://www.calcalist.co.il/calcalistech/article/hjetnqtzxl"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -26878,5 +26879,7 @@
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
