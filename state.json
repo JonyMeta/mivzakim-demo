@@ -2197,7 +2197,9 @@
   "https://www.ynet.co.il/news/article/sjkhzmfbmg",
   "https://www.ynet.co.il/news/article/hjxfsgfbxl",
   "https://www.ynet.co.il/news/article/byubfmkbme",
-  "https://www.ynet.co.il/news/article/byuu7mfb7g"
+  "https://www.ynet.co.il/news/article/byuu7mfb7g",
+  "https://www.ynet.co.il/news/article/bjl8y7kwml",
+  "https://www.ynet.co.il/news/article/ryntbmtwxe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5669,7 +5671,8 @@
   "1401663",
   "1401665",
   "1401667",
-  "1401670"
+  "1401670",
+  "1401674"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9389,7 +9392,9 @@
   "https://www.haaretz.co.il/nature/2026-12-23/ty-article/.premium/000001a2-a200-d43f-a1ae-a2ec8a960000",
   "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-23/ty-article/.highlight/000001a2-a225-df19-ade3-e63d77ea0000",
   "https://www.haaretz.co.il/gallery/music/classicalmusic/classicalmusic-review/2026-12-23/ty-article/.premium/000001a2-a1f8-da90-afb3-f3f945100000",
-  "https://www.haaretz.co.il/food/recipes/2026-12-23/ty-article-recipe/.premium/000001a2-9dd3-d1d0-a7b7-dddba91f0000"
+  "https://www.haaretz.co.il/food/recipes/2026-12-23/ty-article-recipe/.premium/000001a2-9dd3-d1d0-a7b7-dddba91f0000",
+  "https://www.haaretz.co.il/literature/tarbut-sifrot/2026-12-23/ty-article-magazine/.premium/000001a2-9f60-dba8-a5f6-bffa58de0000",
+  "https://www.haaretz.co.il/literature/chosen/2026-12-23/ty-article-magazine/.premium/000001a2-9f22-da91-afeb-ffbfb63e0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/forreal/localy/article/22030305",
@@ -13251,7 +13256,10 @@
   "https://www.jpost.com/israel-news/article-919091",
   "https://www.jpost.com/israel-news/crime-in-israel/article-919096",
   "https://www.jpost.com/israel-news/article-919103",
-  "https://www.jpost.com/israel-news/article-919107"
+  "https://www.jpost.com/israel-news/article-919107",
+  "https://www.jpost.com/israel-news/article-919112",
+  "https://www.jpost.com/israel-news/article-919113",
+  "https://www.jpost.com/israel-news/article-919114"
  ],
  "globes": [
   "1001565252",
@@ -15847,9 +15855,10 @@
   "https://www.calcalist.co.il/market/article/h1ve1zkzme",
   "https://www.calcalist.co.il/conferences/article/hjusflyzxe",
   "https://www.calcalistech.com/ctechnews/article/cb4687tpa",
-  "https://www.calcalist.co.il/local_news/article/rk0stzfbme"
+  "https://www.calcalist.co.il/local_news/article/rk0stzfbme",
+  "https://www.calcalist.co.il/article/s1m00e7fzme"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -19820,8 +19829,6 @@
   "https://www.wattan.net/ar/news/504983.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286313",
-  "https://alquds.com/ar/posts/286314",
   "https://alquds.com/ar/posts/286315",
   "https://alquds.com/ar/posts/286316",
   "https://alquds.com/ar/posts/286317",
@@ -22819,14 +22826,11 @@
   "https://alquds.com/ar/posts/531543",
   "https://alquds.com/ar/posts/531544",
   "https://alquds.com/ar/posts/531545",
-  "https://alquds.com/ar/posts/531546"
+  "https://alquds.com/ar/posts/531546",
+  "https://alquds.com/ar/posts/531547",
+  "https://alquds.com/ar/posts/531548"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796673035",
-  "https://www.aljazeera.net/?t=1796667471",
-  "https://www.aljazeera.net/?t=1796668748",
-  "https://www.aljazeera.net/?t=1796677221",
-  "https://www.aljazeera.net/?t=1796672944",
   "https://www.aljazeera.net/?t=1796679936",
   "https://www.aljazeera.net/?t=1796664863",
   "https://www.aljazeera.net/?t=1796683315",
@@ -25821,7 +25825,12 @@
   "https://www.aljazeera.net/?t=1798013032",
   "https://www.aljazeera.net/?t=1798019161",
   "https://www.aljazeera.net/?t=1798012007",
-  "https://www.aljazeera.net/?t=1797944290"
+  "https://www.aljazeera.net/?t=1797944290",
+  "https://www.aljazeera.net/?t=1798012414",
+  "https://www.aljazeera.net/?t=1798011163",
+  "https://www.aljazeera.net/?t=1797937885",
+  "https://www.aljazeera.net/?t=1798020079",
+  "https://www.aljazeera.net/?t=1798012624"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -26198,7 +26207,8 @@
   "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
   "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
   "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
-  "https://www.nytimes.com/2026/12/23/world/middleeast/syrias-rich-diversity-a-source-of-strength-or-strife.html"
+  "https://www.nytimes.com/2026/12/23/world/middleeast/syrias-rich-diversity-a-source-of-strength-or-strife.html",
+  "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
