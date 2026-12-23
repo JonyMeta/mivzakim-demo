@@ -3961,7 +3961,8 @@
   "https://www.timesofisrael.com/liveblog_entry/reports-settlers-torch-vehicle-in-southern-west-bank-no-reports-of-injuries/",
   "https://www.timesofisrael.com/liveblog_entry/greek-court-orders-ex-aide-of-pm-mitsotakis-detained-in-connection-with-israeli-founded-spyware-scandal/",
   "https://www.timesofisrael.com/liveblog_entry/israeli-airstrike-kills-man-in-gaza-reports-idf-yet-to-comment/",
-  "https://www.timesofisrael.com/liveblog_entry/eisenkot-lands-in-israel-following-meeting-with-trump-thanks-us-president-for-unwavering-support/"
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-lands-in-israel-following-meeting-with-trump-thanks-us-president-for-unwavering-support/",
+  "https://www.timesofisrael.com/liveblog_entry/knesset-speaker-urges-constitution-committee-to-push-judicial-reform-with-broad-consensus/"
  ],
  "maariv": [
   "1393456",
@@ -13391,7 +13392,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919151",
   "https://www.jpost.com/israel-news/crime-in-israel/article-919152",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919154",
-  "https://www.jpost.com/israel-news/article-919160"
+  "https://www.jpost.com/israel-news/article-919160",
+  "https://www.jpost.com/israel-news/defense-news/article-919156"
  ],
  "globes": [
   "1001565252",
@@ -16034,7 +16036,7 @@
   "https://www.calcalist.co.il/local_news/article/bkwmdwkwqe",
   "https://www.calcalist.co.il/calcalistech/article/r1fcj00yzmg"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -17287,7 +17289,8 @@
   "2026-12-23 17:13 היערכות רכבת ישראל להפגנות במוצ\"ש: הרכבות יוקדמו בשעה, יתוגברו, ויפעלו בשיטת \"מלא וסע\"",
   "2026-12-23 17:15 חפץ חשוד אותר ברכב שניסה לפרוץ את מעבר א-זעים בירושלים, שנחסם לתנועה; פקקי ענק במקום",
   "2026-12-23 17:40 איזנקוט לאחר הפגישה עם טראמפ: \"ישנם דברים חשובים בפגישה שלא פורסמו\"",
-  "2026-12-23 18:08 האירוע במעבר א-זעים: הוסר החשד להימצאות מטען, אין אירוע פח\"ע; הכביש נפתח לתנועה"
+  "2026-12-23 18:08 האירוע במעבר א-זעים: הוסר החשד להימצאות מטען, אין אירוע פח\"ע; הכביש נפתח לתנועה",
+  "2026-12-23 18:16 ההתפרעויות סמוך לסלפית ואריאל הלילה: 3 נעצרו, שוחררו והורחקו מאזורים ביו\"ש בצו אלוף"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -20062,10 +20065,10 @@
   "https://www.wattan.net/ar/news/505017.html",
   "https://www.wattan.net/ar/news/505018.html",
   "https://www.wattan.net/ar/news/505019.html",
-  "https://www.wattan.net/ar/news/505020.html"
+  "https://www.wattan.net/ar/news/505020.html",
+  "https://www.wattan.net/ar/news/505021.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5274",
   "https://alquds.com/ar/posts/286519",
   "https://alquds.com/ar/posts/286522",
   "https://alquds.com/ar/posts/286525",
@@ -23064,7 +23067,8 @@
   "https://alquds.com/ar/community/5521",
   "https://alquds.com/ar/posts/531691",
   "https://alquds.com/ar/posts/531692",
-  "https://alquds.com/ar/community/5522"
+  "https://alquds.com/ar/community/5522",
+  "https://alquds.com/ar/posts/531693"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796565971",
