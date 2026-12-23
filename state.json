@@ -3933,7 +3933,8 @@
   "https://www.timesofisrael.com/liveblog_entry/kiryat-ata-man-to-be-indicted-for-allegedly-threatening-to-kill-eisenkot/",
   "https://www.timesofisrael.com/liveblog_entry/coalition-lawmakers-hail-revival-of-eu-ties/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-to-make-straight-for-defense-ministry-after-landing/",
-  "https://www.timesofisrael.com/liveblog_entry/liberman-says-distant-foes-dont-have-immunity-from-strikes/"
+  "https://www.timesofisrael.com/liveblog_entry/liberman-says-distant-foes-dont-have-immunity-from-strikes/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-chief-tells-new-pilots-they-may-be-needed-for-action-soon-hinting-at-war-with-iran/"
  ],
  "maariv": [
   "1393456",
@@ -18259,7 +18260,8 @@
   "https://www.sadanews.ps/news/364294.html",
   "https://www.sadanews.ps/news/364319.html",
   "https://www.sadanews.ps/news/364323.html",
-  "https://www.sadanews.ps/quick-video/364327.html"
+  "https://www.sadanews.ps/quick-video/364327.html",
+  "https://www.sadanews.ps/business/364328.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -19942,8 +19944,6 @@
   "https://www.wattan.net/ar/news/505003.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286386",
-  "https://alquds.com/ar/posts/286387",
   "https://alquds.com/ar/posts/286390",
   "https://alquds.com/ar/posts/286396",
   "https://alquds.com/ar/community/5267",
@@ -22941,7 +22941,9 @@
   "https://alquds.com/ar/community/5514",
   "https://alquds.com/ar/posts/531602",
   "https://alquds.com/ar/posts/531603",
-  "https://alquds.com/ar/posts/531604"
+  "https://alquds.com/ar/posts/531604",
+  "https://alquds.com/ar/posts/531606",
+  "https://alquds.com/ar/posts/531607"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796711078",
@@ -26657,5 +26659,7 @@
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
