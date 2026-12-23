@@ -9397,8 +9397,6 @@
   "https://www.haaretz.co.il/literature/chosen/2026-12-23/ty-article-magazine/.premium/000001a2-9f22-da91-afeb-ffbfb63e0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/localy/article/22030305",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22033290",
   "https://www.israelhayom.co.il/culture/music/article/22033292",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22033361",
   "https://www.israelhayom.co.il/magazine/shishabat/article/22028559",
@@ -12396,7 +12394,9 @@
   "https://www.israelhayom.co.il/forreal/global/article/22124424",
   "https://www.israelhayom.co.il/business/article/22124629",
   "https://www.israelhayom.co.il/sport/other-sports/article/22123565",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22124615"
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22124615",
+  "https://www.israelhayom.co.il/food/food-news/article/22124698",
+  "https://www.israelhayom.co.il/news/defense/article/22125129"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15856,7 +15856,8 @@
   "https://www.calcalist.co.il/conferences/article/hjusflyzxe",
   "https://www.calcalistech.com/ctechnews/article/cb4687tpa",
   "https://www.calcalist.co.il/local_news/article/rk0stzfbme",
-  "https://www.calcalist.co.il/article/s1m00e7fzme"
+  "https://www.calcalist.co.il/article/s1m00e7fzme",
+  "https://www.calcalist.co.il/local_news/article/hjzvb7tzml"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19826,7 +19827,8 @@
   "https://www.wattan.net/ar/news/504975.html",
   "https://www.wattan.net/ar/news/504981.html",
   "https://www.wattan.net/ar/news/504982.html",
-  "https://www.wattan.net/ar/news/504983.html"
+  "https://www.wattan.net/ar/news/504983.html",
+  "https://www.wattan.net/ar/news/504984.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/286315",
