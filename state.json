@@ -2245,7 +2245,8 @@
   "https://www.ynet.co.il/news/article/B1EPKcKZQl",
   "https://www.ynet.co.il/news/article/hkb195k11xl",
   "https://www.ynet.co.il/news/article/rjhheifbme",
-  "https://www.ynet.co.il/news/article/hkyrdsy11qe"
+  "https://www.ynet.co.il/news/article/hkyrdsy11qe",
+  "https://www.ynet.co.il/news/article/bkzeijtwqg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -9576,11 +9577,6 @@
   "https://www.haaretz.co.il/news/politi/2026-12-23/ty-article/.premium/000001a2-a455-dba8-a5f6-addfc76f0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/business/real-estate/article/22036687",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22036228",
-  "https://www.israelhayom.co.il/tech/space/article/22036377",
-  "https://www.israelhayom.co.il/forreal/localy/article/22036653",
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22036720",
   "https://www.israelhayom.co.il/tech/research/article/22036855",
   "https://www.israelhayom.co.il/food/recipes/article/21906072",
   "https://www.israelhayom.co.il/business/consumers/article/22036201",
@@ -12575,7 +12571,12 @@
   "https://www.israelhayom.co.il/culture/radio/article/22130042",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22130074",
   "https://www.israelhayom.co.il/tech/tech-news/article/22130065",
-  "https://www.israelhayom.co.il/news/geopolitics/article/22129381"
+  "https://www.israelhayom.co.il/news/geopolitics/article/22129381",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22130244",
+  "https://www.israelhayom.co.il/culture/radio/article/22130116",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22130297",
+  "https://www.israelhayom.co.il/news/local/article/22130233",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22130079"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -20179,7 +20180,6 @@
   "https://www.wattan.net/ar/news/505029.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286619",
   "https://alquds.com/ar/posts/286621",
   "https://alquds.com/ar/posts/286620",
   "https://alquds.com/ar/posts/286622",
@@ -23178,7 +23178,8 @@
   "https://alquds.com/ar/posts/531777",
   "https://alquds.com/ar/posts/531778",
   "https://alquds.com/ar/posts/531779",
-  "https://alquds.com/ar/community/5526"
+  "https://alquds.com/ar/community/5526",
+  "https://alquds.com/ar/posts/531782"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796712635",
@@ -26901,5 +26902,7 @@
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
