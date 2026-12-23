@@ -20220,7 +20220,6 @@
   "https://www.wattan.net/ar/news/505034.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286665",
   "https://alquds.com/ar/posts/286668",
   "https://alquds.com/ar/posts/286670",
   "https://alquds.com/ar/community/5281",
@@ -23219,7 +23218,8 @@
   "https://alquds.com/ar/posts/531823",
   "https://alquds.com/ar/posts/531825",
   "https://alquds.com/ar/posts/531826",
-  "https://alquds.com/ar/posts/531829"
+  "https://alquds.com/ar/posts/531829",
+  "https://alquds.com/ar/posts/531830"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796714985",
@@ -26943,5 +26943,7 @@
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
