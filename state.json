@@ -9292,8 +9292,6 @@
   "https://www.haaretz.co.il/gallery/2026-12-23/ty-article/.premium/000001a2-a096-dec4-a3a3-bd9fa31f0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/films/article/22029664",
-  "https://www.israelhayom.co.il/lifestyle/wellness/article/22030146",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22030396",
   "https://www.israelhayom.co.il/news/crime/article/22030264",
   "https://www.israelhayom.co.il/news/law/article/22030428",
@@ -12291,7 +12289,9 @@
   "https://www.israelhayom.co.il/news/world-news/other/article/22122207",
   "https://www.israelhayom.co.il/news/world-news/other/article/22122215",
   "https://www.israelhayom.co.il/weather/article/22122223",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22122230"
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22122230",
+  "https://www.israelhayom.co.il/forreal/global/article/22122260",
+  "https://www.israelhayom.co.il/news/geopolitics/article/22121173"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16904,7 +16904,8 @@
   "2026-12-23 02:46 המחאה בכביש 4: המפגינים הבעירו מדורה על הכביש, הכביש עדיין חסום",
   "2026-12-23 03:13 שגריר ארה\"ב בישראל מייק האקבי: \"בין טראמפ לאיזנקוט נוצר קשר חם מאוד\"",
   "2026-12-23 03:42 מועצת השלום: טראמפ הבהיר בפגישה עם איזנקוט שחמאס חייב להתפרק מנשקו",
-  "2026-12-23 03:53 קלינט איסטווד, כוכב \"הארי המזוהם\" והבמאי זוכה האוסקר, הלך לעולמו בגיל 96"
+  "2026-12-23 03:53 קלינט איסטווד, כוכב \"הארי המזוהם\" והבמאי זוכה האוסקר, הלך לעולמו בגיל 96",
+  "2026-12-23 05:31 טראמפ: ג'רוד אייגן ימונה למנהל התקשורת של הבית הלבן בתחילת השנה החדשה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -19568,7 +19569,6 @@
   "https://www.wattan.net/ar/news/504943.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286161",
   "https://alquds.com/ar/posts/286163",
   "https://alquds.com/ar/posts/286164",
   "https://alquds.com/ar/posts/286165",
@@ -22567,7 +22567,8 @@
   "https://alquds.com/ar/posts/531383",
   "https://alquds.com/ar/posts/531384",
   "https://alquds.com/ar/posts/531385",
-  "https://alquds.com/ar/posts/531386"
+  "https://alquds.com/ar/posts/531386",
+  "https://alquds.com/ar/posts/531387"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796642292",
