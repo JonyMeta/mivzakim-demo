@@ -3882,7 +3882,8 @@
   "https://www.timesofisrael.com/liveblog_entry/trump-didnt-press-for-syria-pullback-at-meeting-eisenkot-says/",
   "https://www.timesofisrael.com/liveblog_entry/idf-will-disarm-hamas-by-force-if-board-of-peace-plans-fail-pm-says-he-told-trump/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-says-settler-violence-undermining-west-bank-security-didnt-discuss-issue-with-trump/",
-  "https://www.timesofisrael.com/liveblog_entry/large-christmas-tree-in-central-beirut-goes-up-in-flames/"
+  "https://www.timesofisrael.com/liveblog_entry/large-christmas-tree-in-central-beirut-goes-up-in-flames/",
+  "https://www.timesofisrael.com/liveblog_entry/hezbollah-backers-intensify-fiery-protests-across-beirut-clash-with-army/"
  ],
  "maariv": [
   "1393456",
@@ -15756,9 +15757,10 @@
   "https://www.calcalist.co.il/market/article/jdn04ur5t",
   "https://www.calcalist.co.il/local_news/article/hkheq000zmx",
   "https://www.calcalist.co.il/world_news/article/by6wijtb7g",
-  "https://www.calcalist.co.il/calcalistech/article/by6wijtb7g"
+  "https://www.calcalist.co.il/calcalistech/article/by6wijtb7g",
+  "https://www.calcalist.co.il/calcalistech/article/s1jffmdbxx"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -18039,7 +18041,10 @@
   "https://www.sadanews.ps/news/364140.html",
   "https://www.sadanews.ps/news/364144.html",
   "https://www.sadanews.ps/news/364148.html",
-  "https://www.sadanews.ps/news/364152.html"
+  "https://www.sadanews.ps/news/364152.html",
+  "https://www.sadanews.ps/news/364159.html",
+  "https://www.sadanews.ps/news/364153.html",
+  "https://www.sadanews.ps/articles/364158.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -19685,8 +19690,6 @@
   "https://www.wattan.net/ar/news/504957.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286200",
-  "https://alquds.com/ar/posts/286201",
   "https://alquds.com/ar/posts/286203",
   "https://alquds.com/ar/posts/286202",
   "https://alquds.com/ar/posts/286207",
@@ -22684,7 +22687,9 @@
   "https://alquds.com/ar/posts/531436",
   "https://alquds.com/ar/community/5505",
   "https://alquds.com/ar/posts/531437",
-  "https://alquds.com/ar/community/5508"
+  "https://alquds.com/ar/community/5508",
+  "https://alquds.com/ar/posts/531438",
+  "https://alquds.com/ar/community/5509"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796648973",
