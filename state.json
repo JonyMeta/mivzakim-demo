@@ -9605,7 +9605,6 @@
   "https://www.haaretz.co.il/news/dailynews/2026-12-24/ty-article-live/000001a2-a4ff-dba8-a5f6-adff99490000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/localy/article/22037638",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22037736",
   "https://www.israelhayom.co.il/tech/tech-news/article/22037380",
   "https://www.israelhayom.co.il/culture/tv/article/22037407",
@@ -12604,7 +12603,8 @@
   "https://www.israelhayom.co.il/horoscopes/aquarius/article/22040357",
   "https://www.israelhayom.co.il/horoscopes/pisces/article/22040358",
   "https://www.israelhayom.co.il/news/law/article/22130739",
-  "https://www.israelhayom.co.il/news/local/article/22130810"
+  "https://www.israelhayom.co.il/news/local/article/22130810",
+  "https://www.israelhayom.co.il/auto/world/article/22130778"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -26943,5 +26943,7 @@
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
