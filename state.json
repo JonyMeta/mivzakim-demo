@@ -2250,7 +2250,8 @@
   "https://www.ynet.co.il/news/article/h1mi6sf11qe",
   "https://www.ynet.co.il/news/article/bje1142k11mg",
   "https://www.ynet.co.il/news/article/b1edw3twql",
-  "https://www.ynet.co.il/news/article/bytp00hkzml"
+  "https://www.ynet.co.il/news/article/bytp00hkzml",
+  "https://www.ynet.co.il/news/article/sji00k2yzme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5803,7 +5804,8 @@
   "1401825",
   "1401831",
   "1401852",
-  "1401854"
+  "1401854",
+  "1401862"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -20196,11 +20198,10 @@
   "https://www.wattan.net/ar/news/505028.html",
   "https://www.wattan.net/ar/news/505029.html",
   "https://www.wattan.net/ar/news/505030.html",
-  "https://www.wattan.net/ar/news/505031.html"
+  "https://www.wattan.net/ar/news/505031.html",
+  "https://www.wattan.net/ar/news/505032.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286644",
-  "https://alquds.com/ar/posts/286646",
   "https://alquds.com/ar/posts/286647",
   "https://alquds.com/ar/posts/286648",
   "https://alquds.com/ar/posts/286649",
@@ -23198,7 +23199,9 @@
   "https://alquds.com/ar/posts/531801",
   "https://alquds.com/ar/posts/531802",
   "https://alquds.com/ar/posts/531803",
-  "https://alquds.com/ar/posts/531806"
+  "https://alquds.com/ar/posts/531806",
+  "https://alquds.com/ar/posts/531807",
+  "https://alquds.com/ar/posts/531808"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796637544",
@@ -26921,7 +26924,5 @@
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2
- }
+ "_racha": {}
 }
