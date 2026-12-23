@@ -3929,7 +3929,8 @@
   "https://www.timesofisrael.com/liveblog_entry/defense-ministry-director-baram-steps-down-after-two-years/",
   "https://www.timesofisrael.com/liveblog_entry/kiryat-ata-man-to-be-indicted-for-allegedly-threatening-to-kill-eisenkot/",
   "https://www.timesofisrael.com/liveblog_entry/coalition-lawmakers-hail-revival-of-eu-ties/",
-  "https://www.timesofisrael.com/liveblog_entry/eisenkot-to-make-straight-for-defense-ministry-after-landing/"
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-to-make-straight-for-defense-ministry-after-landing/",
+  "https://www.timesofisrael.com/liveblog_entry/liberman-says-distant-foes-dont-have-immunity-from-strikes/"
  ],
  "maariv": [
   "1393456",
@@ -9445,7 +9446,8 @@
   "https://www.haaretz.co.il/sport/other/2026-12-23/ty-article-magazine/.premium/000001a2-9fa7-d1d0-a7b7-dfbf665e0000",
   "https://www.haaretz.co.il/gallery/xword/2026-12-23/ty-article/000001a2-a2ba-dba8-a5f6-affa6e380000",
   "https://www.haaretz.co.il/news/world/america/2026-12-23/ty-article-magazine/.premium/000001a2-a2bb-dba8-a5f6-affb69db0000",
-  "https://www.haaretz.co.il/magazine/2026-12-23/ty-article-magazine/.highlight/000001a2-a200-d17c-a1b2-b7384c250000"
+  "https://www.haaretz.co.il/magazine/2026-12-23/ty-article-magazine/.highlight/000001a2-a200-d17c-a1b2-b7384c250000",
+  "https://www.haaretz.co.il/opinions/2026-12-23/ty-article-opinion/.premium/000001a2-a2d5-da91-afeb-eadf96c80000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/world-news/article/22033995",
@@ -15928,7 +15930,11 @@
   "https://www.calcalist.co.il/article/h1beks8zmx",
   "https://www.calcalist.co.il/local_news/article/syn8lnyw7x",
   "https://www.calcalist.co.il/local_news/article/s1n034tb7l",
-  "https://www.calcalist.co.il/calcalistech/article/rychgrtwqe"
+  "https://www.calcalist.co.il/calcalistech/article/rychgrtwqe",
+  "https://www.calcalist.co.il/local_news/article/bjqkfrtbql",
+  "https://www.calcalist.co.il/local_news/article/bjwrmsybml",
+  "https://www.calcalist.co.il/local_news/article/skskgstb7e",
+  "https://www.calcalist.co.il/local_news/article/hjxjigfz7x"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -18245,7 +18251,8 @@
   "https://www.sadanews.ps/business/364290.html",
   "https://www.sadanews.ps/news/364294.html",
   "https://www.sadanews.ps/news/364319.html",
-  "https://www.sadanews.ps/news/364323.html"
+  "https://www.sadanews.ps/news/364323.html",
+  "https://www.sadanews.ps/quick-video/364327.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -19928,9 +19935,6 @@
   "https://www.wattan.net/ar/news/505003.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286379",
-  "https://alquds.com/ar/posts/286381",
-  "https://alquds.com/ar/posts/286383",
   "https://alquds.com/ar/posts/286386",
   "https://alquds.com/ar/posts/286387",
   "https://alquds.com/ar/posts/286390",
@@ -22927,15 +22931,12 @@
   "https://alquds.com/ar/posts/531597",
   "https://alquds.com/ar/posts/531598",
   "https://alquds.com/ar/posts/531600",
-  "https://alquds.com/ar/community/5514"
+  "https://alquds.com/ar/community/5514",
+  "https://alquds.com/ar/posts/531602",
+  "https://alquds.com/ar/posts/531603",
+  "https://alquds.com/ar/posts/531604"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796637283",
-  "https://www.aljazeera.net/?t=1796704165",
-  "https://www.aljazeera.net/?t=1796657481",
-  "https://www.aljazeera.net/?t=1796706491",
-  "https://www.aljazeera.net/?t=1796705135",
-  "https://www.aljazeera.net/?t=1796665365",
   "https://www.aljazeera.net/?t=1796705129",
   "https://www.aljazeera.net/?t=1796708820",
   "https://www.aljazeera.net/?t=1796549237",
@@ -25929,7 +25930,13 @@
   "https://www.aljazeera.net/?t=1798014520",
   "https://www.aljazeera.net/?t=1798014611",
   "https://www.aljazeera.net/?t=1798014869",
-  "https://www.aljazeera.net/?t=1798014116"
+  "https://www.aljazeera.net/?t=1798014116",
+  "https://www.aljazeera.net/?t=1798027768",
+  "https://www.aljazeera.net/?t=1798028092",
+  "https://www.aljazeera.net/?t=1798024540",
+  "https://www.aljazeera.net/?t=1798029669",
+  "https://www.aljazeera.net/?t=1797767861",
+  "https://www.aljazeera.net/?t=1798018752"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
