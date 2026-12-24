@@ -2273,7 +2273,8 @@
   "https://www.ynet.co.il/news/article/sy7o4bc11xg",
   "https://www.ynet.co.il/news/article/hjwo8s511mx",
   "https://www.ynet.co.il/news/article/skpmur9b7x",
-  "https://www.ynet.co.il/news/article/r1qqkrcbmx"
+  "https://www.ynet.co.il/news/article/r1qqkrcbmx",
+  "https://www.ynet.co.il/news/article/syetjb5bme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -16267,7 +16268,10 @@
   "https://www.calcalistech.com/ctechnews/article/yjsyedqun",
   "https://www.calcalist.co.il/shopping/article/s1v1th9b7l",
   "https://www.calcalist.co.il/world_news/article/rktfxcl11qg",
-  "https://www.calcalist.co.il/local_news/article/b1zgth9wxg"
+  "https://www.calcalist.co.il/local_news/article/b1zgth9wxg",
+  "https://www.calcalist.co.il/shopping/article/skehjb5zql",
+  "https://www.calcalist.co.il/local_news/article/s1ee0hcz7x",
+  "https://www.calcalist.co.il/calcalistech/article/r15hhrqb7g"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -17543,7 +17547,8 @@
   "2026-12-24 07:27 אחרי שלוש שנות לחימה: צה\"ל ישנה את פריסת הכוחות ברצועת עזה",
   "2026-12-24 07:58 האישה הראשונה בתפקיד: קתרין פולארד מונתה למזכ\"לית הזמנית של האו\"ם",
   "2026-12-24 08:29 עבריין מין מורשע יואשם באונס בת 58 בחיפה - שבעה חודשים לאחר ששוחרר מהכלא",
-  "2026-12-24 09:14 צה\"ל חיסל מפקד פלוגה בחמאס שלקח חלק בחטיפת שלושה חיילים ב-7 באוקטובר"
+  "2026-12-24 09:14 צה\"ל חיסל מפקד פלוגה בחמאס שלקח חלק בחטיפת שלושה חיילים ב-7 באוקטובר",
+  "2026-12-24 09:32 אזרח סורי הואשם שסיפק כמויות גדולות של אמצעי לחימה לאיש קבע בצה\"ל"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -20372,7 +20377,6 @@
   "https://www.wattan.net/ar/news/505055.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286733",
   "https://alquds.com/ar/posts/286738",
   "https://alquds.com/ar/posts/286740",
   "https://alquds.com/ar/posts/286739",
@@ -23371,7 +23375,8 @@
   "https://alquds.com/ar/posts/531907",
   "https://alquds.com/ar/community/5551",
   "https://alquds.com/ar/community/5552",
-  "https://alquds.com/ar/posts/531911"
+  "https://alquds.com/ar/posts/531911",
+  "https://alquds.com/ar/posts/531912"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796745797",
