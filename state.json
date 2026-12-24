@@ -9671,11 +9671,6 @@
   "https://www.haaretz.co.il/gallery/cinema/cinemathoughts/2026-12-24/ty-article-magazine/.premium/000001a2-a23e-da91-afeb-eabf6ed80000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/tech/archaeology/article/22039163",
-  "https://www.israelhayom.co.il/news/local/article/22039365",
-  "https://www.israelhayom.co.il/news/local/article/22039575",
-  "https://www.israelhayom.co.il/forreal/localy/article/22039384",
-  "https://www.israelhayom.co.il/magazine/hashavua/article/22038541",
   "https://www.israelhayom.co.il/news/politics/article/22039590",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22039465",
   "https://www.israelhayom.co.il/business/article/22039233",
@@ -12670,7 +12665,12 @@
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22131487",
   "https://www.israelhayom.co.il/culture/music/article/22131504",
   "https://www.israelhayom.co.il/travel/aviation/article/22131477",
-  "https://www.israelhayom.co.il/sport/offside/article/22131459"
+  "https://www.israelhayom.co.il/sport/offside/article/22131459",
+  "https://www.israelhayom.co.il/news/world-news/other/article/22131375",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22131571",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22131648",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22131373",
+  "https://www.israelhayom.co.il/business/article/22131640"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -18652,7 +18652,8 @@
   "https://www.sadanews.ps/news/364500.html",
   "https://www.sadanews.ps/news/364504.html",
   "https://www.sadanews.ps/news/364522.html",
-  "https://www.sadanews.ps/news/364526.html"
+  "https://www.sadanews.ps/news/364526.html",
+  "https://www.sadanews.ps/news/364530.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -20382,7 +20383,6 @@
   "https://www.wattan.net/ar/news/505056.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286739",
   "https://alquds.com/ar/posts/286743",
   "https://alquds.com/ar/posts/286744",
   "https://alquds.com/ar/posts/286745",
@@ -23381,7 +23381,8 @@
   "https://alquds.com/ar/posts/531911",
   "https://alquds.com/ar/posts/531912",
   "https://alquds.com/ar/posts/531915",
-  "https://alquds.com/ar/posts/531916"
+  "https://alquds.com/ar/posts/531916",
+  "https://alquds.com/ar/community/5553"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796726855",
