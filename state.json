@@ -2309,7 +2309,8 @@
   "https://www.ynet.co.il/news/article/ryqtsoqbmx",
   "https://www.ynet.co.il/news/article/hkb00aj5z7g",
   "https://www.ynet.co.il/news/article/Hktd11n9ZXx",
-  "https://www.ynet.co.il/news/article/bkqrxjcwql"
+  "https://www.ynet.co.il/news/article/bkqrxjcwql",
+  "https://www.ynet.co.il/news/article/rkvwv3cwqg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4103,7 +4104,8 @@
   "https://www.timesofisrael.com/liveblog_entry/settlers-said-to-set-up-new-illegal-outpost-next-to-west-bank-village/",
   "https://www.timesofisrael.com/liveblog_entry/joint-list-mks-sound-alarm-ahead-of-planned-protest-outside-tibis-home/",
   "https://www.timesofisrael.com/liveblog_entry/right-wing-activists-indicate-protest-outside-arab-mks-home-is-a-hoax/",
-  "https://www.timesofisrael.com/liveblog_entry/zamir-says-troubling-and-ugly-wave-of-violence-against-arabs-has-no-place-in-society/"
+  "https://www.timesofisrael.com/liveblog_entry/zamir-says-troubling-and-ugly-wave-of-violence-against-arabs-has-no-place-in-society/",
+  "https://www.timesofisrael.com/liveblog_entry/shin-bet-iran-has-been-acting-covertly-to-instigate-violent-acts-in-israel-amid-protests/"
  ],
  "maariv": [
   "1393456",
@@ -16469,7 +16471,7 @@
   "https://www.calcalist.co.il/local_news/article/sy6ognqb7x",
   "https://www.calcalist.co.il/local_news/article/skkc1135bml"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -23652,7 +23654,6 @@
   "https://alquds.com/ar/posts/532115"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796754363",
   "https://www.aljazeera.net/?t=1796764472",
   "https://www.aljazeera.net/?t=1796765731",
   "https://www.aljazeera.net/?t=1796767101",
@@ -26651,7 +26652,8 @@
   "https://www.aljazeera.net/?t=1798103704",
   "https://www.aljazeera.net/?t=1798121445",
   "https://www.aljazeera.net/?t=1798112612",
-  "https://www.aljazeera.net/?t=1798121846"
+  "https://www.aljazeera.net/?t=1798121846",
+  "https://www.aljazeera.net/?t=1798114975"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -27388,7 +27390,5 @@
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/",
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2
- }
+ "_racha": {}
 }
