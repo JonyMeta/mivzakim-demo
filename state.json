@@ -4179,7 +4179,8 @@
   "https://www.timesofisrael.com/liveblog_entry/right-wing-protesters-block-multiple-roads-to-jerusalem-set-fires-and-throw-stones-at-cops/",
   "https://www.timesofisrael.com/liveblog_entry/liberman-shin-bet-warning-of-iranian-incitement-proves-netanyahu-and-revolutionary-guards-have-the-same-goal/",
   "https://www.timesofisrael.com/liveblog_entry/local-residents-block-entrance-to-taibeh-set-fire-amid-unfounded-fears-of-right-wing-rally/",
-  "https://www.timesofisrael.com/liveblog_entry/arab-bus-driver-says-he-wears-kippa-to-avoid-being-targeted-by-racist-rioters/"
+  "https://www.timesofisrael.com/liveblog_entry/arab-bus-driver-says-he-wears-kippa-to-avoid-being-targeted-by-racist-rioters/",
+  "https://www.timesofisrael.com/liveblog_entry/7-arrested-amid-anti-government-riot-in-jerusalem-including-man-with-brass-knuckles/"
  ],
  "maariv": [
   "1393456",
@@ -9907,9 +9908,6 @@
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-24/ty-article/000001a2-a979-df37-aff6-bbfb06540000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/tech/apps/article/22046355",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22046294",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22046468",
   "https://www.israelhayom.co.il/tech/space/article/22045972",
   "https://www.israelhayom.co.il/news/politics/article/22046440",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22046470",
@@ -12906,7 +12904,10 @@
   "https://www.israelhayom.co.il/sport/world-basketball/article/22137891",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22137086",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22138046",
-  "https://www.israelhayom.co.il/news/geopolitics/article/22138033"
+  "https://www.israelhayom.co.il/news/geopolitics/article/22138033",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22138080",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22138053",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22138132"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -20824,12 +20825,11 @@
   "https://www.wattan.net/ar/news/505116.html",
   "https://www.wattan.net/ar/news/505117.html",
   "https://www.wattan.net/ar/news/505118.html",
-  "https://www.wattan.net/ar/news/505119.html"
+  "https://www.wattan.net/ar/news/505119.html",
+  "https://www.wattan.net/ar/news/505120.html",
+  "https://www.wattan.net/ar/news/505121.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527664",
-  "https://alquds.com/ar/posts/527663",
-  "https://alquds.com/ar/posts/527665",
   "https://alquds.com/ar/posts/527672",
   "https://alquds.com/ar/posts/527673",
   "https://alquds.com/ar/posts/527675",
@@ -23826,7 +23826,10 @@
   "https://alquds.com/ar/posts/532206",
   "https://alquds.com/ar/posts/532208",
   "https://alquds.com/ar/posts/532209",
-  "https://alquds.com/ar/posts/532210"
+  "https://alquds.com/ar/posts/532210",
+  "https://alquds.com/ar/community/5574",
+  "https://alquds.com/ar/posts/532213",
+  "https://alquds.com/ar/posts/532214"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796804403",
