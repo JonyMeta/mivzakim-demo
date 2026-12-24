@@ -4096,7 +4096,8 @@
   "https://www.timesofisrael.com/liveblog_entry/report-suspects-in-settler-violence-now-attacking-arabs-at-protests-shin-bet-intel-indicates/",
   "https://www.timesofisrael.com/liveblog_entry/macron-says-he-asked-iranian-president-to-stop-hostile-actions-against-france/",
   "https://www.timesofisrael.com/liveblog_entry/lapid-speaks-with-counterparts-from-albania-ethiopia-montenegro-rwanda/",
-  "https://www.timesofisrael.com/liveblog_entry/settlers-said-to-set-up-new-illegal-outpost-next-to-west-bank-village/"
+  "https://www.timesofisrael.com/liveblog_entry/settlers-said-to-set-up-new-illegal-outpost-next-to-west-bank-village/",
+  "https://www.timesofisrael.com/liveblog_entry/joint-list-mks-sound-alarm-ahead-of-planned-protest-outside-tibis-home/"
  ],
  "maariv": [
   "1393456",
@@ -5936,7 +5937,8 @@
   "1402115",
   "1402132",
   "1402133",
-  "1402141"
+  "1402141",
+  "1402145"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9785,11 +9787,6 @@
   "https://www.haaretz.co.il/digital/podcast/2026-12-24/ty-article-podcast/000001a2-a7b5-df37-aff6-bfb767e10000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/22043584",
-  "https://www.israelhayom.co.il/food/restaurant-reviews/article/22040418",
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22041150",
-  "https://www.israelhayom.co.il/news/politics/article/22043650",
-  "https://www.israelhayom.co.il/culture/music/article/22037338",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22043655",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22043680",
   "https://www.israelhayom.co.il/sport/article/22043739",
@@ -12784,7 +12781,12 @@
   "https://www.israelhayom.co.il/magazine/hashavua/article/22128674",
   "https://www.israelhayom.co.il/news/politics/article/22135039",
   "https://www.israelhayom.co.il/forreal/localy/article/22135265",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22135307"
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22135307",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22134932",
+  "https://www.israelhayom.co.il/news/local/article/22135392",
+  "https://www.israelhayom.co.il/forreal/localy/article/22135288",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22135035",
+  "https://www.israelhayom.co.il/culture/films/article/22135217"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16453,7 +16455,7 @@
   "https://www.calcalist.co.il/local_news/article/ryimzj5bqe",
   "https://www.calcalist.co.il/local_news/article/byckojc11ml"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -17742,7 +17744,9 @@
   "2026-12-24 14:31 קבוצת עזריאלי על הסירוב לאפשר לנתניהו לנאום: \"יש לנו אחריות להוריד את גובה הלהבות\"",
   "2026-12-24 15:42 דובר המשטרה אריה דורון בתגובה לדברי השר גולן: \"באתי לעבוד. אני כאן כדי להישאר\"",
   "2026-12-24 16:00 שרת התחבורה הודיעה על כוונתה להחליף את יו\"ר רכבת ישראל",
-  "2026-12-24 16:25 סוריה: מכונית נפץ התפוצצה ליד מחסום של כוחות הביטחון הסורים בשכונת אל-מזה בדמשק"
+  "2026-12-24 16:25 סוריה: מכונית נפץ התפוצצה ליד מחסום של כוחות הביטחון הסורים בשכונת אל-מזה בדמשק",
+  "2026-12-24 16:25 סוריה: מכונית התפוצצה ליד מחסום של כוחות הביטחון הסורים בשכונת אל-מזה בדמשק",
+  "2026-12-24 16:30 דיווח קטרי: פצוע בפיצוץ המטען בדמשק"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -20623,9 +20627,6 @@
   "https://www.wattan.net/ar/news/505109.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527508",
-  "https://alquds.com/ar/posts/527518",
-  "https://alquds.com/ar/posts/527520",
   "https://alquds.com/ar/posts/527521",
   "https://alquds.com/ar/posts/527522",
   "https://alquds.com/ar/posts/527523",
@@ -23622,11 +23623,12 @@
   "https://alquds.com/ar/posts/532098",
   "https://alquds.com/ar/posts/532099",
   "https://alquds.com/ar/posts/532100",
-  "https://alquds.com/ar/posts/532101"
+  "https://alquds.com/ar/posts/532101",
+  "https://alquds.com/ar/posts/532103",
+  "https://alquds.com/ar/posts/532107",
+  "https://alquds.com/ar/posts/532108"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796757580",
-  "https://www.aljazeera.net/?t=1796748232",
   "https://www.aljazeera.net/?t=1796767828",
   "https://www.aljazeera.net/?t=1796754363",
   "https://www.aljazeera.net/?t=1796764472",
@@ -26624,7 +26626,9 @@
   "https://www.aljazeera.net/?t=1798104878",
   "https://www.aljazeera.net/?t=1798118244",
   "https://www.aljazeera.net/?t=1798119729",
-  "https://www.aljazeera.net/?t=1798103704"
+  "https://www.aljazeera.net/?t=1798103704",
+  "https://www.aljazeera.net/?t=1798121445",
+  "https://www.aljazeera.net/?t=1798112612"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
