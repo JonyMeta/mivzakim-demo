@@ -2282,7 +2282,8 @@
   "https://www.ynet.co.il/news/article/rk23ywqzqg",
   "https://www.ynet.co.il/news/article/hkbv4wqw7x",
   "https://www.ynet.co.il/news/article/bjl00tpc11mg",
-  "https://www.ynet.co.il/news/article/rycvqw5bmx"
+  "https://www.ynet.co.il/news/article/rycvqw5bmx",
+  "https://www.ynet.co.il/news/article/byc80wc11mx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -14649,7 +14650,8 @@
   "1001568832",
   "1001568744",
   "1001568781",
-  "1001568854"
+  "1001568854",
+  "1001568856"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -20463,8 +20465,6 @@
   "https://www.wattan.net/ar/news/505073.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5288",
-  "https://alquds.com/ar/posts/286791",
   "https://alquds.com/ar/posts/286792",
   "https://alquds.com/ar/posts/286793",
   "https://alquds.com/ar/posts/286795",
@@ -23462,10 +23462,11 @@
   "https://alquds.com/ar/posts/531964",
   "https://alquds.com/ar/posts/531966",
   "https://alquds.com/ar/posts/531967",
-  "https://alquds.com/ar/posts/531968"
+  "https://alquds.com/ar/posts/531968",
+  "https://alquds.com/ar/posts/531969",
+  "https://alquds.com/ar/posts/531970"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796748234",
   "https://www.aljazeera.net/?t=1796748021",
   "https://www.aljazeera.net/?t=1796737313",
   "https://www.aljazeera.net/?t=1796734230",
@@ -26464,7 +26465,8 @@
   "https://www.aljazeera.net/?t=1798095719",
   "https://www.aljazeera.net/?t=1798102481",
   "https://www.aljazeera.net/?t=1798098958",
-  "https://www.aljazeera.net/?t=1798097566"
+  "https://www.aljazeera.net/?t=1798097566",
+  "https://www.aljazeera.net/?t=1798092978"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -27198,7 +27200,5 @@
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/",
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
