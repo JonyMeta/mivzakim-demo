@@ -20670,7 +20670,6 @@
   "https://www.wattan.net/ar/news/505114.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527556",
   "https://alquds.com/ar/posts/527557",
   "https://alquds.com/ar/posts/527558",
   "https://alquds.com/ar/posts/527559",
@@ -23669,7 +23668,8 @@
   "https://alquds.com/ar/posts/532124",
   "https://alquds.com/ar/posts/532125",
   "https://alquds.com/ar/posts/532126",
-  "https://alquds.com/ar/posts/532127"
+  "https://alquds.com/ar/posts/532127",
+  "https://alquds.com/ar/posts/532128"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796770359",
@@ -27408,7 +27408,5 @@
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/",
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
