@@ -2324,7 +2324,8 @@
   "https://www.ynet.co.il/news/article/ry6fup5wqx",
   "https://www.ynet.co.il/news/article/hywbbtqzme",
   "https://www.ynet.co.il/news/article/s1b6vtcz7l",
-  "https://www.ynet.co.il/news/article/rj7n9aczmg"
+  "https://www.ynet.co.il/news/article/rj7n9aczmg",
+  "https://www.ynet.co.il/news/article/sk111jpc11qe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -9825,7 +9826,8 @@
   "https://www.haaretz.co.il/news/politics/2026-12-24/ty-article/000001a2-a8be-dba8-a5f6-adfe99840000",
   "https://www.haaretz.co.il/opinions/2026-12-24/ty-article-opinion/.premium/000001a2-a78d-da8c-a9e3-ffff9a840000",
   "https://www.haaretz.co.il/news/picofweek/2026-12-24/ty-article-magazine/.premium/000001a2-a835-da8c-a9e3-faffcc350000",
-  "https://www.haaretz.co.il/digital/daily/2026-12-24/ty-article/.premium/000001a2-a87a-dba8-a5f6-adfa34db0000"
+  "https://www.haaretz.co.il/digital/daily/2026-12-24/ty-article/.premium/000001a2-a87a-dba8-a5f6-adfa34db0000",
+  "https://www.haaretz.co.il/gallery/dance/review/2026-12-24/ty-article-review/.premium/000001a2-a880-d9ce-a9fa-eda360020000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/business/article/22044846",
@@ -20709,8 +20711,6 @@
   "https://www.wattan.net/ar/news/505114.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527607",
-  "https://alquds.com/ar/posts/527606",
   "https://alquds.com/ar/posts/527609",
   "https://alquds.com/ar/posts/527610",
   "https://alquds.com/ar/posts/527611",
@@ -23708,7 +23708,9 @@
   "https://alquds.com/ar/posts/532143",
   "https://alquds.com/ar/posts/532145",
   "https://alquds.com/ar/posts/532146",
-  "https://alquds.com/ar/posts/532147"
+  "https://alquds.com/ar/posts/532147",
+  "https://alquds.com/ar/posts/532148",
+  "https://alquds.com/ar/posts/532149"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796792011",
@@ -27448,5 +27450,7 @@
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/",
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
