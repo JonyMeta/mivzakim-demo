@@ -2296,7 +2296,8 @@
   "https://www.ynet.co.il/news/article/r1cpgyczml",
   "https://www.ynet.co.il/news/article/hj00p8y5b7x",
   "https://www.ynet.co.il/news/article/b1amcfc11qg",
-  "https://www.ynet.co.il/news/article/rj3j1ccbxg"
+  "https://www.ynet.co.il/news/article/rj3j1ccbxg",
+  "https://www.ynet.co.il/news/article/hj8kwqc11xe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -14706,7 +14707,8 @@
   "1001568725",
   "1001568866",
   "1001568863",
-  "1001568871"
+  "1001568871",
+  "1001568766"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -20563,8 +20565,6 @@
   "https://www.wattan.net/ar/news/505101.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286850",
-  "https://alquds.com/ar/community/5295",
   "https://alquds.com/ar/posts/286854",
   "https://alquds.com/ar/posts/286856",
   "https://alquds.com/ar/posts/286859",
@@ -23562,7 +23562,9 @@
   "https://alquds.com/ar/posts/532047",
   "https://alquds.com/ar/posts/532046",
   "https://alquds.com/ar/posts/532048",
-  "https://alquds.com/ar/posts/532049"
+  "https://alquds.com/ar/posts/532049",
+  "https://alquds.com/ar/posts/532051",
+  "https://alquds.com/ar/posts/532052"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?p=10224769",
@@ -27299,5 +27301,7 @@
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/",
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
