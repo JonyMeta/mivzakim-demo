@@ -2303,7 +2303,8 @@
   "https://www.ynet.co.il/news/article/byhcjiqbmx",
   "https://www.ynet.co.il/news/article/bkqp1sczxe",
   "https://www.ynet.co.il/news/article/sj1uri9bme",
-  "https://www.ynet.co.il/news/article/ry02uocbqg"
+  "https://www.ynet.co.il/news/article/ry02uocbqg",
+  "https://www.ynet.co.il/news/article/bywb00o5b7l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5931,7 +5932,8 @@
   "1402101",
   "1402113",
   "1402115",
-  "1402132"
+  "1402132",
+  "1402133"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9780,11 +9782,6 @@
   "https://www.haaretz.co.il/digital/podcast/2026-12-24/ty-article-podcast/000001a2-a7b5-df37-aff6-bfb767e10000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/tech/archaeology/article/22039170",
-  "https://www.israelhayom.co.il/culture/books/article/22033037",
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22041473",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22043429",
-  "https://www.israelhayom.co.il/magazine/hashavua/article/22042728",
   "https://www.israelhayom.co.il/news/politics/article/22043584",
   "https://www.israelhayom.co.il/food/restaurant-reviews/article/22040418",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22041150",
@@ -12779,7 +12776,12 @@
   "https://www.israelhayom.co.il/weather/article/22135052",
   "https://www.israelhayom.co.il/culture/tv/article/22135016",
   "https://www.israelhayom.co.il/culture/tv/article/22135059",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22135144"
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22135144",
+  "https://www.israelhayom.co.il/news/politics/article/22135260",
+  "https://www.israelhayom.co.il/magazine/hashavua/article/22128674",
+  "https://www.israelhayom.co.il/news/politics/article/22135039",
+  "https://www.israelhayom.co.il/forreal/localy/article/22135265",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22135307"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16445,7 +16447,8 @@
   "https://www.calcalist.co.il/local_news/article/sj5stk5wxl",
   "https://www.calcalist.co.il/local_news/article/r1liu59bxl",
   "https://www.calcalist.co.il/local_news/article/rkzkgoczxe",
-  "https://www.calcalist.co.il/local_news/article/ryimzj5bqe"
+  "https://www.calcalist.co.il/local_news/article/ryimzj5bqe",
+  "https://www.calcalist.co.il/local_news/article/byckojc11ml"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
@@ -17734,7 +17737,8 @@
   "2026-12-24 13:36 ההפגנות נגד הממשלה יחודשו הערב בעשרות מוקדים ברחבי הארץ",
   "2026-12-24 14:27 מנכ\"ל רכבת ישראל בפועל על תגבור הרכבות לקראת ההפגנות בשבת: נשמור על בטיחות הנוסעים",
   "2026-12-24 14:31 קבוצת עזריאלי על הסירוב לאפשר לנתניהו לנאום: \"יש לנו אחריות להוריד את גובה הלהבות\"",
-  "2026-12-24 15:42 דובר המשטרה אריה דורון בתגובה לדברי השר גולן: \"באתי לעבוד. אני כאן כדי להישאר\""
+  "2026-12-24 15:42 דובר המשטרה אריה דורון בתגובה לדברי השר גולן: \"באתי לעבוד. אני כאן כדי להישאר\"",
+  "2026-12-24 16:00 שרת התחבורה הודיעה על כוונתה להחליף את יו\"ר רכבת ישראל"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -20615,14 +20619,6 @@
   "https://www.wattan.net/ar/news/505109.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286899",
-  "https://alquds.com/ar/posts/286900",
-  "https://alquds.com/ar/posts/286904",
-  "https://alquds.com/ar/posts/286907",
-  "https://alquds.com/ar/posts/286909",
-  "https://alquds.com/ar/posts/286911",
-  "https://alquds.com/ar/posts/286912",
-  "https://alquds.com/ar/community/5305",
   "https://alquds.com/ar/community/5306",
   "https://alquds.com/ar/posts/286917",
   "https://alquds.com/ar/posts/286918",
@@ -23614,7 +23610,15 @@
   "https://alquds.com/ar/community/5559",
   "https://alquds.com/ar/community/5560",
   "https://alquds.com/ar/posts/532091",
-  "https://alquds.com/ar/posts/532092"
+  "https://alquds.com/ar/posts/532092",
+  "https://alquds.com/ar/community/5563",
+  "https://alquds.com/ar/community/5565",
+  "https://alquds.com/ar/community/5567",
+  "https://alquds.com/ar/community/5568",
+  "https://alquds.com/ar/community/5569",
+  "https://alquds.com/ar/posts/532094",
+  "https://alquds.com/ar/community/5566",
+  "https://alquds.com/ar/posts/532096"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796757580",
@@ -27352,8 +27356,5 @@
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/",
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
