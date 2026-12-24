@@ -2297,7 +2297,8 @@
   "https://www.ynet.co.il/news/article/hj00p8y5b7x",
   "https://www.ynet.co.il/news/article/b1amcfc11qg",
   "https://www.ynet.co.il/news/article/rj3j1ccbxg",
-  "https://www.ynet.co.il/news/article/hj8kwqc11xe"
+  "https://www.ynet.co.il/news/article/hj8kwqc11xe",
+  "https://www.ynet.co.il/news/article/byxth5qwme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -9760,12 +9761,6 @@
   "https://www.haaretz.co.il/gallery/media/2026-12-24/ty-article/000001a2-a818-d43f-a1ae-a8fccebf0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22043177",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22043267",
-  "https://www.israelhayom.co.il/culture/tv/article/22029120",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22043295",
-  "https://www.israelhayom.co.il/news/politics/article/22043325",
-  "https://www.israelhayom.co.il/news/politics/article/22042570",
   "https://www.israelhayom.co.il/news/politics/article/22043345",
   "https://www.israelhayom.co.il/news/politics/article/22043377",
   "https://www.israelhayom.co.il/magazine/hashavua/article/22042924",
@@ -12759,7 +12754,13 @@
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22134165",
   "https://www.israelhayom.co.il/news/politics/article/22134345",
   "https://www.israelhayom.co.il/lifestyle/fashion/article/22134373",
-  "https://www.israelhayom.co.il/business/article/22134552"
+  "https://www.israelhayom.co.il/business/article/22134552",
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22128767",
+  "https://www.israelhayom.co.il/news/world-news/other/article/22134493",
+  "https://www.israelhayom.co.il/business/article/22134627",
+  "https://www.israelhayom.co.il/sport/opinions-sport/article/22134283",
+  "https://www.israelhayom.co.il/business/consumers/article/22134638",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22134298"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16414,7 +16415,8 @@
   "https://www.calcalist.co.il/local_news/article/hy1o3t9w7g",
   "https://www.calcalist.co.il/real-estate/article/bjizv99b7l",
   "https://www.calcalist.co.il/market/article/lsou9jx4a",
-  "https://www.calcalist.co.il/local_news/article/sjeyrqczmx"
+  "https://www.calcalist.co.il/local_news/article/sjeyrqczmx",
+  "https://www.calcalist.co.il/local_news/article/sjzkt9cbml"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
