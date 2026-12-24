@@ -4204,7 +4204,8 @@
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-speaks-to-schumer-thanks-him-for-long-standing-support-of-israel/",
   "https://www.timesofisrael.com/liveblog_entry/barnea-hezbollah-was-ordering-more-beepers-than-we-could-produce/",
   "https://www.timesofisrael.com/liveblog_entry/13-arrested-at-right-wing-riot-in-jerusalem-as-protesters-attack-police-journalists/",
-  "https://www.timesofisrael.com/liveblog_entry/a-strike-in-iraq-hits-cars-belonging-to-iran-backed-kataeb-hezbollah/"
+  "https://www.timesofisrael.com/liveblog_entry/a-strike-in-iraq-hits-cars-belonging-to-iran-backed-kataeb-hezbollah/",
+  "https://www.timesofisrael.com/liveblog_entry/ex-spy-chief-reveals-mossad-passed-up-initial-chance-to-kill-haniyeh-in-2024-assasination/"
  ],
  "maariv": [
   "1393456",
@@ -13865,7 +13866,8 @@
   "https://www.jpost.com/israel-news/culture/article-919327",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919328",
   "https://www.jpost.com/israel-news/culture/article-919330",
-  "https://www.jpost.com/israel-news/article-919317"
+  "https://www.jpost.com/israel-news/article-919317",
+  "https://www.jpost.com/israel-news/article-919332"
  ],
  "globes": [
   "1001565252",
@@ -20869,7 +20871,6 @@
   "https://www.wattan.net/ar/news/505124.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527704",
   "https://alquds.com/ar/posts/527705",
   "https://alquds.com/ar/posts/527706",
   "https://alquds.com/ar/posts/527707",
@@ -23868,7 +23869,8 @@
   "https://alquds.com/ar/posts/532236",
   "https://alquds.com/ar/posts/532238",
   "https://alquds.com/ar/posts/532239",
-  "https://alquds.com/ar/posts/532243"
+  "https://alquds.com/ar/posts/532243",
+  "https://alquds.com/ar/posts/532245"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796809898",
@@ -27612,5 +27614,8 @@
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/",
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
