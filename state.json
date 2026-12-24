@@ -2314,7 +2314,8 @@
   "https://www.ynet.co.il/news/article/ryfvb2511ml",
   "https://www.ynet.co.il/news/article/BJzaI2cWXe",
   "https://www.ynet.co.il/news/article/r1gi83c11xx",
-  "https://www.ynet.co.il/news/article/h1xcu2qw7g"
+  "https://www.ynet.co.il/news/article/h1xcu2qw7g",
+  "https://www.ynet.co.il/news/article/rjq8jnqbqe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -13713,7 +13714,9 @@
   "https://www.jpost.com/israel-news/article-919283",
   "https://www.jpost.com/israel-news/article-919297",
   "https://www.jpost.com/israel-news/defense-news/article-919298",
-  "https://www.jpost.com/israel-news/article-919301"
+  "https://www.jpost.com/israel-news/article-919301",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919302",
+  "https://www.jpost.com/israel-news/article-919296"
  ],
  "globes": [
   "1001565252",
@@ -16478,9 +16481,10 @@
   "https://www.calcalist.co.il/local_news/article/byckojc11ml",
   "https://www.calcalist.co.il/local_news/article/sy6ognqb7x",
   "https://www.calcalist.co.il/local_news/article/skkc1135bml",
-  "https://www.calcalist.co.il/article/hkn60035zxl"
+  "https://www.calcalist.co.il/article/hkn60035zxl",
+  "https://www.calcalist.co.il/local_news/article/hji900hczxx"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -20666,11 +20670,6 @@
   "https://www.wattan.net/ar/news/505114.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527530",
-  "https://alquds.com/ar/posts/527531",
-  "https://alquds.com/ar/posts/527532",
-  "https://alquds.com/ar/posts/527554",
-  "https://alquds.com/ar/posts/527555",
   "https://alquds.com/ar/posts/527556",
   "https://alquds.com/ar/posts/527557",
   "https://alquds.com/ar/posts/527558",
@@ -23665,12 +23664,14 @@
   "https://alquds.com/ar/posts/532115",
   "https://alquds.com/ar/posts/532117",
   "https://alquds.com/ar/posts/532118",
-  "https://alquds.com/ar/posts/532121"
+  "https://alquds.com/ar/posts/532121",
+  "https://alquds.com/ar/posts/532123",
+  "https://alquds.com/ar/posts/532124",
+  "https://alquds.com/ar/posts/532125",
+  "https://alquds.com/ar/posts/532126",
+  "https://alquds.com/ar/posts/532127"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796768463",
-  "https://www.aljazeera.net/?t=1796760504",
-  "https://www.aljazeera.net/?t=1796757796",
   "https://www.aljazeera.net/?t=1796770359",
   "https://www.aljazeera.net/?t=1796661087",
   "https://www.aljazeera.net/?t=1796737303",
@@ -26667,7 +26668,10 @@
   "https://www.aljazeera.net/?t=1798114975",
   "https://www.aljazeera.net/?t=1798119135",
   "https://www.aljazeera.net/?t=1798120963",
-  "https://www.aljazeera.net/?t=1798111639"
+  "https://www.aljazeera.net/?t=1798111639",
+  "https://www.aljazeera.net/?t=1798106633",
+  "https://www.aljazeera.net/?t=1798120366",
+  "https://www.aljazeera.net/?t=1797841219"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -27404,5 +27408,7 @@
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/",
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
