@@ -2287,7 +2287,8 @@
   "https://www.ynet.co.il/news/article/hk6wnw5wxg",
   "https://www.ynet.co.il/news/article/skd00x005117e",
   "https://www.ynet.co.il/news/article/ry4yw009b7l",
-  "https://www.ynet.co.il/news/article/r1fcguqzqx"
+  "https://www.ynet.co.il/news/article/r1fcguqzqx",
+  "https://www.ynet.co.il/news/article/bjrzv00qzxx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4064,7 +4065,8 @@
   "https://www.timesofisrael.com/liveblog_entry/hezbollah-says-it-is-freezing-fiery-protests-for-christmas/",
   "https://www.timesofisrael.com/liveblog_entry/turkey-says-its-started-getting-rid-of-russian-s-400-defenses-ahead-of-bid-for-american-f-35-jets/",
   "https://www.timesofisrael.com/liveblog_entry/idf-west-bank-commander-says-hes-ashamed-over-failure-to-stop-settler-violence/",
-  "https://www.timesofisrael.com/liveblog_entry/minister-urges-tv-regulator-to-probe-incitement-on-airwaves-after-complaint/"
+  "https://www.timesofisrael.com/liveblog_entry/minister-urges-tv-regulator-to-probe-incitement-on-airwaves-after-complaint/",
+  "https://www.timesofisrael.com/liveblog_entry/slovenia-confirms-it-will-stay-off-eurovision-stage-this-time-due-to-money/"
  ],
  "maariv": [
   "1393456",
@@ -27224,5 +27226,8 @@
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/",
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
