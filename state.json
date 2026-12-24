@@ -2283,7 +2283,9 @@
   "https://www.ynet.co.il/news/article/hkbv4wqw7x",
   "https://www.ynet.co.il/news/article/bjl00tpc11mg",
   "https://www.ynet.co.il/news/article/rycvqw5bmx",
-  "https://www.ynet.co.il/news/article/byc80wc11mx"
+  "https://www.ynet.co.il/news/article/byc80wc11mx",
+  "https://www.ynet.co.il/news/article/hk6wnw5wxg",
+  "https://www.ynet.co.il/news/article/skd00x005117e"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -9713,10 +9715,6 @@
   "https://www.haaretz.co.il/magazine/the-edge/2026-12-24/ty-article/.highlight/000001a2-a755-d85a-abab-ffdfb9610000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/tv/article/22039709",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22040836",
-  "https://www.israelhayom.co.il/magazine/hashavua/article/22040618",
-  "https://www.israelhayom.co.il/business/consumers/article/22027626",
   "https://www.israelhayom.co.il/sport/offside/article/22040938",
   "https://www.israelhayom.co.il/news/municipal/article/22041008",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22040936",
@@ -12712,7 +12710,11 @@
   "https://www.israelhayom.co.il/news/politics/article/22132255",
   "https://www.israelhayom.co.il/sport/sports-economics/article/22132143",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22132531",
-  "https://www.israelhayom.co.il/forreal/localy/article/22132094"
+  "https://www.israelhayom.co.il/forreal/localy/article/22132094",
+  "https://www.israelhayom.co.il/news/local/article/22132622",
+  "https://www.israelhayom.co.il/food/recipes/article/22113106",
+  "https://www.israelhayom.co.il/you-may-find-interesting/article/22132382",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22132598"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13613,7 +13615,9 @@
   "https://www.jpost.com/israel-news/defense-news/article-919207",
   "https://www.jpost.com/israel-news/article-919217",
   "https://www.jpost.com/israel-news/article-919221",
-  "https://www.jpost.com/israel-news/defense-news/article-919226"
+  "https://www.jpost.com/israel-news/defense-news/article-919226",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919234",
+  "https://www.jpost.com/israel-news/article-919233"
  ],
  "globes": [
   "1001565252",
@@ -16337,7 +16341,7 @@
   "https://www.calcalist.co.il/calcalistech/article/hj11mzdq11me",
   "https://www.calcalist.co.il/market/article/byybovc11ml"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -20468,13 +20472,6 @@
   "https://www.wattan.net/ar/news/505073.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286798",
-  "https://alquds.com/ar/posts/286797",
-  "https://alquds.com/ar/posts/286796",
-  "https://alquds.com/ar/community/5289",
-  "https://alquds.com/ar/posts/286803",
-  "https://alquds.com/ar/posts/286809",
-  "https://alquds.com/ar/posts/286810",
   "https://alquds.com/ar/community/5290",
   "https://alquds.com/ar/posts/286811",
   "https://alquds.com/ar/posts/286813",
@@ -23467,7 +23464,14 @@
   "https://alquds.com/ar/posts/531970",
   "https://alquds.com/ar/posts/531972",
   "https://alquds.com/ar/posts/531973",
-  "https://alquds.com/ar/posts/531974"
+  "https://alquds.com/ar/posts/531974",
+  "https://alquds.com/ar/posts/531975",
+  "https://alquds.com/ar/community/5555",
+  "https://alquds.com/ar/posts/531979",
+  "https://alquds.com/ar/posts/531980",
+  "https://alquds.com/ar/posts/531981",
+  "https://alquds.com/ar/posts/531982",
+  "https://alquds.com/ar/posts/531983"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796748021",
@@ -27203,5 +27207,7 @@
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/",
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
