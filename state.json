@@ -4195,7 +4195,8 @@
   "https://www.timesofisrael.com/liveblog_entry/ex-mossad-chief-senior-iranian-and-hezbollah-officials-didnt-know-details-of-october-7-attacks/",
   "https://www.timesofisrael.com/liveblog_entry/lapid-speaks-to-schumer-says-he-plans-to-visit-us-in-coming-month/",
   "https://www.timesofisrael.com/liveblog_entry/ben-gvir-claims-jews-attacked-in-taibeh-police-deny-misleading-reports/",
-  "https://www.timesofisrael.com/liveblog_entry/barnea-i-forced-my-way-into-netanyahus-office-to-stop-oct-2023-strike-on-hezbollah-leadership/"
+  "https://www.timesofisrael.com/liveblog_entry/barnea-i-forced-my-way-into-netanyahus-office-to-stop-oct-2023-strike-on-hezbollah-leadership/",
+  "https://www.timesofisrael.com/liveblog_entry/iraq-says-tanker-attacks-have-caused-more-than-700-million-in-damage/"
  ],
  "maariv": [
   "1393456",
@@ -6055,7 +6056,8 @@
   "1402271",
   "1402274",
   "1402275",
-  "1402276"
+  "1402276",
+  "1402279"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9928,8 +9930,6 @@
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-24/ty-article/000001a2-a979-df37-aff6-bbfb06540000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/tech/tech-news/article/22046527",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22046607",
   "https://www.israelhayom.co.il/tech/space/article/22046588",
   "https://www.israelhayom.co.il/weather/article/22046603",
   "https://www.israelhayom.co.il/travel/aviation/article/22046671",
@@ -12927,7 +12927,9 @@
   "https://www.israelhayom.co.il/news/local/article/22138223",
   "https://www.israelhayom.co.il/news/local/article/22138225",
   "https://www.israelhayom.co.il/sport/other-sports/article/22137793",
-  "https://www.israelhayom.co.il/news/politics/article/22137515"
+  "https://www.israelhayom.co.il/news/politics/article/22137515",
+  "https://www.israelhayom.co.il/health/article/22138396",
+  "https://www.israelhayom.co.il/culture/books/article/22130082"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -20847,10 +20849,10 @@
   "https://www.wattan.net/ar/news/505118.html",
   "https://www.wattan.net/ar/news/505119.html",
   "https://www.wattan.net/ar/news/505120.html",
-  "https://www.wattan.net/ar/news/505121.html"
+  "https://www.wattan.net/ar/news/505121.html",
+  "https://www.wattan.net/ar/news/505122.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527685",
   "https://alquds.com/ar/posts/527686",
   "https://alquds.com/ar/posts/527687",
   "https://alquds.com/ar/posts/527690",
@@ -23849,7 +23851,8 @@
   "https://alquds.com/ar/posts/532224",
   "https://alquds.com/ar/posts/532225",
   "https://alquds.com/ar/posts/532226",
-  "https://alquds.com/ar/posts/532227"
+  "https://alquds.com/ar/posts/532227",
+  "https://alquds.com/ar/posts/532228"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796805714",
@@ -27592,7 +27595,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/",
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
