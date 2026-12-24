@@ -2308,7 +2308,8 @@
   "https://www.ynet.co.il/news/article/sk3hko9bxx",
   "https://www.ynet.co.il/news/article/ryqtsoqbmx",
   "https://www.ynet.co.il/news/article/hkb00aj5z7g",
-  "https://www.ynet.co.il/news/article/Hktd11n9ZXx"
+  "https://www.ynet.co.il/news/article/Hktd11n9ZXx",
+  "https://www.ynet.co.il/news/article/bkqrxjcwql"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4101,7 +4102,8 @@
   "https://www.timesofisrael.com/liveblog_entry/lapid-speaks-with-counterparts-from-albania-ethiopia-montenegro-rwanda/",
   "https://www.timesofisrael.com/liveblog_entry/settlers-said-to-set-up-new-illegal-outpost-next-to-west-bank-village/",
   "https://www.timesofisrael.com/liveblog_entry/joint-list-mks-sound-alarm-ahead-of-planned-protest-outside-tibis-home/",
-  "https://www.timesofisrael.com/liveblog_entry/right-wing-activists-indicate-protest-outside-arab-mks-home-is-a-hoax/"
+  "https://www.timesofisrael.com/liveblog_entry/right-wing-activists-indicate-protest-outside-arab-mks-home-is-a-hoax/",
+  "https://www.timesofisrael.com/liveblog_entry/zamir-says-troubling-and-ugly-wave-of-violence-against-arabs-has-no-place-in-society/"
  ],
  "maariv": [
   "1393456",
@@ -13699,7 +13701,9 @@
   "https://www.jpost.com/israel-news/article-919233",
   "https://www.jpost.com/israel-news/sports/article-919236",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919277",
-  "https://www.jpost.com/israel-news/article-919283"
+  "https://www.jpost.com/israel-news/article-919283",
+  "https://www.jpost.com/israel-news/article-919297",
+  "https://www.jpost.com/israel-news/defense-news/article-919298"
  ],
  "globes": [
   "1001565252",
@@ -16462,7 +16466,8 @@
   "https://www.calcalist.co.il/local_news/article/rkzkgoczxe",
   "https://www.calcalist.co.il/local_news/article/ryimzj5bqe",
   "https://www.calcalist.co.il/local_news/article/byckojc11ml",
-  "https://www.calcalist.co.il/local_news/article/sy6ognqb7x"
+  "https://www.calcalist.co.il/local_news/article/sy6ognqb7x",
+  "https://www.calcalist.co.il/local_news/article/skkc1135bml"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
@@ -27384,6 +27389,6 @@
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2
  }
 }
