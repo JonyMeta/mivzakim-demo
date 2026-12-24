@@ -13526,7 +13526,8 @@
   "https://www.jpost.com/israel-news/article-919191",
   "https://www.jpost.com/israel-news/article-919201",
   "https://www.jpost.com/israel-news/article-919196",
-  "https://www.jpost.com/israel-news/article-919203"
+  "https://www.jpost.com/israel-news/article-919203",
+  "https://www.jpost.com/israel-news/culture/article-919195"
  ],
  "globes": [
   "1001565252",
@@ -16201,7 +16202,8 @@
   "https://www.calcalist.co.il/shopping/article/bjg3lsfbxe",
   "https://www.calcalist.co.il/local_news/article/s111dvuywxx",
   "https://www.calcalist.co.il/local_news/article/hyatn00yzml",
-  "https://www.calcalist.co.il/real-estate/article/sjjkqstw7e"
+  "https://www.calcalist.co.il/real-estate/article/sjjkqstw7e",
+  "https://www.calcalist.co.il/style/article/sycyqyfzql"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -27005,5 +27007,7 @@
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
