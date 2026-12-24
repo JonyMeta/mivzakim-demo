@@ -2291,7 +2291,8 @@
   "https://www.ynet.co.il/news/article/bjrzv00qzxx",
   "https://www.ynet.co.il/news/article/sy400fu9z7g",
   "https://www.ynet.co.il/news/article/s1b6c009z7x",
-  "https://www.ynet.co.il/news/article/ry5ato9z7g"
+  "https://www.ynet.co.il/news/article/ry5ato9z7g",
+  "https://www.ynet.co.il/news/article/syjmyycb7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -14680,7 +14681,8 @@
   "1001568760",
   "1001568852",
   "1001568861",
-  "1001568859"
+  "1001568859",
+  "1001568862"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -16365,9 +16367,10 @@
   "https://www.calcalist.co.il/calcalistech/article/hy9fdp9zml",
   "https://www.calcalist.co.il/style/article/hk70n00cwxl",
   "https://www.calcalist.co.il/local_news/article/bjrrr00511xg",
-  "https://www.calcalist.co.il/market/article/rjpkpdq117g"
+  "https://www.calcalist.co.il/market/article/rjpkpdq117g",
+  "https://www.calcalist.co.il/local_news/article/r1iuho9z7l"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -20508,9 +20511,6 @@
   "https://www.wattan.net/ar/news/505084.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286823",
-  "https://alquds.com/ar/posts/286824",
-  "https://alquds.com/ar/posts/286825",
   "https://alquds.com/ar/community/5260",
   "https://alquds.com/ar/community/5291",
   "https://alquds.com/ar/posts/286826",
@@ -23507,7 +23507,10 @@
   "https://alquds.com/ar/posts/531991",
   "https://alquds.com/ar/posts/531992",
   "https://alquds.com/ar/posts/531993",
-  "https://alquds.com/ar/posts/531994"
+  "https://alquds.com/ar/posts/531994",
+  "https://alquds.com/ar/posts/532001",
+  "https://alquds.com/ar/posts/532002",
+  "https://alquds.com/ar/posts/532004"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796744050",
@@ -27244,5 +27247,7 @@
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/",
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
