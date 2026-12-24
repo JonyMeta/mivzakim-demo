@@ -4140,7 +4140,8 @@
   "https://www.timesofisrael.com/liveblog_entry/three-dead-as-syria-security-source-reports-car-bomb-in-damascus/",
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-continues-attacks-on-eisenkot-golan-as-he-presses-campaign-to-bring-down-government/",
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-likens-government-to-iran-north-korea-over-call-to-investigate-incitement-on-tv/",
-  "https://www.timesofisrael.com/liveblog_entry/kuwait-army-says-it-is-intercepting-hostile-drones/"
+  "https://www.timesofisrael.com/liveblog_entry/kuwait-army-says-it-is-intercepting-hostile-drones/",
+  "https://www.timesofisrael.com/liveblog_entry/police-condemn-photo-showing-border-police-officers-selfie-with-unconscious-palestinian-woman/"
  ],
  "maariv": [
   "1393456",
@@ -9843,7 +9844,8 @@
   "https://www.haaretz.co.il/digital/daily/2026-12-24/ty-article/.premium/000001a2-a87a-dba8-a5f6-adfa34db0000",
   "https://www.haaretz.co.il/gallery/dance/review/2026-12-24/ty-article-review/.premium/000001a2-a880-d9ce-a9fa-eda360020000",
   "https://www.haaretz.co.il/news/magazine/2026-12-24/ty-article-magazine/.premium/000001a2-a723-da91-afeb-efbff26b0000",
-  "https://www.haaretz.co.il/food/2026-12-24/ty-article-magazine/.premium/000001a2-3061-d445-a3ab-f6fb71150000"
+  "https://www.haaretz.co.il/food/2026-12-24/ty-article-magazine/.premium/000001a2-3061-d445-a3ab-f6fb71150000",
+  "https://www.haaretz.co.il/news/politi/2026-12-24/ty-article/000001a2-a8dd-da91-afeb-e8df004e0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/sport/offside/article/22045219",
@@ -20733,14 +20735,10 @@
   "https://www.wattan.net/ar/news/505111.html",
   "https://www.wattan.net/ar/news/505112.html",
   "https://www.wattan.net/ar/news/505113.html",
-  "https://www.wattan.net/ar/news/505114.html"
+  "https://www.wattan.net/ar/news/505114.html",
+  "https://www.wattan.net/ar/news/505115.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527621",
-  "https://alquds.com/ar/posts/527622",
-  "https://alquds.com/ar/posts/527623",
-  "https://alquds.com/ar/posts/527627",
-  "https://alquds.com/ar/posts/527628",
   "https://alquds.com/ar/posts/527630",
   "https://alquds.com/ar/posts/527631",
   "https://alquds.com/ar/posts/527632",
@@ -23735,7 +23733,12 @@
   "https://alquds.com/ar/posts/532159",
   "https://alquds.com/ar/posts/532163",
   "https://alquds.com/ar/posts/532164",
-  "https://alquds.com/ar/posts/532165"
+  "https://alquds.com/ar/posts/532165",
+  "https://alquds.com/ar/posts/532166",
+  "https://alquds.com/ar/posts/532167",
+  "https://alquds.com/ar/posts/532168",
+  "https://alquds.com/ar/posts/532169",
+  "https://alquds.com/ar/posts/532170"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796653993",
@@ -27475,7 +27478,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/",
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
