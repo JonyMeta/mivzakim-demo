@@ -5885,7 +5885,11 @@
   "1402001",
   "1402004",
   "1402015",
-  "1402029"
+  "1402029",
+  "1402030",
+  "1402033",
+  "1402034",
+  "1402037"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9716,7 +9720,8 @@
   "https://www.haaretz.co.il/magazine/famous/2026-12-24/ty-article/.premium/000001a2-a768-df37-aff6-bffac5b20000",
   "https://www.haaretz.co.il/news/world/europe/2026-12-24/ty-article/.premium/000001a2-a752-d85a-abab-ffdb73f40000",
   "https://www.haaretz.co.il/news/law/2026-12-24/ty-article/.highlight/000001a2-a73d-df37-aff6-bfbfc8b80000",
-  "https://www.haaretz.co.il/magazine/the-edge/2026-12-24/ty-article/.highlight/000001a2-a755-d85a-abab-ffdfb9610000"
+  "https://www.haaretz.co.il/magazine/the-edge/2026-12-24/ty-article/.highlight/000001a2-a755-d85a-abab-ffdfb9610000",
+  "https://www.haaretz.co.il/gallery/television/2026-12-24/ty-article-timeline/.premium/000001a2-a75f-d85a-abab-ffdff3570000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/sport/offside/article/22041284",
@@ -16344,7 +16349,8 @@
   "https://www.calcalist.co.il/shopping/article/rjgrtlqwql",
   "https://www.calcalist.co.il/calcalistech/article/hj11mzdq11me",
   "https://www.calcalist.co.il/market/article/byybovc11ml",
-  "https://www.calcalist.co.il/calcalistech/article/hy9fdp9zml"
+  "https://www.calcalist.co.il/calcalistech/article/hy9fdp9zml",
+  "https://www.calcalist.co.il/style/article/hk70n00cwxl"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -17627,7 +17633,8 @@
   "2026-12-24 10:33 מפקד אוגדת איו\"ש בבג\"ץ: אנחנו נכשלים בטיפול בפשיעה הלאומנית",
   "2026-12-24 10:33 מפקד אוגדת איו\"ש בבג\"ץ: \"אנחנו נכשלים בטיפול בפשיעה הלאומנית\"",
   "2026-12-24 11:13 דיווחים ברצועה: בניין מגורים הותקף בשכונת רימאל שבעיר עזה",
-  "2026-12-24 11:40 פועל כבן 30 נפצע קשה בעבודתו באזור התעשייה בחדרה"
+  "2026-12-24 11:40 פועל כבן 30 נפצע קשה בעבודתו באזור התעשייה בחדרה",
+  "2026-12-24 12:28 תיעדו את מטה המוסד ועקבו אחר עובדת במכון מחקר: בני זוג מלוד הורשעו בריגול עבור איראן"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -20478,7 +20485,8 @@
   "https://www.wattan.net/ar/news/505071.html",
   "https://www.wattan.net/ar/news/505073.html",
   "https://www.wattan.net/ar/news/505074.html",
-  "https://www.wattan.net/ar/news/505075.html"
+  "https://www.wattan.net/ar/news/505075.html",
+  "https://www.wattan.net/ar/news/505082.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/286817",
@@ -27216,7 +27224,5 @@
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/",
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
