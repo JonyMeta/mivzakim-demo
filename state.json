@@ -5892,7 +5892,9 @@
   "1402030",
   "1402033",
   "1402034",
-  "1402037"
+  "1402037",
+  "1402047",
+  "1402048"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9727,20 +9729,6 @@
   "https://www.haaretz.co.il/gallery/television/2026-12-24/ty-article-timeline/.premium/000001a2-a75f-d85a-abab-ffdff3570000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/offside/article/22041284",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22039874",
-  "https://www.israelhayom.co.il/sport/offside/article/22041506",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22037039",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22041653",
-  "https://www.israelhayom.co.il/magazine/hashavua/article/22041006",
-  "https://www.israelhayom.co.il/sport/other-sports/article/22041189",
-  "https://www.israelhayom.co.il/news/politics/article/22041584",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22041790",
-  "https://www.israelhayom.co.il/culture/tv/article/22041785",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22041813",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22041872",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22041683",
-  "https://www.israelhayom.co.il/magazine/hashavua/article/22037285",
   "https://www.israelhayom.co.il/lifestyle/beauty/article/22041934",
   "https://www.israelhayom.co.il/business/article/22041989",
   "https://www.israelhayom.co.il/magazine/hashavua/article/22041264",
@@ -12726,7 +12714,21 @@
   "https://www.israelhayom.co.il/sport/sports-economics/article/22132817",
   "https://www.israelhayom.co.il/news/local/article/22132927",
   "https://www.israelhayom.co.il/business/consumers/article/22132645",
-  "https://www.israelhayom.co.il/sport/article/22016094"
+  "https://www.israelhayom.co.il/sport/article/22016094",
+  "https://www.israelhayom.co.il/culture/films/article/22132093",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22132146",
+  "https://www.israelhayom.co.il/culture/books/article/22130300",
+  "https://www.israelhayom.co.il/magazine/hashavua/article/22129475",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22133022",
+  "https://www.israelhayom.co.il/news/local/article/22133034",
+  "https://www.israelhayom.co.il/magazine/hashavua/article/22132076",
+  "https://www.israelhayom.co.il/culture/music/article/22133121",
+  "https://www.israelhayom.co.il/business/real-estate/article/22133220",
+  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22133239",
+  "https://www.israelhayom.co.il/food/food-news/article/22132652",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22133128",
+  "https://www.israelhayom.co.il/sport/offside/article/22131357",
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22128141"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -20493,12 +20495,11 @@
   "https://www.wattan.net/ar/news/505073.html",
   "https://www.wattan.net/ar/news/505074.html",
   "https://www.wattan.net/ar/news/505075.html",
-  "https://www.wattan.net/ar/news/505082.html"
+  "https://www.wattan.net/ar/news/505082.html",
+  "https://www.wattan.net/ar/news/505083.html",
+  "https://www.wattan.net/ar/news/505084.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286819",
-  "https://alquds.com/ar/posts/286820",
-  "https://alquds.com/ar/posts/286821",
   "https://alquds.com/ar/posts/286822",
   "https://alquds.com/ar/posts/286823",
   "https://alquds.com/ar/posts/286824",
@@ -23495,7 +23496,10 @@
   "https://alquds.com/ar/posts/531987",
   "https://alquds.com/ar/posts/531988",
   "https://alquds.com/ar/posts/531989",
-  "https://alquds.com/ar/posts/531990"
+  "https://alquds.com/ar/posts/531990",
+  "https://alquds.com/ar/posts/531991",
+  "https://alquds.com/ar/posts/531992",
+  "https://alquds.com/ar/posts/531993"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796726995",
