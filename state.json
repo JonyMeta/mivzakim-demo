@@ -9616,7 +9616,6 @@
   "https://www.haaretz.co.il/gallery/music/classicalmusic/2026-12-24/ty-article/000001a2-9d17-de08-a7f6-bddfcdd50000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/law/article/22037816",
   "https://www.israelhayom.co.il/business/real-estate/article/22037896",
   "https://www.israelhayom.co.il/news/local/article/22037887",
   "https://www.israelhayom.co.il/business/real-estate/article/22037969",
@@ -12615,7 +12614,8 @@
   "https://www.israelhayom.co.il/opinions/article/22130854",
   "https://www.israelhayom.co.il/opinions/article/22130867",
   "https://www.israelhayom.co.il/news/world-news/article/22130874",
-  "https://www.israelhayom.co.il/business/consumers/article/22130900"
+  "https://www.israelhayom.co.il/business/consumers/article/22130900",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22130914"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -23235,7 +23235,6 @@
   "https://alquds.com/ar/posts/531849"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796735650",
   "https://www.aljazeera.net/?t=1796729188",
   "https://www.aljazeera.net/?t=1796734507",
   "https://www.aljazeera.net/?t=1796725379",
@@ -26234,7 +26233,8 @@
   "https://www.aljazeera.net/?t=1798066289",
   "https://www.aljazeera.net/?t=1798068680",
   "https://www.aljazeera.net/?t=1798065398",
-  "https://www.aljazeera.net/?t=1798069887"
+  "https://www.aljazeera.net/?t=1798069887",
+  "https://www.aljazeera.net/?t=1798069365"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -26959,5 +26959,7 @@
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
