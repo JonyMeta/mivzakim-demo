@@ -9690,7 +9690,9 @@
   "https://www.haaretz.co.il/gallery/galleryfriday/targeting/2026-12-24/ty-article-magazine/.highlight/000001a2-9913-d8db-a7f3-99f396da0000",
   "https://www.haaretz.co.il/blogs/hakirot/2026-12-24/ty-article-magazine/000001a2-97da-d51d-a9bf-bfdf150f0000",
   "https://www.haaretz.co.il/sport/other/2026-12-24/ty-article-magazine/.premium/000001a2-9e92-da91-afeb-fe9f8f890000",
-  "https://www.haaretz.co.il/news/politics/2026-12-24/ty-article/.premium/000001a2-a736-df37-aff6-bfb64f860000"
+  "https://www.haaretz.co.il/news/politics/2026-12-24/ty-article/.premium/000001a2-a736-df37-aff6-bfb64f860000",
+  "https://www.haaretz.co.il/gallery/galleryfriday/2026-12-24/ty-article-magazine/.highlight/000001a2-9cd4-d9ee-afe3-9cd508d70000",
+  "https://www.haaretz.co.il/science/archeology/2026-12-24/ty-article-magazine/.premium/000001a2-a2fa-da91-afeb-eaff67350000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/mumlazim/article/22040277",
@@ -16310,7 +16312,8 @@
   "https://www.calcalist.co.il/market/article/hjfoarcbxg",
   "https://www.calcalist.co.il/shopping/article/s1qiouc11ql",
   "https://www.calcalist.co.il/calcalistech/article/hkl6rl9zqg",
-  "https://www.calcalist.co.il/shopping/article/rjgrtlqwql"
+  "https://www.calcalist.co.il/shopping/article/rjgrtlqwql",
+  "https://www.calcalist.co.il/calcalistech/article/hj11mzdq11me"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -20432,7 +20435,10 @@
   "https://www.wattan.net/ar/news/505065.html",
   "https://www.wattan.net/ar/news/505066.html",
   "https://www.wattan.net/ar/news/505067.html",
-  "https://www.wattan.net/ar/news/505068.html"
+  "https://www.wattan.net/ar/news/505068.html",
+  "https://www.wattan.net/ar/news/505069.html",
+  "https://www.wattan.net/ar/news/505070.html",
+  "https://www.wattan.net/ar/news/505071.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/286781",
@@ -27169,6 +27175,7 @@
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2,
+  "Israel Hayom: no pude leer la fuente": 1
  }
 }
