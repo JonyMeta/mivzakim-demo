@@ -14669,7 +14669,9 @@
   "1001568744",
   "1001568781",
   "1001568854",
-  "1001568856"
+  "1001568856",
+  "1001568760",
+  "1001568852"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -16352,7 +16354,8 @@
   "https://www.calcalist.co.il/calcalistech/article/hj11mzdq11me",
   "https://www.calcalist.co.il/market/article/byybovc11ml",
   "https://www.calcalist.co.il/calcalistech/article/hy9fdp9zml",
-  "https://www.calcalist.co.il/style/article/hk70n00cwxl"
+  "https://www.calcalist.co.il/style/article/hk70n00cwxl",
+  "https://www.calcalist.co.il/local_news/article/bjrrr00511xg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -20491,8 +20494,6 @@
   "https://www.wattan.net/ar/news/505082.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286817",
-  "https://alquds.com/ar/posts/286818",
   "https://alquds.com/ar/posts/286819",
   "https://alquds.com/ar/posts/286820",
   "https://alquds.com/ar/posts/286821",
@@ -23490,7 +23491,9 @@
   "https://alquds.com/ar/posts/531985",
   "https://alquds.com/ar/posts/531986",
   "https://alquds.com/ar/posts/531987",
-  "https://alquds.com/ar/posts/531988"
+  "https://alquds.com/ar/posts/531988",
+  "https://alquds.com/ar/posts/531989",
+  "https://alquds.com/ar/posts/531990"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796726995",
@@ -27226,8 +27229,5 @@
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/",
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
