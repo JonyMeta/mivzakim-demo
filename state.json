@@ -4071,7 +4071,8 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-west-bank-commander-says-hes-ashamed-over-failure-to-stop-settler-violence/",
   "https://www.timesofisrael.com/liveblog_entry/minister-urges-tv-regulator-to-probe-incitement-on-airwaves-after-complaint/",
   "https://www.timesofisrael.com/liveblog_entry/slovenia-confirms-it-will-stay-off-eurovision-stage-this-time-due-to-money/",
-  "https://www.timesofisrael.com/liveblog_entry/lod-couple-convicted-of-spying-for-iran-record-jail-term-sought/"
+  "https://www.timesofisrael.com/liveblog_entry/lod-couple-convicted-of-spying-for-iran-record-jail-term-sought/",
+  "https://www.timesofisrael.com/liveblog_entry/cops-urged-to-block-right-wing-protesters-from-arab-mks-hometown/"
  ],
  "maariv": [
   "1393456",
@@ -9733,11 +9734,10 @@
   "https://www.haaretz.co.il/news/law/2026-12-24/ty-article/.highlight/000001a2-a73d-df37-aff6-bfbfc8b80000",
   "https://www.haaretz.co.il/magazine/the-edge/2026-12-24/ty-article/.highlight/000001a2-a755-d85a-abab-ffdfb9610000",
   "https://www.haaretz.co.il/gallery/television/2026-12-24/ty-article-timeline/.premium/000001a2-a75f-d85a-abab-ffdff3570000",
-  "https://www.haaretz.co.il/gallery/music/eurovision/2026-12-24/ty-article/000001a2-a7a2-df37-aff6-bfb211140000"
+  "https://www.haaretz.co.il/gallery/music/eurovision/2026-12-24/ty-article/000001a2-a7a2-df37-aff6-bfb211140000",
+  "https://www.haaretz.co.il/news/world/europe/2026-12-24/ty-article-magazine/.premium/000001a2-a786-dba8-a5f6-afde2a360000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/localy/article/22041960",
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22042150",
   "https://www.israelhayom.co.il/magazine/hashavua/article/22041177",
   "https://www.israelhayom.co.il/news/politics/article/22042227",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22042329",
@@ -12735,7 +12735,9 @@
   "https://www.israelhayom.co.il/news/politics/article/22133218",
   "https://www.israelhayom.co.il/lifestyle/fashion/article/22133268",
   "https://www.israelhayom.co.il/health/article/22133317",
-  "https://www.israelhayom.co.il/news/local/article/22133422"
+  "https://www.israelhayom.co.il/news/local/article/22133422",
+  "https://www.israelhayom.co.il/news/local/article/22133386",
+  "https://www.israelhayom.co.il/culture/tv/article/22133608"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16370,7 +16372,10 @@
   "https://www.calcalist.co.il/style/article/hk70n00cwxl",
   "https://www.calcalist.co.il/local_news/article/bjrrr00511xg",
   "https://www.calcalist.co.il/market/article/rjpkpdq117g",
-  "https://www.calcalist.co.il/local_news/article/r1iuho9z7l"
+  "https://www.calcalist.co.il/local_news/article/r1iuho9z7l",
+  "https://www.calcalist.co.il/local_news/article/bkw11kkqb7g",
+  "https://www.calcalist.co.il/local_news/article/bjvhlt5wql",
+  "https://www.calcalist.co.il/local_news/quiz/article/ryruunkz7x"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -20512,10 +20517,10 @@
   "https://www.wattan.net/ar/news/505083.html",
   "https://www.wattan.net/ar/news/505084.html",
   "https://www.wattan.net/ar/news/505085.html",
-  "https://www.wattan.net/ar/news/505086.html"
+  "https://www.wattan.net/ar/news/505086.html",
+  "https://www.wattan.net/ar/news/505089.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5291",
   "https://alquds.com/ar/posts/286826",
   "https://alquds.com/ar/posts/286827",
   "https://alquds.com/ar/posts/286828",
@@ -23514,7 +23519,8 @@
   "https://alquds.com/ar/posts/532001",
   "https://alquds.com/ar/posts/532002",
   "https://alquds.com/ar/posts/532004",
-  "https://alquds.com/ar/posts/532005"
+  "https://alquds.com/ar/posts/532005",
+  "https://alquds.com/ar/posts/532006"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796749262",
