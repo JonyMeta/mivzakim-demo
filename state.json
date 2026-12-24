@@ -2348,7 +2348,8 @@
   "https://www.ynet.co.il/news/article/byjlcjswql",
   "https://www.ynet.co.il/news/article/sygo5jozxe",
   "https://www.ynet.co.il/news/article/s18b3yiz7x",
-  "https://www.ynet.co.il/news/article/bjdh3ysb7x"
+  "https://www.ynet.co.il/news/article/bjdh3ysb7x",
+  "https://www.ynet.co.il/news/article/hklw1ejz7e"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -9886,8 +9887,6 @@
   "https://www.haaretz.co.il/news/weather/2026-12-24/ty-article/.premium/000001a2-a891-d966-a5ae-f8bbf6190000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22046015",
-  "https://www.israelhayom.co.il/forreal/localy/article/22045906",
   "https://www.israelhayom.co.il/news/geopolitics/article/22045950",
   "https://www.israelhayom.co.il/news/local/article/22046094",
   "https://www.israelhayom.co.il/tech/space/article/22045818",
@@ -12885,7 +12884,9 @@
   "https://www.israelhayom.co.il/news/politics/article/22137382",
   "https://www.israelhayom.co.il/magazine/shishabat/article/22133815",
   "https://www.israelhayom.co.il/travel/aviation/article/22137588",
-  "https://www.israelhayom.co.il/opinions/article/22137774"
+  "https://www.israelhayom.co.il/opinions/article/22137774",
+  "https://www.israelhayom.co.il/culture/tv/article/22137812",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22137852"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -23803,8 +23804,6 @@
   "https://alquds.com/ar/posts/532192"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796777117",
-  "https://www.aljazeera.net/?t=1796645455",
   "https://www.aljazeera.net/?t=1796749753",
   "https://www.aljazeera.net/?t=1796801444",
   "https://www.aljazeera.net/?t=1796804881",
@@ -26802,7 +26801,9 @@
   "https://www.aljazeera.net/?t=1798129369",
   "https://www.aljazeera.net/?t=1798138095",
   "https://www.aljazeera.net/?t=1796744981",
-  "https://www.aljazeera.net/?t=1798127595"
+  "https://www.aljazeera.net/?t=1798127595",
+  "https://www.aljazeera.net/?t=1798125041",
+  "https://www.aljazeera.net/?t=1798134185"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -27541,5 +27542,7 @@
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/",
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
