@@ -14616,7 +14616,9 @@
   "1001568813",
   "1001568812",
   "1001568815",
-  "1001568828"
+  "1001568828",
+  "1001568826",
+  "1001568702"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -16292,9 +16294,10 @@
   "https://www.calcalist.co.il/article/bkh1sscwme",
   "https://www.calcalist.co.il/local_news/article/hjceyu5wqx",
   "https://www.calcalist.co.il/local_news/article/sjzqxucwmg",
-  "https://www.calcalist.co.il/market/article/hjfoarcbxg"
+  "https://www.calcalist.co.il/market/article/hjfoarcbxg",
+  "https://www.calcalist.co.il/shopping/article/s1qiouc11ql"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -18673,7 +18676,8 @@
   "https://www.sadanews.ps/news/364504.html",
   "https://www.sadanews.ps/news/364522.html",
   "https://www.sadanews.ps/news/364526.html",
-  "https://www.sadanews.ps/news/364530.html"
+  "https://www.sadanews.ps/news/364530.html",
+  "https://www.sadanews.ps/news/364534.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
