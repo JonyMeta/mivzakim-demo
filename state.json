@@ -2306,7 +2306,9 @@
   "https://www.ynet.co.il/news/article/ry02uocbqg",
   "https://www.ynet.co.il/news/article/bywb00o5b7l",
   "https://www.ynet.co.il/news/article/sk3hko9bxx",
-  "https://www.ynet.co.il/news/article/ryqtsoqbmx"
+  "https://www.ynet.co.il/news/article/ryqtsoqbmx",
+  "https://www.ynet.co.il/news/article/hkb00aj5z7g",
+  "https://www.ynet.co.il/news/article/Hktd11n9ZXx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -17755,7 +17757,8 @@
   "2026-12-24 16:30 דיווח קטרי: פצוע בפיצוץ המטען בדמשק",
   "2026-12-24 16:36 לפיד למשלחת כתבים ממרוקו: כוח הייצוב הבין-לאומי בעזה צפוי להתחיל לפעול תוך שלושה חודשים",
   "2026-12-24 16:42 שני הרוגים ומספר פצועים בפיצוץ הרכב בדמשק, הרשויות בסוריה חוקרות את נסיבות המקרה",
-  "2026-12-24 16:44 הרמטכ\"ל אייל זמיר: \"אין מקום לשנאה והסתה כלפי מיעוטים שאינם יהודים\""
+  "2026-12-24 16:44 הרמטכ\"ל אייל זמיר: \"אין מקום לשנאה והסתה כלפי מיעוטים שאינם יהודים\"",
+  "2026-12-24 16:51 שב\"כ מזהיר: \"איראן פועלת בחשאי להניע ישראלים לפעולות אלימות בחסות מחאה לגיטימית\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -20636,10 +20639,10 @@
   "https://www.wattan.net/ar/news/505108.html",
   "https://www.wattan.net/ar/news/505109.html",
   "https://www.wattan.net/ar/news/505111.html",
-  "https://www.wattan.net/ar/news/505112.html"
+  "https://www.wattan.net/ar/news/505112.html",
+  "https://www.wattan.net/ar/news/505113.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527526",
   "https://alquds.com/ar/posts/527527",
   "https://alquds.com/ar/community/5307",
   "https://alquds.com/ar/community/5308",
@@ -23638,7 +23641,8 @@
   "https://alquds.com/ar/posts/532109",
   "https://alquds.com/ar/posts/532110",
   "https://alquds.com/ar/posts/532111",
-  "https://alquds.com/ar/posts/532112"
+  "https://alquds.com/ar/posts/532112",
+  "https://alquds.com/ar/posts/532114"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796754363",
@@ -27377,5 +27381,7 @@
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/",
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
