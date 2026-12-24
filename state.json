@@ -2298,7 +2298,8 @@
   "https://www.ynet.co.il/news/article/b1amcfc11qg",
   "https://www.ynet.co.il/news/article/rj3j1ccbxg",
   "https://www.ynet.co.il/news/article/hj8kwqc11xe",
-  "https://www.ynet.co.il/news/article/byxth5qwme"
+  "https://www.ynet.co.il/news/article/byxth5qwme",
+  "https://www.ynet.co.il/news/article/byx0jq511me"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4082,7 +4083,9 @@
   "https://www.timesofisrael.com/liveblog_entry/azrieli-ceo-defends-decision-to-bar-netanyahu-from-balcony-for-speech/",
   "https://www.timesofisrael.com/liveblog_entry/man-reportedly-charged-over-threats-to-kill-eisenkot/",
   "https://www.timesofisrael.com/liveblog_entry/spain-arrests-four-accused-of-funneling-money-to-hamas-via-aid-group/",
-  "https://www.timesofisrael.com/liveblog_entry/indian-leader-modi-meets-hero-flydubai-captain/"
+  "https://www.timesofisrael.com/liveblog_entry/indian-leader-modi-meets-hero-flydubai-captain/",
+  "https://www.timesofisrael.com/liveblog_entry/person-hospitalized-in-israel-for-possible-ebola-after-trip-to-dr-congo/",
+  "https://www.timesofisrael.com/liveblog_entry/israel-bakes-under-record-setting-late-december-heat/"
  ],
  "maariv": [
   "1393456",
@@ -16417,7 +16420,12 @@
   "https://www.calcalist.co.il/real-estate/article/bjizv99b7l",
   "https://www.calcalist.co.il/market/article/lsou9jx4a",
   "https://www.calcalist.co.il/local_news/article/sjeyrqczmx",
-  "https://www.calcalist.co.il/local_news/article/sjzkt9cbml"
+  "https://www.calcalist.co.il/local_news/article/sjzkt9cbml",
+  "https://www.calcalist.co.il/real-estate/article/hjpgtc511ql",
+  "https://www.calcalist.co.il/local_news/article/sjqipq911qe",
+  "https://www.calcalist.co.il/local_news/article/sj5stk5wxl",
+  "https://www.calcalist.co.il/local_news/article/r1liu59bxl",
+  "https://www.calcalist.co.il/local_news/article/rkzkgoczxe"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -20578,10 +20586,10 @@
   "https://www.wattan.net/ar/news/505099.html",
   "https://www.wattan.net/ar/news/505100.html",
   "https://www.wattan.net/ar/news/505101.html",
-  "https://www.wattan.net/ar/news/505102.html"
+  "https://www.wattan.net/ar/news/505102.html",
+  "https://www.wattan.net/ar/news/505108.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5300",
   "https://alquds.com/ar/posts/286875",
   "https://alquds.com/ar/posts/286876",
   "https://alquds.com/ar/community/5302",
@@ -23580,7 +23588,8 @@
   "https://alquds.com/ar/posts/532068",
   "https://alquds.com/ar/posts/532067",
   "https://alquds.com/ar/posts/532069",
-  "https://alquds.com/ar/posts/532071"
+  "https://alquds.com/ar/posts/532071",
+  "https://alquds.com/ar/posts/532072"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796758057",
@@ -27318,5 +27327,7 @@
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/",
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
