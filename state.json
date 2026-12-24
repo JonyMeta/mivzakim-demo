@@ -2352,7 +2352,9 @@
   "https://www.ynet.co.il/news/article/hklw1ejz7e",
   "https://www.ynet.co.il/news/article/s11klxjbql",
   "https://www.ynet.co.il/news/article/h1wyxxowxx",
-  "https://www.ynet.co.il/news/article/rydewgjz7l"
+  "https://www.ynet.co.il/news/article/rydewgjz7l",
+  "https://www.ynet.co.il/news/article/hktzfljwmg",
+  "https://www.ynet.co.il/news/article/byyumgj11ql"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4168,7 +4170,8 @@
   "https://www.timesofisrael.com/liveblog_entry/report-china-interested-in-taking-part-in-gazas-reconstruction/",
   "https://www.timesofisrael.com/liveblog_entry/acre-resident-arrested-for-threatening-mk-yonatan-shalev/",
   "https://www.timesofisrael.com/liveblog_entry/latin-patriarch-of-jerusalem-feted-by-israeli-officials-as-he-travels-to-bethlehem-for-christmas/",
-  "https://www.timesofisrael.com/liveblog_entry/eisenkot-holds-phone-call-with-incoming-us-house-speaker-hakeem-jeffries/"
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-holds-phone-call-with-incoming-us-house-speaker-hakeem-jeffries/",
+  "https://www.timesofisrael.com/liveblog_entry/right-wing-protesters-block-multiple-roads-to-jerusalem-set-fires-and-throw-stones-at-cops/"
  ],
  "maariv": [
   "1393456",
@@ -9888,12 +9891,10 @@
   "https://www.haaretz.co.il/opinions/letters/2026-12-24/ty-article-opinion/.premium/000001a2-a88a-da91-afeb-e89f1a5e0000",
   "https://www.haaretz.co.il/opinions/letters/2026-12-24/ty-article-opinion/.premium/000001a2-a898-df37-aff6-bbba3e600000",
   "https://www.haaretz.co.il/opinions/2026-12-24/ty-article-opinion/.highlight/000001a2-a826-dba8-a5f6-adfefecd0000",
-  "https://www.haaretz.co.il/news/weather/2026-12-24/ty-article/.premium/000001a2-a891-d966-a5ae-f8bbf6190000"
+  "https://www.haaretz.co.il/news/weather/2026-12-24/ty-article/.premium/000001a2-a891-d966-a5ae-f8bbf6190000",
+  "https://www.haaretz.co.il/sport/world-soccer/2026-12-24/ty-article/000001a2-a979-df37-aff6-bbfb06540000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/geopolitics/article/22045950",
-  "https://www.israelhayom.co.il/news/local/article/22046094",
-  "https://www.israelhayom.co.il/tech/space/article/22045818",
   "https://www.israelhayom.co.il/news/defense/article/22046051",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22046137",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22046254",
@@ -12890,7 +12891,10 @@
   "https://www.israelhayom.co.il/travel/aviation/article/22137588",
   "https://www.israelhayom.co.il/opinions/article/22137774",
   "https://www.israelhayom.co.il/culture/tv/article/22137812",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22137852"
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22137852",
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22128290",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22137538",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22137900"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -27547,5 +27551,7 @@
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/",
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
