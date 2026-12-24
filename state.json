@@ -4080,7 +4080,8 @@
   "https://www.timesofisrael.com/liveblog_entry/cops-urged-to-block-right-wing-protesters-from-arab-mks-hometown/",
   "https://www.timesofisrael.com/liveblog_entry/azrieli-ceo-defends-decision-to-bar-netanyahu-from-balcony-for-speech/",
   "https://www.timesofisrael.com/liveblog_entry/man-reportedly-charged-over-threats-to-kill-eisenkot/",
-  "https://www.timesofisrael.com/liveblog_entry/spain-arrests-four-accused-of-funneling-money-to-hamas-via-aid-group/"
+  "https://www.timesofisrael.com/liveblog_entry/spain-arrests-four-accused-of-funneling-money-to-hamas-via-aid-group/",
+  "https://www.timesofisrael.com/liveblog_entry/indian-leader-modi-meets-hero-flydubai-captain/"
  ],
  "maariv": [
   "1393456",
@@ -9758,16 +9759,6 @@
   "https://www.haaretz.co.il/news/world/america/2026-12-24/ty-article-magazine/.premium/000001a2-a771-da8c-a9e3-ffff38460000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/horoscopes/cancer/article/22014085",
-  "https://www.israelhayom.co.il/horoscopes/leo/article/22014088",
-  "https://www.israelhayom.co.il/horoscopes/virgo/article/22014091",
-  "https://www.israelhayom.co.il/horoscopes/libra/article/22014094",
-  "https://www.israelhayom.co.il/horoscopes/scorpio/article/22014095",
-  "https://www.israelhayom.co.il/horoscopes/sagittarius/article/22014098",
-  "https://www.israelhayom.co.il/horoscopes/capricorn/article/22014101",
-  "https://www.israelhayom.co.il/horoscopes/aquarius/article/22014104",
-  "https://www.israelhayom.co.il/horoscopes/pisces/article/22014105",
-  "https://www.israelhayom.co.il/news/politics/article/22043197",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22043177",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22043267",
   "https://www.israelhayom.co.il/culture/tv/article/22029120",
@@ -12757,7 +12748,17 @@
   "https://www.israelhayom.co.il/business/article/22118968",
   "https://www.israelhayom.co.il/news/local/article/22134116",
   "https://www.israelhayom.co.il/maariv-lanoar/test-yourself/article/22134226",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22134118"
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22134118",
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22125121",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22134199",
+  "https://www.israelhayom.co.il/culture/tv/article/22134228",
+  "https://www.israelhayom.co.il/news/local/article/22134252",
+  "https://www.israelhayom.co.il/culture/films/article/22134396",
+  "https://www.israelhayom.co.il/health/article/22134393",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22134165",
+  "https://www.israelhayom.co.il/news/politics/article/22134345",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22134373",
+  "https://www.israelhayom.co.il/business/article/22134552"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -14713,7 +14714,8 @@
   "1001568863",
   "1001568871",
   "1001568766",
-  "1001568872"
+  "1001568872",
+  "1001568877"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -16408,9 +16410,10 @@
   "https://www.calcalist.co.il/article/sjn3qkc117x",
   "https://www.calcalist.co.il/conferences/article/h1uq5kc11mg",
   "https://www.calcalist.co.il/local_news/article/hy1o3t9w7g",
-  "https://www.calcalist.co.il/real-estate/article/bjizv99b7l"
+  "https://www.calcalist.co.il/real-estate/article/bjizv99b7l",
+  "https://www.calcalist.co.il/market/article/lsou9jx4a"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
