@@ -5898,7 +5898,9 @@
   "1402034",
   "1402037",
   "1402047",
-  "1402048"
+  "1402048",
+  "1402057",
+  "1402059"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -20508,10 +20510,11 @@
   "https://www.wattan.net/ar/news/505075.html",
   "https://www.wattan.net/ar/news/505082.html",
   "https://www.wattan.net/ar/news/505083.html",
-  "https://www.wattan.net/ar/news/505084.html"
+  "https://www.wattan.net/ar/news/505084.html",
+  "https://www.wattan.net/ar/news/505085.html",
+  "https://www.wattan.net/ar/news/505086.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5260",
   "https://alquds.com/ar/community/5291",
   "https://alquds.com/ar/posts/286826",
   "https://alquds.com/ar/posts/286827",
@@ -23510,12 +23513,10 @@
   "https://alquds.com/ar/posts/531994",
   "https://alquds.com/ar/posts/532001",
   "https://alquds.com/ar/posts/532002",
-  "https://alquds.com/ar/posts/532004"
+  "https://alquds.com/ar/posts/532004",
+  "https://alquds.com/ar/posts/532005"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796744050",
-  "https://www.aljazeera.net/?t=1796751087",
-  "https://www.aljazeera.net/?t=1796748616",
   "https://www.aljazeera.net/?t=1796749262",
   "https://www.aljazeera.net/?t=1796740804",
   "https://www.aljazeera.net/?t=1796743788",
@@ -26512,7 +26513,10 @@
   "https://www.aljazeera.net/?t=1798096743",
   "https://www.aljazeera.net/?t=1798098843",
   "https://www.aljazeera.net/?t=1798101411",
-  "https://www.aljazeera.net/?t=1798098622"
+  "https://www.aljazeera.net/?t=1798098622",
+  "https://www.aljazeera.net/?t=1798059392",
+  "https://www.aljazeera.net/?t=1798023689",
+  "https://www.aljazeera.net/?t=1798100752"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -27247,7 +27251,5 @@
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/",
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
