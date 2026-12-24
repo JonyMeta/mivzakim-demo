@@ -9935,7 +9935,9 @@
   "https://www.haaretz.co.il/opinions/letters/2026-12-24/ty-article-opinion/.premium/000001a2-a898-df37-aff6-bbba3e600000",
   "https://www.haaretz.co.il/opinions/2026-12-24/ty-article-opinion/.highlight/000001a2-a826-dba8-a5f6-adfefecd0000",
   "https://www.haaretz.co.il/news/weather/2026-12-24/ty-article/.premium/000001a2-a891-d966-a5ae-f8bbf6190000",
-  "https://www.haaretz.co.il/sport/world-soccer/2026-12-24/ty-article/000001a2-a979-df37-aff6-bbfb06540000"
+  "https://www.haaretz.co.il/sport/world-soccer/2026-12-24/ty-article/000001a2-a979-df37-aff6-bbfb06540000",
+  "https://www.haaretz.co.il/opinions/editorial-articles/2026-12-25/ty-article-opinion/000001a2-a8dd-da8c-a9e3-faff4c250000",
+  "https://www.haaretz.co.il/opinions/caricatures/2026-12-25/ty-article-opinion/000001a2-a92d-da8c-a9e3-fbffbdca0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/weather/article/22046603",
@@ -20866,7 +20868,6 @@
   "https://www.wattan.net/ar/news/505123.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527702",
   "https://alquds.com/ar/posts/527704",
   "https://alquds.com/ar/posts/527705",
   "https://alquds.com/ar/posts/527706",
@@ -23865,7 +23866,8 @@
   "https://alquds.com/ar/posts/532235",
   "https://alquds.com/ar/posts/532236",
   "https://alquds.com/ar/posts/532238",
-  "https://alquds.com/ar/posts/532239"
+  "https://alquds.com/ar/posts/532239",
+  "https://alquds.com/ar/posts/532243"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796809898",
@@ -27609,5 +27611,8 @@
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/",
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
