@@ -2373,7 +2373,8 @@
   "https://www.ynet.co.il/news/article/sjn7izozqe",
   "https://www.ynet.co.il/news/article/rkmtcwiw7g",
   "https://www.ynet.co.il/news/article/b111gmmiwqx",
-  "https://www.ynet.co.il/news/article/bk11005mizxx"
+  "https://www.ynet.co.il/news/article/bk11005mizxx",
+  "https://www.ynet.co.il/news/article/hyl2wxowql"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -9945,7 +9946,6 @@
   "https://www.haaretz.co.il/news/dailynews/2026-12-25/ty-article-live/000001a2-aa1e-df37-aff6-bbbe91890000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22047077",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22047099",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22047133",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22047184",
@@ -12944,7 +12944,8 @@
   "https://www.israelhayom.co.il/horoscopes/aquarius/article/22113671",
   "https://www.israelhayom.co.il/horoscopes/pisces/article/22113672",
   "https://www.israelhayom.co.il/news/world-news/article/22138652",
-  "https://www.israelhayom.co.il/health/article/22138660"
+  "https://www.israelhayom.co.il/health/article/22138660",
+  "https://www.israelhayom.co.il/news/world-news/article/22138644"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13871,7 +13872,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919328",
   "https://www.jpost.com/israel-news/culture/article-919330",
   "https://www.jpost.com/israel-news/article-919317",
-  "https://www.jpost.com/israel-news/article-919332"
+  "https://www.jpost.com/israel-news/article-919332",
+  "https://www.jpost.com/israel-news/article-919333"
  ],
  "globes": [
   "1001565252",
@@ -20877,8 +20879,6 @@
   "https://www.wattan.net/ar/news/505124.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527714",
-  "https://alquds.com/ar/posts/527715",
   "https://alquds.com/ar/posts/527717",
   "https://alquds.com/ar/posts/527718",
   "https://alquds.com/ar/community/5316",
@@ -23876,7 +23876,9 @@
   "https://alquds.com/ar/posts/532252",
   "https://alquds.com/ar/community/5580",
   "https://alquds.com/ar/posts/532253",
-  "https://alquds.com/ar/community/5581"
+  "https://alquds.com/ar/community/5581",
+  "https://alquds.com/ar/posts/532259",
+  "https://alquds.com/ar/posts/532260"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796808538",
@@ -27620,7 +27622,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/",
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/"
  ],
- "_racha": {
-  "Israel Hayom: no pude leer la fuente": 2
- }
+ "_racha": {}
 }
