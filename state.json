@@ -2260,7 +2260,8 @@
   "https://www.ynet.co.il/news/article/hkyizk5zmx",
   "https://www.ynet.co.il/news/article/hypnqpkwml",
   "https://www.ynet.co.il/news/article/r1ezhx911xg",
-  "https://www.ynet.co.il/news/article/hybdegcw7g"
+  "https://www.ynet.co.il/news/article/hybdegcw7g",
+  "https://www.ynet.co.il/news/article/sy2yrzqzxl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4024,7 +4025,8 @@
   "https://www.timesofisrael.com/liveblog_entry/uks-burnham-after-conversation-with-eisenkot-hopes-for-more-constructive-ties/",
   "https://www.timesofisrael.com/liveblog_entry/report-eisenkot-not-planning-on-bringing-raam-into-coalition-anytime-soon-due-to-civil-unrest/",
   "https://www.timesofisrael.com/liveblog_entry/openai-ceo-sam-altman-said-planning-trip-to-israel-in-january-to-woo-high-tech-sector/",
-  "https://www.timesofisrael.com/liveblog_entry/saudi-led-coalition-intercepts-houthi-missile-fired-towards-eastern-saudi-arabia/"
+  "https://www.timesofisrael.com/liveblog_entry/saudi-led-coalition-intercepts-houthi-missile-fired-towards-eastern-saudi-arabia/",
+  "https://www.timesofisrael.com/liveblog_entry/houthis-claim-to-attack-power-station-oil-refinery-in-riyadh/"
  ],
  "maariv": [
   "1393456",
@@ -14528,7 +14530,9 @@
   "1001568719",
   "1001568796",
   "1001568798",
-  "1001568802"
+  "1001568802",
+  "1001568507",
+  "1001568756"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -20238,7 +20242,6 @@
   "https://www.wattan.net/ar/news/505034.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286698",
   "https://alquds.com/ar/posts/286700",
   "https://alquds.com/ar/posts/286701",
   "https://alquds.com/ar/posts/286702",
@@ -23237,7 +23240,8 @@
   "https://alquds.com/ar/posts/531854",
   "https://alquds.com/ar/posts/531855",
   "https://alquds.com/ar/posts/531857",
-  "https://alquds.com/ar/posts/531858"
+  "https://alquds.com/ar/posts/531858",
+  "https://alquds.com/ar/posts/531859"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796733355",
@@ -26966,7 +26970,5 @@
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
