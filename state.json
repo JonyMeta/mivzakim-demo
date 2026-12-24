@@ -13782,7 +13782,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919279",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919308",
   "https://www.jpost.com/israel-news/defense-news/article-919287",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919311"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919311",
+  "https://www.jpost.com/israel-news/article-919322"
  ],
  "globes": [
   "1001565252",
@@ -16562,7 +16563,8 @@
   "https://www.calcalist.co.il/article/hje2ch5wqx",
   "https://www.calcalist.co.il/calcalistech/article/hjaejaqwxx",
   "https://www.calcalist.co.il/local_news/article/hk7pwaqwxl",
-  "https://www.calcalist.co.il/market/article/7xg55tm1l"
+  "https://www.calcalist.co.il/market/article/7xg55tm1l",
+  "https://www.calcalist.co.il/market/article/sjhfgkoz7x"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -20761,10 +20763,6 @@
   "https://www.wattan.net/ar/news/505115.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527642",
-  "https://alquds.com/ar/community/5310",
-  "https://alquds.com/ar/posts/527645",
-  "https://alquds.com/ar/posts/527646",
   "https://alquds.com/ar/posts/527648",
   "https://alquds.com/ar/posts/527649",
   "https://alquds.com/ar/posts/527650",
@@ -23760,7 +23758,11 @@
   "https://alquds.com/ar/posts/532179",
   "https://alquds.com/ar/posts/532180",
   "https://alquds.com/ar/posts/532181",
-  "https://alquds.com/ar/posts/532182"
+  "https://alquds.com/ar/posts/532182",
+  "https://alquds.com/ar/posts/532183",
+  "https://alquds.com/ar/posts/532185",
+  "https://alquds.com/ar/posts/532184",
+  "https://alquds.com/ar/posts/532186"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796729754",
@@ -27329,7 +27331,8 @@
   "https://www.cnn.com/2026/12/23/middleeast/gadi-eisenkot-donald-trump-first-meeting-intl",
   "https://www.cnn.com/world/middleeast/abu-dhabi-ice-cream-maker-turning-palm-trees-into-soft-serve-spc",
   "https://www.cnn.com/world/middleeast/mangroves-technology-abu-dhabi-spc",
-  "https://www.cnn.com/2026/12/23/world/video/ac360andresgaza"
+  "https://www.cnn.com/2026/12/23/world/video/ac360andresgaza",
+  "https://www.cnn.com/2026/12/24/world/video/bethlehem-christmas-celebration-palestine-gaza-digvid"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
