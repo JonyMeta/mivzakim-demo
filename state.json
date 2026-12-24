@@ -20876,8 +20876,6 @@
   "https://www.wattan.net/ar/news/505124.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527711",
-  "https://alquds.com/ar/posts/527712",
   "https://alquds.com/ar/posts/527714",
   "https://alquds.com/ar/posts/527715",
   "https://alquds.com/ar/posts/527717",
@@ -23875,11 +23873,11 @@
   "https://alquds.com/ar/posts/532250",
   "https://alquds.com/ar/posts/532251",
   "https://alquds.com/ar/posts/532252",
-  "https://alquds.com/ar/community/5580"
+  "https://alquds.com/ar/community/5580",
+  "https://alquds.com/ar/posts/532253",
+  "https://alquds.com/ar/community/5581"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796790772",
-  "https://www.aljazeera.net/?t=1796757228",
   "https://www.aljazeera.net/?t=1796808538",
   "https://www.aljazeera.net/?t=1796809603",
   "https://www.aljazeera.net/?t=1796805255",
@@ -26877,7 +26875,9 @@
   "https://www.aljazeera.net/?t=1798147455",
   "https://www.aljazeera.net/?t=1798135958",
   "https://www.aljazeera.net/?t=1798145549",
-  "https://www.aljazeera.net/?t=1798149209"
+  "https://www.aljazeera.net/?t=1798149209",
+  "https://www.aljazeera.net/?t=1798151023",
+  "https://www.aljazeera.net/?t=1798148909"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -27619,5 +27619,8 @@
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/",
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
