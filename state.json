@@ -9827,7 +9827,8 @@
   "https://www.haaretz.co.il/opinions/2026-12-24/ty-article-opinion/.premium/000001a2-a78d-da8c-a9e3-ffff9a840000",
   "https://www.haaretz.co.il/news/picofweek/2026-12-24/ty-article-magazine/.premium/000001a2-a835-da8c-a9e3-faffcc350000",
   "https://www.haaretz.co.il/digital/daily/2026-12-24/ty-article/.premium/000001a2-a87a-dba8-a5f6-adfa34db0000",
-  "https://www.haaretz.co.il/gallery/dance/review/2026-12-24/ty-article-review/.premium/000001a2-a880-d9ce-a9fa-eda360020000"
+  "https://www.haaretz.co.il/gallery/dance/review/2026-12-24/ty-article-review/.premium/000001a2-a880-d9ce-a9fa-eda360020000",
+  "https://www.haaretz.co.il/news/magazine/2026-12-24/ty-article-magazine/.premium/000001a2-a723-da91-afeb-efbff26b0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/business/article/22044846",
@@ -20711,7 +20712,6 @@
   "https://www.wattan.net/ar/news/505114.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527609",
   "https://alquds.com/ar/posts/527610",
   "https://alquds.com/ar/posts/527611",
   "https://alquds.com/ar/posts/527612",
@@ -23710,10 +23710,10 @@
   "https://alquds.com/ar/posts/532146",
   "https://alquds.com/ar/posts/532147",
   "https://alquds.com/ar/posts/532148",
-  "https://alquds.com/ar/posts/532149"
+  "https://alquds.com/ar/posts/532149",
+  "https://alquds.com/ar/posts/532150"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796792011",
   "https://www.aljazeera.net/?t=1796793628",
   "https://www.aljazeera.net/?t=1796793086",
   "https://www.aljazeera.net/?t=1796751250",
@@ -26712,7 +26712,8 @@
   "https://www.aljazeera.net/?t=1798121126",
   "https://www.aljazeera.net/?t=1798127215",
   "https://www.aljazeera.net/?t=1798119297",
-  "https://www.aljazeera.net/?t=1797941774"
+  "https://www.aljazeera.net/?t=1797941774",
+  "https://www.aljazeera.net/?t=1798129963"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -27450,7 +27451,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/",
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
