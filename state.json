@@ -9697,11 +9697,6 @@
   "https://www.haaretz.co.il/gallery/galleryfriday/2026-12-24/ty-article-magazine/.highlight/000001a2-9e2c-db70-adef-de2d12400000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/mumlazim/article/22040277",
-  "https://www.israelhayom.co.il/forreal/localy/article/22040200",
-  "https://www.israelhayom.co.il/news/law/article/22040359",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22040249",
-  "https://www.israelhayom.co.il/sport/other-sports/article/22038950",
   "https://www.israelhayom.co.il/culture/tv/article/22040244",
   "https://www.israelhayom.co.il/business/real-estate/article/22038139",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22040432",
@@ -12696,7 +12691,12 @@
   "https://www.israelhayom.co.il/sport/world-basketball/article/22131910",
   "https://www.israelhayom.co.il/business/real-estate/article/22123866",
   "https://www.israelhayom.co.il/news/geopolitics/article/22131999",
-  "https://www.israelhayom.co.il/culture/books/article/22129954"
+  "https://www.israelhayom.co.il/culture/books/article/22129954",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22131937",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22132141",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22132091",
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22112427",
+  "https://www.israelhayom.co.il/news/education/article/22132059"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -14635,7 +14635,9 @@
   "1001568826",
   "1001568702",
   "1001568832",
-  "1001568744"
+  "1001568744",
+  "1001568781",
+  "1001568854"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -16317,7 +16319,7 @@
   "https://www.calcalist.co.il/shopping/article/rjgrtlqwql",
   "https://www.calcalist.co.il/calcalistech/article/hj11mzdq11me"
  ],
- "_model": "gemini-3.1-flash-lite-preview",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -17596,7 +17598,8 @@
   "2026-12-24 10:09 קבוצת פז חתמה על הסכם לרכישת מלוא הבעלות על יאנגו דלי תמורת כ-17 מיליון שקל",
   "2026-12-24 10:30 דיווחים בלבנון על שלוש תקיפות אוויריות בכפרים בדרום המדינה",
   "2026-12-24 10:33 מפקד אוגדת איו\"ש בבג\"ץ: אנחנו נכשלים בטיפול בפשיעה הלאומנית",
-  "2026-12-24 10:33 מפקד אוגדת איו\"ש בבג\"ץ: \"אנחנו נכשלים בטיפול בפשיעה הלאומנית\""
+  "2026-12-24 10:33 מפקד אוגדת איו\"ש בבג\"ץ: \"אנחנו נכשלים בטיפול בפשיעה הלאומנית\"",
+  "2026-12-24 11:13 דיווחים ברצועה: בניין מגורים הותקף בשכונת רימאל שבעיר עזה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -20443,7 +20446,6 @@
   "https://www.wattan.net/ar/news/505071.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286783",
   "https://alquds.com/ar/posts/286782",
   "https://alquds.com/ar/posts/286784",
   "https://alquds.com/ar/posts/286785",
@@ -23442,7 +23444,8 @@
   "https://alquds.com/ar/posts/531954",
   "https://alquds.com/ar/posts/531955",
   "https://alquds.com/ar/posts/531956",
-  "https://alquds.com/ar/posts/531957"
+  "https://alquds.com/ar/posts/531957",
+  "https://alquds.com/ar/posts/531958"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796744004",
