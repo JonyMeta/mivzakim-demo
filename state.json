@@ -13590,7 +13590,8 @@
   "https://www.jpost.com/israel-news/article-919206",
   "https://www.jpost.com/israel-news/defense-news/article-919207",
   "https://www.jpost.com/israel-news/article-919217",
-  "https://www.jpost.com/israel-news/article-919221"
+  "https://www.jpost.com/israel-news/article-919221",
+  "https://www.jpost.com/israel-news/defense-news/article-919226"
  ],
  "globes": [
   "1001565252",
@@ -16304,7 +16305,8 @@
   "https://www.calcalist.co.il/local_news/article/hjceyu5wqx",
   "https://www.calcalist.co.il/local_news/article/sjzqxucwmg",
   "https://www.calcalist.co.il/market/article/hjfoarcbxg",
-  "https://www.calcalist.co.il/shopping/article/s1qiouc11ql"
+  "https://www.calcalist.co.il/shopping/article/s1qiouc11ql",
+  "https://www.calcalist.co.il/calcalistech/article/hkl6rl9zqg"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -17584,7 +17586,8 @@
   "2026-12-24 09:32 אזרח סורי הואשם שסיפק כמויות גדולות של אמצעי לחימה לאיש קבע בצה\"ל",
   "2026-12-24 10:09 קבוצת פז חתמה על הסכם לרכישת מלוא הבעלות על יאנגו דלי תמורת כ-17 מיליון שקל",
   "2026-12-24 10:30 דיווחים בלבנון על שלוש תקיפות אוויריות בכפרים בדרום המדינה",
-  "2026-12-24 10:33 מפקד אוגדת איו\"ש בבג\"ץ: אנחנו נכשלים בטיפול בפשיעה הלאומנית"
+  "2026-12-24 10:33 מפקד אוגדת איו\"ש בבג\"ץ: אנחנו נכשלים בטיפול בפשיעה הלאומנית",
+  "2026-12-24 10:33 מפקד אוגדת איו\"ש בבג\"ץ: \"אנחנו נכשלים בטיפול בפשיעה הלאומנית\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -20421,10 +20424,12 @@
   "https://www.wattan.net/ar/news/505061.html",
   "https://www.wattan.net/ar/news/505062.html",
   "https://www.wattan.net/ar/news/505064.html",
-  "https://www.wattan.net/ar/news/505065.html"
+  "https://www.wattan.net/ar/news/505065.html",
+  "https://www.wattan.net/ar/news/505066.html",
+  "https://www.wattan.net/ar/news/505067.html",
+  "https://www.wattan.net/ar/news/505068.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286776",
   "https://alquds.com/ar/posts/286777",
   "https://alquds.com/ar/posts/286778",
   "https://alquds.com/ar/posts/286779",
@@ -23423,7 +23428,8 @@
   "https://alquds.com/ar/posts/531944",
   "https://alquds.com/ar/posts/531945",
   "https://alquds.com/ar/posts/531946",
-  "https://alquds.com/ar/posts/531948"
+  "https://alquds.com/ar/posts/531948",
+  "https://alquds.com/ar/posts/531952"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796744004",
