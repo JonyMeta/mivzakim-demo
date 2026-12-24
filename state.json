@@ -23877,7 +23877,6 @@
   "https://alquds.com/ar/community/5580"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796807118",
   "https://www.aljazeera.net/?t=1796790772",
   "https://www.aljazeera.net/?t=1796757228",
   "https://www.aljazeera.net/?t=1796808538",
@@ -26876,7 +26875,8 @@
   "https://www.aljazeera.net/?t=1798146871",
   "https://www.aljazeera.net/?t=1798147455",
   "https://www.aljazeera.net/?t=1798135958",
-  "https://www.aljazeera.net/?t=1798145549"
+  "https://www.aljazeera.net/?t=1798145549",
+  "https://www.aljazeera.net/?t=1798149209"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -27618,5 +27618,7 @@
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/",
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
