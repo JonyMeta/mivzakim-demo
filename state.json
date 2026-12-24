@@ -2367,7 +2367,8 @@
   "https://www.ynet.co.il/news/article/syxd11bsz7x",
   "https://www.ynet.co.il/news/article/h1nefzib7g",
   "https://www.ynet.co.il/news/article/hyo8gzozqg",
-  "https://www.ynet.co.il/news/article/rkfwebizme"
+  "https://www.ynet.co.il/news/article/rkfwebizme",
+  "https://www.ynet.co.il/news/article/rkwhyzowql"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -20849,7 +20850,6 @@
   "https://www.wattan.net/ar/news/505121.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527682",
   "https://alquds.com/ar/posts/527685",
   "https://alquds.com/ar/posts/527686",
   "https://alquds.com/ar/posts/527687",
@@ -23848,7 +23848,8 @@
   "https://alquds.com/ar/posts/532223",
   "https://alquds.com/ar/posts/532224",
   "https://alquds.com/ar/posts/532225",
-  "https://alquds.com/ar/posts/532226"
+  "https://alquds.com/ar/posts/532226",
+  "https://alquds.com/ar/posts/532227"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796805714",
@@ -27591,5 +27592,7 @@
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/",
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
