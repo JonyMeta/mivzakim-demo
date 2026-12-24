@@ -4018,7 +4018,8 @@
   "https://www.timesofisrael.com/liveblog_entry/report-us-officials-see-major-difference-between-netanyahu-eisenkot-on-gaza/",
   "https://www.timesofisrael.com/liveblog_entry/golan-denies-hell-change-policy-on-palestinian-security-prisoners-nonsense/",
   "https://www.timesofisrael.com/liveblog_entry/iranian-consul-says-iraq-drone-attack-victims-targeted-for-their-nationality/",
-  "https://www.timesofisrael.com/liveblog_entry/uks-burnham-after-conversation-with-eisenkot-hopes-for-more-constructive-ties/"
+  "https://www.timesofisrael.com/liveblog_entry/uks-burnham-after-conversation-with-eisenkot-hopes-for-more-constructive-ties/",
+  "https://www.timesofisrael.com/liveblog_entry/report-eisenkot-not-planning-on-bringing-raam-into-coalition-anytime-soon-due-to-civil-unrest/"
  ],
  "maariv": [
   "1393456",
@@ -16159,7 +16160,7 @@
   "https://www.calcalist.co.il/local_news/article/skxs25t11me",
   "https://www.calcalist.co.il/world_news/article/hkq4khy11qx"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -20229,7 +20230,6 @@
   "https://www.wattan.net/ar/news/505034.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286689",
   "https://alquds.com/ar/posts/286691",
   "https://alquds.com/ar/posts/286692",
   "https://alquds.com/ar/posts/286693",
@@ -23228,7 +23228,8 @@
   "https://alquds.com/ar/posts/531840",
   "https://alquds.com/ar/posts/531845",
   "https://alquds.com/ar/posts/531846",
-  "https://alquds.com/ar/community/5542"
+  "https://alquds.com/ar/community/5542",
+  "https://alquds.com/ar/community/5543"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796675077",
