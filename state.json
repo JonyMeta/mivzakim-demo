@@ -2278,7 +2278,8 @@
   "https://www.ynet.co.il/news/article/by9acbcb7e",
   "https://www.ynet.co.il/news/article/sy11ugu5zxx",
   "https://www.ynet.co.il/news/article/sjtkxuqzmg",
-  "https://www.ynet.co.il/news/article/r1xrducb7l"
+  "https://www.ynet.co.il/news/article/r1xrducb7l",
+  "https://www.ynet.co.il/news/article/rk23ywqzqg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -9692,8 +9693,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-24/ty-article/.premium/000001a2-a736-df37-aff6-bfb64f860000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/law/article/22040240",
-  "https://www.israelhayom.co.il/mumlazim/article/22040340",
   "https://www.israelhayom.co.il/mumlazim/article/22040277",
   "https://www.israelhayom.co.il/forreal/localy/article/22040200",
   "https://www.israelhayom.co.il/news/law/article/22040359",
@@ -12691,7 +12690,9 @@
   "https://www.israelhayom.co.il/news/defense/article/22131573",
   "https://www.israelhayom.co.il/forreal/localy/article/22131869",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22131910",
-  "https://www.israelhayom.co.il/business/real-estate/article/22123866"
+  "https://www.israelhayom.co.il/business/real-estate/article/22123866",
+  "https://www.israelhayom.co.il/news/geopolitics/article/22131999",
+  "https://www.israelhayom.co.il/culture/books/article/22129954"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16308,9 +16309,10 @@
   "https://www.calcalist.co.il/local_news/article/sjzqxucwmg",
   "https://www.calcalist.co.il/market/article/hjfoarcbxg",
   "https://www.calcalist.co.il/shopping/article/s1qiouc11ql",
-  "https://www.calcalist.co.il/calcalistech/article/hkl6rl9zqg"
+  "https://www.calcalist.co.il/calcalistech/article/hkl6rl9zqg",
+  "https://www.calcalist.co.il/shopping/article/rjgrtlqwql"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -18691,7 +18693,8 @@
   "https://www.sadanews.ps/news/364522.html",
   "https://www.sadanews.ps/news/364526.html",
   "https://www.sadanews.ps/news/364530.html",
-  "https://www.sadanews.ps/news/364534.html"
+  "https://www.sadanews.ps/news/364534.html",
+  "https://www.sadanews.ps/news/364538.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -20432,9 +20435,6 @@
   "https://www.wattan.net/ar/news/505068.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286778",
-  "https://alquds.com/ar/posts/286779",
-  "https://alquds.com/ar/posts/286780",
   "https://alquds.com/ar/posts/286781",
   "https://alquds.com/ar/posts/286783",
   "https://alquds.com/ar/posts/286782",
@@ -23431,7 +23431,10 @@
   "https://alquds.com/ar/posts/531946",
   "https://alquds.com/ar/posts/531948",
   "https://alquds.com/ar/posts/531952",
-  "https://alquds.com/ar/posts/531953"
+  "https://alquds.com/ar/posts/531953",
+  "https://alquds.com/ar/posts/531954",
+  "https://alquds.com/ar/posts/531955",
+  "https://alquds.com/ar/posts/531956"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796744004",
@@ -26689,7 +26692,8 @@
   "https://www.iranintl.com/en/202612248346",
   "https://www.iranintl.com/en/202612240639",
   "https://www.iranintl.com/en/202612241562",
-  "https://www.iranintl.com/en/202612247531"
+  "https://www.iranintl.com/en/202612247531",
+  "https://www.iranintl.com/en/202612237565"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -27164,5 +27168,7 @@
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
