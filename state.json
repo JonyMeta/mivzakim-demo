@@ -2316,7 +2316,8 @@
   "https://www.ynet.co.il/news/article/r1gi83c11xx",
   "https://www.ynet.co.il/news/article/h1xcu2qw7g",
   "https://www.ynet.co.il/news/article/rjq8jnqbqe",
-  "https://www.ynet.co.il/news/article/bynha3c11xx"
+  "https://www.ynet.co.il/news/article/bynha3c11xx",
+  "https://www.ynet.co.il/news/article/hknsy69bxe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4114,7 +4115,8 @@
   "https://www.timesofisrael.com/liveblog_entry/shin-bet-iran-has-been-acting-covertly-to-instigate-violent-acts-in-israel-amid-protests/",
   "https://www.timesofisrael.com/liveblog_entry/committee-tasked-with-formulating-new-idf-conscription-law-holds-first-meeting/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-to-update-netanyahu-tomorrow-on-trump-meeting-told-reporters-he-wants-to-find-out-what-ex-pm-agreed-to-on-ending-military-aid/",
-  "https://www.timesofisrael.com/liveblog_entry/in-1st-netanyahu-urges-protesters-to-refrain-from-racist-chants-but-doesnt-condemn-them/"
+  "https://www.timesofisrael.com/liveblog_entry/in-1st-netanyahu-urges-protesters-to-refrain-from-racist-chants-but-doesnt-condemn-them/",
+  "https://www.timesofisrael.com/liveblog_entry/herzog-in-christmas-greeting-christians-are-part-and-parcel-of-our-soul-as-a-society-and-nation/"
  ],
  "maariv": [
   "1393456",
@@ -5956,7 +5958,8 @@
   "1402133",
   "1402141",
   "1402145",
-  "1402161"
+  "1402161",
+  "1402176"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9806,7 +9809,8 @@
   "https://www.haaretz.co.il/gallery/cinema/movie-reviews/2026-12-24/ty-article-review/.premium/000001a2-a7f2-d525-a5ee-a7f7111b0000",
   "https://www.haaretz.co.il/digital/podcast/2026-12-24/ty-article-podcast/000001a2-a75e-da8c-a9e3-fffeb25e0000",
   "https://www.haaretz.co.il/news/politics/2026-12-24/ty-article/000001a2-a87d-dba8-a5f6-adff344c0000",
-  "https://www.haaretz.co.il/news/politics/2026-12-24/ty-article/000001a2-a809-dba8-a5f6-addbc0870000"
+  "https://www.haaretz.co.il/news/politics/2026-12-24/ty-article/000001a2-a809-dba8-a5f6-addbc0870000",
+  "https://www.haaretz.co.il/gallery/music/2026-12-24/ty-article-magazine/.premium/000001a2-9d64-db0e-a1f7-df7cd2f20000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/sport/opinions-sport/article/22043887",
@@ -16487,7 +16491,8 @@
   "https://www.calcalist.co.il/local_news/article/skkc1135bml",
   "https://www.calcalist.co.il/article/hkn60035zxl",
   "https://www.calcalist.co.il/local_news/article/hji900hczxx",
-  "https://www.calcalist.co.il/article/hje2ch5wqx"
+  "https://www.calcalist.co.il/article/hje2ch5wqx",
+  "https://www.calcalist.co.il/calcalistech/article/hjaejaqwxx"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -17786,7 +17791,8 @@
   "2026-12-24 16:44 הרמטכ\"ל אייל זמיר: \"אין מקום לשנאה והסתה כלפי מיעוטים שאינם יהודים\"",
   "2026-12-24 16:51 שב\"כ מזהיר: \"איראן פועלת בחשאי להניע ישראלים לפעולות אלימות בחסות מחאה לגיטימית\"",
   "2026-12-24 17:17 אחרי ביקורו בארה\"ב: רה\"מ איזנקוט זימן את ראש האופוזיציה נתניהו לפגישת עדכון",
-  "2026-12-24 17:50 צה\"ל ושב\"כ: יותר מ-120 מבוקשים נעצרו בשבוע האחרון ביהודה ושומרון"
+  "2026-12-24 17:50 צה\"ל ושב\"כ: יותר מ-120 מבוקשים נעצרו בשבוע האחרון ביהודה ושומרון",
+  "2026-12-24 17:58 איזנקוט בביקור הראשון במוסד: \"מטרות המלחמה טרם הושגו, הניצחון עדיין לפנינו\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -20676,9 +20682,6 @@
   "https://www.wattan.net/ar/news/505114.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527558",
-  "https://alquds.com/ar/posts/527559",
-  "https://alquds.com/ar/posts/527560",
   "https://alquds.com/ar/posts/527561",
   "https://alquds.com/ar/posts/527562",
   "https://alquds.com/ar/posts/527563",
@@ -23675,12 +23678,12 @@
   "https://alquds.com/ar/posts/532126",
   "https://alquds.com/ar/posts/532127",
   "https://alquds.com/ar/posts/532128",
-  "https://alquds.com/ar/posts/532129"
+  "https://alquds.com/ar/posts/532129",
+  "https://alquds.com/ar/posts/532130",
+  "https://alquds.com/ar/posts/532131",
+  "https://alquds.com/ar/posts/532132"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796770359",
-  "https://www.aljazeera.net/?t=1796661087",
-  "https://www.aljazeera.net/?t=1796737303",
   "https://www.aljazeera.net/?t=1796768604",
   "https://www.aljazeera.net/?t=1796720251",
   "https://www.aljazeera.net/?t=1796776352",
@@ -26677,7 +26680,10 @@
   "https://www.aljazeera.net/?t=1798111639",
   "https://www.aljazeera.net/?t=1798106633",
   "https://www.aljazeera.net/?t=1798120366",
-  "https://www.aljazeera.net/?t=1797841219"
+  "https://www.aljazeera.net/?t=1797841219",
+  "https://www.aljazeera.net/?t=1798119816",
+  "https://www.aljazeera.net/?t=1798122244",
+  "https://www.aljazeera.net/?t=1798125232"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
