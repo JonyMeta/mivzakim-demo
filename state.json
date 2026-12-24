@@ -2290,7 +2290,8 @@
   "https://www.ynet.co.il/news/article/r1fcguqzqx",
   "https://www.ynet.co.il/news/article/bjrzv00qzxx",
   "https://www.ynet.co.il/news/article/sy400fu9z7g",
-  "https://www.ynet.co.il/news/article/s1b6c009z7x"
+  "https://www.ynet.co.il/news/article/s1b6c009z7x",
+  "https://www.ynet.co.il/news/article/ry5ato9z7g"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -9732,10 +9733,6 @@
   "https://www.haaretz.co.il/gallery/music/eurovision/2026-12-24/ty-article/000001a2-a7a2-df37-aff6-bfb211140000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/lifestyle/beauty/article/22041934",
-  "https://www.israelhayom.co.il/business/article/22041989",
-  "https://www.israelhayom.co.il/magazine/hashavua/article/22041264",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22042196",
   "https://www.israelhayom.co.il/forreal/localy/article/22041960",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22042150",
   "https://www.israelhayom.co.il/magazine/hashavua/article/22041177",
@@ -12731,7 +12728,11 @@
   "https://www.israelhayom.co.il/food/food-news/article/22132652",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22133128",
   "https://www.israelhayom.co.il/sport/offside/article/22131357",
-  "https://www.israelhayom.co.il/magazine/shishabat/article/22128141"
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22128141",
+  "https://www.israelhayom.co.il/news/politics/article/22133218",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22133268",
+  "https://www.israelhayom.co.il/health/article/22133317",
+  "https://www.israelhayom.co.il/news/local/article/22133422"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -14677,7 +14678,9 @@
   "1001568854",
   "1001568856",
   "1001568760",
-  "1001568852"
+  "1001568852",
+  "1001568861",
+  "1001568859"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -17646,7 +17649,8 @@
   "2026-12-24 10:33 מפקד אוגדת איו\"ש בבג\"ץ: \"אנחנו נכשלים בטיפול בפשיעה הלאומנית\"",
   "2026-12-24 11:13 דיווחים ברצועה: בניין מגורים הותקף בשכונת רימאל שבעיר עזה",
   "2026-12-24 11:40 פועל כבן 30 נפצע קשה בעבודתו באזור התעשייה בחדרה",
-  "2026-12-24 12:28 תיעדו את מטה המוסד ועקבו אחר עובדת במכון מחקר: בני זוג מלוד הורשעו בריגול עבור איראן"
+  "2026-12-24 12:28 תיעדו את מטה המוסד ועקבו אחר עובדת במכון מחקר: בני זוג מלוד הורשעו בריגול עבור איראן",
+  "2026-12-24 13:16 \"חשש לפגיעה בפרטיות\": ביהמ\"ש בהולנד הורה למטא לעצור את מכירת המשקפיים החכמים שלה במדינה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -27240,7 +27244,5 @@
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/",
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
