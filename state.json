@@ -2349,7 +2349,8 @@
   "https://www.ynet.co.il/news/article/sygo5jozxe",
   "https://www.ynet.co.il/news/article/s18b3yiz7x",
   "https://www.ynet.co.il/news/article/bjdh3ysb7x",
-  "https://www.ynet.co.il/news/article/hklw1ejz7e"
+  "https://www.ynet.co.il/news/article/hklw1ejz7e",
+  "https://www.ynet.co.il/news/article/s11klxjbql"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -20802,8 +20803,6 @@
   "https://www.wattan.net/ar/news/505118.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5311",
-  "https://alquds.com/ar/posts/527652",
   "https://alquds.com/ar/posts/527653",
   "https://alquds.com/ar/posts/527654",
   "https://alquds.com/ar/posts/527656",
@@ -23801,7 +23800,9 @@
   "https://alquds.com/ar/posts/532186",
   "https://alquds.com/ar/posts/532188",
   "https://alquds.com/ar/posts/532189",
-  "https://alquds.com/ar/posts/532192"
+  "https://alquds.com/ar/posts/532192",
+  "https://alquds.com/ar/posts/532195",
+  "https://alquds.com/ar/posts/532196"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796749753",
@@ -27542,7 +27543,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/",
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
