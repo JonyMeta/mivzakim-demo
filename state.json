@@ -4055,7 +4055,8 @@
   "https://www.timesofisrael.com/liveblog_entry/syrian-man-captured-by-israel-indicted-in-haifa-over-alleged-gun-running-scheme/",
   "https://www.timesofisrael.com/liveblog_entry/ship-anchored-off-oman-reported-hit-by-projectile/",
   "https://www.timesofisrael.com/liveblog_entry/hezbollah-says-it-is-freezing-fiery-protests-for-christmas/",
-  "https://www.timesofisrael.com/liveblog_entry/turkey-says-its-started-getting-rid-of-russian-s-400-defenses-ahead-of-bid-for-american-f-35-jets/"
+  "https://www.timesofisrael.com/liveblog_entry/turkey-says-its-started-getting-rid-of-russian-s-400-defenses-ahead-of-bid-for-american-f-35-jets/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-west-bank-commander-says-hes-ashamed-over-failure-to-stop-settler-violence/"
  ],
  "maariv": [
   "1393456",
@@ -5871,7 +5872,8 @@
   "1401958",
   "1401966",
   "1401971",
-  "1401993"
+  "1401993",
+  "1401997"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9696,7 +9698,11 @@
   "https://www.haaretz.co.il/news/politics/2026-12-24/ty-article/.premium/000001a2-a736-df37-aff6-bfb64f860000",
   "https://www.haaretz.co.il/gallery/galleryfriday/2026-12-24/ty-article-magazine/.highlight/000001a2-9cd4-d9ee-afe3-9cd508d70000",
   "https://www.haaretz.co.il/science/archeology/2026-12-24/ty-article-magazine/.premium/000001a2-a2fa-da91-afeb-eaff67350000",
-  "https://www.haaretz.co.il/gallery/galleryfriday/2026-12-24/ty-article-magazine/.highlight/000001a2-9e2c-db70-adef-de2d12400000"
+  "https://www.haaretz.co.il/gallery/galleryfriday/2026-12-24/ty-article-magazine/.highlight/000001a2-9e2c-db70-adef-de2d12400000",
+  "https://www.haaretz.co.il/magazine/haaretzlogicpuzzle/2026-12-24/ty-article-magazine/.premium/000001a2-a75d-dcd0-adbf-bf5dfa520000",
+  "https://www.haaretz.co.il/magazine/pinatlituf/2026-12-24/ty-article/.premium/000001a2-a767-d85a-abab-ffff23410000",
+  "https://www.haaretz.co.il/magazine/famous/2026-12-24/ty-article/.premium/000001a2-a768-df37-aff6-bffac5b20000",
+  "https://www.haaretz.co.il/news/world/europe/2026-12-24/ty-article/.premium/000001a2-a752-d85a-abab-ffdb73f40000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/culture/tv/article/22040244",
@@ -16321,7 +16327,7 @@
   "https://www.calcalist.co.il/shopping/article/rjgrtlqwql",
   "https://www.calcalist.co.il/calcalistech/article/hj11mzdq11me"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
