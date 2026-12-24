@@ -2257,7 +2257,8 @@
   "https://www.ynet.co.il/news/article/rkemypybml",
   "https://www.ynet.co.il/news/article/byau80k11mx",
   "https://www.ynet.co.il/news/article/bjimi0tbmg",
-  "https://www.ynet.co.il/news/article/hkyizk5zmx"
+  "https://www.ynet.co.il/news/article/hkyizk5zmx",
+  "https://www.ynet.co.il/news/article/hypnqpkwml"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -20230,8 +20231,6 @@
   "https://www.wattan.net/ar/news/505034.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286691",
-  "https://alquds.com/ar/posts/286692",
   "https://alquds.com/ar/posts/286693",
   "https://alquds.com/ar/posts/286694",
   "https://alquds.com/ar/posts/286695",
@@ -23229,7 +23228,9 @@
   "https://alquds.com/ar/posts/531845",
   "https://alquds.com/ar/posts/531846",
   "https://alquds.com/ar/community/5542",
-  "https://alquds.com/ar/community/5543"
+  "https://alquds.com/ar/community/5543",
+  "https://alquds.com/ar/community/5544",
+  "https://alquds.com/ar/community/5545"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796675077",
@@ -26483,7 +26484,8 @@
   "https://www.iranintl.com/en/202612236026",
   "https://www.iranintl.com/en/202612236003",
   "https://www.iranintl.com/en/202612239717",
-  "https://www.iranintl.com/en/202612243856"
+  "https://www.iranintl.com/en/202612243856",
+  "https://www.iranintl.com/en/202612248346"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -26955,5 +26957,8 @@
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
