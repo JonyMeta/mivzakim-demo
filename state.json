@@ -9794,16 +9794,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-24/ty-article/000001a2-a87d-dba8-a5f6-adff344c0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22043655",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22043680",
-  "https://www.israelhayom.co.il/sport/article/22043739",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22043794",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22043836",
-  "https://www.israelhayom.co.il/news/geopolitics/article/22043847",
-  "https://www.israelhayom.co.il/news/local/article/22043912",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22043921",
-  "https://www.israelhayom.co.il/business/article/22043957",
-  "https://www.israelhayom.co.il/lifestyle/article/22043979",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22043907",
   "https://www.israelhayom.co.il/sport/offside/article/22044066",
   "https://www.israelhayom.co.il/news/world-news/other/article/22043868",
@@ -12793,7 +12783,17 @@
   "https://www.israelhayom.co.il/news/local/article/22135392",
   "https://www.israelhayom.co.il/forreal/localy/article/22135288",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22135035",
-  "https://www.israelhayom.co.il/culture/films/article/22135217"
+  "https://www.israelhayom.co.il/culture/films/article/22135217",
+  "https://www.israelhayom.co.il/news/politics/article/22135074",
+  "https://www.israelhayom.co.il/news/politics/article/22135558",
+  "https://www.israelhayom.co.il/news/crime/article/22135649",
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22132648",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22135205",
+  "https://www.israelhayom.co.il/news/defense/article/22135732",
+  "https://www.israelhayom.co.il/news/local/article/22135531",
+  "https://www.israelhayom.co.il/sport/offside/article/22134935",
+  "https://www.israelhayom.co.il/news/defense/article/22135813",
+  "https://www.israelhayom.co.il/news/politics/article/22135762"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16461,9 +16461,10 @@
   "https://www.calcalist.co.il/local_news/article/r1liu59bxl",
   "https://www.calcalist.co.il/local_news/article/rkzkgoczxe",
   "https://www.calcalist.co.il/local_news/article/ryimzj5bqe",
-  "https://www.calcalist.co.il/local_news/article/byckojc11ml"
+  "https://www.calcalist.co.il/local_news/article/byckojc11ml",
+  "https://www.calcalist.co.il/local_news/article/sy6ognqb7x"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -18874,7 +18875,8 @@
   "https://www.sadanews.ps/news/364620.html",
   "https://www.sadanews.ps/news/364624.html",
   "https://www.sadanews.ps/news/364635.html",
-  "https://www.sadanews.ps/news/364639.html"
+  "https://www.sadanews.ps/news/364639.html",
+  "https://www.sadanews.ps/news/364643.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -20643,7 +20645,6 @@
   "https://www.wattan.net/ar/news/505113.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527527",
   "https://alquds.com/ar/community/5307",
   "https://alquds.com/ar/community/5308",
   "https://alquds.com/ar/posts/527529",
@@ -23642,7 +23643,8 @@
   "https://alquds.com/ar/posts/532110",
   "https://alquds.com/ar/posts/532111",
   "https://alquds.com/ar/posts/532112",
-  "https://alquds.com/ar/posts/532114"
+  "https://alquds.com/ar/posts/532114",
+  "https://alquds.com/ar/posts/532115"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796754363",
@@ -27382,6 +27384,6 @@
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/"
  ],
  "_racha": {
-  "Calcalist: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 1
  }
 }
