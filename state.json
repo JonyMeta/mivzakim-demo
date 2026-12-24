@@ -14708,7 +14708,8 @@
   "1001568866",
   "1001568863",
   "1001568871",
-  "1001568766"
+  "1001568766",
+  "1001568872"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -16404,7 +16405,7 @@
   "https://www.calcalist.co.il/conferences/article/h1uq5kc11mg",
   "https://www.calcalist.co.il/local_news/article/hy1o3t9w7g"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -20562,7 +20563,8 @@
   "https://www.wattan.net/ar/news/505098.html",
   "https://www.wattan.net/ar/news/505099.html",
   "https://www.wattan.net/ar/news/505100.html",
-  "https://www.wattan.net/ar/news/505101.html"
+  "https://www.wattan.net/ar/news/505101.html",
+  "https://www.wattan.net/ar/news/505102.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/286854",
@@ -27301,7 +27303,5 @@
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/",
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
