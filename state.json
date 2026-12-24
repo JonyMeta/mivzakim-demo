@@ -5828,7 +5828,9 @@
   "1401867",
   "1401869",
   "1401870",
-  "1401874"
+  "1401874",
+  "1401880",
+  "1401881"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -14554,7 +14556,8 @@
   "1001568505",
   "1001568475",
   "1001568758",
-  "1001568748"
+  "1001568748",
+  "1001568797"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -20277,7 +20280,9 @@
   "https://www.wattan.net/ar/news/505034.html",
   "https://www.wattan.net/ar/news/505035.html",
   "https://www.wattan.net/ar/news/505036.html",
-  "https://www.wattan.net/ar/news/505037.html"
+  "https://www.wattan.net/ar/news/505037.html",
+  "https://www.wattan.net/ar/news/505038.html",
+  "https://www.wattan.net/ar/news/505039.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/286702",
@@ -27009,7 +27014,5 @@
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2
- }
+ "_racha": {}
 }
