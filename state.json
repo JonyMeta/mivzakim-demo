@@ -2299,7 +2299,8 @@
   "https://www.ynet.co.il/news/article/rj3j1ccbxg",
   "https://www.ynet.co.il/news/article/hj8kwqc11xe",
   "https://www.ynet.co.il/news/article/byxth5qwme",
-  "https://www.ynet.co.il/news/article/byx0jq511me"
+  "https://www.ynet.co.il/news/article/byx0jq511me",
+  "https://www.ynet.co.il/news/article/byhcjiqbmx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -9766,7 +9767,8 @@
   "https://www.haaretz.co.il/news/world/america/2026-12-24/ty-article-magazine/.premium/000001a2-a771-da8c-a9e3-ffff38460000",
   "https://www.haaretz.co.il/gallery/media/2026-12-24/ty-article/000001a2-a818-d43f-a1ae-a8fccebf0000",
   "https://www.haaretz.co.il/magazine/obit/2026-12-24/ty-article/000001a2-a46b-dcd0-adbf-bc7faac80000",
-  "https://www.haaretz.co.il/sport/nba/2026-12-24/ty-article-magazine/.premium/000001a2-a82b-da91-afeb-e8bfe6c60000"
+  "https://www.haaretz.co.il/sport/nba/2026-12-24/ty-article-magazine/.premium/000001a2-a82b-da91-afeb-e8bfe6c60000",
+  "https://www.haaretz.co.il/travel/2026-12-24/ty-article-magazine/.premium/000001a2-a6c4-dcd0-adbf-bed5e5df0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/weather/article/22043283",
@@ -16433,7 +16435,7 @@
   "https://www.calcalist.co.il/local_news/article/r1liu59bxl",
   "https://www.calcalist.co.il/local_news/article/rkzkgoczxe"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -18833,7 +18835,8 @@
   "https://www.sadanews.ps/news/364608.html",
   "https://www.sadanews.ps/news/364612.html",
   "https://www.sadanews.ps/news/364616.html",
-  "https://www.sadanews.ps/news/364620.html"
+  "https://www.sadanews.ps/news/364620.html",
+  "https://www.sadanews.ps/news/364624.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -23601,8 +23604,6 @@
   "https://alquds.com/ar/posts/532079"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796758057",
-  "https://www.aljazeera.net/?t=1796749099",
   "https://www.aljazeera.net/?t=1796762555",
   "https://www.aljazeera.net/?t=1796756950",
   "https://www.aljazeera.net/?t=1796756415",
@@ -26600,7 +26601,9 @@
   "https://www.aljazeera.net/?t=1798110974",
   "https://www.aljazeera.net/?t=1798115661",
   "https://www.aljazeera.net/?t=1798116498",
-  "https://www.aljazeera.net/?t=1797909405"
+  "https://www.aljazeera.net/?t=1797909405",
+  "https://www.aljazeera.net/?t=1798110384",
+  "https://www.aljazeera.net/?t=1798106248"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
