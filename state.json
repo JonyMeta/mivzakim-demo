@@ -5920,7 +5920,9 @@
   "1402085",
   "1402095",
   "1402096",
-  "1402101"
+  "1402101",
+  "1402113",
+  "1402115"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9762,15 +9764,10 @@
   "https://www.haaretz.co.il/food/cooking-for-shabbat/2026-12-24/ty-article-magazine/0000017f-e601-da9b-a1ff-ee6f94290000",
   "https://www.haaretz.co.il/news/world/america/2026-12-24/ty-article-magazine/.premium/000001a2-a771-da8c-a9e3-ffff38460000",
   "https://www.haaretz.co.il/gallery/media/2026-12-24/ty-article/000001a2-a818-d43f-a1ae-a8fccebf0000",
-  "https://www.haaretz.co.il/magazine/obit/2026-12-24/ty-article/000001a2-a46b-dcd0-adbf-bc7faac80000"
+  "https://www.haaretz.co.il/magazine/obit/2026-12-24/ty-article/000001a2-a46b-dcd0-adbf-bc7faac80000",
+  "https://www.haaretz.co.il/sport/nba/2026-12-24/ty-article-magazine/.premium/000001a2-a82b-da91-afeb-e8bfe6c60000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/22043345",
-  "https://www.israelhayom.co.il/news/politics/article/22043377",
-  "https://www.israelhayom.co.il/magazine/hashavua/article/22042924",
-  "https://www.israelhayom.co.il/news/politics/article/22042435",
-  "https://www.israelhayom.co.il/news/politics/article/22043404",
-  "https://www.israelhayom.co.il/magazine/shishabat/article/22043417",
   "https://www.israelhayom.co.il/weather/article/22043283",
   "https://www.israelhayom.co.il/magazine/hashavua/article/22043458",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22043469",
@@ -12764,7 +12761,13 @@
   "https://www.israelhayom.co.il/business/article/22134627",
   "https://www.israelhayom.co.il/sport/opinions-sport/article/22134283",
   "https://www.israelhayom.co.il/business/consumers/article/22134638",
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22134298"
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22134298",
+  "https://www.israelhayom.co.il/forreal/localy/article/22134703",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22134620",
+  "https://www.israelhayom.co.il/forreal/localy/article/22134767",
+  "https://www.israelhayom.co.il/tech/animals/article/22134636",
+  "https://www.israelhayom.co.il/food/restaurant-reviews/article/22134273",
+  "https://www.israelhayom.co.il/food/recipes/article/22132821"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13669,7 +13672,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919234",
   "https://www.jpost.com/israel-news/article-919233",
   "https://www.jpost.com/israel-news/sports/article-919236",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919277"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919277",
+  "https://www.jpost.com/israel-news/article-919283"
  ],
  "globes": [
   "1001565252",
@@ -16427,7 +16431,7 @@
   "https://www.calcalist.co.il/local_news/article/r1liu59bxl",
   "https://www.calcalist.co.il/local_news/article/rkzkgoczxe"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -20587,11 +20591,10 @@
   "https://www.wattan.net/ar/news/505100.html",
   "https://www.wattan.net/ar/news/505101.html",
   "https://www.wattan.net/ar/news/505102.html",
-  "https://www.wattan.net/ar/news/505108.html"
+  "https://www.wattan.net/ar/news/505108.html",
+  "https://www.wattan.net/ar/news/505109.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286875",
-  "https://alquds.com/ar/posts/286876",
   "https://alquds.com/ar/community/5302",
   "https://alquds.com/ar/community/5303",
   "https://alquds.com/ar/posts/286879",
@@ -23589,7 +23592,9 @@
   "https://alquds.com/ar/posts/532067",
   "https://alquds.com/ar/posts/532069",
   "https://alquds.com/ar/posts/532071",
-  "https://alquds.com/ar/posts/532072"
+  "https://alquds.com/ar/posts/532072",
+  "https://alquds.com/ar/posts/532073",
+  "https://alquds.com/ar/posts/532074"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796758057",
@@ -27327,7 +27332,5 @@
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/",
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
