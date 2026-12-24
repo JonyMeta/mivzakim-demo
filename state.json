@@ -16329,7 +16329,8 @@
   "https://www.calcalist.co.il/shopping/article/s1qiouc11ql",
   "https://www.calcalist.co.il/calcalistech/article/hkl6rl9zqg",
   "https://www.calcalist.co.il/shopping/article/rjgrtlqwql",
-  "https://www.calcalist.co.il/calcalistech/article/hj11mzdq11me"
+  "https://www.calcalist.co.il/calcalistech/article/hj11mzdq11me",
+  "https://www.calcalist.co.il/market/article/byybovc11ml"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -20462,11 +20463,6 @@
   "https://www.wattan.net/ar/news/505073.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286785",
-  "https://alquds.com/ar/posts/286787",
-  "https://alquds.com/ar/posts/286788",
-  "https://alquds.com/ar/posts/286790",
-  "https://alquds.com/ar/posts/286789",
   "https://alquds.com/ar/community/5288",
   "https://alquds.com/ar/posts/286791",
   "https://alquds.com/ar/posts/286792",
@@ -23461,7 +23457,12 @@
   "https://alquds.com/ar/posts/531957",
   "https://alquds.com/ar/posts/531958",
   "https://alquds.com/ar/posts/531960",
-  "https://alquds.com/ar/posts/531961"
+  "https://alquds.com/ar/posts/531961",
+  "https://alquds.com/ar/posts/531963",
+  "https://alquds.com/ar/posts/531964",
+  "https://alquds.com/ar/posts/531966",
+  "https://alquds.com/ar/posts/531967",
+  "https://alquds.com/ar/posts/531968"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796748234",
@@ -27194,7 +27195,10 @@
   "https://www.washingtonpost.com/world/2026/12/20/hezbollah-supporters-hold-mass-rally-beirut-trash-piles-up/",
   "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
-  "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/"
+  "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/",
+  "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
