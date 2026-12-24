@@ -4061,7 +4061,8 @@
   "https://www.timesofisrael.com/liveblog_entry/ship-anchored-off-oman-reported-hit-by-projectile/",
   "https://www.timesofisrael.com/liveblog_entry/hezbollah-says-it-is-freezing-fiery-protests-for-christmas/",
   "https://www.timesofisrael.com/liveblog_entry/turkey-says-its-started-getting-rid-of-russian-s-400-defenses-ahead-of-bid-for-american-f-35-jets/",
-  "https://www.timesofisrael.com/liveblog_entry/idf-west-bank-commander-says-hes-ashamed-over-failure-to-stop-settler-violence/"
+  "https://www.timesofisrael.com/liveblog_entry/idf-west-bank-commander-says-hes-ashamed-over-failure-to-stop-settler-violence/",
+  "https://www.timesofisrael.com/liveblog_entry/minister-urges-tv-regulator-to-probe-incitement-on-airwaves-after-complaint/"
  ],
  "maariv": [
   "1393456",
@@ -18727,7 +18728,8 @@
   "https://www.sadanews.ps/news/364534.html",
   "https://www.sadanews.ps/news/364538.html",
   "https://www.sadanews.ps/business/364556.html",
-  "https://www.sadanews.ps/news/364560.html"
+  "https://www.sadanews.ps/news/364560.html",
+  "https://www.sadanews.ps/news/364564.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -20469,11 +20471,10 @@
   "https://www.wattan.net/ar/news/505069.html",
   "https://www.wattan.net/ar/news/505070.html",
   "https://www.wattan.net/ar/news/505071.html",
-  "https://www.wattan.net/ar/news/505073.html"
+  "https://www.wattan.net/ar/news/505073.html",
+  "https://www.wattan.net/ar/news/505074.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5290",
-  "https://alquds.com/ar/posts/286811",
   "https://alquds.com/ar/posts/286813",
   "https://alquds.com/ar/posts/286816",
   "https://alquds.com/ar/posts/286817",
@@ -23471,7 +23472,9 @@
   "https://alquds.com/ar/posts/531980",
   "https://alquds.com/ar/posts/531981",
   "https://alquds.com/ar/posts/531982",
-  "https://alquds.com/ar/posts/531983"
+  "https://alquds.com/ar/posts/531983",
+  "https://alquds.com/ar/posts/531985",
+  "https://alquds.com/ar/posts/531986"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796748021",
@@ -27207,7 +27210,5 @@
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/",
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
