@@ -2315,7 +2315,8 @@
   "https://www.ynet.co.il/news/article/BJzaI2cWXe",
   "https://www.ynet.co.il/news/article/r1gi83c11xx",
   "https://www.ynet.co.il/news/article/h1xcu2qw7g",
-  "https://www.ynet.co.il/news/article/rjq8jnqbqe"
+  "https://www.ynet.co.il/news/article/rjq8jnqbqe",
+  "https://www.ynet.co.il/news/article/bynha3c11xx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4112,7 +4113,8 @@
   "https://www.timesofisrael.com/liveblog_entry/zamir-says-troubling-and-ugly-wave-of-violence-against-arabs-has-no-place-in-society/",
   "https://www.timesofisrael.com/liveblog_entry/shin-bet-iran-has-been-acting-covertly-to-instigate-violent-acts-in-israel-amid-protests/",
   "https://www.timesofisrael.com/liveblog_entry/committee-tasked-with-formulating-new-idf-conscription-law-holds-first-meeting/",
-  "https://www.timesofisrael.com/liveblog_entry/eisenkot-to-update-netanyahu-tomorrow-on-trump-meeting-told-reporters-he-wants-to-find-out-what-ex-pm-agreed-to-on-ending-military-aid/"
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-to-update-netanyahu-tomorrow-on-trump-meeting-told-reporters-he-wants-to-find-out-what-ex-pm-agreed-to-on-ending-military-aid/",
+  "https://www.timesofisrael.com/liveblog_entry/in-1st-netanyahu-urges-protesters-to-refrain-from-racist-chants-but-doesnt-condemn-them/"
  ],
  "maariv": [
   "1393456",
@@ -16484,7 +16486,8 @@
   "https://www.calcalist.co.il/local_news/article/sy6ognqb7x",
   "https://www.calcalist.co.il/local_news/article/skkc1135bml",
   "https://www.calcalist.co.il/article/hkn60035zxl",
-  "https://www.calcalist.co.il/local_news/article/hji900hczxx"
+  "https://www.calcalist.co.il/local_news/article/hji900hczxx",
+  "https://www.calcalist.co.il/article/hje2ch5wqx"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -17782,7 +17785,8 @@
   "2026-12-24 16:42 שני הרוגים ומספר פצועים בפיצוץ הרכב בדמשק, הרשויות בסוריה חוקרות את נסיבות המקרה",
   "2026-12-24 16:44 הרמטכ\"ל אייל זמיר: \"אין מקום לשנאה והסתה כלפי מיעוטים שאינם יהודים\"",
   "2026-12-24 16:51 שב\"כ מזהיר: \"איראן פועלת בחשאי להניע ישראלים לפעולות אלימות בחסות מחאה לגיטימית\"",
-  "2026-12-24 17:17 אחרי ביקורו בארה\"ב: רה\"מ איזנקוט זימן את ראש האופוזיציה נתניהו לפגישת עדכון"
+  "2026-12-24 17:17 אחרי ביקורו בארה\"ב: רה\"מ איזנקוט זימן את ראש האופוזיציה נתניהו לפגישת עדכון",
+  "2026-12-24 17:50 צה\"ל ושב\"כ: יותר מ-120 מבוקשים נעצרו בשבוע האחרון ביהודה ושומרון"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -20672,7 +20676,6 @@
   "https://www.wattan.net/ar/news/505114.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527557",
   "https://alquds.com/ar/posts/527558",
   "https://alquds.com/ar/posts/527559",
   "https://alquds.com/ar/posts/527560",
@@ -23671,7 +23674,8 @@
   "https://alquds.com/ar/posts/532125",
   "https://alquds.com/ar/posts/532126",
   "https://alquds.com/ar/posts/532127",
-  "https://alquds.com/ar/posts/532128"
+  "https://alquds.com/ar/posts/532128",
+  "https://alquds.com/ar/posts/532129"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796770359",
@@ -27410,7 +27414,5 @@
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/",
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
