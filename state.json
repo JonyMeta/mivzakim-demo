@@ -16255,7 +16255,8 @@
   "https://www.calcalist.co.il/magazine/article/g8cj02dec",
   "https://www.calcalist.co.il/magazine/article/5psw2of0r",
   "https://www.calcalist.co.il/magazine/article/qy5jvdafe",
-  "https://www.calcalistech.com/ctechnews/article/yjsyedqun"
+  "https://www.calcalistech.com/ctechnews/article/yjsyedqun",
+  "https://www.calcalist.co.il/shopping/article/s1v1th9b7l"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -20352,12 +20353,11 @@
   "https://www.wattan.net/ar/news/505047.html",
   "https://www.wattan.net/ar/news/505048.html",
   "https://www.wattan.net/ar/news/505049.html",
-  "https://www.wattan.net/ar/news/505050.html"
+  "https://www.wattan.net/ar/news/505050.html",
+  "https://www.wattan.net/ar/news/505051.html",
+  "https://www.wattan.net/ar/news/505052.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286724",
-  "https://alquds.com/ar/posts/286727",
-  "https://alquds.com/ar/posts/286728",
   "https://alquds.com/ar/posts/286729",
   "https://alquds.com/ar/posts/286732",
   "https://alquds.com/ar/posts/286731",
@@ -23354,7 +23354,10 @@
   "https://alquds.com/ar/posts/531895",
   "https://alquds.com/ar/posts/531899",
   "https://alquds.com/ar/posts/531903",
-  "https://alquds.com/ar/posts/531904"
+  "https://alquds.com/ar/posts/531904",
+  "https://alquds.com/ar/posts/531905",
+  "https://alquds.com/ar/posts/531906",
+  "https://alquds.com/ar/posts/531907"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1791403230",
@@ -26611,7 +26614,8 @@
   "https://www.iranintl.com/en/202612243856",
   "https://www.iranintl.com/en/202612248346",
   "https://www.iranintl.com/en/202612240639",
-  "https://www.iranintl.com/en/202612241562"
+  "https://www.iranintl.com/en/202612241562",
+  "https://www.iranintl.com/en/202612247531"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -27085,7 +27089,5 @@
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
