@@ -2270,7 +2270,8 @@
   "https://www.ynet.co.il/news/article/bkzxhv5117g",
   "https://www.ynet.co.il/news/article/by0u0e911mg",
   "https://www.ynet.co.il/news/article/skgsmhqbqe",
-  "https://www.ynet.co.il/news/article/sy7o4bc11xg"
+  "https://www.ynet.co.il/news/article/sy7o4bc11xg",
+  "https://www.ynet.co.il/news/article/hjwo8s511mx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -9656,7 +9657,9 @@
   "https://www.haaretz.co.il/sport/nba/2026-12-24/ty-article/000001a2-a63d-da91-afeb-eebf37420000",
   "https://www.haaretz.co.il/food/restaurants-reviews/2026-12-24/ty-article-magazine/.highlight/000001a2-a1ea-db7b-a9b7-e9ea7b9b0000",
   "https://www.haaretz.co.il/gallery/music/selective-hearing/2026-12-24/ty-article-magazine/.highlight/000001a2-9d5f-d0d1-adfb-dfff0e2a0000",
-  "https://www.haaretz.co.il/magazine/flights/2026-12-24/ty-article-magazine/.highlight/000001a2-a284-da91-afeb-ea9f7d730000"
+  "https://www.haaretz.co.il/magazine/flights/2026-12-24/ty-article-magazine/.highlight/000001a2-a284-da91-afeb-ea9f7d730000",
+  "https://www.haaretz.co.il/gallery/art/artreview/2026-12-24/ty-article-magazine/.premium/000001a2-a2e1-dba8-a5f6-affb93920000",
+  "https://www.haaretz.co.il/gallery/cinema/movie-reviews/2026-12-24/ty-article-review/.premium/000001a2-3b86-d82c-a7ab-ffe68fa20000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/forreal/localy/article/22039058",
@@ -14585,7 +14588,8 @@
   "1001568748",
   "1001568797",
   "1001568809",
-  "1001568764"
+  "1001568764",
+  "1001568811"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -16250,7 +16254,8 @@
   "https://www.calcalist.co.il/magazine/article/193i6e2qo",
   "https://www.calcalist.co.il/magazine/article/g8cj02dec",
   "https://www.calcalist.co.il/magazine/article/5psw2of0r",
-  "https://www.calcalist.co.il/magazine/article/qy5jvdafe"
+  "https://www.calcalist.co.il/magazine/article/qy5jvdafe",
+  "https://www.calcalistech.com/ctechnews/article/yjsyedqun"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -18625,7 +18630,8 @@
   "https://www.sadanews.ps/news/364496.html",
   "https://www.sadanews.ps/news/364500.html",
   "https://www.sadanews.ps/news/364504.html",
-  "https://www.sadanews.ps/news/364522.html"
+  "https://www.sadanews.ps/news/364522.html",
+  "https://www.sadanews.ps/news/364526.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -27080,6 +27086,6 @@
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/"
  ],
  "_racha": {
-  "Calcalist: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 1
  }
 }
