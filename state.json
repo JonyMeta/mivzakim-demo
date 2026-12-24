@@ -4203,7 +4203,8 @@
   "https://www.timesofisrael.com/liveblog_entry/iraq-says-tanker-attacks-have-caused-more-than-700-million-in-damage/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-speaks-to-schumer-thanks-him-for-long-standing-support-of-israel/",
   "https://www.timesofisrael.com/liveblog_entry/barnea-hezbollah-was-ordering-more-beepers-than-we-could-produce/",
-  "https://www.timesofisrael.com/liveblog_entry/13-arrested-at-right-wing-riot-in-jerusalem-as-protesters-attack-police-journalists/"
+  "https://www.timesofisrael.com/liveblog_entry/13-arrested-at-right-wing-riot-in-jerusalem-as-protesters-attack-police-journalists/",
+  "https://www.timesofisrael.com/liveblog_entry/a-strike-in-iraq-hits-cars-belonging-to-iran-backed-kataeb-hezbollah/"
  ],
  "maariv": [
   "1393456",
@@ -20865,7 +20866,6 @@
   "https://www.wattan.net/ar/news/505123.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527703",
   "https://alquds.com/ar/posts/527702",
   "https://alquds.com/ar/posts/527704",
   "https://alquds.com/ar/posts/527705",
@@ -23864,11 +23864,10 @@
   "https://alquds.com/ar/posts/532232",
   "https://alquds.com/ar/posts/532235",
   "https://alquds.com/ar/posts/532236",
-  "https://alquds.com/ar/posts/532238"
+  "https://alquds.com/ar/posts/532238",
+  "https://alquds.com/ar/posts/532239"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796551898",
-  "https://www.aljazeera.net/?t=1796805017",
   "https://www.aljazeera.net/?t=1796809898",
   "https://www.aljazeera.net/?t=1796807118",
   "https://www.aljazeera.net/?t=1796790772",
@@ -26866,7 +26865,9 @@
   "https://www.aljazeera.net/?t=1798141356",
   "https://www.aljazeera.net/?t=1798144560",
   "https://www.aljazeera.net/?t=1798135480",
-  "https://www.aljazeera.net/?t=1798146871"
+  "https://www.aljazeera.net/?t=1798146871",
+  "https://www.aljazeera.net/?t=1798147455",
+  "https://www.aljazeera.net/?t=1798135958"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -27608,7 +27609,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/",
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
