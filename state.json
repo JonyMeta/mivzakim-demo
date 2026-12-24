@@ -4053,7 +4053,8 @@
   "https://www.timesofisrael.com/liveblog_entry/liberman-orders-sanctions-on-crypto-wallets-linked-to-iranian-terror-funding/",
   "https://www.timesofisrael.com/liveblog_entry/syrian-man-captured-by-israel-indicted-in-haifa-over-alleged-gun-running-scheme/",
   "https://www.timesofisrael.com/liveblog_entry/ship-anchored-off-oman-reported-hit-by-projectile/",
-  "https://www.timesofisrael.com/liveblog_entry/hezbollah-says-it-is-freezing-fiery-protests-for-christmas/"
+  "https://www.timesofisrael.com/liveblog_entry/hezbollah-says-it-is-freezing-fiery-protests-for-christmas/",
+  "https://www.timesofisrael.com/liveblog_entry/turkey-says-its-started-getting-rid-of-russian-s-400-defenses-ahead-of-bid-for-american-f-35-jets/"
  ],
  "maariv": [
   "1393456",
@@ -9692,7 +9693,8 @@
   "https://www.haaretz.co.il/sport/other/2026-12-24/ty-article-magazine/.premium/000001a2-9e92-da91-afeb-fe9f8f890000",
   "https://www.haaretz.co.il/news/politics/2026-12-24/ty-article/.premium/000001a2-a736-df37-aff6-bfb64f860000",
   "https://www.haaretz.co.il/gallery/galleryfriday/2026-12-24/ty-article-magazine/.highlight/000001a2-9cd4-d9ee-afe3-9cd508d70000",
-  "https://www.haaretz.co.il/science/archeology/2026-12-24/ty-article-magazine/.premium/000001a2-a2fa-da91-afeb-eaff67350000"
+  "https://www.haaretz.co.il/science/archeology/2026-12-24/ty-article-magazine/.premium/000001a2-a2fa-da91-afeb-eaff67350000",
+  "https://www.haaretz.co.il/gallery/galleryfriday/2026-12-24/ty-article-magazine/.highlight/000001a2-9e2c-db70-adef-de2d12400000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/mumlazim/article/22040277",
@@ -16315,7 +16317,7 @@
   "https://www.calcalist.co.il/shopping/article/rjgrtlqwql",
   "https://www.calcalist.co.il/calcalistech/article/hj11mzdq11me"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -20441,7 +20443,6 @@
   "https://www.wattan.net/ar/news/505071.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286781",
   "https://alquds.com/ar/posts/286783",
   "https://alquds.com/ar/posts/286782",
   "https://alquds.com/ar/posts/286784",
@@ -23440,7 +23441,8 @@
   "https://alquds.com/ar/posts/531953",
   "https://alquds.com/ar/posts/531954",
   "https://alquds.com/ar/posts/531955",
-  "https://alquds.com/ar/posts/531956"
+  "https://alquds.com/ar/posts/531956",
+  "https://alquds.com/ar/posts/531957"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796744004",
@@ -27174,8 +27176,5 @@
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
