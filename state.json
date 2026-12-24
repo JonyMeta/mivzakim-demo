@@ -9940,22 +9940,6 @@
   "https://www.haaretz.co.il/opinions/caricatures/2026-12-25/ty-article-opinion/000001a2-a92d-da8c-a9e3-fbffbdca0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/weather/article/22046603",
-  "https://www.israelhayom.co.il/travel/aviation/article/22046671",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22046721",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22046799",
-  "https://www.israelhayom.co.il/news/crime/article/22046825",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22046713",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22046796",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22046962",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22046973",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22046980",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22046987",
-  "https://www.israelhayom.co.il/culture/tv/article/22029907",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22046994",
-  "https://www.israelhayom.co.il/news/trending-online/article/22047016",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22047023",
-  "https://www.israelhayom.co.il/tech/space/article/22046644",
   "https://www.israelhayom.co.il/weather/article/22047035",
   "https://www.israelhayom.co.il/news/trending-online/article/22047065",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22047077",
@@ -12939,7 +12923,23 @@
   "https://www.israelhayom.co.il/news/politics/article/22137515",
   "https://www.israelhayom.co.il/health/article/22138396",
   "https://www.israelhayom.co.il/culture/books/article/22130082",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22138523"
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22138523",
+  "https://www.israelhayom.co.il/news/politics/article/22138559",
+  "https://www.israelhayom.co.il/news/politics/article/22138553",
+  "https://www.israelhayom.co.il/news/politics/article/22138555",
+  "https://www.israelhayom.co.il/news/politics/article/22138557",
+  "https://www.israelhayom.co.il/horoscopes/aries/article/22113661",
+  "https://www.israelhayom.co.il/horoscopes/taurus/article/22113662",
+  "https://www.israelhayom.co.il/horoscopes/gemini/article/22113663",
+  "https://www.israelhayom.co.il/horoscopes/cancer/article/22113664",
+  "https://www.israelhayom.co.il/horoscopes/leo/article/22113665",
+  "https://www.israelhayom.co.il/horoscopes/virgo/article/22113666",
+  "https://www.israelhayom.co.il/horoscopes/libra/article/22113667",
+  "https://www.israelhayom.co.il/horoscopes/scorpio/article/22113668",
+  "https://www.israelhayom.co.il/horoscopes/sagittarius/article/22113669",
+  "https://www.israelhayom.co.il/horoscopes/capricorn/article/22113670",
+  "https://www.israelhayom.co.il/horoscopes/aquarius/article/22113671",
+  "https://www.israelhayom.co.il/horoscopes/pisces/article/22113672"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -20865,7 +20865,8 @@
   "https://www.wattan.net/ar/news/505120.html",
   "https://www.wattan.net/ar/news/505121.html",
   "https://www.wattan.net/ar/news/505122.html",
-  "https://www.wattan.net/ar/news/505123.html"
+  "https://www.wattan.net/ar/news/505123.html",
+  "https://www.wattan.net/ar/news/505124.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/527704",
@@ -27611,8 +27612,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/",
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
