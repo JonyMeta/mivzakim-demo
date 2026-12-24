@@ -4067,7 +4067,8 @@
   "https://www.timesofisrael.com/liveblog_entry/turkey-says-its-started-getting-rid-of-russian-s-400-defenses-ahead-of-bid-for-american-f-35-jets/",
   "https://www.timesofisrael.com/liveblog_entry/idf-west-bank-commander-says-hes-ashamed-over-failure-to-stop-settler-violence/",
   "https://www.timesofisrael.com/liveblog_entry/minister-urges-tv-regulator-to-probe-incitement-on-airwaves-after-complaint/",
-  "https://www.timesofisrael.com/liveblog_entry/slovenia-confirms-it-will-stay-off-eurovision-stage-this-time-due-to-money/"
+  "https://www.timesofisrael.com/liveblog_entry/slovenia-confirms-it-will-stay-off-eurovision-stage-this-time-due-to-money/",
+  "https://www.timesofisrael.com/liveblog_entry/lod-couple-convicted-of-spying-for-iran-record-jail-term-sought/"
  ],
  "maariv": [
   "1393456",
@@ -16361,7 +16362,7 @@
   "https://www.calcalist.co.il/local_news/article/bjrrr00511xg",
   "https://www.calcalist.co.il/market/article/rjpkpdq117g"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -20500,7 +20501,6 @@
   "https://www.wattan.net/ar/news/505084.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286822",
   "https://alquds.com/ar/posts/286823",
   "https://alquds.com/ar/posts/286824",
   "https://alquds.com/ar/posts/286825",
@@ -23499,15 +23499,10 @@
   "https://alquds.com/ar/posts/531990",
   "https://alquds.com/ar/posts/531991",
   "https://alquds.com/ar/posts/531992",
-  "https://alquds.com/ar/posts/531993"
+  "https://alquds.com/ar/posts/531993",
+  "https://alquds.com/ar/posts/531994"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796726995",
-  "https://www.aljazeera.net/?t=1796751920",
-  "https://www.aljazeera.net/?t=1796732603",
-  "https://www.aljazeera.net/?t=1796737401",
-  "https://www.aljazeera.net/?t=1796368256",
-  "https://www.aljazeera.net/?t=1796741901",
   "https://www.aljazeera.net/?t=1796744050",
   "https://www.aljazeera.net/?t=1796751087",
   "https://www.aljazeera.net/?t=1796748616",
@@ -26501,7 +26496,13 @@
   "https://www.aljazeera.net/?t=1798100500",
   "https://www.aljazeera.net/?t=1797953529",
   "https://www.aljazeera.net/?t=1798102024",
-  "https://www.aljazeera.net/?t=1798106191"
+  "https://www.aljazeera.net/?t=1798106191",
+  "https://www.aljazeera.net/?t=1798091996",
+  "https://www.aljazeera.net/?t=1798102428",
+  "https://www.aljazeera.net/?t=1798096743",
+  "https://www.aljazeera.net/?t=1798098843",
+  "https://www.aljazeera.net/?t=1798101411",
+  "https://www.aljazeera.net/?t=1798098622"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -26759,7 +26760,8 @@
   "https://www.iranintl.com/en/202612241562",
   "https://www.iranintl.com/en/202612247531",
   "https://www.iranintl.com/en/202612237565",
-  "https://www.iranintl.com/en/202612242569"
+  "https://www.iranintl.com/en/202612242569",
+  "https://www.iranintl.com/en/202612241140"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
