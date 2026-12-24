@@ -16343,7 +16343,8 @@
   "https://www.calcalist.co.il/calcalistech/article/hkl6rl9zqg",
   "https://www.calcalist.co.il/shopping/article/rjgrtlqwql",
   "https://www.calcalist.co.il/calcalistech/article/hj11mzdq11me",
-  "https://www.calcalist.co.il/market/article/byybovc11ml"
+  "https://www.calcalist.co.il/market/article/byybovc11ml",
+  "https://www.calcalist.co.il/calcalistech/article/hy9fdp9zml"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -20480,8 +20481,6 @@
   "https://www.wattan.net/ar/news/505075.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286813",
-  "https://alquds.com/ar/posts/286816",
   "https://alquds.com/ar/posts/286817",
   "https://alquds.com/ar/posts/286818",
   "https://alquds.com/ar/posts/286819",
@@ -23479,7 +23478,9 @@
   "https://alquds.com/ar/posts/531982",
   "https://alquds.com/ar/posts/531983",
   "https://alquds.com/ar/posts/531985",
-  "https://alquds.com/ar/posts/531986"
+  "https://alquds.com/ar/posts/531986",
+  "https://alquds.com/ar/posts/531987",
+  "https://alquds.com/ar/posts/531988"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796726995",
@@ -27215,5 +27216,7 @@
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/",
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
