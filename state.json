@@ -2310,7 +2310,8 @@
   "https://www.ynet.co.il/news/article/hkb00aj5z7g",
   "https://www.ynet.co.il/news/article/Hktd11n9ZXx",
   "https://www.ynet.co.il/news/article/bkqrxjcwql",
-  "https://www.ynet.co.il/news/article/rkvwv3cwqg"
+  "https://www.ynet.co.il/news/article/rkvwv3cwqg",
+  "https://www.ynet.co.il/news/article/ryfvb2511ml"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5946,7 +5947,8 @@
   "1402132",
   "1402133",
   "1402141",
-  "1402145"
+  "1402145",
+  "1402161"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -16471,7 +16473,7 @@
   "https://www.calcalist.co.il/local_news/article/sy6ognqb7x",
   "https://www.calcalist.co.il/local_news/article/skkc1135bml"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -18883,7 +18885,8 @@
   "https://www.sadanews.ps/news/364624.html",
   "https://www.sadanews.ps/news/364635.html",
   "https://www.sadanews.ps/news/364639.html",
-  "https://www.sadanews.ps/news/364643.html"
+  "https://www.sadanews.ps/news/364643.html",
+  "https://www.sadanews.ps/articles/364647.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -20652,8 +20655,6 @@
   "https://www.wattan.net/ar/news/505113.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5307",
-  "https://alquds.com/ar/community/5308",
   "https://alquds.com/ar/posts/527529",
   "https://alquds.com/ar/posts/527530",
   "https://alquds.com/ar/posts/527531",
@@ -23651,11 +23652,11 @@
   "https://alquds.com/ar/posts/532111",
   "https://alquds.com/ar/posts/532112",
   "https://alquds.com/ar/posts/532114",
-  "https://alquds.com/ar/posts/532115"
+  "https://alquds.com/ar/posts/532115",
+  "https://alquds.com/ar/posts/532117",
+  "https://alquds.com/ar/posts/532118"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796764472",
-  "https://www.aljazeera.net/?t=1796765731",
   "https://www.aljazeera.net/?t=1796767101",
   "https://www.aljazeera.net/?t=1796768463",
   "https://www.aljazeera.net/?t=1796760504",
@@ -26653,7 +26654,9 @@
   "https://www.aljazeera.net/?t=1798121445",
   "https://www.aljazeera.net/?t=1798112612",
   "https://www.aljazeera.net/?t=1798121846",
-  "https://www.aljazeera.net/?t=1798114975"
+  "https://www.aljazeera.net/?t=1798114975",
+  "https://www.aljazeera.net/?t=1798119135",
+  "https://www.aljazeera.net/?t=1798120963"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
