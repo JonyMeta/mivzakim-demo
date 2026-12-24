@@ -2264,7 +2264,8 @@
   "https://www.ynet.co.il/news/article/sy2yrzqzxl",
   "https://www.ynet.co.il/news/article/r1rwxlqzqg",
   "https://www.ynet.co.il/news/article/ryidwmczxx",
-  "https://www.ynet.co.il/news/article/by2rjfqbml"
+  "https://www.ynet.co.il/news/article/by2rjfqbml",
+  "https://www.ynet.co.il/news/article/ryjhue9w7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -9643,7 +9644,6 @@
   "https://www.haaretz.co.il/sport/nba/2026-12-24/ty-article/000001a2-a63d-da91-afeb-eebf37420000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22037437",
   "https://www.israelhayom.co.il/tech/tech-news/article/22039161",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22039420",
   "https://www.israelhayom.co.il/culture/books/article/22027906",
@@ -12642,7 +12642,8 @@
   "https://www.israelhayom.co.il/sport/other-sports/article/22131067",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22131142",
   "https://www.israelhayom.co.il/culture/tv/article/22131166",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22131182"
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22131182",
+  "https://www.israelhayom.co.il/news/local/article/22131216"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16216,7 +16217,8 @@
   "https://www.calcalist.co.il/local_news/article/hyatn00yzml",
   "https://www.calcalist.co.il/real-estate/article/sjjkqstw7e",
   "https://www.calcalist.co.il/style/article/sycyqyfzql",
-  "https://www.calcalist.co.il/market/article/s1dzuq9w7x"
+  "https://www.calcalist.co.il/market/article/s1dzuq9w7x",
+  "https://www.calcalist.co.il/calcalistech/article/h1v1ln5wxg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -18585,7 +18587,8 @@
   "https://www.sadanews.ps/news/364484.html",
   "https://www.sadanews.ps/news/364480.html",
   "https://www.sadanews.ps/news/364488.html",
-  "https://www.sadanews.ps/business/364492.html"
+  "https://www.sadanews.ps/business/364492.html",
+  "https://www.sadanews.ps/news/364496.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -20300,7 +20303,9 @@
   "https://www.wattan.net/ar/news/505041.html",
   "https://www.wattan.net/ar/news/505042.html",
   "https://www.wattan.net/ar/news/505043.html",
-  "https://www.wattan.net/ar/news/505044.html"
+  "https://www.wattan.net/ar/news/505044.html",
+  "https://www.wattan.net/ar/news/505045.html",
+  "https://www.wattan.net/ar/news/505046.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/286715",
