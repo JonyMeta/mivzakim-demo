@@ -5914,7 +5914,8 @@
   "1402077",
   "1402085",
   "1402095",
-  "1402096"
+  "1402096",
+  "1402101"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -16406,9 +16407,10 @@
   "https://www.calcalist.co.il/calcalistech/article/hyrpwk9z7g",
   "https://www.calcalist.co.il/article/sjn3qkc117x",
   "https://www.calcalist.co.il/conferences/article/h1uq5kc11mg",
-  "https://www.calcalist.co.il/local_news/article/hy1o3t9w7g"
+  "https://www.calcalist.co.il/local_news/article/hy1o3t9w7g",
+  "https://www.calcalist.co.il/real-estate/article/bjizv99b7l"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -20570,10 +20572,6 @@
   "https://www.wattan.net/ar/news/505102.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286859",
-  "https://alquds.com/ar/posts/286858",
-  "https://alquds.com/ar/community/5296",
-  "https://alquds.com/ar/posts/286861",
   "https://alquds.com/ar/posts/286862",
   "https://alquds.com/ar/community/5297",
   "https://alquds.com/ar/posts/286866",
@@ -23569,7 +23567,11 @@
   "https://alquds.com/ar/posts/532051",
   "https://alquds.com/ar/posts/532052",
   "https://alquds.com/ar/posts/532055",
-  "https://alquds.com/ar/posts/532056"
+  "https://alquds.com/ar/posts/532056",
+  "https://alquds.com/ar/community/5556",
+  "https://alquds.com/ar/posts/532058",
+  "https://alquds.com/ar/posts/532059",
+  "https://alquds.com/ar/posts/532060"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796755089",
@@ -26830,7 +26832,8 @@
   "https://www.iranintl.com/en/202612247531",
   "https://www.iranintl.com/en/202612237565",
   "https://www.iranintl.com/en/202612242569",
-  "https://www.iranintl.com/en/202612241140"
+  "https://www.iranintl.com/en/202612241140",
+  "https://www.iranintl.com/en/202612243101"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
