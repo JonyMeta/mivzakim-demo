@@ -2302,7 +2302,8 @@
   "https://www.ynet.co.il/news/article/byx0jq511me",
   "https://www.ynet.co.il/news/article/byhcjiqbmx",
   "https://www.ynet.co.il/news/article/bkqp1sczxe",
-  "https://www.ynet.co.il/news/article/sj1uri9bme"
+  "https://www.ynet.co.il/news/article/sj1uri9bme",
+  "https://www.ynet.co.il/news/article/ry02uocbqg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4091,7 +4092,8 @@
   "https://www.timesofisrael.com/liveblog_entry/israel-bakes-under-record-setting-late-december-heat/",
   "https://www.timesofisrael.com/liveblog_entry/beirut-repairs-torched-christmas-tree-in-time-for-holiday/",
   "https://www.timesofisrael.com/liveblog_entry/report-suspects-in-settler-violence-now-attacking-arabs-at-protests-shin-bet-intel-indicates/",
-  "https://www.timesofisrael.com/liveblog_entry/macron-says-he-asked-iranian-president-to-stop-hostile-actions-against-france/"
+  "https://www.timesofisrael.com/liveblog_entry/macron-says-he-asked-iranian-president-to-stop-hostile-actions-against-france/",
+  "https://www.timesofisrael.com/liveblog_entry/lapid-speaks-with-counterparts-from-albania-ethiopia-montenegro-rwanda/"
  ],
  "maariv": [
   "1393456",
@@ -14738,7 +14740,8 @@
   "1001568872",
   "1001568877",
   "1001568721",
-  "1001568880"
+  "1001568880",
+  "1001568851"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -16441,7 +16444,8 @@
   "https://www.calcalist.co.il/local_news/article/sjqipq911qe",
   "https://www.calcalist.co.il/local_news/article/sj5stk5wxl",
   "https://www.calcalist.co.il/local_news/article/r1liu59bxl",
-  "https://www.calcalist.co.il/local_news/article/rkzkgoczxe"
+  "https://www.calcalist.co.il/local_news/article/rkzkgoczxe",
+  "https://www.calcalist.co.il/local_news/article/ryimzj5bqe"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
@@ -20611,9 +20615,6 @@
   "https://www.wattan.net/ar/news/505109.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/286895",
-  "https://alquds.com/ar/posts/286897",
-  "https://alquds.com/ar/posts/286898",
   "https://alquds.com/ar/posts/286899",
   "https://alquds.com/ar/posts/286900",
   "https://alquds.com/ar/posts/286904",
@@ -23610,7 +23611,10 @@
   "https://alquds.com/ar/posts/532086",
   "https://alquds.com/ar/posts/532087",
   "https://alquds.com/ar/posts/532089",
-  "https://alquds.com/ar/community/5559"
+  "https://alquds.com/ar/community/5559",
+  "https://alquds.com/ar/community/5560",
+  "https://alquds.com/ar/posts/532091",
+  "https://alquds.com/ar/posts/532092"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796757580",
@@ -27349,6 +27353,7 @@
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2,
+  "Israel Hayom: no pude leer la fuente": 1
  }
 }
