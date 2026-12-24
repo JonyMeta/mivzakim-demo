@@ -2362,7 +2362,9 @@
   "https://www.ynet.co.il/news/article/hkeyjlszme",
   "https://www.ynet.co.il/news/article/skbftgowml",
   "https://www.ynet.co.il/news/article/hjut6ljzqx",
-  "https://www.ynet.co.il/news/article/B1hGybsbXl"
+  "https://www.ynet.co.il/news/article/B1hGybsbXl",
+  "https://www.ynet.co.il/news/article/syhwrgizml",
+  "https://www.ynet.co.il/news/article/syxd11bsz7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -9914,8 +9916,6 @@
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-24/ty-article/000001a2-a979-df37-aff6-bbfb06540000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/tech/space/article/22045972",
-  "https://www.israelhayom.co.il/news/politics/article/22046440",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22046470",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22046449",
   "https://www.israelhayom.co.il/tech/tech-news/article/22046527",
@@ -12913,7 +12913,9 @@
   "https://www.israelhayom.co.il/news/geopolitics/article/22138033",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22138080",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22138053",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22138132"
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22138132",
+  "https://www.israelhayom.co.il/news/local/article/22138223",
+  "https://www.israelhayom.co.il/news/local/article/22138225"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -27578,5 +27580,7 @@
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/",
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
