@@ -9618,8 +9618,6 @@
   "https://www.haaretz.co.il/gallery/music/classicalmusic/2026-12-24/ty-article/000001a2-9d17-de08-a7f6-bddfcdd50000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/business/real-estate/article/22037969",
-  "https://www.israelhayom.co.il/business/real-estate/article/22038064",
   "https://www.israelhayom.co.il/business/real-estate/article/22038107",
   "https://www.israelhayom.co.il/culture/music/article/22037803",
   "https://www.israelhayom.co.il/business/real-estate/article/22038212",
@@ -12617,7 +12615,9 @@
   "https://www.israelhayom.co.il/business/consumers/article/22130900",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22130914",
   "https://www.israelhayom.co.il/news/world-news/article/22130934",
-  "https://www.israelhayom.co.il/news/world-news/article/22130950"
+  "https://www.israelhayom.co.il/news/world-news/article/22130950",
+  "https://www.israelhayom.co.il/news/world-news/article/22130978",
+  "https://www.israelhayom.co.il/weather/article/22130837"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -14527,7 +14527,8 @@
   "1001568709",
   "1001568719",
   "1001568796",
-  "1001568798"
+  "1001568798",
+  "1001568802"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -20237,8 +20238,6 @@
   "https://www.wattan.net/ar/news/505034.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5285",
-  "https://alquds.com/ar/posts/286696",
   "https://alquds.com/ar/posts/286698",
   "https://alquds.com/ar/posts/286700",
   "https://alquds.com/ar/posts/286701",
@@ -23236,7 +23235,9 @@
   "https://alquds.com/ar/posts/531852",
   "https://alquds.com/ar/posts/531853",
   "https://alquds.com/ar/posts/531854",
-  "https://alquds.com/ar/posts/531855"
+  "https://alquds.com/ar/posts/531855",
+  "https://alquds.com/ar/posts/531857",
+  "https://alquds.com/ar/posts/531858"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796733355",
@@ -26965,5 +26966,7 @@
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
