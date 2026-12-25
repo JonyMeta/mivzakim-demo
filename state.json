@@ -16703,7 +16703,11 @@
   "https://www.calcalist.co.il/calcalistech/article/s1sndny11mx",
   "https://www.calcalist.co.il/calcalistech/article/r1k7nmkzqe",
   "https://www.calcalist.co.il/local_news/article/sysxuh5bmg",
-  "https://www.calcalist.co.il/local_news/article/hklxzw5bxe"
+  "https://www.calcalist.co.il/local_news/article/hklxzw5bxe",
+  "https://www.calcalist.co.il/calcalistech/article/r18st49b7e",
+  "https://www.calcalist.co.il/style/article/b1fevsqbmg",
+  "https://www.calcalist.co.il/calcalistech/article/s1htvc511qe",
+  "https://www.calcalist.co.il/local_news/article/hy8wgi9bqg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19155,7 +19159,9 @@
   "https://www.sadanews.ps/news/364702.html",
   "https://www.sadanews.ps/news/364706.html",
   "https://www.sadanews.ps/news/364710.html",
-  "https://www.sadanews.ps/news/364714.html"
+  "https://www.sadanews.ps/news/364714.html",
+  "https://www.sadanews.ps/news/364718.html",
+  "https://www.sadanews.ps/news/364722.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -27687,7 +27693,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/",
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
