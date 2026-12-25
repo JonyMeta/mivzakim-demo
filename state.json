@@ -4246,7 +4246,8 @@
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-says-he-held-meeting-with-netanyahu-to-update-him-on-us-visit/",
   "https://www.timesofisrael.com/liveblog_entry/idf-rocket-and-explosive-manufacturing-sites-weapons-depot-destroyed-in-gaza-yesterday/",
   "https://www.timesofisrael.com/liveblog_entry/baqa-al-gharbiya-resident-arrested-on-suspicion-of-making-threats-against-female-mk/",
-  "https://www.timesofisrael.com/liveblog_entry/136-former-mks-ministers-sign-letter-condemning-violence-and-pogroms-against-arabs/"
+  "https://www.timesofisrael.com/liveblog_entry/136-former-mks-ministers-sign-letter-condemning-violence-and-pogroms-against-arabs/",
+  "https://www.timesofisrael.com/liveblog_entry/iran-designates-australian-navy-as-terrorist-organization-in-reciprocal-move/"
  ],
  "maariv": [
   "1393456",
@@ -16783,7 +16784,8 @@
   "https://www.calcalist.co.il/market/article/sy3ijlsz7e",
   "https://www.calcalist.co.il/market/article/bkkypiobmx",
   "https://www.calcalist.co.il/market/article/rjgmlhiwxe",
-  "https://www.calcalist.co.il/local_news/article/s1c8vcozme"
+  "https://www.calcalist.co.il/local_news/article/s1c8vcozme",
+  "https://www.calcalist.co.il/world_news/article/sk4quri11xl"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -21066,11 +21068,11 @@
   "https://www.wattan.net/ar/news/505144.html",
   "https://www.wattan.net/ar/news/505145.html",
   "https://www.wattan.net/ar/news/505146.html",
-  "https://www.wattan.net/ar/news/505147.html"
+  "https://www.wattan.net/ar/news/505147.html",
+  "https://www.wattan.net/ar/news/505148.html",
+  "https://www.wattan.net/ar/news/505149.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527877",
-  "https://alquds.com/ar/community/5322",
   "https://alquds.com/ar/posts/527878",
   "https://alquds.com/ar/posts/527882",
   "https://alquds.com/ar/posts/527883",
@@ -24068,7 +24070,9 @@
   "https://alquds.com/ar/community/5599",
   "https://alquds.com/ar/community/5600",
   "https://alquds.com/ar/posts/532430",
-  "https://alquds.com/ar/posts/532431"
+  "https://alquds.com/ar/posts/532431",
+  "https://alquds.com/ar/posts/532435",
+  "https://alquds.com/ar/posts/532436"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796827936",
