@@ -4256,7 +4256,8 @@
   "https://www.timesofisrael.com/liveblog_entry/iran-designates-australian-navy-as-terrorist-organization-in-reciprocal-move/",
   "https://www.timesofisrael.com/liveblog_entry/idf-says-it-demolished-5-hezbollah-tunnels-deep-in-southern-lebanon-buffer-zone/",
   "https://www.timesofisrael.com/liveblog_entry/two-arrested-on-suspicion-of-involvement-in-settler-violence/",
-  "https://www.timesofisrael.com/liveblog_entry/suspect-arrested-by-shin-bet-for-offenses-against-elected-official-right-wing-legal-aid-group-says/"
+  "https://www.timesofisrael.com/liveblog_entry/suspect-arrested-by-shin-bet-for-offenses-against-elected-official-right-wing-legal-aid-group-says/",
+  "https://www.timesofisrael.com/liveblog_entry/mk-yonatan-shalev-files-police-report-after-right-wing-activist-tries-to-force-open-his-car/"
  ],
  "maariv": [
   "1393456",
@@ -10044,8 +10045,6 @@
   "https://www.haaretz.co.il/news/law/2026-12-25/ty-article/.premium/000001a2-ad3f-df37-aff6-bfbfb79c0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/lifestyle/design/article/22049078",
-  "https://www.israelhayom.co.il/news/geopolitics/article/22049099",
   "https://www.israelhayom.co.il/forreal/localy/article/22049086",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22049240",
   "https://www.israelhayom.co.il/news/politics/article/22049295",
@@ -13043,7 +13042,9 @@
   "https://www.israelhayom.co.il/culture/films/article/22141008",
   "https://www.israelhayom.co.il/news/defense/article/22141254",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22141252",
-  "https://www.israelhayom.co.il/news/crime/article/22141316"
+  "https://www.israelhayom.co.il/news/crime/article/22141316",
+  "https://www.israelhayom.co.il/food/food-news/article/22141184",
+  "https://www.israelhayom.co.il/magazine/hashavua/article/22138462"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -18138,7 +18139,8 @@
   "2026-12-25 14:03 צה\"ל השמיד תשתית תת-קרקעית של חיזבאללה בדרום לבנון, ונערך לעזיבת יוניפי\"ל",
   "2026-12-25 14:38 \"כאן\" תאגיד השידור הישראלי זכה בשמונה פרסי הפורום הדוקומנטרי",
   "2026-12-25 15:18 רופא בבית החולים סורוקה נעצר בחשד שהרעיל את אשתו",
-  "2026-12-25 15:22 גורמי ביטחון: \"נעצר צעיר בחשד לאיום בפגיעה באישות פוליטית בכירה\"; הוצא צו איסור פרסום"
+  "2026-12-25 15:22 גורמי ביטחון: \"נעצר צעיר בחשד לאיום בפגיעה באישות פוליטית בכירה\"; הוצא צו איסור פרסום",
+  "2026-12-25 15:23 שב\"ס: אסיר, תושב המרכז בן 32, נפטר בבית הכלא"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -21100,8 +21102,6 @@
   "https://www.wattan.net/ar/news/505153.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527915",
-  "https://alquds.com/ar/posts/527917",
   "https://alquds.com/ar/posts/527921",
   "https://alquds.com/ar/posts/527922",
   "https://alquds.com/ar/posts/527923",
@@ -24099,7 +24099,9 @@
   "https://alquds.com/ar/posts/532456",
   "https://alquds.com/ar/posts/532457",
   "https://alquds.com/ar/posts/532459",
-  "https://alquds.com/ar/posts/532458"
+  "https://alquds.com/ar/posts/532458",
+  "https://alquds.com/ar/posts/532460",
+  "https://alquds.com/ar/community/5602"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796815427",
@@ -27854,7 +27856,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
