@@ -4270,7 +4270,8 @@
   "https://www.timesofisrael.com/liveblog_entry/tel-aviv-temperature-this-week-highest-in-at-least-100-years-for-late-december-monitor-says/",
   "https://www.timesofisrael.com/liveblog_entry/torrential-rain-in-democratic-republic-of-congo-kills-115-people-in-capital-kinshasa-officials-say/",
   "https://www.timesofisrael.com/liveblog_entry/report-golan-initiates-meeting-with-deputy-ags-to-define-limits-of-his-authority-over-police/",
-  "https://www.timesofisrael.com/liveblog_entry/kuwait-says-heinous-drone-attack-that-targeted-it-yesterday-came-from-iraqi-territory/"
+  "https://www.timesofisrael.com/liveblog_entry/kuwait-says-heinous-drone-attack-that-targeted-it-yesterday-came-from-iraqi-territory/",
+  "https://www.timesofisrael.com/liveblog_entry/russian-attack-kills-two-people-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/"
  ],
  "maariv": [
   "1393456",
@@ -10070,7 +10071,8 @@
   "https://www.haaretz.co.il/gallery/television/2026-12-25/ty-article/000001a2-ad55-d232-a9af-efd764060000",
   "https://www.haaretz.co.il/sport/basketball/2026-12-25/ty-article/000001a2-ad6b-dba8-a5f6-adfb4f0a0000",
   "https://www.haaretz.co.il/sport/israel-soccer/2026-12-25/ty-article/000001a2-ada2-da91-afeb-edbfc1d90000",
-  "https://www.haaretz.co.il/news/law/2026-12-25/ty-article/000001a2-adf5-da91-afeb-edfff7400000"
+  "https://www.haaretz.co.il/news/law/2026-12-25/ty-article/000001a2-adf5-da91-afeb-edfff7400000",
+  "https://www.haaretz.co.il/news/law/2026-12-25/ty-article/000001a2-ad32-dcd0-adbf-bd37d8c00000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22049032",
@@ -16843,7 +16845,8 @@
   "https://www.calcalist.co.il/local_news/car/article/skei4jnbxx",
   "https://www.calcalist.co.il/local_news/article/h1rdag2wqe",
   "https://www.calcalist.co.il/local_news/car/article/h1dbdw3bme",
-  "https://www.calcalist.co.il/calcalistech/article/r1rpzf311ml"
+  "https://www.calcalist.co.il/calcalistech/article/r1rpzf311ml",
+  "https://www.calcalist.co.il/world_news/article/syqckmhw7x"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -21161,7 +21164,6 @@
   "https://www.wattan.net/ar/news/505164.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527983",
   "https://alquds.com/ar/posts/527985",
   "https://alquds.com/ar/posts/527990",
   "https://alquds.com/ar/posts/527991",
@@ -24160,7 +24162,8 @@
   "https://alquds.com/ar/posts/532526",
   "https://alquds.com/ar/posts/532527",
   "https://alquds.com/ar/posts/532528",
-  "https://alquds.com/ar/posts/532529"
+  "https://alquds.com/ar/posts/532529",
+  "https://alquds.com/ar/posts/532530"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796831289",
@@ -27920,5 +27923,7 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
