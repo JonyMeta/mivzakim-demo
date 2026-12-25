@@ -2404,7 +2404,8 @@
   "https://www.ynet.co.il/news/article/syusfy211mx",
   "https://www.ynet.co.il/news/article/r1mvwkn117x",
   "https://www.ynet.co.il/news/article/sjewu1hbqx",
-  "https://www.ynet.co.il/news/article/rywdhjnwql"
+  "https://www.ynet.co.il/news/article/rywdhjnwql",
+  "https://www.ynet.co.il/news/article/S1WXDe3b7l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -10052,11 +10053,6 @@
   "https://www.haaretz.co.il/sport/basketball/2026-12-25/ty-article/000001a2-ad6b-dba8-a5f6-adfb4f0a0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/localy/article/22049086",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22049240",
-  "https://www.israelhayom.co.il/news/politics/article/22049295",
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22048933",
-  "https://www.israelhayom.co.il/news/education/article/22049223",
   "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22049344",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22049292",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22049428",
@@ -13051,7 +13047,12 @@
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22141252",
   "https://www.israelhayom.co.il/news/crime/article/22141316",
   "https://www.israelhayom.co.il/food/food-news/article/22141184",
-  "https://www.israelhayom.co.il/magazine/hashavua/article/22138462"
+  "https://www.israelhayom.co.il/magazine/hashavua/article/22138462",
+  "https://www.israelhayom.co.il/news/politics/article/22141425",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22141421",
+  "https://www.israelhayom.co.il/forreal/localy/article/22141410",
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22141473",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22141565"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15080,7 +15081,8 @@
   "1001569039",
   "1001569038",
   "1001568978",
-  "1001568610"
+  "1001568610",
+  "1001568612"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -18151,7 +18153,8 @@
   "2026-12-25 14:38 \"כאן\" תאגיד השידור הישראלי זכה בשמונה פרסי הפורום הדוקומנטרי",
   "2026-12-25 15:18 רופא בבית החולים סורוקה נעצר בחשד שהרעיל את אשתו",
   "2026-12-25 15:22 גורמי ביטחון: \"נעצר צעיר בחשד לאיום בפגיעה באישות פוליטית בכירה\"; הוצא צו איסור פרסום",
-  "2026-12-25 15:23 שב\"ס: אסיר, תושב המרכז בן 32, נפטר בבית הכלא"
+  "2026-12-25 15:23 שב\"ס: אסיר, תושב המרכז בן 32, נפטר בבית הכלא",
+  "2026-12-25 16:00 אוהדי הפועל פ\"ת פרצו למגרש והתעמתו עם שחקנים - משחק גביע המדינה מול עירוני ראשל\"צ פוצץ"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -21114,8 +21117,6 @@
   "https://www.wattan.net/ar/news/505154.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527933",
-  "https://alquds.com/ar/posts/527934",
   "https://alquds.com/ar/posts/527937",
   "https://alquds.com/ar/posts/527936",
   "https://alquds.com/ar/posts/527935",
@@ -24113,7 +24114,9 @@
   "https://alquds.com/ar/community/5160",
   "https://alquds.com/ar/community/5100",
   "https://alquds.com/ar/community/5099",
-  "https://alquds.com/ar/posts/532471"
+  "https://alquds.com/ar/posts/532471",
+  "https://alquds.com/ar/posts/532472",
+  "https://alquds.com/ar/community/5603"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796813931",
@@ -27385,7 +27388,9 @@
   "https://www.iranintl.com/en/202612253557",
   "https://www.iranintl.com/en/202612254792",
   "https://www.iranintl.com/en/202612249004",
-  "https://www.iranintl.com/en/202612255901"
+  "https://www.iranintl.com/en/202612255901",
+  "https://www.iranintl.com/en/202612255046",
+  "https://www.iranintl.com/en/202612250566"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
