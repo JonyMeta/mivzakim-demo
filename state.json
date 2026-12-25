@@ -6153,7 +6153,8 @@
   "1402402",
   "1402403",
   "1402405",
-  "1402406"
+  "1402406",
+  "1402410"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -19310,7 +19311,8 @@
   "https://www.sadanews.ps/quick-video/364793.html",
   "https://www.sadanews.ps/news/364794.html",
   "https://www.sadanews.ps/news/364798.html",
-  "https://www.sadanews.ps/business/364802.html"
+  "https://www.sadanews.ps/business/364802.html",
+  "https://www.sadanews.ps/articles/364806.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -21121,7 +21123,6 @@
   "https://www.wattan.net/ar/news/505155.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527942",
   "https://alquds.com/ar/posts/527943",
   "https://alquds.com/ar/posts/527945",
   "https://alquds.com/ar/posts/527947",
@@ -24120,7 +24121,8 @@
   "https://alquds.com/ar/posts/532475",
   "https://alquds.com/ar/posts/532476",
   "https://alquds.com/ar/posts/532477",
-  "https://alquds.com/ar/posts/532478"
+  "https://alquds.com/ar/posts/532478",
+  "https://alquds.com/ar/posts/532479"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796813931",
@@ -27877,7 +27879,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
