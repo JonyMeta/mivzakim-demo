@@ -6101,7 +6101,8 @@
   "1402306",
   "1402316",
   "1402319",
-  "1402326"
+  "1402326",
+  "1402329"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -16730,7 +16731,7 @@
   "https://www.calcalist.co.il/world_news/article/hya4e5szql",
   "https://www.calcalist.co.il/market/article/hj0chcs11ml"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -18052,7 +18053,8 @@
   "2026-12-25 09:14 צה\"ל: חוסלו שלושה מחבלי חמאס ברצועת עזה, בהם שניים שפשטו לארץ ב-7 באוקטובר",
   "2026-12-25 09:15 חשד לפשיעה לאומנית בשומרון: חשודים הציתו כלי רכב וריססו כתובות גרפיטי במג'דל בני פאדל",
   "2026-12-25 09:16 גבר כבן 60 נפצע קשה אחרי שנפל מגובה בטבריה",
-  "2026-12-25 09:07 צה\"ל: חוסלו 3 מחבלי חמאס ברצועה, בהם שניים שפשטו לישראל ב-7 באוקטובר"
+  "2026-12-25 09:07 צה\"ל: חוסלו 3 מחבלי חמאס ברצועה, בהם שניים שפשטו לישראל ב-7 באוקטובר",
+  "2026-12-25 09:58 ראש ממשלת עיראק חשף בהצהרה חריגה: \"יש מי שהתחילו לחשוב להתנקש בי\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -20986,10 +20988,10 @@
   "https://www.wattan.net/ar/news/505135.html",
   "https://www.wattan.net/ar/news/505136.html",
   "https://www.wattan.net/ar/news/505137.html",
-  "https://www.wattan.net/ar/news/505138.html"
+  "https://www.wattan.net/ar/news/505138.html",
+  "https://www.wattan.net/ar/news/505139.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527780",
   "https://alquds.com/ar/posts/527782",
   "https://alquds.com/ar/posts/527783",
   "https://alquds.com/ar/posts/527784",
@@ -23988,10 +23990,10 @@
   "https://alquds.com/ar/posts/532341",
   "https://alquds.com/ar/posts/532342",
   "https://alquds.com/ar/posts/532343",
-  "https://alquds.com/ar/posts/532346"
+  "https://alquds.com/ar/posts/532346",
+  "https://alquds.com/ar/posts/532347"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796812994",
   "https://www.aljazeera.net/?t=1796819643",
   "https://www.aljazeera.net/?t=1796728404",
   "https://www.aljazeera.net/?t=1796817093",
@@ -26990,7 +26992,8 @@
   "https://www.aljazeera.net/?t=1798018950",
   "https://www.aljazeera.net/?t=1798178224",
   "https://www.aljazeera.net/?t=1798179669",
-  "https://www.aljazeera.net/?t=1798177397"
+  "https://www.aljazeera.net/?t=1798177397",
+  "https://www.aljazeera.net/?t=1798181268"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -27736,7 +27739,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/",
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
