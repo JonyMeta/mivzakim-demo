@@ -16740,7 +16740,8 @@
   "https://www.calcalist.co.il/market/article/s1cyicsbqx",
   "https://www.calcalist.co.il/market/article/rk9u4sib7e",
   "https://www.calcalist.co.il/market/article/sy3ijlsz7e",
-  "https://www.calcalist.co.il/market/article/bkkypiobmx"
+  "https://www.calcalist.co.il/market/article/bkkypiobmx",
+  "https://www.calcalist.co.il/market/article/rjgmlhiwxe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -21012,8 +21013,6 @@
   "https://www.wattan.net/ar/news/505142.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5320",
-  "https://alquds.com/ar/posts/527802",
   "https://alquds.com/ar/posts/527803",
   "https://alquds.com/ar/posts/527804",
   "https://alquds.com/ar/community/5321",
@@ -24011,7 +24010,9 @@
   "https://alquds.com/ar/posts/532375",
   "https://alquds.com/ar/posts/532376",
   "https://alquds.com/ar/posts/532377",
-  "https://alquds.com/ar/posts/532378"
+  "https://alquds.com/ar/posts/532378",
+  "https://alquds.com/ar/community/5593",
+  "https://alquds.com/ar/community/5594"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796806274",
@@ -27761,8 +27762,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
