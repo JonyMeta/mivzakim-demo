@@ -10054,7 +10054,6 @@
   "https://www.haaretz.co.il/sport/basketball/2026-12-25/ty-article/000001a2-ad6b-dba8-a5f6-adfb4f0a0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22049344",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22049292",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22049428",
   "https://www.israelhayom.co.il/forreal/localy/article/22049471",
@@ -13053,7 +13052,8 @@
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22141421",
   "https://www.israelhayom.co.il/forreal/localy/article/22141410",
   "https://www.israelhayom.co.il/magazine/shishabat/article/22141473",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22141565"
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22141565",
+  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22141400"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -19309,7 +19309,8 @@
   "https://www.sadanews.ps/articles/364789.html",
   "https://www.sadanews.ps/quick-video/364793.html",
   "https://www.sadanews.ps/news/364794.html",
-  "https://www.sadanews.ps/news/364798.html"
+  "https://www.sadanews.ps/news/364798.html",
+  "https://www.sadanews.ps/business/364802.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -21116,13 +21117,10 @@
   "https://www.wattan.net/ar/news/505151.html",
   "https://www.wattan.net/ar/news/505152.html",
   "https://www.wattan.net/ar/news/505153.html",
-  "https://www.wattan.net/ar/news/505154.html"
+  "https://www.wattan.net/ar/news/505154.html",
+  "https://www.wattan.net/ar/news/505155.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527938",
-  "https://alquds.com/ar/posts/527939",
-  "https://alquds.com/ar/posts/527940",
-  "https://alquds.com/ar/posts/527941",
   "https://alquds.com/ar/posts/527942",
   "https://alquds.com/ar/posts/527943",
   "https://alquds.com/ar/posts/527945",
@@ -24118,7 +24116,11 @@
   "https://alquds.com/ar/community/5603",
   "https://alquds.com/ar/community/5604",
   "https://alquds.com/ar/posts/532473",
-  "https://alquds.com/ar/posts/532474"
+  "https://alquds.com/ar/posts/532474",
+  "https://alquds.com/ar/posts/532475",
+  "https://alquds.com/ar/posts/532476",
+  "https://alquds.com/ar/posts/532477",
+  "https://alquds.com/ar/posts/532478"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796813931",
@@ -27875,5 +27877,7 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
