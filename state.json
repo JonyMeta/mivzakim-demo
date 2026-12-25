@@ -19137,7 +19137,9 @@
   "https://www.sadanews.ps/news/364678.html",
   "https://www.sadanews.ps/news/364682.html",
   "https://www.sadanews.ps/news/364686.html",
-  "https://www.sadanews.ps/news/364690.html"
+  "https://www.sadanews.ps/news/364690.html",
+  "https://www.sadanews.ps/news/364694.html",
+  "https://www.sadanews.ps/business/364698.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -27667,5 +27669,8 @@
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/",
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
