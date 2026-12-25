@@ -4278,7 +4278,8 @@
   "https://www.timesofisrael.com/liveblog_entry/oy-to-the-world-tweet-that-provoked-ire-online-disappears-from-israels-official-x-account/",
   "https://www.timesofisrael.com/liveblog_entry/police-man-shot-seriously-wounded-in-shooting-in-umm-al-fahm/",
   "https://www.timesofisrael.com/liveblog_entry/senior-government-official-said-to-warn-israel-a-step-away-from-political-assassination/",
-  "https://www.timesofisrael.com/liveblog_entry/vessel-unloading-fuel-attacked-at-yemen-port-houthi-tv-blames-saudi-led-coalition-says-two-killed/"
+  "https://www.timesofisrael.com/liveblog_entry/vessel-unloading-fuel-attacked-at-yemen-port-houthi-tv-blames-saudi-led-coalition-says-two-killed/",
+  "https://www.timesofisrael.com/liveblog_entry/powerful-iran-backed-iraqi-militia-claims-thursday-drone-attack-on-kuwait/"
  ],
  "maariv": [
   "1393456",
@@ -21210,8 +21211,6 @@
   "https://www.wattan.net/ar/news/505176.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528033",
-  "https://alquds.com/ar/posts/528038",
   "https://alquds.com/ar/posts/528041",
   "https://alquds.com/ar/posts/528042",
   "https://alquds.com/ar/posts/528047",
@@ -24209,10 +24208,11 @@
   "https://alquds.com/ar/posts/532561",
   "https://alquds.com/ar/posts/532562",
   "https://alquds.com/ar/posts/532563",
-  "https://alquds.com/ar/posts/532564"
+  "https://alquds.com/ar/posts/532564",
+  "https://alquds.com/ar/posts/532567",
+  "https://alquds.com/ar/posts/532568"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796826168",
   "https://www.aljazeera.net/?t=1796850253",
   "https://www.aljazeera.net/?t=1796848869",
   "https://www.aljazeera.net/?t=1796858238",
@@ -27211,7 +27211,8 @@
   "https://www.aljazeera.net/?t=1798220638",
   "https://www.aljazeera.net/?t=1798217510",
   "https://www.aljazeera.net/?t=1798218922",
-  "https://www.aljazeera.net/?t=1798216274"
+  "https://www.aljazeera.net/?t=1798216274",
+  "https://www.aljazeera.net/?t=1798213721"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -27971,6 +27972,6 @@
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2
  }
 }
