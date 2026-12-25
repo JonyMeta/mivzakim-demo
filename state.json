@@ -2393,7 +2393,8 @@
   "https://www.ynet.co.il/news/article/rk0o3iiwxe",
   "https://www.ynet.co.il/news/article/s1gw73i11xx",
   "https://www.ynet.co.il/news/article/rjlpnniwxx",
-  "https://www.ynet.co.il/news/article/rywr53ob7x"
+  "https://www.ynet.co.il/news/article/rywr53ob7x",
+  "https://www.ynet.co.il/news/article/rkizhnjbql"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -16756,7 +16757,7 @@
   "https://www.calcalist.co.il/market/article/rjgmlhiwxe",
   "https://www.calcalist.co.il/local_news/article/s1c8vcozme"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -18083,7 +18084,8 @@
   "2026-12-25 10:18 דיווח: המורדים בסודאן חצו את הגבול האתיופי כדי להיערך לתקיפת עמדות של צבא סודאן",
   "2026-12-25 10:51 הוארך מעצר הנהג שדרס למוות בן 12 בקריית אתא; נבדק חשד שהיה תחת השפעת סמים",
   "2026-12-25 11:36 רשות שדות התעופה: בן 13 ניסה להסתנן למרחב האווירי בנתב\"ג ונעצר",
-  "2026-12-25 11:42 הולך רגל כבן 30 נפצע קשה מפגיעת אופנוע בחיפה"
+  "2026-12-25 11:42 הולך רגל כבן 30 נפצע קשה מפגיעת אופנוע בחיפה",
+  "2026-12-25 11:47 רכבת ישראל: אדם נפגע מרכבת מטען חולפת, כשנכנס בניגוד להנחיות לשטח מסילה ליד קריית גת"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -21029,7 +21031,6 @@
   "https://www.wattan.net/ar/news/505143.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527816",
   "https://alquds.com/ar/posts/527819",
   "https://alquds.com/ar/posts/527820",
   "https://alquds.com/ar/posts/527821",
@@ -24028,7 +24029,8 @@
   "https://alquds.com/ar/posts/532392",
   "https://alquds.com/ar/posts/532393",
   "https://alquds.com/ar/posts/532394",
-  "https://alquds.com/ar/posts/532395"
+  "https://alquds.com/ar/posts/532395",
+  "https://alquds.com/ar/posts/532399"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796749703",
