@@ -2407,7 +2407,8 @@
   "https://www.ynet.co.il/news/article/rywdhjnwql",
   "https://www.ynet.co.il/news/article/S1WXDe3b7l",
   "https://www.ynet.co.il/news/article/byj4yl3zqe",
-  "https://www.ynet.co.il/news/article/r1v4jgh11xx"
+  "https://www.ynet.co.il/news/article/r1v4jgh11xx",
+  "https://www.ynet.co.il/news/article/sky15z3bml"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4261,7 +4262,9 @@
   "https://www.timesofisrael.com/liveblog_entry/two-arrested-on-suspicion-of-involvement-in-settler-violence/",
   "https://www.timesofisrael.com/liveblog_entry/suspect-arrested-by-shin-bet-for-offenses-against-elected-official-right-wing-legal-aid-group-says/",
   "https://www.timesofisrael.com/liveblog_entry/mk-yonatan-shalev-files-police-report-after-right-wing-activist-tries-to-force-open-his-car/",
-  "https://www.timesofisrael.com/liveblog_entry/eisenkot-to-discuss-violence-with-nsc-education-minister-amid-racist-assaults-at-protests/"
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-to-discuss-violence-with-nsc-education-minister-amid-racist-assaults-at-protests/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-pledges-to-bring-back-regular-updates-with-opposition-head-after-meeting-netanyahu/",
+  "https://www.timesofisrael.com/liveblog_entry/uk-maritime-agency-tanker-struck-in-persian-gulf-all-crew-safe-after-fire-extinguished/"
  ],
  "maariv": [
   "1393456",
@@ -16826,7 +16829,8 @@
   "https://www.calcalist.co.il/local_news/article/s1c8vcozme",
   "https://www.calcalist.co.il/world_news/article/sk4quri11xl",
   "https://www.calcalist.co.il/local_news/car/article/skei4jnbxx",
-  "https://www.calcalist.co.il/local_news/article/h1rdag2wqe"
+  "https://www.calcalist.co.il/local_news/article/h1rdag2wqe",
+  "https://www.calcalist.co.il/local_news/car/article/h1dbdw3bme"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -21132,9 +21136,6 @@
   "https://www.wattan.net/ar/news/505155.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527954",
-  "https://alquds.com/ar/posts/527955",
-  "https://alquds.com/ar/posts/527957",
   "https://alquds.com/ar/posts/527958",
   "https://alquds.com/ar/posts/527959",
   "https://alquds.com/ar/posts/527960",
@@ -24131,16 +24132,12 @@
   "https://alquds.com/ar/posts/532490",
   "https://alquds.com/ar/posts/532491",
   "https://alquds.com/ar/posts/532493",
-  "https://alquds.com/ar/posts/532494"
+  "https://alquds.com/ar/posts/532494",
+  "https://alquds.com/ar/posts/532499",
+  "https://alquds.com/ar/posts/532500",
+  "https://alquds.com/ar/posts/532501"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796827831",
-  "https://www.aljazeera.net/?t=1796834006",
-  "https://www.aljazeera.net/?t=1796840362",
-  "https://www.aljazeera.net/?t=1796653480",
-  "https://www.aljazeera.net/?t=1796800326",
-  "https://www.aljazeera.net/?t=1796837685",
-  "https://www.aljazeera.net/?t=1796837648",
   "https://www.aljazeera.net/?t=1796828619",
   "https://www.aljazeera.net/?t=1796842486",
   "https://www.aljazeera.net/?t=1796829345",
@@ -27133,7 +27130,14 @@
   "https://www.aljazeera.net/?t=1798202990",
   "https://www.aljazeera.net/?t=1798199574",
   "https://www.aljazeera.net/?t=1798206154",
-  "https://www.aljazeera.net/?t=1798200338"
+  "https://www.aljazeera.net/?t=1798200338",
+  "https://www.aljazeera.net/?t=1798151576",
+  "https://www.aljazeera.net/?t=1798209403",
+  "https://www.aljazeera.net/?t=1798204592",
+  "https://www.aljazeera.net/?t=1798207296",
+  "https://www.aljazeera.net/?t=1798206877",
+  "https://www.aljazeera.net/?t=1798123293",
+  "https://www.aljazeera.net/?t=1798208241"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
