@@ -2392,7 +2392,8 @@
   "https://www.ynet.co.il/news/article/bkmvuso11qg",
   "https://www.ynet.co.il/news/article/rk0o3iiwxe",
   "https://www.ynet.co.il/news/article/s1gw73i11xx",
-  "https://www.ynet.co.il/news/article/rjlpnniwxx"
+  "https://www.ynet.co.il/news/article/rjlpnniwxx",
+  "https://www.ynet.co.il/news/article/rywr53ob7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -16752,7 +16753,7 @@
   "https://www.calcalist.co.il/market/article/rjgmlhiwxe",
   "https://www.calcalist.co.il/local_news/article/s1c8vcozme"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -24026,7 +24027,6 @@
   "https://alquds.com/ar/posts/532393"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796824711",
   "https://www.aljazeera.net/?t=1796749703",
   "https://www.aljazeera.net/?t=1796811396",
   "https://www.aljazeera.net/?t=1796811535",
@@ -27025,7 +27025,8 @@
   "https://www.aljazeera.net/?t=1798180633",
   "https://www.aljazeera.net/?t=1798184018",
   "https://www.aljazeera.net/?t=1798188270",
-  "https://www.aljazeera.net/?t=1798177719"
+  "https://www.aljazeera.net/?t=1798177719",
+  "https://www.aljazeera.net/?t=1797931570"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -27773,5 +27774,7 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
