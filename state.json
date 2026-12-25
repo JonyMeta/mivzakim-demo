@@ -10015,10 +10015,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-25/ty-article-magazine/.premium/000001a2-ac5b-df37-aff6-bffba8670000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22048285",
-  "https://www.israelhayom.co.il/lifestyle/design/article/22048277",
-  "https://www.israelhayom.co.il/news/politics/article/22048305",
-  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22048156",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22048382",
   "https://www.israelhayom.co.il/travel/aviation/article/22048394",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22048458",
@@ -13014,7 +13010,11 @@
   "https://www.israelhayom.co.il/travel/aviation/article/22140194",
   "https://www.israelhayom.co.il/sport/offside/article/22139324",
   "https://www.israelhayom.co.il/news/local/article/22140170",
-  "https://www.israelhayom.co.il/news/local/article/22140228"
+  "https://www.israelhayom.co.il/news/local/article/22140228",
+  "https://www.israelhayom.co.il/sport/opinions-sport/article/22140098",
+  "https://www.israelhayom.co.il/news/geopolitics/article/22140341",
+  "https://www.israelhayom.co.il/culture/tv/article/22140323",
+  "https://www.israelhayom.co.il/news/local/article/22140369"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13949,7 +13949,8 @@
   "https://www.jpost.com/israel-news/defense-news/article-919347",
   "https://www.jpost.com/israel-news/article-919340",
   "https://www.jpost.com/israel-news/defense-news/article-919349",
-  "https://www.jpost.com/israel-news/article-919350"
+  "https://www.jpost.com/israel-news/article-919350",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919353"
  ],
  "globes": [
   "1001565252",
@@ -18095,7 +18096,8 @@
   "2026-12-25 11:36 רשות שדות התעופה: בן 13 ניסה להסתנן למרחב האווירי בנתב\"ג ונעצר",
   "2026-12-25 11:42 הולך רגל כבן 30 נפצע קשה מפגיעת אופנוע בחיפה",
   "2026-12-25 11:47 רכבת ישראל: אדם נפגע מרכבת מטען חולפת, כשנכנס בניגוד להנחיות לשטח מסילה ליד קריית גת",
-  "2026-12-25 11:57 הסתיימה פגישת העדכון של איזנקוט ונתניהו; לשכת רה\"מ: \"המזכיר הצבאי נכח לכל אורכה\""
+  "2026-12-25 11:57 הסתיימה פגישת העדכון של איזנקוט ונתניהו; לשכת רה\"מ: \"המזכיר הצבאי נכח לכל אורכה\"",
+  "2026-12-25 12:30 אלון, אביו של תמיר נמרודי, על תחקיר צה\"ל: \"מבקש שהטייס שתקף לא יישא את זה על ליבו\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -24044,12 +24046,6 @@
   "https://alquds.com/ar/posts/532409"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796733546",
-  "https://www.aljazeera.net/?t=1796821478",
-  "https://www.aljazeera.net/?t=1796821782",
-  "https://www.aljazeera.net/?t=1796813922",
-  "https://www.aljazeera.net/?t=1796822376",
-  "https://www.aljazeera.net/?t=1796825073",
   "https://www.aljazeera.net/?t=1796809806",
   "https://www.aljazeera.net/?t=1796827168",
   "https://www.aljazeera.net/?t=1796823436",
@@ -27043,7 +27039,13 @@
   "https://www.aljazeera.net/?t=1798185483",
   "https://www.aljazeera.net/?t=1798185951",
   "https://www.aljazeera.net/?t=1798181255",
-  "https://www.aljazeera.net/?t=1798152417"
+  "https://www.aljazeera.net/?t=1798152417",
+  "https://www.aljazeera.net/?t=1798184411",
+  "https://www.aljazeera.net/?t=1798187492",
+  "https://www.aljazeera.net/?t=1798184584",
+  "https://www.aljazeera.net/?t=1798188739",
+  "https://www.aljazeera.net/?t=1798185804",
+  "https://www.aljazeera.net/?t=1798187810"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
