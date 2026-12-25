@@ -6158,7 +6158,8 @@
   "1402406",
   "1402410",
   "1402411",
-  "1402414"
+  "1402414",
+  "1402420"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10059,7 +10060,6 @@
   "https://www.haaretz.co.il/sport/basketball/2026-12-25/ty-article/000001a2-ad6b-dba8-a5f6-adfb4f0a0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/geopolitics/article/22049499",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22049331",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22049585",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22049548",
@@ -13058,7 +13058,8 @@
   "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22141400",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22141715",
   "https://www.israelhayom.co.il/culture/stage/article/22141759",
-  "https://www.israelhayom.co.il/news/local/article/22141752"
+  "https://www.israelhayom.co.il/news/local/article/22141752",
+  "https://www.israelhayom.co.il/news/politics/article/22141777"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -27887,7 +27888,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
