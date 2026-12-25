@@ -10113,7 +10113,9 @@
   "https://www.haaretz.co.il/news/law/2026-12-25/ty-article/000001a2-adf5-da91-afeb-edfff7400000",
   "https://www.haaretz.co.il/news/law/2026-12-25/ty-article/000001a2-ad32-dcd0-adbf-bd37d8c00000",
   "https://www.haaretz.co.il/sport/nba/2026-12-25/ty-article/000001a2-aebd-dcd0-adbf-bebd1fe10000",
-  "https://www.haaretz.co.il/sport/nba/2026-12-26/ty-article/000001a2-af35-da8c-a9e3-ffffbc990000"
+  "https://www.haaretz.co.il/sport/nba/2026-12-26/ty-article/000001a2-af35-da8c-a9e3-ffffbc990000",
+  "https://www.haaretz.co.il/news/dailynews/2026-12-26/ty-article-live/000001a2-af48-dcd0-adbf-bf5dc9370000",
+  "https://www.haaretz.co.il/sport/nba/2026-12-26/ty-article/000001a2-af48-da8c-a9e3-fffeb0c20000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/forreal/paparazzi/article/22050080",
@@ -19407,7 +19409,8 @@
   "https://www.sadanews.ps/news/364859.html",
   "https://www.sadanews.ps/news/364863.html",
   "https://www.sadanews.ps/news/364867.html",
-  "https://www.sadanews.ps/articles/364871.html"
+  "https://www.sadanews.ps/articles/364871.html",
+  "https://www.sadanews.ps/news/364875.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -24247,9 +24250,6 @@
   "https://alquds.com/ar/posts/532596"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?p=10231474",
-  "https://www.aljazeera.net/?t=1796748838",
-  "https://www.aljazeera.net/?t=1796812969",
   "https://www.aljazeera.net/?t=1796881703",
   "https://www.aljazeera.net/?t=1796185592",
   "https://www.aljazeera.net/?t=1796872103",
@@ -27246,7 +27246,10 @@
   "https://www.aljazeera.net/?t=1798226789",
   "https://www.aljazeera.net/?t=1798223600",
   "https://www.aljazeera.net/?t=1798226996",
-  "https://www.aljazeera.net/?t=1798229244"
+  "https://www.aljazeera.net/?t=1798229244",
+  "https://www.aljazeera.net/?t=1798232796",
+  "https://www.aljazeera.net/?t=1798222010",
+  "https://www.aljazeera.net/?t=1798234722"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -28006,7 +28009,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2
- }
+ "_racha": {}
 }
