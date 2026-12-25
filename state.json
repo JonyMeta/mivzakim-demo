@@ -6126,7 +6126,9 @@
   "1402361",
   "1402362",
   "1402363",
-  "1402369"
+  "1402369",
+  "1402376",
+  "1402378"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -21057,8 +21059,6 @@
   "https://www.wattan.net/ar/news/505145.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527856",
-  "https://alquds.com/ar/posts/527857",
   "https://alquds.com/ar/posts/527858",
   "https://alquds.com/ar/posts/527863",
   "https://alquds.com/ar/posts/527864",
@@ -24056,11 +24056,11 @@
   "https://alquds.com/ar/community/5596",
   "https://alquds.com/ar/posts/532416",
   "https://alquds.com/ar/posts/532417",
-  "https://alquds.com/ar/posts/532421"
+  "https://alquds.com/ar/posts/532421",
+  "https://alquds.com/ar/posts/532422",
+  "https://alquds.com/ar/posts/532423"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796747722",
-  "https://www.aljazeera.net/?t=1796826695",
   "https://www.aljazeera.net/?t=1796820038",
   "https://www.aljazeera.net/?t=1796811982",
   "https://www.aljazeera.net/?t=1796806768",
@@ -27058,7 +27058,9 @@
   "https://www.aljazeera.net/?t=1798187125",
   "https://www.aljazeera.net/?t=1798191760",
   "https://www.aljazeera.net/?t=1798183836",
-  "https://www.aljazeera.net/?t=1798160208"
+  "https://www.aljazeera.net/?t=1798160208",
+  "https://www.aljazeera.net/?t=1798189992",
+  "https://www.aljazeera.net/?t=1798189110"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -27808,8 +27810,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
