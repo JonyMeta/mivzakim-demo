@@ -9995,13 +9995,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-25/ty-article/.premium/000001a2-abcc-da8c-a9e3-fbfe85810000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/offside/article/22047831",
-  "https://www.israelhayom.co.il/news/world-news/article/22047833",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22047892",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22047885",
-  "https://www.israelhayom.co.il/lifestyle/relationship/article/22047829",
-  "https://www.israelhayom.co.il/news/world-news/article/22047958",
-  "https://www.israelhayom.co.il/news/politics/article/22047933",
   "https://www.israelhayom.co.il/culture/tv/article/22048014",
   "https://www.israelhayom.co.il/news/politics/article/22048043",
   "https://www.israelhayom.co.il/news/politics/article/22048087",
@@ -12994,7 +12987,14 @@
   "https://www.israelhayom.co.il/news/local/article/22139482",
   "https://www.israelhayom.co.il/news/local/article/22139525",
   "https://www.israelhayom.co.il/lifestyle/article/22134765",
-  "https://www.israelhayom.co.il/news/defense/article/22139629"
+  "https://www.israelhayom.co.il/news/defense/article/22139629",
+  "https://www.israelhayom.co.il/mumlazim/article/22139924",
+  "https://www.israelhayom.co.il/business/article/22139653",
+  "https://www.israelhayom.co.il/news/local/article/22139700",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22139673",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22139768",
+  "https://www.israelhayom.co.il/news/local/article/22139010",
+  "https://www.israelhayom.co.il/sport/offside/article/22139607"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -13927,7 +13927,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919329",
   "https://www.jpost.com/israel-news/article-919342",
   "https://www.jpost.com/israel-news/defense-news/article-919347",
-  "https://www.jpost.com/israel-news/article-919340"
+  "https://www.jpost.com/israel-news/article-919340",
+  "https://www.jpost.com/israel-news/defense-news/article-919349"
  ],
  "globes": [
   "1001565252",
@@ -21011,9 +21012,6 @@
   "https://www.wattan.net/ar/news/505142.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527797",
-  "https://alquds.com/ar/posts/527798",
-  "https://alquds.com/ar/posts/527799",
   "https://alquds.com/ar/community/5320",
   "https://alquds.com/ar/posts/527802",
   "https://alquds.com/ar/posts/527803",
@@ -24010,7 +24008,10 @@
   "https://alquds.com/ar/posts/532370",
   "https://alquds.com/ar/posts/532371",
   "https://alquds.com/ar/posts/532372",
-  "https://alquds.com/ar/posts/532375"
+  "https://alquds.com/ar/posts/532375",
+  "https://alquds.com/ar/posts/532376",
+  "https://alquds.com/ar/posts/532377",
+  "https://alquds.com/ar/posts/532378"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796806274",
@@ -27760,5 +27761,8 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
