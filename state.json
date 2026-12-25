@@ -4274,7 +4274,8 @@
   "https://www.timesofisrael.com/liveblog_entry/torrential-rain-in-democratic-republic-of-congo-kills-115-people-in-capital-kinshasa-officials-say/",
   "https://www.timesofisrael.com/liveblog_entry/report-golan-initiates-meeting-with-deputy-ags-to-define-limits-of-his-authority-over-police/",
   "https://www.timesofisrael.com/liveblog_entry/kuwait-says-heinous-drone-attack-that-targeted-it-yesterday-came-from-iraqi-territory/",
-  "https://www.timesofisrael.com/liveblog_entry/russian-attack-kills-two-people-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/"
+  "https://www.timesofisrael.com/liveblog_entry/russian-attack-kills-two-people-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/",
+  "https://www.timesofisrael.com/liveblog_entry/oy-to-the-world-tweet-that-provoked-ire-online-disappears-from-israels-official-x-account/"
  ],
  "maariv": [
   "1393456",
@@ -21185,7 +21186,6 @@
   "https://www.wattan.net/ar/news/505168.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528015",
   "https://alquds.com/ar/posts/528017",
   "https://alquds.com/ar/posts/528018",
   "https://alquds.com/ar/posts/528019",
@@ -24184,12 +24184,10 @@
   "https://alquds.com/ar/community/5613",
   "https://alquds.com/ar/posts/532545",
   "https://alquds.com/ar/posts/532546",
-  "https://alquds.com/ar/posts/532547"
+  "https://alquds.com/ar/posts/532547",
+  "https://alquds.com/ar/posts/532548"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796846161",
-  "https://www.aljazeera.net/?t=1796847144",
-  "https://www.aljazeera.net/?t=1796846632",
   "https://www.aljazeera.net/?t=1796850327",
   "https://www.aljazeera.net/?t=1796843177",
   "https://www.aljazeera.net/?t=1796820925",
@@ -27186,7 +27184,10 @@
   "https://www.aljazeera.net/?t=1798218628",
   "https://www.aljazeera.net/?t=1798034974",
   "https://www.aljazeera.net/?t=1798217400",
-  "https://www.aljazeera.net/?t=1798211482"
+  "https://www.aljazeera.net/?t=1798211482",
+  "https://www.aljazeera.net/?t=1798222239",
+  "https://www.aljazeera.net/?t=1798211750",
+  "https://www.aljazeera.net/?t=1798214763"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -27944,5 +27945,8 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
