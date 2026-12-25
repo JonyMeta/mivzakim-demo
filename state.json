@@ -15003,7 +15003,8 @@
   "1001568934",
   "1001569035",
   "1001568954",
-  "1001569036"
+  "1001569036",
+  "1001569003"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -23997,11 +23998,6 @@
   "https://alquds.com/ar/posts/532347"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796819643",
-  "https://www.aljazeera.net/?t=1796728404",
-  "https://www.aljazeera.net/?t=1796817093",
-  "https://www.aljazeera.net/?t=1796818291",
-  "https://www.aljazeera.net/?t=1796823284",
   "https://www.aljazeera.net/?t=1796803980",
   "https://www.aljazeera.net/?t=1796817998",
   "https://www.aljazeera.net/?t=1796806274",
@@ -26996,7 +26992,12 @@
   "https://www.aljazeera.net/?t=1798178224",
   "https://www.aljazeera.net/?t=1798179669",
   "https://www.aljazeera.net/?t=1798177397",
-  "https://www.aljazeera.net/?t=1798181268"
+  "https://www.aljazeera.net/?t=1798181268",
+  "https://www.aljazeera.net/?t=1798185519",
+  "https://www.aljazeera.net/?t=1798181252",
+  "https://www.aljazeera.net/?t=1798181012",
+  "https://www.aljazeera.net/?t=1798172435",
+  "https://www.aljazeera.net/?t=1798171487"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -27743,7 +27744,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
