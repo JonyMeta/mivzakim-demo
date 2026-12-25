@@ -2383,7 +2383,8 @@
   "https://www.ynet.co.il/news/article/sksnppjbmx",
   "https://www.ynet.co.il/news/article/syinouiwmg",
   "https://www.ynet.co.il/news/article/syfvcuswmg",
-  "https://www.ynet.co.il/news/article/b1bb119j11qg"
+  "https://www.ynet.co.il/news/article/b1bb119j11qg",
+  "https://www.ynet.co.il/news/article/rkv1hcj117g"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -6092,7 +6093,8 @@
   "1402294",
   "1402295",
   "1402305",
-  "1402306"
+  "1402306",
+  "1402316"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -16717,9 +16719,10 @@
   "https://www.calcalist.co.il/style/article/b1fevsqbmg",
   "https://www.calcalist.co.il/calcalistech/article/s1htvc511qe",
   "https://www.calcalist.co.il/local_news/article/hy8wgi9bqg",
-  "https://www.calcalist.co.il/world_news/article/bkge7pqz7x"
+  "https://www.calcalist.co.il/world_news/article/bkge7pqz7x",
+  "https://www.calcalist.co.il/world_news/article/hya4e5szql"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -19178,7 +19181,8 @@
   "https://www.sadanews.ps/news/364734.html",
   "https://www.sadanews.ps/news/364738.html",
   "https://www.sadanews.ps/news/364749.html",
-  "https://www.sadanews.ps/news/364753.html"
+  "https://www.sadanews.ps/news/364753.html",
+  "https://www.sadanews.ps/news/364757.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
