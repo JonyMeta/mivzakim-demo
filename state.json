@@ -21249,7 +21249,6 @@
   "https://www.wattan.net/ar/news/505182.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528091",
   "https://alquds.com/ar/posts/528095",
   "https://alquds.com/ar/posts/528096",
   "https://alquds.com/ar/posts/528097",
@@ -24248,7 +24247,8 @@
   "https://alquds.com/ar/posts/532593",
   "https://alquds.com/ar/posts/532594",
   "https://alquds.com/ar/posts/532595",
-  "https://alquds.com/ar/posts/532596"
+  "https://alquds.com/ar/posts/532596",
+  "https://alquds.com/ar/posts/532599"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796881703",
@@ -28011,6 +28011,7 @@
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2,
+  "Calcalist: no pude leer la fuente": 1
  }
 }
