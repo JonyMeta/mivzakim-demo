@@ -6210,7 +6210,9 @@
   "1402480",
   "1402481",
   "1402483",
-  "1402484"
+  "1402484",
+  "1402487",
+  "1402488"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -21246,7 +21248,8 @@
   "https://www.wattan.net/ar/news/505179.html",
   "https://www.wattan.net/ar/news/505180.html",
   "https://www.wattan.net/ar/news/505181.html",
-  "https://www.wattan.net/ar/news/505182.html"
+  "https://www.wattan.net/ar/news/505182.html",
+  "https://www.wattan.net/ar/news/505183.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/528095",
@@ -28010,8 +28013,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 3,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
