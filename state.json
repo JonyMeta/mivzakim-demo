@@ -10048,7 +10048,8 @@
   "https://www.haaretz.co.il/gallery/media/2026-12-25/ty-article/.premium/000001a2-acec-de81-a5e2-aded53eb0000",
   "https://www.haaretz.co.il/news/politi/2026-12-25/ty-article/.premium/000001a2-ad04-dba8-a5f6-addebad20000",
   "https://www.haaretz.co.il/news/law/2026-12-25/ty-article/.premium/000001a2-ad3f-df37-aff6-bfbfb79c0000",
-  "https://www.haaretz.co.il/gallery/television/2026-12-25/ty-article/000001a2-ad55-d232-a9af-efd764060000"
+  "https://www.haaretz.co.il/gallery/television/2026-12-25/ty-article/000001a2-ad55-d232-a9af-efd764060000",
+  "https://www.haaretz.co.il/sport/basketball/2026-12-25/ty-article/000001a2-ad6b-dba8-a5f6-adfb4f0a0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/forreal/localy/article/22049086",
@@ -16815,7 +16816,7 @@
   "https://www.calcalist.co.il/world_news/article/sk4quri11xl",
   "https://www.calcalist.co.il/local_news/car/article/skei4jnbxx"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -21113,7 +21114,6 @@
   "https://www.wattan.net/ar/news/505154.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527932",
   "https://alquds.com/ar/posts/527933",
   "https://alquds.com/ar/posts/527934",
   "https://alquds.com/ar/posts/527937",
@@ -24112,10 +24112,10 @@
   "https://alquds.com/ar/community/5027",
   "https://alquds.com/ar/community/5160",
   "https://alquds.com/ar/community/5100",
-  "https://alquds.com/ar/community/5099"
+  "https://alquds.com/ar/community/5099",
+  "https://alquds.com/ar/posts/532471"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796834954",
   "https://www.aljazeera.net/?t=1796813931",
   "https://www.aljazeera.net/?t=1796833044",
   "https://www.aljazeera.net/?t=1796836829",
@@ -27114,7 +27114,8 @@
   "https://www.aljazeera.net/?t=1798198102",
   "https://www.aljazeera.net/?t=1798192526",
   "https://www.aljazeera.net/?t=1798192866",
-  "https://www.aljazeera.net/?t=1798198860"
+  "https://www.aljazeera.net/?t=1798198860",
+  "https://www.aljazeera.net/?t=1798204278"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
