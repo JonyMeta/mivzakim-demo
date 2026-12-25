@@ -18137,7 +18137,8 @@
   "2026-12-25 12:30 אלון, אביו של תמיר נמרודי, על תחקיר צה\"ל: \"מבקש שהטייס שתקף לא יישא את זה על ליבו\"",
   "2026-12-25 14:03 צה\"ל השמיד תשתית תת-קרקעית של חיזבאללה בדרום לבנון, ונערך לעזיבת יוניפי\"ל",
   "2026-12-25 14:38 \"כאן\" תאגיד השידור הישראלי זכה בשמונה פרסי הפורום הדוקומנטרי",
-  "2026-12-25 15:18 רופא בבית החולים סורוקה נעצר בחשד שהרעיל את אשתו"
+  "2026-12-25 15:18 רופא בבית החולים סורוקה נעצר בחשד שהרעיל את אשתו",
+  "2026-12-25 15:22 גורמי ביטחון: \"נעצר צעיר בחשד לאיום בפגיעה באישות פוליטית בכירה\"; הוצא צו איסור פרסום"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -21099,9 +21100,6 @@
   "https://www.wattan.net/ar/news/505153.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527907",
-  "https://alquds.com/ar/posts/527913",
-  "https://alquds.com/ar/posts/527914",
   "https://alquds.com/ar/posts/527915",
   "https://alquds.com/ar/posts/527917",
   "https://alquds.com/ar/posts/527921",
@@ -24098,7 +24096,10 @@
   "https://alquds.com/ar/posts/532452",
   "https://alquds.com/ar/posts/532453",
   "https://alquds.com/ar/posts/532455",
-  "https://alquds.com/ar/posts/532456"
+  "https://alquds.com/ar/posts/532456",
+  "https://alquds.com/ar/posts/532457",
+  "https://alquds.com/ar/posts/532459",
+  "https://alquds.com/ar/posts/532458"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796815427",
@@ -27853,5 +27854,7 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
