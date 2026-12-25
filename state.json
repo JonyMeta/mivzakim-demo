@@ -21139,8 +21139,6 @@
   "https://www.wattan.net/ar/news/505157.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527963",
-  "https://alquds.com/ar/posts/527964",
   "https://alquds.com/ar/posts/527965",
   "https://alquds.com/ar/posts/527967",
   "https://alquds.com/ar/posts/527968",
@@ -24138,7 +24136,9 @@
   "https://alquds.com/ar/posts/532501",
   "https://alquds.com/ar/posts/532503",
   "https://alquds.com/ar/posts/532504",
-  "https://alquds.com/ar/posts/532505"
+  "https://alquds.com/ar/posts/532505",
+  "https://alquds.com/ar/posts/532508",
+  "https://alquds.com/ar/posts/532509"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796829345",
@@ -27723,7 +27723,8 @@
   "https://www.cnn.com/world/middleeast/abu-dhabi-ice-cream-maker-turning-palm-trees-into-soft-serve-spc",
   "https://www.cnn.com/world/middleeast/mangroves-technology-abu-dhabi-spc",
   "https://www.cnn.com/2026/12/23/world/video/ac360andresgaza",
-  "https://www.cnn.com/2026/12/24/world/video/bethlehem-christmas-celebration-palestine-gaza-digvid"
+  "https://www.cnn.com/2026/12/24/world/video/bethlehem-christmas-celebration-palestine-gaza-digvid",
+  "https://www.cnn.com/2026/12/25/middleeast/lebanon-un-peacekeepers-withdrawal-intl"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
@@ -27896,5 +27897,7 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
