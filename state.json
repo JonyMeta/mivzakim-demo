@@ -10066,8 +10066,6 @@
   "https://www.haaretz.co.il/sport/israel-soccer/2026-12-25/ty-article/000001a2-ada2-da91-afeb-edbfc1d90000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22049331",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22049585",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22049548",
   "https://www.israelhayom.co.il/sport/opinions-sport/article/22048364",
   "https://www.israelhayom.co.il/forreal/localy/article/22049645",
@@ -13065,7 +13063,9 @@
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22141715",
   "https://www.israelhayom.co.il/culture/stage/article/22141759",
   "https://www.israelhayom.co.il/news/local/article/22141752",
-  "https://www.israelhayom.co.il/news/politics/article/22141777"
+  "https://www.israelhayom.co.il/news/politics/article/22141777",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22141839",
+  "https://www.israelhayom.co.il/weather/article/22141843"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -21141,7 +21141,8 @@
   "https://www.wattan.net/ar/news/505155.html",
   "https://www.wattan.net/ar/news/505156.html",
   "https://www.wattan.net/ar/news/505157.html",
-  "https://www.wattan.net/ar/news/505158.html"
+  "https://www.wattan.net/ar/news/505158.html",
+  "https://www.wattan.net/ar/news/505159.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/527967",
@@ -24146,9 +24147,6 @@
   "https://alquds.com/ar/posts/532512"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796829345",
-  "https://www.aljazeera.net/?t=1796835666",
-  "https://www.aljazeera.net/?t=1796837864",
   "https://www.aljazeera.net/?t=1796815012",
   "https://www.aljazeera.net/?t=1796830253",
   "https://www.aljazeera.net/?t=1796838809",
@@ -27145,7 +27143,10 @@
   "https://www.aljazeera.net/?t=1798123293",
   "https://www.aljazeera.net/?t=1798208241",
   "https://www.aljazeera.net/?t=1798205405",
-  "https://www.aljazeera.net/?t=1798206456"
+  "https://www.aljazeera.net/?t=1798206456",
+  "https://www.aljazeera.net/?t=1798210659",
+  "https://www.aljazeera.net/?t=1798211324",
+  "https://www.aljazeera.net/?t=1798209272"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
