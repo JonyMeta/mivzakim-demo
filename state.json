@@ -2389,7 +2389,8 @@
   "https://www.ynet.co.il/news/article/bjoqt5jzqe",
   "https://www.ynet.co.il/news/article/r1vykcizmg",
   "https://www.ynet.co.il/news/article/hklnvoibme",
-  "https://www.ynet.co.il/news/article/bkmvuso11qg"
+  "https://www.ynet.co.il/news/article/bkmvuso11qg",
+  "https://www.ynet.co.il/news/article/rk0o3iiwxe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -21007,8 +21008,6 @@
   "https://www.wattan.net/ar/news/505140.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527794",
-  "https://alquds.com/ar/posts/527796",
   "https://alquds.com/ar/posts/527795",
   "https://alquds.com/ar/posts/527797",
   "https://alquds.com/ar/posts/527798",
@@ -24006,7 +24005,9 @@
   "https://alquds.com/ar/posts/532351",
   "https://alquds.com/ar/posts/532354",
   "https://alquds.com/ar/posts/532369",
-  "https://alquds.com/ar/posts/532370"
+  "https://alquds.com/ar/posts/532370",
+  "https://alquds.com/ar/posts/532371",
+  "https://alquds.com/ar/posts/532372"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796806274",
@@ -27755,8 +27756,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
