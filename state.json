@@ -2379,7 +2379,8 @@
   "https://www.ynet.co.il/news/article/rjm9zeszql",
   "https://www.ynet.co.il/news/article/h1tkpei11mg",
   "https://www.ynet.co.il/news/article/byejilj117l",
-  "https://www.ynet.co.il/news/article/b11jmviwxe"
+  "https://www.ynet.co.il/news/article/b11jmviwxe",
+  "https://www.ynet.co.il/news/article/sksnppjbmx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -14966,7 +14967,10 @@
   "1001569030",
   "1001569034",
   "1001568622",
-  "1001569005"
+  "1001569005",
+  "1001568928",
+  "1001568924",
+  "1001567563"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -23906,7 +23910,6 @@
   "https://alquds.com/ar/posts/532306"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796810885",
   "https://www.aljazeera.net/?t=1796797341",
   "https://www.aljazeera.net/?t=1796808096",
   "https://www.aljazeera.net/?t=1796810333",
@@ -26905,7 +26908,8 @@
   "https://www.aljazeera.net/?t=1798143960",
   "https://www.aljazeera.net/?t=1798159249",
   "https://www.aljazeera.net/?t=1798161630",
-  "https://www.aljazeera.net/?t=1798165372"
+  "https://www.aljazeera.net/?t=1798165372",
+  "https://www.aljazeera.net/?t=1798168043"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -27649,5 +27653,7 @@
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/",
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
