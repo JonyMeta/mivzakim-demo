@@ -6172,7 +6172,8 @@
   "1402414",
   "1402420",
   "1402423",
-  "1402430"
+  "1402430",
+  "1402436"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10076,7 +10077,6 @@
   "https://www.haaretz.co.il/news/law/2026-12-25/ty-article/000001a2-ad32-dcd0-adbf-bd37d8c00000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22049615",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22049509",
   "https://www.israelhayom.co.il/news/politics/article/22049480",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22049709",
@@ -13075,7 +13075,8 @@
   "https://www.israelhayom.co.il/news/world-news/usa/article/22141873",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22141897",
   "https://www.israelhayom.co.il/tech/tech-news/article/22141954",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22141960"
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22141960",
+  "https://www.israelhayom.co.il/culture/tv/article/22141992"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16849,7 +16850,7 @@
   "https://www.calcalist.co.il/calcalistech/article/r1rpzf311ml",
   "https://www.calcalist.co.il/world_news/article/syqckmhw7x"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -21169,7 +21170,8 @@
   "https://www.wattan.net/ar/news/505163.html",
   "https://www.wattan.net/ar/news/505164.html",
   "https://www.wattan.net/ar/news/505165.html",
-  "https://www.wattan.net/ar/news/505166.html"
+  "https://www.wattan.net/ar/news/505166.html",
+  "https://www.wattan.net/ar/news/505167.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/527994",
@@ -24174,10 +24176,6 @@
   "https://alquds.com/ar/community/5608"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796838235",
-  "https://www.aljazeera.net/?t=1796841125",
-  "https://www.aljazeera.net/?t=1796836320",
-  "https://www.aljazeera.net/?t=1796844907",
   "https://www.aljazeera.net/?t=1796848295",
   "https://www.aljazeera.net/?t=1796842368",
   "https://www.aljazeera.net/?t=1796844265",
@@ -27173,7 +27171,11 @@
   "https://www.aljazeera.net/?t=1798211340",
   "https://www.aljazeera.net/?t=1796891211",
   "https://www.aljazeera.net/?t=1798214601",
-  "https://www.aljazeera.net/?t=1798217042"
+  "https://www.aljazeera.net/?t=1798217042",
+  "https://www.aljazeera.net/?t=1798204397",
+  "https://www.aljazeera.net/?t=1798210873",
+  "https://www.aljazeera.net/?t=1798211224",
+  "https://www.aljazeera.net/?t=1798218628"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
