@@ -20881,7 +20881,6 @@
   "https://www.wattan.net/ar/news/505124.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527723",
   "https://alquds.com/ar/posts/527726",
   "https://alquds.com/ar/posts/527727",
   "https://alquds.com/ar/posts/527728",
@@ -23880,7 +23879,8 @@
   "https://alquds.com/ar/posts/532263",
   "https://alquds.com/ar/posts/532264",
   "https://alquds.com/ar/posts/532265",
-  "https://alquds.com/ar/posts/532266"
+  "https://alquds.com/ar/posts/532266",
+  "https://alquds.com/ar/posts/532270"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796811354",
@@ -27624,5 +27624,7 @@
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/",
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
