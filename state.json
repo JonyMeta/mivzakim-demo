@@ -13911,7 +13911,8 @@
   "https://www.jpost.com/israel-news/article-919337",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919329",
   "https://www.jpost.com/israel-news/article-919342",
-  "https://www.jpost.com/israel-news/defense-news/article-919347"
+  "https://www.jpost.com/israel-news/defense-news/article-919347",
+  "https://www.jpost.com/israel-news/article-919340"
  ],
  "globes": [
   "1001565252",
@@ -20966,9 +20967,6 @@
   "https://www.wattan.net/ar/news/505134.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527763",
-  "https://alquds.com/ar/posts/527766",
-  "https://alquds.com/ar/posts/527769",
   "https://alquds.com/ar/posts/527768",
   "https://alquds.com/ar/posts/527767",
   "https://alquds.com/ar/posts/527772",
@@ -23965,7 +23963,10 @@
   "https://alquds.com/ar/posts/532318",
   "https://alquds.com/ar/posts/532323",
   "https://alquds.com/ar/posts/532324",
-  "https://alquds.com/ar/community/5592"
+  "https://alquds.com/ar/community/5592",
+  "https://alquds.com/ar/posts/532326",
+  "https://alquds.com/ar/posts/532327",
+  "https://alquds.com/ar/posts/532329"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796817188",
@@ -27712,5 +27713,8 @@
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/",
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
