@@ -9991,9 +9991,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-25/ty-article/.premium/000001a2-abcc-da8c-a9e3-fbfe85810000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/tech/animals/article/22047601",
-  "https://www.israelhayom.co.il/news/local/article/22047471",
-  "https://www.israelhayom.co.il/travel/article/22047637",
   "https://www.israelhayom.co.il/tech/tech-news/article/22047635",
   "https://www.israelhayom.co.il/health/article/22047650",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22047681",
@@ -12990,7 +12987,10 @@
   "https://www.israelhayom.co.il/lifestyle/faith-and-tradition/article/22139059",
   "https://www.israelhayom.co.il/news/local/article/22139094",
   "https://www.israelhayom.co.il/news/defense/article/22139202",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22139146"
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22139146",
+  "https://www.israelhayom.co.il/forreal/localy/article/22139096",
+  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22139392",
+  "https://www.israelhayom.co.il/forreal/localy/article/22139353"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16729,7 +16729,8 @@
   "https://www.calcalist.co.il/local_news/article/hy8wgi9bqg",
   "https://www.calcalist.co.il/world_news/article/bkge7pqz7x",
   "https://www.calcalist.co.il/world_news/article/hya4e5szql",
-  "https://www.calcalist.co.il/market/article/hj0chcs11ml"
+  "https://www.calcalist.co.il/market/article/hj0chcs11ml",
+  "https://www.calcalist.co.il/market/article/s1cyicsbqx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19197,7 +19198,9 @@
   "https://www.sadanews.ps/news/364749.html",
   "https://www.sadanews.ps/news/364753.html",
   "https://www.sadanews.ps/news/364757.html",
-  "https://www.sadanews.ps/news/364761.html"
+  "https://www.sadanews.ps/news/364761.html",
+  "https://www.sadanews.ps/news/364765.html",
+  "https://www.sadanews.ps/articles/364769.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -27737,7 +27740,10 @@
   "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
   "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/",
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/",
-  "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/"
+  "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
+  "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
