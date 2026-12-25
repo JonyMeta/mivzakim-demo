@@ -2380,7 +2380,8 @@
   "https://www.ynet.co.il/news/article/h1tkpei11mg",
   "https://www.ynet.co.il/news/article/byejilj117l",
   "https://www.ynet.co.il/news/article/b11jmviwxe",
-  "https://www.ynet.co.il/news/article/sksnppjbmx"
+  "https://www.ynet.co.il/news/article/sksnppjbmx",
+  "https://www.ynet.co.il/news/article/syinouiwmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -18016,7 +18017,9 @@
   "2026-12-25 00:57 בן 12 נהרג בתאונה בקריית אתא, בה נפצעו אנוש וקשה עוד ארבעה בני 12-14",
   "2026-12-25 02:06 גבר כבן 20 נפצע קשה לאחר שהתנגש עם רכבו בעמוד בנתניה",
   "2026-12-25 05:48 הרפובליקה הדמוקרטית של קונגו: 115 בני אדם נהרגו בשיטפונות בבירה קינשאסה בימים האחרונים",
-  "2026-12-25 06:47 התחזית: הבהיר וחם מהרגיל, בשבת תחול התקררות עם גשם מקומי בצפון ובמישור החוף"
+  "2026-12-25 06:47 התחזית: הבהיר וחם מהרגיל, בשבת תחול התקררות עם גשם מקומי בצפון ובמישור החוף",
+  "2026-12-25 06:47 התחזית: חם מהרגיל, בשבת תחול התקררות עם גשם מקומי בצפון ובמישור החוף",
+  "2026-12-25 07:25 איזנקוט שוחח עם בכירים במפלגה הדמוקרטית בארה\"ב, בהם צ'אק שומר שיכהן כמנהיג הרוב בסנאט"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23932,8 +23935,6 @@
   "https://alquds.com/ar/community/5588"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796810333",
-  "https://www.aljazeera.net/?t=1796557170",
   "https://www.aljazeera.net/?t=1796810858",
   "https://www.aljazeera.net/?t=1796205367",
   "https://www.aljazeera.net/?t=1796814663",
@@ -26931,7 +26932,9 @@
   "https://www.aljazeera.net/?t=1798165372",
   "https://www.aljazeera.net/?t=1798168043",
   "https://www.aljazeera.net/?t=1798139192",
-  "https://www.aljazeera.net/?t=1798173051"
+  "https://www.aljazeera.net/?t=1798173051",
+  "https://www.aljazeera.net/?t=1798134181",
+  "https://www.aljazeera.net/?t=1798176177"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -27676,8 +27679,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/",
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
