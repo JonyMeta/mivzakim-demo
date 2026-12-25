@@ -4251,7 +4251,8 @@
   "https://www.timesofisrael.com/liveblog_entry/136-former-mks-ministers-sign-letter-condemning-violence-and-pogroms-against-arabs/",
   "https://www.timesofisrael.com/liveblog_entry/iran-designates-australian-navy-as-terrorist-organization-in-reciprocal-move/",
   "https://www.timesofisrael.com/liveblog_entry/idf-says-it-demolished-5-hezbollah-tunnels-deep-in-southern-lebanon-buffer-zone/",
-  "https://www.timesofisrael.com/liveblog_entry/two-arrested-on-suspicion-of-involvement-in-settler-violence/"
+  "https://www.timesofisrael.com/liveblog_entry/two-arrested-on-suspicion-of-involvement-in-settler-violence/",
+  "https://www.timesofisrael.com/liveblog_entry/suspect-arrested-by-shin-bet-for-offenses-against-elected-official-right-wing-legal-aid-group-says/"
  ],
  "maariv": [
   "1393456",
@@ -10034,9 +10035,6 @@
   "https://www.haaretz.co.il/news/politi/2026-12-25/ty-article/.premium/000001a2-ad04-dba8-a5f6-addebad20000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/business/consumers/article/22022266",
-  "https://www.israelhayom.co.il/sport/opinions-sport/article/22048654",
-  "https://www.israelhayom.co.il/lifestyle/relationship/article/22048780",
   "https://www.israelhayom.co.il/health/article/22048931",
   "https://www.israelhayom.co.il/culture/music/article/22049000",
   "https://www.israelhayom.co.il/food/recipes/article/22040786",
@@ -13033,7 +13031,10 @@
   "https://www.israelhayom.co.il/news/world-news/europe/article/22140766",
   "https://www.israelhayom.co.il/news/defense/article/22140832",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22140887",
-  "https://www.israelhayom.co.il/travel/aviation/article/22140945"
+  "https://www.israelhayom.co.il/travel/aviation/article/22140945",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22140907",
+  "https://www.israelhayom.co.il/forreal/localy/article/22140746",
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22140386"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -27835,5 +27836,7 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
