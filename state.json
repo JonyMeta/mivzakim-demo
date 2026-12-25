@@ -9964,8 +9964,6 @@
   "https://www.haaretz.co.il/opinions/2026-12-25/ty-article-opinion/.premium/000001a2-a8b7-da91-afeb-e8bfe8820000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/article/22047175",
-  "https://www.israelhayom.co.il/sport/offside/article/22047225",
   "https://www.israelhayom.co.il/news/world-news/article/22047164",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22047256",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22047301",
@@ -12963,7 +12961,9 @@
   "https://www.israelhayom.co.il/news/world-news/article/22138644",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22138702",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22138712",
-  "https://www.israelhayom.co.il/weather/article/22138510"
+  "https://www.israelhayom.co.il/weather/article/22138510",
+  "https://www.israelhayom.co.il/culture/tv/article/22133946",
+  "https://www.israelhayom.co.il/culture/music/article/22127835"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16686,7 +16686,11 @@
   "https://www.calcalist.co.il/local_news/article/hk7pwaqwxl",
   "https://www.calcalist.co.il/market/article/7xg55tm1l",
   "https://www.calcalist.co.il/market/article/sjhfgkoz7x",
-  "https://www.calcalist.co.il/market/article/rjhsvkibme"
+  "https://www.calcalist.co.il/market/article/rjhsvkibme",
+  "https://www.calcalist.co.il/calcalistech/article/s1sndny11mx",
+  "https://www.calcalist.co.il/calcalistech/article/r1k7nmkzqe",
+  "https://www.calcalist.co.il/local_news/article/sysxuh5bmg",
+  "https://www.calcalist.co.il/local_news/article/hklxzw5bxe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -20913,7 +20917,6 @@
   "https://www.wattan.net/ar/news/505127.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527754",
   "https://alquds.com/ar/posts/527755",
   "https://alquds.com/ar/posts/527757",
   "https://alquds.com/ar/posts/527758",
@@ -23912,7 +23915,8 @@
   "https://alquds.com/ar/posts/532304",
   "https://alquds.com/ar/posts/532305",
   "https://alquds.com/ar/posts/532306",
-  "https://alquds.com/ar/posts/532309"
+  "https://alquds.com/ar/posts/532309",
+  "https://alquds.com/ar/community/5588"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796808096",
@@ -27313,7 +27317,8 @@
   "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
   "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html",
   "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
-  "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html"
+  "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
+  "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
