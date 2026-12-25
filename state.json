@@ -16729,7 +16729,7 @@
   "https://www.calcalist.co.il/world_news/article/hya4e5szql",
   "https://www.calcalist.co.il/market/article/hj0chcs11ml"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -20986,7 +20986,6 @@
   "https://www.wattan.net/ar/news/505137.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527775",
   "https://alquds.com/ar/posts/527778",
   "https://alquds.com/ar/posts/527776",
   "https://alquds.com/ar/posts/527779",
@@ -23985,7 +23984,8 @@
   "https://alquds.com/ar/posts/532335",
   "https://alquds.com/ar/posts/532336",
   "https://alquds.com/ar/posts/532337",
-  "https://alquds.com/ar/posts/532338"
+  "https://alquds.com/ar/posts/532338",
+  "https://alquds.com/ar/posts/532341"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796812994",
@@ -27251,7 +27251,8 @@
   "https://www.iranintl.com/en/202612241211",
   "https://www.iranintl.com/en/202612247007",
   "https://www.iranintl.com/en/202612244290",
-  "https://www.iranintl.com/en/202612240127"
+  "https://www.iranintl.com/en/202612240127",
+  "https://www.iranintl.com/en/202612253646"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
