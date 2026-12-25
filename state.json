@@ -6087,7 +6087,9 @@
   "1402292",
   "1402293",
   "1402294",
-  "1402295"
+  "1402295",
+  "1402305",
+  "1402306"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9972,10 +9974,10 @@
   "https://www.haaretz.co.il/opinions/2026-12-25/ty-article-opinion/.premium/000001a2-a8b7-da91-afeb-e8bfe8820000",
   "https://www.haaretz.co.il/opinions/2026-12-25/ty-article-opinion/.premium/000001a2-a8a2-da8c-a9e3-fafe18320000",
   "https://www.haaretz.co.il/opinions/2026-12-25/ty-article-opinion/.premium/000001a2-a8ae-dcd0-adbf-bcbf76140000",
-  "https://www.haaretz.co.il/news/law/2026-12-25/ty-article/.premium/000001a2-aba9-da8c-a9e3-fbff64830000"
+  "https://www.haaretz.co.il/news/law/2026-12-25/ty-article/.premium/000001a2-aba9-da8c-a9e3-fbff64830000",
+  "https://www.haaretz.co.il/news/politics/2026-12-25/ty-article/.premium/000001a2-abcc-da8c-a9e3-fbfe85810000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/local/article/22047305",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22047367",
   "https://www.israelhayom.co.il/travel/aviation/article/22047365",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22047403",
@@ -12974,7 +12976,8 @@
   "https://www.israelhayom.co.il/travel/travel-in-israel/article/22131304",
   "https://www.israelhayom.co.il/food/restaurant-reviews/article/22135098",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22138745",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22138743"
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22138743",
+  "https://www.israelhayom.co.il/news/defense/article/22138887"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -18027,7 +18030,8 @@
   "2026-12-25 05:48 הרפובליקה הדמוקרטית של קונגו: 115 בני אדם נהרגו בשיטפונות בבירה קינשאסה בימים האחרונים",
   "2026-12-25 06:47 התחזית: הבהיר וחם מהרגיל, בשבת תחול התקררות עם גשם מקומי בצפון ובמישור החוף",
   "2026-12-25 06:47 התחזית: חם מהרגיל, בשבת תחול התקררות עם גשם מקומי בצפון ובמישור החוף",
-  "2026-12-25 07:25 איזנקוט שוחח עם בכירים במפלגה הדמוקרטית בארה\"ב, בהם צ'אק שומר שיכהן כמנהיג הרוב בסנאט"
+  "2026-12-25 07:25 איזנקוט שוחח עם בכירים במפלגה הדמוקרטית בארה\"ב, בהם צ'אק שומר שיכהן כמנהיג הרוב בסנאט",
+  "2026-12-25 08:09 תחקיר צה\"ל: סמ\"ר תמיר נמרודי נפל בסבירות גבוהה מתקיפה אווירית, יומיים אחרי חטיפתו"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -19166,7 +19170,8 @@
   "https://www.sadanews.ps/news/364726.html",
   "https://www.sadanews.ps/news/364730.html",
   "https://www.sadanews.ps/news/364734.html",
-  "https://www.sadanews.ps/news/364738.html"
+  "https://www.sadanews.ps/news/364738.html",
+  "https://www.sadanews.ps/news/364749.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -20949,11 +20954,10 @@
   "https://www.wattan.net/ar/news/505127.html",
   "https://www.wattan.net/ar/news/505128.html",
   "https://www.wattan.net/ar/news/505129.html",
-  "https://www.wattan.net/ar/news/505130.html"
+  "https://www.wattan.net/ar/news/505130.html",
+  "https://www.wattan.net/ar/news/505131.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527759",
-  "https://alquds.com/ar/posts/527760",
   "https://alquds.com/ar/posts/527761",
   "https://alquds.com/ar/posts/527762",
   "https://alquds.com/ar/posts/527763",
@@ -23951,7 +23955,9 @@
   "https://alquds.com/ar/community/5588",
   "https://alquds.com/ar/posts/532312",
   "https://alquds.com/ar/posts/532313",
-  "https://alquds.com/ar/posts/532317"
+  "https://alquds.com/ar/posts/532317",
+  "https://alquds.com/ar/posts/532318",
+  "https://alquds.com/ar/posts/532323"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796810858",
@@ -27698,5 +27704,7 @@
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/",
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
