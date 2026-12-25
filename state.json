@@ -2411,7 +2411,8 @@
   "https://www.ynet.co.il/news/article/sky15z3bml",
   "https://www.ynet.co.il/news/article/ry8ocbnb7x",
   "https://www.ynet.co.il/news/article/s1awox2zmx",
-  "https://www.ynet.co.il/news/article/rylfje3wxx"
+  "https://www.ynet.co.il/news/article/rylfje3wxx",
+  "https://www.ynet.co.il/news/article/b1xhge3z7e"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -6176,7 +6177,8 @@
   "1402430",
   "1402436",
   "1402440",
-  "1402441"
+  "1402441",
+  "1402442"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -16853,7 +16855,8 @@
   "https://www.calcalist.co.il/local_news/article/h1rdag2wqe",
   "https://www.calcalist.co.il/local_news/car/article/h1dbdw3bme",
   "https://www.calcalist.co.il/calcalistech/article/r1rpzf311ml",
-  "https://www.calcalist.co.il/world_news/article/syqckmhw7x"
+  "https://www.calcalist.co.il/world_news/article/syqckmhw7x",
+  "https://www.calcalist.co.il/world_news/article/sj009yv2wqe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -18195,7 +18198,9 @@
   "2026-12-25 16:12 עגל נגוע בכלבת נמצא בשמורת טבע ברמת הגולן",
   "2026-12-25 19:44 נעצרו 3 חשודים בפריצה למגרש במשחק בין הפועל פ\"ת לעירוני ראשל\"צ",
   "2026-12-25 18:51 אל-ג'זירה: צה\"ל עצר שלושה אזרחים סורים באזור קונייטרה",
-  "2026-12-25 19:13 ספרד: ארבעה מבכירי ארגון צדקה פרו-פלסטיני נעצרו בחשד להעברת כספים לגדודי אל-קסאם"
+  "2026-12-25 19:13 ספרד: ארבעה מבכירי ארגון צדקה פרו-פלסטיני נעצרו בחשד להעברת כספים לגדודי אל-קסאם",
+  "2026-12-25 20:16 גבר נפצע קשה מירי באום אל-פחם, המשטרה פתחה בחקירה",
+  "2026-12-25 20:17 שני פצועים, אחד מהם במצב קשה, בהתנגשות אופנועים בכביש 1"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -21180,8 +21185,6 @@
   "https://www.wattan.net/ar/news/505168.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528005",
-  "https://alquds.com/ar/posts/528008",
   "https://alquds.com/ar/posts/528014",
   "https://alquds.com/ar/posts/528015",
   "https://alquds.com/ar/posts/528017",
@@ -24179,12 +24182,11 @@
   "https://alquds.com/ar/posts/532539",
   "https://alquds.com/ar/posts/532540",
   "https://alquds.com/ar/posts/532541",
-  "https://alquds.com/ar/community/5613"
+  "https://alquds.com/ar/community/5613",
+  "https://alquds.com/ar/posts/532545",
+  "https://alquds.com/ar/posts/532546"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796848295",
-  "https://www.aljazeera.net/?t=1796842368",
-  "https://www.aljazeera.net/?t=1796844265",
   "https://www.aljazeera.net/?t=1796846161",
   "https://www.aljazeera.net/?t=1796847144",
   "https://www.aljazeera.net/?t=1796846632",
@@ -27181,7 +27183,10 @@
   "https://www.aljazeera.net/?t=1798204397",
   "https://www.aljazeera.net/?t=1798210873",
   "https://www.aljazeera.net/?t=1798211224",
-  "https://www.aljazeera.net/?t=1798218628"
+  "https://www.aljazeera.net/?t=1798218628",
+  "https://www.aljazeera.net/?t=1798034974",
+  "https://www.aljazeera.net/?t=1798217400",
+  "https://www.aljazeera.net/?t=1798211482"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
