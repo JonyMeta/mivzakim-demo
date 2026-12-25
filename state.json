@@ -2388,7 +2388,8 @@
   "https://www.ynet.co.il/news/article/ryb00vciwxe",
   "https://www.ynet.co.il/news/article/bjoqt5jzqe",
   "https://www.ynet.co.il/news/article/r1vykcizmg",
-  "https://www.ynet.co.il/news/article/hklnvoibme"
+  "https://www.ynet.co.il/news/article/hklnvoibme",
+  "https://www.ynet.co.il/news/article/bkmvuso11qg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -16739,7 +16740,7 @@
   "https://www.calcalist.co.il/market/article/sy3ijlsz7e",
   "https://www.calcalist.co.il/market/article/bkkypiobmx"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -19209,7 +19210,8 @@
   "https://www.sadanews.ps/news/364761.html",
   "https://www.sadanews.ps/news/364765.html",
   "https://www.sadanews.ps/articles/364769.html",
-  "https://www.sadanews.ps/news/364773.html"
+  "https://www.sadanews.ps/news/364773.html",
+  "https://www.sadanews.ps/news/364777.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -21005,8 +21007,6 @@
   "https://www.wattan.net/ar/news/505140.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527792",
-  "https://alquds.com/ar/posts/527793",
   "https://alquds.com/ar/posts/527794",
   "https://alquds.com/ar/posts/527796",
   "https://alquds.com/ar/posts/527795",
@@ -24004,7 +24004,9 @@
   "https://alquds.com/ar/posts/532348",
   "https://alquds.com/ar/posts/532350",
   "https://alquds.com/ar/posts/532351",
-  "https://alquds.com/ar/posts/532354"
+  "https://alquds.com/ar/posts/532354",
+  "https://alquds.com/ar/posts/532369",
+  "https://alquds.com/ar/posts/532370"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796806274",
@@ -27753,5 +27755,8 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
