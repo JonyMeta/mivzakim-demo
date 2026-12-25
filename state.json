@@ -6183,7 +6183,9 @@
   "1402441",
   "1402442",
   "1402444",
-  "1402445"
+  "1402445",
+  "1402453",
+  "1402454"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -14035,7 +14037,9 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919367",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919368",
   "https://www.jpost.com/israel-news/article-919369",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919371"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919371",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919372",
+  "https://www.jpost.com/israel-news/defense-news/article-919373"
  ],
  "globes": [
   "1001565252",
@@ -16864,7 +16868,7 @@
   "https://www.calcalist.co.il/world_news/article/syqckmhw7x",
   "https://www.calcalist.co.il/world_news/article/sj009yv2wqe"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -19370,7 +19374,8 @@
   "https://www.sadanews.ps/articles/364844.html",
   "https://www.sadanews.ps/news/364848.html",
   "https://www.sadanews.ps/news/364859.html",
-  "https://www.sadanews.ps/news/364863.html"
+  "https://www.sadanews.ps/news/364863.html",
+  "https://www.sadanews.ps/news/364867.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -21199,8 +21204,6 @@
   "https://www.wattan.net/ar/news/505173.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5326",
-  "https://alquds.com/ar/posts/528023",
   "https://alquds.com/ar/posts/528025",
   "https://alquds.com/ar/posts/528026",
   "https://alquds.com/ar/posts/528028",
@@ -24198,7 +24201,9 @@
   "https://alquds.com/ar/posts/532552",
   "https://alquds.com/ar/posts/532553",
   "https://alquds.com/ar/posts/532554",
-  "https://alquds.com/ar/posts/532555"
+  "https://alquds.com/ar/posts/532555",
+  "https://alquds.com/ar/posts/532557",
+  "https://alquds.com/ar/posts/532556"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796847218",
