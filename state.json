@@ -9991,8 +9991,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-25/ty-article/.premium/000001a2-abcc-da8c-a9e3-fbfe85810000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/tech/tech-news/article/22047635",
-  "https://www.israelhayom.co.il/health/article/22047650",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22047681",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22047732",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22047760",
@@ -12990,7 +12988,9 @@
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22139146",
   "https://www.israelhayom.co.il/forreal/localy/article/22139096",
   "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22139392",
-  "https://www.israelhayom.co.il/forreal/localy/article/22139353"
+  "https://www.israelhayom.co.il/forreal/localy/article/22139353",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22139480",
+  "https://www.israelhayom.co.il/forreal/localy/article/22139468"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15004,7 +15004,8 @@
   "1001569035",
   "1001568954",
   "1001569036",
-  "1001569003"
+  "1001569003",
+  "1001569037"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -18056,7 +18057,8 @@
   "2026-12-25 09:15 חשד לפשיעה לאומנית בשומרון: חשודים הציתו כלי רכב וריססו כתובות גרפיטי במג'דל בני פאדל",
   "2026-12-25 09:16 גבר כבן 60 נפצע קשה אחרי שנפל מגובה בטבריה",
   "2026-12-25 09:07 צה\"ל: חוסלו 3 מחבלי חמאס ברצועה, בהם שניים שפשטו לישראל ב-7 באוקטובר",
-  "2026-12-25 09:58 ראש ממשלת עיראק חשף בהצהרה חריגה: \"יש מי שהתחילו לחשוב להתנקש בי\""
+  "2026-12-25 09:58 ראש ממשלת עיראק חשף בהצהרה חריגה: \"יש מי שהתחילו לחשוב להתנקש בי\"",
+  "2026-12-25 10:18 דיווח: המורדים בסודאן חצו את הגבול האתיופי כדי להיערך לתקיפת עמדות של צבא סודאן"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -20996,8 +20998,6 @@
   "https://www.wattan.net/ar/news/505139.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527782",
-  "https://alquds.com/ar/posts/527783",
   "https://alquds.com/ar/posts/527784",
   "https://alquds.com/ar/posts/527785",
   "https://alquds.com/ar/posts/527788",
@@ -23995,7 +23995,9 @@
   "https://alquds.com/ar/posts/532342",
   "https://alquds.com/ar/posts/532343",
   "https://alquds.com/ar/posts/532346",
-  "https://alquds.com/ar/posts/532347"
+  "https://alquds.com/ar/posts/532347",
+  "https://alquds.com/ar/posts/532349",
+  "https://alquds.com/ar/posts/532348"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796803980",
