@@ -2385,7 +2385,8 @@
   "https://www.ynet.co.il/news/article/syfvcuswmg",
   "https://www.ynet.co.il/news/article/b1bb119j11qg",
   "https://www.ynet.co.il/news/article/rkv1hcj117g",
-  "https://www.ynet.co.il/news/article/ryb00vciwxe"
+  "https://www.ynet.co.il/news/article/ryb00vciwxe",
+  "https://www.ynet.co.il/news/article/bjoqt5jzqe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -18047,7 +18048,8 @@
   "2026-12-25 08:09 תחקיר צה\"ל: סמ\"ר תמיר נמרודי נפל בסבירות גבוהה מתקיפה אווירית, יומיים אחרי חטיפתו",
   "2026-12-25 09:14 צה\"ל: חוסלו שלושה מחבלי חמאס ברצועת עזה, בהם שניים שפשטו לארץ ב-7 באוקטובר",
   "2026-12-25 09:15 חשד לפשיעה לאומנית בשומרון: חשודים הציתו כלי רכב וריססו כתובות גרפיטי במג'דל בני פאדל",
-  "2026-12-25 09:16 גבר כבן 60 נפצע קשה אחרי שנפל מגובה בטבריה"
+  "2026-12-25 09:16 גבר כבן 60 נפצע קשה אחרי שנפל מגובה בטבריה",
+  "2026-12-25 09:07 צה\"ל: חוסלו 3 מחבלי חמאס ברצועה, בהם שניים שפשטו לישראל ב-7 באוקטובר"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -20978,10 +20980,10 @@
   "https://www.wattan.net/ar/news/505133.html",
   "https://www.wattan.net/ar/news/505134.html",
   "https://www.wattan.net/ar/news/505135.html",
-  "https://www.wattan.net/ar/news/505136.html"
+  "https://www.wattan.net/ar/news/505136.html",
+  "https://www.wattan.net/ar/news/505137.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527773",
   "https://alquds.com/ar/posts/527774",
   "https://alquds.com/ar/posts/527775",
   "https://alquds.com/ar/posts/527778",
@@ -23980,13 +23982,10 @@
   "https://alquds.com/ar/posts/532329",
   "https://alquds.com/ar/posts/532333",
   "https://alquds.com/ar/posts/532335",
-  "https://alquds.com/ar/posts/532336"
+  "https://alquds.com/ar/posts/532336",
+  "https://alquds.com/ar/posts/532337"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796817453",
-  "https://www.aljazeera.net/?t=1796819480",
-  "https://www.aljazeera.net/?t=1796811069",
-  "https://www.aljazeera.net/?t=1796816664",
   "https://www.aljazeera.net/?t=1796820958",
   "https://www.aljazeera.net/?t=1796812994",
   "https://www.aljazeera.net/?t=1796819643",
@@ -26982,7 +26981,11 @@
   "https://www.aljazeera.net/?t=1798172746",
   "https://www.aljazeera.net/?t=1798174168",
   "https://www.aljazeera.net/?t=1798119081",
-  "https://www.aljazeera.net/?t=1798172382"
+  "https://www.aljazeera.net/?t=1798172382",
+  "https://www.aljazeera.net/?t=1797437357",
+  "https://www.aljazeera.net/?t=1798018950",
+  "https://www.aljazeera.net/?t=1798178224",
+  "https://www.aljazeera.net/?t=1798179669"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -27727,7 +27730,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/",
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
