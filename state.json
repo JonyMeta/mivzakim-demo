@@ -10075,7 +10075,6 @@
   "https://www.haaretz.co.il/news/law/2026-12-25/ty-article/000001a2-ad32-dcd0-adbf-bd37d8c00000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22049032",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22049615",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22049509",
   "https://www.israelhayom.co.il/news/politics/article/22049480",
@@ -13074,7 +13073,8 @@
   "https://www.israelhayom.co.il/weather/article/22141843",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22141873",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22141897",
-  "https://www.israelhayom.co.il/tech/tech-news/article/22141954"
+  "https://www.israelhayom.co.il/tech/tech-news/article/22141954",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22141960"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -19345,7 +19345,8 @@
   "https://www.sadanews.ps/news/364835.html",
   "https://www.sadanews.ps/quick-video/364839.html",
   "https://www.sadanews.ps/news/364840.html",
-  "https://www.sadanews.ps/articles/364844.html"
+  "https://www.sadanews.ps/articles/364844.html",
+  "https://www.sadanews.ps/news/364848.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -21167,7 +21168,6 @@
   "https://www.wattan.net/ar/news/505166.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527985",
   "https://alquds.com/ar/posts/527990",
   "https://alquds.com/ar/posts/527991",
   "https://alquds.com/ar/posts/527993",
@@ -24166,10 +24166,10 @@
   "https://alquds.com/ar/posts/532527",
   "https://alquds.com/ar/posts/532528",
   "https://alquds.com/ar/posts/532529",
-  "https://alquds.com/ar/posts/532530"
+  "https://alquds.com/ar/posts/532530",
+  "https://alquds.com/ar/posts/532531"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796831289",
   "https://www.aljazeera.net/?t=1796844031",
   "https://www.aljazeera.net/?t=1796839044",
   "https://www.aljazeera.net/?t=1796838235",
@@ -27168,7 +27168,8 @@
   "https://www.aljazeera.net/?t=1798140508",
   "https://www.aljazeera.net/?t=1798144894",
   "https://www.aljazeera.net/?t=1798209685",
-  "https://www.aljazeera.net/?t=1798211340"
+  "https://www.aljazeera.net/?t=1798211340",
+  "https://www.aljazeera.net/?t=1796891211"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
