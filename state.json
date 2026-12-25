@@ -6080,7 +6080,12 @@
   "1402276",
   "1402279",
   "1402282",
-  "1402290"
+  "1402290",
+  "1402291",
+  "1402292",
+  "1402293",
+  "1402294",
+  "1402295"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -9967,9 +9972,6 @@
   "https://www.haaretz.co.il/opinions/2026-12-25/ty-article-opinion/.premium/000001a2-a8ae-dcd0-adbf-bcbf76140000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/article/22047164",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22047256",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22047301",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22047303",
   "https://www.israelhayom.co.il/news/local/article/22047305",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22047367",
@@ -12966,7 +12968,10 @@
   "https://www.israelhayom.co.il/news/world-news/usa/article/22138712",
   "https://www.israelhayom.co.il/weather/article/22138510",
   "https://www.israelhayom.co.il/culture/tv/article/22133946",
-  "https://www.israelhayom.co.il/culture/music/article/22127835"
+  "https://www.israelhayom.co.il/culture/music/article/22127835",
+  "https://www.israelhayom.co.il/travel/travel-in-israel/article/22131304",
+  "https://www.israelhayom.co.il/food/restaurant-reviews/article/22135098",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22138745"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -14974,7 +14979,8 @@
   "1001568928",
   "1001568924",
   "1001567563",
-  "1001568934"
+  "1001568934",
+  "1001569035"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -20920,7 +20926,8 @@
   "https://www.wattan.net/ar/news/505125.html",
   "https://www.wattan.net/ar/news/505126.html",
   "https://www.wattan.net/ar/news/505127.html",
-  "https://www.wattan.net/ar/news/505128.html"
+  "https://www.wattan.net/ar/news/505128.html",
+  "https://www.wattan.net/ar/news/505129.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/527755",
@@ -27669,8 +27676,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/documenting-west-bank-violence-post-photojournalist-became-target/",
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
