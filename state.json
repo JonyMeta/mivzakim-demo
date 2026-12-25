@@ -6112,7 +6112,10 @@
   "1402319",
   "1402326",
   "1402329",
-  "1402354"
+  "1402354",
+  "1402355",
+  "1402357",
+  "1402359"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -18079,7 +18082,8 @@
   "2026-12-25 09:58 ראש ממשלת עיראק חשף בהצהרה חריגה: \"יש מי שהתחילו לחשוב להתנקש בי\"",
   "2026-12-25 10:18 דיווח: המורדים בסודאן חצו את הגבול האתיופי כדי להיערך לתקיפת עמדות של צבא סודאן",
   "2026-12-25 10:51 הוארך מעצר הנהג שדרס למוות בן 12 בקריית אתא; נבדק חשד שהיה תחת השפעת סמים",
-  "2026-12-25 11:36 רשות שדות התעופה: בן 13 ניסה להסתנן למרחב האווירי בנתב\"ג ונעצר"
+  "2026-12-25 11:36 רשות שדות התעופה: בן 13 ניסה להסתנן למרחב האווירי בנתב\"ג ונעצר",
+  "2026-12-25 11:42 הולך רגל כבן 30 נפצע קשה מפגיעת אופנוע בחיפה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -21025,8 +21029,6 @@
   "https://www.wattan.net/ar/news/505143.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/527815",
-  "https://alquds.com/ar/posts/527817",
   "https://alquds.com/ar/posts/527816",
   "https://alquds.com/ar/posts/527819",
   "https://alquds.com/ar/posts/527820",
@@ -24024,7 +24026,9 @@
   "https://alquds.com/ar/posts/532390",
   "https://alquds.com/ar/posts/532391",
   "https://alquds.com/ar/posts/532392",
-  "https://alquds.com/ar/posts/532393"
+  "https://alquds.com/ar/posts/532393",
+  "https://alquds.com/ar/posts/532394",
+  "https://alquds.com/ar/posts/532395"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796749703",
@@ -27774,7 +27778,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
