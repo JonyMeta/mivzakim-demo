@@ -6188,7 +6188,9 @@
   "1402445",
   "1402453",
   "1402454",
-  "1402456"
+  "1402456",
+  "1402461",
+  "1402463"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -14043,7 +14045,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919371",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919372",
   "https://www.jpost.com/israel-news/defense-news/article-919373",
-  "https://www.jpost.com/israel-news/article-919374"
+  "https://www.jpost.com/israel-news/article-919374",
+  "https://www.jpost.com/israel-news/article-919376"
  ],
  "globes": [
   "1001565252",
@@ -21208,10 +21211,10 @@
   "https://www.wattan.net/ar/news/505173.html",
   "https://www.wattan.net/ar/news/505174.html",
   "https://www.wattan.net/ar/news/505175.html",
-  "https://www.wattan.net/ar/news/505176.html"
+  "https://www.wattan.net/ar/news/505176.html",
+  "https://www.wattan.net/ar/news/505177.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528041",
   "https://alquds.com/ar/posts/528042",
   "https://alquds.com/ar/posts/528047",
   "https://alquds.com/ar/posts/528049",
@@ -24210,7 +24213,8 @@
   "https://alquds.com/ar/posts/532563",
   "https://alquds.com/ar/posts/532564",
   "https://alquds.com/ar/posts/532567",
-  "https://alquds.com/ar/posts/532568"
+  "https://alquds.com/ar/posts/532568",
+  "https://alquds.com/ar/posts/532569"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796850253",
@@ -27971,7 +27975,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2
- }
+ "_racha": {}
 }
