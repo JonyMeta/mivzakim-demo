@@ -2474,7 +2474,9 @@
   "https://www.ynet.co.il/news/article/hkfx29a117e",
   "https://www.ynet.co.il/news/article/rjh11aca11xe",
   "https://www.ynet.co.il/news/article/rksqac6z7x",
-  "https://www.ynet.co.il/news/article/rjnvtqtzqg"
+  "https://www.ynet.co.il/news/article/rjnvtqtzqg",
+  "https://www.ynet.co.il/news/article/hjpimsabmx",
+  "https://www.ynet.co.il/news/article/hjbvkst11qg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -28437,5 +28439,8 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
