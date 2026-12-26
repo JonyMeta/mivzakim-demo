@@ -4346,7 +4346,8 @@
   "https://www.timesofisrael.com/liveblog_entry/man-critically-wounded-in-shooting-in-south-dies-of-wounds/",
   "https://www.timesofisrael.com/liveblog_entry/two-women-killed-in-riyadh-by-shrapnel-from-intercepted-houthi-missile/",
   "https://www.timesofisrael.com/liveblog_entry/man-arrested-reportedly-for-threatening-yair-golan-with-bullet-in-the-head/",
-  "https://www.timesofisrael.com/liveblog_entry/eisenkot-denies-claims-of-planned-israeli-withdrawal-from-syria-urges-druze-not-to-believe-lies/"
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-denies-claims-of-planned-israeli-withdrawal-from-syria-urges-druze-not-to-believe-lies/",
+  "https://www.timesofisrael.com/liveblog_entry/hezbollah-stages-longest-sit-in-yet-outside-beirut-airport-disrupting-travelers-access/"
  ],
  "maariv": [
   "1393456",
@@ -17062,7 +17063,7 @@
   "https://www.calcalist.co.il/style/article/sjo0cupwme",
   "https://www.calcalist.co.il/real-estate/article/rknloda117l"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
