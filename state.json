@@ -2456,7 +2456,8 @@
   "https://www.ynet.co.il/news/article/s13bxt6w7l",
   "https://www.ynet.co.il/news/article/h1yjxt611mg",
   "https://www.ynet.co.il/news/article/hjqu7ktb7l",
-  "https://www.ynet.co.il/news/article/h1nrdytbqg"
+  "https://www.ynet.co.il/news/article/h1nrdytbqg",
+  "https://www.ynet.co.il/news/article/s1fi5tp11qx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -10278,7 +10279,8 @@
   "https://www.haaretz.co.il/opinions/letters/2026-12-26/ty-article-opinion/.premium/000001a2-a926-dcd0-adbf-bd37cd8f0000",
   "https://www.haaretz.co.il/opinions/2026-12-26/ty-article-opinion/.premium/000001a2-a93e-dba8-a5f6-adfec5320000",
   "https://www.haaretz.co.il/opinions/2026-12-26/ty-article-opinion/.premium/000001a2-a945-dba8-a5f6-addf5c3c0000",
-  "https://www.haaretz.co.il/sport/basketball/2026-12-26/ty-article/000001a2-b390-dba8-a5f6-bfda3a130000"
+  "https://www.haaretz.co.il/sport/basketball/2026-12-26/ty-article/000001a2-b390-dba8-a5f6-bfda3a130000",
+  "https://www.haaretz.co.il/news/world/europe/2026-12-26/ty-article-magazine/.premium/000001a2-b32a-dba8-a5f6-bffa24700000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/local/article/22052250",
@@ -21596,7 +21598,6 @@
   "https://www.wattan.net/ar/news/505257.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528306",
   "https://alquds.com/ar/posts/528307",
   "https://alquds.com/ar/posts/528308",
   "https://alquds.com/ar/posts/528309",
@@ -24595,10 +24596,10 @@
   "https://alquds.com/ar/community/5640",
   "https://alquds.com/ar/posts/532832",
   "https://alquds.com/ar/posts/532833",
-  "https://alquds.com/ar/posts/532837"
+  "https://alquds.com/ar/posts/532837",
+  "https://alquds.com/ar/posts/532838"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796919257",
   "https://www.aljazeera.net/?t=1796922102",
   "https://www.aljazeera.net/?t=1796919808",
   "https://www.aljazeera.net/?t=1796916614",
@@ -27597,7 +27598,8 @@
   "https://www.aljazeera.net/?t=1798243503",
   "https://www.aljazeera.net/?t=1798278101",
   "https://www.aljazeera.net/?t=1798305216",
-  "https://www.aljazeera.net/?t=1798301856"
+  "https://www.aljazeera.net/?t=1798301856",
+  "https://www.aljazeera.net/?t=1797933620"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -28370,5 +28372,7 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
