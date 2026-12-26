@@ -24733,7 +24733,6 @@
   "https://alquds.com/ar/posts/532888"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796929382",
   "https://www.aljazeera.net/?t=1796927460",
   "https://www.aljazeera.net/?t=1796933838",
   "https://www.aljazeera.net/?t=1796926253",
@@ -27732,7 +27731,8 @@
   "https://www.aljazeera.net/?t=1798306286",
   "https://www.aljazeera.net/?t=1798280767",
   "https://www.aljazeera.net/?t=1798316113",
-  "https://www.aljazeera.net/?t=1798320328"
+  "https://www.aljazeera.net/?t=1798320328",
+  "https://www.aljazeera.net/?t=1798316780"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -28514,7 +28514,5 @@
   "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/",
   "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
