@@ -10241,7 +10241,6 @@
   "https://www.haaretz.co.il/news/world/europe/2026-12-26/ty-article-magazine/.premium/000001a2-b30b-da8c-a9e3-fbffe3ef0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/22051603",
   "https://www.israelhayom.co.il/sport/opinions-sport/article/22051558",
   "https://www.israelhayom.co.il/maariv-lanoar/teen-magazine/article/22051610",
   "https://www.israelhayom.co.il/news/local/article/22051628",
@@ -13240,7 +13239,8 @@
   "https://www.israelhayom.co.il/news/geopolitics/article/22143936",
   "https://www.israelhayom.co.il/forreal/localy/article/22143955",
   "https://www.israelhayom.co.il/sport/offside/article/22144133",
-  "https://www.israelhayom.co.il/forreal/localy/article/22143964"
+  "https://www.israelhayom.co.il/forreal/localy/article/22143964",
+  "https://www.israelhayom.co.il/sport/offside/article/22144183"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -21530,7 +21530,6 @@
   "https://www.wattan.net/ar/news/505252.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528269",
   "https://alquds.com/ar/posts/528270",
   "https://alquds.com/ar/posts/528271",
   "https://alquds.com/ar/posts/528272",
@@ -24529,7 +24528,8 @@
   "https://alquds.com/ar/posts/532797",
   "https://alquds.com/ar/posts/532799",
   "https://alquds.com/ar/community/5634",
-  "https://alquds.com/ar/posts/532803"
+  "https://alquds.com/ar/posts/532803",
+  "https://alquds.com/ar/community/5635"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796905078",
@@ -28300,5 +28300,7 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
