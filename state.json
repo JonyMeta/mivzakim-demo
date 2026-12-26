@@ -15189,7 +15189,8 @@
   "1001568978",
   "1001568610",
   "1001568612",
-  "1001567577"
+  "1001567577",
+  "1001568984"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -21314,8 +21315,6 @@
   "https://www.wattan.net/ar/news/505191.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528123",
-  "https://alquds.com/ar/posts/528124",
   "https://alquds.com/ar/posts/528129",
   "https://alquds.com/ar/posts/528131",
   "https://alquds.com/ar/posts/528132",
@@ -24313,7 +24312,9 @@
   "https://alquds.com/ar/posts/532624",
   "https://alquds.com/ar/posts/532627",
   "https://alquds.com/ar/posts/532630",
-  "https://alquds.com/ar/community/5623"
+  "https://alquds.com/ar/community/5623",
+  "https://alquds.com/ar/posts/532635",
+  "https://alquds.com/ar/community/5624"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796532792",
@@ -28076,5 +28077,7 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
