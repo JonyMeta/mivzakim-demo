@@ -16941,7 +16941,8 @@
   "https://www.calcalist.co.il/world_news/article/syqckmhw7x",
   "https://www.calcalist.co.il/world_news/article/sj009yv2wqe",
   "https://www.calcalist.co.il/world_news/article/hk11cxl3zml",
-  "https://www.calcalist.co.il/local_news/car/article/ry9a9cn11mg"
+  "https://www.calcalist.co.il/local_news/car/article/ry9a9cn11mg",
+  "https://www.calcalist.co.il/calcalistech/article/hjs5bjpbql"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -21339,7 +21340,6 @@
   "https://www.wattan.net/ar/news/505198.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528141",
   "https://alquds.com/ar/posts/528142",
   "https://alquds.com/ar/posts/528143",
   "https://alquds.com/ar/posts/528145",
@@ -24338,7 +24338,8 @@
   "https://alquds.com/ar/posts/532652",
   "https://alquds.com/ar/posts/532653",
   "https://alquds.com/ar/posts/532654",
-  "https://alquds.com/ar/community/5628"
+  "https://alquds.com/ar/community/5628",
+  "https://alquds.com/ar/community/5629"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796883708",
