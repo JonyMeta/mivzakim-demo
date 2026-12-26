@@ -10328,7 +10328,8 @@
   "https://www.haaretz.co.il/sport/basketball/2026-12-26/ty-article/000001a2-b390-dba8-a5f6-bfda3a130000",
   "https://www.haaretz.co.il/news/world/europe/2026-12-26/ty-article-magazine/.premium/000001a2-b32a-dba8-a5f6-bffa24700000",
   "https://www.haaretz.co.il/news/law/2026-12-26/ty-article/000001a2-b3a2-dcd0-adbf-bfb725a00000",
-  "https://www.haaretz.co.il/sport/world-soccer/2026-12-26/ty-article/000001a2-b32e-da8c-a9e3-fbfe96630000"
+  "https://www.haaretz.co.il/sport/world-soccer/2026-12-26/ty-article/000001a2-b32e-da8c-a9e3-fbfe96630000",
+  "https://www.haaretz.co.il/sport/nba/2026-12-26/ty-article/000001a2-b3a4-da91-afeb-fbbfef7e0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/forreal/localy/article/22052711",
@@ -21671,8 +21672,6 @@
   "https://www.wattan.net/ar/news/505264.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528332",
-  "https://alquds.com/ar/posts/528333",
   "https://alquds.com/ar/posts/528335",
   "https://alquds.com/ar/community/5342",
   "https://alquds.com/ar/posts/528338",
@@ -24670,7 +24669,9 @@
   "https://alquds.com/ar/posts/532855",
   "https://alquds.com/ar/community/5641",
   "https://alquds.com/ar/posts/532856",
-  "https://alquds.com/ar/posts/532857"
+  "https://alquds.com/ar/posts/532857",
+  "https://alquds.com/ar/posts/532858",
+  "https://alquds.com/ar/posts/532859"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796924036",
@@ -28096,7 +28097,8 @@
   "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
   "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
   "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-  "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html"
+  "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+  "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -28446,5 +28448,7 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
