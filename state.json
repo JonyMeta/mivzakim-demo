@@ -4396,7 +4396,8 @@
   "https://www.timesofisrael.com/liveblog_entry/crowds-of-protesters-flood-ayalon-highway-and-clash-with-police-who-throw-stun-grenades/",
   "https://www.timesofisrael.com/liveblog_entry/idf-says-hezbollah-military-chief-was-target-of-beirut-area-strike-was-likely-killed/",
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-likens-government-to-dictatorship-claims-arab-mks-seek-palestinian-state-on-ruins-of-israel/",
-  "https://www.timesofisrael.com/liveblog_entry/ofer-winter-whose-right-wing-party-failed-after-netanyahus-attacks-said-to-join-anti-government-rally/"
+  "https://www.timesofisrael.com/liveblog_entry/ofer-winter-whose-right-wing-party-failed-after-netanyahus-attacks-said-to-join-anti-government-rally/",
+  "https://www.timesofisrael.com/liveblog_entry/police-5-officers-injured-three-protesters-arrested-in-riot-on-ayalon-highway/"
  ],
  "maariv": [
   "1393456",
@@ -6394,7 +6395,8 @@
   "1402697",
   "1402701",
   "1402702",
-  "1402704"
+  "1402704",
+  "1402705"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -17164,7 +17166,8 @@
   "https://www.calcalist.co.il/local_news/article/skpq4y611mx",
   "https://www.calcalist.co.il/local_news/article/rjdtt9p11ql",
   "https://www.calcalist.co.il/local_news/article/sjlh1oab7g",
-  "https://www.calcalist.co.il/local_news/article/syszetpwml"
+  "https://www.calcalist.co.il/local_news/article/syszetpwml",
+  "https://www.calcalist.co.il/local_news/article/ryowmj6bqx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -21674,8 +21677,6 @@
   "https://www.wattan.net/ar/news/505264.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528335",
-  "https://alquds.com/ar/community/5342",
   "https://alquds.com/ar/posts/528338",
   "https://alquds.com/ar/posts/528339",
   "https://alquds.com/ar/posts/528340",
@@ -24673,7 +24674,9 @@
   "https://alquds.com/ar/posts/532856",
   "https://alquds.com/ar/posts/532857",
   "https://alquds.com/ar/posts/532858",
-  "https://alquds.com/ar/posts/532859"
+  "https://alquds.com/ar/posts/532859",
+  "https://alquds.com/ar/posts/532860",
+  "https://alquds.com/ar/posts/532861"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796924036",
