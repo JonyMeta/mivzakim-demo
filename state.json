@@ -6289,7 +6289,8 @@
   "1402574",
   "1402576",
   "1402578",
-  "1402579"
+  "1402579",
+  "1402583"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -18370,7 +18371,8 @@
   "2026-12-26 14:29 האיום של המיליציה הפרו-איראנית בעיראק: מי שגר ליד שגרירות ארה\"ב בבגדאד - נדרש להתרחק",
   "2026-12-26 14:44 דיווח: נהג מונית בצפון הותקף בגז מדמיע במהלך הלילה",
   "2026-12-26 15:17 נער בן 14 נפצע קשה בתאונת טרקטורון סמוך ליריחו",
-  "2026-12-26 15:35 בן 3 נפצע בעקבות ירי בנגב, מצבו בינוני"
+  "2026-12-26 15:35 בן 3 נפצע בעקבות ירי בנגב, מצבו בינוני",
+  "2026-12-26 15:49 דיווחים בניגריה: לפחות 20 אנשים נמחצו למוות בצפון המדינה באירוע חלוקת מתנות לחג המולד"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -24454,8 +24456,6 @@
   "https://alquds.com/ar/posts/532756"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796906929",
-  "https://www.aljazeera.net/?t=1796898558",
   "https://www.aljazeera.net/?t=1796909854",
   "https://www.aljazeera.net/?t=1796905667",
   "https://www.aljazeera.net/?t=1796905680",
@@ -27453,7 +27453,9 @@
   "https://www.aljazeera.net/?t=1798282678",
   "https://www.aljazeera.net/?t=1798290842",
   "https://www.aljazeera.net/?t=1798280593",
-  "https://www.aljazeera.net/?t=1798290412"
+  "https://www.aljazeera.net/?t=1798290412",
+  "https://www.aljazeera.net/?t=1798271168",
+  "https://www.aljazeera.net/?t=1798284514"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -28222,7 +28224,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
