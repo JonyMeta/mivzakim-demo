@@ -21260,7 +21260,6 @@
   "https://www.wattan.net/ar/news/505183.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528108",
   "https://alquds.com/ar/posts/528110",
   "https://alquds.com/ar/posts/528109",
   "https://alquds.com/ar/posts/528111",
@@ -24259,10 +24258,10 @@
   "https://alquds.com/ar/posts/532610",
   "https://alquds.com/ar/community/5619",
   "https://alquds.com/ar/posts/532611",
-  "https://alquds.com/ar/community/5620"
+  "https://alquds.com/ar/community/5620",
+  "https://alquds.com/ar/community/5621"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796883737",
   "https://www.aljazeera.net/?t=1796294989",
   "https://www.aljazeera.net/?t=1796884433",
   "https://www.aljazeera.net/?t=1796885501",
@@ -27261,7 +27260,8 @@
   "https://www.aljazeera.net/?t=1798240679",
   "https://www.aljazeera.net/?t=1798235892",
   "https://www.aljazeera.net/?t=1798228463",
-  "https://www.aljazeera.net/?t=1798239501"
+  "https://www.aljazeera.net/?t=1798239501",
+  "https://www.aljazeera.net/?t=1798237990"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -28021,5 +28021,8 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
