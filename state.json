@@ -4363,7 +4363,8 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-says-it-killed-some-30-terror-operatives-in-gaza-over-past-week-hit-arms-depots-tunnels/",
   "https://www.timesofisrael.com/liveblog_entry/suspect-arrested-by-shin-bet-over-the-weekend-planned-to-target-eisenkot-report/",
   "https://www.timesofisrael.com/liveblog_entry/hundreds-of-protesters-gather-ahead-of-anti-government-rally-in-tel-aviv/",
-  "https://www.timesofisrael.com/liveblog_entry/senior-hamas-commander-killed-by-israeli-strike-in-gaza-reports/"
+  "https://www.timesofisrael.com/liveblog_entry/senior-hamas-commander-killed-by-israeli-strike-in-gaza-reports/",
+  "https://www.timesofisrael.com/liveblog_entry/senior-yashar-mk-folkman-calls-on-netanyahu-to-join-coalition-if-hes-sincere-about-unity/"
  ],
  "maariv": [
   "1393456",
@@ -17105,7 +17106,7 @@
   "https://www.calcalist.co.il/real-estate/article/rknloda117l",
   "https://www.calcalist.co.il/local_news/article/skpq4y611mx"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -18484,7 +18485,8 @@
   "2026-12-26 19:32 צה\"ל ושב\"כ: תקפנו מחבל בכיר בחמאס ברצועת עזה",
   "2026-12-26 19:40 רב הכותל ובני משפחתו הותקפו בירושלים, המשטרה פתחה בחקירה",
   "2026-12-26 19:52 ראש הממשלה איזנקוט: \"חובתה של מנהיגות לסמן קו ברור בין מחאה לגיטימית לבין הסתה מסוכנת\"",
-  "2026-12-26 20:02 בן 10 נפצע מירי ליד נצרת, מצבו קשה"
+  "2026-12-26 20:02 בן 10 נפצע מירי ליד נצרת, מצבו קשה",
+  "2026-12-26 20:32 רה\"מ איזנקוט שוחח עם רב הכותל שהותקף: \"אירוע שיש לטפל בו ביד קשה ובמלוא חומרת הדין\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -21594,7 +21596,6 @@
   "https://www.wattan.net/ar/news/505257.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528302",
   "https://alquds.com/ar/posts/528306",
   "https://alquds.com/ar/posts/528307",
   "https://alquds.com/ar/posts/528308",
@@ -24593,11 +24594,10 @@
   "https://alquds.com/ar/posts/532830",
   "https://alquds.com/ar/community/5640",
   "https://alquds.com/ar/posts/532832",
-  "https://alquds.com/ar/posts/532833"
+  "https://alquds.com/ar/posts/532833",
+  "https://alquds.com/ar/posts/532837"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796900821",
-  "https://www.aljazeera.net/?t=1796913727",
   "https://www.aljazeera.net/?t=1796919257",
   "https://www.aljazeera.net/?t=1796922102",
   "https://www.aljazeera.net/?t=1796919808",
@@ -27595,7 +27595,9 @@
   "https://www.aljazeera.net/?p=10316306",
   "https://www.aljazeera.net/?t=1798302923",
   "https://www.aljazeera.net/?t=1798243503",
-  "https://www.aljazeera.net/?t=1798278101"
+  "https://www.aljazeera.net/?t=1798278101",
+  "https://www.aljazeera.net/?t=1798305216",
+  "https://www.aljazeera.net/?t=1798301856"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -28368,7 +28370,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
