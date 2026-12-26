@@ -10124,7 +10124,6 @@
   "https://www.haaretz.co.il/sport/nba/2026-12-26/ty-article/000001a2-af48-da8c-a9e3-fffeb0c20000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22050158",
   "https://www.israelhayom.co.il/news/politics/article/22050085",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22050254",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22050298",
@@ -13123,7 +13122,8 @@
   "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22142249",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22142281",
   "https://www.israelhayom.co.il/news/world-news/other/article/22142353",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22142382"
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22142382",
+  "https://www.israelhayom.co.il/culture/tv/article/22134491"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -18254,7 +18254,8 @@
   "2026-12-25 21:23 ניגריה: לפחות 19 איש נדרסו למוות ו-12 נפצעו לאחר שפרצה מהומה באירוע צדקה לרגל חג המולד",
   "2026-12-25 23:53 מועצת השלום הכחישה דיווח שטען כי ג'ארד קושנר נפגש עם בכיר חמאס ודן במועד למסירת נשקם",
   "2026-12-26 01:47 הולנד: מאושפזים בבית חולים פסיכיאטרי החזיקו חברי צוות כבני ערובה",
-  "2026-12-26 01:47 הולנד: מאושפזים בבי\"ח פסיכיאטרי החזיקו ארבעה חברי צוות כבני ערובה, שני חשודים נעצרו"
+  "2026-12-26 01:47 הולנד: מאושפזים בבי\"ח פסיכיאטרי החזיקו ארבעה חברי צוות כבני ערובה, שני חשודים נעצרו",
+  "2026-12-26 01:47 הולנד: ארבעה חברי צוות בבי\"ח פסיכיאטרי הוחזקו כבני ערובה שעות ארוכות, שני חשודים נעצרו"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -21259,7 +21260,6 @@
   "https://www.wattan.net/ar/news/505183.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528107",
   "https://alquds.com/ar/posts/528108",
   "https://alquds.com/ar/posts/528110",
   "https://alquds.com/ar/posts/528109",
@@ -24258,7 +24258,8 @@
   "https://alquds.com/ar/community/5618",
   "https://alquds.com/ar/posts/532610",
   "https://alquds.com/ar/community/5619",
-  "https://alquds.com/ar/posts/532611"
+  "https://alquds.com/ar/posts/532611",
+  "https://alquds.com/ar/community/5620"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796883737",
@@ -28020,8 +28021,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
