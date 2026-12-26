@@ -4393,7 +4393,8 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-says-it-struck-senior-hezbollah-commander-in-lebanon-to-remove-imminent-threat/",
   "https://www.timesofisrael.com/liveblog_entry/crowds-of-protesters-flood-ayalon-highway-and-clash-with-police-who-throw-stun-grenades/",
   "https://www.timesofisrael.com/liveblog_entry/idf-says-hezbollah-military-chief-was-target-of-beirut-area-strike-was-likely-killed/",
-  "https://www.timesofisrael.com/liveblog_entry/netanyahu-likens-government-to-dictatorship-claims-arab-mks-seek-palestinian-state-on-ruins-of-israel/"
+  "https://www.timesofisrael.com/liveblog_entry/netanyahu-likens-government-to-dictatorship-claims-arab-mks-seek-palestinian-state-on-ruins-of-israel/",
+  "https://www.timesofisrael.com/liveblog_entry/ofer-winter-whose-right-wing-party-failed-after-netanyahus-attacks-said-to-join-anti-government-rally/"
  ],
  "maariv": [
   "1393456",
@@ -6388,7 +6389,8 @@
   "1402685",
   "1402690",
   "1402691",
-  "1402697"
+  "1402697",
+  "1402701"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10326,8 +10328,6 @@
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-26/ty-article/000001a2-b32e-da8c-a9e3-fbfe96630000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22051391",
-  "https://www.israelhayom.co.il/tech/tech-news/article/22052690",
   "https://www.israelhayom.co.il/forreal/localy/article/22052711",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22052502",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22052825",
@@ -13325,7 +13325,9 @@
   "https://www.israelhayom.co.il/forreal/localy/article/22145363",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22145379",
   "https://www.israelhayom.co.il/forreal/localy/article/22145214",
-  "https://www.israelhayom.co.il/forreal/localy/article/22145509"
+  "https://www.israelhayom.co.il/forreal/localy/article/22145509",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22145532",
+  "https://www.israelhayom.co.il/culture/music/article/22145596"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -18545,7 +18547,8 @@
   "2026-12-26 21:26 מפגינים הבעירו מדורות וירו זיקוקים בהפגנה נגד הממשלה בנתיבי איילון",
   "2026-12-26 21:29 צה\"ל: תקפנו מחבל בכיר בחיזבאללה בהר הלבנון",
   "2026-12-26 21:29 צה\"ל: תקפנו מחבל בכיר בחיזבאללה דרומית לביירות",
-  "2026-12-26 21:55 יעד התקיפה החריגה ליד ביירות - רמטכ\"ל חיזבאללה"
+  "2026-12-26 21:55 יעד התקיפה החריגה ליד ביירות - רמטכ\"ל חיזבאללה",
+  "2026-12-26 22:28 בן 20 נדקר למוות סמוך לנצרת; 225 נרצחים בחברה הערבית מתחילת השנה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -28439,8 +28442,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
