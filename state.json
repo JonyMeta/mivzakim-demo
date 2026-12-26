@@ -2424,7 +2424,8 @@
   "https://www.ynet.co.il/news/article/h1qqri3b7e",
   "https://www.ynet.co.il/news/article/s1nt1pnzme",
   "https://www.ynet.co.il/news/article/hybvr6211ql",
-  "https://www.ynet.co.il/news/article/hk0hcrnb7g"
+  "https://www.ynet.co.il/news/article/hk0hcrnb7g",
+  "https://www.ynet.co.il/news/article/bj11aj1a11qx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4299,7 +4300,8 @@
   "https://www.timesofisrael.com/liveblog_entry/us-warship-spotted-off-coast-of-cuba-amid-fears-of-military-action/",
   "https://www.timesofisrael.com/liveblog_entry/in-christmas-address-pope-leo-calls-for-worlds-compassion-for-those-suffering-in-ukraine-gaza-and-sudan/",
   "https://www.timesofisrael.com/liveblog_entry/man-critically-wounded-in-collision-between-scooter-and-car-in-tel-aviv-police-say/",
-  "https://www.timesofisrael.com/liveblog_entry/boko-haram-attack-on-chadian-military-patrol-kills-56-soldiers-army-says/"
+  "https://www.timesofisrael.com/liveblog_entry/boko-haram-attack-on-chadian-military-patrol-kills-56-soldiers-army-says/",
+  "https://www.timesofisrael.com/liveblog_entry/indonesia-denies-buying-turkeys-russian-made-air-defense-systems-that-triggered-us-santions-on-ankara/"
  ],
  "maariv": [
   "1393456",
@@ -10151,8 +10153,6 @@
   "https://www.haaretz.co.il/sport/nba/2026-12-26/ty-article/000001a2-b07e-da91-afeb-f8ff5dbe0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/22050609",
-  "https://www.israelhayom.co.il/culture/tv/article/22050613",
   "https://www.israelhayom.co.il/tech/tech-news/article/22050605",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22050722",
   "https://www.israelhayom.co.il/culture/films/article/22050726",
@@ -13150,7 +13150,9 @@
   "https://www.israelhayom.co.il/news/world-news/other/article/22142537",
   "https://www.israelhayom.co.il/tech/how-to/article/22141890",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22127019",
-  "https://www.israelhayom.co.il/news/world-news/other/article/22142599"
+  "https://www.israelhayom.co.il/news/world-news/other/article/22142599",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22142632",
+  "https://www.israelhayom.co.il/news/crime/article/22142630"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -21341,8 +21343,6 @@
   "https://www.wattan.net/ar/news/505198.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528142",
-  "https://alquds.com/ar/posts/528143",
   "https://alquds.com/ar/posts/528145",
   "https://alquds.com/ar/posts/528146",
   "https://alquds.com/ar/posts/528147",
@@ -24340,7 +24340,9 @@
   "https://alquds.com/ar/posts/532653",
   "https://alquds.com/ar/posts/532654",
   "https://alquds.com/ar/community/5628",
-  "https://alquds.com/ar/community/5629"
+  "https://alquds.com/ar/community/5629",
+  "https://alquds.com/ar/posts/532656",
+  "https://alquds.com/ar/posts/532657"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796890378",
@@ -28105,7 +28107,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
