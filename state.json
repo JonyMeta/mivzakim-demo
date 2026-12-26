@@ -2481,7 +2481,8 @@
   "https://www.ynet.co.il/news/article/sy917st11mx",
   "https://www.ynet.co.il/news/article/b1mw00ipwml",
   "https://www.ynet.co.il/news/article/sjnmsotw7x",
-  "https://www.ynet.co.il/news/article/b1wijst11xe"
+  "https://www.ynet.co.il/news/article/b1wijst11xe",
+  "https://www.ynet.co.il/news/article/hyviastwme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4401,7 +4402,8 @@
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-likens-government-to-dictatorship-claims-arab-mks-seek-palestinian-state-on-ruins-of-israel/",
   "https://www.timesofisrael.com/liveblog_entry/ofer-winter-whose-right-wing-party-failed-after-netanyahus-attacks-said-to-join-anti-government-rally/",
   "https://www.timesofisrael.com/liveblog_entry/police-5-officers-injured-three-protesters-arrested-in-riot-on-ayalon-highway/",
-  "https://www.timesofisrael.com/liveblog_entry/beirut-airport-suspends-sunday-morning-flights-due-to-hezbollah-protests/"
+  "https://www.timesofisrael.com/liveblog_entry/beirut-airport-suspends-sunday-morning-flights-due-to-hezbollah-protests/",
+  "https://www.timesofisrael.com/liveblog_entry/police-number-of-injured-cops-in-right-wing-riot-rises-to-13-as-chief-says-we-wont-allow-violence/"
  ],
  "maariv": [
   "1393456",
@@ -21684,7 +21686,6 @@
   "https://www.wattan.net/ar/news/505265.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528339",
   "https://alquds.com/ar/posts/528340",
   "https://alquds.com/ar/posts/528341",
   "https://alquds.com/ar/posts/528342",
@@ -24683,11 +24684,10 @@
   "https://alquds.com/ar/posts/532859",
   "https://alquds.com/ar/posts/532860",
   "https://alquds.com/ar/posts/532861",
-  "https://alquds.com/ar/community/5642"
+  "https://alquds.com/ar/community/5642",
+  "https://alquds.com/ar/community/5643"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796912884",
-  "https://www.aljazeera.net/?t=1796901939",
   "https://www.aljazeera.net/?t=1796920276",
   "https://www.aljazeera.net/?t=1796725557",
   "https://www.aljazeera.net/?t=1796924728",
@@ -27685,7 +27685,9 @@
   "https://www.aljazeera.net/?t=1798312724",
   "https://www.aljazeera.net/?t=1798311713",
   "https://www.aljazeera.net/?t=1798143079",
-  "https://www.aljazeera.net/?t=1798316349"
+  "https://www.aljazeera.net/?t=1798316349",
+  "https://www.aljazeera.net/?t=1798313323",
+  "https://www.aljazeera.net/?t=1798315652"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -27967,7 +27969,8 @@
   "https://www.iranintl.com/en/202612268435",
   "https://www.iranintl.com/en/202612265338",
   "https://www.iranintl.com/en/202612266000",
-  "https://www.iranintl.com/en/202612265148"
+  "https://www.iranintl.com/en/202612265148",
+  "https://www.iranintl.com/en/202612260660"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -28461,5 +28464,7 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
