@@ -10204,14 +10204,10 @@
   "https://www.haaretz.co.il/news/world/africa/2026-12-26/ty-article/000001a2-b128-dba8-a5f6-bdfa9dd60000",
   "https://www.haaretz.co.il/news/politics/2026-12-26/ty-article/000001a2-b176-df37-aff6-bbf6427a0000",
   "https://www.haaretz.co.il/news/politi/2026-12-26/ty-article/.premium/000001a2-aeab-df37-aff6-bfbb82c40000",
-  "https://www.haaretz.co.il/news/world/europe/2026-12-26/ty-article/.premium/000001a2-b27b-df37-aff6-bbfb32a70000"
+  "https://www.haaretz.co.il/news/world/europe/2026-12-26/ty-article/.premium/000001a2-b27b-df37-aff6-bbfb32a70000",
+  "https://www.haaretz.co.il/news/politi/2026-12-26/ty-article/000001a2-acaf-da91-afeb-ecbf69bd0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/22051014",
-  "https://www.israelhayom.co.il/news/politics/article/22051029",
-  "https://www.israelhayom.co.il/weather/article/22051049",
-  "https://www.israelhayom.co.il/news/world-news/article/22051063",
-  "https://www.israelhayom.co.il/news/world-news/article/22051076",
   "https://www.israelhayom.co.il/news/trending-online/article/22051093",
   "https://www.israelhayom.co.il/news/trending-online/article/22051124",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22051148",
@@ -13206,7 +13202,12 @@
   "https://www.israelhayom.co.il/news/politics/article/22143213",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22143242",
   "https://www.israelhayom.co.il/news/crime/article/22143299",
-  "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22143268"
+  "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22143268",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22143324",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22143375",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22143334",
+  "https://www.israelhayom.co.il/news/defense/article/22142686",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22143435"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15265,7 +15266,8 @@
   "1001568705",
   "1001568908",
   "1001568614",
-  "1001569042"
+  "1001569042",
+  "1001568855"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -21454,7 +21456,8 @@
   "https://www.wattan.net/ar/news/505227.html",
   "https://www.wattan.net/ar/news/505228.html",
   "https://www.wattan.net/ar/news/505230.html",
-  "https://www.wattan.net/ar/news/505231.html"
+  "https://www.wattan.net/ar/news/505231.html",
+  "https://www.wattan.net/ar/news/505232.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/528241",
