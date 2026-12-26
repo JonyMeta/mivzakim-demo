@@ -2430,7 +2430,8 @@
   "https://www.ynet.co.il/news/article/syk3zgpwxe",
   "https://www.ynet.co.il/news/article/by50jya11qe",
   "https://www.ynet.co.il/news/article/hy4xpza117e",
-  "https://www.ynet.co.il/news/article/skadpz6zxg"
+  "https://www.ynet.co.il/news/article/skadpz6zxg",
+  "https://www.ynet.co.il/news/article/sy9vb7pbmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4313,7 +4314,8 @@
   "https://www.timesofisrael.com/liveblog_entry/death-toll-from-ebola-outbreak-in-democratic-republic-of-congo-tops-7000-government-data-shows/",
   "https://www.timesofisrael.com/liveblog_entry/iraqi-delegation-in-tehran-to-discuss-tanker-attacks-disarming-iran-backed-militias-source-says/",
   "https://www.timesofisrael.com/liveblog_entry/idf-says-it-killed-two-terror-operatives-who-crossed-yellow-line-in-northern-gaza/",
-  "https://www.timesofisrael.com/liveblog_entry/fire-at-south-brazil-retirement-home-kills-at-least-14-says-municipality-says/"
+  "https://www.timesofisrael.com/liveblog_entry/fire-at-south-brazil-retirement-home-kills-at-least-14-says-municipality-says/",
+  "https://www.timesofisrael.com/liveblog_entry/four-tankers-catch-fire-after-hitting-mines-in-hormuz-irans-military-claims/"
  ],
  "maariv": [
   "1393456",
@@ -10179,9 +10181,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-26/ty-article/000001a2-b176-df37-aff6-bbf6427a0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/horoscopes/cancer/article/22040004",
-  "https://www.israelhayom.co.il/horoscopes/leo/article/22040005",
-  "https://www.israelhayom.co.il/horoscopes/virgo/article/22040006",
   "https://www.israelhayom.co.il/horoscopes/libra/article/22040007",
   "https://www.israelhayom.co.il/horoscopes/scorpio/article/22040008",
   "https://www.israelhayom.co.il/horoscopes/sagittarius/article/22040009",
@@ -13178,7 +13177,10 @@
   "https://www.israelhayom.co.il/culture/tv/article/22142811",
   "https://www.israelhayom.co.il/culture/stage/article/22142911",
   "https://www.israelhayom.co.il/news/defense/article/22142964",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22142929"
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22142929",
+  "https://www.israelhayom.co.il/travel/israelisabroad/article/22143040",
+  "https://www.israelhayom.co.il/news/world-news/article/22143010",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22143044"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15235,7 +15237,8 @@
   "1001568495",
   "1001568618",
   "1001568705",
-  "1001568908"
+  "1001568908",
+  "1001568614"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -28173,7 +28176,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
