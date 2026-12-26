@@ -2454,7 +2454,8 @@
   "https://www.ynet.co.il/news/article/sy00ladt11ql",
   "https://www.ynet.co.il/news/article/s1h5copbmx",
   "https://www.ynet.co.il/news/article/s13bxt6w7l",
-  "https://www.ynet.co.il/news/article/h1yjxt611mg"
+  "https://www.ynet.co.il/news/article/h1yjxt611mg",
+  "https://www.ynet.co.il/news/article/hjqu7ktb7l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -19682,7 +19683,8 @@
   "https://www.sadanews.ps/news/365138.html",
   "https://www.sadanews.ps/business/365163.html",
   "https://www.sadanews.ps/news/365167.html",
-  "https://www.sadanews.ps/news/365178.html"
+  "https://www.sadanews.ps/news/365178.html",
+  "https://www.sadanews.ps/news/365189.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -24584,8 +24586,6 @@
   "https://alquds.com/ar/posts/532823"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796818964",
-  "https://www.aljazeera.net/?t=1796914435",
   "https://www.aljazeera.net/?t=1796917070",
   "https://www.aljazeera.net/?t=1796915623",
   "https://www.aljazeera.net/?t=1796920351",
@@ -27583,7 +27583,9 @@
   "https://www.aljazeera.net/?t=1798297347",
   "https://www.aljazeera.net/?t=1798287264",
   "https://www.aljazeera.net/?t=1798301705",
-  "https://www.aljazeera.net/?t=1798150780"
+  "https://www.aljazeera.net/?t=1798150780",
+  "https://www.aljazeera.net/?t=1798299834",
+  "https://www.aljazeera.net/?t=1798299791"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -28356,7 +28358,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
