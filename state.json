@@ -6339,7 +6339,8 @@
   "1402638",
   "1402642",
   "1402647",
-  "1402650"
+  "1402650",
+  "1402654"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10266,7 +10267,11 @@
   "https://www.haaretz.co.il/news/security/2026-12-26/ty-article-magazine/000001a2-a716-d543-a3a3-f79e152e0000",
   "https://www.haaretz.co.il/sport/israel-soccer/2026-12-26/ty-article/000001a2-b348-da91-afeb-fbdfc8730000",
   "https://www.haaretz.co.il/news/politics/2026-12-26/ty-article/000001a2-b370-dcd0-adbf-bf756f600000",
-  "https://www.haaretz.co.il/news/politi/2026-12-26/ty-article-live/000001a2-b32b-da91-afeb-fbbfbf150000"
+  "https://www.haaretz.co.il/news/politi/2026-12-26/ty-article-live/000001a2-b32b-da91-afeb-fbbfbf150000",
+  "https://www.haaretz.co.il/opinions/letters/2026-12-26/ty-article-opinion/.premium/000001a2-a8d7-df37-aff6-bbf703040000",
+  "https://www.haaretz.co.il/opinions/letters/2026-12-26/ty-article-opinion/.premium/000001a2-a926-dcd0-adbf-bd37cd8f0000",
+  "https://www.haaretz.co.il/opinions/2026-12-26/ty-article-opinion/.premium/000001a2-a93e-dba8-a5f6-adfec5320000",
+  "https://www.haaretz.co.il/opinions/2026-12-26/ty-article-opinion/.premium/000001a2-a945-dba8-a5f6-addf5c3c0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/22051676",
@@ -21577,9 +21582,6 @@
   "https://www.wattan.net/ar/news/505255.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528286",
-  "https://alquds.com/ar/posts/528287",
-  "https://alquds.com/ar/posts/528288",
   "https://alquds.com/ar/posts/528289",
   "https://alquds.com/ar/posts/528292",
   "https://alquds.com/ar/posts/528293",
@@ -24576,7 +24578,10 @@
   "https://alquds.com/ar/community/5638",
   "https://alquds.com/ar/posts/532819",
   "https://alquds.com/ar/community/5639",
-  "https://alquds.com/ar/community/5637"
+  "https://alquds.com/ar/community/5637",
+  "https://alquds.com/ar/posts/532820",
+  "https://alquds.com/ar/posts/532822",
+  "https://alquds.com/ar/posts/532823"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796818964",
@@ -28351,5 +28356,7 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
