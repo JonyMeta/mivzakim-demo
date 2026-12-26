@@ -2457,7 +2457,8 @@
   "https://www.ynet.co.il/news/article/h1yjxt611mg",
   "https://www.ynet.co.il/news/article/hjqu7ktb7l",
   "https://www.ynet.co.il/news/article/h1nrdytbqg",
-  "https://www.ynet.co.il/news/article/s1fi5tp11qx"
+  "https://www.ynet.co.il/news/article/s1fi5tp11qx",
+  "https://www.ynet.co.il/news/article/sjc11sypbxl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4365,7 +4366,9 @@
   "https://www.timesofisrael.com/liveblog_entry/suspect-arrested-by-shin-bet-over-the-weekend-planned-to-target-eisenkot-report/",
   "https://www.timesofisrael.com/liveblog_entry/hundreds-of-protesters-gather-ahead-of-anti-government-rally-in-tel-aviv/",
   "https://www.timesofisrael.com/liveblog_entry/senior-hamas-commander-killed-by-israeli-strike-in-gaza-reports/",
-  "https://www.timesofisrael.com/liveblog_entry/senior-yashar-mk-folkman-calls-on-netanyahu-to-join-coalition-if-hes-sincere-about-unity/"
+  "https://www.timesofisrael.com/liveblog_entry/senior-yashar-mk-folkman-calls-on-netanyahu-to-join-coalition-if-hes-sincere-about-unity/",
+  "https://www.timesofisrael.com/liveblog_entry/group-of-youths-at-anti-government-protest-offers-black-hoodies-with-kahanist-symbol/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-speaks-with-western-wall-rabbi-condemns-attack-on-him-and-his-family/"
  ],
  "maariv": [
   "1393456",
@@ -21598,9 +21601,6 @@
   "https://www.wattan.net/ar/news/505257.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528307",
-  "https://alquds.com/ar/posts/528308",
-  "https://alquds.com/ar/posts/528309",
   "https://alquds.com/ar/posts/528310",
   "https://alquds.com/ar/posts/528311",
   "https://alquds.com/ar/posts/528317",
@@ -24597,7 +24597,10 @@
   "https://alquds.com/ar/posts/532832",
   "https://alquds.com/ar/posts/532833",
   "https://alquds.com/ar/posts/532837",
-  "https://alquds.com/ar/posts/532838"
+  "https://alquds.com/ar/posts/532838",
+  "https://alquds.com/ar/posts/532839",
+  "https://alquds.com/ar/posts/532840",
+  "https://alquds.com/ar/posts/532841"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796922102",
@@ -28373,6 +28376,6 @@
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2
  }
 }
