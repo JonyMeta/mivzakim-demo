@@ -10164,8 +10164,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-26/ty-article/000001a2-b176-df37-aff6-bbf6427a0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22050722",
-  "https://www.israelhayom.co.il/culture/films/article/22050726",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22050409",
   "https://www.israelhayom.co.il/culture/tv/article/22050797",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22050879",
@@ -13163,7 +13161,9 @@
   "https://www.israelhayom.co.il/news/world-news/other/article/22142599",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22142632",
   "https://www.israelhayom.co.il/news/crime/article/22142630",
-  "https://www.israelhayom.co.il/news/defense/article/22142659"
+  "https://www.israelhayom.co.il/news/defense/article/22142659",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22142726",
+  "https://www.israelhayom.co.il/news/world-news/article/22142720"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16959,9 +16959,10 @@
   "https://www.calcalist.co.il/world_news/article/hk11cxl3zml",
   "https://www.calcalist.co.il/local_news/car/article/ry9a9cn11mg",
   "https://www.calcalist.co.il/calcalistech/article/hjs5bjpbql",
-  "https://www.calcalist.co.il/calcalistech/article/b1a0wetzxg"
+  "https://www.calcalist.co.il/calcalistech/article/b1a0wetzxg",
+  "https://www.calcalist.co.il/world_news/article/b1v11nxpbmg"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -21368,9 +21369,6 @@
   "https://www.wattan.net/ar/news/505205.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528167",
-  "https://alquds.com/ar/community/5334",
-  "https://alquds.com/ar/posts/528168",
   "https://alquds.com/ar/posts/528170",
   "https://alquds.com/ar/posts/528171",
   "https://alquds.com/ar/posts/528172",
@@ -24367,7 +24365,10 @@
   "https://alquds.com/ar/posts/532673",
   "https://alquds.com/ar/posts/532678",
   "https://alquds.com/ar/posts/532679",
-  "https://alquds.com/ar/posts/532680"
+  "https://alquds.com/ar/posts/532680",
+  "https://alquds.com/ar/posts/532682",
+  "https://alquds.com/ar/posts/532683",
+  "https://alquds.com/ar/posts/532684"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796888566",
