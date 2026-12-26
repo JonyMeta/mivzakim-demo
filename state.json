@@ -10128,7 +10128,8 @@
   "https://www.haaretz.co.il/sport/nba/2026-12-26/ty-article/000001a2-af35-da8c-a9e3-ffffbc990000",
   "https://www.haaretz.co.il/news/dailynews/2026-12-26/ty-article-live/000001a2-af48-dcd0-adbf-bf5dc9370000",
   "https://www.haaretz.co.il/sport/nba/2026-12-26/ty-article/000001a2-af48-da8c-a9e3-fffeb0c20000",
-  "https://www.haaretz.co.il/news/weather/2026-12-26/ty-article/000001a2-adb7-d43f-a1ae-adfff9db0000"
+  "https://www.haaretz.co.il/news/weather/2026-12-26/ty-article/000001a2-adb7-d43f-a1ae-adfff9db0000",
+  "https://www.haaretz.co.il/news/politics/2026-12-26/ty-article-magazine/000001a2-ad5b-dba8-a5f6-addbc1fc0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/culture/internet-culture/article/22050425",
@@ -28032,5 +28033,8 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
