@@ -2435,7 +2435,8 @@
   "https://www.ynet.co.il/news/article/sk6rnxpb7l",
   "https://www.ynet.co.il/news/article/rkez004tzxg",
   "https://www.ynet.co.il/news/article/ryr3sv6wxx",
-  "https://www.ynet.co.il/news/article/s1tt3vt11xx"
+  "https://www.ynet.co.il/news/article/s1tt3vt11xx",
+  "https://www.ynet.co.il/news/article/s1uvzbpwmx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -10199,8 +10200,6 @@
   "https://www.haaretz.co.il/news/politi/2026-12-26/ty-article/.premium/000001a2-aeab-df37-aff6-bfbb82c40000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/horoscopes/pisces/article/22040012",
-  "https://www.israelhayom.co.il/news/local/article/22050652",
   "https://www.israelhayom.co.il/news/politics/article/22051014",
   "https://www.israelhayom.co.il/news/politics/article/22051029",
   "https://www.israelhayom.co.il/weather/article/22051049",
@@ -13198,7 +13197,9 @@
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22143130",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22143182",
   "https://www.israelhayom.co.il/news/politics/article/22143213",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22143242"
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22143242",
+  "https://www.israelhayom.co.il/news/crime/article/22143299",
+  "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22143268"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -19563,7 +19564,8 @@
   "https://www.sadanews.ps/news/365058.html",
   "https://www.sadanews.ps/business/365062.html",
   "https://www.sadanews.ps/news/365066.html",
-  "https://www.sadanews.ps/news/365070.html"
+  "https://www.sadanews.ps/news/365070.html",
+  "https://www.sadanews.ps/news/365116.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -24446,9 +24448,6 @@
   "https://alquds.com/ar/posts/532749"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796900425",
-  "https://www.aljazeera.net/?t=1796901748",
-  "https://www.aljazeera.net/?t=1796901186",
   "https://www.aljazeera.net/?t=1796906929",
   "https://www.aljazeera.net/?t=1796898558",
   "https://www.aljazeera.net/?t=1796909854",
@@ -27445,7 +27444,10 @@
   "https://www.aljazeera.net/?t=1798284563",
   "https://www.aljazeera.net/?t=1798287315",
   "https://www.aljazeera.net/?t=1798277748",
-  "https://www.aljazeera.net/?t=1798282678"
+  "https://www.aljazeera.net/?t=1798282678",
+  "https://www.aljazeera.net/?t=1798290842",
+  "https://www.aljazeera.net/?t=1798280593",
+  "https://www.aljazeera.net/?t=1798290412"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -28213,5 +28215,7 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
