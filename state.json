@@ -10185,8 +10185,6 @@
   "https://www.haaretz.co.il/news/politi/2026-12-26/ty-article/.premium/000001a2-aeab-df37-aff6-bfbb82c40000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/horoscopes/libra/article/22040007",
-  "https://www.israelhayom.co.il/horoscopes/scorpio/article/22040008",
   "https://www.israelhayom.co.il/horoscopes/sagittarius/article/22040009",
   "https://www.israelhayom.co.il/horoscopes/capricorn/article/22040010",
   "https://www.israelhayom.co.il/horoscopes/aquarius/article/22040011",
@@ -13184,7 +13182,9 @@
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22142929",
   "https://www.israelhayom.co.il/travel/israelisabroad/article/22143040",
   "https://www.israelhayom.co.il/news/world-news/article/22143010",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22143044"
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22143044",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22143109",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22143130"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16991,7 +16991,7 @@
   "https://www.calcalist.co.il/world_news/article/sj5xqz6bqx",
   "https://www.calcalist.co.il/local_news/car/article/rk9yaz6bqe"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -19544,7 +19544,8 @@
   "https://www.sadanews.ps/business/365029.html",
   "https://www.sadanews.ps/business/365040.html",
   "https://www.sadanews.ps/news/365058.html",
-  "https://www.sadanews.ps/business/365062.html"
+  "https://www.sadanews.ps/business/365062.html",
+  "https://www.sadanews.ps/news/365066.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -21418,7 +21419,6 @@
   "https://www.wattan.net/ar/news/505220.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528212",
   "https://alquds.com/ar/posts/528215",
   "https://alquds.com/ar/posts/528217",
   "https://alquds.com/ar/community/5336",
@@ -24417,7 +24417,8 @@
   "https://alquds.com/ar/posts/532724",
   "https://alquds.com/ar/posts/532725",
   "https://alquds.com/ar/posts/532726",
-  "https://alquds.com/ar/posts/532728"
+  "https://alquds.com/ar/posts/532728",
+  "https://alquds.com/ar/posts/532729"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796892367",
