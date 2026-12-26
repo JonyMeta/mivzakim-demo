@@ -4361,7 +4361,8 @@
   "https://www.timesofisrael.com/liveblog_entry/target-of-latest-idf-strike-in-gaza-was-head-of-hamas-unit-focused-on-west-bank-terror-source/",
   "https://www.timesofisrael.com/liveblog_entry/idf-says-it-killed-some-30-terror-operatives-in-gaza-over-past-week-hit-arms-depots-tunnels/",
   "https://www.timesofisrael.com/liveblog_entry/suspect-arrested-by-shin-bet-over-the-weekend-planned-to-target-eisenkot-report/",
-  "https://www.timesofisrael.com/liveblog_entry/hundreds-of-protesters-gather-ahead-of-anti-government-rally-in-tel-aviv/"
+  "https://www.timesofisrael.com/liveblog_entry/hundreds-of-protesters-gather-ahead-of-anti-government-rally-in-tel-aviv/",
+  "https://www.timesofisrael.com/liveblog_entry/senior-hamas-commander-killed-by-israeli-strike-in-gaza-reports/"
  ],
  "maariv": [
   "1393456",
@@ -10274,7 +10275,8 @@
   "https://www.haaretz.co.il/opinions/letters/2026-12-26/ty-article-opinion/.premium/000001a2-a8d7-df37-aff6-bbf703040000",
   "https://www.haaretz.co.il/opinions/letters/2026-12-26/ty-article-opinion/.premium/000001a2-a926-dcd0-adbf-bd37cd8f0000",
   "https://www.haaretz.co.il/opinions/2026-12-26/ty-article-opinion/.premium/000001a2-a93e-dba8-a5f6-adfec5320000",
-  "https://www.haaretz.co.il/opinions/2026-12-26/ty-article-opinion/.premium/000001a2-a945-dba8-a5f6-addf5c3c0000"
+  "https://www.haaretz.co.il/opinions/2026-12-26/ty-article-opinion/.premium/000001a2-a945-dba8-a5f6-addf5c3c0000",
+  "https://www.haaretz.co.il/sport/basketball/2026-12-26/ty-article/000001a2-b390-dba8-a5f6-bfda3a130000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/world-news/other/article/22051763",
@@ -15349,7 +15351,8 @@
   "1001568930",
   "1001568620",
   "1001568327",
-  "1001569043"
+  "1001569043",
+  "1001569040"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -17101,7 +17104,7 @@
   "https://www.calcalist.co.il/real-estate/article/rknloda117l",
   "https://www.calcalist.co.il/local_news/article/skpq4y611mx"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -21585,7 +21588,9 @@
   "https://www.wattan.net/ar/news/505252.html",
   "https://www.wattan.net/ar/news/505253.html",
   "https://www.wattan.net/ar/news/505254.html",
-  "https://www.wattan.net/ar/news/505255.html"
+  "https://www.wattan.net/ar/news/505255.html",
+  "https://www.wattan.net/ar/news/505256.html",
+  "https://www.wattan.net/ar/news/505257.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/528299",
