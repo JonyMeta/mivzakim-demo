@@ -10309,7 +10309,6 @@
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-26/ty-article/000001a2-b32e-da8c-a9e3-fbfe96630000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/22052482",
   "https://www.israelhayom.co.il/sport/opinions-sport/article/22052522",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22052488",
   "https://www.israelhayom.co.il/forreal/localy/article/22052475",
@@ -13308,7 +13307,8 @@
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22144995",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22144950",
   "https://www.israelhayom.co.il/sport/offside/article/22145073",
-  "https://www.israelhayom.co.il/forreal/localy/article/22145048"
+  "https://www.israelhayom.co.il/forreal/localy/article/22145048",
+  "https://www.israelhayom.co.il/forreal/localy/article/22145207"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -21631,7 +21631,8 @@
   "https://www.wattan.net/ar/news/505257.html",
   "https://www.wattan.net/ar/news/505258.html",
   "https://www.wattan.net/ar/news/505259.html",
-  "https://www.wattan.net/ar/news/505260.html"
+  "https://www.wattan.net/ar/news/505260.html",
+  "https://www.wattan.net/ar/news/505261.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/528322",
@@ -27916,7 +27917,8 @@
   "https://www.iranintl.com/en/202612263736",
   "https://www.iranintl.com/en/202612268435",
   "https://www.iranintl.com/en/202612265338",
-  "https://www.iranintl.com/en/202612266000"
+  "https://www.iranintl.com/en/202612266000",
+  "https://www.iranintl.com/en/202612265148"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -28408,5 +28410,7 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
