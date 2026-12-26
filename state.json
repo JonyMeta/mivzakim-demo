@@ -24715,7 +24715,6 @@
   "https://alquds.com/ar/posts/532879"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796929950",
   "https://www.aljazeera.net/?t=1796898320",
   "https://www.aljazeera.net/?t=1796929382",
   "https://www.aljazeera.net/?t=1796927460",
@@ -27714,7 +27713,8 @@
   "https://www.aljazeera.net/?t=1798316127",
   "https://www.aljazeera.net/?t=1798320363",
   "https://www.aljazeera.net/?t=1798306286",
-  "https://www.aljazeera.net/?t=1798280767"
+  "https://www.aljazeera.net/?t=1798280767",
+  "https://www.aljazeera.net/?t=1798316113"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -28494,8 +28494,5 @@
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/",
   "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
