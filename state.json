@@ -6244,7 +6244,8 @@
   "1402503",
   "1402505",
   "1402516",
-  "1402517"
+  "1402517",
+  "1402521"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10152,7 +10153,8 @@
   "https://www.haaretz.co.il/sport/nba/2026-12-26/ty-article/000001a2-af48-da8c-a9e3-fffeb0c20000",
   "https://www.haaretz.co.il/news/weather/2026-12-26/ty-article/000001a2-adb7-d43f-a1ae-adfff9db0000",
   "https://www.haaretz.co.il/news/politics/2026-12-26/ty-article-magazine/000001a2-ad5b-dba8-a5f6-addbc1fc0000",
-  "https://www.haaretz.co.il/sport/nba/2026-12-26/ty-article/000001a2-b07e-da91-afeb-f8ff5dbe0000"
+  "https://www.haaretz.co.il/sport/nba/2026-12-26/ty-article/000001a2-b07e-da91-afeb-f8ff5dbe0000",
+  "https://www.haaretz.co.il/news/world/africa/2026-12-26/ty-article/000001a2-b128-dba8-a5f6-bdfa9dd60000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/tech-news/article/22050605",
@@ -21352,10 +21354,6 @@
   "https://www.wattan.net/ar/news/505201.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528145",
-  "https://alquds.com/ar/posts/528146",
-  "https://alquds.com/ar/posts/528147",
-  "https://alquds.com/ar/posts/528148",
   "https://alquds.com/ar/posts/528128",
   "https://alquds.com/ar/posts/528150",
   "https://alquds.com/ar/posts/528151",
@@ -24351,7 +24349,11 @@
   "https://alquds.com/ar/community/5628",
   "https://alquds.com/ar/community/5629",
   "https://alquds.com/ar/posts/532656",
-  "https://alquds.com/ar/posts/532657"
+  "https://alquds.com/ar/posts/532657",
+  "https://alquds.com/ar/posts/532658",
+  "https://alquds.com/ar/posts/532659",
+  "https://alquds.com/ar/posts/532661",
+  "https://alquds.com/ar/posts/532660"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796886397",
