@@ -4390,7 +4390,8 @@
   "https://www.timesofisrael.com/liveblog_entry/police-investigating-after-footage-shows-crowd-of-haredi-youth-fighting-arab-bus-driver/",
   "https://www.timesofisrael.com/liveblog_entry/idf-says-it-struck-senior-hezbollah-commander-in-lebanon-to-remove-imminent-threat/",
   "https://www.timesofisrael.com/liveblog_entry/crowds-of-protesters-flood-ayalon-highway-and-clash-with-police-who-throw-stun-grenades/",
-  "https://www.timesofisrael.com/liveblog_entry/idf-says-hezbollah-military-chief-was-target-of-beirut-area-strike-was-likely-killed/"
+  "https://www.timesofisrael.com/liveblog_entry/idf-says-hezbollah-military-chief-was-target-of-beirut-area-strike-was-likely-killed/",
+  "https://www.timesofisrael.com/liveblog_entry/netanyahu-likens-government-to-dictatorship-claims-arab-mks-seek-palestinian-state-on-ruins-of-israel/"
  ],
  "maariv": [
   "1393456",
@@ -6384,7 +6385,8 @@
   "1402683",
   "1402685",
   "1402690",
-  "1402691"
+  "1402691",
+  "1402697"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10322,8 +10324,6 @@
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-26/ty-article/000001a2-b32e-da8c-a9e3-fbfe96630000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/tech/tech-news/article/22051680",
-  "https://www.israelhayom.co.il/lifestyle/faith-and-tradition/article/22052384",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22051391",
   "https://www.israelhayom.co.il/tech/tech-news/article/22052690",
   "https://www.israelhayom.co.il/forreal/localy/article/22052711",
@@ -13321,7 +13321,9 @@
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22145281",
   "https://www.israelhayom.co.il/forreal/localy/article/22145236",
   "https://www.israelhayom.co.il/forreal/localy/article/22145363",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22145379"
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22145379",
+  "https://www.israelhayom.co.il/forreal/localy/article/22145214",
+  "https://www.israelhayom.co.il/forreal/localy/article/22145509"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17150,7 +17152,9 @@
   "https://www.calcalist.co.il/style/article/sjo0cupwme",
   "https://www.calcalist.co.il/real-estate/article/rknloda117l",
   "https://www.calcalist.co.il/local_news/article/skpq4y611mx",
-  "https://www.calcalist.co.il/local_news/article/rjdtt9p11ql"
+  "https://www.calcalist.co.il/local_news/article/rjdtt9p11ql",
+  "https://www.calcalist.co.il/local_news/article/sjlh1oab7g",
+  "https://www.calcalist.co.il/local_news/article/syszetpwml"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19747,7 +19751,8 @@
   "https://www.sadanews.ps/news/365178.html",
   "https://www.sadanews.ps/news/365189.html",
   "https://www.sadanews.ps/news/365193.html",
-  "https://www.sadanews.ps/news/365197.html"
+  "https://www.sadanews.ps/news/365197.html",
+  "https://www.sadanews.ps/news/365201.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
