@@ -10149,7 +10149,6 @@
   "https://www.haaretz.co.il/sport/nba/2026-12-26/ty-article/000001a2-b07e-da91-afeb-f8ff5dbe0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/opinions/article/22050506",
   "https://www.israelhayom.co.il/news/politics/article/22050609",
   "https://www.israelhayom.co.il/culture/tv/article/22050613",
   "https://www.israelhayom.co.il/tech/tech-news/article/22050605",
@@ -13148,7 +13147,8 @@
   "https://www.israelhayom.co.il/news/world-news/usa/article/22142522",
   "https://www.israelhayom.co.il/news/world-news/other/article/22142537",
   "https://www.israelhayom.co.il/tech/how-to/article/22141890",
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22127019"
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22127019",
+  "https://www.israelhayom.co.il/news/world-news/other/article/22142599"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -24334,7 +24334,6 @@
   "https://alquds.com/ar/posts/532651"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796802143",
   "https://www.aljazeera.net/?t=1796887067",
   "https://www.aljazeera.net/?t=1796848216",
   "https://www.aljazeera.net/?t=1796838539",
@@ -27333,7 +27332,8 @@
   "https://www.aljazeera.net/?t=1798258686",
   "https://www.aljazeera.net/?t=1797414059",
   "https://www.aljazeera.net/?t=1797849795",
-  "https://www.aljazeera.net/?t=1798199874"
+  "https://www.aljazeera.net/?t=1798199874",
+  "https://www.aljazeera.net/?t=1798266207"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -28096,5 +28096,7 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
