@@ -2470,7 +2470,8 @@
   "https://www.ynet.co.il/news/article/hyi00n9tzxx",
   "https://www.ynet.co.il/news/article/bkw00v9azqx",
   "https://www.ynet.co.il/news/article/syzxu9tb7e",
-  "https://www.ynet.co.il/news/article/rkiq9q611xx"
+  "https://www.ynet.co.il/news/article/rkiq9q611xx",
+  "https://www.ynet.co.il/news/article/hkfx29a117e"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -17141,7 +17142,8 @@
   "https://www.calcalist.co.il/world_news/article/byeriia117e",
   "https://www.calcalist.co.il/style/article/sjo0cupwme",
   "https://www.calcalist.co.il/real-estate/article/rknloda117l",
-  "https://www.calcalist.co.il/local_news/article/skpq4y611mx"
+  "https://www.calcalist.co.il/local_news/article/skpq4y611mx",
+  "https://www.calcalist.co.il/local_news/article/rjdtt9p11ql"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -18528,7 +18530,8 @@
   "2026-12-26 21:11 מפגינים במחאה נגד הממשלה בקפלן ירדו לנתיבי איילון",
   "2026-12-26 21:26 מפגינים הבעירו מדורות וירו זיקוקים בהפגנה נגד הממשלה בנתיבי איילון",
   "2026-12-26 21:29 צה\"ל: תקפנו מחבל בכיר בחיזבאללה בהר הלבנון",
-  "2026-12-26 21:29 צה\"ל: תקפנו מחבל בכיר בחיזבאללה דרומית לביירות"
+  "2026-12-26 21:29 צה\"ל: תקפנו מחבל בכיר בחיזבאללה דרומית לביירות",
+  "2026-12-26 21:55 יעד התקיפה החריגה ליד ביירות - רמטכ\"ל חיזבאללה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -21643,7 +21646,6 @@
   "https://www.wattan.net/ar/news/505261.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528325",
   "https://alquds.com/ar/posts/528326",
   "https://alquds.com/ar/posts/528327",
   "https://alquds.com/ar/posts/528328",
@@ -24642,12 +24644,10 @@
   "https://alquds.com/ar/posts/532849",
   "https://alquds.com/ar/posts/532850",
   "https://alquds.com/ar/posts/532851",
-  "https://alquds.com/ar/posts/532852"
+  "https://alquds.com/ar/posts/532852",
+  "https://alquds.com/ar/posts/532853"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796914673",
-  "https://www.aljazeera.net/?t=1796921227",
-  "https://www.aljazeera.net/?t=1796918376",
   "https://www.aljazeera.net/?t=1796919827",
   "https://www.aljazeera.net/?t=1796924002",
   "https://www.aljazeera.net/?t=1796921270",
@@ -27644,7 +27644,10 @@
   "https://www.aljazeera.net/?t=1798312109",
   "https://www.aljazeera.net/?t=1798312290",
   "https://www.aljazeera.net/?p=10316669",
-  "https://www.aljazeera.net/?t=1798305437"
+  "https://www.aljazeera.net/?t=1798305437",
+  "https://www.aljazeera.net/?t=1798309558",
+  "https://www.aljazeera.net/?t=1798297598",
+  "https://www.aljazeera.net/?t=1798313229"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
