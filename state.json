@@ -6232,7 +6232,9 @@
   "1402498",
   "1402499",
   "1402500",
-  "1402501"
+  "1402501",
+  "1402502",
+  "1402503"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -16927,7 +16929,7 @@
   "https://www.calcalist.co.il/world_news/article/sj009yv2wqe",
   "https://www.calcalist.co.il/world_news/article/hk11cxl3zml"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -18278,7 +18280,8 @@
   "2026-12-26 03:21 על רקע שמועות לתקיפה: ספינת מלחמה אמריקנית נצפתה ליד קובה",
   "2026-12-26 03:21 ברקע שמועות על הכנות לתקיפה: ספינת מלחמה אמריקנית נצפתה ליד קובה",
   "2026-12-26 03:52 אקוודור: 17 אנשים נהרגו במפולות שנוצרו עקב גשמים עזים שגרמה תופעת האקלים \"אל-ניניו\"",
-  "2026-12-26 07:17 רוכב קורקינט חשמלי כבן 40 במצב אנוש מפגיעת רכב בתל אביב"
+  "2026-12-26 07:17 רוכב קורקינט חשמלי כבן 40 במצב אנוש מפגיעת רכב בתל אביב",
+  "2026-12-26 07:30 לוחמי האש חילצו אדם שנפגע בשריפה שפרצה במבנים ארעיים במגרש מכוניות בנתניה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -19454,7 +19457,9 @@
   "https://www.sadanews.ps/news/364903.html",
   "https://www.sadanews.ps/news/364907.html",
   "https://www.sadanews.ps/news/364911.html",
-  "https://www.sadanews.ps/business/364915.html"
+  "https://www.sadanews.ps/business/364915.html",
+  "https://www.sadanews.ps/news/364919.html",
+  "https://www.sadanews.ps/news/364923.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -21294,7 +21299,8 @@
   "https://www.wattan.net/ar/news/505184.html",
   "https://www.wattan.net/ar/news/505185.html",
   "https://www.wattan.net/ar/news/505187.html",
-  "https://www.wattan.net/ar/news/505188.html"
+  "https://www.wattan.net/ar/news/505188.html",
+  "https://www.wattan.net/ar/news/505189.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/528122",
