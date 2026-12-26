@@ -10147,8 +10147,6 @@
   "https://www.haaretz.co.il/sport/nba/2026-12-26/ty-article/000001a2-b07e-da91-afeb-f8ff5dbe0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22050425",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22050510",
   "https://www.israelhayom.co.il/opinions/article/22050506",
   "https://www.israelhayom.co.il/news/politics/article/22050609",
   "https://www.israelhayom.co.il/culture/tv/article/22050613",
@@ -13146,7 +13144,9 @@
   "https://www.israelhayom.co.il/news/world-news/usa/article/22142498",
   "https://www.israelhayom.co.il/weather/article/22142314",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22142522",
-  "https://www.israelhayom.co.il/news/world-news/other/article/22142537"
+  "https://www.israelhayom.co.il/news/world-news/other/article/22142537",
+  "https://www.israelhayom.co.il/tech/how-to/article/22141890",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22127019"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -19469,7 +19469,8 @@
   "https://www.sadanews.ps/news/364946.html",
   "https://www.sadanews.ps/news/364950.html",
   "https://www.sadanews.ps/news/364954.html",
-  "https://www.sadanews.ps/news/364958.html"
+  "https://www.sadanews.ps/news/364958.html",
+  "https://www.sadanews.ps/news/364962.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -21312,7 +21313,8 @@
   "https://www.wattan.net/ar/news/505188.html",
   "https://www.wattan.net/ar/news/505189.html",
   "https://www.wattan.net/ar/news/505190.html",
-  "https://www.wattan.net/ar/news/505191.html"
+  "https://www.wattan.net/ar/news/505191.html",
+  "https://www.wattan.net/ar/news/505192.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/528129",
@@ -27591,7 +27593,8 @@
   "https://www.iranintl.com/en/202612250566",
   "https://www.iranintl.com/en/202612251706",
   "https://www.iranintl.com/en/202612259333",
-  "https://www.iranintl.com/en/202612262809"
+  "https://www.iranintl.com/en/202612262809",
+  "https://www.iranintl.com/en/202612252987"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -28077,7 +28080,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
