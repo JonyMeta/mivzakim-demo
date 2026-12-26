@@ -6326,7 +6326,8 @@
   "1402624",
   "1402630",
   "1402632",
-  "1402637"
+  "1402637",
+  "1402638"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -17072,7 +17073,7 @@
   "https://www.calcalist.co.il/style/article/sjo0cupwme",
   "https://www.calcalist.co.il/real-estate/article/rknloda117l"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
