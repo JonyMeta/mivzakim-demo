@@ -2451,7 +2451,8 @@
   "https://www.ynet.co.il/news/article/bknel00a117e",
   "https://www.ynet.co.il/news/article/h14wdoa11xe",
   "https://www.ynet.co.il/news/article/hjmksutzql",
-  "https://www.ynet.co.il/news/article/sy00ladt11ql"
+  "https://www.ynet.co.il/news/article/sy00ladt11ql",
+  "https://www.ynet.co.il/news/article/s1h5copbmx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -6333,7 +6334,8 @@
   "1402632",
   "1402637",
   "1402638",
-  "1402642"
+  "1402642",
+  "1402647"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10259,12 +10261,10 @@
   "https://www.haaretz.co.il/opinions/caricatures/2026-12-27/ty-article-opinion/000001a2-b34c-df37-aff6-bbfe872f0000",
   "https://www.haaretz.co.il/news/security/2026-12-26/ty-article-magazine/000001a2-a716-d543-a3a3-f79e152e0000",
   "https://www.haaretz.co.il/sport/israel-soccer/2026-12-26/ty-article/000001a2-b348-da91-afeb-fbdfc8730000",
-  "https://www.haaretz.co.il/news/politics/2026-12-26/ty-article/000001a2-b370-dcd0-adbf-bf756f600000"
+  "https://www.haaretz.co.il/news/politics/2026-12-26/ty-article/000001a2-b370-dcd0-adbf-bf756f600000",
+  "https://www.haaretz.co.il/news/politi/2026-12-26/ty-article-live/000001a2-b32b-da91-afeb-fbbfbf150000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22051981",
-  "https://www.israelhayom.co.il/business/real-estate/article/22051944",
-  "https://www.israelhayom.co.il/culture/music/article/22051844",
   "https://www.israelhayom.co.il/tech/tech-news/article/22051676",
   "https://www.israelhayom.co.il/news/crime/article/22051952",
   "https://www.israelhayom.co.il/forreal/localy/article/22051907",
@@ -13261,7 +13261,10 @@
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22144446",
   "https://www.israelhayom.co.il/news/defense/article/22144487",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22144451",
-  "https://www.israelhayom.co.il/forreal/localy/article/22144410"
+  "https://www.israelhayom.co.il/forreal/localy/article/22144410",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22144589",
+  "https://www.israelhayom.co.il/news/crime/article/22144500",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22144639"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -21567,7 +21570,6 @@
   "https://www.wattan.net/ar/news/505255.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528284",
   "https://alquds.com/ar/posts/528285",
   "https://alquds.com/ar/posts/528286",
   "https://alquds.com/ar/posts/528287",
@@ -24566,7 +24568,8 @@
   "https://alquds.com/ar/posts/532815",
   "https://alquds.com/ar/posts/532816",
   "https://alquds.com/ar/community/5638",
-  "https://alquds.com/ar/posts/532819"
+  "https://alquds.com/ar/posts/532819",
+  "https://alquds.com/ar/community/5639"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796818964",
