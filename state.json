@@ -10198,7 +10198,6 @@
   "https://www.haaretz.co.il/news/politi/2026-12-26/ty-article/.premium/000001a2-aeab-df37-aff6-bfbb82c40000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/horoscopes/aquarius/article/22040011",
   "https://www.israelhayom.co.il/horoscopes/pisces/article/22040012",
   "https://www.israelhayom.co.il/news/local/article/22050652",
   "https://www.israelhayom.co.il/news/politics/article/22051014",
@@ -13197,7 +13196,8 @@
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22143109",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22143130",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22143182",
-  "https://www.israelhayom.co.il/news/politics/article/22143213"
+  "https://www.israelhayom.co.il/news/politics/article/22143213",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22143242"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -18362,7 +18362,8 @@
   "2026-12-26 11:07 תנועת ״עתיד לעוטף״: בלונים שחודרים לעוטף הם אירוע ביטחוני חמור - חוששים מחזרה לקונספציה",
   "2026-12-26 13:40 דיווחים בעזה: אדם אחד נהרג בתקיפה במחנה פליטים במרכז הרצועה",
   "2026-12-26 14:29 האיום של המיליציה הפרו-איראנית בעיראק: מי שגר ליד שגרירות ארה\"ב בבגדאד - נדרש להתרחק",
-  "2026-12-26 14:44 דיווח: נהג מונית בצפון הותקף בגז מדמיע במהלך הלילה"
+  "2026-12-26 14:44 דיווח: נהג מונית בצפון הותקף בגז מדמיע במהלך הלילה",
+  "2026-12-26 15:17 נער בן 14 נפצע קשה בתאונת טרקטורון סמוך ליריחו"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -21441,8 +21442,6 @@
   "https://www.wattan.net/ar/news/505228.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528231",
-  "https://alquds.com/ar/posts/528232",
   "https://alquds.com/ar/posts/528233",
   "https://alquds.com/ar/posts/528234",
   "https://alquds.com/ar/posts/528235",
@@ -24440,7 +24439,9 @@
   "https://alquds.com/ar/posts/532743",
   "https://alquds.com/ar/posts/532745",
   "https://alquds.com/ar/community/5632",
-  "https://alquds.com/ar/posts/532746"
+  "https://alquds.com/ar/posts/532746",
+  "https://alquds.com/ar/posts/532747",
+  "https://alquds.com/ar/posts/532749"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796900425",
