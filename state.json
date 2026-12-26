@@ -6391,7 +6391,9 @@
   "1402690",
   "1402691",
   "1402697",
-  "1402701"
+  "1402701",
+  "1402702",
+  "1402704"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -18549,7 +18551,8 @@
   "2026-12-26 21:29 צה\"ל: תקפנו מחבל בכיר בחיזבאללה בהר הלבנון",
   "2026-12-26 21:29 צה\"ל: תקפנו מחבל בכיר בחיזבאללה דרומית לביירות",
   "2026-12-26 21:55 יעד התקיפה החריגה ליד ביירות - רמטכ\"ל חיזבאללה",
-  "2026-12-26 22:28 בן 20 נדקר למוות סמוך לנצרת; 225 נרצחים בחברה הערבית מתחילת השנה"
+  "2026-12-26 22:28 בן 20 נדקר למוות סמוך לנצרת; 225 נרצחים בחברה הערבית מתחילת השנה",
+  "2026-12-26 22:39 המשטרה על ההפגנות באיילון: 5 שוטרים נפצעו ו-3 מפגינים נעצרו בחשד להפרות סדר"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -21668,7 +21671,6 @@
   "https://www.wattan.net/ar/news/505264.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5341",
   "https://alquds.com/ar/posts/528332",
   "https://alquds.com/ar/posts/528333",
   "https://alquds.com/ar/posts/528335",
@@ -24667,7 +24669,8 @@
   "https://alquds.com/ar/posts/532854",
   "https://alquds.com/ar/posts/532855",
   "https://alquds.com/ar/community/5641",
-  "https://alquds.com/ar/posts/532856"
+  "https://alquds.com/ar/posts/532856",
+  "https://alquds.com/ar/posts/532857"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796924036",
@@ -28443,7 +28446,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
