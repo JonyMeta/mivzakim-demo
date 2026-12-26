@@ -4315,7 +4315,8 @@
   "https://www.timesofisrael.com/liveblog_entry/iraqi-delegation-in-tehran-to-discuss-tanker-attacks-disarming-iran-backed-militias-source-says/",
   "https://www.timesofisrael.com/liveblog_entry/idf-says-it-killed-two-terror-operatives-who-crossed-yellow-line-in-northern-gaza/",
   "https://www.timesofisrael.com/liveblog_entry/fire-at-south-brazil-retirement-home-kills-at-least-14-says-municipality-says/",
-  "https://www.timesofisrael.com/liveblog_entry/four-tankers-catch-fire-after-hitting-mines-in-hormuz-irans-military-claims/"
+  "https://www.timesofisrael.com/liveblog_entry/four-tankers-catch-fire-after-hitting-mines-in-hormuz-irans-military-claims/",
+  "https://www.timesofisrael.com/liveblog_entry/at-least-four-people-said-killed-by-idf-in-gaza-since-this-morning/"
  ],
  "maariv": [
   "1393456",
@@ -6269,7 +6270,8 @@
   "1402550",
   "1402556",
   "1402557",
-  "1402563"
+  "1402563",
+  "1402564"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -18342,7 +18344,8 @@
   "2026-12-26 07:30 לוחמי האש חילצו אדם שנפגע בשריפה שפרצה במבנים ארעיים במגרש מכוניות בנתניה",
   "2026-12-26 09:38 צבא אוקראינה: רוסיה הפרה את הפסקת האש של חג המולד 7,383 פעמים, אזרח אחד נהרג ו-12 נפצעו",
   "2026-12-26 09:52 צה״ל: בלונים שחצו משטח מצרים לישראל בניסיון הברחה לעזה, נוטרלו ליד נחל עוז",
-  "2026-12-26 11:07 תנועת ״עתיד לעוטף״: בלונים שחודרים לעוטף הם אירוע ביטחוני חמור - חוששים מחזרה לקונספציה"
+  "2026-12-26 11:07 תנועת ״עתיד לעוטף״: בלונים שחודרים לעוטף הם אירוע ביטחוני חמור - חוששים מחזרה לקונספציה",
+  "2026-12-26 13:40 דיווחים בעזה: אדם אחד נהרג בתקיפה במחנה פליטים במרכז הרצועה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -21408,11 +21411,10 @@
   "https://www.wattan.net/ar/news/505215.html",
   "https://www.wattan.net/ar/news/505216.html",
   "https://www.wattan.net/ar/news/505217.html",
-  "https://www.wattan.net/ar/news/505218.html"
+  "https://www.wattan.net/ar/news/505218.html",
+  "https://www.wattan.net/ar/news/505219.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528209",
-  "https://alquds.com/ar/posts/528210",
   "https://alquds.com/ar/posts/528212",
   "https://alquds.com/ar/posts/528215",
   "https://alquds.com/ar/posts/528217",
@@ -24410,13 +24412,11 @@
   "https://alquds.com/ar/posts/532721",
   "https://alquds.com/ar/posts/532722",
   "https://alquds.com/ar/posts/532724",
-  "https://alquds.com/ar/posts/532725"
+  "https://alquds.com/ar/posts/532725",
+  "https://alquds.com/ar/posts/532726",
+  "https://alquds.com/ar/posts/532728"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796891879",
-  "https://www.aljazeera.net/?t=1796898598",
-  "https://www.aljazeera.net/?t=1796894845",
-  "https://www.aljazeera.net/?t=1796891831",
   "https://www.aljazeera.net/?t=1796892367",
   "https://www.aljazeera.net/?t=1796896457",
   "https://www.aljazeera.net/?t=1796816328",
@@ -27412,7 +27412,11 @@
   "https://www.aljazeera.net/?t=1798280097",
   "https://www.aljazeera.net/?t=1798177214",
   "https://www.aljazeera.net/?t=1796884843",
-  "https://www.aljazeera.net/?t=1798280556"
+  "https://www.aljazeera.net/?t=1798280556",
+  "https://www.aljazeera.net/?t=1798278601",
+  "https://www.aljazeera.net/?t=1798282294",
+  "https://www.aljazeera.net/?t=1798275387",
+  "https://www.aljazeera.net/?t=1798281199"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -27690,7 +27694,8 @@
   "https://www.iranintl.com/en/202612262809",
   "https://www.iranintl.com/en/202612252987",
   "https://www.iranintl.com/en/202612266018",
-  "https://www.iranintl.com/en/202612263736"
+  "https://www.iranintl.com/en/202612263736",
+  "https://www.iranintl.com/en/202612268435"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
