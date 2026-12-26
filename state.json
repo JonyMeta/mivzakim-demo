@@ -2476,7 +2476,8 @@
   "https://www.ynet.co.il/news/article/rksqac6z7x",
   "https://www.ynet.co.il/news/article/rjnvtqtzqg",
   "https://www.ynet.co.il/news/article/hjpimsabmx",
-  "https://www.ynet.co.il/news/article/hjbvkst11qg"
+  "https://www.ynet.co.il/news/article/hjbvkst11qg",
+  "https://www.ynet.co.il/news/article/syimxj6z7e"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -21667,8 +21668,6 @@
   "https://www.wattan.net/ar/news/505264.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528328",
-  "https://alquds.com/ar/posts/528330",
   "https://alquds.com/ar/community/5341",
   "https://alquds.com/ar/posts/528332",
   "https://alquds.com/ar/posts/528333",
@@ -24666,12 +24665,11 @@
   "https://alquds.com/ar/posts/532852",
   "https://alquds.com/ar/posts/532853",
   "https://alquds.com/ar/posts/532854",
-  "https://alquds.com/ar/posts/532855"
+  "https://alquds.com/ar/posts/532855",
+  "https://alquds.com/ar/community/5641",
+  "https://alquds.com/ar/posts/532856"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796924002",
-  "https://www.aljazeera.net/?t=1796921270",
-  "https://www.aljazeera.net/?t=1796926779",
   "https://www.aljazeera.net/?t=1796924036",
   "https://www.aljazeera.net/?t=1796927992",
   "https://www.aljazeera.net/?t=1796924731",
@@ -27668,7 +27666,10 @@
   "https://www.aljazeera.net/?t=1798309558",
   "https://www.aljazeera.net/?t=1798297598",
   "https://www.aljazeera.net/?t=1798313229",
-  "https://www.aljazeera.net/?t=1798306467"
+  "https://www.aljazeera.net/?t=1798306467",
+  "https://www.aljazeera.net/?t=1798311582",
+  "https://www.aljazeera.net/?t=1798310229",
+  "https://www.aljazeera.net/?t=1798316211"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -28442,5 +28443,7 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
