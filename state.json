@@ -2423,7 +2423,8 @@
   "https://www.ynet.co.il/news/article/b1qhqonwxl",
   "https://www.ynet.co.il/news/article/h1qqri3b7e",
   "https://www.ynet.co.il/news/article/s1nt1pnzme",
-  "https://www.ynet.co.il/news/article/hybvr6211ql"
+  "https://www.ynet.co.il/news/article/hybvr6211ql",
+  "https://www.ynet.co.il/news/article/hk0hcrnb7g"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -16936,7 +16937,8 @@
   "https://www.calcalist.co.il/calcalistech/article/r1rpzf311ml",
   "https://www.calcalist.co.il/world_news/article/syqckmhw7x",
   "https://www.calcalist.co.il/world_news/article/sj009yv2wqe",
-  "https://www.calcalist.co.il/world_news/article/hk11cxl3zml"
+  "https://www.calcalist.co.il/world_news/article/hk11cxl3zml",
+  "https://www.calcalist.co.il/local_news/car/article/ry9a9cn11mg"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -19478,7 +19480,9 @@
   "https://www.sadanews.ps/news/364958.html",
   "https://www.sadanews.ps/news/364962.html",
   "https://www.sadanews.ps/news/364973.html",
-  "https://www.sadanews.ps/news/364984.html"
+  "https://www.sadanews.ps/news/364984.html",
+  "https://www.sadanews.ps/news/364995.html",
+  "https://www.sadanews.ps/articles/364999.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -28091,6 +28095,6 @@
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
  "_racha": {
-  "Calcalist: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 1
  }
 }
