@@ -4326,7 +4326,8 @@
   "https://www.timesofisrael.com/liveblog_entry/hezbollah-supporters-renew-anti-government-protests-in-beirut-block-roads-to-airport/",
   "https://www.timesofisrael.com/liveblog_entry/iraqi-pro-iran-militia-kataeb-hezbollah-threatens-us-embassy-washington-backed-prime-minister/",
   "https://www.timesofisrael.com/liveblog_entry/arab-taxi-driver-allegedly-pepper-sprayed-by-jew-in-racist-attack-in-haifa/",
-  "https://www.timesofisrael.com/liveblog_entry/seven-people-killed-in-strike-on-school-in-yemens-taiz-sources-say/"
+  "https://www.timesofisrael.com/liveblog_entry/seven-people-killed-in-strike-on-school-in-yemens-taiz-sources-say/",
+  "https://www.timesofisrael.com/liveblog_entry/3-year-old-boy-moderately-wounded-in-shooting-in-negevs-arara/"
  ],
  "maariv": [
   "1393456",
@@ -10199,7 +10200,8 @@
   "https://www.haaretz.co.il/sport/nba/2026-12-26/ty-article/000001a2-b07e-da91-afeb-f8ff5dbe0000",
   "https://www.haaretz.co.il/news/world/africa/2026-12-26/ty-article/000001a2-b128-dba8-a5f6-bdfa9dd60000",
   "https://www.haaretz.co.il/news/politics/2026-12-26/ty-article/000001a2-b176-df37-aff6-bbf6427a0000",
-  "https://www.haaretz.co.il/news/politi/2026-12-26/ty-article/.premium/000001a2-aeab-df37-aff6-bfbb82c40000"
+  "https://www.haaretz.co.il/news/politi/2026-12-26/ty-article/.premium/000001a2-aeab-df37-aff6-bfbb82c40000",
+  "https://www.haaretz.co.il/news/world/europe/2026-12-26/ty-article/.premium/000001a2-b27b-df37-aff6-bbfb32a70000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/politics/article/22051014",
@@ -21450,8 +21452,6 @@
   "https://www.wattan.net/ar/news/505231.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528238",
-  "https://alquds.com/ar/community/5338",
   "https://alquds.com/ar/posts/528239",
   "https://alquds.com/ar/posts/528241",
   "https://alquds.com/ar/posts/528242",
@@ -24449,7 +24449,9 @@
   "https://alquds.com/ar/posts/532750",
   "https://alquds.com/ar/posts/532752",
   "https://alquds.com/ar/posts/532751",
-  "https://alquds.com/ar/posts/532754"
+  "https://alquds.com/ar/posts/532754",
+  "https://alquds.com/ar/posts/532755",
+  "https://alquds.com/ar/posts/532756"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796906929",
@@ -28220,5 +28222,7 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
