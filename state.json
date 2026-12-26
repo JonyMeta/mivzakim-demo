@@ -2433,7 +2433,8 @@
   "https://www.ynet.co.il/news/article/skadpz6zxg",
   "https://www.ynet.co.il/news/article/sy9vb7pbmg",
   "https://www.ynet.co.il/news/article/sk6rnxpb7l",
-  "https://www.ynet.co.il/news/article/rkez004tzxg"
+  "https://www.ynet.co.il/news/article/rkez004tzxg",
+  "https://www.ynet.co.il/news/article/ryr3sv6wxx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -17001,7 +17002,7 @@
   "https://www.calcalist.co.il/world_news/article/sj5xqz6bqx",
   "https://www.calcalist.co.il/local_news/car/article/rk9yaz6bqe"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -21433,10 +21434,11 @@
   "https://www.wattan.net/ar/news/505221.html",
   "https://www.wattan.net/ar/news/505222.html",
   "https://www.wattan.net/ar/news/505223.html",
-  "https://www.wattan.net/ar/news/505225.html"
+  "https://www.wattan.net/ar/news/505225.html",
+  "https://www.wattan.net/ar/news/505227.html",
+  "https://www.wattan.net/ar/news/505228.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528227",
   "https://alquds.com/ar/posts/528228",
   "https://alquds.com/ar/posts/528231",
   "https://alquds.com/ar/posts/528232",
@@ -24435,7 +24437,8 @@
   "https://alquds.com/ar/posts/532741",
   "https://alquds.com/ar/posts/532742",
   "https://alquds.com/ar/posts/532743",
-  "https://alquds.com/ar/posts/532745"
+  "https://alquds.com/ar/posts/532745",
+  "https://alquds.com/ar/community/5632"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796900425",
@@ -28205,7 +28208,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
