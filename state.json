@@ -10341,7 +10341,6 @@
   "https://www.haaretz.co.il/sport/nba/2026-12-26/ty-article/000001a2-b3a4-da91-afeb-fbbfef7e0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/global/article/22052797",
   "https://www.israelhayom.co.il/tech/tech-news/article/22051682",
   "https://www.israelhayom.co.il/culture/films/article/22052679",
   "https://www.israelhayom.co.il/food/recipes/article/22040056",
@@ -13340,7 +13339,8 @@
   "https://www.israelhayom.co.il/culture/music/article/22145596",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22145620",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22145723",
-  "https://www.israelhayom.co.il/news/defense/article/22144375"
+  "https://www.israelhayom.co.il/news/defense/article/22144375",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22145773"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -28465,6 +28465,6 @@
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Calcalist: no pude leer la fuente": 1
  }
 }
