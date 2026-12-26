@@ -17057,7 +17057,8 @@
   "https://www.calcalist.co.il/world_news/article/sj5xqz6bqx",
   "https://www.calcalist.co.il/local_news/car/article/rk9yaz6bqe",
   "https://www.calcalist.co.il/world_news/article/byeriia117e",
-  "https://www.calcalist.co.il/style/article/sjo0cupwme"
+  "https://www.calcalist.co.il/style/article/sjo0cupwme",
+  "https://www.calcalist.co.il/real-estate/article/rknloda117l"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -21534,8 +21535,6 @@
   "https://www.wattan.net/ar/news/505252.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528270",
-  "https://alquds.com/ar/posts/528271",
   "https://alquds.com/ar/posts/528272",
   "https://alquds.com/ar/posts/528273",
   "https://alquds.com/ar/community/5340",
@@ -24533,7 +24532,9 @@
   "https://alquds.com/ar/posts/532799",
   "https://alquds.com/ar/community/5634",
   "https://alquds.com/ar/posts/532803",
-  "https://alquds.com/ar/community/5635"
+  "https://alquds.com/ar/community/5635",
+  "https://alquds.com/ar/posts/532804",
+  "https://alquds.com/ar/posts/532805"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796899615",
@@ -28130,7 +28131,8 @@
   "https://www.cnn.com/world/middleeast/mangroves-technology-abu-dhabi-spc",
   "https://www.cnn.com/2026/12/23/world/video/ac360andresgaza",
   "https://www.cnn.com/2026/12/24/world/video/bethlehem-christmas-celebration-palestine-gaza-digvid",
-  "https://www.cnn.com/2026/12/25/middleeast/lebanon-un-peacekeepers-withdrawal-intl"
+  "https://www.cnn.com/2026/12/25/middleeast/lebanon-un-peacekeepers-withdrawal-intl",
+  "https://www.cnn.com/2026/12/26/middleeast/houthis-saudi-riyadh-deaths-intl"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
@@ -28304,5 +28306,7 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
