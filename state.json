@@ -2446,7 +2446,8 @@
   "https://www.ynet.co.il/news/article/bkre7wabqg",
   "https://www.ynet.co.il/news/article/r102hptw7e",
   "https://www.ynet.co.il/news/article/b1xzpd6b7x",
-  "https://www.ynet.co.il/news/article/hyns00dpz7x"
+  "https://www.ynet.co.il/news/article/hyns00dpz7x",
+  "https://www.ynet.co.il/news/article/hy46apt11ql"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -17058,7 +17059,7 @@
   "https://www.calcalist.co.il/world_news/article/byeriia117e",
   "https://www.calcalist.co.il/style/article/sjo0cupwme"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -24535,8 +24536,6 @@
   "https://alquds.com/ar/community/5635"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796905078",
-  "https://www.aljazeera.net/?t=1796912834",
   "https://www.aljazeera.net/?t=1796899615",
   "https://www.aljazeera.net/?t=1796916600",
   "https://www.aljazeera.net/?t=1796913659",
@@ -27534,7 +27533,9 @@
   "https://www.aljazeera.net/?t=1798182385",
   "https://www.aljazeera.net/?t=1798297723",
   "https://www.aljazeera.net/?t=1798295238",
-  "https://www.aljazeera.net/?t=1798296395"
+  "https://www.aljazeera.net/?t=1798296395",
+  "https://www.aljazeera.net/?t=1798296600",
+  "https://www.aljazeera.net/?t=1798292727"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
