@@ -4307,7 +4307,8 @@
   "https://www.timesofisrael.com/liveblog_entry/boko-haram-attack-on-chadian-military-patrol-kills-56-soldiers-army-says/",
   "https://www.timesofisrael.com/liveblog_entry/indonesia-denies-buying-turkeys-russian-made-air-defense-systems-that-triggered-us-santions-on-ankara/",
   "https://www.timesofisrael.com/liveblog_entry/idf-says-it-thwarted-attempt-to-smuggle-contraband-from-egypt-to-gaza-with-balloons/",
-  "https://www.timesofisrael.com/liveblog_entry/russian-strikes-on-kyiv-at-end-of-christmas-truce-kill-one-cut-off-water-supply-authorities-say/"
+  "https://www.timesofisrael.com/liveblog_entry/russian-strikes-on-kyiv-at-end-of-christmas-truce-kill-one-cut-off-water-supply-authorities-say/",
+  "https://www.timesofisrael.com/liveblog_entry/thousands-of-supporters-rally-as-bangladeshs-ex-pm-to-return-to-country-where-she-faces-death-sentence/"
  ],
  "maariv": [
   "1393456",
@@ -6255,7 +6256,8 @@
   "1402531",
   "1402536",
   "1402540",
-  "1402541"
+  "1402541",
+  "1402543"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -16966,9 +16968,10 @@
   "https://www.calcalist.co.il/local_news/car/article/ry9a9cn11mg",
   "https://www.calcalist.co.il/calcalistech/article/hjs5bjpbql",
   "https://www.calcalist.co.il/calcalistech/article/b1a0wetzxg",
-  "https://www.calcalist.co.il/world_news/article/b1v11nxpbmg"
+  "https://www.calcalist.co.il/world_news/article/b1v11nxpbmg",
+  "https://www.calcalist.co.il/world_news/article/sj5xqz6bqx"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -24386,9 +24389,6 @@
   "https://alquds.com/ar/posts/532700"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796888900",
-  "https://www.aljazeera.net/?t=1796900544",
-  "https://www.aljazeera.net/?t=1796901068",
   "https://www.aljazeera.net/?t=1796885972",
   "https://www.aljazeera.net/?t=1796896172",
   "https://www.aljazeera.net/?t=1796841897",
@@ -27385,7 +27385,10 @@
   "https://www.aljazeera.net/?t=1798269603",
   "https://www.aljazeera.net/?t=1798276728",
   "https://www.aljazeera.net/?t=1797523996",
-  "https://www.aljazeera.net/?t=1798269863"
+  "https://www.aljazeera.net/?t=1798269863",
+  "https://www.aljazeera.net/?t=1798278509",
+  "https://www.aljazeera.net/?t=1798272888",
+  "https://www.aljazeera.net/?t=1798272898"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
