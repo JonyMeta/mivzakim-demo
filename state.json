@@ -24425,11 +24425,6 @@
   "https://alquds.com/ar/posts/532734"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796894573",
-  "https://www.aljazeera.net/?t=1796891783",
-  "https://www.aljazeera.net/?t=1796899352",
-  "https://www.aljazeera.net/?t=1796899872",
-  "https://www.aljazeera.net/?t=1796565239",
   "https://www.aljazeera.net/?t=1796901689",
   "https://www.aljazeera.net/?t=1796897032",
   "https://www.aljazeera.net/?t=1796906390",
@@ -27424,7 +27419,12 @@
   "https://www.aljazeera.net/?t=1798285093",
   "https://www.aljazeera.net/?t=1798275006",
   "https://www.aljazeera.net/?t=1798284704",
-  "https://www.aljazeera.net/?t=1798279090"
+  "https://www.aljazeera.net/?t=1798279090",
+  "https://www.aljazeera.net/?t=1798275561",
+  "https://www.aljazeera.net/?t=1798284382",
+  "https://www.aljazeera.net/?t=1798278396",
+  "https://www.aljazeera.net/?t=1798280674",
+  "https://www.aljazeera.net/?t=1798284563"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -28192,7 +28192,5 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
