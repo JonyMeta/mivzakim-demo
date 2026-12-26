@@ -21257,7 +21257,6 @@
   "https://www.wattan.net/ar/news/505183.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528105",
   "https://alquds.com/ar/posts/528106",
   "https://alquds.com/ar/posts/528107",
   "https://alquds.com/ar/posts/528108",
@@ -24256,7 +24255,8 @@
   "https://alquds.com/ar/posts/532607",
   "https://alquds.com/ar/posts/532609",
   "https://alquds.com/ar/community/5618",
-  "https://alquds.com/ar/posts/532610"
+  "https://alquds.com/ar/posts/532610",
+  "https://alquds.com/ar/community/5619"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796884061",
@@ -28018,5 +28018,7 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
