@@ -10158,7 +10158,6 @@
   "https://www.haaretz.co.il/news/world/africa/2026-12-26/ty-article/000001a2-b128-dba8-a5f6-bdfa9dd60000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/tech/tech-news/article/22050605",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22050722",
   "https://www.israelhayom.co.il/culture/films/article/22050726",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22050409",
@@ -13157,7 +13156,8 @@
   "https://www.israelhayom.co.il/travel/tourism-news/article/22127019",
   "https://www.israelhayom.co.il/news/world-news/other/article/22142599",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22142632",
-  "https://www.israelhayom.co.il/news/crime/article/22142630"
+  "https://www.israelhayom.co.il/news/crime/article/22142630",
+  "https://www.israelhayom.co.il/news/defense/article/22142659"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16951,7 +16951,8 @@
   "https://www.calcalist.co.il/world_news/article/sj009yv2wqe",
   "https://www.calcalist.co.il/world_news/article/hk11cxl3zml",
   "https://www.calcalist.co.il/local_news/car/article/ry9a9cn11mg",
-  "https://www.calcalist.co.il/calcalistech/article/hjs5bjpbql"
+  "https://www.calcalist.co.il/calcalistech/article/hjs5bjpbql",
+  "https://www.calcalist.co.il/calcalistech/article/b1a0wetzxg"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -21356,11 +21357,6 @@
   "https://www.wattan.net/ar/news/505202.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528151",
-  "https://alquds.com/ar/posts/528152",
-  "https://alquds.com/ar/posts/528153",
-  "https://alquds.com/ar/posts/528154",
-  "https://alquds.com/ar/posts/528155",
   "https://alquds.com/ar/posts/528159",
   "https://alquds.com/ar/posts/528160",
   "https://alquds.com/ar/posts/528161",
@@ -24355,7 +24351,12 @@
   "https://alquds.com/ar/posts/532661",
   "https://alquds.com/ar/posts/532660",
   "https://alquds.com/ar/posts/532662",
-  "https://alquds.com/ar/posts/532663"
+  "https://alquds.com/ar/posts/532663",
+  "https://alquds.com/ar/posts/532664",
+  "https://alquds.com/ar/posts/532665",
+  "https://alquds.com/ar/posts/532666",
+  "https://alquds.com/ar/posts/532667",
+  "https://alquds.com/ar/posts/532668"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796886397",
