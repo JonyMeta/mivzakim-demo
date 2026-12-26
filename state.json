@@ -2473,7 +2473,8 @@
   "https://www.ynet.co.il/news/article/rkiq9q611xx",
   "https://www.ynet.co.il/news/article/hkfx29a117e",
   "https://www.ynet.co.il/news/article/rjh11aca11xe",
-  "https://www.ynet.co.il/news/article/rksqac6z7x"
+  "https://www.ynet.co.il/news/article/rksqac6z7x",
+  "https://www.ynet.co.il/news/article/rjnvtqtzqg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4388,7 +4389,8 @@
   "https://www.timesofisrael.com/liveblog_entry/live-netanyahu-addresses-anti-government-demonstration-in-tel-aviv/",
   "https://www.timesofisrael.com/liveblog_entry/police-investigating-after-footage-shows-crowd-of-haredi-youth-fighting-arab-bus-driver/",
   "https://www.timesofisrael.com/liveblog_entry/idf-says-it-struck-senior-hezbollah-commander-in-lebanon-to-remove-imminent-threat/",
-  "https://www.timesofisrael.com/liveblog_entry/crowds-of-protesters-flood-ayalon-highway-and-clash-with-police-who-throw-stun-grenades/"
+  "https://www.timesofisrael.com/liveblog_entry/crowds-of-protesters-flood-ayalon-highway-and-clash-with-police-who-throw-stun-grenades/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-says-hezbollah-military-chief-was-target-of-beirut-area-strike-was-likely-killed/"
  ],
  "maariv": [
   "1393456",
@@ -14288,7 +14290,8 @@
   "https://www.jpost.com/israel-news/crime-in-israel/article-919415",
   "https://www.jpost.com/israel-news/culture/article-919417",
   "https://www.jpost.com/israel-news/article-919412",
-  "https://www.jpost.com/israel-news/defense-news/article-919418"
+  "https://www.jpost.com/israel-news/defense-news/article-919418",
+  "https://www.jpost.com/israel-news/defense-news/article-919420"
  ],
  "globes": [
   "1001565252",
@@ -21650,8 +21653,6 @@
   "https://www.wattan.net/ar/news/505261.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528326",
-  "https://alquds.com/ar/posts/528327",
   "https://alquds.com/ar/posts/528328",
   "https://alquds.com/ar/posts/528330",
   "https://alquds.com/ar/community/5341",
@@ -24649,7 +24650,9 @@
   "https://alquds.com/ar/posts/532850",
   "https://alquds.com/ar/posts/532851",
   "https://alquds.com/ar/posts/532852",
-  "https://alquds.com/ar/posts/532853"
+  "https://alquds.com/ar/posts/532853",
+  "https://alquds.com/ar/posts/532854",
+  "https://alquds.com/ar/posts/532855"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796919827",
@@ -28425,5 +28428,8 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
