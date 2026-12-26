@@ -4359,7 +4359,9 @@
   "https://www.timesofisrael.com/liveblog_entry/western-wall-rabbi-said-pepper-sprayed-returning-from-holy-site-on-friday-night-police-investigating/",
   "https://www.timesofisrael.com/liveblog_entry/idf-says-it-struck-senior-hamas-commander-in-gaza/",
   "https://www.timesofisrael.com/liveblog_entry/target-of-latest-idf-strike-in-gaza-was-head-of-hamas-unit-focused-on-west-bank-terror-source/",
-  "https://www.timesofisrael.com/liveblog_entry/idf-says-it-killed-some-30-terror-operatives-in-gaza-over-past-week-hit-arms-depots-tunnels/"
+  "https://www.timesofisrael.com/liveblog_entry/idf-says-it-killed-some-30-terror-operatives-in-gaza-over-past-week-hit-arms-depots-tunnels/",
+  "https://www.timesofisrael.com/liveblog_entry/suspect-arrested-by-shin-bet-over-the-weekend-planned-to-target-eisenkot-report/",
+  "https://www.timesofisrael.com/liveblog_entry/hundreds-of-protesters-gather-ahead-of-anti-government-rally-in-tel-aviv/"
  ],
  "maariv": [
   "1393456",
@@ -10275,9 +10277,6 @@
   "https://www.haaretz.co.il/opinions/2026-12-26/ty-article-opinion/.premium/000001a2-a945-dba8-a5f6-addf5c3c0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/tech/tech-news/article/22051676",
-  "https://www.israelhayom.co.il/news/crime/article/22051952",
-  "https://www.israelhayom.co.il/forreal/localy/article/22051907",
   "https://www.israelhayom.co.il/news/world-news/other/article/22051763",
   "https://www.israelhayom.co.il/news/politics/article/22052190",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22052061",
@@ -13274,7 +13273,10 @@
   "https://www.israelhayom.co.il/forreal/localy/article/22144410",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22144589",
   "https://www.israelhayom.co.il/news/crime/article/22144500",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22144639"
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22144639",
+  "https://www.israelhayom.co.il/forreal/localy/article/22144655",
+  "https://www.israelhayom.co.il/news/local/article/22144653",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22144772"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -19684,7 +19686,8 @@
   "https://www.sadanews.ps/business/365163.html",
   "https://www.sadanews.ps/news/365167.html",
   "https://www.sadanews.ps/news/365178.html",
-  "https://www.sadanews.ps/news/365189.html"
+  "https://www.sadanews.ps/news/365189.html",
+  "https://www.sadanews.ps/news/365193.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -21584,10 +21587,6 @@
   "https://www.wattan.net/ar/news/505255.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528289",
-  "https://alquds.com/ar/posts/528292",
-  "https://alquds.com/ar/posts/528293",
-  "https://alquds.com/ar/posts/528295",
   "https://alquds.com/ar/posts/528296",
   "https://alquds.com/ar/posts/528297",
   "https://alquds.com/ar/posts/528298",
@@ -24583,10 +24582,13 @@
   "https://alquds.com/ar/community/5637",
   "https://alquds.com/ar/posts/532820",
   "https://alquds.com/ar/posts/532822",
-  "https://alquds.com/ar/posts/532823"
+  "https://alquds.com/ar/posts/532823",
+  "https://alquds.com/ar/posts/532824",
+  "https://alquds.com/ar/posts/532825",
+  "https://alquds.com/ar/posts/532827",
+  "https://alquds.com/ar/posts/532828"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796917070",
   "https://www.aljazeera.net/?t=1796915623",
   "https://www.aljazeera.net/?t=1796920351",
   "https://www.aljazeera.net/?t=1796897138",
@@ -27585,7 +27587,8 @@
   "https://www.aljazeera.net/?t=1798301705",
   "https://www.aljazeera.net/?t=1798150780",
   "https://www.aljazeera.net/?t=1798299834",
-  "https://www.aljazeera.net/?t=1798299791"
+  "https://www.aljazeera.net/?t=1798299791",
+  "https://www.aljazeera.net/?p=10316306"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
