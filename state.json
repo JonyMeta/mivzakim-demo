@@ -2478,7 +2478,9 @@
   "https://www.ynet.co.il/news/article/hjpimsabmx",
   "https://www.ynet.co.il/news/article/hjbvkst11qg",
   "https://www.ynet.co.il/news/article/syimxj6z7e",
-  "https://www.ynet.co.il/news/article/sy917st11mx"
+  "https://www.ynet.co.il/news/article/sy917st11mx",
+  "https://www.ynet.co.il/news/article/b1mw00ipwml",
+  "https://www.ynet.co.il/news/article/sjnmsotw7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4397,7 +4399,8 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-says-hezbollah-military-chief-was-target-of-beirut-area-strike-was-likely-killed/",
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-likens-government-to-dictatorship-claims-arab-mks-seek-palestinian-state-on-ruins-of-israel/",
   "https://www.timesofisrael.com/liveblog_entry/ofer-winter-whose-right-wing-party-failed-after-netanyahus-attacks-said-to-join-anti-government-rally/",
-  "https://www.timesofisrael.com/liveblog_entry/police-5-officers-injured-three-protesters-arrested-in-riot-on-ayalon-highway/"
+  "https://www.timesofisrael.com/liveblog_entry/police-5-officers-injured-three-protesters-arrested-in-riot-on-ayalon-highway/",
+  "https://www.timesofisrael.com/liveblog_entry/beirut-airport-suspends-sunday-morning-flights-due-to-hezbollah-protests/"
  ],
  "maariv": [
   "1393456",
@@ -10335,9 +10338,6 @@
   "https://www.haaretz.co.il/sport/nba/2026-12-26/ty-article/000001a2-b3a4-da91-afeb-fbbfef7e0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/localy/article/22052711",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22052502",
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22052825",
   "https://www.israelhayom.co.il/forreal/global/article/22052797",
   "https://www.israelhayom.co.il/tech/tech-news/article/22051682",
   "https://www.israelhayom.co.il/culture/films/article/22052679",
@@ -13334,7 +13334,10 @@
   "https://www.israelhayom.co.il/forreal/localy/article/22145214",
   "https://www.israelhayom.co.il/forreal/localy/article/22145509",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22145532",
-  "https://www.israelhayom.co.il/culture/music/article/22145596"
+  "https://www.israelhayom.co.il/culture/music/article/22145596",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22145620",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22145723",
+  "https://www.israelhayom.co.il/news/defense/article/22144375"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -18558,7 +18561,8 @@
   "2026-12-26 21:55 יעד התקיפה החריגה ליד ביירות - רמטכ\"ל חיזבאללה",
   "2026-12-26 22:28 בן 20 נדקר למוות סמוך לנצרת; 225 נרצחים בחברה הערבית מתחילת השנה",
   "2026-12-26 22:39 המשטרה על ההפגנות באיילון: 5 שוטרים נפצעו ו-3 מפגינים נעצרו בחשד להפרות סדר",
-  "2026-12-26 22:54 צה״ל מאשר כי יעד התקיפה בביירות היה רמטכ״ל חיזבאללה"
+  "2026-12-26 22:54 צה״ל מאשר כי יעד התקיפה בביירות היה רמטכ״ל חיזבאללה",
+  "2026-12-26 23:02 מפקד פיקוד הצפון לראשי הרשויות לאחר תקיפת רמטכ\"ל חיזבאללה: \"אין שינוי בהנחיות לאזרחים\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -21674,7 +21678,8 @@
   "https://www.wattan.net/ar/news/505261.html",
   "https://www.wattan.net/ar/news/505262.html",
   "https://www.wattan.net/ar/news/505263.html",
-  "https://www.wattan.net/ar/news/505264.html"
+  "https://www.wattan.net/ar/news/505264.html",
+  "https://www.wattan.net/ar/news/505265.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/528338",
@@ -24679,13 +24684,6 @@
   "https://alquds.com/ar/posts/532861"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796924036",
-  "https://www.aljazeera.net/?t=1796927992",
-  "https://www.aljazeera.net/?t=1796924731",
-  "https://www.aljazeera.net/?t=1796927776",
-  "https://www.aljazeera.net/?t=1796926832",
-  "https://www.aljazeera.net/?t=1796911281",
-  "https://www.aljazeera.net/?t=1796927482",
   "https://www.aljazeera.net/?t=1796912884",
   "https://www.aljazeera.net/?t=1796901939",
   "https://www.aljazeera.net/?t=1796920276",
@@ -27678,7 +27676,14 @@
   "https://www.aljazeera.net/?t=1798306467",
   "https://www.aljazeera.net/?t=1798311582",
   "https://www.aljazeera.net/?t=1798310229",
-  "https://www.aljazeera.net/?t=1798316211"
+  "https://www.aljazeera.net/?t=1798316211",
+  "https://www.aljazeera.net/?t=1798308702",
+  "https://www.aljazeera.net/?t=1798315348",
+  "https://www.aljazeera.net/?t=1798314906",
+  "https://www.aljazeera.net/?t=1798312724",
+  "https://www.aljazeera.net/?t=1798311713",
+  "https://www.aljazeera.net/?t=1798143079",
+  "https://www.aljazeera.net/?t=1798316349"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
