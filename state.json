@@ -2513,7 +2513,8 @@
   "https://www.ynet.co.il/news/article/sjepqxcz7g",
   "https://www.ynet.co.il/news/article/hyyo2zcw7l",
   "https://www.ynet.co.il/news/article/sj7i5xr11xl",
-  "https://www.ynet.co.il/news/article/ByOPhQR117l"
+  "https://www.ynet.co.il/news/article/ByOPhQR117l",
+  "https://www.ynet.co.il/news/article/bj3xdxr11ql"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4457,7 +4458,8 @@
   "https://www.timesofisrael.com/liveblog_entry/hezbollah-confirms-death-of-military-chief-in-israeli-strike/",
   "https://www.timesofisrael.com/liveblog_entry/hezbollah-says-it-will-suspend-beirut-airport-road-blockade-today/",
   "https://www.timesofisrael.com/liveblog_entry/cabinet-ministers-to-be-presented-with-briefing-on-polarization-and-social-cohesion-in-israel/",
-  "https://www.timesofisrael.com/liveblog_entry/body-of-man-shot-dead-found-on-street-in-jerusalem/"
+  "https://www.timesofisrael.com/liveblog_entry/body-of-man-shot-dead-found-on-street-in-jerusalem/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-issues-evacuation-warning-for-building-in-eastern-lebanon/"
  ],
  "maariv": [
   "1393456",
@@ -15531,7 +15533,8 @@
   "1001568970",
   "1001568503",
   "1001569045",
-  "1001569047"
+  "1001569047",
+  "1001569046"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -19920,7 +19923,8 @@
   "https://www.sadanews.ps/news/365209.html",
   "https://www.sadanews.ps/business/365213.html",
   "https://www.sadanews.ps/news/365217.html",
-  "https://www.sadanews.ps/news/365232.html"
+  "https://www.sadanews.ps/news/365232.html",
+  "https://www.sadanews.ps/news/365243.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -21836,21 +21840,12 @@
   "https://www.wattan.net/ar/news/505271.html",
   "https://www.wattan.net/ar/news/505272.html",
   "https://www.wattan.net/ar/news/505273.html",
-  "https://www.wattan.net/ar/news/505274.html"
+  "https://www.wattan.net/ar/news/505274.html",
+  "https://www.wattan.net/ar/news/505275.html",
+  "https://www.wattan.net/ar/news/505276.html",
+  "https://www.wattan.net/ar/news/505277.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528400",
-  "https://alquds.com/ar/community/5344",
-  "https://alquds.com/ar/posts/528402",
-  "https://alquds.com/ar/posts/528403",
-  "https://alquds.com/ar/posts/528404",
-  "https://alquds.com/ar/community/5345",
-  "https://alquds.com/ar/posts/528405",
-  "https://alquds.com/ar/posts/528406",
-  "https://alquds.com/ar/posts/528408",
-  "https://alquds.com/ar/posts/528409",
-  "https://alquds.com/ar/posts/528411",
-  "https://alquds.com/ar/posts/528412",
   "https://alquds.com/ar/posts/528413",
   "https://alquds.com/ar/posts/528414",
   "https://alquds.com/ar/posts/528415",
@@ -24838,7 +24833,19 @@
   "https://alquds.com/ar/posts/532947",
   "https://alquds.com/ar/posts/532948",
   "https://alquds.com/ar/posts/532949",
-  "https://alquds.com/ar/posts/532950"
+  "https://alquds.com/ar/posts/532950",
+  "https://alquds.com/ar/posts/532951",
+  "https://alquds.com/ar/posts/532952",
+  "https://alquds.com/ar/posts/532953",
+  "https://alquds.com/ar/posts/532954",
+  "https://alquds.com/ar/posts/532955",
+  "https://alquds.com/ar/posts/532956",
+  "https://alquds.com/ar/posts/532957",
+  "https://alquds.com/ar/posts/532958",
+  "https://alquds.com/ar/posts/532959",
+  "https://alquds.com/ar/posts/532960",
+  "https://alquds.com/ar/posts/532961",
+  "https://alquds.com/ar/posts/532962"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796939754",
@@ -28625,7 +28632,5 @@
   "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/",
   "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
