@@ -4434,7 +4434,8 @@
   "https://www.timesofisrael.com/liveblog_entry/police-horse-reportedly-stabbed-during-anti-government-riot-on-tel-aviv-highway/",
   "https://www.timesofisrael.com/liveblog_entry/number-of-wounded-from-anti-government-riots-climbs-to-74-mda/",
   "https://www.timesofisrael.com/liveblog_entry/hundreds-of-anti-government-rioters-still-blocking-main-tel-aviv-road-after-2-a-m/",
-  "https://www.timesofisrael.com/liveblog_entry/border-police-van-torched-by-anti-government-rioters-in-tel-aviv/"
+  "https://www.timesofisrael.com/liveblog_entry/border-police-van-torched-by-anti-government-rioters-in-tel-aviv/",
+  "https://www.timesofisrael.com/liveblog_entry/anti-government-rioters-filmed-uprooting-trees-setting-fires-along-main-tel-aviv-road/"
  ],
  "maariv": [
   "1393456",
@@ -10384,7 +10385,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-27/ty-article/000001a2-b46e-d43f-a1ae-b4ee08a60000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/books/article/22053657",
   "https://www.israelhayom.co.il/sport/offside/article/22053680",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22053000",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22053535",
@@ -13383,7 +13383,8 @@
   "https://www.israelhayom.co.il/news/world-news/europe/article/22146035",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22146061",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22146088",
-  "https://www.israelhayom.co.il/culture/tv/article/22134549"
+  "https://www.israelhayom.co.il/culture/tv/article/22134549",
+  "https://www.israelhayom.co.il/news/politics/article/22146110"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -28525,7 +28526,5 @@
   "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/",
   "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
