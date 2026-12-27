@@ -4502,7 +4502,8 @@
   "https://www.timesofisrael.com/liveblog_entry/lebanon-president-pm-condemn-beirut-airport-roads-blockade/",
   "https://www.timesofisrael.com/liveblog_entry/herzog-speaks-with-arab-and-druze-bus-drivers-attacked-in-riots-condemns-ugly-wave-of-violence/",
   "https://www.timesofisrael.com/liveblog_entry/high-court-rejects-appeal-against-administrative-detention-of-palestinian-hebrew-university-student/",
-  "https://www.timesofisrael.com/liveblog_entry/mohammad-once-again-tops-list-of-most-popular-boys-names-in-israel-in-2026/"
+  "https://www.timesofisrael.com/liveblog_entry/mohammad-once-again-tops-list-of-most-popular-boys-names-in-israel-in-2026/",
+  "https://www.timesofisrael.com/liveblog_entry/iran-condemns-israels-killing-of-hezbollah-commander-as-terrorist-act/"
  ],
  "maariv": [
   "1393456",
@@ -10535,7 +10536,8 @@
   "https://www.haaretz.co.il/news/law/2026-12-27/ty-article/000001a2-b714-dcd0-adbf-bf15112e0000",
   "https://www.haaretz.co.il/talkback/2026-12-27/ty-article/.premium/000001a2-b6d2-da8c-a9e3-fefe35300000",
   "https://www.haaretz.co.il/news/world/asia/2026-12-27/ty-article/.premium/000001a2-b730-da91-afeb-ffbf6f430000",
-  "https://www.haaretz.co.il/gallery/art/2026-12-27/ty-article-magazine/.premium/000001a2-b5ec-dcd0-adbf-bdfd39fd0000"
+  "https://www.haaretz.co.il/gallery/art/2026-12-27/ty-article-magazine/.premium/000001a2-b5ec-dcd0-adbf-bdfd39fd0000",
+  "https://www.haaretz.co.il/food/soups/2026-12-27/ty-article-recipe/000001a2-b68a-df37-aff6-bfba0d320000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/politics/article/22057263",
@@ -14522,7 +14524,9 @@
   "https://www.jpost.com/israel-news/culture/article-919467",
   "https://www.jpost.com/israel-news/sports/article-919410",
   "https://www.jpost.com/israel-news/article-919486",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919488"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919488",
+  "https://www.jpost.com/israel-news/article-919482",
+  "https://www.jpost.com/israel-news/article-919489"
  ],
  "globes": [
   "1001565252",
@@ -15654,7 +15658,8 @@
   "1001569073",
   "1001569075",
   "1001569074",
-  "1001569070"
+  "1001569070",
+  "1001569079"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -17441,7 +17446,7 @@
   "https://www.calcalist.co.il/market/article/byrhrp0bqe",
   "https://www.calcalist.co.il/local_news/article/sjchodrbxe"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -22038,7 +22043,6 @@
   "https://www.wattan.net/ar/news/505301.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528528",
   "https://alquds.com/ar/posts/528530",
   "https://alquds.com/ar/posts/528536",
   "https://alquds.com/ar/posts/528537",
@@ -25037,10 +25041,10 @@
   "https://alquds.com/ar/posts/533073",
   "https://alquds.com/ar/posts/533074",
   "https://alquds.com/ar/posts/533075",
-  "https://alquds.com/ar/posts/533076"
+  "https://alquds.com/ar/posts/533076",
+  "https://alquds.com/ar/posts/533077"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796928211",
   "https://www.aljazeera.net/?t=1796978738",
   "https://www.aljazeera.net/?t=1796977451",
   "https://www.aljazeera.net/?t=1796973998",
@@ -28039,7 +28043,8 @@
   "https://www.aljazeera.net/?t=1798363765",
   "https://www.aljazeera.net/?t=1798365843",
   "https://www.aljazeera.net/?t=1798363100",
-  "https://www.aljazeera.net/?t=1798367180"
+  "https://www.aljazeera.net/?t=1798367180",
+  "https://www.aljazeera.net/?t=1798323627"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -28325,7 +28330,8 @@
   "https://www.iranintl.com/en/202612260660",
   "https://www.iranintl.com/en/202612269371",
   "https://www.iranintl.com/en/202612273705",
-  "https://www.iranintl.com/en/202612275000"
+  "https://www.iranintl.com/en/202612275000",
+  "https://www.iranintl.com/en/202612279073"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -28827,5 +28833,7 @@
   "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/",
   "https://www.washingtonpost.com/world/2026/12/27/refusing-accept-election-defeat-netanyahu-stokes-anti-arab-protests/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
