@@ -6505,7 +6505,8 @@
   "1402790",
   "1402799",
   "1402807",
-  "1402814"
+  "1402814",
+  "1402817"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10476,7 +10477,8 @@
   "https://www.haaretz.co.il/news/world/africa/2026-12-27/ty-article/.premium/000001a2-b661-da8c-a9e3-feff04d00000",
   "https://www.haaretz.co.il/news/politi/2026-12-27/ty-article/000001a2-b676-df37-aff6-bff678e00000",
   "https://www.haaretz.co.il/gallery/theater/stand-up/2026-12-27/ty-article-review/.premium/000001a2-9f49-dec4-a3a3-9f5910490000",
-  "https://www.haaretz.co.il/sport/nba/2026-12-27/ty-article/000001a2-b68c-dba8-a5f6-bfdeb8380000"
+  "https://www.haaretz.co.il/sport/nba/2026-12-27/ty-article/000001a2-b68c-dba8-a5f6-bfdeb8380000",
+  "https://www.haaretz.co.il/news/politics/2026-12-27/ty-article/000001a2-b65a-df37-aff6-bffaebfc0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/world-news/other/article/22054932",
@@ -18762,7 +18764,8 @@
   "2026-12-27 08:46 צה\"ל פרסם הודעת פינוי לתושבי כפר בלבנון - כ-4 חודשים לאחר ההודעה האחרונה",
   "2026-12-27 09:10 ההפגנות נגד הממשלה: הוגש כתב אישום ראשון נגד מפגין שתקף שוטר בנתניה",
   "2026-12-27 09:36 בצה\"ל מאשרים את חיסול רמטכ\"ל חיזבאללה: \"לא נאפשר לארגון לבנות מחדש את כוחו הצבאי\"",
-  "2026-12-27 10:09 איזנקוט על האלימות בהפגנות: \"נהיה חסרי סבלנות, נדרשת אחריות ממנהיגים מכל הצדדים\""
+  "2026-12-27 10:09 איזנקוט על האלימות בהפגנות: \"נהיה חסרי סבלנות, נדרשת אחריות ממנהיגים מכל הצדדים\"",
+  "2026-12-27 10:41 דיווחים: חיל האוויר ביצע 15 תקיפות ברכס א-שערה שבבקעת הלבנון"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -21925,9 +21928,6 @@
   "https://www.wattan.net/ar/news/505287.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528448",
-  "https://alquds.com/ar/community/5347",
-  "https://alquds.com/ar/posts/528449",
   "https://alquds.com/ar/posts/528450",
   "https://alquds.com/ar/posts/528451",
   "https://alquds.com/ar/posts/528452",
@@ -24924,7 +24924,10 @@
   "https://alquds.com/ar/posts/533003",
   "https://alquds.com/ar/posts/533002",
   "https://alquds.com/ar/posts/533004",
-  "https://alquds.com/ar/posts/533010"
+  "https://alquds.com/ar/posts/533010",
+  "https://alquds.com/ar/posts/533011",
+  "https://alquds.com/ar/posts/533012",
+  "https://alquds.com/ar/posts/533013"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796657893",
@@ -28711,7 +28714,5 @@
   "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/",
   "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
