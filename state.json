@@ -19916,7 +19916,9 @@
   "https://www.sadanews.ps/news/365197.html",
   "https://www.sadanews.ps/news/365201.html",
   "https://www.sadanews.ps/news/365205.html",
-  "https://www.sadanews.ps/news/365209.html"
+  "https://www.sadanews.ps/news/365209.html",
+  "https://www.sadanews.ps/business/365213.html",
+  "https://www.sadanews.ps/news/365217.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -24836,7 +24838,6 @@
   "https://alquds.com/ar/posts/532947"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796935677",
   "https://www.aljazeera.net/?t=1796939023",
   "https://www.aljazeera.net/?t=1796939754",
   "https://www.aljazeera.net/?t=1796938160",
@@ -27835,7 +27836,8 @@
   "https://www.aljazeera.net/?t=1798346593",
   "https://www.aljazeera.net/?t=1798139214",
   "https://www.aljazeera.net/?t=1798347478",
-  "https://www.aljazeera.net/?t=1798346234"
+  "https://www.aljazeera.net/?t=1798346234",
+  "https://www.aljazeera.net/?t=1798351203"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -28620,5 +28622,7 @@
   "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/",
   "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
