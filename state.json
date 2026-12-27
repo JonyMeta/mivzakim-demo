@@ -6600,7 +6600,8 @@
   "1402949",
   "1402978",
   "1402980",
-  "1402981"
+  "1402981",
+  "1402987"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10597,15 +10598,11 @@
   "https://www.haaretz.co.il/travel/italy/2026-12-27/ty-article-magazine/.premium/000001a2-b6a0-df37-aff6-bfb245320000",
   "https://www.haaretz.co.il/news/law/2026-12-27/ty-article/.premium/000001a2-b7e3-da91-afeb-ffffaea20000",
   "https://www.haaretz.co.il/digital/podcast/2026-12-27/ty-article-podcast/000001a2-b800-da8c-a9e3-fafe01090000",
-  "https://www.haaretz.co.il/news/world/2026-12-27/ty-article/.premium/000001a2-b7d1-db40-a3fe-bfdb9b1d0000"
+  "https://www.haaretz.co.il/news/world/2026-12-27/ty-article/.premium/000001a2-b7d1-db40-a3fe-bfdb9b1d0000",
+  "https://www.haaretz.co.il/sport/israel-soccer/2026-12-27/ty-article/000001a2-b829-dcd0-adbf-bc3d7c900000",
+  "https://www.haaretz.co.il/gallery/opinion/2026-12-27/ty-article/.premium/000001a2-b647-dd03-afbb-b65fd03e0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/tv/article/22058954",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22058993",
-  "https://www.israelhayom.co.il/news/politics/article/22059052",
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22058281",
-  "https://www.israelhayom.co.il/forreal/localy/article/22059023",
-  "https://www.israelhayom.co.il/culture/stage/article/22059004",
   "https://www.israelhayom.co.il/news/world-news/other/article/22058982",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22059100",
   "https://www.israelhayom.co.il/forreal/localy/article/22052840",
@@ -13599,7 +13596,13 @@
   "https://www.israelhayom.co.il/news/crime/article/22152152",
   "https://www.israelhayom.co.il/tech/animals/article/22152436",
   "https://www.israelhayom.co.il/news/politics/article/22152560",
-  "https://www.israelhayom.co.il/food/recipes/article/22150318"
+  "https://www.israelhayom.co.il/food/recipes/article/22150318",
+  "https://www.israelhayom.co.il/culture/music/article/22060497",
+  "https://www.israelhayom.co.il/news/politics/article/22152547",
+  "https://www.israelhayom.co.il/news/world-news/other/article/22151388",
+  "https://www.israelhayom.co.il/news/world-news/other/article/22152219",
+  "https://www.israelhayom.co.il/business/article/22152572",
+  "https://www.israelhayom.co.il/travel/travel-abroad/article/22150938"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15744,7 +15747,8 @@
   "1001569082",
   "1001569133",
   "1001569125",
-  "1001569146"
+  "1001569146",
+  "1001569147"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -17549,7 +17553,8 @@
   "https://www.calcalist.co.il/local_news/article/b1t4liczmx",
   "https://www.calcalist.co.il/local_news/article/sjuzlscwxe",
   "https://www.calcalist.co.il/local_news/article/skhkfi0117l",
-  "https://www.calcalist.co.il/shopping/article/sk1wepii0w7g"
+  "https://www.calcalist.co.il/shopping/article/sk1wepii0w7g",
+  "https://www.calcalist.co.il/local_news/article/bjqkgnrwxl"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -22178,8 +22183,6 @@
   "https://www.wattan.net/ar/news/505317.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528657",
-  "https://alquds.com/ar/posts/528658",
   "https://alquds.com/ar/posts/528659",
   "https://alquds.com/ar/community/5357",
   "https://alquds.com/ar/posts/528662",
@@ -25177,14 +25180,11 @@
   "https://alquds.com/ar/posts/533171",
   "https://alquds.com/ar/posts/533172",
   "https://alquds.com/ar/posts/533175",
-  "https://alquds.com/ar/posts/533176"
+  "https://alquds.com/ar/posts/533176",
+  "https://alquds.com/ar/posts/533177",
+  "https://alquds.com/ar/posts/533180"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796970380",
-  "https://www.aljazeera.net/?t=1796646082",
-  "https://www.aljazeera.net/?t=1796972569",
-  "https://www.aljazeera.net/?t=1796995500",
-  "https://www.aljazeera.net/?t=1796995708",
   "https://www.aljazeera.net/?t=1796986553",
   "https://www.aljazeera.net/?t=1796994598",
   "https://www.aljazeera.net/?t=1797000271",
@@ -28179,7 +28179,12 @@
   "https://www.aljazeera.net/?t=1798381767",
   "https://www.aljazeera.net/?t=1798371072",
   "https://www.aljazeera.net/?t=1798367283",
-  "https://www.aljazeera.net/?t=1798382902"
+  "https://www.aljazeera.net/?t=1798382902",
+  "https://www.aljazeera.net/?t=1798380665",
+  "https://www.aljazeera.net/?t=1798381730",
+  "https://www.aljazeera.net/?t=1798381578",
+  "https://www.aljazeera.net/?t=1798380945",
+  "https://www.aljazeera.net/?t=1798381158"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -28971,7 +28976,8 @@
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/",
   "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/",
   "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/",
-  "https://www.washingtonpost.com/world/2026/12/27/refusing-accept-election-defeat-netanyahu-stokes-anti-arab-protests/"
+  "https://www.washingtonpost.com/world/2026/12/27/refusing-accept-election-defeat-netanyahu-stokes-anti-arab-protests/",
+  "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/"
  ],
  "_racha": {}
 }
