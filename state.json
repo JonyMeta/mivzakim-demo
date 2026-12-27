@@ -2515,7 +2515,8 @@
   "https://www.ynet.co.il/news/article/sj7i5xr11xl",
   "https://www.ynet.co.il/news/article/ByOPhQR117l",
   "https://www.ynet.co.il/news/article/bj3xdxr11ql",
-  "https://www.ynet.co.il/news/article/sy11ji70z7e"
+  "https://www.ynet.co.il/news/article/sy11ji70z7e",
+  "https://www.ynet.co.il/news/article/syb9vea11ml"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -6480,7 +6481,8 @@
   "1402760",
   "1402764",
   "1402769",
-  "1402770"
+  "1402770",
+  "1402777"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10446,13 +10448,6 @@
   "https://www.haaretz.co.il/gallery/cinema/2026-12-27/ty-article/.premium/000001a2-b619-dec4-a3a3-bf19db6d0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/local/article/22054204",
-  "https://www.israelhayom.co.il/news/world-news/other/article/22053773",
-  "https://www.israelhayom.co.il/news/local/article/22054365",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22054430",
-  "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22054406",
-  "https://www.israelhayom.co.il/news/politics/article/22054562",
-  "https://www.israelhayom.co.il/news/local/article/22054501",
   "https://www.israelhayom.co.il/forreal/localy/article/22054537",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22054445",
   "https://www.israelhayom.co.il/forreal/localy/article/22054560",
@@ -13445,7 +13440,14 @@
   "https://www.israelhayom.co.il/business/article/22146666",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22146450",
   "https://www.israelhayom.co.il/news/crime/article/22146722",
-  "https://www.israelhayom.co.il/news/local/article/22146530"
+  "https://www.israelhayom.co.il/news/local/article/22146530",
+  "https://www.israelhayom.co.il/sport/article/22146719",
+  "https://www.israelhayom.co.il/culture/tv/article/22146797",
+  "https://www.israelhayom.co.il/culture/tv/article/22146810",
+  "https://www.israelhayom.co.il/business/article/22146519",
+  "https://www.israelhayom.co.il/travel/aviation/article/22146799",
+  "https://www.israelhayom.co.il/sport/offside/article/22146758",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22138251"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -19933,7 +19935,8 @@
   "https://www.sadanews.ps/news/365247.html",
   "https://www.sadanews.ps/news/365251.html",
   "https://www.sadanews.ps/news/365255.html",
-  "https://www.sadanews.ps/news/365259.html"
+  "https://www.sadanews.ps/news/365259.html",
+  "https://www.sadanews.ps/news/365263.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -21852,7 +21855,8 @@
   "https://www.wattan.net/ar/news/505274.html",
   "https://www.wattan.net/ar/news/505275.html",
   "https://www.wattan.net/ar/news/505276.html",
-  "https://www.wattan.net/ar/news/505277.html"
+  "https://www.wattan.net/ar/news/505277.html",
+  "https://www.wattan.net/ar/news/505278.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/528417",
@@ -28641,7 +28645,5 @@
   "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/",
   "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
