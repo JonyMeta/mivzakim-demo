@@ -4534,7 +4534,8 @@
   "https://www.timesofisrael.com/liveblog_entry/air-force-reservist-charged-with-using-inside-info-on-iran-war-to-net-52000-on-polymarket/",
   "https://www.timesofisrael.com/liveblog_entry/hezbollah-commanders-killing-will-have-dangerous-consequences-for-lebanon-region/",
   "https://www.timesofisrael.com/liveblog_entry/police-fraud-investigation-into-ex-minister-may-golan-complete-prosecutors-to-decide-whether-to-indict/",
-  "https://www.timesofisrael.com/liveblog_entry/idf-denies-syrian-claim-it-damaged-water-pumping-station-says-it-didnt-shell-area-today/"
+  "https://www.timesofisrael.com/liveblog_entry/idf-denies-syrian-claim-it-damaged-water-pumping-station-says-it-didnt-shell-area-today/",
+  "https://www.timesofisrael.com/liveblog_entry/man-seriously-wounded-in-criminal-shooting-in-lod-first-responders-say/"
  ],
  "maariv": [
   "1393456",
@@ -6595,7 +6596,9 @@
   "1402935",
   "1402944",
   "1402949",
-  "1402978"
+  "1402978",
+  "1402980",
+  "1402981"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -18967,7 +18970,8 @@
   "2026-12-27 14:46 נגיד בנק ישראל אמיר ירון הודיע על סיום תפקידו",
   "2026-12-27 15:23 הוגש כתב אישום נגד קצין מילואים בחיה\"א שעשה שימוש במידע מבצעי לצורך הימורים ב\"פולימרקט\"",
   "2026-12-27 15:46 גזר דין תקדימי: 14 חודשי מאסר בפועל לקצין שב\"ס לשעבר שהכה אסיר באלה",
-  "2026-12-27 16:23 כביש 1 נחסם סמוך למחלף בן גוריון בעקבות תאונת דרכים; מד\"א: שני פצועים בינוני וקל בזירה"
+  "2026-12-27 16:23 כביש 1 נחסם סמוך למחלף בן גוריון בעקבות תאונת דרכים; מד\"א: שני פצועים בינוני וקל בזירה",
+  "2026-12-27 17:35 שעות לדרבי: קטטה וירי זיקוקים בין אוהדי מכבי והפועל תל אביב ליד בלומפילד"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -25168,12 +25172,6 @@
   "https://alquds.com/ar/posts/533172"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796990279",
-  "https://www.aljazeera.net/?t=1796989343",
-  "https://www.aljazeera.net/?t=1796996669",
-  "https://www.aljazeera.net/?t=1796891834",
-  "https://www.aljazeera.net/?t=1796993770",
-  "https://www.aljazeera.net/?t=1796986220",
   "https://www.aljazeera.net/?t=1796997682",
   "https://www.aljazeera.net/?t=1796991428",
   "https://www.aljazeera.net/?t=1796790158",
@@ -28167,7 +28165,13 @@
   "https://www.aljazeera.net/?t=1798374188",
   "https://www.aljazeera.net/?t=1798374491",
   "https://www.aljazeera.net/?t=1798369724",
-  "https://www.aljazeera.net/?t=1798381037"
+  "https://www.aljazeera.net/?t=1798381037",
+  "https://www.aljazeera.net/?t=1798383775",
+  "https://www.aljazeera.net/?t=1798378204",
+  "https://www.aljazeera.net/?t=1798379320",
+  "https://www.aljazeera.net/?t=1798371166",
+  "https://www.aljazeera.net/?t=1798383737",
+  "https://www.aljazeera.net/?t=1798381767"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -28960,8 +28964,5 @@
   "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/",
   "https://www.washingtonpost.com/world/2026/12/27/refusing-accept-election-defeat-netanyahu-stokes-anti-arab-protests/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
