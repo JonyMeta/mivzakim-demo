@@ -4470,7 +4470,8 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-issues-evacuation-warning-for-building-in-eastern-lebanon/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-liberman-hail-killing-of-hezbollah-military-chief-after-idf-confirms-his-death/",
   "https://www.timesofisrael.com/liveblog_entry/in-1st-indictment-filed-against-anti-government-rioter-for-breaking-police-officers-ribs/",
-  "https://www.timesofisrael.com/liveblog_entry/tanker-struck-by-unknown-projectile-off-saudi-arabia-says-monitor/"
+  "https://www.timesofisrael.com/liveblog_entry/tanker-struck-by-unknown-projectile-off-saudi-arabia-says-monitor/",
+  "https://www.timesofisrael.com/liveblog_entry/beirut-flights-to-resume-as-hezbollah-airport-protest-ends-say-authorities/"
  ],
  "maariv": [
   "1393456",
@@ -6497,7 +6498,8 @@
   "1402786",
   "1402788",
   "1402790",
-  "1402799"
+  "1402799",
+  "1402807"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -14444,7 +14446,8 @@
   "https://www.jpost.com/israel-news/article-919426",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919431",
   "https://www.jpost.com/israel-news/defense-news/article-919434",
-  "https://www.jpost.com/israel-news/article-919438"
+  "https://www.jpost.com/israel-news/article-919438",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919444"
  ],
  "globes": [
   "1001565252",
@@ -17333,7 +17336,8 @@
   "https://www.calcalist.co.il/style/article/hkfcnmcbml",
   "https://www.calcalist.co.il/market/article/by11t8qcb7l",
   "https://www.calcalist.co.il/local_news/car/article/b1vtveabmg",
-  "https://www.calcalist.co.il/local_news/article/skzikrabqg"
+  "https://www.calcalist.co.il/local_news/article/skzikrabqg",
+  "https://www.calcalistech.com/ctechnews/article/g50bfy2qy"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -21898,7 +21902,8 @@
   "https://www.wattan.net/ar/news/505283.html",
   "https://www.wattan.net/ar/news/505284.html",
   "https://www.wattan.net/ar/news/505285.html",
-  "https://www.wattan.net/ar/news/505286.html"
+  "https://www.wattan.net/ar/news/505286.html",
+  "https://www.wattan.net/ar/news/505287.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/528431",
@@ -24903,7 +24908,6 @@
   "https://alquds.com/ar/posts/532992"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796951038",
   "https://www.aljazeera.net/?t=1796939710",
   "https://www.aljazeera.net/?t=1796954941",
   "https://www.aljazeera.net/?t=1796956598",
@@ -27902,7 +27906,8 @@
   "https://www.aljazeera.net/?t=1798304145",
   "https://www.aljazeera.net/?t=1798324587",
   "https://www.aljazeera.net/?t=1798350246",
-  "https://www.aljazeera.net/?t=1796762885"
+  "https://www.aljazeera.net/?t=1796762885",
+  "https://www.aljazeera.net/?t=1797121648"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -28687,7 +28692,5 @@
   "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/",
   "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
