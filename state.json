@@ -4439,7 +4439,8 @@
   "https://www.timesofisrael.com/liveblog_entry/hundreds-of-anti-government-rioters-still-blocking-main-tel-aviv-road-after-2-a-m/",
   "https://www.timesofisrael.com/liveblog_entry/border-police-van-torched-by-anti-government-rioters-in-tel-aviv/",
   "https://www.timesofisrael.com/liveblog_entry/anti-government-rioters-filmed-uprooting-trees-setting-fires-along-main-tel-aviv-road/",
-  "https://www.timesofisrael.com/liveblog_entry/police-say-theyve-arrested-100-reopened-tel-aviv-highway-blocked-by-anti-govt-rioters-for-hours/"
+  "https://www.timesofisrael.com/liveblog_entry/police-say-theyve-arrested-100-reopened-tel-aviv-highway-blocked-by-anti-govt-rioters-for-hours/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-says-its-aircraft-killed-gunman-who-opened-fire-on-troops-in-south-syria/"
  ],
  "maariv": [
   "1393456",
@@ -17226,7 +17227,7 @@
   "https://www.calcalist.co.il/local_news/article/ryowmj6bqx",
   "https://www.calcalist.co.il/local_news/article/b1dsx3az7e"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -21748,7 +21749,6 @@
   "https://www.wattan.net/ar/news/505266.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528377",
   "https://alquds.com/ar/posts/528381",
   "https://alquds.com/ar/posts/528382",
   "https://alquds.com/ar/posts/528388",
@@ -24747,7 +24747,8 @@
   "https://alquds.com/ar/community/5647",
   "https://alquds.com/ar/posts/532897",
   "https://alquds.com/ar/posts/532901",
-  "https://alquds.com/ar/posts/532902"
+  "https://alquds.com/ar/posts/532902",
+  "https://alquds.com/ar/posts/532904"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796933838",
