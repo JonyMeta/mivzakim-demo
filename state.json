@@ -4428,7 +4428,8 @@
   "https://www.timesofisrael.com/liveblog_entry/67-wounded-in-anti-government-riots-including-16-police-officers-mda/",
   "https://www.timesofisrael.com/liveblog_entry/idf-says-its-probing-apparent-gunfire-near-troops-in-south-syria/",
   "https://www.timesofisrael.com/liveblog_entry/report-turkey-upped-hamas-heads-security-at-end-of-netanyahu-tenure-due-to-intel-on-hit-attempt/",
-  "https://www.timesofisrael.com/liveblog_entry/police-say-31-cops-injured-at-right-wing-riots-in-tel-aviv-29-arrested/"
+  "https://www.timesofisrael.com/liveblog_entry/police-say-31-cops-injured-at-right-wing-riots-in-tel-aviv-29-arrested/",
+  "https://www.timesofisrael.com/liveblog_entry/police-horse-reportedly-stabbed-during-anti-government-riot-on-tel-aviv-highway/"
  ],
  "maariv": [
   "1393456",
@@ -10377,7 +10378,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-27/ty-article/000001a2-b46e-d43f-a1ae-b4ee08a60000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22053561",
   "https://www.israelhayom.co.il/news/geopolitics/article/22053572",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22053479",
   "https://www.israelhayom.co.il/travel/aviation/article/22053597",
@@ -13376,7 +13376,8 @@
   "https://www.israelhayom.co.il/news/politics/article/22145870",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22145866",
   "https://www.israelhayom.co.il/weather/article/22145959",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22146006"
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22146006",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22146035"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -28518,5 +28519,7 @@
   "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/",
   "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
