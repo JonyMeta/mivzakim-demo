@@ -4559,7 +4559,8 @@
   "https://www.timesofisrael.com/liveblog_entry/police-arrest-2-suspects-in-modiin-illit-assault-of-arab-bus-driver-who-fled-to-south/",
   "https://www.timesofisrael.com/liveblog_entry/us-sent-secret-letter-to-iran-proposing-direct-talks-within-days-to-avert-war-report/",
   "https://www.timesofisrael.com/liveblog_entry/ministers-seek-to-introduce-cameras-with-biometric-id-systems-as-part-of-legislative-blitz-to-fight-crime/",
-  "https://www.timesofisrael.com/liveblog_entry/palestinian-hurls-firebomb-at-settlement-is-shot-and-wounded-idf-and-red-crescent/"
+  "https://www.timesofisrael.com/liveblog_entry/palestinian-hurls-firebomb-at-settlement-is-shot-and-wounded-idf-and-red-crescent/",
+  "https://www.timesofisrael.com/liveblog_entry/ministers-said-to-believe-jewish-terrorists-from-west-bank-are-behind-wave-of-riots-in-israel-requiring-shin-bet-intervention/"
  ],
  "maariv": [
   "1393456",
@@ -22278,9 +22279,6 @@
   "https://www.wattan.net/ar/news/505336.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528724",
-  "https://alquds.com/ar/posts/528725",
-  "https://alquds.com/ar/posts/528728",
   "https://alquds.com/ar/community/5360",
   "https://alquds.com/ar/community/5361",
   "https://alquds.com/ar/posts/528730",
@@ -25277,11 +25275,12 @@
   "https://alquds.com/ar/posts/533225",
   "https://alquds.com/ar/posts/533232",
   "https://alquds.com/ar/posts/533233",
-  "https://alquds.com/ar/posts/533234"
+  "https://alquds.com/ar/posts/533234",
+  "https://alquds.com/ar/posts/533235",
+  "https://alquds.com/ar/posts/533236",
+  "https://alquds.com/ar/posts/533237"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797004312",
-  "https://www.aljazeera.net/?t=1796991806",
   "https://www.aljazeera.net/?t=1797010221",
   "https://www.aljazeera.net/?t=1796996659",
   "https://www.aljazeera.net/?t=1797006756",
@@ -28279,7 +28278,9 @@
   "https://www.aljazeera.net/?t=1798395376",
   "https://www.aljazeera.net/?t=1798392194",
   "https://www.aljazeera.net/?t=1798389342",
-  "https://www.aljazeera.net/?t=1798395970"
+  "https://www.aljazeera.net/?t=1798395970",
+  "https://www.aljazeera.net/?t=1798396029",
+  "https://www.aljazeera.net/?t=1798385037"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -29077,5 +29078,7 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
