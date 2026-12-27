@@ -4512,7 +4512,8 @@
   "https://www.timesofisrael.com/liveblog_entry/raams-segalovitz-says-partys-entry-into-government-the-real-answer-to-anti-arab-incitement/",
   "https://www.timesofisrael.com/liveblog_entry/cabinet-extends-reservist-call-up-order-until-february-pm-this-is-last-time-ill-approve-it-this-way/",
   "https://www.timesofisrael.com/liveblog_entry/idf-confirms-wave-of-airstrikes-in-eastern-lebanon-targeted-hezbollah-sites/",
-  "https://www.timesofisrael.com/liveblog_entry/86-of-bus-drivers-say-theyre-afraid-to-work-amid-attacks-during-right-wing-riots-survey/"
+  "https://www.timesofisrael.com/liveblog_entry/86-of-bus-drivers-say-theyre-afraid-to-work-amid-attacks-during-right-wing-riots-survey/",
+  "https://www.timesofisrael.com/liveblog_entry/bank-of-israel-governor-amir-yaron-announces-he-will-step-down/"
  ],
  "maariv": [
   "1393456",
@@ -6567,7 +6568,8 @@
   "1402920",
   "1402921",
   "1402916",
-  "1402924"
+  "1402924",
+  "1402929"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -17478,7 +17480,7 @@
   "https://www.calcalist.co.il/local_news/article/rkt4gfcwqg",
   "https://www.calcalist.co.il/local_news/article/hk6g00y0zme"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -22088,7 +22090,6 @@
   "https://www.wattan.net/ar/news/505307.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528553",
   "https://alquds.com/ar/posts/528554",
   "https://alquds.com/ar/posts/528555",
   "https://alquds.com/ar/posts/528556",
@@ -25087,14 +25088,10 @@
   "https://alquds.com/ar/posts/533097",
   "https://alquds.com/ar/posts/533098",
   "https://alquds.com/ar/posts/533101",
-  "https://alquds.com/ar/posts/533104"
+  "https://alquds.com/ar/posts/533104",
+  "https://alquds.com/ar/posts/533105"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796979852",
-  "https://www.aljazeera.net/?t=1796982934",
-  "https://www.aljazeera.net/?t=1796979090",
-  "https://www.aljazeera.net/?t=1796980924",
-  "https://www.aljazeera.net/?t=1796902533",
   "https://www.aljazeera.net/?t=1796909519",
   "https://www.aljazeera.net/?t=1796653583",
   "https://www.aljazeera.net/?t=1796972805",
@@ -28089,7 +28086,12 @@
   "https://www.aljazeera.net/?t=1798366074",
   "https://www.aljazeera.net/?t=1798371159",
   "https://www.aljazeera.net/?t=1798355786",
-  "https://www.aljazeera.net/?t=1798367125"
+  "https://www.aljazeera.net/?t=1798367125",
+  "https://www.aljazeera.net/?t=1798376101",
+  "https://www.aljazeera.net/?t=1798376925",
+  "https://www.aljazeera.net/?t=1798345333",
+  "https://www.aljazeera.net/?t=1798377085",
+  "https://www.aljazeera.net/?t=1798365968"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -28879,7 +28881,5 @@
   "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/",
   "https://www.washingtonpost.com/world/2026/12/27/refusing-accept-election-defeat-netanyahu-stokes-anti-arab-protests/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2
- }
+ "_racha": {}
 }
