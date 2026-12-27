@@ -10469,16 +10469,11 @@
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-27/ty-article-magazine/.premium/000001a2-b416-da8c-a9e3-fefe512c0000",
   "https://www.haaretz.co.il/nature/2026-12-27/ty-article-magazine/.premium/000001a2-a248-df37-aff6-bbfa5c730000",
   "https://www.haaretz.co.il/news/world/africa/2026-12-27/ty-article/.premium/000001a2-b661-da8c-a9e3-feff04d00000",
-  "https://www.haaretz.co.il/news/politi/2026-12-27/ty-article/000001a2-b676-df37-aff6-bff678e00000"
+  "https://www.haaretz.co.il/news/politi/2026-12-27/ty-article/000001a2-b676-df37-aff6-bff678e00000",
+  "https://www.haaretz.co.il/gallery/theater/stand-up/2026-12-27/ty-article-review/.premium/000001a2-9f49-dec4-a3a3-9f5910490000",
+  "https://www.haaretz.co.il/sport/nba/2026-12-27/ty-article/000001a2-b68c-dba8-a5f6-bfdeb8380000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/crime/article/22055157",
-  "https://www.israelhayom.co.il/business/real-estate/article/22053606",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22054598",
-  "https://www.israelhayom.co.il/culture/tv/article/22055172",
-  "https://www.israelhayom.co.il/tech/tech-news/article/22055006",
-  "https://www.israelhayom.co.il/tech/tech-news/article/22054343",
-  "https://www.israelhayom.co.il/culture/tv/article/22055123",
   "https://www.israelhayom.co.il/business/article/22055030",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22055308",
   "https://www.israelhayom.co.il/tech/apps/article/22051687",
@@ -13471,7 +13466,14 @@
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22146922",
   "https://www.israelhayom.co.il/news/defense/article/22146879",
   "https://www.israelhayom.co.il/news/local/article/22147240",
-  "https://www.israelhayom.co.il/culture/music/article/22143202"
+  "https://www.israelhayom.co.il/culture/music/article/22143202",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22147276",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22147376",
+  "https://www.israelhayom.co.il/culture/films/article/22147187",
+  "https://www.israelhayom.co.il/news/crime/article/22147271",
+  "https://www.israelhayom.co.il/forreal/localy/article/22147324",
+  "https://www.israelhayom.co.il/sport/offside/article/22147172",
+  "https://www.israelhayom.co.il/sport/sports-economics/article/22147284"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -19979,7 +19981,8 @@
   "https://www.sadanews.ps/news/365297.html",
   "https://www.sadanews.ps/news/365301.html",
   "https://www.sadanews.ps/news/365305.html",
-  "https://www.sadanews.ps/news/365309.html"
+  "https://www.sadanews.ps/news/365309.html",
+  "https://www.sadanews.ps/articles/365313.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -21910,8 +21913,6 @@
   "https://www.wattan.net/ar/news/505287.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528433",
-  "https://alquds.com/ar/posts/528432",
   "https://alquds.com/ar/posts/528434",
   "https://alquds.com/ar/posts/528440",
   "https://alquds.com/ar/posts/528442",
@@ -24909,11 +24910,11 @@
   "https://alquds.com/ar/posts/532989",
   "https://alquds.com/ar/posts/532991",
   "https://alquds.com/ar/posts/532992",
-  "https://alquds.com/ar/posts/532994"
+  "https://alquds.com/ar/posts/532994",
+  "https://alquds.com/ar/posts/532996",
+  "https://alquds.com/ar/posts/532997"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796939710",
-  "https://www.aljazeera.net/?t=1796954941",
   "https://www.aljazeera.net/?t=1796956598",
   "https://www.aljazeera.net/?t=1796657893",
   "https://www.aljazeera.net/?t=1796962951",
@@ -27911,7 +27912,9 @@
   "https://www.aljazeera.net/?t=1798324587",
   "https://www.aljazeera.net/?t=1798350246",
   "https://www.aljazeera.net/?t=1796762885",
-  "https://www.aljazeera.net/?t=1797121648"
+  "https://www.aljazeera.net/?t=1797121648",
+  "https://www.aljazeera.net/?t=1798348402",
+  "https://www.aljazeera.net/?t=1798356334"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
