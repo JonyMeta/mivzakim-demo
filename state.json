@@ -10485,17 +10485,6 @@
   "https://www.haaretz.co.il/food/recipes/2026-12-27/ty-article-recipe/000001a2-a2f3-da8c-a9e3-faff455f0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/other/article/22054932",
-  "https://www.israelhayom.co.il/news/local/article/22055165",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22055294",
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/22055241",
-  "https://www.israelhayom.co.il/news/politics/article/22055360",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22055176",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22055309",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22055502",
-  "https://www.israelhayom.co.il/news/crime/article/22055457",
-  "https://www.israelhayom.co.il/travel/aviation/article/22051808",
-  "https://www.israelhayom.co.il/food/food-news/article/22054359",
   "https://www.israelhayom.co.il/news/world-news/other/article/22055609",
   "https://www.israelhayom.co.il/culture/radio/article/22055688",
   "https://www.israelhayom.co.il/forreal/localy/article/22055270",
@@ -13484,7 +13473,18 @@
   "https://www.israelhayom.co.il/business/article/22147606",
   "https://www.israelhayom.co.il/travel/israelisabroad/article/22147178",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22147628",
-  "https://www.israelhayom.co.il/news/politics/article/22147371"
+  "https://www.israelhayom.co.il/news/politics/article/22147371",
+  "https://www.israelhayom.co.il/news/education/article/22147525",
+  "https://www.israelhayom.co.il/business/article/22147733",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22147468",
+  "https://www.israelhayom.co.il/forreal/localy/article/22147605",
+  "https://www.israelhayom.co.il/sport/other-sports/article/22147631",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22147805",
+  "https://www.israelhayom.co.il/culture/tv/article/22147773",
+  "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22147792",
+  "https://www.israelhayom.co.il/news/crime/article/22147609",
+  "https://www.israelhayom.co.il/news/world-news/other/article/22147315",
+  "https://www.israelhayom.co.il/forreal/localy/article/22147749"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -18771,7 +18771,8 @@
   "2026-12-27 09:10 ההפגנות נגד הממשלה: הוגש כתב אישום ראשון נגד מפגין שתקף שוטר בנתניה",
   "2026-12-27 09:36 בצה\"ל מאשרים את חיסול רמטכ\"ל חיזבאללה: \"לא נאפשר לארגון לבנות מחדש את כוחו הצבאי\"",
   "2026-12-27 10:09 איזנקוט על האלימות בהפגנות: \"נהיה חסרי סבלנות, נדרשת אחריות ממנהיגים מכל הצדדים\"",
-  "2026-12-27 10:41 דיווחים: חיל האוויר ביצע 15 תקיפות ברכס א-שערה שבבקעת הלבנון"
+  "2026-12-27 10:41 דיווחים: חיל האוויר ביצע 15 תקיפות ברכס א-שערה שבבקעת הלבנון",
+  "2026-12-27 10:59 ח\"כ סגלוביץ': \"אין עדיין הסכם לצירוף רע\"מ לממשלה; לא אתפטר מהכנסת כדי להיות שר\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -21931,7 +21932,8 @@
   "https://www.wattan.net/ar/news/505284.html",
   "https://www.wattan.net/ar/news/505285.html",
   "https://www.wattan.net/ar/news/505286.html",
-  "https://www.wattan.net/ar/news/505287.html"
+  "https://www.wattan.net/ar/news/505287.html",
+  "https://www.wattan.net/ar/news/505289.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/528457",
@@ -24936,7 +24938,6 @@
   "https://alquds.com/ar/posts/533021"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796964090",
   "https://www.aljazeera.net/?t=1796966202",
   "https://www.aljazeera.net/?t=1796966257",
   "https://www.aljazeera.net/?t=1796966109",
@@ -27935,7 +27936,8 @@
   "https://www.aljazeera.net/?t=1798356334",
   "https://www.aljazeera.net/?t=1798357971",
   "https://www.aljazeera.net/?t=1798358702",
-  "https://www.aljazeera.net/?t=1798112105"
+  "https://www.aljazeera.net/?t=1798112105",
+  "https://www.aljazeera.net/?t=1798356351"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -28718,9 +28720,10 @@
   "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
   "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/",
   "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/",
-  "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/"
+  "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/",
+  "https://www.washingtonpost.com/world/2026/12/27/refusing-accept-election-defeat-netanyahu-stokes-anti-arab-protests/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Calcalist: no pude leer la fuente": 1
  }
 }
