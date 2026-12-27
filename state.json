@@ -6543,7 +6543,9 @@
   "1402876",
   "1402877",
   "1402881",
-  "1402887"
+  "1402887",
+  "1402891",
+  "1402893"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10524,7 +10526,9 @@
   "https://www.haaretz.co.il/food/2026-12-27/ty-article/.premium/000001a2-ac11-da8c-a9e3-feff2ed10000",
   "https://www.haaretz.co.il/news/politics/2026-12-27/ty-article/000001a2-b6e9-dcd0-adbf-befd4e6a0000",
   "https://www.haaretz.co.il/news/world/europe/2026-12-27/ty-article-magazine/.premium/000001a2-b6cb-da8c-a9e3-feff191b0000",
-  "https://www.haaretz.co.il/food/2026-12-27/ty-article-magazine/.premium/000001a2-a7cc-da50-afab-bffe37650000"
+  "https://www.haaretz.co.il/food/2026-12-27/ty-article-magazine/.premium/000001a2-a7cc-da50-afab-bffe37650000",
+  "https://www.haaretz.co.il/food/10-recipes/2026-12-27/ty-article-magazine/0000017f-e9fc-df5f-a17f-fbfe3f4b0000",
+  "https://www.haaretz.co.il/news/law/2026-12-27/ty-article/000001a2-b714-dcd0-adbf-bf15112e0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/mumlazim/article/22057287",
@@ -15639,7 +15643,8 @@
   "1001569067",
   "1001569069",
   "1001569073",
-  "1001569075"
+  "1001569075",
+  "1001569074"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -22018,9 +22023,6 @@
   "https://www.wattan.net/ar/news/505301.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528506",
-  "https://alquds.com/ar/posts/528507",
-  "https://alquds.com/ar/posts/528516",
   "https://alquds.com/ar/posts/528517",
   "https://alquds.com/ar/posts/528518",
   "https://alquds.com/ar/posts/528519",
@@ -25017,13 +25019,12 @@
   "https://alquds.com/ar/posts/533059",
   "https://alquds.com/ar/posts/533060",
   "https://alquds.com/ar/posts/533061",
-  "https://alquds.com/ar/posts/533062"
+  "https://alquds.com/ar/posts/533062",
+  "https://alquds.com/ar/posts/533063",
+  "https://alquds.com/ar/posts/533064",
+  "https://alquds.com/ar/posts/533065"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796948931",
-  "https://www.aljazeera.net/?t=1796976613",
-  "https://www.aljazeera.net/?t=1796973452",
-  "https://www.aljazeera.net/?t=1796971317",
   "https://www.aljazeera.net/?t=1796928211",
   "https://www.aljazeera.net/?t=1796978738",
   "https://www.aljazeera.net/?t=1796977451",
@@ -28019,7 +28020,11 @@
   "https://www.aljazeera.net/?t=1797930554",
   "https://www.aljazeera.net/?t=1798364783",
   "https://www.aljazeera.net/?t=1798307688",
-  "https://www.aljazeera.net/?t=1798287411"
+  "https://www.aljazeera.net/?t=1798287411",
+  "https://www.aljazeera.net/?t=1798363765",
+  "https://www.aljazeera.net/?t=1798365843",
+  "https://www.aljazeera.net/?t=1798363100",
+  "https://www.aljazeera.net/?t=1798367180"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
