@@ -2526,7 +2526,8 @@
   "https://www.ynet.co.il/news/article/b1d8fv0z7x",
   "https://www.ynet.co.il/news/article/hycnns011mg",
   "https://www.ynet.co.il/news/article/rknsabazqg",
-  "https://www.ynet.co.il/news/article/syw90sazqg"
+  "https://www.ynet.co.il/news/article/syw90sazqg",
+  "https://www.ynet.co.il/news/article/rjbgah0bxx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -15584,7 +15585,8 @@
   "1001569052",
   "1001568936",
   "1001569058",
-  "1001569062"
+  "1001569062",
+  "1001569063"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -24938,7 +24940,6 @@
   "https://alquds.com/ar/posts/533021"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796966202",
   "https://www.aljazeera.net/?t=1796966257",
   "https://www.aljazeera.net/?t=1796966109",
   "https://www.aljazeera.net/?t=1796966608",
@@ -27937,7 +27938,8 @@
   "https://www.aljazeera.net/?t=1798357971",
   "https://www.aljazeera.net/?t=1798358702",
   "https://www.aljazeera.net/?t=1798112105",
-  "https://www.aljazeera.net/?t=1798356351"
+  "https://www.aljazeera.net/?t=1798356351",
+  "https://www.aljazeera.net/?t=1798311928"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -28723,7 +28725,5 @@
   "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/",
   "https://www.washingtonpost.com/world/2026/12/27/refusing-accept-election-defeat-netanyahu-stokes-anti-arab-protests/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
