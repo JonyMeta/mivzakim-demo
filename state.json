@@ -10388,10 +10388,10 @@
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-26/ty-article/000001a2-b444-da91-afeb-fcdff1820000",
   "https://www.haaretz.co.il/opinions/editorial-articles/2026-12-27/ty-article-opinion/000001a2-b37f-da8c-a9e3-fbffe39f0000",
   "https://www.haaretz.co.il/news/dailynews/2026-12-27/ty-article-live/000001a2-b465-da91-afeb-fcff19910000",
-  "https://www.haaretz.co.il/news/politics/2026-12-27/ty-article/000001a2-b46e-d43f-a1ae-b4ee08a60000"
+  "https://www.haaretz.co.il/news/politics/2026-12-27/ty-article/000001a2-b46e-d43f-a1ae-b4ee08a60000",
+  "https://www.haaretz.co.il/news/politi/2026-12-27/ty-article/000001a2-b4c6-dba8-a5f6-bddee39a0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22053000",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22053535",
   "https://www.israelhayom.co.il/news/education/article/22053615",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22053837",
@@ -13390,7 +13390,8 @@
   "https://www.israelhayom.co.il/news/world-news/usa/article/22146088",
   "https://www.israelhayom.co.il/culture/tv/article/22134549",
   "https://www.israelhayom.co.il/news/politics/article/22146110",
-  "https://www.israelhayom.co.il/news/defense/article/22146165"
+  "https://www.israelhayom.co.il/news/defense/article/22146165",
+  "https://www.israelhayom.co.il/news/local/article/22146196"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -28535,5 +28536,7 @@
   "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/",
   "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
