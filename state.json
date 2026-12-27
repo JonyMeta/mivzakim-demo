@@ -2560,7 +2560,8 @@
   "https://www.ynet.co.il/news/article/hkdcoi0zxx",
   "https://www.ynet.co.il/news/article/rkijqi0b7g",
   "https://www.ynet.co.il/news/article/sknecs0zmx",
-  "https://www.ynet.co.il/news/article/h16gj2cb7e"
+  "https://www.ynet.co.il/news/article/h16gj2cb7e",
+  "https://www.ynet.co.il/news/article/s1cvynr117g"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -14588,7 +14589,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919499",
   "https://www.jpost.com/israel-news/article-919501",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919502",
-  "https://www.jpost.com/israel-news/article-919503"
+  "https://www.jpost.com/israel-news/article-919503",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919504"
  ],
  "globes": [
   "1001565252",
@@ -15732,7 +15734,8 @@
   "1001569098",
   "1001569101",
   "1001569100",
-  "1001569082"
+  "1001569082",
+  "1001569133"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -25165,7 +25168,6 @@
   "https://alquds.com/ar/posts/533172"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796981830",
   "https://www.aljazeera.net/?t=1796990279",
   "https://www.aljazeera.net/?t=1796989343",
   "https://www.aljazeera.net/?t=1796996669",
@@ -28164,7 +28166,8 @@
   "https://www.aljazeera.net/?t=1798377002",
   "https://www.aljazeera.net/?t=1798374188",
   "https://www.aljazeera.net/?t=1798374491",
-  "https://www.aljazeera.net/?t=1798369724"
+  "https://www.aljazeera.net/?t=1798369724",
+  "https://www.aljazeera.net/?t=1798381037"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -28597,7 +28600,8 @@
   "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
   "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
   "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
-  "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html"
+  "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html",
+  "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -28956,5 +28960,8 @@
   "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/",
   "https://www.washingtonpost.com/world/2026/12/27/refusing-accept-election-defeat-netanyahu-stokes-anti-arab-protests/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
