@@ -4558,7 +4558,8 @@
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-taps-former-idf-spokesman-daniel-hagari-as-israels-national-spokesperson-public-diplomacy-chief/",
   "https://www.timesofisrael.com/liveblog_entry/police-arrest-2-suspects-in-modiin-illit-assault-of-arab-bus-driver-who-fled-to-south/",
   "https://www.timesofisrael.com/liveblog_entry/us-sent-secret-letter-to-iran-proposing-direct-talks-within-days-to-avert-war-report/",
-  "https://www.timesofisrael.com/liveblog_entry/ministers-seek-to-introduce-cameras-with-biometric-id-systems-as-part-of-legislative-blitz-to-fight-crime/"
+  "https://www.timesofisrael.com/liveblog_entry/ministers-seek-to-introduce-cameras-with-biometric-id-systems-as-part-of-legislative-blitz-to-fight-crime/",
+  "https://www.timesofisrael.com/liveblog_entry/palestinian-hurls-firebomb-at-settlement-is-shot-and-wounded-idf-and-red-crescent/"
  ],
  "maariv": [
   "1393456",
@@ -15803,7 +15804,8 @@
   "1001569135",
   "1001569182",
   "1001569140",
-  "1001568952"
+  "1001568952",
+  "1001569188"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -25277,8 +25279,6 @@
   "https://alquds.com/ar/posts/533225"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797000234",
-  "https://www.aljazeera.net/?t=1797009048",
   "https://www.aljazeera.net/?t=1797006746",
   "https://www.aljazeera.net/?t=1797009315",
   "https://www.aljazeera.net/?t=1797006512",
@@ -28276,7 +28276,9 @@
   "https://www.aljazeera.net/?t=1798388056",
   "https://www.aljazeera.net/?t=1798392985",
   "https://www.aljazeera.net/?t=1798388657",
-  "https://www.aljazeera.net/?t=1798327382"
+  "https://www.aljazeera.net/?t=1798327382",
+  "https://www.aljazeera.net/?t=1798391702",
+  "https://www.aljazeera.net/?t=1798372382"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -29073,5 +29075,7 @@
   "https://www.washingtonpost.com/world/2026/12/27/refusing-accept-election-defeat-netanyahu-stokes-anti-arab-protests/",
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
