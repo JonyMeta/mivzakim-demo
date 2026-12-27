@@ -14689,7 +14689,8 @@
   "https://www.jpost.com/israel-news/article-919530",
   "https://www.jpost.com/israel-news/crime-in-israel/article-919531",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919529",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919533"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919533",
+  "https://www.jpost.com/israel-news/crime-in-israel/article-919534"
  ],
  "globes": [
   "1001565252",
@@ -29148,5 +29149,8 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
