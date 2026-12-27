@@ -6618,7 +6618,8 @@
   "1402981",
   "1402987",
   "1403002",
-  "1403011"
+  "1403011",
+  "1403021"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -14628,7 +14629,9 @@
   "https://www.jpost.com/israel-news/defense-news/article-919505",
   "https://www.jpost.com/israel-news/crime-in-israel/article-919507",
   "https://www.jpost.com/israel-news/article-919514",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919515"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919515",
+  "https://www.jpost.com/israel-news/crime-in-israel/article-919516",
+  "https://www.jpost.com/israel-news/defense-news/article-919517"
  ],
  "globes": [
   "1001565252",
@@ -20273,7 +20276,8 @@
   "https://www.sadanews.ps/news/365410.html",
   "https://www.sadanews.ps/news/365414.html",
   "https://www.sadanews.ps/articles/365418.html",
-  "https://www.sadanews.ps/news/365422.html"
+  "https://www.sadanews.ps/news/365422.html",
+  "https://www.sadanews.ps/business/365426.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -22236,8 +22240,6 @@
   "https://www.wattan.net/ar/news/505328.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528696",
-  "https://alquds.com/ar/community/5358",
   "https://alquds.com/ar/posts/528701",
   "https://alquds.com/ar/posts/528702",
   "https://alquds.com/ar/posts/528703",
@@ -25235,7 +25237,9 @@
   "https://alquds.com/ar/community/5654",
   "https://alquds.com/ar/posts/533211",
   "https://alquds.com/ar/posts/533212",
-  "https://alquds.com/ar/community/5655"
+  "https://alquds.com/ar/community/5655",
+  "https://alquds.com/ar/posts/533214",
+  "https://alquds.com/ar/posts/533215"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797001328",
