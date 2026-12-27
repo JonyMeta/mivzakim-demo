@@ -10547,8 +10547,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-27/ty-article/000001a2-b6bf-da8c-a9e3-feff3c700000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/15_minutes/article/22057667",
-  "https://www.israelhayom.co.il/opinions/article/22057809",
   "https://www.israelhayom.co.il/opinions/article/22057873",
   "https://www.israelhayom.co.il/news/local/article/22057932",
   "https://www.israelhayom.co.il/sport/other-sports/article/22057646",
@@ -13546,7 +13544,9 @@
   "https://www.israelhayom.co.il/news/local/article/22149605",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22149799",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22150212",
-  "https://www.israelhayom.co.il/news/local/article/22149888"
+  "https://www.israelhayom.co.il/news/local/article/22149888",
+  "https://www.israelhayom.co.il/food/food-news/article/22149438",
+  "https://www.israelhayom.co.il/news/politics/article/22150485"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17456,7 +17456,9 @@
   "https://www.calcalist.co.il/local_news/article/sjchodrbxe",
   "https://www.calcalist.co.il/article/hj5gp00rzqe",
   "https://www.calcalist.co.il/world_news/article/byuys00aw7x",
-  "https://www.calcalist.co.il/article/bkuxek011qe"
+  "https://www.calcalist.co.il/article/bkuxek011qe",
+  "https://www.calcalistech.com/ctechnews/article/iwqqgvt08",
+  "https://www.calcalist.co.il/local_news/article/rkt4gfcwqg"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -22062,7 +22064,6 @@
   "https://www.wattan.net/ar/news/505305.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528541",
   "https://alquds.com/ar/posts/528542",
   "https://alquds.com/ar/posts/528543",
   "https://alquds.com/ar/posts/528545",
@@ -25061,7 +25062,8 @@
   "https://alquds.com/ar/posts/533083",
   "https://alquds.com/ar/community/5652",
   "https://alquds.com/ar/posts/533084",
-  "https://alquds.com/ar/posts/533085"
+  "https://alquds.com/ar/posts/533085",
+  "https://alquds.com/ar/posts/533086"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796980596",
@@ -28853,5 +28855,7 @@
   "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/",
   "https://www.washingtonpost.com/world/2026/12/27/refusing-accept-election-defeat-netanyahu-stokes-anti-arab-protests/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
