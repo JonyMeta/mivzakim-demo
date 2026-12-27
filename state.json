@@ -22253,7 +22253,6 @@
   "https://www.wattan.net/ar/news/505330.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528710",
   "https://alquds.com/ar/posts/528711",
   "https://alquds.com/ar/posts/528714",
   "https://alquds.com/ar/posts/528716",
@@ -25252,7 +25251,8 @@
   "https://alquds.com/ar/posts/533218",
   "https://alquds.com/ar/posts/533219",
   "https://alquds.com/ar/community/5657",
-  "https://alquds.com/ar/posts/533220"
+  "https://alquds.com/ar/posts/533220",
+  "https://alquds.com/ar/posts/533221"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797005738",
@@ -29052,6 +29052,7 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2,
+  "Israel Hayom: no pude leer la fuente": 1
  }
 }
