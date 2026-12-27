@@ -19919,7 +19919,8 @@
   "https://www.sadanews.ps/news/365205.html",
   "https://www.sadanews.ps/news/365209.html",
   "https://www.sadanews.ps/business/365213.html",
-  "https://www.sadanews.ps/news/365217.html"
+  "https://www.sadanews.ps/news/365217.html",
+  "https://www.sadanews.ps/news/365232.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -21838,9 +21839,6 @@
   "https://www.wattan.net/ar/news/505274.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528396",
-  "https://alquds.com/ar/posts/528397",
-  "https://alquds.com/ar/posts/528399",
   "https://alquds.com/ar/posts/528400",
   "https://alquds.com/ar/community/5344",
   "https://alquds.com/ar/posts/528402",
@@ -24837,7 +24835,10 @@
   "https://alquds.com/ar/posts/532926",
   "https://alquds.com/ar/posts/532940",
   "https://alquds.com/ar/posts/532943",
-  "https://alquds.com/ar/posts/532947"
+  "https://alquds.com/ar/posts/532947",
+  "https://alquds.com/ar/posts/532948",
+  "https://alquds.com/ar/posts/532949",
+  "https://alquds.com/ar/posts/532950"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796939754",
@@ -28624,5 +28625,7 @@
   "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/",
   "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
