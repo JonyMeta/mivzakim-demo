@@ -17357,7 +17357,8 @@
   "https://www.calcalist.co.il/local_news/car/article/hjgi8hr11mg",
   "https://www.calcalist.co.il/local_news/article/r1tzthabqe",
   "https://www.calcalist.co.il/local_news/article/rk2vfrabxe",
-  "https://www.calcalist.co.il/market/article/s1umhra11ml"
+  "https://www.calcalist.co.il/market/article/s1umhra11ml",
+  "https://www.calcalist.co.il/style/article/bjztabc11mg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -21933,9 +21934,6 @@
   "https://www.wattan.net/ar/news/505287.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528454",
-  "https://alquds.com/ar/posts/528455",
-  "https://alquds.com/ar/posts/528456",
   "https://alquds.com/ar/posts/528457",
   "https://alquds.com/ar/posts/528458",
   "https://alquds.com/ar/community/5348",
@@ -24932,7 +24930,10 @@
   "https://alquds.com/ar/posts/533015",
   "https://alquds.com/ar/posts/533016",
   "https://alquds.com/ar/posts/533018",
-  "https://alquds.com/ar/posts/533017"
+  "https://alquds.com/ar/posts/533017",
+  "https://alquds.com/ar/posts/533019",
+  "https://alquds.com/ar/posts/533020",
+  "https://alquds.com/ar/posts/533021"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796964090",
@@ -28719,5 +28720,7 @@
   "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/",
   "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
