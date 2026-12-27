@@ -2545,7 +2545,8 @@
   "https://www.ynet.co.il/news/article/hy2hhpaw7l",
   "https://www.ynet.co.il/news/article/s1qp9u0bxg",
   "https://www.ynet.co.il/news/article/bkyv5oabxg",
-  "https://www.ynet.co.il/news/article/SyyGtY0WXg"
+  "https://www.ynet.co.il/news/article/SyyGtY0WXg",
+  "https://www.ynet.co.il/news/article/hy2kxfazmx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4510,7 +4511,8 @@
   "https://www.timesofisrael.com/liveblog_entry/iran-condemns-israels-killing-of-hezbollah-commander-as-terrorist-act/",
   "https://www.timesofisrael.com/liveblog_entry/raams-segalovitz-says-partys-entry-into-government-the-real-answer-to-anti-arab-incitement/",
   "https://www.timesofisrael.com/liveblog_entry/cabinet-extends-reservist-call-up-order-until-february-pm-this-is-last-time-ill-approve-it-this-way/",
-  "https://www.timesofisrael.com/liveblog_entry/idf-confirms-wave-of-airstrikes-in-eastern-lebanon-targeted-hezbollah-sites/"
+  "https://www.timesofisrael.com/liveblog_entry/idf-confirms-wave-of-airstrikes-in-eastern-lebanon-targeted-hezbollah-sites/",
+  "https://www.timesofisrael.com/liveblog_entry/86-of-bus-drivers-say-theyre-afraid-to-work-amid-attacks-during-right-wing-riots-survey/"
  ],
  "maariv": [
   "1393456",
@@ -10559,15 +10561,6 @@
   "https://www.haaretz.co.il/news/law/2026-12-27/ty-article/000001a2-b762-dcd0-adbf-bf773f740000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/opinions/article/22057873",
-  "https://www.israelhayom.co.il/news/local/article/22057932",
-  "https://www.israelhayom.co.il/sport/other-sports/article/22057646",
-  "https://www.israelhayom.co.il/news/politics/article/22057913",
-  "https://www.israelhayom.co.il/news/local/article/22057987",
-  "https://www.israelhayom.co.il/travel/aviation/article/22057925",
-  "https://www.israelhayom.co.il/news/defense/article/22057947",
-  "https://www.israelhayom.co.il/opinions/article/22057970",
-  "https://www.israelhayom.co.il/news/crime/article/22058094",
   "https://www.israelhayom.co.il/news/politics/article/22058016",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22058136",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22057984",
@@ -13558,7 +13551,16 @@
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22150212",
   "https://www.israelhayom.co.il/news/local/article/22149888",
   "https://www.israelhayom.co.il/food/food-news/article/22149438",
-  "https://www.israelhayom.co.il/news/politics/article/22150485"
+  "https://www.israelhayom.co.il/news/politics/article/22150485",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22150420",
+  "https://www.israelhayom.co.il/news/crime/article/22150471",
+  "https://www.israelhayom.co.il/culture/tv/article/22150493",
+  "https://www.israelhayom.co.il/culture/radio/article/22150370",
+  "https://www.israelhayom.co.il/news/crime/article/22150489",
+  "https://www.israelhayom.co.il/news/local/article/22150274",
+  "https://www.israelhayom.co.il/business/article/22150725",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22150495",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22150635"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17476,7 +17478,7 @@
   "https://www.calcalist.co.il/local_news/article/rkt4gfcwqg",
   "https://www.calcalist.co.il/local_news/article/hk6g00y0zme"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -22086,8 +22088,6 @@
   "https://www.wattan.net/ar/news/505307.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528551",
-  "https://alquds.com/ar/posts/528552",
   "https://alquds.com/ar/posts/528553",
   "https://alquds.com/ar/posts/528554",
   "https://alquds.com/ar/posts/528555",
@@ -25085,10 +25085,11 @@
   "https://alquds.com/ar/posts/533095",
   "https://alquds.com/ar/posts/533096",
   "https://alquds.com/ar/posts/533097",
-  "https://alquds.com/ar/posts/533098"
+  "https://alquds.com/ar/posts/533098",
+  "https://alquds.com/ar/posts/533101",
+  "https://alquds.com/ar/posts/533104"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796986841",
   "https://www.aljazeera.net/?t=1796979852",
   "https://www.aljazeera.net/?t=1796982934",
   "https://www.aljazeera.net/?t=1796979090",
@@ -28087,7 +28088,8 @@
   "https://www.aljazeera.net/?t=1798370156",
   "https://www.aljazeera.net/?t=1798366074",
   "https://www.aljazeera.net/?t=1798371159",
-  "https://www.aljazeera.net/?t=1798355786"
+  "https://www.aljazeera.net/?t=1798355786",
+  "https://www.aljazeera.net/?t=1798367125"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -28877,5 +28879,7 @@
   "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/",
   "https://www.washingtonpost.com/world/2026/12/27/refusing-accept-election-defeat-netanyahu-stokes-anti-arab-protests/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
