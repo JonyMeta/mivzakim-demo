@@ -2558,7 +2558,9 @@
   "https://www.ynet.co.il/news/article/h1qwkiaw7l",
   "https://www.ynet.co.il/news/article/hj8buiazmx",
   "https://www.ynet.co.il/news/article/hkdcoi0zxx",
-  "https://www.ynet.co.il/news/article/rkijqi0b7g"
+  "https://www.ynet.co.il/news/article/rkijqi0b7g",
+  "https://www.ynet.co.il/news/article/sknecs0zmx",
+  "https://www.ynet.co.il/news/article/h16gj2cb7e"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -6591,7 +6593,8 @@
   "1402934",
   "1402935",
   "1402944",
-  "1402949"
+  "1402949",
+  "1402978"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10587,13 +10590,10 @@
   "https://www.haaretz.co.il/news/law/2026-12-27/ty-article/.premium/000001a2-b7a4-dba8-a5f6-bffe9a9e0000",
   "https://www.haaretz.co.il/travel/italy/2026-12-27/ty-article-magazine/.premium/000001a2-b6a0-df37-aff6-bfb245320000",
   "https://www.haaretz.co.il/news/law/2026-12-27/ty-article/.premium/000001a2-b7e3-da91-afeb-ffffaea20000",
-  "https://www.haaretz.co.il/digital/podcast/2026-12-27/ty-article-podcast/000001a2-b800-da8c-a9e3-fafe01090000"
+  "https://www.haaretz.co.il/digital/podcast/2026-12-27/ty-article-podcast/000001a2-b800-da8c-a9e3-fafe01090000",
+  "https://www.haaretz.co.il/news/world/2026-12-27/ty-article/.premium/000001a2-b7d1-db40-a3fe-bfdb9b1d0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/desk-technology/article/22058883",
-  "https://www.israelhayom.co.il/maariv-lanoar/interviews/article/22058752",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22058881",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22058891",
   "https://www.israelhayom.co.il/culture/tv/article/22058954",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22058993",
   "https://www.israelhayom.co.il/news/politics/article/22059052",
@@ -13589,7 +13589,11 @@
   "https://www.israelhayom.co.il/news/law/article/22152172",
   "https://www.israelhayom.co.il/culture/tv/article/22152199",
   "https://www.israelhayom.co.il/news/local/article/22152008",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22152320"
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22152320",
+  "https://www.israelhayom.co.il/news/crime/article/22152152",
+  "https://www.israelhayom.co.il/tech/animals/article/22152436",
+  "https://www.israelhayom.co.il/news/politics/article/22152560",
+  "https://www.israelhayom.co.il/food/recipes/article/22150318"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17532,7 +17536,8 @@
   "https://www.calcalist.co.il/real-estate/article/r1hi1orz7e",
   "https://www.calcalist.co.il/local_news/article/b1t4liczmx",
   "https://www.calcalist.co.il/local_news/article/sjuzlscwxe",
-  "https://www.calcalist.co.il/local_news/article/skhkfi0117l"
+  "https://www.calcalist.co.il/local_news/article/skhkfi0117l",
+  "https://www.calcalist.co.il/shopping/article/sk1wepii0w7g"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -22154,11 +22159,10 @@
   "https://www.wattan.net/ar/news/505310.html",
   "https://www.wattan.net/ar/news/505312.html",
   "https://www.wattan.net/ar/news/505313.html",
-  "https://www.wattan.net/ar/news/505314.html"
+  "https://www.wattan.net/ar/news/505314.html",
+  "https://www.wattan.net/ar/news/505316.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528651",
-  "https://alquds.com/ar/posts/528652",
   "https://alquds.com/ar/posts/528653",
   "https://alquds.com/ar/posts/528654",
   "https://alquds.com/ar/posts/528657",
@@ -25156,7 +25160,9 @@
   "https://alquds.com/ar/posts/533164",
   "https://alquds.com/ar/posts/533166",
   "https://alquds.com/ar/posts/533168",
-  "https://alquds.com/ar/posts/533169"
+  "https://alquds.com/ar/posts/533169",
+  "https://alquds.com/ar/posts/533171",
+  "https://alquds.com/ar/posts/533172"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796981830",
@@ -28950,7 +28956,5 @@
   "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/",
   "https://www.washingtonpost.com/world/2026/12/27/refusing-accept-election-defeat-netanyahu-stokes-anti-arab-protests/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2
- }
+ "_racha": {}
 }
