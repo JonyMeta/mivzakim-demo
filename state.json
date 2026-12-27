@@ -2544,7 +2544,8 @@
   "https://www.ynet.co.il/news/article/ry118h00011xl",
   "https://www.ynet.co.il/news/article/hy2hhpaw7l",
   "https://www.ynet.co.il/news/article/s1qp9u0bxg",
-  "https://www.ynet.co.il/news/article/bkyv5oabxg"
+  "https://www.ynet.co.il/news/article/bkyv5oabxg",
+  "https://www.ynet.co.il/news/article/SyyGtY0WXg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -6561,7 +6562,8 @@
   "1402910",
   "1402917",
   "1402918",
-  "1402920"
+  "1402920",
+  "1402921"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10550,7 +10552,9 @@
   "https://www.haaretz.co.il/gallery/art/2026-12-27/ty-article-magazine/.premium/000001a2-b5ec-dcd0-adbf-bdfd39fd0000",
   "https://www.haaretz.co.il/food/soups/2026-12-27/ty-article-recipe/000001a2-b68a-df37-aff6-bfba0d320000",
   "https://www.haaretz.co.il/sport/other/2026-12-27/ty-article-magazine/.premium/000001a2-b21f-df37-aff6-bbbf9f140000",
-  "https://www.haaretz.co.il/news/politics/2026-12-27/ty-article/000001a2-b6bf-da8c-a9e3-feff3c700000"
+  "https://www.haaretz.co.il/news/politics/2026-12-27/ty-article/000001a2-b6bf-da8c-a9e3-feff3c700000",
+  "https://www.haaretz.co.il/news/world/africa/2026-12-27/ty-article/.premium/000001a2-b776-da91-afeb-ffff773a0000",
+  "https://www.haaretz.co.il/news/law/2026-12-27/ty-article/000001a2-b762-dcd0-adbf-bf773f740000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/opinions/article/22057873",
@@ -17469,7 +17473,7 @@
   "https://www.calcalist.co.il/local_news/article/rkt4gfcwqg",
   "https://www.calcalist.co.il/local_news/article/hk6g00y0zme"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -20131,7 +20135,8 @@
   "https://www.sadanews.ps/business/365352.html",
   "https://www.sadanews.ps/news/365360.html",
   "https://www.sadanews.ps/business/365364.html",
-  "https://www.sadanews.ps/business/365368.html"
+  "https://www.sadanews.ps/business/365368.html",
+  "https://www.sadanews.ps/news/365379.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
