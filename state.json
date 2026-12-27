@@ -10681,7 +10681,6 @@
   "https://www.haaretz.co.il/riddles/sikum-riddles/2026-12-28/ty-article-opinion/.premium/000001a2-b983-df37-aff6-bbb3f92f0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/music/article/22061315",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22061148",
   "https://www.israelhayom.co.il/lifestyle/fashion/article/22061355",
   "https://www.israelhayom.co.il/sport/offside/article/22061441",
@@ -13680,7 +13679,8 @@
   "https://www.israelhayom.co.il/business/article/22154280",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22154389",
   "https://www.israelhayom.co.il/news/politics/article/22154409",
-  "https://www.israelhayom.co.il/news/world-news/article/22154363"
+  "https://www.israelhayom.co.il/news/world-news/article/22154363",
+  "https://www.israelhayom.co.il/news/politics/article/22154422"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -22346,8 +22346,6 @@
   "https://www.wattan.net/ar/news/505352.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528775",
-  "https://alquds.com/ar/posts/528776",
   "https://alquds.com/ar/posts/528777",
   "https://alquds.com/ar/posts/528778",
   "https://alquds.com/ar/posts/528780",
@@ -25345,7 +25343,9 @@
   "https://alquds.com/ar/posts/533281",
   "https://alquds.com/ar/posts/533282",
   "https://alquds.com/ar/posts/533283",
-  "https://alquds.com/ar/posts/533286"
+  "https://alquds.com/ar/posts/533286",
+  "https://alquds.com/ar/posts/533289",
+  "https://alquds.com/ar/posts/533290"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797020171",
@@ -29147,6 +29147,6 @@
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
  "_racha": {
-  "Calcalist: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 1
  }
 }
