@@ -10682,9 +10682,6 @@
   "https://www.haaretz.co.il/riddles/sikum-riddles/2026-12-28/ty-article-opinion/.premium/000001a2-b983-df37-aff6-bbb3f92f0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22061148",
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/22061355",
-  "https://www.israelhayom.co.il/sport/offside/article/22061441",
   "https://www.israelhayom.co.il/forreal/localy/article/22061393",
   "https://www.israelhayom.co.il/news/defense/article/22061317",
   "https://www.israelhayom.co.il/forreal/localy/article/22061484",
@@ -13681,7 +13678,10 @@
   "https://www.israelhayom.co.il/sport/world-basketball/article/22154389",
   "https://www.israelhayom.co.il/news/politics/article/22154409",
   "https://www.israelhayom.co.il/news/world-news/article/22154363",
-  "https://www.israelhayom.co.il/news/politics/article/22154422"
+  "https://www.israelhayom.co.il/news/politics/article/22154422",
+  "https://www.israelhayom.co.il/health/article/22154439",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22154451",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22154461"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -29149,8 +29149,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
