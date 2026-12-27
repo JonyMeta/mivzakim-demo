@@ -14655,7 +14655,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919515",
   "https://www.jpost.com/israel-news/crime-in-israel/article-919516",
   "https://www.jpost.com/israel-news/defense-news/article-919517",
-  "https://www.jpost.com/israel-news/defense-news/article-919524"
+  "https://www.jpost.com/israel-news/defense-news/article-919524",
+  "https://www.jpost.com/israel-news/sports/article-919527"
  ],
  "globes": [
   "1001565252",
@@ -19062,7 +19063,8 @@
   "2026-12-27 20:11 לאחר חיסול רמטכ\"ל חיזבאללה: בארגון שומרים על עמימות - וממתינים להחלטה בטהראן",
   "2026-12-27 20:13 השר יאיר גולן צפוי להגדיר את האלימות נגד ערבים כ\"טרור יהודי\"",
   "2026-12-27 20:52 במוצב בגבול סוריה: מפקד פיקוד הצפון נפגש עם מפקדת אונדו\"ף - והתנצל על תקרית הירי בשוגג",
-  "2026-12-27 20:49 נציג המשטרה הצבאית על הימנעות ממעצר עריקים חרדים: \"בסוף צה\"ל מקבל פקודות מ...\""
+  "2026-12-27 20:49 נציג המשטרה הצבאית על הימנעות ממעצר עריקים חרדים: \"בסוף צה\"ל מקבל פקודות מ...\"",
+  "2026-12-27 21:54 החות'ים טוענים: תקפנו \"מטרה רגישה\" בריאד, בירת ערב הסעודית"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -22294,12 +22296,10 @@
   "https://www.wattan.net/ar/news/505344.html",
   "https://www.wattan.net/ar/news/505345.html",
   "https://www.wattan.net/ar/news/505346.html",
-  "https://www.wattan.net/ar/news/505347.html"
+  "https://www.wattan.net/ar/news/505347.html",
+  "https://www.wattan.net/ar/news/505348.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528731",
-  "https://alquds.com/ar/posts/528735",
-  "https://alquds.com/ar/posts/528736",
   "https://alquds.com/ar/posts/528738",
   "https://alquds.com/ar/posts/528740",
   "https://alquds.com/ar/posts/528741",
@@ -25296,12 +25296,12 @@
   "https://alquds.com/ar/posts/533240",
   "https://alquds.com/ar/posts/533241",
   "https://alquds.com/ar/posts/533242",
-  "https://alquds.com/ar/posts/533243"
+  "https://alquds.com/ar/posts/533243",
+  "https://alquds.com/ar/posts/533245",
+  "https://alquds.com/ar/posts/533246",
+  "https://alquds.com/ar/posts/533247"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797006756",
-  "https://www.aljazeera.net/?t=1797011613",
-  "https://www.aljazeera.net/?t=1797009950",
   "https://www.aljazeera.net/?t=1796922859",
   "https://www.aljazeera.net/?t=1797006135",
   "https://www.aljazeera.net/?t=1797012203",
@@ -28298,7 +28298,10 @@
   "https://www.aljazeera.net/?t=1798396029",
   "https://www.aljazeera.net/?t=1798385037",
   "https://www.aljazeera.net/?t=1798386673",
-  "https://www.aljazeera.net/?t=1798396824"
+  "https://www.aljazeera.net/?t=1798396824",
+  "https://www.aljazeera.net/?p=10321741",
+  "https://www.aljazeera.net/?t=1798391464",
+  "https://www.aljazeera.net/?t=1798294099"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -29096,5 +29099,7 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
