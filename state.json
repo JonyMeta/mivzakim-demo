@@ -6548,7 +6548,8 @@
   "1402881",
   "1402887",
   "1402891",
-  "1402893"
+  "1402893",
+  "1402899"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -17435,7 +17436,8 @@
   "https://www.calcalist.co.il/conferences/article/rykzu96wql",
   "https://www.calcalist.co.il/shopping/article/b1nhxoab7x",
   "https://www.calcalist.co.il/shopping/article/hkh00eu0wqe",
-  "https://www.calcalist.co.il/market/article/byrhrp0bqe"
+  "https://www.calcalist.co.il/market/article/byrhrp0bqe",
+  "https://www.calcalist.co.il/local_news/article/sjchodrbxe"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -18855,7 +18857,8 @@
   "2026-12-27 12:00 מפקח במשרד החינוך נאשם כי חטף בת 14 וביצע בה מעשים מגונים: \"החזיק בה במשך שישה ימים\"",
   "2026-12-27 12:29 נשיאת העליון בדימוס ביניש: \"האלימות של כהנא בקדמת הבמה, זו סכנה קיומית לחברה בישראל\"",
   "2026-12-27 12:53 הוגש כתב אישום נגד בן 17 מהמרכז בגין ריגול",
-  "2026-12-27 13:30 נדחה ערעורו של הסטודנט שנמצא במעצר מנהלי: \"לקח חלק בפעילות שמסכנת את ביטחון המדינה\""
+  "2026-12-27 13:30 נדחה ערעורו של הסטודנט שנמצא במעצר מנהלי: \"לקח חלק בפעילות שמסכנת את ביטחון המדינה\"",
+  "2026-12-27 13:40 רוכב אופנוע במצב קשה ונהגת רכב נפצעה בינוני בתאונת דרכים סמוך לירושלים"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -28821,8 +28824,5 @@
   "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/",
   "https://www.washingtonpost.com/world/2026/12/27/refusing-accept-election-defeat-netanyahu-stokes-anti-arab-protests/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
