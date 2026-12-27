@@ -2554,7 +2554,8 @@
   "https://www.ynet.co.il/news/article/b1xmh5cbxg",
   "https://www.ynet.co.il/news/article/syazrqa11mg",
   "https://www.ynet.co.il/news/article/hjfo005c117x",
-  "https://www.ynet.co.il/news/article/h1tap5rz7x"
+  "https://www.ynet.co.il/news/article/h1tap5rz7x",
+  "https://www.ynet.co.il/news/article/h1qwkiaw7l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -10582,13 +10583,6 @@
   "https://www.haaretz.co.il/travel/italy/2026-12-27/ty-article-magazine/.premium/000001a2-b6a0-df37-aff6-bfb245320000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22058551",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22058559",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22058567",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22058584",
-  "https://www.israelhayom.co.il/culture/tv/article/22055724",
-  "https://www.israelhayom.co.il/weather/article/22058575",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22058617",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22058624",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22058663",
   "https://www.israelhayom.co.il/news/law/article/22057675",
@@ -13581,7 +13575,14 @@
   "https://www.israelhayom.co.il/forreal/localy/article/22151483",
   "https://www.israelhayom.co.il/culture/tv/article/22150414",
   "https://www.israelhayom.co.il/business/article/22151763",
-  "https://www.israelhayom.co.il/news/politics/article/22151724"
+  "https://www.israelhayom.co.il/news/politics/article/22151724",
+  "https://www.israelhayom.co.il/mumlazim/article/22152005",
+  "https://www.israelhayom.co.il/travel/aviation/article/22151804",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22151568",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22151843",
+  "https://www.israelhayom.co.il/culture/tv/article/22151790",
+  "https://www.israelhayom.co.il/weather/article/22150301",
+  "https://www.israelhayom.co.il/health/article/22151785"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17516,7 +17517,7 @@
   "https://www.calcalist.co.il/local_news/article/bj7v8ca117g",
   "https://www.calcalist.co.il/local_news/article/r1c000qrbmg"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -22136,7 +22137,6 @@
   "https://www.wattan.net/ar/news/505313.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528617",
   "https://alquds.com/ar/posts/528618",
   "https://alquds.com/ar/posts/528619",
   "https://alquds.com/ar/posts/528620",
@@ -25135,7 +25135,8 @@
   "https://alquds.com/ar/posts/533138",
   "https://alquds.com/ar/posts/533140",
   "https://alquds.com/ar/posts/533139",
-  "https://alquds.com/ar/posts/533141"
+  "https://alquds.com/ar/posts/533141",
+  "https://alquds.com/ar/posts/533143"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796989072",
@@ -28927,5 +28928,7 @@
   "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/",
   "https://www.washingtonpost.com/world/2026/12/27/refusing-accept-election-defeat-netanyahu-stokes-anti-arab-protests/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
