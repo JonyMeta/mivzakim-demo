@@ -17509,7 +17509,8 @@
   "https://www.calcalist.co.il/local_news/article/rywi3oczxe",
   "https://www.calcalist.co.il/local_news/article/skjh9oawqg",
   "https://www.calcalist.co.il/local_news/article/r1o00w9az7e",
-  "https://www.calcalist.co.il/local_news/article/skuwvq0zqe"
+  "https://www.calcalist.co.il/local_news/article/skuwvq0zqe",
+  "https://www.calcalist.co.il/local_news/article/bj7v8ca117g"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
@@ -20179,7 +20180,9 @@
   "https://www.sadanews.ps/news/365379.html",
   "https://www.sadanews.ps/business/365383.html",
   "https://www.sadanews.ps/articles/365387.html",
-  "https://www.sadanews.ps/news/365391.html"
+  "https://www.sadanews.ps/news/365391.html",
+  "https://www.sadanews.ps/news/365395.html",
+  "https://www.sadanews.ps/news/365399.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -22128,12 +22131,6 @@
   "https://www.wattan.net/ar/news/505312.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528565",
-  "https://alquds.com/ar/posts/528567",
-  "https://alquds.com/ar/posts/528572",
-  "https://alquds.com/ar/posts/528594",
-  "https://alquds.com/ar/posts/528596",
-  "https://alquds.com/ar/posts/528597",
   "https://alquds.com/ar/posts/528595",
   "https://alquds.com/ar/posts/528601",
   "https://alquds.com/ar/posts/528602",
@@ -25127,11 +25124,15 @@
   "https://alquds.com/ar/posts/533123",
   "https://alquds.com/ar/posts/533124",
   "https://alquds.com/ar/posts/533125",
-  "https://alquds.com/ar/posts/533126"
+  "https://alquds.com/ar/posts/533126",
+  "https://alquds.com/ar/posts/533129",
+  "https://alquds.com/ar/community/5653",
+  "https://alquds.com/ar/posts/533134",
+  "https://alquds.com/ar/posts/533133",
+  "https://alquds.com/ar/posts/533135",
+  "https://alquds.com/ar/posts/533137"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1795762754",
-  "https://www.aljazeera.net/?t=1796980716",
   "https://www.aljazeera.net/?t=1796989072",
   "https://www.aljazeera.net/?t=1796988401",
   "https://www.aljazeera.net/?t=1796572678",
@@ -28129,7 +28130,9 @@
   "https://www.aljazeera.net/?t=1798367913",
   "https://www.aljazeera.net/?t=1798353747",
   "https://www.aljazeera.net/?t=1798105149",
-  "https://www.aljazeera.net/?t=1798373199"
+  "https://www.aljazeera.net/?t=1798373199",
+  "https://www.aljazeera.net/?t=1798378930",
+  "https://www.aljazeera.net/?t=1798325313"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
