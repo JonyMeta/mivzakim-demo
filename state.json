@@ -6474,7 +6474,8 @@
   "1402745",
   "1402748",
   "1402756",
-  "1402760"
+  "1402760",
+  "1402764"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10439,10 +10440,6 @@
   "https://www.haaretz.co.il/news/law/2026-12-27/ty-article/000001a2-b618-da8c-a9e3-fefef8020000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/weather/article/22054021",
-  "https://www.israelhayom.co.il/lifestyle/design/article/22054179",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22054030",
-  "https://www.israelhayom.co.il/news/politics/article/22054299",
   "https://www.israelhayom.co.il/news/local/article/22054204",
   "https://www.israelhayom.co.il/news/world-news/other/article/22053773",
   "https://www.israelhayom.co.il/news/local/article/22054365",
@@ -13438,7 +13435,11 @@
   "https://www.israelhayom.co.il/sport/world-basketball/article/22146482",
   "https://www.israelhayom.co.il/news/crime/article/22146558",
   "https://www.israelhayom.co.il/culture/tv/article/22146526",
-  "https://www.israelhayom.co.il/health/article/22146463"
+  "https://www.israelhayom.co.il/health/article/22146463",
+  "https://www.israelhayom.co.il/business/article/22146666",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22146450",
+  "https://www.israelhayom.co.il/news/crime/article/22146722",
+  "https://www.israelhayom.co.il/news/local/article/22146530"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -21833,7 +21834,8 @@
   "https://www.wattan.net/ar/news/505270.html",
   "https://www.wattan.net/ar/news/505271.html",
   "https://www.wattan.net/ar/news/505272.html",
-  "https://www.wattan.net/ar/news/505273.html"
+  "https://www.wattan.net/ar/news/505273.html",
+  "https://www.wattan.net/ar/news/505274.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/528396",
@@ -24838,7 +24840,6 @@
   "https://alquds.com/ar/posts/532947"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796939023",
   "https://www.aljazeera.net/?t=1796939754",
   "https://www.aljazeera.net/?t=1796938160",
   "https://www.aljazeera.net/?t=1796939625",
@@ -27837,7 +27838,8 @@
   "https://www.aljazeera.net/?t=1798139214",
   "https://www.aljazeera.net/?t=1798347478",
   "https://www.aljazeera.net/?t=1798346234",
-  "https://www.aljazeera.net/?t=1798351203"
+  "https://www.aljazeera.net/?t=1798351203",
+  "https://www.aljazeera.net/?t=1798299505"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -28622,7 +28624,5 @@
   "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/",
   "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
