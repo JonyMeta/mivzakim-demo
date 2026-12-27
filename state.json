@@ -4520,7 +4520,8 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-confirms-wave-of-airstrikes-in-eastern-lebanon-targeted-hezbollah-sites/",
   "https://www.timesofisrael.com/liveblog_entry/86-of-bus-drivers-say-theyre-afraid-to-work-amid-attacks-during-right-wing-riots-survey/",
   "https://www.timesofisrael.com/liveblog_entry/bank-of-israel-governor-amir-yaron-announces-he-will-step-down/",
-  "https://www.timesofisrael.com/liveblog_entry/moroccos-chief-medical-officer-visits-israel-meets-idf-medical-personnel/"
+  "https://www.timesofisrael.com/liveblog_entry/moroccos-chief-medical-officer-visits-israel-meets-idf-medical-personnel/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-golan-discuss-need-for-urgent-action-against-rising-violence-and-crime-ahead-of-national-security-council-meeting/"
  ],
  "maariv": [
   "1393456",
@@ -15702,7 +15703,8 @@
   "1001568926",
   "1001568946",
   "1001569087",
-  "1001569088"
+  "1001569088",
+  "1001569095"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -17499,9 +17501,10 @@
   "https://www.calcalist.co.il/local_news/article/syjasda11xe",
   "https://www.calcalist.co.il/local_news/article/rywi3oczxe",
   "https://www.calcalist.co.il/local_news/article/skjh9oawqg",
-  "https://www.calcalist.co.il/local_news/article/r1o00w9az7e"
+  "https://www.calcalist.co.il/local_news/article/r1o00w9az7e",
+  "https://www.calcalist.co.il/local_news/article/skuwvq0zqe"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -22115,10 +22118,6 @@
   "https://www.wattan.net/ar/news/505310.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528561",
-  "https://alquds.com/ar/posts/528562",
-  "https://alquds.com/ar/posts/528563",
-  "https://alquds.com/ar/posts/528564",
   "https://alquds.com/ar/posts/528565",
   "https://alquds.com/ar/posts/528567",
   "https://alquds.com/ar/posts/528572",
@@ -25114,14 +25113,13 @@
   "https://alquds.com/ar/posts/533116",
   "https://alquds.com/ar/posts/533119",
   "https://alquds.com/ar/posts/533118",
-  "https://alquds.com/ar/posts/533122"
+  "https://alquds.com/ar/posts/533122",
+  "https://alquds.com/ar/posts/533123",
+  "https://alquds.com/ar/posts/533124",
+  "https://alquds.com/ar/posts/533125",
+  "https://alquds.com/ar/posts/533126"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796972805",
-  "https://www.aljazeera.net/?t=1796984063",
-  "https://www.aljazeera.net/?t=1796988596",
-  "https://www.aljazeera.net/?t=1796984681",
-  "https://www.aljazeera.net/?t=1796985226",
   "https://www.aljazeera.net/?t=1795762754",
   "https://www.aljazeera.net/?t=1796980716",
   "https://www.aljazeera.net/?t=1796989072",
@@ -28116,7 +28114,12 @@
   "https://www.aljazeera.net/?t=1798377085",
   "https://www.aljazeera.net/?t=1798365968",
   "https://www.aljazeera.net/?t=1798367571",
-  "https://www.aljazeera.net/?t=1798370465"
+  "https://www.aljazeera.net/?t=1798370465",
+  "https://www.aljazeera.net/?t=1798310369",
+  "https://www.aljazeera.net/?t=1798367913",
+  "https://www.aljazeera.net/?t=1798353747",
+  "https://www.aljazeera.net/?t=1798105149",
+  "https://www.aljazeera.net/?t=1798373199"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
