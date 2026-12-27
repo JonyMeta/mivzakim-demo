@@ -2555,7 +2555,8 @@
   "https://www.ynet.co.il/news/article/syazrqa11mg",
   "https://www.ynet.co.il/news/article/hjfo005c117x",
   "https://www.ynet.co.il/news/article/h1tap5rz7x",
-  "https://www.ynet.co.il/news/article/h1qwkiaw7l"
+  "https://www.ynet.co.il/news/article/h1qwkiaw7l",
+  "https://www.ynet.co.il/news/article/hj8buiazmx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -22147,8 +22148,6 @@
   "https://www.wattan.net/ar/news/505314.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528637",
-  "https://alquds.com/ar/posts/528641",
   "https://alquds.com/ar/posts/528643",
   "https://alquds.com/ar/posts/528644",
   "https://alquds.com/ar/community/5355",
@@ -25146,7 +25145,9 @@
   "https://alquds.com/ar/posts/533154",
   "https://alquds.com/ar/posts/533155",
   "https://alquds.com/ar/posts/533156",
-  "https://alquds.com/ar/posts/533157"
+  "https://alquds.com/ar/posts/533157",
+  "https://alquds.com/ar/posts/533158",
+  "https://alquds.com/ar/posts/533161"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796994259",
@@ -28940,8 +28941,5 @@
   "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/",
   "https://www.washingtonpost.com/world/2026/12/27/refusing-accept-election-defeat-netanyahu-stokes-anti-arab-protests/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
