@@ -6620,7 +6620,8 @@
   "1402987",
   "1403002",
   "1403011",
-  "1403021"
+  "1403021",
+  "1403026"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10633,7 +10634,8 @@
   "https://www.haaretz.co.il/news/security/2026-12-27/ty-article/.premium/000001a2-a240-da8c-a9e3-fafe97ef0000",
   "https://www.haaretz.co.il/blogs/shabahit/2026-12-27/ty-article-opinion/.premium/000001a2-b85d-dcd0-adbf-bc5d19460000",
   "https://www.haaretz.co.il/opinions/letters/2026-12-27/ty-article-opinion/.premium/000001a2-b785-da3d-abfe-ff97c87f0000",
-  "https://www.haaretz.co.il/opinions/letters/2026-12-27/ty-article-opinion/.premium/000001a2-b758-dcd0-adbf-bf5dfe130000"
+  "https://www.haaretz.co.il/opinions/letters/2026-12-27/ty-article-opinion/.premium/000001a2-b758-dcd0-adbf-bf5dfe130000",
+  "https://www.haaretz.co.il/opinions/2026-12-27/ty-article-opinion/.premium/000001a2-b895-da8c-a9e3-faffb6e60000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/sport/world-soccer/article/22059886",
@@ -19036,7 +19038,9 @@
   "2026-12-27 18:13 סודאן הכריזה על אתיופיה בתור \"מדינה תוקפנית\", בעקבות הדיווחים על חדירתה לשטחה",
   "2026-12-27 18:49 גורם ביטחוני: רמטכ\"ל חיזבאללה חוסל כשהגיע לדירת המאהבת שלו",
   "2026-12-27 18:59 רה\"מ איזנקוט מינה את דניאל הגרי לדובר הלאומי ולראש מערך ההסברה",
-  "2026-12-27 19:37 שני החשודים בתקיפת נהג האוטובוס במודיעין עילית - נעצרו באילת"
+  "2026-12-27 19:37 שני החשודים בתקיפת נהג האוטובוס במודיעין עילית - נעצרו באילת",
+  "2026-12-27 20:11 לאחר חיסול רמטכ\"ל חיזבאללה: בארגון שומרים על עמימות - וממתינים להחלטה בטהראן",
+  "2026-12-27 20:13 השר יאיר גולן צפוי להגדיר את האלימות נגד ערבים כ\"טרור יהודי\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -22250,10 +22254,11 @@
   "https://www.wattan.net/ar/news/505327.html",
   "https://www.wattan.net/ar/news/505328.html",
   "https://www.wattan.net/ar/news/505329.html",
-  "https://www.wattan.net/ar/news/505330.html"
+  "https://www.wattan.net/ar/news/505330.html",
+  "https://www.wattan.net/ar/news/505331.html",
+  "https://www.wattan.net/ar/news/505332.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528711",
   "https://alquds.com/ar/posts/528714",
   "https://alquds.com/ar/posts/528716",
   "https://alquds.com/ar/posts/528719",
@@ -25252,7 +25257,8 @@
   "https://alquds.com/ar/posts/533219",
   "https://alquds.com/ar/community/5657",
   "https://alquds.com/ar/posts/533220",
-  "https://alquds.com/ar/posts/533221"
+  "https://alquds.com/ar/posts/533221",
+  "https://alquds.com/ar/posts/533223"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797005738",
@@ -29051,8 +29057,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/refusing-accept-election-defeat-netanyahu-stokes-anti-arab-protests/",
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
