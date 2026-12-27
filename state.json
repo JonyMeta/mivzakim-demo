@@ -2543,7 +2543,8 @@
   "https://www.ynet.co.il/news/article/b1oieorbxl",
   "https://www.ynet.co.il/news/article/ry118h00011xl",
   "https://www.ynet.co.il/news/article/hy2hhpaw7l",
-  "https://www.ynet.co.il/news/article/s1qp9u0bxg"
+  "https://www.ynet.co.il/news/article/s1qp9u0bxg",
+  "https://www.ynet.co.il/news/article/bkyv5oabxg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4506,7 +4507,8 @@
   "https://www.timesofisrael.com/liveblog_entry/high-court-rejects-appeal-against-administrative-detention-of-palestinian-hebrew-university-student/",
   "https://www.timesofisrael.com/liveblog_entry/mohammad-once-again-tops-list-of-most-popular-boys-names-in-israel-in-2026/",
   "https://www.timesofisrael.com/liveblog_entry/iran-condemns-israels-killing-of-hezbollah-commander-as-terrorist-act/",
-  "https://www.timesofisrael.com/liveblog_entry/raams-segalovitz-says-partys-entry-into-government-the-real-answer-to-anti-arab-incitement/"
+  "https://www.timesofisrael.com/liveblog_entry/raams-segalovitz-says-partys-entry-into-government-the-real-answer-to-anti-arab-incitement/",
+  "https://www.timesofisrael.com/liveblog_entry/cabinet-extends-reservist-call-up-order-until-february-pm-this-is-last-time-ill-approve-it-this-way/"
  ],
  "maariv": [
   "1393456",
@@ -14533,7 +14535,8 @@
   "https://www.jpost.com/israel-news/article-919486",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919488",
   "https://www.jpost.com/israel-news/article-919482",
-  "https://www.jpost.com/israel-news/article-919489"
+  "https://www.jpost.com/israel-news/article-919489",
+  "https://www.jpost.com/israel-news/article-919477"
  ],
  "globes": [
   "1001565252",
@@ -22064,8 +22067,6 @@
   "https://www.wattan.net/ar/news/505305.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528542",
-  "https://alquds.com/ar/posts/528543",
   "https://alquds.com/ar/posts/528545",
   "https://alquds.com/ar/posts/528546",
   "https://alquds.com/ar/posts/528547",
@@ -25063,7 +25064,9 @@
   "https://alquds.com/ar/community/5652",
   "https://alquds.com/ar/posts/533084",
   "https://alquds.com/ar/posts/533085",
-  "https://alquds.com/ar/posts/533086"
+  "https://alquds.com/ar/posts/533086",
+  "https://alquds.com/ar/posts/533087",
+  "https://alquds.com/ar/posts/533088"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796980596",
@@ -28856,6 +28859,7 @@
   "https://www.washingtonpost.com/world/2026/12/27/refusing-accept-election-defeat-netanyahu-stokes-anti-arab-protests/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2,
+  "Israel Hayom: no pude leer la fuente": 1
  }
 }
