@@ -10516,20 +10516,10 @@
   "https://www.haaretz.co.il/science/space/2026-12-27/ty-article-magazine/.premium/000001a2-b6ae-de81-a5e2-b7af53b70000",
   "https://www.haaretz.co.il/food/2026-12-27/ty-article/.premium/000001a2-ac11-da8c-a9e3-feff2ed10000",
   "https://www.haaretz.co.il/news/politics/2026-12-27/ty-article/000001a2-b6e9-dcd0-adbf-befd4e6a0000",
-  "https://www.haaretz.co.il/news/world/europe/2026-12-27/ty-article-magazine/.premium/000001a2-b6cb-da8c-a9e3-feff191b0000"
+  "https://www.haaretz.co.il/news/world/europe/2026-12-27/ty-article-magazine/.premium/000001a2-b6cb-da8c-a9e3-feff191b0000",
+  "https://www.haaretz.co.il/food/2026-12-27/ty-article-magazine/.premium/000001a2-a7cc-da50-afab-bffe37650000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/food/recipes/article/22055950",
-  "https://www.israelhayom.co.il/weather/article/22056384",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22056458",
-  "https://www.israelhayom.co.il/news/local/article/22056633",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22056667",
-  "https://www.israelhayom.co.il/culture/tv/article/22056621",
-  "https://www.israelhayom.co.il/news/geopolitics/article/22056810",
-  "https://www.israelhayom.co.il/magazine/shishabat/article/22056618",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22056874",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22056926",
-  "https://www.israelhayom.co.il/forreal/localy/article/22056754",
   "https://www.israelhayom.co.il/news/politics/article/22057091",
   "https://www.israelhayom.co.il/news/geopolitics/article/22056960",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22056557",
@@ -13518,7 +13508,18 @@
   "https://www.israelhayom.co.il/news/trending-online/article/22148697",
   "https://www.israelhayom.co.il/forreal/localy/article/22148831",
   "https://www.israelhayom.co.il/news/politics/article/22148656",
-  "https://www.israelhayom.co.il/news/politics/article/22148902"
+  "https://www.israelhayom.co.il/news/politics/article/22148902",
+  "https://www.israelhayom.co.il/news/defense/article/22148703",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22148978",
+  "https://www.israelhayom.co.il/food/recommendations/article/22148974",
+  "https://www.israelhayom.co.il/news/crime/article/22149088",
+  "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22149037",
+  "https://www.israelhayom.co.il/news/crime/article/22149204",
+  "https://www.israelhayom.co.il/news/defense/article/22149350",
+  "https://www.israelhayom.co.il/news/crime/article/22149249",
+  "https://www.israelhayom.co.il/mumlazim/article/22149511",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22149134",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22149188"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17409,7 +17410,9 @@
   "https://www.calcalist.co.il/local_news/article/h10mu8cz7e",
   "https://www.calcalist.co.il/conferences/article/h1erw005wxg",
   "https://www.calcalist.co.il/article/hygrmdczqx",
-  "https://www.calcalist.co.il/local_news/article/hjqg4dabxl"
+  "https://www.calcalist.co.il/local_news/article/hjqg4dabxl",
+  "https://www.calcalist.co.il/conferences/article/s100w1opb7x",
+  "https://www.calcalist.co.il/conferences/article/rykzu96wql"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -22001,9 +22004,6 @@
   "https://www.wattan.net/ar/news/505299.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528491",
-  "https://alquds.com/ar/posts/528492",
-  "https://alquds.com/ar/posts/528493",
   "https://alquds.com/ar/posts/528494",
   "https://alquds.com/ar/posts/528498",
   "https://alquds.com/ar/posts/528500",
@@ -25000,7 +25000,10 @@
   "https://alquds.com/ar/posts/533049",
   "https://alquds.com/ar/posts/533050",
   "https://alquds.com/ar/posts/533051",
-  "https://alquds.com/ar/posts/533052"
+  "https://alquds.com/ar/posts/533052",
+  "https://alquds.com/ar/posts/533053",
+  "https://alquds.com/ar/posts/533056",
+  "https://alquds.com/ar/posts/533057"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796973156",
@@ -28790,6 +28793,6 @@
   "https://www.washingtonpost.com/world/2026/12/27/refusing-accept-election-defeat-netanyahu-stokes-anti-arab-protests/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2
  }
 }
