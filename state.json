@@ -10680,8 +10680,6 @@
   "https://www.haaretz.co.il/opinions/editorial-articles/2026-12-28/ty-article-opinion/000001a2-b8d2-df37-aff6-bbf2e6680000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/business/real-estate/article/22060614",
-  "https://www.israelhayom.co.il/lifestyle/article/22061308",
   "https://www.israelhayom.co.il/culture/music/article/22061315",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22061148",
   "https://www.israelhayom.co.il/lifestyle/fashion/article/22061355",
@@ -13679,7 +13677,9 @@
   "https://www.israelhayom.co.il/horoscopes/aquarius/article/22040325",
   "https://www.israelhayom.co.il/horoscopes/pisces/article/22040326",
   "https://www.israelhayom.co.il/business/article/22154280",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22154389"
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22154389",
+  "https://www.israelhayom.co.il/news/politics/article/22154409",
+  "https://www.israelhayom.co.il/news/world-news/article/22154363"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -22345,7 +22345,6 @@
   "https://www.wattan.net/ar/news/505352.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528774",
   "https://alquds.com/ar/posts/528775",
   "https://alquds.com/ar/posts/528776",
   "https://alquds.com/ar/posts/528777",
@@ -25344,7 +25343,8 @@
   "https://alquds.com/ar/posts/533280",
   "https://alquds.com/ar/posts/533281",
   "https://alquds.com/ar/posts/533282",
-  "https://alquds.com/ar/posts/533283"
+  "https://alquds.com/ar/posts/533283",
+  "https://alquds.com/ar/posts/533286"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797020631",
