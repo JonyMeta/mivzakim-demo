@@ -2541,7 +2541,8 @@
   "https://www.ynet.co.il/news/article/sja2for11mg",
   "https://www.ynet.co.il/news/article/hyiy7uczqe",
   "https://www.ynet.co.il/news/article/b1oieorbxl",
-  "https://www.ynet.co.il/news/article/ry118h00011xl"
+  "https://www.ynet.co.il/news/article/ry118h00011xl",
+  "https://www.ynet.co.il/news/article/hy2hhpaw7l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -6550,7 +6551,8 @@
   "1402887",
   "1402891",
   "1402893",
-  "1402899"
+  "1402899",
+  "1402904"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10540,15 +10542,6 @@
   "https://www.haaretz.co.il/food/soups/2026-12-27/ty-article-recipe/000001a2-b68a-df37-aff6-bfba0d320000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/22057263",
-  "https://www.israelhayom.co.il/news/politics/article/22057321",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22057391",
-  "https://www.israelhayom.co.il/news/crime/article/22048247",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22057359",
-  "https://www.israelhayom.co.il/forreal/localy/article/22056727",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22057317",
-  "https://www.israelhayom.co.il/news/geopolitics/article/22057451",
-  "https://www.israelhayom.co.il/news/transportation/article/22057425",
   "https://www.israelhayom.co.il/forreal/localy/article/22057529",
   "https://www.israelhayom.co.il/news/politics/article/22057557",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22057613",
@@ -13539,7 +13532,16 @@
   "https://www.israelhayom.co.il/news/politics/article/22149618",
   "https://www.israelhayom.co.il/lifestyle/fashion/article/22149168",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22149311",
-  "https://www.israelhayom.co.il/news/local/article/22149585"
+  "https://www.israelhayom.co.il/news/local/article/22149585",
+  "https://www.israelhayom.co.il/you-may-find-interesting/article/22148073",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22149875",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22149683",
+  "https://www.israelhayom.co.il/food/recommendations/article/22148736",
+  "https://www.israelhayom.co.il/lifestyle/beauty/article/22149854",
+  "https://www.israelhayom.co.il/news/crime/article/22149783",
+  "https://www.israelhayom.co.il/culture/films/article/22149663",
+  "https://www.israelhayom.co.il/lifestyle/beauty/article/22149718",
+  "https://www.israelhayom.co.il/forreal/localy/article/22150061"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -22040,10 +22042,10 @@
   "https://www.wattan.net/ar/news/505298.html",
   "https://www.wattan.net/ar/news/505299.html",
   "https://www.wattan.net/ar/news/505300.html",
-  "https://www.wattan.net/ar/news/505301.html"
+  "https://www.wattan.net/ar/news/505301.html",
+  "https://www.wattan.net/ar/news/505302.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528530",
   "https://alquds.com/ar/posts/528536",
   "https://alquds.com/ar/posts/528537",
   "https://alquds.com/ar/posts/528538",
@@ -25042,7 +25044,8 @@
   "https://alquds.com/ar/posts/533074",
   "https://alquds.com/ar/posts/533075",
   "https://alquds.com/ar/posts/533076",
-  "https://alquds.com/ar/posts/533077"
+  "https://alquds.com/ar/posts/533077",
+  "https://alquds.com/ar/community/5651"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796978738",
@@ -28833,7 +28836,5 @@
   "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/",
   "https://www.washingtonpost.com/world/2026/12/27/refusing-accept-election-defeat-netanyahu-stokes-anti-arab-protests/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
