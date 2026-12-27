@@ -10606,9 +10606,6 @@
   "https://www.haaretz.co.il/opinions/2026-12-27/ty-article-opinion/.premium/000001a2-b821-dba8-a5f6-bdfb9b4e0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/other/article/22058982",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22059100",
-  "https://www.israelhayom.co.il/forreal/localy/article/22052840",
   "https://www.israelhayom.co.il/culture/tv/article/22052445",
   "https://www.israelhayom.co.il/news/law/article/22059006",
   "https://www.israelhayom.co.il/news/politics/article/22053490",
@@ -13605,7 +13602,10 @@
   "https://www.israelhayom.co.il/news/world-news/other/article/22151388",
   "https://www.israelhayom.co.il/news/world-news/other/article/22152219",
   "https://www.israelhayom.co.il/business/article/22152572",
-  "https://www.israelhayom.co.il/travel/travel-abroad/article/22150938"
+  "https://www.israelhayom.co.il/travel/travel-abroad/article/22150938",
+  "https://www.israelhayom.co.il/news/politics/article/22152756",
+  "https://www.israelhayom.co.il/news/law/article/22152857",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22152889"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15751,7 +15751,8 @@
   "1001569133",
   "1001569125",
   "1001569146",
-  "1001569147"
+  "1001569147",
+  "1001569104"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -22185,12 +22186,10 @@
   "https://www.wattan.net/ar/news/505313.html",
   "https://www.wattan.net/ar/news/505314.html",
   "https://www.wattan.net/ar/news/505316.html",
-  "https://www.wattan.net/ar/news/505317.html"
+  "https://www.wattan.net/ar/news/505317.html",
+  "https://www.wattan.net/ar/news/505318.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528665",
-  "https://alquds.com/ar/posts/528668",
-  "https://alquds.com/ar/posts/528670",
   "https://alquds.com/ar/posts/528669",
   "https://alquds.com/ar/posts/528671",
   "https://alquds.com/ar/posts/528672",
@@ -25187,7 +25186,10 @@
   "https://alquds.com/ar/posts/533181",
   "https://alquds.com/ar/posts/533183",
   "https://alquds.com/ar/posts/533184",
-  "https://alquds.com/ar/posts/533185"
+  "https://alquds.com/ar/posts/533185",
+  "https://alquds.com/ar/posts/533188",
+  "https://alquds.com/ar/posts/533189",
+  "https://alquds.com/ar/posts/533190"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796994598",
@@ -28985,7 +28987,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/refusing-accept-election-defeat-netanyahu-stokes-anti-arab-protests/",
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
