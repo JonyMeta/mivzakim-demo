@@ -10489,15 +10489,10 @@
   "https://www.haaretz.co.il/gallery/theater/stand-up/2026-12-27/ty-article-review/.premium/000001a2-9f49-dec4-a3a3-9f5910490000",
   "https://www.haaretz.co.il/sport/nba/2026-12-27/ty-article/000001a2-b68c-dba8-a5f6-bfdeb8380000",
   "https://www.haaretz.co.il/news/politics/2026-12-27/ty-article/000001a2-b65a-df37-aff6-bffaebfc0000",
-  "https://www.haaretz.co.il/food/recipes/2026-12-27/ty-article-recipe/000001a2-a2f3-da8c-a9e3-faff455f0000"
+  "https://www.haaretz.co.il/food/recipes/2026-12-27/ty-article-recipe/000001a2-a2f3-da8c-a9e3-faff455f0000",
+  "https://www.haaretz.co.il/opinions/2026-12-27/ty-article-opinion/.premium/000001a2-b649-df37-aff6-bffb1ae00000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/law/article/22055675",
-  "https://www.israelhayom.co.il/tech/tech-news/article/22054794",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22055279",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22048292",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22055623",
-  "https://www.israelhayom.co.il/news/law/article/22055611",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22054591",
   "https://www.israelhayom.co.il/culture/tv/article/22055712",
   "https://www.israelhayom.co.il/business/consumers/article/22056074",
@@ -13491,7 +13486,13 @@
   "https://www.israelhayom.co.il/forreal/localy/article/22147749",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22147942",
   "https://www.israelhayom.co.il/forreal/global/article/22147935",
-  "https://www.israelhayom.co.il/news/politics/article/22148114"
+  "https://www.israelhayom.co.il/news/politics/article/22148114",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22148224",
+  "https://www.israelhayom.co.il/culture/music/article/22148008",
+  "https://www.israelhayom.co.il/news/defense/article/22148040",
+  "https://www.israelhayom.co.il/forreal/localy/article/22147470",
+  "https://www.israelhayom.co.il/business/article/22148323",
+  "https://www.israelhayom.co.il/culture/tv/article/22148108"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17369,7 +17370,8 @@
   "https://www.calcalist.co.il/local_news/article/r1tzthabqe",
   "https://www.calcalist.co.il/local_news/article/rk2vfrabxe",
   "https://www.calcalist.co.il/market/article/s1umhra11ml",
-  "https://www.calcalist.co.il/style/article/bjztabc11mg"
+  "https://www.calcalist.co.il/style/article/bjztabc11mg",
+  "https://www.calcalist.co.il/local_news/article/r1kkpl011ql"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -18784,7 +18786,8 @@
   "2026-12-27 10:09 איזנקוט על האלימות בהפגנות: \"נהיה חסרי סבלנות, נדרשת אחריות ממנהיגים מכל הצדדים\"",
   "2026-12-27 10:41 דיווחים: חיל האוויר ביצע 15 תקיפות ברכס א-שערה שבבקעת הלבנון",
   "2026-12-27 10:59 ח\"כ סגלוביץ': \"אין עדיין הסכם לצירוף רע\"מ לממשלה; לא אתפטר מהכנסת כדי להיות שר\"",
-  "2026-12-27 11:28 הממשלה אישרה הקמת ועדת שרים למאבק ביוקר המחיה"
+  "2026-12-27 11:28 הממשלה אישרה הקמת ועדת שרים למאבק ביוקר המחיה",
+  "2026-12-27 10:59 ח\"כ סגלוביץ: \"אין עדיין הסכם לצירוף רע\"ם לממשלה; לא אתפטר מהכנסת כדי להיות שר\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -21949,8 +21952,6 @@
   "https://www.wattan.net/ar/news/505290.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528464",
-  "https://alquds.com/ar/posts/528465",
   "https://alquds.com/ar/posts/528466",
   "https://alquds.com/ar/posts/528467",
   "https://alquds.com/ar/posts/528470",
@@ -24948,7 +24949,9 @@
   "https://alquds.com/ar/posts/533023",
   "https://alquds.com/ar/posts/533024",
   "https://alquds.com/ar/posts/533026",
-  "https://alquds.com/ar/posts/533025"
+  "https://alquds.com/ar/posts/533025",
+  "https://alquds.com/ar/posts/533027",
+  "https://alquds.com/ar/posts/533028"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796966257",
