@@ -4508,7 +4508,8 @@
   "https://www.timesofisrael.com/liveblog_entry/mohammad-once-again-tops-list-of-most-popular-boys-names-in-israel-in-2026/",
   "https://www.timesofisrael.com/liveblog_entry/iran-condemns-israels-killing-of-hezbollah-commander-as-terrorist-act/",
   "https://www.timesofisrael.com/liveblog_entry/raams-segalovitz-says-partys-entry-into-government-the-real-answer-to-anti-arab-incitement/",
-  "https://www.timesofisrael.com/liveblog_entry/cabinet-extends-reservist-call-up-order-until-february-pm-this-is-last-time-ill-approve-it-this-way/"
+  "https://www.timesofisrael.com/liveblog_entry/cabinet-extends-reservist-call-up-order-until-february-pm-this-is-last-time-ill-approve-it-this-way/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-confirms-wave-of-airstrikes-in-eastern-lebanon-targeted-hezbollah-sites/"
  ],
  "maariv": [
   "1393456",
@@ -6558,7 +6559,9 @@
   "1402899",
   "1402904",
   "1402910",
-  "1402917"
+  "1402917",
+  "1402918",
+  "1402920"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -15672,7 +15675,8 @@
   "1001569070",
   "1001569079",
   "1001568926",
-  "1001568946"
+  "1001568946",
+  "1001569087"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -17462,7 +17466,8 @@
   "https://www.calcalist.co.il/world_news/article/byuys00aw7x",
   "https://www.calcalist.co.il/article/bkuxek011qe",
   "https://www.calcalistech.com/ctechnews/article/iwqqgvt08",
-  "https://www.calcalist.co.il/local_news/article/rkt4gfcwqg"
+  "https://www.calcalist.co.il/local_news/article/rkt4gfcwqg",
+  "https://www.calcalist.co.il/local_news/article/hk6g00y0zme"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -18885,7 +18890,8 @@
   "2026-12-27 13:30 נדחה ערעורו של הסטודנט שנמצא במעצר מנהלי: \"לקח חלק בפעילות שמסכנת את ביטחון המדינה\"",
   "2026-12-27 13:40 רוכב אופנוע במצב קשה ונהגת רכב נפצעה בינוני בתאונת דרכים סמוך לירושלים",
   "2026-12-27 14:15 8 שנות מאסר נוספות לאסיר מפרשת הסרסור בסוהרות בכלא גלבוע, שכבר מרצה מאסר עולם",
-  "2026-12-27 14:20 נקבע מותו של רוכב האופנוע שנפצע בתאונה בסמוך לירושלים"
+  "2026-12-27 14:20 נקבע מותו של רוכב האופנוע שנפצע בתאונה בסמוך לירושלים",
+  "2026-12-27 14:46 נגיד בנק ישראל אמיר ירון הודיע על סיום תפקידו"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -25073,7 +25079,6 @@
   "https://alquds.com/ar/posts/533089"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796979681",
   "https://www.aljazeera.net/?t=1796984027",
   "https://www.aljazeera.net/?t=1796986841",
   "https://www.aljazeera.net/?t=1796979852",
@@ -28072,7 +28077,8 @@
   "https://www.aljazeera.net/?t=1798361426",
   "https://www.aljazeera.net/?t=1798344115",
   "https://www.aljazeera.net/?t=1798370156",
-  "https://www.aljazeera.net/?t=1798366074"
+  "https://www.aljazeera.net/?t=1798366074",
+  "https://www.aljazeera.net/?t=1798371159"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
