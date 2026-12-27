@@ -14474,7 +14474,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919444",
   "https://www.jpost.com/israel-news/crime-in-israel/article-919454",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919464",
-  "https://www.jpost.com/israel-news/defense-news/article-919466"
+  "https://www.jpost.com/israel-news/defense-news/article-919466",
+  "https://www.jpost.com/israel-news/article-919450"
  ],
  "globes": [
   "1001565252",
@@ -17376,7 +17377,7 @@
   "https://www.calcalist.co.il/local_news/article/r1kkpl011ql",
   "https://www.calcalist.co.il/local_news/article/h10mu8cz7e"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -20023,7 +20024,8 @@
   "https://www.sadanews.ps/articles/365317.html",
   "https://www.sadanews.ps/news/365324.html",
   "https://www.sadanews.ps/news/365328.html",
-  "https://www.sadanews.ps/news/365336.html"
+  "https://www.sadanews.ps/news/365336.html",
+  "https://www.sadanews.ps/news/365340.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -21957,7 +21959,6 @@
   "https://www.wattan.net/ar/news/505294.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528466",
   "https://alquds.com/ar/posts/528467",
   "https://alquds.com/ar/posts/528470",
   "https://alquds.com/ar/posts/528471",
@@ -24956,7 +24957,8 @@
   "https://alquds.com/ar/posts/533026",
   "https://alquds.com/ar/posts/533025",
   "https://alquds.com/ar/posts/533027",
-  "https://alquds.com/ar/posts/533028"
+  "https://alquds.com/ar/posts/533028",
+  "https://alquds.com/ar/posts/533030"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796966109",
