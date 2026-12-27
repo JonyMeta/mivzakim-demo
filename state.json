@@ -4504,7 +4504,8 @@
   "https://www.timesofisrael.com/liveblog_entry/herzog-speaks-with-arab-and-druze-bus-drivers-attacked-in-riots-condemns-ugly-wave-of-violence/",
   "https://www.timesofisrael.com/liveblog_entry/high-court-rejects-appeal-against-administrative-detention-of-palestinian-hebrew-university-student/",
   "https://www.timesofisrael.com/liveblog_entry/mohammad-once-again-tops-list-of-most-popular-boys-names-in-israel-in-2026/",
-  "https://www.timesofisrael.com/liveblog_entry/iran-condemns-israels-killing-of-hezbollah-commander-as-terrorist-act/"
+  "https://www.timesofisrael.com/liveblog_entry/iran-condemns-israels-killing-of-hezbollah-commander-as-terrorist-act/",
+  "https://www.timesofisrael.com/liveblog_entry/raams-segalovitz-says-partys-entry-into-government-the-real-answer-to-anti-arab-incitement/"
  ],
  "maariv": [
   "1393456",
@@ -10544,13 +10545,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-27/ty-article/000001a2-b6bf-da8c-a9e3-feff3c700000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/localy/article/22057529",
-  "https://www.israelhayom.co.il/news/politics/article/22057557",
-  "https://www.israelhayom.co.il/lifestyle/relationship/article/22057613",
-  "https://www.israelhayom.co.il/news/politics/article/22057626",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22057546",
-  "https://www.israelhayom.co.il/sport/other-sports/article/22057639",
-  "https://www.israelhayom.co.il/travel/aviation/article/22057780",
   "https://www.israelhayom.co.il/forreal/15_minutes/article/22057667",
   "https://www.israelhayom.co.il/opinions/article/22057809",
   "https://www.israelhayom.co.il/opinions/article/22057873",
@@ -13543,7 +13537,14 @@
   "https://www.israelhayom.co.il/news/crime/article/22149783",
   "https://www.israelhayom.co.il/culture/films/article/22149663",
   "https://www.israelhayom.co.il/lifestyle/beauty/article/22149718",
-  "https://www.israelhayom.co.il/forreal/localy/article/22150061"
+  "https://www.israelhayom.co.il/forreal/localy/article/22150061",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22149823",
+  "https://www.israelhayom.co.il/sport/other-sports/article/22150037",
+  "https://www.israelhayom.co.il/news/law/article/22150225",
+  "https://www.israelhayom.co.il/news/local/article/22149605",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22149799",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22150212",
+  "https://www.israelhayom.co.il/news/local/article/22149888"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17454,7 +17455,7 @@
   "https://www.calcalist.co.il/article/hj5gp00rzqe",
   "https://www.calcalist.co.il/world_news/article/byuys00aw7x"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -18873,7 +18874,8 @@
   "2026-12-27 12:29 נשיאת העליון בדימוס ביניש: \"האלימות של כהנא בקדמת הבמה, זו סכנה קיומית לחברה בישראל\"",
   "2026-12-27 12:53 הוגש כתב אישום נגד בן 17 מהמרכז בגין ריגול",
   "2026-12-27 13:30 נדחה ערעורו של הסטודנט שנמצא במעצר מנהלי: \"לקח חלק בפעילות שמסכנת את ביטחון המדינה\"",
-  "2026-12-27 13:40 רוכב אופנוע במצב קשה ונהגת רכב נפצעה בינוני בתאונת דרכים סמוך לירושלים"
+  "2026-12-27 13:40 רוכב אופנוע במצב קשה ונהגת רכב נפצעה בינוני בתאונת דרכים סמוך לירושלים",
+  "2026-12-27 14:15 8 שנות מאסר נוספות לאסיר מפרשת הסרסור בסוהרות בכלא גלבוע, שכבר מרצה מאסר עולם"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -20112,7 +20114,8 @@
   "https://www.sadanews.ps/news/365348.html",
   "https://www.sadanews.ps/business/365352.html",
   "https://www.sadanews.ps/news/365360.html",
-  "https://www.sadanews.ps/business/365364.html"
+  "https://www.sadanews.ps/business/365364.html",
+  "https://www.sadanews.ps/business/365368.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -22052,10 +22055,10 @@
   "https://www.wattan.net/ar/news/505301.html",
   "https://www.wattan.net/ar/news/505302.html",
   "https://www.wattan.net/ar/news/505303.html",
-  "https://www.wattan.net/ar/news/505304.html"
+  "https://www.wattan.net/ar/news/505304.html",
+  "https://www.wattan.net/ar/news/505305.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528539",
   "https://alquds.com/ar/posts/528540",
   "https://alquds.com/ar/community/5351",
   "https://alquds.com/ar/posts/528541",
@@ -25054,14 +25057,10 @@
   "https://alquds.com/ar/community/5651",
   "https://alquds.com/ar/posts/533081",
   "https://alquds.com/ar/posts/533082",
-  "https://alquds.com/ar/posts/533083"
+  "https://alquds.com/ar/posts/533083",
+  "https://alquds.com/ar/community/5652"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796978108",
-  "https://www.aljazeera.net/?t=1796978339",
-  "https://www.aljazeera.net/?t=1796974295",
-  "https://www.aljazeera.net/?t=1796984351",
-  "https://www.aljazeera.net/?t=1796985949",
   "https://www.aljazeera.net/?t=1796980596",
   "https://www.aljazeera.net/?t=1796979681",
   "https://www.aljazeera.net/?t=1796984027",
@@ -28056,7 +28055,12 @@
   "https://www.aljazeera.net/?t=1798323627",
   "https://www.aljazeera.net/?t=1798371162",
   "https://www.aljazeera.net/?t=1798351030",
-  "https://www.aljazeera.net/?t=1798371866"
+  "https://www.aljazeera.net/?t=1798371866",
+  "https://www.aljazeera.net/?t=1798358636",
+  "https://www.aljazeera.net/?t=1798366182",
+  "https://www.aljazeera.net/?t=1798361426",
+  "https://www.aljazeera.net/?t=1798344115",
+  "https://www.aljazeera.net/?t=1798370156"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -28343,7 +28347,8 @@
   "https://www.iranintl.com/en/202612269371",
   "https://www.iranintl.com/en/202612273705",
   "https://www.iranintl.com/en/202612275000",
-  "https://www.iranintl.com/en/202612279073"
+  "https://www.iranintl.com/en/202612279073",
+  "https://www.iranintl.com/en/202612272712"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
