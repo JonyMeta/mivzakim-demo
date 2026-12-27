@@ -2534,7 +2534,9 @@
   "https://www.ynet.co.il/news/article/s1mczv0z7l",
   "https://www.ynet.co.il/news/article/b1ufvwr11ml",
   "https://www.ynet.co.il/news/article/b10019drbxx",
-  "https://www.ynet.co.il/news/article/hkq1idrbme"
+  "https://www.ynet.co.il/news/article/hkq1idrbme",
+  "https://www.ynet.co.il/news/article/rkq115u0wmx",
+  "https://www.ynet.co.il/news/article/b1yxyoawqx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -15627,7 +15629,8 @@
   "1001569066",
   "1001529090",
   "1001569067",
-  "1001569069"
+  "1001569069",
+  "1001569073"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -21998,8 +22001,6 @@
   "https://www.wattan.net/ar/news/505299.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528490",
-  "https://alquds.com/ar/community/5350",
   "https://alquds.com/ar/posts/528491",
   "https://alquds.com/ar/posts/528492",
   "https://alquds.com/ar/posts/528493",
@@ -24997,13 +24998,11 @@
   "https://alquds.com/ar/posts/533048",
   "https://alquds.com/ar/community/5650",
   "https://alquds.com/ar/posts/533049",
-  "https://alquds.com/ar/posts/533050"
+  "https://alquds.com/ar/posts/533050",
+  "https://alquds.com/ar/posts/533051",
+  "https://alquds.com/ar/posts/533052"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796975501",
-  "https://www.aljazeera.net/?t=1796801824",
-  "https://www.aljazeera.net/?t=1796977056",
-  "https://www.aljazeera.net/?t=1796977392",
   "https://www.aljazeera.net/?t=1796973156",
   "https://www.aljazeera.net/?t=1796948931",
   "https://www.aljazeera.net/?t=1796976613",
@@ -27999,7 +27998,11 @@
   "https://www.aljazeera.net/?t=1798319411",
   "https://www.aljazeera.net/?t=1798362346",
   "https://www.aljazeera.net/?t=1798306529",
-  "https://www.aljazeera.net/?t=1798361974"
+  "https://www.aljazeera.net/?t=1798361974",
+  "https://www.aljazeera.net/?t=1798364630",
+  "https://www.aljazeera.net/?t=1797930554",
+  "https://www.aljazeera.net/?t=1798364783",
+  "https://www.aljazeera.net/?t=1798307688"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -28786,5 +28789,7 @@
   "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/",
   "https://www.washingtonpost.com/world/2026/12/27/refusing-accept-election-defeat-netanyahu-stokes-anti-arab-protests/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
