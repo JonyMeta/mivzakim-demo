@@ -15540,7 +15540,8 @@
   "1001568503",
   "1001569045",
   "1001569047",
-  "1001569046"
+  "1001569046",
+  "1001569052"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -19936,7 +19937,8 @@
   "https://www.sadanews.ps/news/365251.html",
   "https://www.sadanews.ps/news/365255.html",
   "https://www.sadanews.ps/news/365259.html",
-  "https://www.sadanews.ps/news/365263.html"
+  "https://www.sadanews.ps/news/365263.html",
+  "https://www.sadanews.ps/news/365267.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -24861,7 +24863,6 @@
   "https://alquds.com/ar/posts/532970"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796938160",
   "https://www.aljazeera.net/?t=1796939625",
   "https://www.aljazeera.net/?t=1796824248",
   "https://www.aljazeera.net/?t=1796942925",
@@ -27860,7 +27861,8 @@
   "https://www.aljazeera.net/?t=1798346234",
   "https://www.aljazeera.net/?t=1798351203",
   "https://www.aljazeera.net/?t=1798299505",
-  "https://www.aljazeera.net/?t=1798349765"
+  "https://www.aljazeera.net/?t=1798349765",
+  "https://www.aljazeera.net/?t=1798353204"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -28645,5 +28647,8 @@
   "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/",
   "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
