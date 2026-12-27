@@ -6482,7 +6482,8 @@
   "1402764",
   "1402769",
   "1402770",
-  "1402777"
+  "1402777",
+  "1402780"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10445,7 +10446,8 @@
   "https://www.haaretz.co.il/blogs/photoblog/2026-12-27/ty-article-magazine/000001a2-a724-dba8-a5f6-affe8e050000",
   "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-27/ty-article-review/.premium/000001a2-b2fc-dec4-a3a3-bffd045c0000",
   "https://www.haaretz.co.il/news/law/2026-12-27/ty-article/000001a2-b618-da8c-a9e3-fefef8020000",
-  "https://www.haaretz.co.il/gallery/cinema/2026-12-27/ty-article/.premium/000001a2-b619-dec4-a3a3-bf19db6d0000"
+  "https://www.haaretz.co.il/gallery/cinema/2026-12-27/ty-article/.premium/000001a2-b619-dec4-a3a3-bf19db6d0000",
+  "https://www.haaretz.co.il/news/politi/2026-12-27/ty-article-magazine/.premium/000001a2-b418-da91-afeb-fc9f60f60000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/forreal/localy/article/22054537",
@@ -18716,7 +18718,8 @@
   "2026-12-27 07:28 השר אלעזר שטרן: \"אם האלימות בהפגנות נמשכת, אז הטיפול כנראה לא מספק\"",
   "2026-12-27 08:17 חשד לרצח: גבר כבן 30 נורה למוות בירושלים",
   "2026-12-27 08:19 חשד לרצח: גבר כבן 30 נורה למוות בירושלים",
-  "2026-12-27 08:46 צה\"ל פרסם הודעת פינוי לתושבי כפר בלבנון - כ-4 חודשים לאחר ההודעה האחרונה"
+  "2026-12-27 08:46 צה\"ל פרסם הודעת פינוי לתושבי כפר בלבנון - כ-4 חודשים לאחר ההודעה האחרונה",
+  "2026-12-27 09:10 ההפגנות נגד הממשלה: הוגש כתב אישום ראשון נגד מפגין שתקף שוטר בנתניה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -21858,11 +21861,11 @@
   "https://www.wattan.net/ar/news/505275.html",
   "https://www.wattan.net/ar/news/505276.html",
   "https://www.wattan.net/ar/news/505277.html",
-  "https://www.wattan.net/ar/news/505278.html"
+  "https://www.wattan.net/ar/news/505278.html",
+  "https://www.wattan.net/ar/news/505280.html",
+  "https://www.wattan.net/ar/news/505281.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528417",
-  "https://alquds.com/ar/community/5346",
   "https://alquds.com/ar/posts/528418",
   "https://alquds.com/ar/posts/528420",
   "https://alquds.com/ar/posts/528421",
@@ -24860,7 +24863,9 @@
   "https://alquds.com/ar/posts/532964",
   "https://alquds.com/ar/posts/532963",
   "https://alquds.com/ar/posts/532969",
-  "https://alquds.com/ar/posts/532970"
+  "https://alquds.com/ar/posts/532970",
+  "https://alquds.com/ar/community/5648",
+  "https://alquds.com/ar/posts/532973"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796939625",
@@ -28647,8 +28652,5 @@
   "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/",
   "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
