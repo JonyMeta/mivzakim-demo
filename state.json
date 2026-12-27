@@ -6522,7 +6522,8 @@
   "1402833",
   "1402836",
   "1402841",
-  "1402858"
+  "1402858",
+  "1402860"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10498,13 +10499,10 @@
   "https://www.haaretz.co.il/food/recipes/2026-12-27/ty-article-recipe/000001a2-a2f3-da8c-a9e3-faff455f0000",
   "https://www.haaretz.co.il/opinions/2026-12-27/ty-article-opinion/.premium/000001a2-b649-df37-aff6-bffb1ae00000",
   "https://www.haaretz.co.il/sport/israel-soccer/2026-12-27/ty-article/000001a2-b6cf-dba8-a5f6-bfdf93320000",
-  "https://www.haaretz.co.il/news/law/2026-12-27/ty-article/000001a2-b6c8-dcd0-adbf-bedd35530000"
+  "https://www.haaretz.co.il/news/law/2026-12-27/ty-article/000001a2-b6c8-dcd0-adbf-bedd35530000",
+  "https://www.haaretz.co.il/science/space/2026-12-27/ty-article-magazine/.premium/000001a2-b6ae-de81-a5e2-b7af53b70000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22056105",
-  "https://www.israelhayom.co.il/news/local/article/22056073",
-  "https://www.israelhayom.co.il/food/recommendations/article/22054499",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22055998",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22056236",
   "https://www.israelhayom.co.il/lifestyle/design/article/22054007",
   "https://www.israelhayom.co.il/news/law/article/22056272",
@@ -13500,7 +13498,11 @@
   "https://www.israelhayom.co.il/business/article/22148438",
   "https://www.israelhayom.co.il/forreal/localy/article/22148441",
   "https://www.israelhayom.co.il/news/defense/article/22147848",
-  "https://www.israelhayom.co.il/news/law/article/22147751"
+  "https://www.israelhayom.co.il/news/law/article/22147751",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22148665",
+  "https://www.israelhayom.co.il/food/food-news/article/22148214",
+  "https://www.israelhayom.co.il/lifestyle/the-british-family/article/22148575",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22148193"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -20039,7 +20041,8 @@
   "https://www.sadanews.ps/news/365324.html",
   "https://www.sadanews.ps/news/365328.html",
   "https://www.sadanews.ps/news/365336.html",
-  "https://www.sadanews.ps/news/365340.html"
+  "https://www.sadanews.ps/news/365340.html",
+  "https://www.sadanews.ps/news/365344.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -21975,8 +21978,6 @@
   "https://www.wattan.net/ar/news/505296.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528476",
-  "https://alquds.com/ar/posts/528477",
   "https://alquds.com/ar/posts/528479",
   "https://alquds.com/ar/posts/528480",
   "https://alquds.com/ar/posts/528481",
@@ -24974,7 +24975,9 @@
   "https://alquds.com/ar/posts/533036",
   "https://alquds.com/ar/posts/533038",
   "https://alquds.com/ar/posts/533037",
-  "https://alquds.com/ar/posts/533039"
+  "https://alquds.com/ar/posts/533039",
+  "https://alquds.com/ar/posts/533040",
+  "https://alquds.com/ar/posts/533041"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796942156",
@@ -28763,7 +28766,5 @@
   "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/",
   "https://www.washingtonpost.com/world/2026/12/27/refusing-accept-election-defeat-netanyahu-stokes-anti-arab-protests/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
