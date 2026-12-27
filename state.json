@@ -10646,7 +10646,6 @@
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-27/ty-article/000001a2-b8a6-dcd0-adbf-bcb732580000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/books/article/22059934",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22059820",
   "https://www.israelhayom.co.il/forreal/localy/article/22059794",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22059897",
@@ -13645,7 +13644,8 @@
   "https://www.israelhayom.co.il/news/crime/article/22153451",
   "https://www.israelhayom.co.il/forreal/localy/article/22151890",
   "https://www.israelhayom.co.il/culture/radio/article/22153573",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22153418"
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22153418",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22153789"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -19053,7 +19053,8 @@
   "2026-12-27 19:37 שני החשודים בתקיפת נהג האוטובוס במודיעין עילית - נעצרו באילת",
   "2026-12-27 20:11 לאחר חיסול רמטכ\"ל חיזבאללה: בארגון שומרים על עמימות - וממתינים להחלטה בטהראן",
   "2026-12-27 20:13 השר יאיר גולן צפוי להגדיר את האלימות נגד ערבים כ\"טרור יהודי\"",
-  "2026-12-27 20:52 במוצב בגבול סוריה: מפקד פיקוד הצפון נפגש עם מפקדת אונדו\"ף - והתנצל על תקרית הירי בשוגג"
+  "2026-12-27 20:52 במוצב בגבול סוריה: מפקד פיקוד הצפון נפגש עם מפקדת אונדו\"ף - והתנצל על תקרית הירי בשוגג",
+  "2026-12-27 20:49 נציג המשטרה הצבאית על הימנעות ממעצר עריקים חרדים: \"בסוף צה\"ל מקבל פקודות מ...\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -22277,9 +22278,6 @@
   "https://www.wattan.net/ar/news/505336.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528720",
-  "https://alquds.com/ar/posts/528721",
-  "https://alquds.com/ar/posts/528723",
   "https://alquds.com/ar/posts/528724",
   "https://alquds.com/ar/posts/528725",
   "https://alquds.com/ar/posts/528728",
@@ -25276,14 +25274,12 @@
   "https://alquds.com/ar/posts/533223",
   "https://alquds.com/ar/community/5658",
   "https://alquds.com/ar/posts/533224",
-  "https://alquds.com/ar/posts/533225"
+  "https://alquds.com/ar/posts/533225",
+  "https://alquds.com/ar/posts/533232",
+  "https://alquds.com/ar/posts/533233",
+  "https://alquds.com/ar/posts/533234"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797006746",
-  "https://www.aljazeera.net/?t=1797009315",
-  "https://www.aljazeera.net/?t=1797006512",
-  "https://www.aljazeera.net/?t=1797001280",
-  "https://www.aljazeera.net/?t=1796064312",
   "https://www.aljazeera.net/?t=1797004312",
   "https://www.aljazeera.net/?t=1796991806",
   "https://www.aljazeera.net/?t=1797010221",
@@ -28278,7 +28274,12 @@
   "https://www.aljazeera.net/?t=1798388657",
   "https://www.aljazeera.net/?t=1798327382",
   "https://www.aljazeera.net/?t=1798391702",
-  "https://www.aljazeera.net/?t=1798372382"
+  "https://www.aljazeera.net/?t=1798372382",
+  "https://www.aljazeera.net/?t=1798296372",
+  "https://www.aljazeera.net/?t=1798395376",
+  "https://www.aljazeera.net/?t=1798392194",
+  "https://www.aljazeera.net/?t=1798389342",
+  "https://www.aljazeera.net/?t=1798395970"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -29073,9 +29074,8 @@
   "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/",
   "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/",
   "https://www.washingtonpost.com/world/2026/12/27/refusing-accept-election-defeat-netanyahu-stokes-anti-arab-protests/",
-  "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/"
+  "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
+  "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
