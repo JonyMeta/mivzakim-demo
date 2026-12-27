@@ -6640,7 +6640,8 @@
   "1403021",
   "1403026",
   "1403038",
-  "1403052"
+  "1403052",
+  "1403061"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10660,11 +10661,10 @@
   "https://www.haaretz.co.il/news/world/america/2026-12-27/ty-article/.premium/000001a2-b8f2-def3-a5e7-f8f751150000",
   "https://www.haaretz.co.il/news/education/2026-12-27/ty-article/.premium/000001a2-b8f3-dcd0-adbf-bcf76f5f0000",
   "https://www.haaretz.co.il/sport/israel-soccer/2026-12-27/ty-article/000001a2-b8d9-da91-afeb-f8df082a0000",
-  "https://www.haaretz.co.il/news/politi/2026-12-27/ty-article/.premium/000001a2-b8df-dcd0-adbf-bcdfa4c00000"
+  "https://www.haaretz.co.il/news/politi/2026-12-27/ty-article/.premium/000001a2-b8df-dcd0-adbf-bcdfa4c00000",
+  "https://www.haaretz.co.il/sport/basketball/2026-12-27/ty-article/000001a2-b929-da8c-a9e3-fbff0ce90000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22060215",
-  "https://www.israelhayom.co.il/news/politics/article/22060332",
   "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22060379",
   "https://www.israelhayom.co.il/culture/music/article/22059548",
   "https://www.israelhayom.co.il/food/food-news/article/22060359",
@@ -13662,7 +13662,9 @@
   "https://www.israelhayom.co.il/news/politics/article/22153998",
   "https://www.israelhayom.co.il/opinions/article/22154042",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22153691",
-  "https://www.israelhayom.co.il/news/law/article/22154054"
+  "https://www.israelhayom.co.il/news/law/article/22154054",
+  "https://www.israelhayom.co.il/news/crime/article/22154044",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22154060"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
