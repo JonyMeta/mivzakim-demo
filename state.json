@@ -22157,7 +22157,6 @@
   "https://www.wattan.net/ar/news/505314.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528650",
   "https://alquds.com/ar/posts/528651",
   "https://alquds.com/ar/posts/528652",
   "https://alquds.com/ar/posts/528653",
@@ -25156,12 +25155,10 @@
   "https://alquds.com/ar/posts/533163",
   "https://alquds.com/ar/posts/533164",
   "https://alquds.com/ar/posts/533166",
-  "https://alquds.com/ar/posts/533168"
+  "https://alquds.com/ar/posts/533168",
+  "https://alquds.com/ar/posts/533169"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796995583",
-  "https://www.aljazeera.net/?t=1796979131",
-  "https://www.aljazeera.net/?t=1796992597",
   "https://www.aljazeera.net/?t=1796981830",
   "https://www.aljazeera.net/?t=1796990279",
   "https://www.aljazeera.net/?t=1796989343",
@@ -28158,7 +28155,10 @@
   "https://www.aljazeera.net/?t=1798377588",
   "https://www.aljazeera.net/?t=1798375135",
   "https://www.aljazeera.net/?t=1798378579",
-  "https://www.aljazeera.net/?t=1798377002"
+  "https://www.aljazeera.net/?t=1798377002",
+  "https://www.aljazeera.net/?t=1798374188",
+  "https://www.aljazeera.net/?t=1798374491",
+  "https://www.aljazeera.net/?t=1798369724"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -28951,7 +28951,6 @@
   "https://www.washingtonpost.com/world/2026/12/27/refusing-accept-election-defeat-netanyahu-stokes-anti-arab-protests/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2
  }
 }
