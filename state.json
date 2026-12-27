@@ -2523,7 +2523,9 @@
   "https://www.ynet.co.il/news/article/hk301sabxe",
   "https://www.ynet.co.il/news/article/bytiebczxg",
   "https://www.ynet.co.il/news/article/hjwegrab7l",
-  "https://www.ynet.co.il/news/article/b1d8fv0z7x"
+  "https://www.ynet.co.il/news/article/b1d8fv0z7x",
+  "https://www.ynet.co.il/news/article/hycnns011mg",
+  "https://www.ynet.co.il/news/article/rknsabazqg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -17347,7 +17349,8 @@
   "https://www.calcalistech.com/ctechnews/article/g50bfy2qy",
   "https://www.calcalist.co.il/local_news/car/article/hjgi8hr11mg",
   "https://www.calcalist.co.il/local_news/article/r1tzthabqe",
-  "https://www.calcalist.co.il/local_news/article/rk2vfrabxe"
+  "https://www.calcalist.co.il/local_news/article/rk2vfrabxe",
+  "https://www.calcalist.co.il/market/article/s1umhra11ml"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -28708,5 +28711,7 @@
   "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/",
   "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
