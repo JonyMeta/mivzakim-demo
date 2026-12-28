@@ -4712,7 +4712,8 @@
   "https://www.timesofisrael.com/liveblog_entry/palestinian-death-toll-since-start-of-gaza-war-has-reached-75000-hamas-run-health-ministry-says/",
   "https://www.timesofisrael.com/liveblog_entry/police-detain-peace-now-staff-for-entering-pa-run-area-fail-to-detain-settler-extremists-in-same-dwelling/",
   "https://www.timesofisrael.com/liveblog_entry/idf-investigating-west-bank-tunnel-its-said-to-have-existed-for-decades-pose-no-threat/",
-  "https://www.timesofisrael.com/liveblog_entry/itamar-ben-gvir-to-chair-knesset-committee-on-childrens-rights/"
+  "https://www.timesofisrael.com/liveblog_entry/itamar-ben-gvir-to-chair-knesset-committee-on-childrens-rights/",
+  "https://www.timesofisrael.com/liveblog_entry/ministers-accuse-shin-bet-of-being-naive-about-riots-to-avoid-enforcement-report/"
  ],
  "maariv": [
   "1393456",
@@ -18102,7 +18103,8 @@
   "https://www.calcalist.co.il/style/article/b19xrglm7e",
   "https://www.calcalistech.com/ctechnews/article/hjjvjmlg7e",
   "https://www.calcalist.co.il/shopping/article/hkilnflfqg",
-  "https://www.calcalist.co.il/world_news/article/s1u00ngggqe"
+  "https://www.calcalist.co.il/world_news/article/s1u00ngggqe",
+  "https://www.calcalist.co.il/local_news/article/bkfquzlzqe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -25969,13 +25971,6 @@
   "https://alquds.com/ar/posts/533698"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796455313",
-  "https://www.aljazeera.net/?t=1797091165",
-  "https://www.aljazeera.net/?t=1797077162",
-  "https://www.aljazeera.net/?t=1797097181",
-  "https://www.aljazeera.net/?t=1797079050",
-  "https://www.aljazeera.net/?t=1797092377",
-  "https://www.aljazeera.net/?t=1797093441",
   "https://www.aljazeera.net/?t=1797092763",
   "https://www.aljazeera.net/?t=1797091432",
   "https://www.aljazeera.net/?t=1797096535",
@@ -28968,7 +28963,14 @@
   "https://www.aljazeera.net/?t=1798480668",
   "https://www.aljazeera.net/?t=1798450264",
   "https://www.aljazeera.net/?t=1798476424",
-  "https://www.aljazeera.net/?t=1798462641"
+  "https://www.aljazeera.net/?t=1798462641",
+  "https://www.aljazeera.net/?t=1798475470",
+  "https://www.aljazeera.net/?t=1798480168",
+  "https://www.aljazeera.net/?t=1798476723",
+  "https://www.aljazeera.net/?t=1798477589",
+  "https://www.aljazeera.net/?t=1798475953",
+  "https://www.aljazeera.net/?t=1798382263",
+  "https://www.aljazeera.net/?t=1798394567"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
