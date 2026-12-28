@@ -2608,7 +2608,8 @@
   "https://www.ynet.co.il/news/article/sy7cvd1fmg",
   "https://www.ynet.co.il/news/article/byizvukm7e",
   "https://www.ynet.co.il/news/article/syvz9ojgmx",
-  "https://www.ynet.co.il/news/article/syapo001gxl"
+  "https://www.ynet.co.il/news/article/syapo001gxl",
+  "https://www.ynet.co.il/news/article/rkmmh00km7e"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -6689,7 +6690,9 @@
   "1403094",
   "1403095",
   "1403097",
-  "1403099"
+  "1403099",
+  "1403108",
+  "1403110"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -17751,7 +17754,8 @@
   "https://www.calcalist.co.il/market/article/h1mysykfxe",
   "https://www.calcalist.co.il/market/article/vx8cfujqm",
   "https://www.calcalist.co.il/world_news/article/hybnmu1fqx",
-  "https://www.calcalist.co.il/local_news/car/article/sju008uyfqe"
+  "https://www.calcalist.co.il/local_news/car/article/sju008uyfqe",
+  "https://www.calcalist.co.il/local_news/article/rjod600kf7x"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -25476,8 +25480,6 @@
   "https://alquds.com/ar/posts/533353"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796988798",
-  "https://www.aljazeera.net/?t=1797027786",
   "https://www.aljazeera.net/?t=1797028984",
   "https://www.aljazeera.net/?t=1797031245",
   "https://www.aljazeera.net/?t=1797032634",
@@ -28475,7 +28477,9 @@
   "https://www.aljazeera.net/?t=1798431301",
   "https://www.aljazeera.net/?t=1798396136",
   "https://www.aljazeera.net/?t=1798431617",
-  "https://www.aljazeera.net/?t=1798424000"
+  "https://www.aljazeera.net/?t=1798424000",
+  "https://www.aljazeera.net/?t=1798435601",
+  "https://www.aljazeera.net/?t=1797170203"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -29280,7 +29284,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2
- }
+ "_racha": {}
 }
