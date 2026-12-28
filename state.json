@@ -14952,7 +14952,8 @@
   "https://www.jpost.com/israel-news/article-919599",
   "https://www.jpost.com/israel-news/crime-in-israel/article-919596",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919593",
-  "https://www.jpost.com/israel-news/defense-news/article-919591"
+  "https://www.jpost.com/israel-news/defense-news/article-919591",
+  "https://www.jpost.com/israel-news/defense-news/article-919600"
  ],
  "globes": [
   "1001565252",
@@ -16153,7 +16154,8 @@
   "1001569281",
   "1001569273",
   "1001569285",
-  "1001569315"
+  "1001569315",
+  "1001569267"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -25900,9 +25902,6 @@
   "https://alquds.com/ar/posts/533662"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797084776",
-  "https://www.aljazeera.net/?t=1797009748",
-  "https://www.aljazeera.net/?t=1797086460",
   "https://www.aljazeera.net/?t=1797082395",
   "https://www.aljazeera.net/?t=1797088135",
   "https://www.aljazeera.net/?t=1797067242",
@@ -28899,7 +28898,10 @@
   "https://www.aljazeera.net/?t=1798470529",
   "https://www.aljazeera.net/?t=1798468196",
   "https://www.aljazeera.net/?t=1798463783",
-  "https://www.aljazeera.net/?t=1798460216"
+  "https://www.aljazeera.net/?t=1798460216",
+  "https://www.aljazeera.net/?t=1798468190",
+  "https://www.aljazeera.net/?t=1798466374",
+  "https://www.aljazeera.net/?t=1798470579"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -29715,5 +29717,7 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
