@@ -10727,9 +10727,6 @@
   "https://www.haaretz.co.il/blogs/itamarzohar/2026-12-28/ty-article/000001a2-b29e-dcd0-adbf-be9f22420000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/other/article/22061525",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22062068",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22062246",
   "https://www.israelhayom.co.il/business/article/22062198",
   "https://www.israelhayom.co.il/news/law/article/22061664",
   "https://www.israelhayom.co.il/food/recommendations/article/22062070",
@@ -13726,7 +13723,10 @@
   "https://www.israelhayom.co.il/forreal/localy/article/22152456",
   "https://www.israelhayom.co.il/travel/aviation/article/22132580",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22152155",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22154764"
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22154764",
+  "https://www.israelhayom.co.il/food/food-news/article/22152360",
+  "https://www.israelhayom.co.il/food/recipes/article/22132888",
+  "https://www.israelhayom.co.il/sport/opinions-sport/article/22154804"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -20447,7 +20447,8 @@
   "https://www.sadanews.ps/news/365446.html",
   "https://www.sadanews.ps/news/365450.html",
   "https://www.sadanews.ps/news/365461.html",
-  "https://www.sadanews.ps/news/365465.html"
+  "https://www.sadanews.ps/news/365465.html",
+  "https://www.sadanews.ps/news/365469.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -22440,7 +22441,6 @@
   "https://www.wattan.net/ar/news/505360.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528807",
   "https://alquds.com/ar/posts/528808",
   "https://alquds.com/ar/posts/528809",
   "https://alquds.com/ar/posts/528810",
@@ -25439,10 +25439,10 @@
   "https://alquds.com/ar/posts/533326",
   "https://alquds.com/ar/posts/533328",
   "https://alquds.com/ar/posts/533329",
-  "https://alquds.com/ar/posts/533330"
+  "https://alquds.com/ar/posts/533330",
+  "https://alquds.com/ar/posts/533352"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797023574",
   "https://www.aljazeera.net/?t=1797024277",
   "https://www.aljazeera.net/?t=1797018848",
   "https://www.aljazeera.net/?t=1797023741",
@@ -28441,7 +28441,8 @@
   "https://www.aljazeera.net/?t=1798418122",
   "https://www.aljazeera.net/?t=1798424220",
   "https://www.aljazeera.net/?t=1798402355",
-  "https://www.aljazeera.net/?t=1798431632"
+  "https://www.aljazeera.net/?t=1798431632",
+  "https://www.aljazeera.net/?t=1797848112"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -29245,5 +29246,7 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
