@@ -4726,7 +4726,8 @@
   "https://www.timesofisrael.com/liveblog_entry/cuban-president-diaz-canel-accuses-us-government-of-genocide-in-cuba/",
   "https://www.timesofisrael.com/liveblog_entry/report-mansour-abbas-sets-one-month-deadline-for-eisenkot-to-include-raam-in-coalition/",
   "https://www.timesofisrael.com/liveblog_entry/report-eisenkot-appealed-to-netanyahu-in-person-to-calm-the-discourse-around-riots/",
-  "https://www.timesofisrael.com/liveblog_entry/police-say-man-arrested-for-threatening-elected-official-reportedly-mk-ahmad-tibi/"
+  "https://www.timesofisrael.com/liveblog_entry/police-say-man-arrested-for-threatening-elected-official-reportedly-mk-ahmad-tibi/",
+  "https://www.timesofisrael.com/liveblog_entry/syria-says-it-understands-israels-security-needs-after-oct-7-wants-to-discuss-security-accord-report/"
  ],
  "maariv": [
   "1393456",
@@ -23007,9 +23008,6 @@
   "https://www.wattan.net/ar/news/505455.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529203",
-  "https://alquds.com/ar/posts/529204",
-  "https://alquds.com/ar/posts/529208",
   "https://alquds.com/ar/posts/529209",
   "https://alquds.com/ar/posts/529210",
   "https://alquds.com/ar/posts/529211",
@@ -26006,7 +26004,10 @@
   "https://alquds.com/ar/posts/533725",
   "https://alquds.com/ar/posts/533728",
   "https://alquds.com/ar/posts/533729",
-  "https://alquds.com/ar/posts/533730"
+  "https://alquds.com/ar/posts/533730",
+  "https://alquds.com/ar/community/5687",
+  "https://alquds.com/ar/posts/533733",
+  "https://alquds.com/ar/posts/533734"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797101949",
@@ -29826,5 +29827,7 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
