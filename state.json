@@ -6854,7 +6854,8 @@
   "1403359",
   "1403371",
   "1403373",
-  "1403380"
+  "1403380",
+  "1403422"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -18121,7 +18122,8 @@
   "https://www.calcalist.co.il/shopping/article/hkilnflfqg",
   "https://www.calcalist.co.il/world_news/article/s1u00ngggqe",
   "https://www.calcalist.co.il/local_news/article/bkfquzlzqe",
-  "https://www.calcalist.co.il/calcalistech/article/byh0084lgmg"
+  "https://www.calcalist.co.il/calcalistech/article/byh0084lgmg",
+  "https://www.calcalist.co.il/world_news/article/s12fqmxfmx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -22995,10 +22997,10 @@
   "https://www.wattan.net/ar/news/505450.html",
   "https://www.wattan.net/ar/news/505452.html",
   "https://www.wattan.net/ar/news/505453.html",
-  "https://www.wattan.net/ar/news/505451.html"
+  "https://www.wattan.net/ar/news/505451.html",
+  "https://www.wattan.net/ar/news/505454.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529192",
   "https://alquds.com/ar/posts/529194",
   "https://alquds.com/ar/posts/529196",
   "https://alquds.com/ar/posts/529197",
@@ -25997,11 +25999,10 @@
   "https://alquds.com/ar/posts/533712",
   "https://alquds.com/ar/posts/533713",
   "https://alquds.com/ar/posts/533714",
-  "https://alquds.com/ar/posts/533720"
+  "https://alquds.com/ar/posts/533720",
+  "https://alquds.com/ar/posts/533721"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797096706",
-  "https://www.aljazeera.net/?t=1797101514",
   "https://www.aljazeera.net/?t=1797088245",
   "https://www.aljazeera.net/?t=1797101949",
   "https://www.aljazeera.net/?t=1797102696",
@@ -28999,7 +29000,9 @@
   "https://www.aljazeera.net/?t=1798419666",
   "https://www.aljazeera.net/?t=1798472778",
   "https://www.aljazeera.net/?t=1798480459",
-  "https://www.aljazeera.net/?t=1798482316"
+  "https://www.aljazeera.net/?t=1798482316",
+  "https://www.aljazeera.net/?t=1798475090",
+  "https://www.aljazeera.net/?t=1798468846"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
