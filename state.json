@@ -2647,7 +2647,8 @@
   "https://www.ynet.co.il/news/article/b1teskxgme",
   "https://www.ynet.co.il/news/article/rk4q2yeg7g",
   "https://www.ynet.co.il/news/article/by85felz7e",
-  "https://www.ynet.co.il/news/article/ryeysxxz7e"
+  "https://www.ynet.co.il/news/article/ryeysxxz7e",
+  "https://www.ynet.co.il/news/article/h1w0fkezxg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -17991,9 +17992,10 @@
   "https://www.calcalist.co.il/market/article/sjqwjkxf7l",
   "https://www.calcalist.co.il/local_news/article/h1edtyxmql",
   "https://www.calcalist.co.il/market/article/sk1ceexf7g",
-  "https://www.calcalist.co.il/world_news/article/ryc3begzqx"
+  "https://www.calcalist.co.il/world_news/article/ryc3begzqx",
+  "https://www.calcalist.co.il/world_news/article/h1bj4exfmx"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -22810,19 +22812,10 @@
   "https://www.wattan.net/ar/news/505420.html",
   "https://www.wattan.net/ar/news/505421.html",
   "https://www.wattan.net/ar/news/505422.html",
-  "https://www.wattan.net/ar/news/505423.html"
+  "https://www.wattan.net/ar/news/505423.html",
+  "https://www.wattan.net/ar/news/505425.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529059",
-  "https://alquds.com/ar/posts/529060",
-  "https://alquds.com/ar/posts/529062",
-  "https://alquds.com/ar/posts/529063",
-  "https://alquds.com/ar/posts/529067",
-  "https://alquds.com/ar/posts/529068",
-  "https://alquds.com/ar/posts/529071",
-  "https://alquds.com/ar/posts/529072",
-  "https://alquds.com/ar/posts/529073",
-  "https://alquds.com/ar/posts/529074",
   "https://alquds.com/ar/posts/529075",
   "https://alquds.com/ar/posts/529076",
   "https://alquds.com/ar/posts/529077",
@@ -25812,12 +25805,19 @@
   "https://alquds.com/ar/posts/533596",
   "https://alquds.com/ar/posts/533597",
   "https://alquds.com/ar/posts/533598",
-  "https://alquds.com/ar/posts/533599"
+  "https://alquds.com/ar/posts/533599",
+  "https://alquds.com/ar/posts/533601",
+  "https://alquds.com/ar/posts/533602",
+  "https://alquds.com/ar/posts/533604",
+  "https://alquds.com/ar/posts/533607",
+  "https://alquds.com/ar/posts/533606",
+  "https://alquds.com/ar/posts/533608",
+  "https://alquds.com/ar/posts/533609",
+  "https://alquds.com/ar/posts/533611",
+  "https://alquds.com/ar/posts/533613",
+  "https://alquds.com/ar/posts/533614"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797077729",
-  "https://www.aljazeera.net/?t=1796984914",
-  "https://www.aljazeera.net/?t=1797067948",
   "https://www.aljazeera.net/?p=10243392",
   "https://www.aljazeera.net/?t=1797079986",
   "https://www.aljazeera.net/?t=1797078855",
@@ -28814,7 +28814,10 @@
   "https://www.aljazeera.net/?t=1798464632",
   "https://www.aljazeera.net/?t=1798447287",
   "https://www.aljazeera.net/?t=1798436404",
-  "https://www.aljazeera.net/?t=1798385511"
+  "https://www.aljazeera.net/?t=1798385511",
+  "https://www.aljazeera.net/?t=1798459735",
+  "https://www.aljazeera.net/?t=1798271033",
+  "https://www.aljazeera.net/?t=1798451568"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
