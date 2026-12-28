@@ -2672,7 +2672,8 @@
   "https://www.ynet.co.il/news/article/sjyhg4egql",
   "https://www.ynet.co.il/news/article/r1hd8bxfml",
   "https://www.ynet.co.il/news/article/ryqhvrxfxl",
-  "https://www.ynet.co.il/news/article/syas004gz7x"
+  "https://www.ynet.co.il/news/article/syas004gz7x",
+  "https://www.ynet.co.il/news/article/rk9sovgz7l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -23009,8 +23010,6 @@
   "https://www.wattan.net/ar/news/505455.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529214",
-  "https://alquds.com/ar/posts/529215",
   "https://alquds.com/ar/posts/529216",
   "https://alquds.com/ar/posts/529217",
   "https://alquds.com/ar/posts/529218",
@@ -26008,10 +26007,11 @@
   "https://alquds.com/ar/posts/533735",
   "https://alquds.com/ar/posts/533737",
   "https://alquds.com/ar/posts/533738",
-  "https://alquds.com/ar/posts/533739"
+  "https://alquds.com/ar/posts/533739",
+  "https://alquds.com/ar/posts/533740",
+  "https://alquds.com/ar/posts/533741"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797098945",
   "https://www.aljazeera.net/?t=1797089547",
   "https://www.aljazeera.net/?t=1797105800",
   "https://www.aljazeera.net/?t=1797106272",
@@ -29010,7 +29010,8 @@
   "https://www.aljazeera.net/?t=1798468846",
   "https://www.aljazeera.net/?t=1798489041",
   "https://www.aljazeera.net/?t=1798482989",
-  "https://www.aljazeera.net/?t=1798475658"
+  "https://www.aljazeera.net/?t=1798475658",
+  "https://www.aljazeera.net/?t=1798490456"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -29828,7 +29829,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
