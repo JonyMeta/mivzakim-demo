@@ -10848,20 +10848,11 @@
   "https://www.haaretz.co.il/nature/2026-12-28/ty-article/.premium/000001a2-bbd7-de37-a5b6-bfdfd5c60000",
   "https://www.haaretz.co.il/sport/israel-soccer/2026-12-28/ty-article-magazine/.premium/000001a2-bc5a-df37-aff6-bffabc650000",
   "https://www.haaretz.co.il/sport/2026-12-28/ty-article/.premium/000001a2-b7b5-df37-aff6-bfb704430000",
-  "https://www.haaretz.co.il/news/law/2026-12-28/ty-article/.premium/000001a2-bc7d-da91-afeb-fcff87f70000"
+  "https://www.haaretz.co.il/news/law/2026-12-28/ty-article/.premium/000001a2-bc7d-da91-afeb-fcff87f70000",
+  "https://www.haaretz.co.il/travel/ski/2026-12-28/ty-article-magazine/.premium/000001a2-b5e7-da70-a9bf-f5ff0e010000",
+  "https://www.haaretz.co.il/digital/podcast/2026-12-28/ty-article-podcast/000001a2-bc73-da8c-a9e3-feff67b70000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/horoscopes/libra/article/22039981",
-  "https://www.israelhayom.co.il/horoscopes/scorpio/article/22039982",
-  "https://www.israelhayom.co.il/horoscopes/sagittarius/article/22039983",
-  "https://www.israelhayom.co.il/horoscopes/capricorn/article/22039984",
-  "https://www.israelhayom.co.il/horoscopes/aquarius/article/22039985",
-  "https://www.israelhayom.co.il/horoscopes/pisces/article/22039986",
-  "https://www.israelhayom.co.il/news/local/article/22066502",
-  "https://www.israelhayom.co.il/news/defense/article/22066626",
-  "https://www.israelhayom.co.il/news/local/article/22066785",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22066817",
-  "https://www.israelhayom.co.il/weather/article/22066824",
   "https://www.israelhayom.co.il/news/world-news/other/article/22066860",
   "https://www.israelhayom.co.il/culture/tv/article/22063525",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22066873",
@@ -13850,7 +13841,18 @@
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22158469",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22158377",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22158314",
-  "https://www.israelhayom.co.il/culture/tv/article/22158465"
+  "https://www.israelhayom.co.il/culture/tv/article/22158465",
+  "https://www.israelhayom.co.il/mumlazim/article/22158850",
+  "https://www.israelhayom.co.il/food/recipes/article/22157021",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22158452",
+  "https://www.israelhayom.co.il/news/transportation/article/22158524",
+  "https://www.israelhayom.co.il/forreal/localy/article/22155141",
+  "https://www.israelhayom.co.il/news/crime/article/22158392",
+  "https://www.israelhayom.co.il/news/politics/article/22158599",
+  "https://www.israelhayom.co.il/forreal/localy/article/22158715",
+  "https://www.israelhayom.co.il/business/article/22158586",
+  "https://www.israelhayom.co.il/culture/films/article/22158368",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22158758"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17939,7 +17941,7 @@
   "https://www.calcalist.co.il/market/article/b1bmba1z7g",
   "https://www.calcalist.co.il/article/byjznakmme"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -22744,7 +22746,6 @@
   "https://www.wattan.net/ar/news/505414.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528998",
   "https://alquds.com/ar/posts/529001",
   "https://alquds.com/ar/posts/529017",
   "https://alquds.com/ar/posts/529018",
@@ -25743,7 +25744,8 @@
   "https://alquds.com/ar/posts/533532",
   "https://alquds.com/ar/community/5675",
   "https://alquds.com/ar/posts/533533",
-  "https://alquds.com/ar/posts/533534"
+  "https://alquds.com/ar/posts/533534",
+  "https://alquds.com/ar/posts/533535"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796978863",
