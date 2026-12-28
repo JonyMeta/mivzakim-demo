@@ -2606,7 +2606,8 @@
   "https://www.ynet.co.il/news/article/byyzevkzql",
   "https://www.ynet.co.il/news/article/sycff00kfql",
   "https://www.ynet.co.il/news/article/sy7cvd1fmg",
-  "https://www.ynet.co.il/news/article/byizvukm7e"
+  "https://www.ynet.co.il/news/article/byizvukm7e",
+  "https://www.ynet.co.il/news/article/syvz9ojgmx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -10737,8 +10738,6 @@
   "https://www.haaretz.co.il/news/law/2026-12-28/ty-article/.premium/000001a2-ba82-dba8-a5f6-bfdad3400000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/law/article/22061664",
-  "https://www.israelhayom.co.il/food/recommendations/article/22062070",
   "https://www.israelhayom.co.il/culture/music/article/22062472",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22062322",
   "https://www.israelhayom.co.il/news/local/article/22062482",
@@ -13736,7 +13735,9 @@
   "https://www.israelhayom.co.il/food/food-news/article/22152360",
   "https://www.israelhayom.co.il/food/recipes/article/22132888",
   "https://www.israelhayom.co.il/sport/opinions-sport/article/22154804",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22154827"
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22154827",
+  "https://www.israelhayom.co.il/sport/article/22154846",
+  "https://www.israelhayom.co.il/news/local/article/22154865"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -14753,7 +14754,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919539",
   "https://www.jpost.com/israel-news/culture/article-919543",
   "https://www.jpost.com/israel-news/culture/article-919544",
-  "https://www.jpost.com/israel-news/crime-in-israel/article-919545"
+  "https://www.jpost.com/israel-news/crime-in-israel/article-919545",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919547"
  ],
  "globes": [
   "1001565252",
@@ -17750,7 +17752,7 @@
   "https://www.calcalist.co.il/world_news/article/hybnmu1fqx",
   "https://www.calcalist.co.il/local_news/car/article/sju008uyfqe"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -20472,7 +20474,9 @@
   "https://www.sadanews.ps/news/365485.html",
   "https://www.sadanews.ps/news/365489.html",
   "https://www.sadanews.ps/news/365493.html",
-  "https://www.sadanews.ps/news/365497.html"
+  "https://www.sadanews.ps/news/365497.html",
+  "https://www.sadanews.ps/news/365505.html",
+  "https://www.sadanews.ps/business/365501.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -22468,7 +22472,6 @@
   "https://www.wattan.net/ar/news/505363.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528808",
   "https://alquds.com/ar/posts/528809",
   "https://alquds.com/ar/posts/528810",
   "https://alquds.com/ar/posts/528811",
@@ -25467,10 +25470,10 @@
   "https://alquds.com/ar/posts/533328",
   "https://alquds.com/ar/posts/533329",
   "https://alquds.com/ar/posts/533330",
-  "https://alquds.com/ar/posts/533352"
+  "https://alquds.com/ar/posts/533352",
+  "https://alquds.com/ar/posts/533353"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797025446",
   "https://www.aljazeera.net/?t=1796988798",
   "https://www.aljazeera.net/?t=1797027786",
   "https://www.aljazeera.net/?t=1797028984",
@@ -28469,7 +28472,8 @@
   "https://www.aljazeera.net/?t=1797848112",
   "https://www.aljazeera.net/?t=1798431301",
   "https://www.aljazeera.net/?t=1798396136",
-  "https://www.aljazeera.net/?t=1798431617"
+  "https://www.aljazeera.net/?t=1798431617",
+  "https://www.aljazeera.net/?t=1798424000"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -29274,5 +29278,7 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
