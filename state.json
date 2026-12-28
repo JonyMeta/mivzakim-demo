@@ -10921,7 +10921,8 @@
   "https://www.haaretz.co.il/sport/opinions/2026-12-28/ty-article-magazine/.premium/000001a2-bb56-da8c-a9e3-fbfe2cab0000",
   "https://www.haaretz.co.il/opinions/2026-12-28/ty-article-opinion/.premium/000001a2-bd2f-da91-afeb-fdbf89870000",
   "https://www.haaretz.co.il/digital/daily/2026-12-28/ty-article/.premium/000001a2-bd08-da8c-a9e3-fffe4bca0000",
-  "https://www.haaretz.co.il/news/politi/2026-12-28/ty-article/000001a2-bd8e-da91-afeb-fd9feef50000"
+  "https://www.haaretz.co.il/news/politi/2026-12-28/ty-article/000001a2-bd8e-da91-afeb-fd9feef50000",
+  "https://www.haaretz.co.il/news/world/america/2026-12-28/ty-article/.premium/000001a2-bd86-dcd0-adbf-bd97a3700000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/politics/article/22068446",
@@ -29731,5 +29732,8 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
