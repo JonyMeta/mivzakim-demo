@@ -14927,7 +14927,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919583",
   "https://www.jpost.com/israel-news/article-919563",
   "https://www.jpost.com/israel-news/article-919599",
-  "https://www.jpost.com/israel-news/crime-in-israel/article-919596"
+  "https://www.jpost.com/israel-news/crime-in-israel/article-919596",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919593"
  ],
  "globes": [
   "1001565252",
@@ -16122,7 +16123,8 @@
   "1001569254",
   "1001569129",
   "1001569185",
-  "1001569258"
+  "1001569258",
+  "1001569287"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -18015,7 +18017,9 @@
   "https://www.calcalistech.com/ctechnews/article/ycchfbhkx",
   "https://www.calcalist.co.il/local_news/article/b114zxlf7g",
   "https://www.calcalist.co.il/real-estate/article/rkjslllfxx",
-  "https://www.calcalistech.com/ctechnews/article/thfs5h6o1"
+  "https://www.calcalistech.com/ctechnews/article/thfs5h6o1",
+  "https://www.calcalist.co.il/local_news/article/b1fuclggqx",
+  "https://www.calcalist.co.il/local_news/article/skfb01xgmg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -29658,5 +29662,7 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
