@@ -4652,7 +4652,8 @@
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-invites-japanese-pm-to-israel-urges-strengthened-ties/",
   "https://www.timesofisrael.com/liveblog_entry/utj-lawmaker-condemns-rioting-in-hometown-says-few-took-part/",
   "https://www.timesofisrael.com/liveblog_entry/deputy-pm-yoram-cohen-resigns-from-knesset-clearing-way-for-youngest-ever-female-mk/",
-  "https://www.timesofisrael.com/liveblog_entry/dozens-arrested-over-alleged-hamas-ties-in-hebron-raid-israel-says/"
+  "https://www.timesofisrael.com/liveblog_entry/dozens-arrested-over-alleged-hamas-ties-in-hebron-raid-israel-says/",
+  "https://www.timesofisrael.com/liveblog_entry/one-injured-in-umm-al-fahm-car-blast/"
  ],
  "maariv": [
   "1393456",
@@ -10832,7 +10833,8 @@
   "https://www.haaretz.co.il/food/10-recipes/2026-12-28/ty-article-magazine/0000017f-e199-d9aa-afff-f9d97da80000",
   "https://www.haaretz.co.il/food/2026-12-28/ty-article-magazine/.premium/000001a2-b771-df37-aff6-bff3015e0000",
   "https://www.haaretz.co.il/news/world/america/2026-12-28/ty-article/.premium/000001a2-bc54-df37-aff6-bff6d6730000",
-  "https://www.haaretz.co.il/opinions/2026-12-28/ty-article/.premium/000001a2-bc52-da91-afeb-fcdf6aac0000"
+  "https://www.haaretz.co.il/opinions/2026-12-28/ty-article/.premium/000001a2-bc52-da91-afeb-fcdf6aac0000",
+  "https://www.haaretz.co.il/nature/2026-12-28/ty-article/.premium/000001a2-bbd7-de37-a5b6-bfdfd5c60000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/world-news/usa/article/22066432",
@@ -14859,7 +14861,8 @@
   "https://www.jpost.com/israel-news/crime-in-israel/article-919557",
   "https://www.jpost.com/israel-news/defense-news/article-919559",
   "https://www.jpost.com/israel-news/article-919574",
-  "https://www.jpost.com/israel-news/crime-in-israel/article-919575"
+  "https://www.jpost.com/israel-news/crime-in-israel/article-919575",
+  "https://www.jpost.com/israel-news/defense-news/article-919576"
  ],
  "globes": [
   "1001565252",
@@ -16040,7 +16043,8 @@
   "1001569224",
   "1001569226",
   "1001569230",
-  "1001569229"
+  "1001569229",
+  "1001569232"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -22710,11 +22714,6 @@
   "https://www.wattan.net/ar/news/505409.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528969",
-  "https://alquds.com/ar/posts/528970",
-  "https://alquds.com/ar/posts/528971",
-  "https://alquds.com/ar/posts/528972",
-  "https://alquds.com/ar/posts/528974",
   "https://alquds.com/ar/posts/528976",
   "https://alquds.com/ar/posts/528977",
   "https://alquds.com/ar/posts/528978",
@@ -25709,7 +25708,12 @@
   "https://alquds.com/ar/posts/533510",
   "https://alquds.com/ar/posts/533511",
   "https://alquds.com/ar/posts/533512",
-  "https://alquds.com/ar/posts/533515"
+  "https://alquds.com/ar/posts/533515",
+  "https://alquds.com/ar/posts/533516",
+  "https://alquds.com/ar/posts/533517",
+  "https://alquds.com/ar/posts/533518",
+  "https://alquds.com/ar/posts/533519",
+  "https://alquds.com/ar/posts/533520"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797072453",
@@ -29519,5 +29523,7 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
