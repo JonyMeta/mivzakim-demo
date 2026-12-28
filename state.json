@@ -22544,8 +22544,6 @@
   "https://www.wattan.net/ar/news/505374.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528862",
-  "https://alquds.com/ar/posts/528863",
   "https://alquds.com/ar/posts/528864",
   "https://alquds.com/ar/posts/528865",
   "https://alquds.com/ar/posts/528866",
@@ -25543,7 +25541,9 @@
   "https://alquds.com/ar/posts/533408",
   "https://alquds.com/ar/posts/533409",
   "https://alquds.com/ar/posts/533410",
-  "https://alquds.com/ar/posts/533412"
+  "https://alquds.com/ar/posts/533412",
+  "https://alquds.com/ar/posts/533414",
+  "https://alquds.com/ar/posts/533415"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797055450",
@@ -29352,7 +29352,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
