@@ -6769,7 +6769,11 @@
   "1403247",
   "1403249",
   "1403259",
-  "1403264"
+  "1403264",
+  "1403272",
+  "1403273",
+  "1403276",
+  "1403277"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -19407,7 +19411,8 @@
   "2026-12-28 12:58 הוארך מעצרו של הרופא המרדים מסורוקה שחשוד בהרעלת בת זוגו",
   "2026-12-28 13:40 תושב בת-ים הואשם באיומים על השר לביטחון פנים יאיר גולן",
   "2026-12-28 13:52 דיווח: רכב עולה באש באום אל פחם; גבר פצוע בינוני. הנסיבות בבדיקה",
-  "2026-12-28 14:06 עלות הנזקים מההפגנות בשבועיים האחרונים באיילון - כ-1.8 מיליון ש\"ח"
+  "2026-12-28 14:06 עלות הנזקים מההפגנות בשבועיים האחרונים באיילון - כ-1.8 מיליון ש\"ח",
+  "2026-12-28 13:52 רכב עולה באש באום אל פחם בעקבות פיצוץ בלוני גז שהיו בתוכו; גבר נפצע בינוני"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -22735,7 +22740,8 @@
   "https://www.wattan.net/ar/news/505408.html",
   "https://www.wattan.net/ar/news/505409.html",
   "https://www.wattan.net/ar/news/505411.html",
-  "https://www.wattan.net/ar/news/505413.html"
+  "https://www.wattan.net/ar/news/505413.html",
+  "https://www.wattan.net/ar/news/505414.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/528998",
@@ -29549,8 +29555,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
