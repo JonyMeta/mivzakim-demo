@@ -2626,7 +2626,9 @@
   "https://www.ynet.co.il/news/article/bjoy2qjf7l",
   "https://www.ynet.co.il/news/article/h1dl6qjzxx",
   "https://www.ynet.co.il/news/article/skbta91fqe",
-  "https://www.ynet.co.il/news/article/rkaxa51fxl"
+  "https://www.ynet.co.il/news/article/rkaxa51fxl",
+  "https://www.ynet.co.il/news/article/rygmfj1m7x",
+  "https://www.ynet.co.il/news/article/s1c14ikgmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4628,7 +4630,8 @@
   "https://www.timesofisrael.com/liveblog_entry/chief-rabbi-blocks-argentine-meat-shipment-after-mysterious-death-triggers-kosher-doubts/",
   "https://www.timesofisrael.com/liveblog_entry/ben-gvir-ejected-from-knesset-hearing-on-police-response-to-protests/",
   "https://www.timesofisrael.com/liveblog_entry/iran-rejects-direct-talks-with-washington-confirms-us-proposed-meeting/",
-  "https://www.timesofisrael.com/liveblog_entry/police-say-majority-of-anti-government-riot-suspects-are-minors-parents-to-be-warned/"
+  "https://www.timesofisrael.com/liveblog_entry/police-say-majority-of-anti-government-riot-suspects-are-minors-parents-to-be-warned/",
+  "https://www.timesofisrael.com/liveblog_entry/surprise-exit-of-top-central-banker-sends-tel-aviv-shares-sliding/"
  ],
  "maariv": [
   "1393456",
@@ -10781,7 +10784,9 @@
   "https://www.haaretz.co.il/news/world/middle-east/2026-12-28/ty-article/.premium/000001a2-bb4a-dab1-a9bb-bb7eded00000",
   "https://www.haaretz.co.il/blogs/taliherutisover/2026-12-28/ty-article/000001a2-a2cf-da91-afeb-eadf61860000",
   "https://www.haaretz.co.il/gallery/fashion/2026-12-28/ty-article-magazine/.premium/000001a2-b79b-dec4-a3a3-bf9b4a940000",
-  "https://www.haaretz.co.il/news/politi/2026-12-28/ty-article/.premium/000001a2-bb92-d3dc-a3ba-fbdbbf960000"
+  "https://www.haaretz.co.il/news/politi/2026-12-28/ty-article/.premium/000001a2-bb92-d3dc-a3ba-fbdbbf960000",
+  "https://www.haaretz.co.il/debate/2026-12-28/ty-article-opinion/.free/000001a2-bbd3-da8c-a9e3-fbff317f0000",
+  "https://www.haaretz.co.il/news/world/asia/2026-12-28/ty-article/.premium/000001a2-bb6d-dba8-a5f6-bfffb8fd0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/food/food-news/article/22062548",
@@ -17818,7 +17823,8 @@
   "https://www.calcalist.co.il/world_news/article/bk1egqyg7x",
   "https://www.calcalist.co.il/article/syl2uqjf7x",
   "https://www.calcalist.co.il/local_news/article/bj4kn9kzqe",
-  "https://www.calcalistech.com/ctechnews/article/b149xj1gme"
+  "https://www.calcalistech.com/ctechnews/article/b149xj1gme",
+  "https://www.calcalist.co.il/local_news/article/bjfayq1z7x"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19284,7 +19290,8 @@
   "2026-12-28 09:30 דיווח: התקיפות האמריקניות בקובה החלו בשעה 02:00 ופגעו ב-4 מחסנים בהוואנה",
   "2026-12-28 09:41 שר ההגנה האמריקני: השמדנו בהוואנה כטב\"מים שקובה רכשה בחשאי",
   "2026-12-28 10:38 במברק לנציגויות ישראל בעולם: שר החוץ לפיד הציג \"קווים מנחים\" חדשים של הממשלה",
-  "2026-12-28 10:52 צה\"ל: ליברמן אישר את מינוי אלוף דן נוימן לראש אכ\"א"
+  "2026-12-28 10:52 צה\"ל: ליברמן אישר את מינוי אלוף דן נוימן לראש אכ\"א",
+  "2026-12-28 10:57 טראמפ: מטוסי קרב הטילו 32 פצצות מונחות מדויקות במסגרת התקיפה בקובה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -22575,12 +22582,10 @@
   "https://www.wattan.net/ar/news/505378.html",
   "https://www.wattan.net/ar/news/505380.html",
   "https://www.wattan.net/ar/news/505381.html",
-  "https://www.wattan.net/ar/news/505382.html"
+  "https://www.wattan.net/ar/news/505382.html",
+  "https://www.wattan.net/ar/news/505383.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528869",
-  "https://alquds.com/ar/posts/528870",
-  "https://alquds.com/ar/posts/528871",
   "https://alquds.com/ar/posts/528873",
   "https://alquds.com/ar/posts/528874",
   "https://alquds.com/ar/posts/528876",
@@ -25577,7 +25582,10 @@
   "https://alquds.com/ar/posts/533417",
   "https://alquds.com/ar/posts/533418",
   "https://alquds.com/ar/posts/533420",
-  "https://alquds.com/ar/posts/533421"
+  "https://alquds.com/ar/posts/533421",
+  "https://alquds.com/ar/posts/533423",
+  "https://alquds.com/ar/posts/533425",
+  "https://alquds.com/ar/posts/533426"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797054766",
