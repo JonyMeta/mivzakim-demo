@@ -10720,7 +10720,6 @@
   "https://www.haaretz.co.il/news/security/2026-12-28/ty-article-magazine/.premium/000001a2-a74c-dba8-a5f6-afdebd2d0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/business/real-estate/article/22061674",
   "https://www.israelhayom.co.il/news/politics/article/22062005",
   "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22062026",
   "https://www.israelhayom.co.il/news/world-news/other/article/22061525",
@@ -13719,7 +13718,8 @@
   "https://www.israelhayom.co.il/news/defense/article/22154163",
   "https://www.israelhayom.co.il/business/article/22154300",
   "https://www.israelhayom.co.il/culture/tv/article/22147679",
-  "https://www.israelhayom.co.il/forreal/localy/article/22152456"
+  "https://www.israelhayom.co.il/forreal/localy/article/22152456",
+  "https://www.israelhayom.co.il/travel/aviation/article/22132580"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17723,9 +17723,10 @@
   "https://www.calcalist.co.il/local_news/article/hyptx1jgxl",
   "https://www.calcalist.co.il/market/article/hyjxekygqg",
   "https://www.calcalist.co.il/market/article/rjxks1kmme",
-  "https://www.calcalist.co.il/market/article/rykyuyymqg"
+  "https://www.calcalist.co.il/market/article/rykyuyymqg",
+  "https://www.calcalist.co.il/market/article/h1mysykfxe"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -22416,7 +22417,8 @@
   "https://www.wattan.net/ar/news/505348.html",
   "https://www.wattan.net/ar/news/505349.html",
   "https://www.wattan.net/ar/news/505350.html",
-  "https://www.wattan.net/ar/news/505352.html"
+  "https://www.wattan.net/ar/news/505352.html",
+  "https://www.wattan.net/ar/news/505354.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/528798",
