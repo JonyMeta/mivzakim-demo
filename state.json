@@ -6658,7 +6658,9 @@
   "1403066",
   "1403067",
   "1403079",
-  "1403080"
+  "1403080",
+  "1403081",
+  "1403082"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10688,7 +10690,6 @@
   "https://www.haaretz.co.il/riddles/sikum-riddles/2026-12-28/ty-article-opinion/.premium/000001a2-b983-df37-aff6-bbb3f92f0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/defense/article/22061317",
   "https://www.israelhayom.co.il/forreal/localy/article/22061484",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22061641",
   "https://www.israelhayom.co.il/news/local/article/22047648",
@@ -13687,7 +13688,8 @@
   "https://www.israelhayom.co.il/health/article/22154439",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22154451",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22154461",
-  "https://www.israelhayom.co.il/forreal/localy/article/22154476"
+  "https://www.israelhayom.co.il/forreal/localy/article/22154476",
+  "https://www.israelhayom.co.il/news/defense/article/22154508"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -14697,7 +14699,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919529",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919533",
   "https://www.jpost.com/israel-news/crime-in-israel/article-919534",
-  "https://www.jpost.com/israel-news/defense-news/article-919537"
+  "https://www.jpost.com/israel-news/defense-news/article-919537",
+  "https://www.jpost.com/israel-news/defense-news/article-919538"
  ],
  "globes": [
   "1001565252",
@@ -19114,7 +19117,9 @@
   "2026-12-27 22:44 טראמפ: ביקשתי מאיזנקוט לנרמל את היחסים עם סוריה כחלק מחזון של שלום באזור",
   "2026-12-27 23:13 איזנקוט הנחה להקים צוות בין-משרדי לטיפול באלימות ובהסתה בראשות השר יורם כהן",
   "2026-12-28 01:31 מודיעין עילית: עימותים אלימים בין צעירים חרדים לשוטרים",
-  "2026-12-28 01:50 דיווחים בלבנון: שלוש תקיפות ישראליות בדאחייה שבדרום ביירות"
+  "2026-12-28 01:50 דיווחים בלבנון: שלוש תקיפות ישראליות בדאחייה שבדרום ביירות",
+  "2026-12-28 01:31 מודיעין עילית: עימותים בין צעירים חרדים לשוטרים",
+  "2026-12-28 02:01 צה\"ל: לא מכירים תקיפות בדרום לבנון"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -22358,7 +22363,6 @@
   "https://www.wattan.net/ar/news/505352.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528782",
   "https://alquds.com/ar/posts/528783",
   "https://alquds.com/ar/posts/528786",
   "https://alquds.com/ar/posts/528785",
@@ -25357,7 +25361,8 @@
   "https://alquds.com/ar/posts/533291",
   "https://alquds.com/ar/posts/533294",
   "https://alquds.com/ar/posts/533295",
-  "https://alquds.com/ar/posts/533296"
+  "https://alquds.com/ar/posts/533296",
+  "https://alquds.com/ar/community/5665"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797020670",
@@ -29161,8 +29166,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
