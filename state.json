@@ -2663,7 +2663,8 @@
   "https://www.ynet.co.il/news/article/bj911izxzxx",
   "https://www.ynet.co.il/news/article/SJ6HQzxGmx",
   "https://www.ynet.co.il/news/article/rjylxgegqx",
-  "https://www.ynet.co.il/news/article/bjohomgzmx"
+  "https://www.ynet.co.il/news/article/bjohomgzmx",
+  "https://www.ynet.co.il/news/article/bkoh6wxzmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -6832,7 +6833,9 @@
   "1403349",
   "1403351",
   "1403352",
-  "1403359"
+  "1403359",
+  "1403371",
+  "1403373"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -16171,7 +16174,8 @@
   "1001569335",
   "1001569277",
   "1001569340",
-  "1001569339"
+  "1001569339",
+  "1001569343"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -18076,9 +18080,10 @@
   "https://www.calcalist.co.il/local_news/article/syooxfggqe",
   "https://www.calcalist.co.il/style/article/b19xrglm7e",
   "https://www.calcalistech.com/ctechnews/article/hjjvjmlg7e",
-  "https://www.calcalist.co.il/shopping/article/hkilnflfqg"
+  "https://www.calcalist.co.il/shopping/article/hkilnflfqg",
+  "https://www.calcalist.co.il/world_news/article/s1u00ngggqe"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -29748,7 +29753,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2
- }
+ "_racha": {}
 }
