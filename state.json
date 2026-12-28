@@ -4633,7 +4633,8 @@
   "https://www.timesofisrael.com/liveblog_entry/ben-gvir-ejected-from-knesset-hearing-on-police-response-to-protests/",
   "https://www.timesofisrael.com/liveblog_entry/iran-rejects-direct-talks-with-washington-confirms-us-proposed-meeting/",
   "https://www.timesofisrael.com/liveblog_entry/police-say-majority-of-anti-government-riot-suspects-are-minors-parents-to-be-warned/",
-  "https://www.timesofisrael.com/liveblog_entry/surprise-exit-of-top-central-banker-sends-tel-aviv-shares-sliding/"
+  "https://www.timesofisrael.com/liveblog_entry/surprise-exit-of-top-central-banker-sends-tel-aviv-shares-sliding/",
+  "https://www.timesofisrael.com/liveblog_entry/trump-says-no-more-attacks-on-cuba-planned/"
  ],
  "maariv": [
   "1393456",
@@ -10793,12 +10794,6 @@
   "https://www.haaretz.co.il/news/world/asia/2026-12-28/ty-article/.premium/000001a2-bb6d-dba8-a5f6-bfffb8fd0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/business/article/22064033",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22063968",
-  "https://www.israelhayom.co.il/news/politics/article/22063347",
-  "https://www.israelhayom.co.il/business/article/22064111",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22064103",
-  "https://www.israelhayom.co.il/business/article/22064148",
   "https://www.israelhayom.co.il/business/article/22064184",
   "https://www.israelhayom.co.il/news/local/article/22064241",
   "https://www.israelhayom.co.il/culture/tv/article/22063339",
@@ -13792,7 +13787,13 @@
   "https://www.israelhayom.co.il/news/transportation/article/22156065",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22155780",
   "https://www.israelhayom.co.il/sport/sports-economics/article/22155797",
-  "https://www.israelhayom.co.il/news/politics/article/22155997"
+  "https://www.israelhayom.co.il/news/politics/article/22155997",
+  "https://www.israelhayom.co.il/mumlazim/article/22156261",
+  "https://www.israelhayom.co.il/mumlazim/article/22156256",
+  "https://www.israelhayom.co.il/news/local/article/22156051",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22156264",
+  "https://www.israelhayom.co.il/lifestyle/design/article/22155936",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22156108"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15985,7 +15986,8 @@
   "1001569199",
   "1001569202",
   "1001569203",
-  "1001569206"
+  "1001569206",
+  "1001569212"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -22594,8 +22596,6 @@
   "https://www.wattan.net/ar/news/505383.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528878",
-  "https://alquds.com/ar/posts/528879",
   "https://alquds.com/ar/posts/528883",
   "https://alquds.com/ar/posts/528884",
   "https://alquds.com/ar/posts/528885",
@@ -25593,7 +25593,9 @@
   "https://alquds.com/ar/community/5671",
   "https://alquds.com/ar/posts/533427",
   "https://alquds.com/ar/posts/533431",
-  "https://alquds.com/ar/posts/533433"
+  "https://alquds.com/ar/posts/533433",
+  "https://alquds.com/ar/posts/533434",
+  "https://alquds.com/ar/posts/533435"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797061185",
@@ -29402,5 +29404,7 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
