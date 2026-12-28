@@ -4650,7 +4650,9 @@
   "https://www.timesofisrael.com/liveblog_entry/serbian-election-results-deal-potential-blow-to-close-israel-ties/",
   "https://www.timesofisrael.com/liveblog_entry/cuba-slams-unjustified-us-attack-says-it-poses-no-threat/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-invites-japanese-pm-to-israel-urges-strengthened-ties/",
-  "https://www.timesofisrael.com/liveblog_entry/utj-lawmaker-condemns-rioting-in-hometown-says-few-took-part/"
+  "https://www.timesofisrael.com/liveblog_entry/utj-lawmaker-condemns-rioting-in-hometown-says-few-took-part/",
+  "https://www.timesofisrael.com/liveblog_entry/deputy-pm-yoram-cohen-resigns-from-knesset-clearing-way-for-youngest-ever-female-mk/",
+  "https://www.timesofisrael.com/liveblog_entry/dozens-arrested-over-alleged-hamas-ties-in-hebron-raid-israel-says/"
  ],
  "maariv": [
   "1393456",
@@ -14856,7 +14858,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919555",
   "https://www.jpost.com/israel-news/crime-in-israel/article-919557",
   "https://www.jpost.com/israel-news/defense-news/article-919559",
-  "https://www.jpost.com/israel-news/article-919574"
+  "https://www.jpost.com/israel-news/article-919574",
+  "https://www.jpost.com/israel-news/crime-in-israel/article-919575"
  ],
  "globes": [
   "1001565252",
@@ -17908,7 +17911,8 @@
   "https://www.calcalist.co.il/local_news/article/byunl61mqx",
   "https://www.calcalist.co.il/local_news/article/hjvmbp1zmg",
   "https://www.calcalist.co.il/local_news/article/wfala6olw",
-  "https://www.calcalist.co.il/real-estate/article/skebya1zmx"
+  "https://www.calcalist.co.il/real-estate/article/skebya1zmx",
+  "https://www.calcalist.co.il/article/bjgp4urw7e"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -20674,7 +20678,8 @@
   "https://www.sadanews.ps/news/365647.html",
   "https://www.sadanews.ps/news/365651.html",
   "https://www.sadanews.ps/quick-video/365655.html",
-  "https://www.sadanews.ps/quick-video/365656.html"
+  "https://www.sadanews.ps/quick-video/365656.html",
+  "https://www.sadanews.ps/news/365657.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -29514,7 +29519,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
