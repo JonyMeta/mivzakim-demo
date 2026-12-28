@@ -6748,7 +6748,8 @@
   "1403196",
   "1403208",
   "1403209",
-  "1403217"
+  "1403217",
+  "1403218"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -17871,7 +17872,8 @@
   "https://www.calcalist.co.il/article/b1mli2jm7e",
   "https://www.calcalist.co.il/conferences/article/byc00z21g7x",
   "https://www.calcalist.co.il/world_news/article/rkinb3ymxe",
-  "https://www.calcalist.co.il/local_news/article/h1sofnkzmx"
+  "https://www.calcalist.co.il/local_news/article/h1sofnkzmx",
+  "https://www.calcalist.co.il/local_news/article/rk115fn1mqx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19340,7 +19342,8 @@
   "2026-12-28 10:52 צה\"ל: ליברמן אישר את מינוי אלוף דן נוימן לראש אכ\"א",
   "2026-12-28 10:57 טראמפ: מטוסי קרב הטילו 32 פצצות מונחות מדויקות במסגרת התקיפה בקובה",
   "2026-12-28 11:55 שאול אלוביץ' זוכה בשני אישומים מתוך שלושה בפרשת בזק-יס",
-  "2026-12-28 12:24 שרת האוצר אבישר בן חורין: \"נקדם תקציב דו-שנתי\""
+  "2026-12-28 12:24 שרת האוצר אבישר בן חורין: \"נקדם תקציב דו-שנתי\"",
+  "2026-12-28 12:41 סגן ראש הממשלה והשר במשרד ראש הממשלה יורם כהן יתפטר מהכנסת במסגרת החוק הנורווגי"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -22650,8 +22653,6 @@
   "https://www.wattan.net/ar/news/505399.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528934",
-  "https://alquds.com/ar/posts/528936",
   "https://alquds.com/ar/posts/528937",
   "https://alquds.com/ar/posts/528938",
   "https://alquds.com/ar/posts/528939",
@@ -25649,7 +25650,9 @@
   "https://alquds.com/ar/posts/533483",
   "https://alquds.com/ar/posts/533484",
   "https://alquds.com/ar/posts/533485",
-  "https://alquds.com/ar/posts/533486"
+  "https://alquds.com/ar/posts/533486",
+  "https://alquds.com/ar/posts/533487",
+  "https://alquds.com/ar/posts/533488"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797062076",
