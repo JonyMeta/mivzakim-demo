@@ -2619,7 +2619,9 @@
   "https://www.ynet.co.il/news/article/ryvbjy1gqg",
   "https://www.ynet.co.il/news/article/hkgrdk1f7l",
   "https://www.ynet.co.il/news/article/r1kmeqkmxl",
-  "https://www.ynet.co.il/news/article/bjbe7q1zqe"
+  "https://www.ynet.co.il/news/article/bjbe7q1zqe",
+  "https://www.ynet.co.il/news/article/bjtfr5kz7l",
+  "https://www.ynet.co.il/news/article/h1hw009jm7e"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4617,7 +4619,8 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-names-several-terror-targets-killed-in-recent-gaza-strikes/",
   "https://www.timesofisrael.com/liveblog_entry/contraband-balloons-floated-over-border-from-egypt-land-in-airbase-idf-says/",
   "https://www.timesofisrael.com/liveblog_entry/trump-announces-us-strikes-on-cuba/",
-  "https://www.timesofisrael.com/liveblog_entry/iran-condemns-us-attack-on-cuba/"
+  "https://www.timesofisrael.com/liveblog_entry/iran-condemns-us-attack-on-cuba/",
+  "https://www.timesofisrael.com/liveblog_entry/chief-rabbi-blocks-argentine-meat-shipment-after-mysterious-death-triggers-kosher-doubts/"
  ],
  "maariv": [
   "1393456",
@@ -10763,7 +10766,9 @@
   "https://www.haaretz.co.il/news/education/2026-12-28/ty-article/.premium/000001a2-bb5c-dba8-a5f6-bfde0c970000",
   "https://www.haaretz.co.il/news/world/america/2026-12-28/ty-article/.premium/000001a2-bb7c-da8c-a9e3-fbfe60b30000",
   "https://www.haaretz.co.il/gallery/theater/theater-review/2026-12-28/ty-article-review/.premium/000001a2-a814-d43f-a1ae-a8fc3a720000",
-  "https://www.haaretz.co.il/news/world/middle-east/2026-12-28/ty-article/.premium/000001a2-bb4a-dab1-a9bb-bb7eded00000"
+  "https://www.haaretz.co.il/news/world/middle-east/2026-12-28/ty-article/.premium/000001a2-bb4a-dab1-a9bb-bb7eded00000",
+  "https://www.haaretz.co.il/blogs/taliherutisover/2026-12-28/ty-article/000001a2-a2cf-da91-afeb-eadf61860000",
+  "https://www.haaretz.co.il/gallery/fashion/2026-12-28/ty-article-magazine/.premium/000001a2-b79b-dec4-a3a3-bf9b4a940000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/sport/offside/article/22062867",
@@ -22542,10 +22547,10 @@
   "https://www.wattan.net/ar/news/505370.html",
   "https://www.wattan.net/ar/news/505372.html",
   "https://www.wattan.net/ar/news/505373.html",
-  "https://www.wattan.net/ar/news/505374.html"
+  "https://www.wattan.net/ar/news/505374.html",
+  "https://www.wattan.net/ar/news/505377.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528864",
   "https://alquds.com/ar/posts/528865",
   "https://alquds.com/ar/posts/528866",
   "https://alquds.com/ar/posts/528867",
@@ -25544,7 +25549,8 @@
   "https://alquds.com/ar/posts/533410",
   "https://alquds.com/ar/posts/533412",
   "https://alquds.com/ar/posts/533414",
-  "https://alquds.com/ar/posts/533415"
+  "https://alquds.com/ar/posts/533415",
+  "https://alquds.com/ar/posts/533417"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797049686",
@@ -29353,5 +29359,7 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
