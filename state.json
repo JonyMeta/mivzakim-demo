@@ -4721,7 +4721,8 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-to-reduce-forces-in-gaza-in-2027-easing-burden-on-reservists-and-allowing-more-training/",
   "https://www.timesofisrael.com/liveblog_entry/british-couple-jailed-in-iran-appeal-for-international-help/",
   "https://www.timesofisrael.com/liveblog_entry/shin-bet-mistakenly-detained-teen-brother-in-law-of-suspect-in-political-assassination-attempt-report/",
-  "https://www.timesofisrael.com/liveblog_entry/cuban-president-diaz-canel-accuses-us-government-of-genocide-in-cuba/"
+  "https://www.timesofisrael.com/liveblog_entry/cuban-president-diaz-canel-accuses-us-government-of-genocide-in-cuba/",
+  "https://www.timesofisrael.com/liveblog_entry/report-mansour-abbas-sets-one-month-deadline-for-eisenkot-to-include-raam-in-coalition/"
  ],
  "maariv": [
   "1393456",
@@ -18118,7 +18119,7 @@
   "https://www.calcalist.co.il/world_news/article/s1u00ngggqe",
   "https://www.calcalist.co.il/local_news/article/bkfquzlzqe"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -22982,10 +22983,10 @@
   "https://www.wattan.net/ar/news/505443.html",
   "https://www.wattan.net/ar/news/505444.html",
   "https://www.wattan.net/ar/news/505445.html",
-  "https://www.wattan.net/ar/news/505446.html"
+  "https://www.wattan.net/ar/news/505446.html",
+  "https://www.wattan.net/ar/news/505448.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529188",
   "https://alquds.com/ar/community/5381",
   "https://alquds.com/ar/posts/529190",
   "https://alquds.com/ar/posts/529191",
@@ -25984,10 +25985,10 @@
   "https://alquds.com/ar/posts/533706",
   "https://alquds.com/ar/posts/533707",
   "https://alquds.com/ar/posts/533708",
-  "https://alquds.com/ar/posts/533709"
+  "https://alquds.com/ar/posts/533709",
+  "https://alquds.com/ar/posts/533711"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797097418",
   "https://www.aljazeera.net/?t=1797088819",
   "https://www.aljazeera.net/?t=1797091115",
   "https://www.aljazeera.net/?t=1797014730",
@@ -28986,7 +28987,8 @@
   "https://www.aljazeera.net/?t=1798475882",
   "https://www.aljazeera.net/?t=1798473374",
   "https://www.aljazeera.net/?t=1798481063",
-  "https://www.aljazeera.net/?t=1798477257"
+  "https://www.aljazeera.net/?t=1798477257",
+  "https://www.aljazeera.net/?t=1798478533"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
