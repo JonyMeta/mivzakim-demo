@@ -6762,7 +6762,8 @@
   "1403222",
   "1403245",
   "1403247",
-  "1403249"
+  "1403249",
+  "1403259"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -16044,7 +16045,8 @@
   "1001569226",
   "1001569230",
   "1001569229",
-  "1001569232"
+  "1001569232",
+  "1001569227"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -17916,7 +17918,8 @@
   "https://www.calcalist.co.il/local_news/article/hjvmbp1zmg",
   "https://www.calcalist.co.il/local_news/article/wfala6olw",
   "https://www.calcalist.co.il/real-estate/article/skebya1zmx",
-  "https://www.calcalist.co.il/article/bjgp4urw7e"
+  "https://www.calcalist.co.il/article/bjgp4urw7e",
+  "https://www.calcalist.co.il/local_news/article/r1yw1cjfqe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19389,7 +19392,8 @@
   "2026-12-28 12:41 סגן ראש הממשלה והשר במשרד ראש הממשלה יורם כהן יתפטר מהכנסת במסגרת החוק הנורווגי",
   "2026-12-28 12:58 הוארך מעצרו של הרופא המרדים מסורוקה שחשוד בהרעלת בת זוגו",
   "2026-12-28 13:40 תושב בת-ים הואשם באיומים על השר לביטחון פנים יאיר גולן",
-  "2026-12-28 13:52 דיווח: רכב עולה באש באום אל פחם; גבר פצוע בינוני. הנסיבות בבדיקה"
+  "2026-12-28 13:52 דיווח: רכב עולה באש באום אל פחם; גבר פצוע בינוני. הנסיבות בבדיקה",
+  "2026-12-28 14:06 עלות הנזקים מההפגנות בשבועיים האחרונים באיילון - כ-1.8 מיליון ש\"ח"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -22714,11 +22718,6 @@
   "https://www.wattan.net/ar/news/505409.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528976",
-  "https://alquds.com/ar/posts/528977",
-  "https://alquds.com/ar/posts/528978",
-  "https://alquds.com/ar/posts/528979",
-  "https://alquds.com/ar/posts/528980",
   "https://alquds.com/ar/posts/528983",
   "https://alquds.com/ar/posts/528984",
   "https://alquds.com/ar/posts/528985",
@@ -25713,7 +25712,12 @@
   "https://alquds.com/ar/posts/533517",
   "https://alquds.com/ar/posts/533518",
   "https://alquds.com/ar/posts/533519",
-  "https://alquds.com/ar/posts/533520"
+  "https://alquds.com/ar/posts/533520",
+  "https://alquds.com/ar/posts/533521",
+  "https://alquds.com/ar/posts/533522",
+  "https://alquds.com/ar/posts/533523",
+  "https://alquds.com/ar/posts/533525",
+  "https://alquds.com/ar/posts/533526"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797072453",
@@ -29010,7 +29014,8 @@
   "https://www.iranintl.com/en/202612275953",
   "https://www.iranintl.com/en/202612281547",
   "https://www.iranintl.com/en/202612286454",
-  "https://www.iranintl.com/en/202612282044"
+  "https://www.iranintl.com/en/202612282044",
+  "https://www.iranintl.com/en/202612284498"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -29523,7 +29528,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
