@@ -4653,7 +4653,8 @@
   "https://www.timesofisrael.com/liveblog_entry/utj-lawmaker-condemns-rioting-in-hometown-says-few-took-part/",
   "https://www.timesofisrael.com/liveblog_entry/deputy-pm-yoram-cohen-resigns-from-knesset-clearing-way-for-youngest-ever-female-mk/",
   "https://www.timesofisrael.com/liveblog_entry/dozens-arrested-over-alleged-hamas-ties-in-hebron-raid-israel-says/",
-  "https://www.timesofisrael.com/liveblog_entry/one-injured-in-umm-al-fahm-car-blast/"
+  "https://www.timesofisrael.com/liveblog_entry/one-injured-in-umm-al-fahm-car-blast/",
+  "https://www.timesofisrael.com/liveblog_entry/bezeq-tycoon-elovitch-cleared-of-graft-charges-unrelated-to-netanyahu-case/"
  ],
  "maariv": [
   "1393456",
@@ -6763,7 +6764,8 @@
   "1403245",
   "1403247",
   "1403249",
-  "1403259"
+  "1403259",
+  "1403264"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10840,11 +10842,6 @@
   "https://www.haaretz.co.il/sport/2026-12-28/ty-article/.premium/000001a2-b7b5-df37-aff6-bfb704430000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/horoscopes/taurus/article/22039976",
-  "https://www.israelhayom.co.il/horoscopes/gemini/article/22039977",
-  "https://www.israelhayom.co.il/horoscopes/cancer/article/22039978",
-  "https://www.israelhayom.co.il/horoscopes/leo/article/22039979",
-  "https://www.israelhayom.co.il/horoscopes/virgo/article/22039980",
   "https://www.israelhayom.co.il/horoscopes/libra/article/22039981",
   "https://www.israelhayom.co.il/horoscopes/scorpio/article/22039982",
   "https://www.israelhayom.co.il/horoscopes/sagittarius/article/22039983",
@@ -13839,7 +13836,12 @@
   "https://www.israelhayom.co.il/news/defense/article/22158223",
   "https://www.israelhayom.co.il/culture/tv/article/22158038",
   "https://www.israelhayom.co.il/lifestyle/design/article/22155287",
-  "https://www.israelhayom.co.il/news/politics/article/22158214"
+  "https://www.israelhayom.co.il/news/politics/article/22158214",
+  "https://www.israelhayom.co.il/news/local/article/22157728",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22158469",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22158377",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22158314",
+  "https://www.israelhayom.co.il/culture/tv/article/22158465"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17926,7 +17928,7 @@
   "https://www.calcalist.co.il/local_news/article/r1yw1cjfqe",
   "https://www.calcalist.co.il/market/article/b1bmba1z7g"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -20694,7 +20696,8 @@
   "https://www.sadanews.ps/quick-video/365656.html",
   "https://www.sadanews.ps/news/365657.html",
   "https://www.sadanews.ps/news/365661.html",
-  "https://www.sadanews.ps/business/365665.html"
+  "https://www.sadanews.ps/business/365665.html",
+  "https://www.sadanews.ps/business/365669.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -22723,13 +22726,10 @@
   "https://www.wattan.net/ar/news/505407.html",
   "https://www.wattan.net/ar/news/505408.html",
   "https://www.wattan.net/ar/news/505409.html",
-  "https://www.wattan.net/ar/news/505411.html"
+  "https://www.wattan.net/ar/news/505411.html",
+  "https://www.wattan.net/ar/news/505413.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528983",
-  "https://alquds.com/ar/posts/528984",
-  "https://alquds.com/ar/posts/528985",
-  "https://alquds.com/ar/posts/528986",
   "https://alquds.com/ar/posts/528991",
   "https://alquds.com/ar/posts/528992",
   "https://alquds.com/ar/posts/528993",
@@ -25725,7 +25725,11 @@
   "https://alquds.com/ar/posts/533522",
   "https://alquds.com/ar/posts/533523",
   "https://alquds.com/ar/posts/533525",
-  "https://alquds.com/ar/posts/533526"
+  "https://alquds.com/ar/posts/533526",
+  "https://alquds.com/ar/posts/533527",
+  "https://alquds.com/ar/posts/533528",
+  "https://alquds.com/ar/posts/533529",
+  "https://alquds.com/ar/posts/533530"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797064747",
@@ -29023,7 +29027,8 @@
   "https://www.iranintl.com/en/202612281547",
   "https://www.iranintl.com/en/202612286454",
   "https://www.iranintl.com/en/202612282044",
-  "https://www.iranintl.com/en/202612284498"
+  "https://www.iranintl.com/en/202612284498",
+  "https://www.iranintl.com/en/202612286405"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -29536,7 +29541,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
