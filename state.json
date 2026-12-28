@@ -4654,7 +4654,8 @@
   "https://www.timesofisrael.com/liveblog_entry/deputy-pm-yoram-cohen-resigns-from-knesset-clearing-way-for-youngest-ever-female-mk/",
   "https://www.timesofisrael.com/liveblog_entry/dozens-arrested-over-alleged-hamas-ties-in-hebron-raid-israel-says/",
   "https://www.timesofisrael.com/liveblog_entry/one-injured-in-umm-al-fahm-car-blast/",
-  "https://www.timesofisrael.com/liveblog_entry/bezeq-tycoon-elovitch-cleared-of-graft-charges-unrelated-to-netanyahu-case/"
+  "https://www.timesofisrael.com/liveblog_entry/bezeq-tycoon-elovitch-cleared-of-graft-charges-unrelated-to-netanyahu-case/",
+  "https://www.timesofisrael.com/liveblog_entry/more-small-businesses-went-under-in-2026-but-more-new-ones-opened-as-well-study-finds/"
  ],
  "maariv": [
   "1393456",
@@ -20697,7 +20698,8 @@
   "https://www.sadanews.ps/news/365657.html",
   "https://www.sadanews.ps/news/365661.html",
   "https://www.sadanews.ps/business/365665.html",
-  "https://www.sadanews.ps/business/365669.html"
+  "https://www.sadanews.ps/business/365669.html",
+  "https://www.sadanews.ps/news/365669.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -22730,7 +22732,6 @@
   "https://www.wattan.net/ar/news/505413.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528991",
   "https://alquds.com/ar/posts/528992",
   "https://alquds.com/ar/posts/528993",
   "https://alquds.com/ar/posts/528994",
@@ -25729,7 +25730,8 @@
   "https://alquds.com/ar/posts/533527",
   "https://alquds.com/ar/posts/533528",
   "https://alquds.com/ar/posts/533529",
-  "https://alquds.com/ar/posts/533530"
+  "https://alquds.com/ar/posts/533530",
+  "https://alquds.com/ar/posts/533531"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797064747",
@@ -29541,5 +29543,7 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
