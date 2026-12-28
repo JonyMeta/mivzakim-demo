@@ -22981,8 +22981,6 @@
   "https://www.wattan.net/ar/news/505446.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529181",
-  "https://alquds.com/ar/posts/529182",
   "https://alquds.com/ar/posts/529188",
   "https://alquds.com/ar/community/5381",
   "https://alquds.com/ar/posts/529190",
@@ -25980,10 +25978,11 @@
   "https://alquds.com/ar/community/5684",
   "https://alquds.com/ar/posts/533705",
   "https://alquds.com/ar/posts/533706",
-  "https://alquds.com/ar/posts/533707"
+  "https://alquds.com/ar/posts/533707",
+  "https://alquds.com/ar/posts/533708",
+  "https://alquds.com/ar/posts/533709"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797098893",
   "https://www.aljazeera.net/?t=1797097418",
   "https://www.aljazeera.net/?t=1797088819",
   "https://www.aljazeera.net/?t=1797091115",
@@ -28982,7 +28981,8 @@
   "https://www.aljazeera.net/?t=1798474627",
   "https://www.aljazeera.net/?t=1798475882",
   "https://www.aljazeera.net/?t=1798473374",
-  "https://www.aljazeera.net/?t=1798481063"
+  "https://www.aljazeera.net/?t=1798481063",
+  "https://www.aljazeera.net/?t=1798477257"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -29799,7 +29799,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
