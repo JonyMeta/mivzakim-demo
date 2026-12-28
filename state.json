@@ -2618,7 +2618,8 @@
   "https://www.ynet.co.il/news/article/r1A5sF1GXg",
   "https://www.ynet.co.il/news/article/ryvbjy1gqg",
   "https://www.ynet.co.il/news/article/hkgrdk1f7l",
-  "https://www.ynet.co.il/news/article/r1kmeqkmxl"
+  "https://www.ynet.co.il/news/article/r1kmeqkmxl",
+  "https://www.ynet.co.il/news/article/bjbe7q1zqe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -14783,7 +14784,8 @@
   "https://www.jpost.com/israel-news/culture/article-919544",
   "https://www.jpost.com/israel-news/crime-in-israel/article-919545",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919547",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919550"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919550",
+  "https://www.jpost.com/israel-news/defense-news/article-919553"
  ],
  "globes": [
   "1001565252",
@@ -17790,7 +17792,8 @@
   "https://www.calcalist.co.il/world_news/article/bjbvnf1g7g",
   "https://www.calcalist.co.il/calcalistech/article/b1puqt1f7l",
   "https://www.calcalist.co.il/article/syeu0fkgxl",
-  "https://www.calcalist.co.il/market/article/swwi78nkc"
+  "https://www.calcalist.co.il/market/article/swwi78nkc",
+  "https://www.calcalist.co.il/calcalistech/article/sjm2x91fxl"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -22541,7 +22544,6 @@
   "https://www.wattan.net/ar/news/505374.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528861",
   "https://alquds.com/ar/posts/528862",
   "https://alquds.com/ar/posts/528863",
   "https://alquds.com/ar/posts/528864",
@@ -25540,7 +25542,8 @@
   "https://alquds.com/ar/posts/533407",
   "https://alquds.com/ar/posts/533408",
   "https://alquds.com/ar/posts/533409",
-  "https://alquds.com/ar/posts/533410"
+  "https://alquds.com/ar/posts/533410",
+  "https://alquds.com/ar/posts/533412"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797055450",
@@ -29349,5 +29352,7 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
