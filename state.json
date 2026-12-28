@@ -4594,7 +4594,8 @@
   "https://www.timesofisrael.com/liveblog_entry/127-police-officers-injured-over-past-three-weeks-of-tel-aviv-protests-report/",
   "https://www.timesofisrael.com/liveblog_entry/three-israeli-strikes-target-beiruts-southern-suburbs-lebanese-security-sources/",
   "https://www.timesofisrael.com/liveblog_entry/israel-did-not-conduct-any-strikes-overnight-in-beirut-military-official/",
-  "https://www.timesofisrael.com/liveblog_entry/hezbollah-says-explosions-in-south-beirut-caused-by-a-fire-inside-shoe-factory/"
+  "https://www.timesofisrael.com/liveblog_entry/hezbollah-says-explosions-in-south-beirut-caused-by-a-fire-inside-shoe-factory/",
+  "https://www.timesofisrael.com/liveblog_entry/seven-arrested-for-rioting-in-modiin-illit-overnight-police-officer-and-soldier-lightly-hurt/"
  ],
  "maariv": [
   "1393456",
@@ -6674,7 +6675,8 @@
   "1403081",
   "1403082",
   "1403083",
-  "1403084"
+  "1403084",
+  "1403085"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -22426,7 +22428,6 @@
   "https://www.wattan.net/ar/news/505355.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528798",
   "https://alquds.com/ar/posts/528799",
   "https://alquds.com/ar/posts/528800",
   "https://alquds.com/ar/posts/528801",
@@ -25425,7 +25426,8 @@
   "https://alquds.com/ar/posts/533316",
   "https://alquds.com/ar/posts/533321",
   "https://alquds.com/ar/posts/533322",
-  "https://alquds.com/ar/community/5667"
+  "https://alquds.com/ar/community/5667",
+  "https://alquds.com/ar/posts/533325"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797019511",
@@ -29230,7 +29232,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
