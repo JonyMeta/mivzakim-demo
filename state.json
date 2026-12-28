@@ -2659,7 +2659,8 @@
   "https://www.ynet.co.il/news/article/rydp7zggqx",
   "https://www.ynet.co.il/news/article/s19bq11lzml",
   "https://www.ynet.co.il/news/article/syli3gemml",
-  "https://www.ynet.co.il/news/article/r1jkubxzqg"
+  "https://www.ynet.co.il/news/article/r1jkubxzqg",
+  "https://www.ynet.co.il/news/article/bj911izxzxx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -6821,7 +6822,8 @@
   "1403341",
   "1403344",
   "1403349",
-  "1403351"
+  "1403351",
+  "1403352"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10915,9 +10917,6 @@
   "https://www.haaretz.co.il/sport/opinions/2026-12-28/ty-article-magazine/.premium/000001a2-bb56-da8c-a9e3-fbfe2cab0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22068323",
-  "https://www.israelhayom.co.il/culture/stage/article/22068327",
-  "https://www.israelhayom.co.il/news/environment/article/22068347",
   "https://www.israelhayom.co.il/forreal/global/article/22068178",
   "https://www.israelhayom.co.il/news/crime/article/22068469",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22068292",
@@ -13914,7 +13913,10 @@
   "https://www.israelhayom.co.il/culture/internet-culture/article/22160594",
   "https://www.israelhayom.co.il/news/geopolitics/article/22161165",
   "https://www.israelhayom.co.il/news/politics/article/22161060",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22160825"
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22160825",
+  "https://www.israelhayom.co.il/sport/other-sports/article/22160805",
+  "https://www.israelhayom.co.il/news/defense/article/22161378",
+  "https://www.israelhayom.co.il/business/real-estate/article/22110286"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16147,7 +16149,8 @@
   "1001569287",
   "1001569291",
   "1001569281",
-  "1001569273"
+  "1001569273",
+  "1001569285"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -18047,7 +18050,8 @@
   "https://www.calcalist.co.il/world_news/article/ryr9g11lzxg",
   "https://www.calcalist.co.il/local_news/article/sjqvuzxmqg",
   "https://www.calcalist.co.il/calcalistech/article/hy027wxg7l",
-  "https://www.calcalistech.com/ctechnews/article/zpp60j8pd"
+  "https://www.calcalistech.com/ctechnews/article/zpp60j8pd",
+  "https://www.calcalist.co.il/local_news/article/sjuiuxlzql"
  ],
  "_model": "gemini-3.6-flash",
  "kan": [
@@ -19529,7 +19533,8 @@
   "2026-12-28 17:42 ראש ממשלת יפן ורה\"מ איזנקוט שוחחו; השניים דנו בחיזוק היחסים לקראת ציון 75 שנה לכינונם",
   "2026-12-28 17:47 רה\"מ איזנקוט: מקווה שיתאפשר להרחיב את הקואליציה",
   "2026-12-28 18:00 ניר עוז: בוטלה ההחלטה להרוס את הבתים שנותרו מ-7 באקטובר, לאחר הצבעה של תושבי הקיבוץ",
-  "2026-12-28 18:00 לאחר הצבעה של תושבי ניר עוז: בוטלה ההחלטה להרוס את הבתים שנותרו מ-7 באקטובר"
+  "2026-12-28 18:00 לאחר הצבעה של תושבי ניר עוז: בוטלה ההחלטה להרוס את הבתים שנותרו מ-7 באקטובר",
+  "2026-12-28 18:35 מיליון רחפנים עד 2028: צה\"ל מקים זרוע רובוטיקה חדשה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -20836,7 +20841,8 @@
   "https://www.sadanews.ps/news/365725.html",
   "https://www.sadanews.ps/news/365729.html",
   "https://www.sadanews.ps/news/365733.html",
-  "https://www.sadanews.ps/news/365737.html"
+  "https://www.sadanews.ps/news/365737.html",
+  "https://www.sadanews.ps/news/365741.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -22883,10 +22889,10 @@
   "https://www.wattan.net/ar/news/505431.html",
   "https://www.wattan.net/ar/news/505432.html",
   "https://www.wattan.net/ar/news/505433.html",
-  "https://www.wattan.net/ar/news/505434.html"
+  "https://www.wattan.net/ar/news/505434.html",
+  "https://www.wattan.net/ar/news/505435.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529115",
   "https://alquds.com/ar/posts/529116",
   "https://alquds.com/ar/posts/529117",
   "https://alquds.com/ar/community/5376",
@@ -25885,7 +25891,8 @@
   "https://alquds.com/ar/posts/533658",
   "https://alquds.com/ar/posts/533659",
   "https://alquds.com/ar/posts/533660",
-  "https://alquds.com/ar/posts/533661"
+  "https://alquds.com/ar/posts/533661",
+  "https://alquds.com/ar/posts/533662"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797084776",
@@ -29185,7 +29192,8 @@
   "https://www.iranintl.com/en/202612282044",
   "https://www.iranintl.com/en/202612284498",
   "https://www.iranintl.com/en/202612286405",
-  "https://www.iranintl.com/en/202612282975"
+  "https://www.iranintl.com/en/202612282975",
+  "https://www.iranintl.com/en/202612284379"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
