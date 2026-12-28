@@ -16168,7 +16168,10 @@
   "1001569285",
   "1001569315",
   "1001569267",
-  "1001569335"
+  "1001569335",
+  "1001569277",
+  "1001569340",
+  "1001569339"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -18071,7 +18074,9 @@
   "https://www.calcalistech.com/ctechnews/article/zpp60j8pd",
   "https://www.calcalist.co.il/local_news/article/sjuiuxlzql",
   "https://www.calcalist.co.il/local_news/article/syooxfggqe",
-  "https://www.calcalist.co.il/style/article/b19xrglm7e"
+  "https://www.calcalist.co.il/style/article/b19xrglm7e",
+  "https://www.calcalistech.com/ctechnews/article/hjjvjmlg7e",
+  "https://www.calcalist.co.il/shopping/article/hkilnflfqg"
  ],
  "_model": "gemini-3.6-flash",
  "kan": [
@@ -19557,7 +19562,8 @@
   "2026-12-28 18:35 מיליון רחפנים עד 2028: צה\"ל מקים זרוע רובוטיקה חדשה",
   "2026-12-28 18:35 מיליון רחפנים ועשרת אלפים רובוטים: צה\"ל מקים זרוע רובוטיקה חדשה",
   "2026-12-28 18:47 שרי הקבינט יתכנסו ברביעי בבוקר לדיון ביטחוני והעמקה בנושאים מבצעיים",
-  "2026-12-28 18:52 היועמ\"שית הגישה מחדש את כתב האישום נגד גוטליב"
+  "2026-12-28 18:52 היועמ\"שית הגישה מחדש את כתב האישום נגד גוטליב",
+  "2026-12-28 19:28 בן גביר נגד המפכ\"ל: מורה לשוטרים להרביץ ליהודים, אני מוריד את החסינות, שיתבע אותי"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -20868,7 +20874,8 @@
   "https://www.sadanews.ps/news/365741.html",
   "https://www.sadanews.ps/news/365745.html",
   "https://www.sadanews.ps/articles/365749.html",
-  "https://www.sadanews.ps/news/365753.html"
+  "https://www.sadanews.ps/news/365753.html",
+  "https://www.sadanews.ps/business/365757.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -22922,8 +22929,6 @@
   "https://www.wattan.net/ar/news/505438.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529126",
-  "https://alquds.com/ar/posts/529129",
   "https://alquds.com/ar/posts/529130",
   "https://alquds.com/ar/posts/529133",
   "https://alquds.com/ar/posts/529134",
@@ -25921,7 +25926,9 @@
   "https://alquds.com/ar/posts/533670",
   "https://alquds.com/ar/posts/533671",
   "https://alquds.com/ar/posts/533672",
-  "https://alquds.com/ar/posts/533673"
+  "https://alquds.com/ar/posts/533673",
+  "https://alquds.com/ar/posts/533674",
+  "https://alquds.com/ar/community/5680"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797082838",
