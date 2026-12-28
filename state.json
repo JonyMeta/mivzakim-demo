@@ -4611,7 +4611,8 @@
   "https://www.timesofisrael.com/liveblog_entry/trump-calls-taiwan-part-of-china-in-social-media-post/",
   "https://www.timesofisrael.com/liveblog_entry/woman-78-killed-in-apartment-fire-near-haifa/",
   "https://www.timesofisrael.com/liveblog_entry/idf-names-several-terror-targets-killed-in-recent-gaza-strikes/",
-  "https://www.timesofisrael.com/liveblog_entry/contraband-balloons-floated-over-border-from-egypt-land-in-airbase-idf-says/"
+  "https://www.timesofisrael.com/liveblog_entry/contraband-balloons-floated-over-border-from-egypt-land-in-airbase-idf-says/",
+  "https://www.timesofisrael.com/liveblog_entry/trump-announces-us-strikes-on-cuba/"
  ],
  "maariv": [
   "1393456",
@@ -6701,7 +6702,8 @@
   "1403099",
   "1403108",
   "1403110",
-  "1403111"
+  "1403111",
+  "1403123"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10751,14 +10753,11 @@
   "https://www.haaretz.co.il/news/law/2026-12-28/ty-article/.premium/000001a2-ba82-dba8-a5f6-bfdad3400000",
   "https://www.haaretz.co.il/news/world/america/2026-12-28/ty-article-magazine/.premium/000001a2-b8ec-de81-a5e2-b9ed6e950000",
   "https://www.haaretz.co.il/sport/other/2026-12-28/ty-article/000001a2-bb40-da91-afeb-fbdf088f0000",
-  "https://www.haaretz.co.il/nature/2026-12-28/ty-article/.premium/000001a2-b703-dba8-a5f6-bfdb12ca0000"
+  "https://www.haaretz.co.il/nature/2026-12-28/ty-article/.premium/000001a2-b703-dba8-a5f6-bfdb12ca0000",
+  "https://www.haaretz.co.il/news/education/2026-12-28/ty-article/.premium/000001a2-bb5c-dba8-a5f6-bfde0c970000",
+  "https://www.haaretz.co.il/news/world/america/2026-12-28/ty-article/.premium/000001a2-bb7c-da8c-a9e3-fbfe60b30000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22062545",
-  "https://www.israelhayom.co.il/lifestyle/faith-and-tradition/article/22062650",
-  "https://www.israelhayom.co.il/culture/films/article/22061502",
-  "https://www.israelhayom.co.il/culture/stage/article/22062550",
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22062420",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22062613",
   "https://www.israelhayom.co.il/news/politics/article/22062812",
   "https://www.israelhayom.co.il/news/politics/article/22062642",
@@ -13753,7 +13752,12 @@
   "https://www.israelhayom.co.il/news/local/article/22154915",
   "https://www.israelhayom.co.il/travel/aviation/article/22154950",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22154973",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22154900"
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22154900",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22155089",
+  "https://www.israelhayom.co.il/forreal/localy/article/22154504",
+  "https://www.israelhayom.co.il/forreal/localy/article/22154453",
+  "https://www.israelhayom.co.il/news/local/article/22155134",
+  "https://www.israelhayom.co.il/news/politics/article/22155109"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -22506,7 +22510,9 @@
   "https://www.wattan.net/ar/news/505365.html",
   "https://www.wattan.net/ar/news/505366.html",
   "https://www.wattan.net/ar/news/505367.html",
-  "https://www.wattan.net/ar/news/505369.html"
+  "https://www.wattan.net/ar/news/505369.html",
+  "https://www.wattan.net/ar/news/505368.html",
+  "https://www.wattan.net/ar/news/505370.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/528846",
@@ -25511,7 +25517,6 @@
   "https://alquds.com/ar/posts/533391"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796930525",
   "https://www.aljazeera.net/?t=1797035264",
   "https://www.aljazeera.net/?t=1797034068",
   "https://www.aljazeera.net/?t=1796634231",
@@ -28510,7 +28515,8 @@
   "https://www.aljazeera.net/?t=1798438634",
   "https://www.aljazeera.net/?t=1798432788",
   "https://www.aljazeera.net/?t=1798434625",
-  "https://www.aljazeera.net/?t=1798440632"
+  "https://www.aljazeera.net/?t=1798440632",
+  "https://www.aljazeera.net/?t=1798438619"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -29315,7 +29321,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
