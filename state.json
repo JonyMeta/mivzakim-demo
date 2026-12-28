@@ -2614,7 +2614,8 @@
   "https://www.ynet.co.il/news/article/r1lyxtym7e",
   "https://www.ynet.co.il/news/article/b1jiffjgme",
   "https://www.ynet.co.il/news/article/ryxymkygxl",
-  "https://www.ynet.co.il/news/article/hjzkl00kfqg"
+  "https://www.ynet.co.il/news/article/hjzkl00kfqg",
+  "https://www.ynet.co.il/news/article/r1A5sF1GXg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -17771,7 +17772,8 @@
   "https://www.calcalist.co.il/local_news/article/rjod600kf7x",
   "https://www.calcalist.co.il/market/article/hycnwfkmql",
   "https://www.calcalist.co.il/market/article/1d6g0u2nl",
-  "https://www.calcalist.co.il/calcalistech/article/s18dhtyz7l"
+  "https://www.calcalist.co.il/calcalistech/article/s18dhtyz7l",
+  "https://www.calcalist.co.il/article/h1cvfefb7x"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -29313,5 +29315,7 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
