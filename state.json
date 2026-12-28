@@ -2630,7 +2630,8 @@
   "https://www.ynet.co.il/news/article/rygmfj1m7x",
   "https://www.ynet.co.il/news/article/s1c14ikgmg",
   "https://www.ynet.co.il/news/article/rk3hrjkf7g",
-  "https://www.ynet.co.il/news/article/hkgzc9yfxe"
+  "https://www.ynet.co.il/news/article/hkgzc9yfxe",
+  "https://www.ynet.co.il/news/article/h1jhusjf7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -10796,8 +10797,6 @@
   "https://www.haaretz.co.il/news/world/asia/2026-12-28/ty-article/.premium/000001a2-bb6d-dba8-a5f6-bfffb8fd0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/business/article/22064184",
-  "https://www.israelhayom.co.il/news/local/article/22064241",
   "https://www.israelhayom.co.il/culture/tv/article/22063339",
   "https://www.israelhayom.co.il/news/politics/article/22064238",
   "https://www.israelhayom.co.il/news/politics/article/22064342",
@@ -13795,7 +13794,9 @@
   "https://www.israelhayom.co.il/news/local/article/22156051",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22156264",
   "https://www.israelhayom.co.il/lifestyle/design/article/22155936",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22156108"
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22156108",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22156011",
+  "https://www.israelhayom.co.il/news/defense/article/22156299"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -22604,7 +22605,6 @@
   "https://www.wattan.net/ar/news/505388.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528886",
   "https://alquds.com/ar/posts/528888",
   "https://alquds.com/ar/posts/528889",
   "https://alquds.com/ar/posts/528891",
@@ -25603,13 +25603,10 @@
   "https://alquds.com/ar/posts/533435",
   "https://alquds.com/ar/posts/533438",
   "https://alquds.com/ar/community/5672",
-  "https://alquds.com/ar/posts/533439"
+  "https://alquds.com/ar/posts/533439",
+  "https://alquds.com/ar/posts/533440"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797061185",
-  "https://www.aljazeera.net/?t=1797061554",
-  "https://www.aljazeera.net/?t=1797058086",
-  "https://www.aljazeera.net/?t=1797058890",
   "https://www.aljazeera.net/?t=1797058092",
   "https://www.aljazeera.net/?t=1797058894",
   "https://www.aljazeera.net/?t=1797064474",
@@ -28605,7 +28602,11 @@
   "https://www.aljazeera.net/?t=1797967676",
   "https://www.aljazeera.net/?t=1798447706",
   "https://www.aljazeera.net/?t=1798446906",
-  "https://www.aljazeera.net/?t=1798352301"
+  "https://www.aljazeera.net/?t=1798352301",
+  "https://www.aljazeera.net/?t=1798381294",
+  "https://www.aljazeera.net/?t=1798445710",
+  "https://www.aljazeera.net/?t=1798443022",
+  "https://www.aljazeera.net/?t=1798449871"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -28899,7 +28900,8 @@
   "https://www.iranintl.com/en/202612273812",
   "https://www.iranintl.com/en/202612275953",
   "https://www.iranintl.com/en/202612281547",
-  "https://www.iranintl.com/en/202612286454"
+  "https://www.iranintl.com/en/202612286454",
+  "https://www.iranintl.com/en/202612282044"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
