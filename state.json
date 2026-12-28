@@ -14709,7 +14709,8 @@
   "https://www.jpost.com/israel-news/crime-in-israel/article-919534",
   "https://www.jpost.com/israel-news/defense-news/article-919537",
   "https://www.jpost.com/israel-news/defense-news/article-919538",
-  "https://www.jpost.com/israel-news/culture/article-919540"
+  "https://www.jpost.com/israel-news/culture/article-919540",
+  "https://www.jpost.com/israel-news/culture/article-919541"
  ],
  "globes": [
   "1001565252",
@@ -19131,7 +19132,8 @@
   "2026-12-28 02:01 צה\"ל: לא מכירים תקיפות בדרום לבנון",
   "2026-12-28 02:01 צה\"ל: \"בניגוד לדיווחים - לא תקפנו הלילה במרחב ביירות\"",
   "2026-12-28 02:56 אישה כבת 60 נפצעה אנוש בשרפה בבניין מגורים בדימונה",
-  "2026-12-28 01:31 מודיעין עילית: עשרות ניסו למנוע מעצר חשודים בהשלכת חפצים על אוטובוסים, 7 נעצרו"
+  "2026-12-28 01:31 מודיעין עילית: עשרות ניסו למנוע מעצר חשודים בהשלכת חפצים על אוטובוסים, 7 נעצרו",
+  "2026-12-28 03:38 חבר פרלמנט מחיזבאללה: הפיצוצים בדאחייה נגרמו משרפה במפעל, לא מתקיפה ישראלית"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -25377,8 +25379,6 @@
   "https://alquds.com/ar/posts/533303"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797018159",
-  "https://www.aljazeera.net/?t=1797020233",
   "https://www.aljazeera.net/?t=1797023925",
   "https://www.aljazeera.net/?t=1797025575",
   "https://www.aljazeera.net/?t=1797024111",
@@ -28376,7 +28376,9 @@
   "https://www.aljazeera.net/?t=1798414207",
   "https://www.aljazeera.net/?t=1798404301",
   "https://www.aljazeera.net/?t=1798409254",
-  "https://www.aljazeera.net/?t=1798411378"
+  "https://www.aljazeera.net/?t=1798411378",
+  "https://www.aljazeera.net/?t=1798414629",
+  "https://www.aljazeera.net/?t=1798413323"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -28668,7 +28670,8 @@
   "https://www.iranintl.com/en/202612271880",
   "https://www.iranintl.com/en/202612273098",
   "https://www.iranintl.com/en/202612273812",
-  "https://www.iranintl.com/en/202612275953"
+  "https://www.iranintl.com/en/202612275953",
+  "https://www.iranintl.com/en/202612281547"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -29178,7 +29181,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
