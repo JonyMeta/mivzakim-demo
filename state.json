@@ -18121,7 +18121,7 @@
   "https://www.calcalist.co.il/local_news/article/bkfquzlzqe",
   "https://www.calcalist.co.il/calcalistech/article/byh0084lgmg"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -19611,7 +19611,8 @@
   "2026-12-28 20:24 בדרך לבלפור: משלחת ממשרד רה\"מ סיירה במעון הרשמי לקראת מעבר איזנקוט",
   "2026-12-28 20:29 נתניהו עיכב את פרסום מבקר המדינה באשר לתמלוגים שיקבל מספרו",
   "2026-12-28 20:32 צה\"ל חוקר חלל תת-קרקעי שהתגלה מתחת לבית בכפר פלסטיני בצפון השומרון",
-  "2026-12-28 21:01 כוכב הרשת דניס צ'רקוב נעצר בחשד לאיומים והסתה כלפי ח\"כ אחמד טיבי"
+  "2026-12-28 21:01 כוכב הרשת דניס צ'רקוב נעצר בחשד לאיומים והסתה כלפי ח\"כ אחמד טיבי",
+  "2026-12-28 20:40 הולכת רגל בת 80 נהרגה מפגיעת אוטובוס בבת ים"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -22991,8 +22992,6 @@
   "https://www.wattan.net/ar/news/505449.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5381",
-  "https://alquds.com/ar/posts/529190",
   "https://alquds.com/ar/posts/529191",
   "https://alquds.com/ar/community/5382",
   "https://alquds.com/ar/posts/529192",
@@ -25990,7 +25989,9 @@
   "https://alquds.com/ar/posts/533707",
   "https://alquds.com/ar/posts/533708",
   "https://alquds.com/ar/posts/533709",
-  "https://alquds.com/ar/posts/533711"
+  "https://alquds.com/ar/posts/533711",
+  "https://alquds.com/ar/posts/533712",
+  "https://alquds.com/ar/posts/533713"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797088819",
