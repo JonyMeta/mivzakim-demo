@@ -2643,7 +2643,8 @@
   "https://www.ynet.co.il/news/article/sk311t0ygql",
   "https://www.ynet.co.il/news/article/h1hg1kem7e",
   "https://www.ynet.co.il/news/article/syfzuyxzqe",
-  "https://www.ynet.co.il/news/article/hkqjvkxmme"
+  "https://www.ynet.co.il/news/article/hkqjvkxmme",
+  "https://www.ynet.co.il/news/article/b1teskxgme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -6785,7 +6786,8 @@
   "1403277",
   "1403282",
   "1403284",
-  "1403295"
+  "1403295",
+  "1403299"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10869,19 +10871,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-28/ty-article/.premium/000001a2-b94c-dba8-a5f6-bdde51ac0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/paparazzi/article/22067025",
-  "https://www.israelhayom.co.il/news/welfare/article/22065570",
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22063649",
-  "https://www.israelhayom.co.il/forreal/global/article/22067052",
-  "https://www.israelhayom.co.il/food/restaurant-reviews/article/22061800",
-  "https://www.israelhayom.co.il/food/recipes/article/22036475",
-  "https://www.israelhayom.co.il/opinions/article/22067131",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22067155",
-  "https://www.israelhayom.co.il/opinions/article/22067166",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22067214",
-  "https://www.israelhayom.co.il/maariv-lanoar/teen-magazine/article/22067216",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22067225",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22067265",
   "https://www.israelhayom.co.il/news/politics/article/22067114",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22067322",
   "https://www.israelhayom.co.il/news/welfare/article/22040189",
@@ -13868,7 +13857,20 @@
   "https://www.israelhayom.co.il/travel/tourism-news/article/22158855",
   "https://www.israelhayom.co.il/news/defense/article/22159007",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22158164",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22159094"
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22159094",
+  "https://www.israelhayom.co.il/culture/music/article/22158898",
+  "https://www.israelhayom.co.il/forreal/15_minutes/article/22159305",
+  "https://www.israelhayom.co.il/news/crime/article/22159171",
+  "https://www.israelhayom.co.il/news/local/article/22159260",
+  "https://www.israelhayom.co.il/forreal/localy/article/22158703",
+  "https://www.israelhayom.co.il/forreal/localy/article/22159058",
+  "https://www.israelhayom.co.il/culture/tv/article/22158932",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22159400",
+  "https://www.israelhayom.co.il/news/politics/article/22159347",
+  "https://www.israelhayom.co.il/news/crime/article/22159728",
+  "https://www.israelhayom.co.il/news/crime/article/22159586",
+  "https://www.israelhayom.co.il/sport/sports-economics/article/22159668",
+  "https://www.israelhayom.co.il/food/food-news/article/22156860"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -22776,7 +22778,9 @@
   "https://www.wattan.net/ar/news/505409.html",
   "https://www.wattan.net/ar/news/505411.html",
   "https://www.wattan.net/ar/news/505413.html",
-  "https://www.wattan.net/ar/news/505414.html"
+  "https://www.wattan.net/ar/news/505414.html",
+  "https://www.wattan.net/ar/news/505416.html",
+  "https://www.wattan.net/ar/news/505417.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/529040",
@@ -29590,8 +29594,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
