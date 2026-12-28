@@ -6732,7 +6732,8 @@
   "1403159",
   "1403162",
   "1403168",
-  "1403173"
+  "1403173",
+  "1403176"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -17833,7 +17834,8 @@
   "https://www.calcalistech.com/ctechnews/article/b149xj1gme",
   "https://www.calcalist.co.il/local_news/article/bjfayq1z7x",
   "https://www.calcalist.co.il/market/article/rkxwlsyfmx",
-  "https://www.calcalist.co.il/article/s19olokzxg"
+  "https://www.calcalist.co.il/article/s19olokzxg",
+  "https://www.calcalist.co.il/market/article/rttme92eh"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -29404,7 +29406,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
