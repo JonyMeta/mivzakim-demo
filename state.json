@@ -2636,7 +2636,8 @@
   "https://www.ynet.co.il/news/article/skxe112ygml",
   "https://www.ynet.co.il/news/article/bkiif31zxx",
   "https://www.ynet.co.il/news/article/SkK00u2yG7e",
-  "https://www.ynet.co.il/news/article/ryjyv3kgml"
+  "https://www.ynet.co.il/news/article/ryjyv3kgml",
+  "https://www.ynet.co.il/news/article/ryzjmtkmxg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -20650,7 +20651,8 @@
   "https://www.sadanews.ps/news/365620.html",
   "https://www.sadanews.ps/business/365624.html",
   "https://www.sadanews.ps/articles/365628.html",
-  "https://www.sadanews.ps/articles/365632.html"
+  "https://www.sadanews.ps/articles/365632.html",
+  "https://www.sadanews.ps/news/365647.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -22676,8 +22678,6 @@
   "https://www.wattan.net/ar/news/505404.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528958",
-  "https://alquds.com/ar/community/5370",
   "https://alquds.com/ar/posts/528961",
   "https://alquds.com/ar/posts/528962",
   "https://alquds.com/ar/posts/528963",
@@ -25675,14 +25675,11 @@
   "https://alquds.com/ar/posts/533499",
   "https://alquds.com/ar/posts/533500",
   "https://alquds.com/ar/posts/533501",
-  "https://alquds.com/ar/posts/533502"
+  "https://alquds.com/ar/posts/533502",
+  "https://alquds.com/ar/posts/533505",
+  "https://alquds.com/ar/posts/533506"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797062741",
-  "https://www.aljazeera.net/?t=1797062804",
-  "https://www.aljazeera.net/?t=1796556003",
-  "https://www.aljazeera.net/?t=1796987990",
-  "https://www.aljazeera.net/?t=1797061972",
   "https://www.aljazeera.net/?t=1797068770",
   "https://www.aljazeera.net/?t=1797065302",
   "https://www.aljazeera.net/?t=1797060985",
@@ -28677,7 +28674,12 @@
   "https://www.aljazeera.net/?t=1798443868",
   "https://www.aljazeera.net/?t=1798444649",
   "https://www.aljazeera.net/?t=1798452710",
-  "https://www.aljazeera.net/?t=1798447908"
+  "https://www.aljazeera.net/?t=1798447908",
+  "https://www.aljazeera.net/?t=1798439477",
+  "https://www.aljazeera.net/?t=1798452265",
+  "https://www.aljazeera.net/?t=1798449877",
+  "https://www.aljazeera.net/?t=1798441003",
+  "https://www.aljazeera.net/?t=1798374400"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
