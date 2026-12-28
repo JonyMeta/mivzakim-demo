@@ -2664,7 +2664,8 @@
   "https://www.ynet.co.il/news/article/SJ6HQzxGmx",
   "https://www.ynet.co.il/news/article/rjylxgegqx",
   "https://www.ynet.co.il/news/article/bjohomgzmx",
-  "https://www.ynet.co.il/news/article/bkoh6wxzmg"
+  "https://www.ynet.co.il/news/article/bkoh6wxzmg",
+  "https://www.ynet.co.il/news/article/bj0977ef7g"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -10936,7 +10937,12 @@
   "https://www.haaretz.co.il/news/world/america/2026-12-28/ty-article/.premium/000001a2-bd86-dcd0-adbf-bd97a3700000",
   "https://www.haaretz.co.il/news/weather/2026-12-28/ty-article/.premium/000001a2-bd2b-d0fc-ade3-bf3f564f0000",
   "https://www.haaretz.co.il/gallery/cinema/2026-12-28/ty-article/.premium/000001a2-bdae-d834-a7fb-bfee477d0000",
-  "https://www.haaretz.co.il/news/politi/2026-12-28/ty-article/.premium/000001a2-bd8e-da91-afeb-fd9feef50000"
+  "https://www.haaretz.co.il/news/politi/2026-12-28/ty-article/.premium/000001a2-bd8e-da91-afeb-fd9feef50000",
+  "https://www.haaretz.co.il/opinions/2026-12-28/ty-article-opinion/.premium/000001a2-bd89-df37-aff6-bfbb09250000",
+  "https://www.haaretz.co.il/opinions/letters/2026-12-28/ty-article-opinion/.premium/000001a2-bbaf-dba8-a5f6-bfff3a880000",
+  "https://www.haaretz.co.il/opinions/letters/2026-12-28/ty-article-opinion/.premium/000001a2-bcca-dcd0-adbf-bcdfabad0000",
+  "https://www.haaretz.co.il/opinions/2026-12-28/ty-article-opinion/.premium/000001a2-bd6e-da91-afeb-fdffa99a0000",
+  "https://www.haaretz.co.il/opinions/2026-12-28/ty-article-opinion/.premium/000001a2-bd6b-da8c-a9e3-ffff82c70000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/tech/apps/article/22067941",
@@ -14974,7 +14980,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919593",
   "https://www.jpost.com/israel-news/defense-news/article-919591",
   "https://www.jpost.com/israel-news/defense-news/article-919600",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919615"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919615",
+  "https://www.jpost.com/israel-news/culture/article-919613"
  ],
  "globes": [
   "1001565252",
@@ -18089,7 +18096,7 @@
   "https://www.calcalist.co.il/shopping/article/hkilnflfqg",
   "https://www.calcalist.co.il/world_news/article/s1u00ngggqe"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -22942,7 +22949,8 @@
   "https://www.wattan.net/ar/news/505439.html",
   "https://www.wattan.net/ar/news/505440.html",
   "https://www.wattan.net/ar/news/505441.html",
-  "https://www.wattan.net/ar/news/505442.html"
+  "https://www.wattan.net/ar/news/505442.html",
+  "https://www.wattan.net/ar/news/505443.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/529157",
@@ -25947,7 +25955,6 @@
   "https://alquds.com/ar/community/5682"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797093167",
   "https://www.aljazeera.net/?t=1797074005",
   "https://www.aljazeera.net/?t=1797088827",
   "https://www.aljazeera.net/?t=1797096234",
@@ -28946,7 +28953,8 @@
   "https://www.aljazeera.net/?t=1798471575",
   "https://www.aljazeera.net/?t=1798472244",
   "https://www.aljazeera.net/?t=1798473981",
-  "https://www.aljazeera.net/?t=1798480123"
+  "https://www.aljazeera.net/?t=1798480123",
+  "https://www.aljazeera.net/?t=1798474518"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
