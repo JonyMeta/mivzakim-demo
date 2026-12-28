@@ -10725,8 +10725,6 @@
   "https://www.haaretz.co.il/news/security/2026-12-28/ty-article-magazine/.premium/000001a2-a74c-dba8-a5f6-afdebd2d0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/22062005",
-  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22062026",
   "https://www.israelhayom.co.il/news/world-news/other/article/22061525",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22062068",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22062246",
@@ -13724,7 +13722,9 @@
   "https://www.israelhayom.co.il/business/article/22154300",
   "https://www.israelhayom.co.il/culture/tv/article/22147679",
   "https://www.israelhayom.co.il/forreal/localy/article/22152456",
-  "https://www.israelhayom.co.il/travel/aviation/article/22132580"
+  "https://www.israelhayom.co.il/travel/aviation/article/22132580",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22152155",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22154764"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -22431,7 +22431,8 @@
   "https://www.wattan.net/ar/news/505355.html",
   "https://www.wattan.net/ar/news/505356.html",
   "https://www.wattan.net/ar/news/505357.html",
-  "https://www.wattan.net/ar/news/505358.html"
+  "https://www.wattan.net/ar/news/505358.html",
+  "https://www.wattan.net/ar/news/505359.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/528807",
@@ -25436,7 +25437,6 @@
   "https://alquds.com/ar/posts/533330"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797019511",
   "https://www.aljazeera.net/?t=1797023574",
   "https://www.aljazeera.net/?t=1797024277",
   "https://www.aljazeera.net/?t=1797018848",
@@ -28435,7 +28435,8 @@
   "https://www.aljazeera.net/?t=1798413323",
   "https://www.aljazeera.net/?t=1798418122",
   "https://www.aljazeera.net/?t=1798424220",
-  "https://www.aljazeera.net/?t=1798402355"
+  "https://www.aljazeera.net/?t=1798402355",
+  "https://www.aljazeera.net/?t=1798431632"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -29056,7 +29057,8 @@
   "https://www.cnn.com/2026/12/26/middleeast/israel-protests-eisenkot-netanyahu-intl-hnk",
   "https://www.cnn.com/2026/12/27/middleeast/gulfs-gamble-on-trump-intl",
   "https://www.cnn.com/2026/12/27/middleeast/eisenkot-firm-hand-netanyahu-protests-intl",
-  "https://www.cnn.com/2026/12/27/politics/video/how-will-jeffries-jordan-navigate-new-era-in-the-house-two-advisers-weigh-in"
+  "https://www.cnn.com/2026/12/27/politics/video/how-will-jeffries-jordan-navigate-new-era-in-the-house-two-advisers-weigh-in",
+  "https://www.cnn.com/2026/12/28/middleeast/bashar-al-assad-syria-two-years-on-intl"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
