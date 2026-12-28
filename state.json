@@ -2655,7 +2655,9 @@
   "https://www.ynet.co.il/news/article/hjakrlgz7g",
   "https://www.ynet.co.il/news/article/rkdwjgxf7x",
   "https://www.ynet.co.il/news/article/bk00pz11gmmg",
-  "https://www.ynet.co.il/news/article/s16pz11gz7e"
+  "https://www.ynet.co.il/news/article/s16pz11gz7e",
+  "https://www.ynet.co.il/news/article/rydp7zggqx",
+  "https://www.ynet.co.il/news/article/s19bq11lzml"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4687,7 +4689,9 @@
   "https://www.timesofisrael.com/liveblog_entry/knesset-national-security-panel-chair-vows-firm-response-to-violent-riots/",
   "https://www.timesofisrael.com/liveblog_entry/ben-gvir-accuses-government-of-orchestrating-false-campaign-to-discredit-right-wing-protests/",
   "https://www.timesofisrael.com/liveblog_entry/knesset-oks-minimum-15-tax-on-multinational-corporations-as-part-of-global-bid-to-close-loopholes/",
-  "https://www.timesofisrael.com/liveblog_entry/trump-says-rubio-to-have-major-talks-with-senior-cuban-officials/"
+  "https://www.timesofisrael.com/liveblog_entry/trump-says-rubio-to-have-major-talks-with-senior-cuban-officials/",
+  "https://www.timesofisrael.com/liveblog_entry/trump-says-us-has-not-seen-activity-at-irans-pickaxe-mountain-nuclear-site/",
+  "https://www.timesofisrael.com/liveblog_entry/us-strikes-on-cuba-a-violation-of-international-law-un-chief-says/"
  ],
  "maariv": [
   "1393456",
@@ -16127,7 +16131,8 @@
   "1001569129",
   "1001569185",
   "1001569258",
-  "1001569287"
+  "1001569287",
+  "1001569291"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -19500,7 +19505,8 @@
   "2026-12-28 13:52 רכב עולה באש באום אל פחם בעקבות פיצוץ בלוני גז שהיו בתוכו; גבר נפצע בינוני",
   "2026-12-28 15:21 לראשונה: תמונה קצינת תותחנים ראשית בצה\"ל. תא\"ל אליעד מואטי ימונה למפקד אוגדת איו\"ש",
   "2026-12-28 16:35 טראמפ: ייתכנו תקיפות נוספות נגד קובה",
-  "2026-12-28 16:57 טראמפ: התקיפה בקובה הייתה צריכה להיעשות בעבר, הם פיתחו כטב\"מים וטילים מתקדמים בסודיות"
+  "2026-12-28 16:57 טראמפ: התקיפה בקובה הייתה צריכה להיעשות בעבר, הם פיתחו כטב\"מים וטילים מתקדמים בסודיות",
+  "2026-12-28 17:42 ראש ממשלת יפן ורה\"מ איזנקוט שוחחו; השניים דנו בחיזוק היחסים לקראת ציון 75 שנה לכינונם"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -22848,15 +22854,11 @@
   "https://www.wattan.net/ar/news/505425.html",
   "https://www.wattan.net/ar/news/505427.html",
   "https://www.wattan.net/ar/news/505428.html",
-  "https://www.wattan.net/ar/news/505429.html"
+  "https://www.wattan.net/ar/news/505429.html",
+  "https://www.wattan.net/ar/news/505430.html",
+  "https://www.wattan.net/ar/news/505431.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529097",
-  "https://alquds.com/ar/posts/529098",
-  "https://alquds.com/ar/posts/529100",
-  "https://alquds.com/ar/posts/529105",
-  "https://alquds.com/ar/posts/529106",
-  "https://alquds.com/ar/posts/529107",
   "https://alquds.com/ar/posts/529108",
   "https://alquds.com/ar/posts/529109",
   "https://alquds.com/ar/posts/529110",
@@ -25850,11 +25852,15 @@
   "https://alquds.com/ar/posts/533639",
   "https://alquds.com/ar/posts/533641",
   "https://alquds.com/ar/posts/533642",
-  "https://alquds.com/ar/posts/533643"
+  "https://alquds.com/ar/posts/533643",
+  "https://alquds.com/ar/posts/533646",
+  "https://alquds.com/ar/posts/533647",
+  "https://alquds.com/ar/posts/533648",
+  "https://alquds.com/ar/posts/533651",
+  "https://alquds.com/ar/posts/533652",
+  "https://alquds.com/ar/posts/533653"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797081451",
-  "https://www.aljazeera.net/?t=1797075162",
   "https://www.aljazeera.net/?t=1797058629",
   "https://www.aljazeera.net/?t=1797081841",
   "https://www.aljazeera.net/?t=1797082571",
@@ -28852,7 +28858,9 @@
   "https://www.aljazeera.net/?t=1798454307",
   "https://www.aljazeera.net/?t=1798469943",
   "https://www.aljazeera.net/?t=1798466756",
-  "https://www.aljazeera.net/?t=1798469328"
+  "https://www.aljazeera.net/?t=1798469328",
+  "https://www.aljazeera.net/?t=1798459695",
+  "https://www.aljazeera.net/?t=1798465230"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
