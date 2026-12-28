@@ -10800,7 +10800,8 @@
   "https://www.haaretz.co.il/news/politi/2026-12-28/ty-article/.premium/000001a2-bb92-d3dc-a3ba-fbdbbf960000",
   "https://www.haaretz.co.il/debate/2026-12-28/ty-article-opinion/.free/000001a2-bbd3-da8c-a9e3-fbff317f0000",
   "https://www.haaretz.co.il/news/world/asia/2026-12-28/ty-article/.premium/000001a2-bb6d-dba8-a5f6-bfffb8fd0000",
-  "https://www.haaretz.co.il/news/security/2026-12-28/ty-article-magazine/.premium/eca/000001a2-a74c-dba8-a5f6-afdebd2d0000"
+  "https://www.haaretz.co.il/news/security/2026-12-28/ty-article-magazine/.premium/eca/000001a2-a74c-dba8-a5f6-afdebd2d0000",
+  "https://www.haaretz.co.il/news/politics/2026-12-28/ty-article/.premium/000001a2-bbe2-da91-afeb-fbff9a620000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/world-news/europe/article/22064845",
@@ -16000,7 +16001,8 @@
   "1001569212",
   "1001569213",
   "1001569214",
-  "1001569216"
+  "1001569216",
+  "1001569217"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -22620,13 +22622,10 @@
   "https://www.wattan.net/ar/news/505385.html",
   "https://www.wattan.net/ar/news/505386.html",
   "https://www.wattan.net/ar/news/505387.html",
-  "https://www.wattan.net/ar/news/505388.html"
+  "https://www.wattan.net/ar/news/505388.html",
+  "https://www.wattan.net/ar/news/505394.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528904",
-  "https://alquds.com/ar/posts/528905",
-  "https://alquds.com/ar/posts/528908",
-  "https://alquds.com/ar/posts/528909",
   "https://alquds.com/ar/posts/528910",
   "https://alquds.com/ar/posts/528911",
   "https://alquds.com/ar/community/5368",
@@ -25622,7 +25621,11 @@
   "https://alquds.com/ar/posts/533452",
   "https://alquds.com/ar/posts/533454",
   "https://alquds.com/ar/posts/533456",
-  "https://alquds.com/ar/posts/533457"
+  "https://alquds.com/ar/posts/533457",
+  "https://alquds.com/ar/posts/533459",
+  "https://alquds.com/ar/posts/533460",
+  "https://alquds.com/ar/posts/533461",
+  "https://alquds.com/ar/posts/533462"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797064036",
@@ -29432,5 +29435,7 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
