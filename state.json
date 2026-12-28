@@ -10691,7 +10691,6 @@
   "https://www.haaretz.co.il/riddles/sikum-riddles/2026-12-28/ty-article-opinion/.premium/000001a2-b983-df37-aff6-bbb3f92f0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/localy/article/22061484",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22061641",
   "https://www.israelhayom.co.il/news/local/article/22047648",
   "https://www.israelhayom.co.il/sport/offside/article/22061755",
@@ -13690,7 +13689,8 @@
   "https://www.israelhayom.co.il/news/world-news/usa/article/22154451",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22154461",
   "https://www.israelhayom.co.il/forreal/localy/article/22154476",
-  "https://www.israelhayom.co.il/news/defense/article/22154508"
+  "https://www.israelhayom.co.il/news/defense/article/22154508",
+  "https://www.israelhayom.co.il/weather/article/22154286"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -29167,5 +29167,7 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
