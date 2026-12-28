@@ -4656,7 +4656,9 @@
   "https://www.timesofisrael.com/liveblog_entry/dozens-arrested-over-alleged-hamas-ties-in-hebron-raid-israel-says/",
   "https://www.timesofisrael.com/liveblog_entry/one-injured-in-umm-al-fahm-car-blast/",
   "https://www.timesofisrael.com/liveblog_entry/bezeq-tycoon-elovitch-cleared-of-graft-charges-unrelated-to-netanyahu-case/",
-  "https://www.timesofisrael.com/liveblog_entry/more-small-businesses-went-under-in-2026-but-more-new-ones-opened-as-well-study-finds/"
+  "https://www.timesofisrael.com/liveblog_entry/more-small-businesses-went-under-in-2026-but-more-new-ones-opened-as-well-study-finds/",
+  "https://www.timesofisrael.com/liveblog_entry/umm-al-fahm-blast-blamed-on-gas-canister/",
+  "https://www.timesofisrael.com/liveblog_entry/deputy-defense-minister-hamad-amar-resigns-from-knesset-under-norwegian-law/"
  ],
  "maariv": [
   "1393456",
@@ -10841,7 +10843,8 @@
   "https://www.haaretz.co.il/opinions/2026-12-28/ty-article/.premium/000001a2-bc52-da91-afeb-fcdf6aac0000",
   "https://www.haaretz.co.il/nature/2026-12-28/ty-article/.premium/000001a2-bbd7-de37-a5b6-bfdfd5c60000",
   "https://www.haaretz.co.il/sport/israel-soccer/2026-12-28/ty-article-magazine/.premium/000001a2-bc5a-df37-aff6-bffabc650000",
-  "https://www.haaretz.co.il/sport/2026-12-28/ty-article/.premium/000001a2-b7b5-df37-aff6-bfb704430000"
+  "https://www.haaretz.co.il/sport/2026-12-28/ty-article/.premium/000001a2-b7b5-df37-aff6-bfb704430000",
+  "https://www.haaretz.co.il/news/law/2026-12-28/ty-article/.premium/000001a2-bc7d-da91-afeb-fcff87f70000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/horoscopes/libra/article/22039981",
@@ -17932,7 +17935,7 @@
   "https://www.calcalist.co.il/market/article/b1bmba1z7g",
   "https://www.calcalist.co.il/article/byjznakmme"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -22735,7 +22738,6 @@
   "https://www.wattan.net/ar/news/505413.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528997",
   "https://alquds.com/ar/posts/528998",
   "https://alquds.com/ar/posts/529001",
   "https://alquds.com/ar/posts/529017",
@@ -25734,11 +25736,10 @@
   "https://alquds.com/ar/posts/533531",
   "https://alquds.com/ar/posts/533532",
   "https://alquds.com/ar/community/5675",
-  "https://alquds.com/ar/posts/533533"
+  "https://alquds.com/ar/posts/533533",
+  "https://alquds.com/ar/posts/533534"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797064747",
-  "https://www.aljazeera.net/?t=1797075096",
   "https://www.aljazeera.net/?t=1796978863",
   "https://www.aljazeera.net/?t=1797075489",
   "https://www.aljazeera.net/?t=1797076517",
@@ -28736,7 +28737,9 @@
   "https://www.aljazeera.net/?t=1798458848",
   "https://www.aljazeera.net/?t=1798394201",
   "https://www.aljazeera.net/?t=1797935055",
-  "https://www.aljazeera.net/?t=1798458968"
+  "https://www.aljazeera.net/?t=1798458968",
+  "https://www.aljazeera.net/?t=1798444788",
+  "https://www.aljazeera.net/?t=1798453988"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -29546,5 +29549,8 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
