@@ -10876,7 +10876,9 @@
   "https://www.haaretz.co.il/news/politics/2026-12-28/ty-article/.premium/000001a2-b94c-dba8-a5f6-bdde51ac0000",
   "https://www.haaretz.co.il/news/politics/2026-12-28/ty-article/.premium/000001a2-bcbe-da8c-a9e3-fefee9870000",
   "https://www.haaretz.co.il/gallery/2026-12-28/ty-article/.premium/000001a2-bcde-d834-a7fb-bfdefc960000",
-  "https://www.haaretz.co.il/food/nuritpeled/2026-12-28/ty-article-recipe/000001a2-b7ce-dcd0-adbf-bfdf08490000"
+  "https://www.haaretz.co.il/food/nuritpeled/2026-12-28/ty-article-recipe/000001a2-b7ce-dcd0-adbf-bfdf08490000",
+  "https://www.haaretz.co.il/news/world/america/2026-12-28/ty-article/.premium/000001a2-bd08-df37-aff6-bfbae1080000",
+  "https://www.haaretz.co.il/gallery/galleryfriday/badculture/2026-12-28/ty-article-magazine/.highlight/000001a2-bc8c-da8c-a9e3-fefec7310000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/local/article/22067431",
@@ -17989,7 +17991,7 @@
   "https://www.calcalist.co.il/market/article/sk1ceexf7g",
   "https://www.calcalist.co.il/world_news/article/ryc3begzqx"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -19463,7 +19465,8 @@
   "2026-12-28 13:52 דיווח: רכב עולה באש באום אל פחם; גבר פצוע בינוני. הנסיבות בבדיקה",
   "2026-12-28 14:06 עלות הנזקים מההפגנות בשבועיים האחרונים באיילון - כ-1.8 מיליון ש\"ח",
   "2026-12-28 13:52 רכב עולה באש באום אל פחם בעקבות פיצוץ בלוני גז שהיו בתוכו; גבר נפצע בינוני",
-  "2026-12-28 15:21 לראשונה: תמונה קצינת תותחנים ראשית בצה\"ל. תא\"ל אליעד מואטי ימונה למפקד אוגדת איו\"ש"
+  "2026-12-28 15:21 לראשונה: תמונה קצינת תותחנים ראשית בצה\"ל. תא\"ל אליעד מואטי ימונה למפקד אוגדת איו\"ש",
+  "2026-12-28 16:35 טראמפ: ייתכנו תקיפות נוספות נגד קובה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -22807,8 +22810,6 @@
   "https://www.wattan.net/ar/news/505422.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529055",
-  "https://alquds.com/ar/posts/529056",
   "https://alquds.com/ar/posts/529057",
   "https://alquds.com/ar/posts/529058",
   "https://alquds.com/ar/posts/529059",
@@ -25806,10 +25807,11 @@
   "https://alquds.com/ar/posts/533576",
   "https://alquds.com/ar/posts/533579",
   "https://alquds.com/ar/posts/533582",
-  "https://alquds.com/ar/posts/533585"
+  "https://alquds.com/ar/posts/533585",
+  "https://alquds.com/ar/posts/533596",
+  "https://alquds.com/ar/posts/533597"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797076845",
   "https://www.aljazeera.net/?t=1797077729",
   "https://www.aljazeera.net/?t=1796984914",
   "https://www.aljazeera.net/?t=1797067948",
@@ -28808,7 +28810,8 @@
   "https://www.aljazeera.net/?t=1798454579",
   "https://www.aljazeera.net/?t=1798464632",
   "https://www.aljazeera.net/?t=1798447287",
-  "https://www.aljazeera.net/?t=1798436404"
+  "https://www.aljazeera.net/?t=1798436404",
+  "https://www.aljazeera.net/?t=1798385511"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
