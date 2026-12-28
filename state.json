@@ -15009,7 +15009,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919620",
   "https://www.jpost.com/israel-news/crime-in-israel/article-919614",
   "https://www.jpost.com/israel-news/article-919609",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919629"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919629",
+  "https://www.jpost.com/israel-news/article-919627"
  ],
  "globes": [
   "1001565252",
@@ -18128,7 +18129,7 @@
   "https://www.calcalist.co.il/calcalistech/article/byh0084lgmg",
   "https://www.calcalist.co.il/world_news/article/s12fqmxfmx"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -23002,7 +23003,8 @@
   "https://www.wattan.net/ar/news/505452.html",
   "https://www.wattan.net/ar/news/505453.html",
   "https://www.wattan.net/ar/news/505451.html",
-  "https://www.wattan.net/ar/news/505454.html"
+  "https://www.wattan.net/ar/news/505454.html",
+  "https://www.wattan.net/ar/news/505455.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/529203",
@@ -26007,7 +26009,6 @@
   "https://alquds.com/ar/posts/533730"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797088245",
   "https://www.aljazeera.net/?t=1797101949",
   "https://www.aljazeera.net/?t=1797102696",
   "https://www.aljazeera.net/?t=1797098945",
@@ -29006,7 +29007,8 @@
   "https://www.aljazeera.net/?t=1798480459",
   "https://www.aljazeera.net/?t=1798482316",
   "https://www.aljazeera.net/?t=1798475090",
-  "https://www.aljazeera.net/?t=1798468846"
+  "https://www.aljazeera.net/?t=1798468846",
+  "https://www.aljazeera.net/?t=1798489041"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -29824,7 +29826,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
