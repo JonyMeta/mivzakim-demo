@@ -17766,7 +17766,7 @@
   "https://www.calcalist.co.il/local_news/article/rjod600kf7x",
   "https://www.calcalist.co.il/market/article/hycnwfkmql"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -20495,7 +20495,8 @@
   "https://www.sadanews.ps/news/365517.html",
   "https://www.sadanews.ps/news/365521.html",
   "https://www.sadanews.ps/news/365525.html",
-  "https://www.sadanews.ps/news/365536.html"
+  "https://www.sadanews.ps/news/365536.html",
+  "https://www.sadanews.ps/news/365540.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -22495,21 +22496,6 @@
   "https://www.wattan.net/ar/news/505367.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528826",
-  "https://alquds.com/ar/posts/528827",
-  "https://alquds.com/ar/posts/528828",
-  "https://alquds.com/ar/posts/528829",
-  "https://alquds.com/ar/posts/528830",
-  "https://alquds.com/ar/posts/528831",
-  "https://alquds.com/ar/community/5366",
-  "https://alquds.com/ar/posts/528832",
-  "https://alquds.com/ar/posts/528833",
-  "https://alquds.com/ar/posts/528834",
-  "https://alquds.com/ar/posts/528835",
-  "https://alquds.com/ar/posts/528836",
-  "https://alquds.com/ar/posts/528837",
-  "https://alquds.com/ar/posts/528838",
-  "https://alquds.com/ar/posts/528839",
   "https://alquds.com/ar/posts/528840",
   "https://alquds.com/ar/posts/528843",
   "https://alquds.com/ar/posts/528844",
@@ -25494,7 +25480,22 @@
   "https://alquds.com/ar/posts/533368",
   "https://alquds.com/ar/posts/533369",
   "https://alquds.com/ar/posts/533370",
-  "https://alquds.com/ar/posts/533371"
+  "https://alquds.com/ar/posts/533371",
+  "https://alquds.com/ar/community/5668",
+  "https://alquds.com/ar/posts/533374",
+  "https://alquds.com/ar/posts/533375",
+  "https://alquds.com/ar/posts/533376",
+  "https://alquds.com/ar/posts/533377",
+  "https://alquds.com/ar/posts/533378",
+  "https://alquds.com/ar/posts/533379",
+  "https://alquds.com/ar/posts/533381",
+  "https://alquds.com/ar/posts/533380",
+  "https://alquds.com/ar/posts/533382",
+  "https://alquds.com/ar/posts/533383",
+  "https://alquds.com/ar/posts/533385",
+  "https://alquds.com/ar/posts/533384",
+  "https://alquds.com/ar/posts/533386",
+  "https://alquds.com/ar/posts/533388"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797031245",
@@ -29301,5 +29302,8 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
