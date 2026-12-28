@@ -2652,7 +2652,8 @@
   "https://www.ynet.co.il/news/article/hjk7ueefxg",
   "https://www.ynet.co.il/news/article/bynyoexg7l",
   "https://www.ynet.co.il/news/article/rjjlwyegml",
-  "https://www.ynet.co.il/news/article/hjakrlgz7g"
+  "https://www.ynet.co.il/news/article/hjakrlgz7g",
+  "https://www.ynet.co.il/news/article/rkdwjgxf7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4683,7 +4684,8 @@
   "https://www.timesofisrael.com/liveblog_entry/cuban-foreign-minister-denies-any-talks-with-washington/",
   "https://www.timesofisrael.com/liveblog_entry/knesset-national-security-panel-chair-vows-firm-response-to-violent-riots/",
   "https://www.timesofisrael.com/liveblog_entry/ben-gvir-accuses-government-of-orchestrating-false-campaign-to-discredit-right-wing-protests/",
-  "https://www.timesofisrael.com/liveblog_entry/knesset-oks-minimum-15-tax-on-multinational-corporations-as-part-of-global-bid-to-close-loopholes/"
+  "https://www.timesofisrael.com/liveblog_entry/knesset-oks-minimum-15-tax-on-multinational-corporations-as-part-of-global-bid-to-close-loopholes/",
+  "https://www.timesofisrael.com/liveblog_entry/trump-says-rubio-to-have-major-talks-with-senior-cuban-officials/"
  ],
  "maariv": [
   "1393456",
@@ -14924,7 +14926,8 @@
   "https://www.jpost.com/israel-news/crime-in-israel/article-919588",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919583",
   "https://www.jpost.com/israel-news/article-919563",
-  "https://www.jpost.com/israel-news/article-919599"
+  "https://www.jpost.com/israel-news/article-919599",
+  "https://www.jpost.com/israel-news/crime-in-israel/article-919596"
  ],
  "globes": [
   "1001565252",
@@ -16118,7 +16121,8 @@
   "1001569251",
   "1001569254",
   "1001569129",
-  "1001569185"
+  "1001569185",
+  "1001569258"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -18010,9 +18014,10 @@
   "https://www.calcalist.co.il/world_news/article/h1bj4exfmx",
   "https://www.calcalistech.com/ctechnews/article/ycchfbhkx",
   "https://www.calcalist.co.il/local_news/article/b114zxlf7g",
-  "https://www.calcalist.co.il/real-estate/article/rkjslllfxx"
+  "https://www.calcalist.co.il/real-estate/article/rkjslllfxx",
+  "https://www.calcalistech.com/ctechnews/article/thfs5h6o1"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -20793,7 +20798,8 @@
   "https://www.sadanews.ps/news/365703.html",
   "https://www.sadanews.ps/news/365714.html",
   "https://www.sadanews.ps/news/365725.html",
-  "https://www.sadanews.ps/news/365729.html"
+  "https://www.sadanews.ps/news/365729.html",
+  "https://www.sadanews.ps/news/365733.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -22836,8 +22842,6 @@
   "https://www.wattan.net/ar/news/505427.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529094",
-  "https://alquds.com/ar/community/5375",
   "https://alquds.com/ar/posts/529097",
   "https://alquds.com/ar/posts/529098",
   "https://alquds.com/ar/posts/529100",
@@ -25835,14 +25839,11 @@
   "https://alquds.com/ar/posts/533634",
   "https://alquds.com/ar/posts/533635",
   "https://alquds.com/ar/posts/533639",
-  "https://alquds.com/ar/posts/533641"
+  "https://alquds.com/ar/posts/533641",
+  "https://alquds.com/ar/posts/533642",
+  "https://alquds.com/ar/posts/533643"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797067446",
-  "https://www.aljazeera.net/?t=1797070116",
-  "https://www.aljazeera.net/?t=1797066265",
-  "https://www.aljazeera.net/?t=1797081717",
-  "https://www.aljazeera.net/?t=1796901127",
   "https://www.aljazeera.net/?t=1797081451",
   "https://www.aljazeera.net/?t=1797075162",
   "https://www.aljazeera.net/?t=1797058629",
@@ -28837,7 +28838,12 @@
   "https://www.aljazeera.net/?t=1798465867",
   "https://www.aljazeera.net/?t=1798466191",
   "https://www.aljazeera.net/?t=1798467343",
-  "https://www.aljazeera.net/?t=1798464696"
+  "https://www.aljazeera.net/?t=1798464696",
+  "https://www.aljazeera.net/?t=1798465164",
+  "https://www.aljazeera.net/?t=1798454307",
+  "https://www.aljazeera.net/?t=1798469943",
+  "https://www.aljazeera.net/?t=1798466756",
+  "https://www.aljazeera.net/?t=1798469328"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
