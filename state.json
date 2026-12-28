@@ -4706,7 +4706,8 @@
   "https://www.timesofisrael.com/liveblog_entry/tanker-struck-by-projectile-east-of-omans-kumzar-uk-maritime-group-says/",
   "https://www.timesofisrael.com/liveblog_entry/argentine-government-says-it-supports-cubans-freedom-and-trump/",
   "https://www.timesofisrael.com/liveblog_entry/ag-refiles-indictment-against-far-right-mk-gotliv-for-exposing-identity-of-shin-bet-agent/",
-  "https://www.timesofisrael.com/liveblog_entry/ministers-said-to-slam-shin-bet-for-not-taking-violent-riots-seriously/"
+  "https://www.timesofisrael.com/liveblog_entry/ministers-said-to-slam-shin-bet-for-not-taking-violent-riots-seriously/",
+  "https://www.timesofisrael.com/liveblog_entry/palestinian-death-toll-since-start-of-gaza-war-has-reached-75000-hamas-run-health-ministry-says/"
  ],
  "maariv": [
   "1393456",
@@ -6836,7 +6837,8 @@
   "1403352",
   "1403359",
   "1403371",
-  "1403373"
+  "1403373",
+  "1403380"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10937,8 +10939,6 @@
   "https://www.haaretz.co.il/news/politi/2026-12-28/ty-article/.premium/000001a2-bd8e-da91-afeb-fd9feef50000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22068466",
-  "https://www.israelhayom.co.il/travel/travel-in-israel/article/22068451",
   "https://www.israelhayom.co.il/tech/apps/article/22067941",
   "https://www.israelhayom.co.il/news/politics/article/22068723",
   "https://www.israelhayom.co.il/lifestyle/fashion/article/22068663",
@@ -13936,7 +13936,9 @@
   "https://www.israelhayom.co.il/culture/films/article/22161650",
   "https://www.israelhayom.co.il/news/politics/article/22161714",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22161193",
-  "https://www.israelhayom.co.il/culture/tv/article/22161747"
+  "https://www.israelhayom.co.il/culture/tv/article/22161747",
+  "https://www.israelhayom.co.il/culture/tv/article/22161980",
+  "https://www.israelhayom.co.il/forreal/localy/article/22161798"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -14971,7 +14973,8 @@
   "https://www.jpost.com/israel-news/crime-in-israel/article-919596",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919593",
   "https://www.jpost.com/israel-news/defense-news/article-919591",
-  "https://www.jpost.com/israel-news/defense-news/article-919600"
+  "https://www.jpost.com/israel-news/defense-news/article-919600",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919615"
  ],
  "globes": [
   "1001565252",
@@ -18086,7 +18089,7 @@
   "https://www.calcalist.co.il/shopping/article/hkilnflfqg",
   "https://www.calcalist.co.il/world_news/article/s1u00ngggqe"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -22938,11 +22941,10 @@
   "https://www.wattan.net/ar/news/505438.html",
   "https://www.wattan.net/ar/news/505439.html",
   "https://www.wattan.net/ar/news/505440.html",
-  "https://www.wattan.net/ar/news/505441.html"
+  "https://www.wattan.net/ar/news/505441.html",
+  "https://www.wattan.net/ar/news/505442.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529147",
-  "https://alquds.com/ar/posts/529156",
   "https://alquds.com/ar/posts/529157",
   "https://alquds.com/ar/posts/529158",
   "https://alquds.com/ar/posts/529159",
@@ -25940,7 +25942,9 @@
   "https://alquds.com/ar/posts/533678",
   "https://alquds.com/ar/posts/533679",
   "https://alquds.com/ar/posts/533683",
-  "https://alquds.com/ar/posts/533684"
+  "https://alquds.com/ar/posts/533684",
+  "https://alquds.com/ar/posts/533685",
+  "https://alquds.com/ar/community/5682"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797093167",
@@ -29759,7 +29763,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
