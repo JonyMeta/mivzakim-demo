@@ -10858,12 +10858,6 @@
   "https://www.haaretz.co.il/news/2026-12-28/ty-article/000001a2-bcbe-da8c-a9e3-fefee9870000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/other/article/22066860",
-  "https://www.israelhayom.co.il/culture/tv/article/22063525",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22066873",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22066900",
-  "https://www.israelhayom.co.il/news/world-news/other/article/22066907",
-  "https://www.israelhayom.co.il/news/local/article/22066924",
   "https://www.israelhayom.co.il/news/law/article/22066938",
   "https://www.israelhayom.co.il/news/local/article/22066968",
   "https://www.israelhayom.co.il/news/politics/article/22066990",
@@ -13857,7 +13851,13 @@
   "https://www.israelhayom.co.il/forreal/localy/article/22158715",
   "https://www.israelhayom.co.il/business/article/22158586",
   "https://www.israelhayom.co.il/culture/films/article/22158368",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22158758"
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22158758",
+  "https://www.israelhayom.co.il/culture/music/article/22158788",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22157523",
+  "https://www.israelhayom.co.il/forreal/localy/article/22155783",
+  "https://www.israelhayom.co.il/news/politics/article/22158755",
+  "https://www.israelhayom.co.il/news/world-news/other/article/22158871",
+  "https://www.israelhayom.co.il/news/politics/article/22158846"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17947,7 +17947,11 @@
   "https://www.calcalist.co.il/market/article/b1bmba1z7g",
   "https://www.calcalist.co.il/article/byjznakmme",
   "https://www.calcalist.co.il/article/symoacjfxe",
-  "https://www.calcalist.co.il/market/article/s1j8kkgfxe"
+  "https://www.calcalist.co.il/market/article/s1j8kkgfxe",
+  "https://www.calcalist.co.il/local_news/article/r19spakfmg",
+  "https://www.calcalist.co.il/local_news/article/hkt9qcjf7l",
+  "https://www.calcalist.co.il/local_news/article/bkearrkm7l",
+  "https://www.calcalist.co.il/local_news/article/hj0slh1zqx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -20721,7 +20725,8 @@
   "https://www.sadanews.ps/business/365665.html",
   "https://www.sadanews.ps/business/365669.html",
   "https://www.sadanews.ps/news/365669.html",
-  "https://www.sadanews.ps/news/365677.html"
+  "https://www.sadanews.ps/news/365677.html",
+  "https://www.sadanews.ps/news/365681.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -22755,8 +22760,6 @@
   "https://www.wattan.net/ar/news/505414.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529019",
-  "https://alquds.com/ar/posts/529020",
   "https://alquds.com/ar/posts/529021",
   "https://alquds.com/ar/posts/529024",
   "https://alquds.com/ar/community/5371",
@@ -25754,7 +25757,9 @@
   "https://alquds.com/ar/posts/533535",
   "https://alquds.com/ar/posts/533538",
   "https://alquds.com/ar/posts/533539",
-  "https://alquds.com/ar/posts/533540"
+  "https://alquds.com/ar/posts/533540",
+  "https://alquds.com/ar/posts/533543",
+  "https://alquds.com/ar/posts/533544"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797076753",
@@ -29567,7 +29572,6 @@
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2
  }
 }
