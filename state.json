@@ -2642,7 +2642,8 @@
   "https://www.ynet.co.il/news/article/rjy4atkgme",
   "https://www.ynet.co.il/news/article/sk311t0ygql",
   "https://www.ynet.co.il/news/article/h1hg1kem7e",
-  "https://www.ynet.co.il/news/article/syfzuyxzqe"
+  "https://www.ynet.co.il/news/article/syfzuyxzqe",
+  "https://www.ynet.co.il/news/article/hkqjvkxmme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4665,7 +4666,8 @@
   "https://www.timesofisrael.com/liveblog_entry/joint-list-head-says-anti-arab-attacks-rooted-in-settler-violence/",
   "https://www.timesofisrael.com/liveblog_entry/cuban-leader-says-army-ready-to-fight-off-us-attacks-but-does-not-seek-escalation/",
   "https://www.timesofisrael.com/liveblog_entry/liberman-marks-anniversary-of-iran-protests-in-persian-post-says-israelis-and-iranians-share-common-enemy/",
-  "https://www.timesofisrael.com/liveblog_entry/idf-chief-announces-new-west-bank-division-commander-first-woman-to-head-artillery-corps/"
+  "https://www.timesofisrael.com/liveblog_entry/idf-chief-announces-new-west-bank-division-commander-first-woman-to-head-artillery-corps/",
+  "https://www.timesofisrael.com/liveblog_entry/mansour-abbas-urges-arab-citizens-not-to-counterprotest-amid-racist-attacks-says-netanyahu-must-watch-words/"
  ],
  "maariv": [
   "1393456",
@@ -16080,7 +16082,9 @@
   "1001569235",
   "1001569239",
   "1001569243",
-  "1001569238"
+  "1001569238",
+  "1001569162",
+  "1001569144"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -17965,7 +17969,7 @@
   "https://www.calcalist.co.il/shopping/article/b1m0i1efql",
   "https://www.calcalist.co.il/article/byz3o1xmqx"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -22775,13 +22779,6 @@
   "https://www.wattan.net/ar/news/505414.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529030",
-  "https://alquds.com/ar/posts/529031",
-  "https://alquds.com/ar/posts/529033",
-  "https://alquds.com/ar/posts/529034",
-  "https://alquds.com/ar/posts/529035",
-  "https://alquds.com/ar/posts/529038",
-  "https://alquds.com/ar/posts/529039",
   "https://alquds.com/ar/posts/529040",
   "https://alquds.com/ar/posts/529042",
   "https://alquds.com/ar/posts/529043",
@@ -25774,11 +25771,16 @@
   "https://alquds.com/ar/posts/533546",
   "https://alquds.com/ar/posts/533547",
   "https://alquds.com/ar/posts/533551",
-  "https://alquds.com/ar/posts/533552"
+  "https://alquds.com/ar/posts/533552",
+  "https://alquds.com/ar/posts/533553",
+  "https://alquds.com/ar/posts/533554",
+  "https://alquds.com/ar/posts/533555",
+  "https://alquds.com/ar/community/5676",
+  "https://alquds.com/ar/posts/533556",
+  "https://alquds.com/ar/posts/533557",
+  "https://alquds.com/ar/community/5677"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797072756",
-  "https://www.aljazeera.net/?t=1797067795",
   "https://www.aljazeera.net/?t=1797066888",
   "https://www.aljazeera.net/?t=1797064304",
   "https://www.aljazeera.net/?t=1797062844",
@@ -28776,7 +28778,9 @@
   "https://www.aljazeera.net/?t=1798461683",
   "https://www.aljazeera.net/?t=1798098488",
   "https://www.aljazeera.net/?t=1798448601",
-  "https://www.aljazeera.net/?t=1798455219"
+  "https://www.aljazeera.net/?t=1798455219",
+  "https://www.aljazeera.net/?t=1798460360",
+  "https://www.aljazeera.net/?t=1798463771"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -29586,5 +29590,8 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
