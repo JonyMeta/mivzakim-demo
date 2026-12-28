@@ -15943,7 +15943,8 @@
   "1001569190",
   "1001569057",
   "1001569123",
-  "1001569199"
+  "1001569199",
+  "1001569202"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -17777,7 +17778,8 @@
   "https://www.calcalist.co.il/market/article/hycnwfkmql",
   "https://www.calcalist.co.il/market/article/1d6g0u2nl",
   "https://www.calcalist.co.il/calcalistech/article/s18dhtyz7l",
-  "https://www.calcalist.co.il/article/h1cvfefb7x"
+  "https://www.calcalist.co.il/article/h1cvfefb7x",
+  "https://www.calcalist.co.il/world_news/article/bjbvnf1g7g"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -19236,7 +19238,9 @@
   "2026-12-28 07:34 אקוודור: האו\"ם מדווח על יותר מ-100 הרוגים בשיטפונות במדינה בעקבות גשמי אל ניניו",
   "2026-12-28 07:35 מתיחות בקרן אפריקה: סודאן החזירה את שגרירה מאתיופיה בעקבות ההסלמה בגבול",
   "2026-12-28 07:57 המשטרה: יותר ממחצית מהחשודים בהתפרעות בהפגנות הם קטינים",
-  "2026-12-28 08:35 המפכ\"ל הנחה: לבחון מתן מעטפת משפטית לשוטרים שהוגשו נגדם תלונות במח\"ש במסגרת ההפגנות"
+  "2026-12-28 08:35 המפכ\"ל הנחה: לבחון מתן מעטפת משפטית לשוטרים שהוגשו נגדם תלונות במח\"ש במסגרת ההפגנות",
+  "2026-12-28 09:12 טראמפ: פתחנו במתקפה על קובה",
+  "2026-12-28 09:21 עוד מערכת חורפית: חשש מהצפות במישור החוף, גשמים עזים בצפון"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -20512,7 +20516,8 @@
   "https://www.sadanews.ps/news/365540.html",
   "https://www.sadanews.ps/news/365544.html",
   "https://www.sadanews.ps/news/365548.html",
-  "https://www.sadanews.ps/news/365559.html"
+  "https://www.sadanews.ps/news/365559.html",
+  "https://www.sadanews.ps/news/365563.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -22515,9 +22520,6 @@
   "https://www.wattan.net/ar/news/505370.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528846",
-  "https://alquds.com/ar/posts/528847",
-  "https://alquds.com/ar/posts/528848",
   "https://alquds.com/ar/posts/528849",
   "https://alquds.com/ar/posts/528850",
   "https://alquds.com/ar/posts/528851",
@@ -25514,11 +25516,12 @@
   "https://alquds.com/ar/posts/533389",
   "https://alquds.com/ar/posts/533387",
   "https://alquds.com/ar/posts/533390",
-  "https://alquds.com/ar/posts/533391"
+  "https://alquds.com/ar/posts/533391",
+  "https://alquds.com/ar/posts/533398",
+  "https://alquds.com/ar/posts/533399",
+  "https://alquds.com/ar/posts/533400"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797035264",
-  "https://www.aljazeera.net/?t=1797034068",
   "https://www.aljazeera.net/?t=1796634231",
   "https://www.aljazeera.net/?t=1797044810",
   "https://www.aljazeera.net/?t=1797055450",
@@ -28516,7 +28519,9 @@
   "https://www.aljazeera.net/?t=1798432788",
   "https://www.aljazeera.net/?t=1798434625",
   "https://www.aljazeera.net/?t=1798440632",
-  "https://www.aljazeera.net/?t=1798438619"
+  "https://www.aljazeera.net/?t=1798438619",
+  "https://www.aljazeera.net/?t=1798438656",
+  "https://www.aljazeera.net/?t=1798441885"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
