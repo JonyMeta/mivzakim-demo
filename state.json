@@ -10933,7 +10933,8 @@
   "https://www.haaretz.co.il/news/politi/2026-12-28/ty-article/000001a2-bd8e-da91-afeb-fd9feef50000",
   "https://www.haaretz.co.il/news/world/america/2026-12-28/ty-article/.premium/000001a2-bd86-dcd0-adbf-bd97a3700000",
   "https://www.haaretz.co.il/news/weather/2026-12-28/ty-article/.premium/000001a2-bd2b-d0fc-ade3-bf3f564f0000",
-  "https://www.haaretz.co.il/gallery/cinema/2026-12-28/ty-article/.premium/000001a2-bdae-d834-a7fb-bfee477d0000"
+  "https://www.haaretz.co.il/gallery/cinema/2026-12-28/ty-article/.premium/000001a2-bdae-d834-a7fb-bfee477d0000",
+  "https://www.haaretz.co.il/news/politi/2026-12-28/ty-article/.premium/000001a2-bd8e-da91-afeb-fd9feef50000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22068466",
@@ -20882,7 +20883,8 @@
   "https://www.sadanews.ps/news/365745.html",
   "https://www.sadanews.ps/articles/365749.html",
   "https://www.sadanews.ps/news/365753.html",
-  "https://www.sadanews.ps/business/365757.html"
+  "https://www.sadanews.ps/business/365757.html",
+  "https://www.sadanews.ps/news/365768.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -22935,10 +22937,10 @@
   "https://www.wattan.net/ar/news/505437.html",
   "https://www.wattan.net/ar/news/505438.html",
   "https://www.wattan.net/ar/news/505439.html",
-  "https://www.wattan.net/ar/news/505440.html"
+  "https://www.wattan.net/ar/news/505440.html",
+  "https://www.wattan.net/ar/news/505441.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529146",
   "https://alquds.com/ar/posts/529147",
   "https://alquds.com/ar/posts/529156",
   "https://alquds.com/ar/posts/529157",
@@ -25937,17 +25939,10 @@
   "https://alquds.com/ar/posts/533677",
   "https://alquds.com/ar/posts/533678",
   "https://alquds.com/ar/posts/533679",
-  "https://alquds.com/ar/posts/533683"
+  "https://alquds.com/ar/posts/533683",
+  "https://alquds.com/ar/posts/533684"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797088170",
-  "https://www.aljazeera.net/?t=1796924355",
-  "https://www.aljazeera.net/?t=1797092445",
-  "https://www.aljazeera.net/?t=1796877581",
-  "https://www.aljazeera.net/?t=1797088691",
-  "https://www.aljazeera.net/?t=1797077256",
-  "https://www.aljazeera.net/?t=1797094137",
-  "https://www.aljazeera.net/?t=1797077469",
   "https://www.aljazeera.net/?t=1797093167",
   "https://www.aljazeera.net/?t=1797074005",
   "https://www.aljazeera.net/?t=1797088827",
@@ -28939,7 +28934,15 @@
   "https://www.aljazeera.net/?t=1798470904",
   "https://www.aljazeera.net/?t=1798475424",
   "https://www.aljazeera.net/?t=1798466155",
-  "https://www.aljazeera.net/?t=1798477413"
+  "https://www.aljazeera.net/?t=1798477413",
+  "https://www.aljazeera.net/?t=1798469526",
+  "https://www.aljazeera.net/?t=1798472208",
+  "https://www.aljazeera.net/?t=1798474836",
+  "https://www.aljazeera.net/?t=1798469560",
+  "https://www.aljazeera.net/?t=1798471575",
+  "https://www.aljazeera.net/?t=1798472244",
+  "https://www.aljazeera.net/?t=1798473981",
+  "https://www.aljazeera.net/?t=1798480123"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -29757,6 +29760,6 @@
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Calcalist: no pude leer la fuente": 1
  }
 }
