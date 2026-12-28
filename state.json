@@ -23011,7 +23011,6 @@
   "https://www.wattan.net/ar/news/505456.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529216",
   "https://alquds.com/ar/posts/529217",
   "https://alquds.com/ar/posts/529218",
   "https://alquds.com/ar/posts/529219",
@@ -26010,17 +26009,10 @@
   "https://alquds.com/ar/posts/533738",
   "https://alquds.com/ar/posts/533739",
   "https://alquds.com/ar/posts/533740",
-  "https://alquds.com/ar/posts/533741"
+  "https://alquds.com/ar/posts/533741",
+  "https://alquds.com/ar/posts/533742"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797089547",
-  "https://www.aljazeera.net/?t=1797105800",
-  "https://www.aljazeera.net/?t=1797106272",
-  "https://www.aljazeera.net/?t=1797088848",
-  "https://www.aljazeera.net/?t=1797103816",
-  "https://www.aljazeera.net/?t=1797107595",
-  "https://www.aljazeera.net/?t=1797106438",
-  "https://www.aljazeera.net/?t=1797102317",
   "https://www.aljazeera.net/?t=1797100914",
   "https://www.aljazeera.net/?t=1797104470",
   "https://www.aljazeera.net/?t=1797105603",
@@ -29012,7 +29004,15 @@
   "https://www.aljazeera.net/?t=1798489041",
   "https://www.aljazeera.net/?t=1798482989",
   "https://www.aljazeera.net/?t=1798475658",
-  "https://www.aljazeera.net/?t=1798490456"
+  "https://www.aljazeera.net/?t=1798490456",
+  "https://www.aljazeera.net/?t=1798484039",
+  "https://www.aljazeera.net/?t=1798488772",
+  "https://www.aljazeera.net/?t=1798485917",
+  "https://www.aljazeera.net/?t=1798490858",
+  "https://www.aljazeera.net/?t=1798485072",
+  "https://www.aljazeera.net/?t=1798477514",
+  "https://www.aljazeera.net/?t=1798486264",
+  "https://www.aljazeera.net/?t=1798484582"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -29830,5 +29830,7 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
