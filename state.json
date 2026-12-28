@@ -10688,7 +10688,8 @@
   "https://www.haaretz.co.il/news/dailynews/2026-12-28/ty-article-live/000001a2-b984-da8c-a9e3-fbfe4b950000",
   "https://www.haaretz.co.il/opinions/caricatures/2026-12-28/ty-article-opinion/000001a2-b7fd-df37-aff6-bfff56350000",
   "https://www.haaretz.co.il/opinions/editorial-articles/2026-12-28/ty-article-opinion/000001a2-b8d2-df37-aff6-bbf2e6680000",
-  "https://www.haaretz.co.il/riddles/sikum-riddles/2026-12-28/ty-article-opinion/.premium/000001a2-b983-df37-aff6-bbb3f92f0000"
+  "https://www.haaretz.co.il/riddles/sikum-riddles/2026-12-28/ty-article-opinion/.premium/000001a2-b983-df37-aff6-bbb3f92f0000",
+  "https://www.haaretz.co.il/news/politics/2026-12-28/ty-article/.premium/000001a2-b9fc-dba8-a5f6-bdfed4930000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/sport/world-soccer/article/22061641",
@@ -22364,8 +22365,6 @@
   "https://www.wattan.net/ar/news/505352.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528786",
-  "https://alquds.com/ar/posts/528785",
   "https://alquds.com/ar/posts/528784",
   "https://alquds.com/ar/posts/528787",
   "https://alquds.com/ar/posts/528790",
@@ -25363,7 +25362,9 @@
   "https://alquds.com/ar/posts/533295",
   "https://alquds.com/ar/posts/533296",
   "https://alquds.com/ar/community/5665",
-  "https://alquds.com/ar/community/5666"
+  "https://alquds.com/ar/community/5666",
+  "https://alquds.com/ar/posts/533302",
+  "https://alquds.com/ar/posts/533303"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797020670",
@@ -29167,7 +29168,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
