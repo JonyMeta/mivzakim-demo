@@ -4708,7 +4708,9 @@
   "https://www.timesofisrael.com/liveblog_entry/argentine-government-says-it-supports-cubans-freedom-and-trump/",
   "https://www.timesofisrael.com/liveblog_entry/ag-refiles-indictment-against-far-right-mk-gotliv-for-exposing-identity-of-shin-bet-agent/",
   "https://www.timesofisrael.com/liveblog_entry/ministers-said-to-slam-shin-bet-for-not-taking-violent-riots-seriously/",
-  "https://www.timesofisrael.com/liveblog_entry/palestinian-death-toll-since-start-of-gaza-war-has-reached-75000-hamas-run-health-ministry-says/"
+  "https://www.timesofisrael.com/liveblog_entry/palestinian-death-toll-since-start-of-gaza-war-has-reached-75000-hamas-run-health-ministry-says/",
+  "https://www.timesofisrael.com/liveblog_entry/police-detain-peace-now-staff-for-entering-pa-run-area-fail-to-detain-settler-extremists-in-same-dwelling/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-investigating-west-bank-tunnel-its-said-to-have-existed-for-decades-pose-no-threat/"
  ],
  "maariv": [
   "1393456",
@@ -10943,7 +10945,8 @@
   "https://www.haaretz.co.il/opinions/letters/2026-12-28/ty-article-opinion/.premium/000001a2-bcca-dcd0-adbf-bcdfabad0000",
   "https://www.haaretz.co.il/opinions/2026-12-28/ty-article-opinion/.premium/000001a2-bd6e-da91-afeb-fdffa99a0000",
   "https://www.haaretz.co.il/opinions/2026-12-28/ty-article-opinion/.premium/000001a2-bd6b-da8c-a9e3-ffff82c70000",
-  "https://www.haaretz.co.il/news/politics/2026-12-28/ty-article/000001a2-bd4c-da91-afeb-fddf02ed0000"
+  "https://www.haaretz.co.il/news/politics/2026-12-28/ty-article/000001a2-bd4c-da91-afeb-fddf02ed0000",
+  "https://www.haaretz.co.il/news/politics/2026-12-28/ty-article/.premium/000001a2-bd77-df37-aff6-bff72e760000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22068861",
@@ -14982,7 +14985,8 @@
   "https://www.jpost.com/israel-news/defense-news/article-919591",
   "https://www.jpost.com/israel-news/defense-news/article-919600",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919615",
-  "https://www.jpost.com/israel-news/culture/article-919613"
+  "https://www.jpost.com/israel-news/culture/article-919613",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919619"
  ],
  "globes": [
   "1001565252",
@@ -22954,7 +22958,6 @@
   "https://www.wattan.net/ar/news/505443.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5379",
   "https://alquds.com/ar/posts/529167",
   "https://alquds.com/ar/posts/529169",
   "https://alquds.com/ar/posts/529171",
@@ -25953,7 +25956,8 @@
   "https://alquds.com/ar/posts/533687",
   "https://alquds.com/ar/posts/533689",
   "https://alquds.com/ar/posts/533690",
-  "https://alquds.com/ar/posts/533691"
+  "https://alquds.com/ar/posts/533691",
+  "https://alquds.com/ar/community/5683"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797096234",
@@ -29772,5 +29776,7 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
