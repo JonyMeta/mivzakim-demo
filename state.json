@@ -18078,7 +18078,7 @@
   "https://www.calcalistech.com/ctechnews/article/hjjvjmlg7e",
   "https://www.calcalist.co.il/shopping/article/hkilnflfqg"
  ],
- "_model": "gemini-3.6-flash",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -22926,10 +22926,10 @@
   "https://www.wattan.net/ar/news/505435.html",
   "https://www.wattan.net/ar/news/505436.html",
   "https://www.wattan.net/ar/news/505437.html",
-  "https://www.wattan.net/ar/news/505438.html"
+  "https://www.wattan.net/ar/news/505438.html",
+  "https://www.wattan.net/ar/news/505439.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529134",
   "https://alquds.com/ar/posts/529137",
   "https://alquds.com/ar/posts/529138",
   "https://alquds.com/ar/posts/529146",
@@ -25928,7 +25928,8 @@
   "https://alquds.com/ar/posts/533674",
   "https://alquds.com/ar/community/5680",
   "https://alquds.com/ar/posts/533675",
-  "https://alquds.com/ar/posts/533677"
+  "https://alquds.com/ar/posts/533677",
+  "https://alquds.com/ar/posts/533678"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797082838",
@@ -29748,6 +29749,6 @@
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2
  }
 }
