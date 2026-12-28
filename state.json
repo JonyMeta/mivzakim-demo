@@ -10835,7 +10835,9 @@
   "https://www.haaretz.co.il/food/2026-12-28/ty-article-magazine/.premium/000001a2-b771-df37-aff6-bff3015e0000",
   "https://www.haaretz.co.il/news/world/america/2026-12-28/ty-article/.premium/000001a2-bc54-df37-aff6-bff6d6730000",
   "https://www.haaretz.co.il/opinions/2026-12-28/ty-article/.premium/000001a2-bc52-da91-afeb-fcdf6aac0000",
-  "https://www.haaretz.co.il/nature/2026-12-28/ty-article/.premium/000001a2-bbd7-de37-a5b6-bfdfd5c60000"
+  "https://www.haaretz.co.il/nature/2026-12-28/ty-article/.premium/000001a2-bbd7-de37-a5b6-bfdfd5c60000",
+  "https://www.haaretz.co.il/sport/israel-soccer/2026-12-28/ty-article-magazine/.premium/000001a2-bc5a-df37-aff6-bffabc650000",
+  "https://www.haaretz.co.il/sport/2026-12-28/ty-article/.premium/000001a2-b7b5-df37-aff6-bfb704430000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/horoscopes/taurus/article/22039976",
@@ -20691,7 +20693,8 @@
   "https://www.sadanews.ps/quick-video/365655.html",
   "https://www.sadanews.ps/quick-video/365656.html",
   "https://www.sadanews.ps/news/365657.html",
-  "https://www.sadanews.ps/news/365661.html"
+  "https://www.sadanews.ps/news/365661.html",
+  "https://www.sadanews.ps/business/365665.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -25725,8 +25728,6 @@
   "https://alquds.com/ar/posts/533526"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797068413",
-  "https://www.aljazeera.net/?t=1797068723",
   "https://www.aljazeera.net/?t=1797064747",
   "https://www.aljazeera.net/?t=1797075096",
   "https://www.aljazeera.net/?t=1796978863",
@@ -28724,7 +28725,9 @@
   "https://www.aljazeera.net/?t=1798193301",
   "https://www.aljazeera.net/?t=1798445972",
   "https://www.aljazeera.net/?t=1798458848",
-  "https://www.aljazeera.net/?t=1798394201"
+  "https://www.aljazeera.net/?t=1798394201",
+  "https://www.aljazeera.net/?t=1797935055",
+  "https://www.aljazeera.net/?t=1798458968"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -29533,5 +29536,7 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
