@@ -4607,7 +4607,8 @@
   "https://www.timesofisrael.com/liveblog_entry/seven-arrested-for-rioting-in-modiin-illit-overnight-police-officer-and-soldier-lightly-hurt/",
   "https://www.timesofisrael.com/liveblog_entry/trump-calls-taiwan-part-of-china-in-social-media-post/",
   "https://www.timesofisrael.com/liveblog_entry/woman-78-killed-in-apartment-fire-near-haifa/",
-  "https://www.timesofisrael.com/liveblog_entry/idf-names-several-terror-targets-killed-in-recent-gaza-strikes/"
+  "https://www.timesofisrael.com/liveblog_entry/idf-names-several-terror-targets-killed-in-recent-gaza-strikes/",
+  "https://www.timesofisrael.com/liveblog_entry/contraband-balloons-floated-over-border-from-egypt-land-in-airbase-idf-says/"
  ],
  "maariv": [
   "1393456",
@@ -17764,7 +17765,9 @@
   "https://www.calcalist.co.il/world_news/article/hybnmu1fqx",
   "https://www.calcalist.co.il/local_news/car/article/sju008uyfqe",
   "https://www.calcalist.co.il/local_news/article/rjod600kf7x",
-  "https://www.calcalist.co.il/market/article/hycnwfkmql"
+  "https://www.calcalist.co.il/market/article/hycnwfkmql",
+  "https://www.calcalist.co.il/market/article/1d6g0u2nl",
+  "https://www.calcalist.co.il/calcalistech/article/s18dhtyz7l"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -29302,8 +29305,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2,
-  "Israel Hayom: no pude leer la fuente": 2
- }
+ "_racha": {}
 }
