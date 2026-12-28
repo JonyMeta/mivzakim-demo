@@ -2634,7 +2634,8 @@
   "https://www.ynet.co.il/news/article/h1jhusjf7x",
   "https://www.ynet.co.il/news/article/ryma7ojmqg",
   "https://www.ynet.co.il/news/article/skxe112ygml",
-  "https://www.ynet.co.il/news/article/bkiif31zxx"
+  "https://www.ynet.co.il/news/article/bkiif31zxx",
+  "https://www.ynet.co.il/news/article/SkK00u2yG7e"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -17863,7 +17864,9 @@
   "https://www.calcalist.co.il/local_news/article/rjdw113jmml",
   "https://www.calcalist.co.il/conferences/article/hj75d91fqg",
   "https://www.calcalist.co.il/local_news/article/s1hrz3jzml",
-  "https://www.calcalist.co.il/article/b1mli2jm7e"
+  "https://www.calcalist.co.il/article/b1mli2jm7e",
+  "https://www.calcalist.co.il/conferences/article/byc00z21g7x",
+  "https://www.calcalist.co.il/world_news/article/rkinb3ymxe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19331,7 +19334,8 @@
   "2026-12-28 10:38 במברק לנציגויות ישראל בעולם: שר החוץ לפיד הציג \"קווים מנחים\" חדשים של הממשלה",
   "2026-12-28 10:52 צה\"ל: ליברמן אישר את מינוי אלוף דן נוימן לראש אכ\"א",
   "2026-12-28 10:57 טראמפ: מטוסי קרב הטילו 32 פצצות מונחות מדויקות במסגרת התקיפה בקובה",
-  "2026-12-28 11:55 שאול אלוביץ' זוכה בשני אישומים מתוך שלושה בפרשת בזק-יס"
+  "2026-12-28 11:55 שאול אלוביץ' זוכה בשני אישומים מתוך שלושה בפרשת בזק-יס",
+  "2026-12-28 12:24 שרת האוצר אבישר בן חורין: \"נקדם תקציב דו-שנתי\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -20618,7 +20622,8 @@
   "https://www.sadanews.ps/business/365612.html",
   "https://www.sadanews.ps/news/365616.html",
   "https://www.sadanews.ps/news/365620.html",
-  "https://www.sadanews.ps/business/365624.html"
+  "https://www.sadanews.ps/business/365624.html",
+  "https://www.sadanews.ps/articles/365628.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -22638,9 +22643,6 @@
   "https://www.wattan.net/ar/news/505397.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/528919",
-  "https://alquds.com/ar/posts/528920",
-  "https://alquds.com/ar/posts/528922",
   "https://alquds.com/ar/posts/528925",
   "https://alquds.com/ar/posts/528926",
   "https://alquds.com/ar/posts/528927",
@@ -25637,7 +25639,10 @@
   "https://alquds.com/ar/posts/533468",
   "https://alquds.com/ar/posts/533469",
   "https://alquds.com/ar/posts/533470",
-  "https://alquds.com/ar/posts/533471"
+  "https://alquds.com/ar/posts/533471",
+  "https://alquds.com/ar/posts/533472",
+  "https://alquds.com/ar/posts/533473",
+  "https://alquds.com/ar/posts/533474"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797064794",
