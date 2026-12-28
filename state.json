@@ -6755,7 +6755,9 @@
   "1403209",
   "1403217",
   "1403218",
-  "1403222"
+  "1403222",
+  "1403245",
+  "1403247"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -10821,7 +10823,10 @@
   "https://www.haaretz.co.il/opinions/2026-12-28/ty-article-opinion/.premium/000001a2-bc14-dba8-a5f6-bdde059e0000",
   "https://www.haaretz.co.il/food/wine/2026-12-28/ty-article-magazine/.premium/000001a2-b7d4-da8c-a9e3-fffe436a0000",
   "https://www.haaretz.co.il/news/world/america/2026-12-28/ty-article-magazine/.premium/000001a2-bc1f-da91-afeb-fc9fffec0000",
-  "https://www.haaretz.co.il/gallery/opinion/2026-12-28/ty-article-opinion/.premium/000001a2-bbb0-de37-a5b6-bfbe6fbc0000"
+  "https://www.haaretz.co.il/gallery/opinion/2026-12-28/ty-article-opinion/.premium/000001a2-bbb0-de37-a5b6-bfbe6fbc0000",
+  "https://www.haaretz.co.il/news/politi/2026-12-28/ty-article/.premium/000001a2-bc46-da91-afeb-fcdfe7190000",
+  "https://www.haaretz.co.il/food/10-recipes/2026-12-28/ty-article-magazine/0000017f-e199-d9aa-afff-f9d97da80000",
+  "https://www.haaretz.co.il/food/2026-12-28/ty-article-magazine/.premium/000001a2-b771-df37-aff6-bff3015e0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/culture/tv/article/22065997",
@@ -17897,7 +17902,8 @@
   "https://www.calcalist.co.il/conferences/article/rkoqqakzxg",
   "https://www.calcalist.co.il/local_news/article/byunl61mqx",
   "https://www.calcalist.co.il/local_news/article/hjvmbp1zmg",
-  "https://www.calcalist.co.il/local_news/article/wfala6olw"
+  "https://www.calcalist.co.il/local_news/article/wfala6olw",
+  "https://www.calcalist.co.il/real-estate/article/skebya1zmx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -22685,7 +22691,8 @@
   "https://www.wattan.net/ar/news/505404.html",
   "https://www.wattan.net/ar/news/505405.html",
   "https://www.wattan.net/ar/news/505406.html",
-  "https://www.wattan.net/ar/news/505407.html"
+  "https://www.wattan.net/ar/news/505407.html",
+  "https://www.wattan.net/ar/news/505408.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/528968",
