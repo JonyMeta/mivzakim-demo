@@ -23028,8 +23028,6 @@
   "https://www.wattan.net/ar/news/505459.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529249",
-  "https://alquds.com/ar/posts/529250",
   "https://alquds.com/ar/posts/529255",
   "https://alquds.com/ar/posts/529256",
   "https://alquds.com/ar/posts/529257",
@@ -26027,11 +26025,11 @@
   "https://alquds.com/ar/posts/533756",
   "https://alquds.com/ar/posts/533759",
   "https://alquds.com/ar/posts/533760",
-  "https://alquds.com/ar/posts/533761"
+  "https://alquds.com/ar/posts/533761",
+  "https://alquds.com/ar/posts/533762",
+  "https://alquds.com/ar/posts/533763"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797106991",
-  "https://www.aljazeera.net/?t=1797111673",
   "https://www.aljazeera.net/?t=1797103904",
   "https://www.aljazeera.net/?t=1797102168",
   "https://www.aljazeera.net/?t=1797112457",
@@ -29029,7 +29027,9 @@
   "https://www.aljazeera.net/?t=1798493132",
   "https://www.aljazeera.net/?t=1798485770",
   "https://www.aljazeera.net/?t=1798493272",
-  "https://www.aljazeera.net/?t=1798492751"
+  "https://www.aljazeera.net/?t=1798492751",
+  "https://www.aljazeera.net/?t=1798481443",
+  "https://www.aljazeera.net/?t=1798491843"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -29847,7 +29847,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
