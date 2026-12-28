@@ -10859,10 +10859,6 @@
   "https://www.haaretz.co.il/news/2026-12-28/ty-article/000001a2-bcbe-da8c-a9e3-fefee9870000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/law/article/22066938",
-  "https://www.israelhayom.co.il/news/local/article/22066968",
-  "https://www.israelhayom.co.il/news/politics/article/22066990",
-  "https://www.israelhayom.co.il/news/local/article/22067012",
   "https://www.israelhayom.co.il/forreal/paparazzi/article/22067025",
   "https://www.israelhayom.co.il/news/welfare/article/22065570",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22063649",
@@ -13858,7 +13854,11 @@
   "https://www.israelhayom.co.il/forreal/localy/article/22155783",
   "https://www.israelhayom.co.il/news/politics/article/22158755",
   "https://www.israelhayom.co.il/news/world-news/other/article/22158871",
-  "https://www.israelhayom.co.il/news/politics/article/22158846"
+  "https://www.israelhayom.co.il/news/politics/article/22158846",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22158855",
+  "https://www.israelhayom.co.il/news/defense/article/22159007",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22158164",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22159094"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -22763,9 +22763,6 @@
   "https://www.wattan.net/ar/news/505414.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529021",
-  "https://alquds.com/ar/posts/529024",
-  "https://alquds.com/ar/community/5371",
   "https://alquds.com/ar/posts/529026",
   "https://alquds.com/ar/posts/529027",
   "https://alquds.com/ar/posts/529030",
@@ -25762,7 +25759,10 @@
   "https://alquds.com/ar/posts/533539",
   "https://alquds.com/ar/posts/533540",
   "https://alquds.com/ar/posts/533543",
-  "https://alquds.com/ar/posts/533544"
+  "https://alquds.com/ar/posts/533544",
+  "https://alquds.com/ar/posts/533545",
+  "https://alquds.com/ar/posts/533546",
+  "https://alquds.com/ar/posts/533547"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797072756",
@@ -29574,5 +29574,7 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
