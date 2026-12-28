@@ -4636,7 +4636,8 @@
   "https://www.timesofisrael.com/liveblog_entry/iran-rejects-direct-talks-with-washington-confirms-us-proposed-meeting/",
   "https://www.timesofisrael.com/liveblog_entry/police-say-majority-of-anti-government-riot-suspects-are-minors-parents-to-be-warned/",
   "https://www.timesofisrael.com/liveblog_entry/surprise-exit-of-top-central-banker-sends-tel-aviv-shares-sliding/",
-  "https://www.timesofisrael.com/liveblog_entry/trump-says-no-more-attacks-on-cuba-planned/"
+  "https://www.timesofisrael.com/liveblog_entry/trump-says-no-more-attacks-on-cuba-planned/",
+  "https://www.timesofisrael.com/liveblog_entry/israel-reportedly-considering-hiking-sales-tax-rate-to-19/"
  ],
  "maariv": [
   "1393456",
@@ -17841,9 +17842,10 @@
   "https://www.calcalist.co.il/market/article/rkxwlsyfmx",
   "https://www.calcalist.co.il/article/s19olokzxg",
   "https://www.calcalist.co.il/market/article/rttme92eh",
-  "https://www.calcalist.co.il/shopping/article/b1wwqoyzml"
+  "https://www.calcalist.co.il/shopping/article/b1wwqoyzml",
+  "https://www.calcalist.co.il/conferences/article/hjthfsyzxx"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -25610,7 +25612,6 @@
   "https://alquds.com/ar/posts/533442"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797058092",
   "https://www.aljazeera.net/?t=1797058894",
   "https://www.aljazeera.net/?t=1797064474",
   "https://www.aljazeera.net/?t=1797064036",
@@ -28609,7 +28610,8 @@
   "https://www.aljazeera.net/?t=1798381294",
   "https://www.aljazeera.net/?t=1798445710",
   "https://www.aljazeera.net/?t=1798443022",
-  "https://www.aljazeera.net/?t=1798449871"
+  "https://www.aljazeera.net/?t=1798449871",
+  "https://www.aljazeera.net/?t=1798370821"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
