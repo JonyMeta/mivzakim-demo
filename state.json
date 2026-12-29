@@ -4771,7 +4771,8 @@
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-to-skip-davos-forum-to-deal-with-domestic-front/",
   "https://www.timesofisrael.com/liveblog_entry/hezbollah-took-advantage-of-assads-fall-to-loot-weapons-recruit-syrian-chemical-weapons-experts-nyt/",
   "https://www.timesofisrael.com/liveblog_entry/9-arrested-over-taibeh-riot-ahead-of-apparent-planned-right-wing-protest-last-week/",
-  "https://www.timesofisrael.com/liveblog_entry/red-cross-magen-david-adom-reach-cooperation-agreement-for-next-3-years/"
+  "https://www.timesofisrael.com/liveblog_entry/red-cross-magen-david-adom-reach-cooperation-agreement-for-next-3-years/",
+  "https://www.timesofisrael.com/liveblog_entry/bar-association-head-israels-next-political-assassination-is-only-a-matter-of-time/"
  ],
  "maariv": [
   "1393456",
@@ -6922,7 +6923,8 @@
   "1403478",
   "1403480",
   "1403499",
-  "1403510"
+  "1403510",
+  "1403512"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -18285,7 +18287,9 @@
   "https://www.calcalist.co.il/local_news/article/b1qmlx11zxx",
   "https://www.calcalist.co.il/local_news/article/hypdlgwzqx",
   "https://www.calcalist.co.il/local_news/article/h1s11qebgxx",
-  "https://www.calcalist.co.il/local_news/article/byjc7lbzme"
+  "https://www.calcalist.co.il/local_news/article/byjc7lbzme",
+  "https://www.calcalist.co.il/local_news/article/hyytelzmqx",
+  "https://www.calcalist.co.il/local_news/car/article/r1aa1ebmxe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19793,7 +19797,8 @@
   "2026-12-29 08:43 בכיר איראני: לחיזבאללה יש את הזכות להגיב בצורה נחרצת על חיסול הרמטכ\"ל אבו עיסא",
   "2026-12-29 09:20 דיווח: חיזבאללה ניצל את נפילת משטר אסד - וגייס אנשי ביטחון לשעבר כדי לפתח נשק כימי",
   "2026-12-29 09:36 ישראכרט מתכננת לרכוש את בנק וואן זירו בכ-750 מיליון שקל",
-  "2026-12-29 10:31 יו\"ר הכנסת מתן כהנא: יש צורך ברפורמה משפטית"
+  "2026-12-29 10:31 יו\"ר הכנסת מתן כהנא: יש צורך ברפורמה משפטית",
+  "2026-12-29 10:49 היועמ\"שית: 'מוות לערבים' היא הסתה מסוכנת; סלחנות לאלימות - תופנה כלפי כל אחד מאיתנו"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23232,8 +23237,6 @@
   "https://www.wattan.net/ar/news/505481.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529341",
-  "https://alquds.com/ar/posts/529343",
   "https://alquds.com/ar/posts/529344",
   "https://alquds.com/ar/posts/529346",
   "https://alquds.com/ar/posts/529352",
@@ -26231,7 +26234,9 @@
   "https://alquds.com/ar/posts/533891",
   "https://alquds.com/ar/posts/533892",
   "https://alquds.com/ar/posts/533893",
-  "https://alquds.com/ar/posts/533894"
+  "https://alquds.com/ar/posts/533894",
+  "https://alquds.com/ar/posts/533897",
+  "https://alquds.com/ar/posts/533898"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797144663",
@@ -29871,7 +29876,8 @@
   "https://www.cnn.com/2026/12/27/middleeast/eisenkot-firm-hand-netanyahu-protests-intl",
   "https://www.cnn.com/2026/12/27/politics/video/how-will-jeffries-jordan-navigate-new-era-in-the-house-two-advisers-weigh-in",
   "https://www.cnn.com/2026/12/28/middleeast/bashar-al-assad-syria-two-years-on-intl",
-  "https://www.cnn.com/2026/12/28/world/video/hezbollah-supportersmourn-military-chief-killed-in-israeli-strike-digvid"
+  "https://www.cnn.com/2026/12/28/world/video/hezbollah-supportersmourn-military-chief-killed-in-israeli-strike-digvid",
+  "https://www.cnn.com/2026/12/29/business/cuba-economy-sanctions-iran-venezuela-china-analysis"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
