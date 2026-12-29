@@ -2683,7 +2683,8 @@
   "https://www.ynet.co.il/news/article/hk9mq00efxx",
   "https://www.ynet.co.il/news/article/r1echkemmg",
   "https://www.ynet.co.il/news/article/h1nnkcefqx",
-  "https://www.ynet.co.il/news/article/rkpmkieg7e"
+  "https://www.ynet.co.il/news/article/rkpmkieg7e",
+  "https://www.ynet.co.il/news/article/rylerjefqx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -15041,7 +15042,8 @@
   "https://www.jpost.com/israel-news/article-919627",
   "https://www.jpost.com/israel-news/article-919631",
   "https://www.jpost.com/israel-news/article-919632",
-  "https://www.jpost.com/israel-news/article-919635"
+  "https://www.jpost.com/israel-news/article-919635",
+  "https://www.jpost.com/israel-news/defense-news/article-919617"
  ],
  "globes": [
   "1001565252",
@@ -16254,7 +16256,10 @@
   "1001568499",
   "1001569309",
   "1001569307",
-  "1001569289"
+  "1001569289",
+  "1001569323",
+  "1001569301",
+  "1001569346"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -29876,5 +29881,7 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
