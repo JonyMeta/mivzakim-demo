@@ -18175,7 +18175,8 @@
   "https://www.calcalist.co.il/local_news/article/hy0uvflz7l",
   "https://www.calcalist.co.il/calcalistech/article/b13h11zgmqx",
   "https://www.calcalist.co.il/market/article/h1xpszxgxg",
-  "https://www.calcalist.co.il/local_news/article/s1mgcwxz7e"
+  "https://www.calcalist.co.il/local_news/article/s1mgcwxz7e",
+  "https://www.calcalist.co.il/shopping/article/sytd2wgzxe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -29887,5 +29888,7 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
