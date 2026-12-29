@@ -6995,7 +6995,8 @@
   "1403668",
   "1403669",
   "1403673",
-  "1403676"
+  "1403676",
+  "1403679"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11159,10 +11160,6 @@
   "https://www.haaretz.co.il/news/politi/2026-12-29/ty-article/000001a2-c248-da91-afeb-eadf7f910000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22076606",
-  "https://www.israelhayom.co.il/news/law/article/22076665",
-  "https://www.israelhayom.co.il/culture/music/article/22074540",
-  "https://www.israelhayom.co.il/business/article/22076792",
   "https://www.israelhayom.co.il/news/crime/article/22076824",
   "https://www.israelhayom.co.il/news/local/article/22076682",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22076869",
@@ -14158,7 +14155,11 @@
   "https://www.israelhayom.co.il/news/crime/article/22169063",
   "https://www.israelhayom.co.il/news/law/article/22168775",
   "https://www.israelhayom.co.il/news/geopolitics/article/22169041",
-  "https://www.israelhayom.co.il/business/article/22169147"
+  "https://www.israelhayom.co.il/business/article/22169147",
+  "https://www.israelhayom.co.il/mumlazim/article/22169212",
+  "https://www.israelhayom.co.il/news/crime/article/22168330",
+  "https://www.israelhayom.co.il/tech/apps/article/22168559",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22169173"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -19986,7 +19987,8 @@
   "2026-12-29 13:22 צעירה בת 20 מאשדוד נהרגה בתאונת טרקטורון בגיאורגיה",
   "2026-12-29 14:38 מנהיגה הרוחני של ש\"ס נגד השתתפות בהפגנות: \"עד שיעבור זעם\"",
   "2026-12-29 15:21 דיווחים בלבנון: צה\"ל תקף בדרום המדינה",
-  "2026-12-29 15:40 בן 20 מהיישוב לקיה נעצר בחשד לאיומים על ח\"כ אלמוג כהן ומשפחתו"
+  "2026-12-29 15:40 בן 20 מהיישוב לקיה נעצר בחשד לאיומים על ח\"כ אלמוג כהן ומשפחתו",
+  "2026-12-29 17:13 דיווח: איראן הגבירה את אספקת הנשק והכסף לחיזבאללה כדי לבלום את מאמצי ממשלת לבנון לפרקו"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23469,11 +23471,10 @@
   "https://www.wattan.net/ar/news/505528.html",
   "https://www.wattan.net/ar/news/505529.html",
   "https://www.wattan.net/ar/news/505531.html",
-  "https://www.wattan.net/ar/news/505532.html"
+  "https://www.wattan.net/ar/news/505532.html",
+  "https://www.wattan.net/ar/news/505533.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529493",
-  "https://alquds.com/ar/posts/529494",
   "https://alquds.com/ar/posts/529496",
   "https://alquds.com/ar/posts/529497",
   "https://alquds.com/ar/posts/529500",
@@ -26471,7 +26472,9 @@
   "https://alquds.com/ar/posts/534037",
   "https://alquds.com/ar/community/5705",
   "https://alquds.com/ar/posts/534038",
-  "https://alquds.com/ar/posts/534039"
+  "https://alquds.com/ar/posts/534039",
+  "https://alquds.com/ar/posts/534045",
+  "https://alquds.com/ar/posts/534044"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797168163",
