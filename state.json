@@ -11109,13 +11109,6 @@
   "https://www.haaretz.co.il/gallery/galleryfriday/ktikshoret/2026-12-29/ty-article/.highlight/000001a2-c105-df37-aff6-dbb7d2a10000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/horoscopes/virgo/article/22039967",
-  "https://www.israelhayom.co.il/horoscopes/libra/article/22039968",
-  "https://www.israelhayom.co.il/horoscopes/scorpio/article/22039969",
-  "https://www.israelhayom.co.il/horoscopes/sagittarius/article/22039970",
-  "https://www.israelhayom.co.il/horoscopes/capricorn/article/22039971",
-  "https://www.israelhayom.co.il/horoscopes/aquarius/article/22039972",
-  "https://www.israelhayom.co.il/horoscopes/pisces/article/22039973",
   "https://www.israelhayom.co.il/news/politics/article/22074659",
   "https://www.israelhayom.co.il/news/geopolitics/article/22075379",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22075402",
@@ -14108,7 +14101,14 @@
   "https://www.israelhayom.co.il/forreal/localy/article/22166571",
   "https://www.israelhayom.co.il/health/article/22166742",
   "https://www.israelhayom.co.il/business/consumers/article/22166735",
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22166749"
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22166749",
+  "https://www.israelhayom.co.il/news/world-news/other/article/22166273",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22166713",
+  "https://www.israelhayom.co.il/news/politics/article/22166879",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22167021",
+  "https://www.israelhayom.co.il/travel/travel-in-israel/article/22165253",
+  "https://www.israelhayom.co.il/news/law/article/22167113",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22167013"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15168,7 +15168,9 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919675",
   "https://www.jpost.com/israel-news/sports/article-919673",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919678",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919681"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919681",
+  "https://www.jpost.com/israel-news/article-919661",
+  "https://www.jpost.com/israel-news/article-919650"
  ],
  "globes": [
   "1001565252",
@@ -18369,7 +18371,9 @@
   "https://www.calcalist.co.il/conferences/article/skyfaelm7e",
   "https://www.calcalist.co.il/local_news/car/article/skakkzzzxg",
   "https://www.calcalist.co.il/local_news/article/bkmbsfbzql",
-  "https://www.calcalist.co.il/local_news/article/sjn11pm11zxg"
+  "https://www.calcalist.co.il/local_news/article/sjn11pm11zxg",
+  "https://www.calcalistech.com/ctechnews/article/kha5clpqh",
+  "https://www.calcalist.co.il/local_news/article/skrpog11mxg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -23352,11 +23356,10 @@
   "https://www.wattan.net/ar/news/505508.html",
   "https://www.wattan.net/ar/news/505509.html",
   "https://www.wattan.net/ar/news/505511.html",
-  "https://www.wattan.net/ar/news/505512.html"
+  "https://www.wattan.net/ar/news/505512.html",
+  "https://www.wattan.net/ar/news/505513.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529399",
-  "https://alquds.com/ar/posts/529402",
   "https://alquds.com/ar/posts/529404",
   "https://alquds.com/ar/posts/529405",
   "https://alquds.com/ar/posts/529410",
@@ -26354,10 +26357,11 @@
   "https://alquds.com/ar/posts/533948",
   "https://alquds.com/ar/posts/533949",
   "https://alquds.com/ar/posts/533952",
-  "https://alquds.com/ar/posts/533953"
+  "https://alquds.com/ar/posts/533953",
+  "https://alquds.com/ar/posts/533954",
+  "https://alquds.com/ar/community/5703"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797157097",
   "https://www.aljazeera.net/?t=1797157336",
   "https://www.aljazeera.net/?t=1797154739",
   "https://www.aljazeera.net/?t=1797146568",
@@ -29356,7 +29360,8 @@
   "https://www.aljazeera.net/?t=1798539773",
   "https://www.aljazeera.net/?t=1798530624",
   "https://www.aljazeera.net/?t=1798541399",
-  "https://www.aljazeera.net/?t=1798494701"
+  "https://www.aljazeera.net/?t=1798494701",
+  "https://www.aljazeera.net/?t=1798535892"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
