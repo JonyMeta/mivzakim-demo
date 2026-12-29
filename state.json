@@ -4824,7 +4824,9 @@
   "https://www.timesofisrael.com/liveblog_entry/democratic-us-senators-urge-eisenkot-to-scale-up-gaza-medevacs-as-nod-to-trumps-plan/",
   "https://www.timesofisrael.com/liveblog_entry/beirut-explosion-that-hezbollah-blamed-on-shoe-factory-was-actually-caused-by-drone-factory-report/",
   "https://www.timesofisrael.com/liveblog_entry/idf-5-hamas-operatives-including-one-who-invaded-on-oct-7-killed-in-recent-gaza-strikes/",
-  "https://www.timesofisrael.com/liveblog_entry/hamas-says-it-will-fulfill-commitments-if-israel-stops-assassinations-withdraws-report/"
+  "https://www.timesofisrael.com/liveblog_entry/hamas-says-it-will-fulfill-commitments-if-israel-stops-assassinations-withdraws-report/",
+  "https://www.timesofisrael.com/liveblog_entry/national-security-council-chair-set-to-meet-with-vance-to-discuss-iran-regional-issues/",
+  "https://www.timesofisrael.com/liveblog_entry/two-teens-arrested-over-attack-on-arab-bus-driver-in-modiin-illit/"
  ],
  "maariv": [
   "1393456",
@@ -11176,8 +11178,6 @@
   "https://www.haaretz.co.il/news/politi/2026-12-29/ty-article/.premium/000001a2-c248-da91-afeb-eadf7f910000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22076756",
-  "https://www.israelhayom.co.il/news/education/article/22076903",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22076876",
   "https://www.israelhayom.co.il/maariv-lanoar/teen-magazine/article/22077115",
   "https://www.israelhayom.co.il/forreal/localy/article/22077060",
@@ -14175,7 +14175,9 @@
   "https://www.israelhayom.co.il/sport/offside/article/22166724",
   "https://www.israelhayom.co.il/culture/tv/article/22169603",
   "https://www.israelhayom.co.il/news/politics/article/22169445",
-  "https://www.israelhayom.co.il/news/local/article/22169748"
+  "https://www.israelhayom.co.il/news/local/article/22169748",
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22169306",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22169372"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -21375,7 +21377,8 @@
   "https://www.sadanews.ps/news/366031.html",
   "https://www.sadanews.ps/news/366035.html",
   "https://www.sadanews.ps/news/366047.html",
-  "https://www.sadanews.ps/news/366051.html"
+  "https://www.sadanews.ps/news/366051.html",
+  "https://www.sadanews.ps/news/366055.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -23511,7 +23514,6 @@
   "https://www.wattan.net/ar/news/505537.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529507",
   "https://alquds.com/ar/posts/529510",
   "https://alquds.com/ar/posts/529514",
   "https://alquds.com/ar/posts/529515",
@@ -26510,7 +26512,8 @@
   "https://alquds.com/ar/posts/534057",
   "https://alquds.com/ar/posts/534058",
   "https://alquds.com/ar/posts/534059",
-  "https://alquds.com/ar/posts/534060"
+  "https://alquds.com/ar/posts/534060",
+  "https://alquds.com/ar/posts/534061"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797154098",
@@ -30349,5 +30352,8 @@
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/",
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
