@@ -11105,13 +11105,6 @@
   "https://www.haaretz.co.il/nature/2026-12-29/ty-article/.premium/000001a2-c0bc-d7bb-afa6-f9bd5df40000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/education/article/22074940",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22075121",
-  "https://www.israelhayom.co.il/horoscopes/aries/article/22039962",
-  "https://www.israelhayom.co.il/horoscopes/taurus/article/22039963",
-  "https://www.israelhayom.co.il/horoscopes/gemini/article/22039964",
-  "https://www.israelhayom.co.il/horoscopes/cancer/article/22039965",
-  "https://www.israelhayom.co.il/horoscopes/leo/article/22039966",
   "https://www.israelhayom.co.il/horoscopes/virgo/article/22039967",
   "https://www.israelhayom.co.il/horoscopes/libra/article/22039968",
   "https://www.israelhayom.co.il/horoscopes/scorpio/article/22039969",
@@ -14104,7 +14097,14 @@
   "https://www.israelhayom.co.il/culture/tv/article/22166282",
   "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22166573",
   "https://www.israelhayom.co.il/forreal/localy/article/22166315",
-  "https://www.israelhayom.co.il/lifestyle/relationship/article/22166427"
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22166427",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22166275",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22166167",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22161825",
+  "https://www.israelhayom.co.il/forreal/localy/article/22166571",
+  "https://www.israelhayom.co.il/health/article/22166742",
+  "https://www.israelhayom.co.il/business/consumers/article/22166735",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22166749"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -19880,7 +19880,8 @@
   "2026-12-29 12:54 משרד התחבורה והאוצר סיכמו: מחירי התחבורה הציבורית לא יעלו בחודש ינואר",
   "2026-12-29 13:03 רופאה ערבייה באיכילוב הותקפה בידי קרובת משפחה של מטופלת",
   "2026-12-29 12:38 אחרי דברי היועמ\"שית: המשטרה הונחתה להיערך לאכיפה נגד הקריאה \"מוות לערבים\", בשטח וברשתות",
-  "2026-12-29 13:22 צעירה בת 20 מאשדוד נהרגה בתאונת טרקטורון בגיאורגיה; זק\"א ומשרד החוץ פועלים להשבת גופתה"
+  "2026-12-29 13:22 צעירה בת 20 מאשדוד נהרגה בתאונת טרקטורון בגיאורגיה; זק\"א ומשרד החוץ פועלים להשבת גופתה",
+  "2026-12-29 13:30 יחידת האבטחה בתחבורה הציבורית חזרה לפעול בשש ערים ברחבי הארץ"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23342,8 +23343,6 @@
   "https://www.wattan.net/ar/news/505511.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529394",
-  "https://alquds.com/ar/posts/529396",
   "https://alquds.com/ar/posts/529395",
   "https://alquds.com/ar/posts/529398",
   "https://alquds.com/ar/posts/529399",
@@ -26341,7 +26340,9 @@
   "https://alquds.com/ar/posts/533942",
   "https://alquds.com/ar/posts/533945",
   "https://alquds.com/ar/posts/533946",
-  "https://alquds.com/ar/posts/533947"
+  "https://alquds.com/ar/posts/533947",
+  "https://alquds.com/ar/posts/533948",
+  "https://alquds.com/ar/posts/533949"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?p=10247335",
