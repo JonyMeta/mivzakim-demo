@@ -15152,7 +15152,8 @@
   "https://www.jpost.com/israel-news/article-919662",
   "https://www.jpost.com/israel-news/article-919663",
   "https://www.jpost.com/israel-news/article-919668",
-  "https://www.jpost.com/israel-news/crime-in-israel/article-919674"
+  "https://www.jpost.com/israel-news/crime-in-israel/article-919674",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919675"
  ],
  "globes": [
   "1001565252",
@@ -18348,7 +18349,8 @@
   "https://www.calcalist.co.il/local_news/article/hkbznbwfmg",
   "https://www.calcalist.co.il/calcalistech/article/skgapz11zxl",
   "https://www.calcalist.co.il/real-estate/article/skoarbzgxl",
-  "https://www.calcalist.co.il/conferences/article/skyfaelm7e"
+  "https://www.calcalist.co.il/conferences/article/skyfaelm7e",
+  "https://www.calcalist.co.il/local_news/car/article/skakkzzzxg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -30155,6 +30157,6 @@
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2
  }
 }
