@@ -2702,7 +2702,8 @@
   "https://www.ynet.co.il/news/article/HyIw7l11Mmg",
   "https://www.ynet.co.il/news/article/s1glgxbfmx",
   "https://www.ynet.co.il/news/article/bjesdewgxl",
-  "https://www.ynet.co.il/news/article/bk5grezfqe"
+  "https://www.ynet.co.il/news/article/bk5grezfqe",
+  "https://www.ynet.co.il/news/article/rye3rgzm7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4777,7 +4778,8 @@
   "https://www.timesofisrael.com/liveblog_entry/red-cross-magen-david-adom-reach-cooperation-agreement-for-next-3-years/",
   "https://www.timesofisrael.com/liveblog_entry/bar-association-head-israels-next-political-assassination-is-only-a-matter-of-time/",
   "https://www.timesofisrael.com/liveblog_entry/isracard-signs-nonbinding-memorandum-of-understanding-to-acquire-one-zero-bank/",
-  "https://www.timesofisrael.com/liveblog_entry/ag-chants-of-death-to-arabs-are-dangerous-and-unlawful-incitement-law-enforcement-must-act-to-safeguard-arab-citizens/"
+  "https://www.timesofisrael.com/liveblog_entry/ag-chants-of-death-to-arabs-are-dangerous-and-unlawful-incitement-law-enforcement-must-act-to-safeguard-arab-citizens/",
+  "https://www.timesofisrael.com/liveblog_entry/idfs-top-lawyer-slams-rise-in-settler-violence-says-draft-law-must-meet-military-needs/"
  ],
  "maariv": [
   "1393456",
@@ -6931,7 +6933,10 @@
   "1403510",
   "1403512",
   "1403520",
-  "1403526"
+  "1403526",
+  "1403532",
+  "1403533",
+  "1403536"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -16356,7 +16361,8 @@
   "1001569363",
   "1001569269",
   "1001569366",
-  "1001569371"
+  "1001569371",
+  "1001569247"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -19816,7 +19822,8 @@
   "2026-12-29 10:31 יו\"ר הכנסת מתן כהנא: יש צורך ברפורמה משפטית",
   "2026-12-29 10:49 היועמ\"שית: 'מוות לערבים' היא הסתה מסוכנת; סלחנות לאלימות - תופנה כלפי כל אחד מאיתנו",
   "2026-12-29 11:05 הפצ\"ר: הפשיעה הלאומנית ביהודה ושומרון היא \"תופעה חמורה ובזויה\"",
-  "2026-12-29 11:28 דיווח בניגריה: לפחות 41 הרוגים ו-71 פצועים בתאונת דרכים קטלנית בצפון המדינה"
+  "2026-12-29 11:28 דיווח בניגריה: לפחות 41 הרוגים ו-71 פצועים בתאונת דרכים קטלנית בצפון המדינה",
+  "2026-12-29 11:41 מד\"א: פועל בן 25 נהרג בתאונת עבודה במועצה המקומית חורה שבנגב"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -21159,7 +21166,8 @@
   "https://www.sadanews.ps/news/365912.html",
   "https://www.sadanews.ps/business/365916.html",
   "https://www.sadanews.ps/news/365920.html",
-  "https://www.sadanews.ps/news/365931.html"
+  "https://www.sadanews.ps/news/365931.html",
+  "https://www.sadanews.ps/business/365939.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -23256,13 +23264,11 @@
   "https://www.wattan.net/ar/news/505481.html",
   "https://www.wattan.net/ar/news/505483.html",
   "https://www.wattan.net/ar/news/505484.html",
-  "https://www.wattan.net/ar/news/505485.html"
+  "https://www.wattan.net/ar/news/505485.html",
+  "https://www.wattan.net/ar/news/505486.html",
+  "https://www.wattan.net/ar/news/505487.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529358",
-  "https://alquds.com/ar/posts/529359",
-  "https://alquds.com/ar/posts/529360",
-  "https://alquds.com/ar/posts/529361",
   "https://alquds.com/ar/posts/529362",
   "https://alquds.com/ar/posts/529363",
   "https://alquds.com/ar/posts/529364",
@@ -26258,10 +26264,13 @@
   "https://alquds.com/ar/posts/533906",
   "https://alquds.com/ar/posts/533907",
   "https://alquds.com/ar/posts/533910",
-  "https://alquds.com/ar/posts/533911"
+  "https://alquds.com/ar/posts/533911",
+  "https://alquds.com/ar/posts/533916",
+  "https://alquds.com/ar/posts/533917",
+  "https://alquds.com/ar/posts/533918",
+  "https://alquds.com/ar/community/5699"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797140104",
   "https://www.aljazeera.net/?t=1797140306",
   "https://www.aljazeera.net/?t=1797142872",
   "https://www.aljazeera.net/?t=1797081339",
@@ -29260,7 +29269,8 @@
   "https://www.aljazeera.net/?t=1798458478",
   "https://www.aljazeera.net/?t=1798531333",
   "https://www.aljazeera.net/?t=1798529220",
-  "https://www.aljazeera.net/?t=1798462021"
+  "https://www.aljazeera.net/?t=1798462021",
+  "https://www.aljazeera.net/?t=1798525895"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -29563,7 +29573,8 @@
   "https://www.iranintl.com/en/202612281850",
   "https://www.iranintl.com/en/202612284270",
   "https://www.iranintl.com/en/202612298442",
-  "https://www.iranintl.com/en/202612295268"
+  "https://www.iranintl.com/en/202612295268",
+  "https://www.iranintl.com/en/202612283589"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -30088,6 +30099,6 @@
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Calcalist: no pude leer la fuente": 1
  }
 }
