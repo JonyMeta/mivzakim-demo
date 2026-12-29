@@ -2741,7 +2741,8 @@
   "https://www.ynet.co.il/news/article/sy47xt11fxl",
   "https://www.ynet.co.il/news/article/h19m4y11m7x",
   "https://www.ynet.co.il/news/article/hy8iuq11gxl",
-  "https://www.ynet.co.il/news/article/syvva9wzqg"
+  "https://www.ynet.co.il/news/article/syvva9wzqg",
+  "https://www.ynet.co.il/news/article/s1gerqzzxe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7044,7 +7045,8 @@
   "1403730",
   "1403737",
   "1403749",
-  "1403766"
+  "1403766",
+  "1403769"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11230,9 +11232,6 @@
   "https://www.haaretz.co.il/sport/israel-soccer/2026-12-29/ty-article/000001a2-c370-df37-aff6-dbf296c90000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/localy/article/22078342",
-  "https://www.israelhayom.co.il/news/politics/article/22078351",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22078310",
   "https://www.israelhayom.co.il/culture/music/article/22078066",
   "https://www.israelhayom.co.il/food/recommendations/article/22063115",
   "https://www.israelhayom.co.il/business/consumers/article/22078538",
@@ -14229,7 +14228,10 @@
   "https://www.israelhayom.co.il/news/local/article/22171378",
   "https://www.israelhayom.co.il/news/politics/article/22171418",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22171447",
-  "https://www.israelhayom.co.il/news/geopolitics/article/22171224"
+  "https://www.israelhayom.co.il/news/geopolitics/article/22171224",
+  "https://www.israelhayom.co.il/lifestyle/design/article/22171260",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22168714",
+  "https://www.israelhayom.co.il/news/defense/article/22171549"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -20124,7 +20126,8 @@
   "2026-12-29 20:40 היועמ\"שית נגד התערבות שב\"כ במחאות: הסמכות של הארגון - לעסוק בטרור",
   "2026-12-29 20:48 גורמים ישראלים: הפיצוץ בדאחייה - התלקחות חומרי נפץ במפעל כטב\"מים",
   "2026-12-29 20:31 ארגוני זכויות אדם בקובה מדווחים על גל מעצרים בקרב אנשי אופוזיציה לאחר התקיפה האמריקנית",
-  "2026-12-29 22:00 ליגת העל בכדורגל: בית\"ר ירושלים ניצחה 0:2 את בני סכנין"
+  "2026-12-29 22:00 ליגת העל בכדורגל: בית\"ר ירושלים ניצחה 0:2 את בני סכנין",
+  "2026-12-29 22:57 צה\"ל: חוסל מחבל שחצה את הקו הצהוב בצפון רצועת עזה והתקרב לכוחות באופן שהיווה עליהם איום"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -30483,7 +30486,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/",
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
