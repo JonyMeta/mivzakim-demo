@@ -10994,10 +10994,21 @@
   "https://www.haaretz.co.il/2026-12-28/ty-article/000001a2-bdef-da91-afeb-fdff68f20000",
   "https://www.haaretz.co.il/opinions/editorial-articles/2026-12-29/ty-article-opinion/000001a2-bde6-da8c-a9e3-fffe03490000",
   "https://www.haaretz.co.il/opinions/caricatures/2026-12-29/ty-article-opinion/000001a2-bd57-d02c-affb-bf57e0890000",
-  "https://www.haaretz.co.il/news/dailynews/2026-12-29/ty-article-live/000001a2-beb2-df37-aff6-bfb29aaa0000"
+  "https://www.haaretz.co.il/news/dailynews/2026-12-29/ty-article-live/000001a2-beb2-df37-aff6-bfb29aaa0000",
+  "https://www.haaretz.co.il/opinions/2026-12-29/ty-article-opinion/.premium/000001a2-bcd3-df37-aff6-bff3c12a0000",
+  "https://www.haaretz.co.il/opinions/2026-12-29/ty-article-opinion/.premium/000001a2-bdbd-dcd0-adbf-bdbdc0120000",
+  "https://www.haaretz.co.il/opinions/2026-12-29/ty-article-opinion/.premium/000001a2-bc46-da8c-a9e3-fefe7c0f0000",
+  "https://www.haaretz.co.il/health/2026-12-29/ty-article-magazine/.premium/000001a2-2bd2-d445-a3ab-effbc8550000",
+  "https://www.haaretz.co.il/gallery/art/2026-12-29/ty-article-magazine/.premium/000001a2-b896-dba8-a5f6-bddefc360000",
+  "https://www.haaretz.co.il/gallery/television/guide/2026-12-29/ty-article/.premium/000001a2-bc6c-d0fc-ade3-be7cdbb30000",
+  "https://www.haaretz.co.il/news/politics/2026-12-29/ty-article/.premium/000001a2-bd25-dcd0-adbf-bd35c9a10000",
+  "https://www.haaretz.co.il/news/world/middle-east/2026-12-29/ty-article/.premium/000001a2-be3c-da91-afeb-febfdfa40000",
+  "https://www.haaretz.co.il/news/law/2026-12-29/ty-article/.premium/000001a2-bcc2-df37-aff6-bff2a3550000",
+  "https://www.haaretz.co.il/news/law/2026-12-29/ty-article/.premium/000001a2-bcfa-da91-afeb-fcff25d60000",
+  "https://www.haaretz.co.il/news/magazine/2026-12-29/ty-article-magazine/.premium/000001a2-b20e-dcd0-adbf-be1f3b690000",
+  "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-29/ty-article/.premium/000001a2-bdfa-da91-afeb-fdfff90e0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/tv/article/22070520",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22064375",
   "https://www.israelhayom.co.il/business/real-estate/article/22069284",
   "https://www.israelhayom.co.il/food/recommendations/article/22061238",
@@ -13996,7 +14007,8 @@
   "https://www.israelhayom.co.il/culture/music/article/22156562",
   "https://www.israelhayom.co.il/culture/tv/article/22155611",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22158471",
-  "https://www.israelhayom.co.il/health/article/22159936"
+  "https://www.israelhayom.co.il/health/article/22159936",
+  "https://www.israelhayom.co.il/news/defense/article/22163380"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -23066,8 +23078,6 @@
   "https://www.wattan.net/ar/news/505459.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529269",
-  "https://alquds.com/ar/posts/529270",
   "https://alquds.com/ar/posts/529271",
   "https://alquds.com/ar/posts/529272",
   "https://alquds.com/ar/posts/529273",
@@ -26065,7 +26075,9 @@
   "https://alquds.com/ar/posts/533780",
   "https://alquds.com/ar/posts/533781",
   "https://alquds.com/ar/community/5692",
-  "https://alquds.com/ar/posts/533795"
+  "https://alquds.com/ar/posts/533795",
+  "https://alquds.com/ar/posts/533798",
+  "https://alquds.com/ar/posts/533800"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797125300",
@@ -29888,7 +29900,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
