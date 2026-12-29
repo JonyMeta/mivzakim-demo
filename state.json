@@ -11187,13 +11187,6 @@
   "https://www.haaretz.co.il/news/politi/2026-12-29/ty-article/.premium/000001a2-c248-da91-afeb-eadf7f910000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/maariv-lanoar/teen-magazine/article/22077115",
-  "https://www.israelhayom.co.il/forreal/localy/article/22077060",
-  "https://www.israelhayom.co.il/business/real-estate/article/22077041",
-  "https://www.israelhayom.co.il/news/municipal/article/22077157",
-  "https://www.israelhayom.co.il/news/local/article/22077092",
-  "https://www.israelhayom.co.il/news/defense/article/22075322",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22077217",
   "https://www.israelhayom.co.il/travel/israelisabroad/article/22077039",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22077203",
   "https://www.israelhayom.co.il/news/politics/article/22077366",
@@ -14186,7 +14179,14 @@
   "https://www.israelhayom.co.il/news/local/article/22169748",
   "https://www.israelhayom.co.il/magazine/shishabat/article/22169306",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22169372",
-  "https://www.israelhayom.co.il/lifestyle/relationship/article/22169330"
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22169330",
+  "https://www.israelhayom.co.il/culture/tv/article/22169942",
+  "https://www.israelhayom.co.il/news/crime/article/22169513",
+  "https://www.israelhayom.co.il/news/crime/article/22170037",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22169625",
+  "https://www.israelhayom.co.il/culture/music/article/22170096",
+  "https://www.israelhayom.co.il/news/local/article/22170001",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22168070"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16508,7 +16508,8 @@
   "1001569490",
   "1001569421",
   "1001569448",
-  "1001568874"
+  "1001568874",
+  "1001569484"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -23541,10 +23542,6 @@
   "https://www.wattan.net/ar/news/505541.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529521",
-  "https://alquds.com/ar/posts/529522",
-  "https://alquds.com/ar/community/5396",
-  "https://alquds.com/ar/posts/529523",
   "https://alquds.com/ar/posts/529524",
   "https://alquds.com/ar/posts/529525",
   "https://alquds.com/ar/posts/529526",
@@ -26540,11 +26537,13 @@
   "https://alquds.com/ar/posts/534066",
   "https://alquds.com/ar/posts/534068",
   "https://alquds.com/ar/posts/534069",
-  "https://alquds.com/ar/posts/534070"
+  "https://alquds.com/ar/posts/534070",
+  "https://alquds.com/ar/posts/534071",
+  "https://alquds.com/ar/posts/534072",
+  "https://alquds.com/ar/posts/534073",
+  "https://alquds.com/ar/posts/534074"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797173649",
-  "https://www.aljazeera.net/?t=1796982647",
   "https://www.aljazeera.net/?t=1797171138",
   "https://www.aljazeera.net/?t=1797173717",
   "https://www.aljazeera.net/?t=1797171438",
@@ -29542,7 +29541,9 @@
   "https://www.aljazeera.net/?t=1798487117",
   "https://www.aljazeera.net/?t=1796887139",
   "https://www.aljazeera.net/?t=1798489228",
-  "https://www.aljazeera.net/?t=1798555994"
+  "https://www.aljazeera.net/?t=1798555994",
+  "https://www.aljazeera.net/?t=1798552649",
+  "https://www.aljazeera.net/?t=1798551960"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -30380,5 +30381,7 @@
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/",
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
