@@ -18277,9 +18277,11 @@
   "https://www.calcalist.co.il/local_news/car/article/rjemb1zg7g",
   "https://www.calcalist.co.il/local_news/article/hkpa5yzzml",
   "https://www.calcalist.co.il/article/s13nkxxzqe",
-  "https://www.calcalist.co.il/local_news/article/rje11jlzzqx"
+  "https://www.calcalist.co.il/local_news/article/rje11jlzzqx",
+  "https://www.calcalist.co.il/local_news/article/b1qmlx11zxx",
+  "https://www.calcalist.co.il/local_news/article/hypdlgwzqx"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -19784,7 +19786,8 @@
   "2026-12-29 08:23 דיווח: הפרלמנט בקוריאה הדרומית אישר את הרחבת פריסת הכוח הימי סמוך למצר הורמוז",
   "2026-12-29 08:43 בכיר איראני: לחיזבאללה יש את הזכות להגיב בצורה נחרצת על חיסול הרמטכ\"ל אבו עיסא",
   "2026-12-29 09:20 דיווח: חיזבאללה ניצל את נפילת משטר אסד - וגייס אנשי ביטחון לשעבר כדי לפתח נשק כימי",
-  "2026-12-29 09:36 ישראכרט מתכננת לרכוש את בנק וואן זירו בכ-750 מיליון שקל"
+  "2026-12-29 09:36 ישראכרט מתכננת לרכוש את בנק וואן זירו בכ-750 מיליון שקל",
+  "2026-12-29 10:31 יו\"ר הכנסת מתן כהנא: יש צורך ברפורמה משפטית"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
