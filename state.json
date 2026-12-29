@@ -23663,7 +23663,6 @@
   "https://www.wattan.net/ar/news/505560.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529679",
   "https://alquds.com/ar/posts/529680",
   "https://alquds.com/ar/community/5408",
   "https://alquds.com/ar/posts/529683",
@@ -26662,12 +26661,10 @@
   "https://alquds.com/ar/posts/534190",
   "https://alquds.com/ar/posts/534191",
   "https://alquds.com/ar/community/5715",
-  "https://alquds.com/ar/posts/534194"
+  "https://alquds.com/ar/posts/534194",
+  "https://alquds.com/ar/posts/534197"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797192519",
-  "https://www.aljazeera.net/?t=1797188454",
-  "https://www.aljazeera.net/?t=1797188240",
   "https://www.aljazeera.net/?t=1797192581",
   "https://www.aljazeera.net/?t=1797190979",
   "https://www.aljazeera.net/?t=1797196450",
@@ -29664,7 +29661,10 @@
   "https://www.aljazeera.net/?t=1798574681",
   "https://www.aljazeera.net/?t=1798563081",
   "https://www.aljazeera.net/?t=1798576909",
-  "https://www.aljazeera.net/?t=1798571725"
+  "https://www.aljazeera.net/?t=1798571725",
+  "https://www.aljazeera.net/?t=1798579361",
+  "https://www.aljazeera.net/?t=1798575729",
+  "https://www.aljazeera.net/?t=1798579858"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -30505,8 +30505,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/",
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
