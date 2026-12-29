@@ -11203,9 +11203,6 @@
   "https://www.haaretz.co.il/opinions/2026-12-29/ty-article-opinion/.premium/000001a2-c29a-da91-afeb-ea9fab3e0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/defense/article/22077131",
-  "https://www.israelhayom.co.il/lifestyle/relationship/article/22077695",
-  "https://www.israelhayom.co.il/food/food-news/article/22077706",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22077839",
   "https://www.israelhayom.co.il/food/recipes/article/22069660",
   "https://www.israelhayom.co.il/news/politics/article/22077247",
@@ -14202,7 +14199,10 @@
   "https://www.israelhayom.co.il/travel/israelisabroad/article/22170614",
   "https://www.israelhayom.co.il/news/defense/article/22170428",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22170512",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22170668"
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22170668",
+  "https://www.israelhayom.co.il/news/politics/article/22169527",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22170767",
+  "https://www.israelhayom.co.il/news/world-news/other/article/22170366"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -30420,7 +30420,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/",
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
