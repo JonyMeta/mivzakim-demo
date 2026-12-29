@@ -7041,7 +7041,8 @@
   "1403728",
   "1403730",
   "1403737",
-  "1403749"
+  "1403749",
+  "1403766"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11224,7 +11225,6 @@
   "https://www.haaretz.co.il/sport/israel-soccer/2026-12-29/ty-article/000001a2-c355-d347-a7a3-c7d5cb3b0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/you-may-find-interesting/article/22078308",
   "https://www.israelhayom.co.il/forreal/localy/article/22078342",
   "https://www.israelhayom.co.il/news/politics/article/22078351",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22078310",
@@ -14223,7 +14223,8 @@
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22170661",
   "https://www.israelhayom.co.il/news/local/article/22171378",
   "https://www.israelhayom.co.il/news/politics/article/22171418",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22171447"
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22171447",
+  "https://www.israelhayom.co.il/news/geopolitics/article/22171224"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15300,7 +15301,8 @@
   "https://www.jpost.com/israel-news/article-919720",
   "https://www.jpost.com/israel-news/defense-news/article-919724",
   "https://www.jpost.com/israel-news/culture/article-919743",
-  "https://www.jpost.com/israel-news/article-919741"
+  "https://www.jpost.com/israel-news/article-919741",
+  "https://www.jpost.com/israel-news/article-919745"
  ],
  "globes": [
   "1001565252",
@@ -23626,10 +23628,10 @@
   "https://www.wattan.net/ar/news/505550.html",
   "https://www.wattan.net/ar/news/505552.html",
   "https://www.wattan.net/ar/news/505553.html",
-  "https://www.wattan.net/ar/news/505554.html"
+  "https://www.wattan.net/ar/news/505554.html",
+  "https://www.wattan.net/ar/news/505555.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529620",
   "https://alquds.com/ar/posts/529621",
   "https://alquds.com/ar/posts/529622",
   "https://alquds.com/ar/posts/529638",
@@ -26628,7 +26630,8 @@
   "https://alquds.com/ar/posts/534152",
   "https://alquds.com/ar/posts/534153",
   "https://alquds.com/ar/posts/534154",
-  "https://alquds.com/ar/posts/534155"
+  "https://alquds.com/ar/posts/534155",
+  "https://alquds.com/ar/posts/534158"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797161140",
@@ -30471,7 +30474,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/",
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
