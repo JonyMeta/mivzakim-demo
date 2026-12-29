@@ -2728,7 +2728,8 @@
   "https://www.ynet.co.il/news/article/rjc3o8wgxx",
   "https://www.ynet.co.il/news/article/h1vmplzgql",
   "https://www.ynet.co.il/news/article/ryov9lzmxg",
-  "https://www.ynet.co.il/news/article/bk4wewzf7x"
+  "https://www.ynet.co.il/news/article/bk4wewzf7x",
+  "https://www.ynet.co.il/news/article/rkuhlv11gmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -16502,7 +16503,8 @@
   "1001569297",
   "1001569432",
   "1001569467",
-  "1001569490"
+  "1001569490",
+  "1001569421"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -18500,7 +18502,8 @@
   "https://www.calcalist.co.il/local_news/article/b1dsrl11gqx",
   "https://www.calcalist.co.il/market/article/0rog53cbz",
   "https://www.calcalist.co.il/world_news/article/rjlbnuwmme",
-  "https://www.calcalist.co.il/local_news/article/h1p568wfqe"
+  "https://www.calcalist.co.il/local_news/article/h1p568wfqe",
+  "https://www.calcalist.co.il/local_news/article/bk2x1vzfqg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -23529,8 +23532,6 @@
   "https://www.wattan.net/ar/news/505540.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529516",
-  "https://alquds.com/ar/posts/529517",
   "https://alquds.com/ar/posts/529518",
   "https://alquds.com/ar/posts/529519",
   "https://alquds.com/ar/posts/529520",
@@ -26528,7 +26529,9 @@
   "https://alquds.com/ar/posts/534061",
   "https://alquds.com/ar/posts/534062",
   "https://alquds.com/ar/posts/534063",
-  "https://alquds.com/ar/posts/534064"
+  "https://alquds.com/ar/posts/534064",
+  "https://alquds.com/ar/posts/534065",
+  "https://alquds.com/ar/posts/534066"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797167405",
