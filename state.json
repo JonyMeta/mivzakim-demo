@@ -7029,7 +7029,9 @@
   "1403698",
   "1403706",
   "1403712",
-  "1403716"
+  "1403716",
+  "1403728",
+  "1403730"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11204,14 +11206,10 @@
   "https://www.haaretz.co.il/opinions/2026-12-29/ty-article-opinion/.premium/000001a2-c24d-d347-a7a3-c7cd5a140000",
   "https://www.haaretz.co.il/opinions/2026-12-29/ty-article-opinion/.premium/000001a2-c26f-d347-a7a3-c7ef6aa20000",
   "https://www.haaretz.co.il/opinions/2026-12-29/ty-article-opinion/.premium/000001a2-c29a-da91-afeb-ea9fab3e0000",
-  "https://www.haaretz.co.il/news/weather/2026-12-29/ty-article/.premium/000001a2-c251-d115-a9ff-df5ba2050000"
+  "https://www.haaretz.co.il/news/weather/2026-12-29/ty-article/.premium/000001a2-c251-d115-a9ff-df5ba2050000",
+  "https://www.haaretz.co.il/news/law/2026-12-29/ty-article/.premium/000001a2-c28b-df37-aff6-dbbb3ace0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22077839",
-  "https://www.israelhayom.co.il/food/recipes/article/22069660",
-  "https://www.israelhayom.co.il/news/politics/article/22077247",
-  "https://www.israelhayom.co.il/news/law/article/22077864",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22077572",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22077649",
   "https://www.israelhayom.co.il/sport/sports-economics/article/22077883",
   "https://www.israelhayom.co.il/culture/music/article/22077345",
@@ -14206,7 +14204,12 @@
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22170668",
   "https://www.israelhayom.co.il/news/politics/article/22169527",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22170767",
-  "https://www.israelhayom.co.il/news/world-news/other/article/22170366"
+  "https://www.israelhayom.co.il/news/world-news/other/article/22170366",
+  "https://www.israelhayom.co.il/news/crime/article/22170842",
+  "https://www.israelhayom.co.il/culture/tv/article/22170825",
+  "https://www.israelhayom.co.il/culture/music/article/22170405",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22170975",
+  "https://www.israelhayom.co.il/news/politics/article/22170737"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -23591,7 +23594,6 @@
   "https://www.wattan.net/ar/news/505548.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529552",
   "https://alquds.com/ar/posts/529553",
   "https://alquds.com/ar/posts/529555",
   "https://alquds.com/ar/posts/529556",
@@ -26590,7 +26592,8 @@
   "https://alquds.com/ar/posts/534102",
   "https://alquds.com/ar/posts/534105",
   "https://alquds.com/ar/posts/534106",
-  "https://alquds.com/ar/posts/534107"
+  "https://alquds.com/ar/posts/534107",
+  "https://alquds.com/ar/posts/534108"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797179546",
