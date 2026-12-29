@@ -10997,11 +10997,6 @@
   "https://www.haaretz.co.il/news/dailynews/2026-12-29/ty-article-live/000001a2-beb2-df37-aff6-bfb29aaa0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/offside/article/22070307",
-  "https://www.israelhayom.co.il/culture/music/article/22070359",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22070452",
-  "https://www.israelhayom.co.il/news/local/article/22070492",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22070401",
   "https://www.israelhayom.co.il/culture/tv/article/22070520",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22064375",
   "https://www.israelhayom.co.il/business/real-estate/article/22069284",
@@ -13996,7 +13991,12 @@
   "https://www.israelhayom.co.il/news/world-news/usa/article/22163330",
   "https://www.israelhayom.co.il/culture/tv/article/22159014",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22163425",
-  "https://www.israelhayom.co.il/business/article/22161416"
+  "https://www.israelhayom.co.il/business/article/22161416",
+  "https://www.israelhayom.co.il/business/consumers/article/22162746",
+  "https://www.israelhayom.co.il/culture/music/article/22156562",
+  "https://www.israelhayom.co.il/culture/tv/article/22155611",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22158471",
+  "https://www.israelhayom.co.il/health/article/22159936"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -18169,7 +18169,13 @@
   "https://www.calcalist.co.il/local_news/article/bkfquzlzqe",
   "https://www.calcalist.co.il/calcalistech/article/byh0084lgmg",
   "https://www.calcalist.co.il/world_news/article/s12fqmxfmx",
-  "https://www.calcalist.co.il/world_news/article/hkc115bxf7e"
+  "https://www.calcalist.co.il/world_news/article/hkc115bxf7e",
+  "https://www.calcalist.co.il/market/article/r1cdcgxgmg",
+  "https://www.calcalist.co.il/market/article/s1w7uzxmxl",
+  "https://www.calcalist.co.il/local_news/article/hy0uvflz7l",
+  "https://www.calcalist.co.il/calcalistech/article/b13h11zgmqx",
+  "https://www.calcalist.co.il/market/article/h1xpszxgxg",
+  "https://www.calcalist.co.il/local_news/article/s1mgcwxz7e"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -26061,7 +26067,6 @@
   "https://alquds.com/ar/posts/533795"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797118640",
   "https://www.aljazeera.net/?t=1797125300",
   "https://www.aljazeera.net/?t=1797122300",
   "https://www.aljazeera.net/?t=1797124553",
@@ -29060,7 +29065,8 @@
   "https://www.aljazeera.net/?t=1798497768",
   "https://www.aljazeera.net/?t=1798505075",
   "https://www.aljazeera.net/?t=1798503248",
-  "https://www.aljazeera.net/?t=1798507675"
+  "https://www.aljazeera.net/?t=1798507675",
+  "https://www.aljazeera.net/?t=1798507774"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -29881,7 +29887,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
