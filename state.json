@@ -4783,7 +4783,8 @@
   "https://www.timesofisrael.com/liveblog_entry/idfs-top-lawyer-slams-rise-in-settler-violence-says-draft-law-must-meet-military-needs/",
   "https://www.timesofisrael.com/liveblog_entry/justice-minister-announces-working-group-to-complete-israels-constitution/",
   "https://www.timesofisrael.com/liveblog_entry/herzog-to-attend-world-economic-forum-in-davos-will-likely-meet-zelensky/",
-  "https://www.timesofisrael.com/liveblog_entry/health-ministry-issues-warning-against-weight-loss-drug-retatrutide-after-2-women-hospitalized/"
+  "https://www.timesofisrael.com/liveblog_entry/health-ministry-issues-warning-against-weight-loss-drug-retatrutide-after-2-women-hospitalized/",
+  "https://www.timesofisrael.com/liveblog_entry/report-shas-to-back-governments-haredi-draft-exemption-bill-press-likud-to-do-the-same/"
  ],
  "maariv": [
   "1393456",
@@ -6944,7 +6945,8 @@
   "1403539",
   "1403544",
   "1403545",
-  "1403546"
+  "1403546",
+  "1403551"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11088,7 +11090,8 @@
   "https://www.haaretz.co.il/news/world/america/2026-12-29/ty-article/.premium/000001a2-c106-da8c-a9e3-dbfe03310000",
   "https://www.haaretz.co.il/gallery/theater/theater-review/2026-12-29/ty-article-review/.premium/000001a2-b718-def3-a5e7-ffbdfe510000",
   "https://www.haaretz.co.il/news/education/2026-12-29/ty-article/.premium/000001a2-c0d2-da8c-a9e3-dafeca4f0000",
-  "https://www.haaretz.co.il/news/politics/2026-12-29/ty-article/000001a2-c115-d02c-affb-ef171af90000"
+  "https://www.haaretz.co.il/news/politics/2026-12-29/ty-article/000001a2-c115-d02c-affb-ef171af90000",
+  "https://www.haaretz.co.il/news/world/asia/2026-12-29/ty-article-magazine/.premium/000001a2-c132-d347-a7a3-c5b286e50000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/education/article/21943959",
@@ -18333,7 +18336,7 @@
   "https://www.calcalist.co.il/local_news/article/sjr6xwwzqe",
   "https://www.calcalist.co.il/local_news/article/r1007vzbm7l"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -23295,7 +23298,9 @@
   "https://www.wattan.net/ar/news/505489.html",
   "https://www.wattan.net/ar/news/505491.html",
   "https://www.wattan.net/ar/news/505492.html",
-  "https://www.wattan.net/ar/news/505493.html"
+  "https://www.wattan.net/ar/news/505493.html",
+  "https://www.wattan.net/ar/news/505494.html",
+  "https://www.wattan.net/ar/news/505495.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/529375",
@@ -30127,5 +30132,7 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
