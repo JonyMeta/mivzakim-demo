@@ -6979,7 +6979,8 @@
   "1403625",
   "1403628",
   "1403633",
-  "1403635"
+  "1403635",
+  "1403646"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11140,16 +11141,6 @@
   "https://www.haaretz.co.il/news/education/2026-12-29/ty-article/.premium/000001a2-c1d9-df43-abe2-e3d9854d0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/welfare/article/22075877",
-  "https://www.israelhayom.co.il/food/recipes/article/21758948",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22075496",
-  "https://www.israelhayom.co.il/food/recipes/article/22029517",
-  "https://www.israelhayom.co.il/news/local/article/22075900",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22075935",
-  "https://www.israelhayom.co.il/mumlazim/article/22075982",
-  "https://www.israelhayom.co.il/mumlazim/article/22075979",
-  "https://www.israelhayom.co.il/news/law/article/22075959",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22075534",
   "https://www.israelhayom.co.il/mumlazim/article/22076056",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22075971",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22076069",
@@ -14139,7 +14130,17 @@
   "https://www.israelhayom.co.il/news/crime/article/22167566",
   "https://www.israelhayom.co.il/travel/travel-abroad/article/22166995",
   "https://www.israelhayom.co.il/news/local/article/22167558",
-  "https://www.israelhayom.co.il/sport/sports-economics/article/22167577"
+  "https://www.israelhayom.co.il/sport/sports-economics/article/22167577",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22167282",
+  "https://www.israelhayom.co.il/news/defense/article/22167913",
+  "https://www.israelhayom.co.il/news/crime/article/22167930",
+  "https://www.israelhayom.co.il/culture/music/article/22167915",
+  "https://www.israelhayom.co.il/forreal/15_minutes/article/22166808",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22167483",
+  "https://www.israelhayom.co.il/culture/tv/article/22168138",
+  "https://www.israelhayom.co.il/forreal/localy/article/22168099",
+  "https://www.israelhayom.co.il/business/article/22168060",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22168033"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -23427,7 +23428,9 @@
   "https://www.wattan.net/ar/news/505516.html",
   "https://www.wattan.net/ar/news/505521.html",
   "https://www.wattan.net/ar/news/505522.html",
-  "https://www.wattan.net/ar/news/505523.html"
+  "https://www.wattan.net/ar/news/505523.html",
+  "https://www.wattan.net/ar/news/505524.html",
+  "https://www.wattan.net/ar/news/505525.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/529465",
@@ -30263,8 +30266,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
