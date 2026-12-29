@@ -2723,7 +2723,8 @@
   "https://www.ynet.co.il/news/article/bkuofrwg7g",
   "https://www.ynet.co.il/news/article/s1mmjhbgme",
   "https://www.ynet.co.il/news/article/b1bs00bzgme",
-  "https://www.ynet.co.il/news/article/sykhpbwgml"
+  "https://www.ynet.co.il/news/article/sykhpbwgml",
+  "https://www.ynet.co.il/news/article/ry0ywlzm7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4818,7 +4819,8 @@
   "https://www.timesofisrael.com/liveblog_entry/outgoing-texas-comptroller-tries-to-get-rid-of-states-israel-bonds/",
   "https://www.timesofisrael.com/liveblog_entry/five-settlers-detained-following-overnight-riot-against-demolition-of-illegal-west-bank-outposts/",
   "https://www.timesofisrael.com/liveblog_entry/man-suffers-fatal-heart-attack-during-police-search-of-home-in-taibeh-over-protest/",
-  "https://www.timesofisrael.com/liveblog_entry/likud-slams-eisenkot-for-slashing-idf-wartime-bonuses-a-decision-made-by-netanyahu-government/"
+  "https://www.timesofisrael.com/liveblog_entry/likud-slams-eisenkot-for-slashing-idf-wartime-bonuses-a-decision-made-by-netanyahu-government/",
+  "https://www.timesofisrael.com/liveblog_entry/democratic-us-senators-urge-eisenkot-to-scale-up-gaza-medevacs-as-nod-to-trumps-plan/"
  ],
  "maariv": [
   "1393456",
@@ -7000,7 +7002,8 @@
   "1403669",
   "1403673",
   "1403676",
-  "1403679"
+  "1403679",
+  "1403688"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -16481,7 +16484,8 @@
   "1001569423",
   "1001569317",
   "1001569297",
-  "1001569432"
+  "1001569432",
+  "1001569467"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -18473,9 +18477,11 @@
   "https://www.calcalist.co.il/local_news/article/rkaofh11zme",
   "https://www.calcalist.co.il/shopping/article/h1t1tsbzmx",
   "https://www.calcalist.co.il/calcalistech/article/bkizxuzg7l",
-  "https://www.calcalist.co.il/local_news/article/b1ikrrbzxg"
+  "https://www.calcalist.co.il/local_news/article/b1ikrrbzxg",
+  "https://www.calcalist.co.il/b1dsrl11gqx",
+  "https://www.calcalistech.com/ctechnews/article/23v5cc0xq"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -20001,7 +20007,8 @@
   "2026-12-29 15:21 דיווחים בלבנון: צה\"ל תקף בדרום המדינה",
   "2026-12-29 15:40 בן 20 מהיישוב לקיה נעצר בחשד לאיומים על ח\"כ אלמוג כהן ומשפחתו",
   "2026-12-29 17:13 דיווח: איראן הגבירה את אספקת הנשק והכסף לחיזבאללה כדי לבלום את מאמצי ממשלת לבנון לפרקו",
-  "2026-12-29 17:13 דיווח: איראן הגבירה את אספקת הנשק והכסף לגדודי חיזבאללה בעיראק כדי לבלום את המאמץ לפרקם"
+  "2026-12-29 17:13 דיווח: איראן הגבירה את אספקת הנשק והכסף לגדודי חיזבאללה בעיראק כדי לבלום את המאמץ לפרקם",
+  "2026-12-29 17:55 צה\"ל: 5 מחבלי חמאס חוסלו בסוף השבוע שעבר, אחד מהם פשט לישראל ב-7 באוקטובר"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23488,7 +23495,8 @@
   "https://www.wattan.net/ar/news/505533.html",
   "https://www.wattan.net/ar/news/505534.html",
   "https://www.wattan.net/ar/news/505535.html",
-  "https://www.wattan.net/ar/news/505536.html"
+  "https://www.wattan.net/ar/news/505536.html",
+  "https://www.wattan.net/ar/news/505537.html"
  ],
  "alquds": [
   "https://alquds.com/ar/community/5394",
