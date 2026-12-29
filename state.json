@@ -4812,7 +4812,8 @@
   "https://www.timesofisrael.com/liveblog_entry/laqiya-resident-arrested-for-threatening-an-mk-and-his-family/",
   "https://www.timesofisrael.com/liveblog_entry/liberman-speaks-to-latvian-counterpart-raivis-melnis-about-deepening-defense-ties/",
   "https://www.timesofisrael.com/liveblog_entry/idf-slashes-wartime-bonuses-for-career-soldiers-as-it-shifts-to-state-of-combat-routine/",
-  "https://www.timesofisrael.com/liveblog_entry/outgoing-texas-comptroller-tries-to-get-rid-of-states-israel-bonds/"
+  "https://www.timesofisrael.com/liveblog_entry/outgoing-texas-comptroller-tries-to-get-rid-of-states-israel-bonds/",
+  "https://www.timesofisrael.com/liveblog_entry/five-settlers-detained-following-overnight-riot-against-demolition-of-illegal-west-bank-outposts/"
  ],
  "maariv": [
   "1393456",
@@ -11151,20 +11152,10 @@
   "https://www.haaretz.co.il/family/2026-12-29/ty-article-magazine/.premium/000001a2-97dc-da91-a7b3-b7fdae110000",
   "https://www.haaretz.co.il/news/education/2026-12-29/ty-article/.premium/000001a2-c1d9-df43-abe2-e3d9854d0000",
   "https://www.haaretz.co.il/travel/2026-12-29/ty-article-magazine/.premium/000001a2-c121-d02c-affb-ef275c090000",
-  "https://www.haaretz.co.il/news/world/asia/2026-12-29/ty-article/.premium/000001a2-c202-de37-a5b6-c79ee11b0000"
+  "https://www.haaretz.co.il/news/world/asia/2026-12-29/ty-article/.premium/000001a2-c202-de37-a5b6-c79ee11b0000",
+  "https://www.haaretz.co.il/news/politi/2026-12-29/ty-article/000001a2-c248-da91-afeb-eadf7f910000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/music/article/22076377",
-  "https://www.israelhayom.co.il/culture/tv/article/22076168",
-  "https://www.israelhayom.co.il/news/law/article/22076509",
-  "https://www.israelhayom.co.il/news/politics/article/22076124",
-  "https://www.israelhayom.co.il/news/municipal/article/22076517",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22076535",
-  "https://www.israelhayom.co.il/magazine/hashavua/article/22076465",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22076514",
-  "https://www.israelhayom.co.il/culture/music/article/22076584",
-  "https://www.israelhayom.co.il/news/crime/article/22076652",
-  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22076644",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22076606",
   "https://www.israelhayom.co.il/news/law/article/22076665",
   "https://www.israelhayom.co.il/culture/music/article/22074540",
@@ -14153,7 +14144,18 @@
   "https://www.israelhayom.co.il/news/environment/article/22168409",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22167962",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22168316",
-  "https://www.israelhayom.co.il/sport/other-sports/article/22167766"
+  "https://www.israelhayom.co.il/sport/other-sports/article/22167766",
+  "https://www.israelhayom.co.il/culture/tv/article/22158827",
+  "https://www.israelhayom.co.il/health/article/22168368",
+  "https://www.israelhayom.co.il/you-may-find-interesting/article/22168790",
+  "https://www.israelhayom.co.il/business/article/22168688",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22167086",
+  "https://www.israelhayom.co.il/mumlazim/article/22169208",
+  "https://www.israelhayom.co.il/business/article/22168977",
+  "https://www.israelhayom.co.il/news/crime/article/22169063",
+  "https://www.israelhayom.co.il/news/law/article/22168775",
+  "https://www.israelhayom.co.il/news/geopolitics/article/22169041",
+  "https://www.israelhayom.co.il/business/article/22169147"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -18456,7 +18458,7 @@
   "https://www.calcalist.co.il/local_news/article/rkk004rwmqe",
   "https://www.calcalist.co.il/local_news/article/rkaofh11zme"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -23465,11 +23467,6 @@
   "https://www.wattan.net/ar/news/505531.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529484",
-  "https://alquds.com/ar/posts/529485",
-  "https://alquds.com/ar/posts/529486",
-  "https://alquds.com/ar/posts/529487",
-  "https://alquds.com/ar/posts/529488",
   "https://alquds.com/ar/posts/529491",
   "https://alquds.com/ar/posts/529492",
   "https://alquds.com/ar/posts/529493",
@@ -26464,7 +26461,12 @@
   "https://alquds.com/ar/posts/534027",
   "https://alquds.com/ar/posts/534028",
   "https://alquds.com/ar/posts/534029",
-  "https://alquds.com/ar/posts/534030"
+  "https://alquds.com/ar/posts/534030",
+  "https://alquds.com/ar/posts/534034",
+  "https://alquds.com/ar/posts/534035",
+  "https://alquds.com/ar/posts/534036",
+  "https://alquds.com/ar/posts/534037",
+  "https://alquds.com/ar/community/5705"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797168092",
@@ -30297,7 +30299,10 @@
   "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/",
   "https://www.washingtonpost.com/world/2026/12/27/refusing-accept-election-defeat-netanyahu-stokes-anti-arab-protests/",
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
-  "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
+  "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/",
+  "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
