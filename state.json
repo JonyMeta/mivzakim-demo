@@ -2727,7 +2727,8 @@
   "https://www.ynet.co.il/news/article/ry0ywlzm7x",
   "https://www.ynet.co.il/news/article/rjc3o8wgxx",
   "https://www.ynet.co.il/news/article/h1vmplzgql",
-  "https://www.ynet.co.il/news/article/ryov9lzmxg"
+  "https://www.ynet.co.il/news/article/ryov9lzmxg",
+  "https://www.ynet.co.il/news/article/bk4wewzf7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -11183,7 +11184,6 @@
   "https://www.haaretz.co.il/news/politi/2026-12-29/ty-article/.premium/000001a2-c248-da91-afeb-eadf7f910000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/lifestyle/relationship/article/22076876",
   "https://www.israelhayom.co.il/maariv-lanoar/teen-magazine/article/22077115",
   "https://www.israelhayom.co.il/forreal/localy/article/22077060",
   "https://www.israelhayom.co.il/business/real-estate/article/22077041",
@@ -14182,7 +14182,8 @@
   "https://www.israelhayom.co.il/news/politics/article/22169445",
   "https://www.israelhayom.co.il/news/local/article/22169748",
   "https://www.israelhayom.co.il/magazine/shishabat/article/22169306",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22169372"
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22169372",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22169330"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -18501,7 +18502,7 @@
   "https://www.calcalist.co.il/world_news/article/rjlbnuwmme",
   "https://www.calcalist.co.il/local_news/article/h1p568wfqe"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -23524,7 +23525,8 @@
   "https://www.wattan.net/ar/news/505536.html",
   "https://www.wattan.net/ar/news/505537.html",
   "https://www.wattan.net/ar/news/505538.html",
-  "https://www.wattan.net/ar/news/505539.html"
+  "https://www.wattan.net/ar/news/505539.html",
+  "https://www.wattan.net/ar/news/505540.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/529516",
