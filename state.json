@@ -6951,7 +6951,8 @@
   "1403545",
   "1403546",
   "1403551",
-  "1403574"
+  "1403574",
+  "1403575"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -18353,7 +18354,8 @@
   "https://www.calcalist.co.il/calcalistech/article/skgapz11zxl",
   "https://www.calcalist.co.il/real-estate/article/skoarbzgxl",
   "https://www.calcalist.co.il/conferences/article/skyfaelm7e",
-  "https://www.calcalist.co.il/local_news/car/article/skakkzzzxg"
+  "https://www.calcalist.co.il/local_news/car/article/skakkzzzxg",
+  "https://www.calcalist.co.il/local_news/article/bkmbsfbzql"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19870,7 +19872,8 @@
   "2026-12-29 12:19 טראמפ שוב טען: \"טאיוואן היא סין\" - בטאיפיי מתחו ביקורת",
   "2026-12-29 12:32 אביה של קצינת התותחנים הראשית הראשונה: \"היא עובדת קשה וכולם לידה נותנים 150%\"",
   "2026-12-29 12:54 משרד התחבורה והאוצר סיכמו: מחירי התחבורה הציבורית לא יעלו בחודש ינואר",
-  "2026-12-29 13:03 רופאה ערבייה באיכילוב הותקפה בידי קרובת משפחה של מטופלת"
+  "2026-12-29 13:03 רופאה ערבייה באיכילוב הותקפה בידי קרובת משפחה של מטופלת",
+  "2026-12-29 12:38 אחרי דברי היועמ\"שית: המשטרה הונחתה להיערך לאכיפה נגד הקריאה \"מוות לערבים\", בשטח וברשתות"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23328,7 +23331,8 @@
   "https://www.wattan.net/ar/news/505499.html",
   "https://www.wattan.net/ar/news/505503.html",
   "https://www.wattan.net/ar/news/505508.html",
-  "https://www.wattan.net/ar/news/505509.html"
+  "https://www.wattan.net/ar/news/505509.html",
+  "https://www.wattan.net/ar/news/505511.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/529390",
@@ -26333,9 +26337,6 @@
   "https://alquds.com/ar/posts/533942"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797145892",
-  "https://www.aljazeera.net/?t=1797147627",
-  "https://www.aljazeera.net/?t=1797145030",
   "https://www.aljazeera.net/?p=10247335",
   "https://www.aljazeera.net/?t=1797146734",
   "https://www.aljazeera.net/?t=1797155798",
@@ -29332,7 +29333,10 @@
   "https://www.aljazeera.net/?t=1798532925",
   "https://www.aljazeera.net/?t=1798537059",
   "https://www.aljazeera.net/?t=1798534813",
-  "https://www.aljazeera.net/?t=1798530414"
+  "https://www.aljazeera.net/?t=1798530414",
+  "https://www.aljazeera.net/?t=1798483727",
+  "https://www.aljazeera.net/?t=1798541396",
+  "https://www.aljazeera.net/?t=1798539773"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -29636,7 +29640,8 @@
   "https://www.iranintl.com/en/202612284270",
   "https://www.iranintl.com/en/202612298442",
   "https://www.iranintl.com/en/202612295268",
-  "https://www.iranintl.com/en/202612283589"
+  "https://www.iranintl.com/en/202612283589",
+  "https://www.iranintl.com/en/202612294657"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
