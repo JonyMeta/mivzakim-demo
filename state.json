@@ -18334,9 +18334,10 @@
   "https://www.calcalist.co.il/local_news/article/bkqcaxbgxx",
   "https://www.calcalist.co.il/shopping/article/hk7sg1111gmx",
   "https://www.calcalist.co.il/local_news/article/sjr6xwwzqe",
-  "https://www.calcalist.co.il/local_news/article/r1007vzbm7l"
+  "https://www.calcalist.co.il/local_news/article/r1007vzbm7l",
+  "https://www.calcalist.co.il/world_news/article/syptf11bgmx"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -19847,7 +19848,8 @@
   "2026-12-29 11:05 הפצ\"ר: הפשיעה הלאומנית ביהודה ושומרון היא \"תופעה חמורה ובזויה\"",
   "2026-12-29 11:28 דיווח בניגריה: לפחות 41 הרוגים ו-71 פצועים בתאונת דרכים קטלנית בצפון המדינה",
   "2026-12-29 11:41 מד\"א: פועל בן 25 נהרג בתאונת עבודה במועצה המקומית חורה שבנגב",
-  "2026-12-29 11:51 שתי צעירות אושפזו אחרי שהזריקו רטאטרוטייד - חומר להרזיה שלא אושר לשיווק"
+  "2026-12-29 11:51 שתי צעירות אושפזו אחרי שהזריקו רטאטרוטייד - חומר להרזיה שלא אושר לשיווק",
+  "2026-12-29 12:19 טראמפ שוב טען: \"טאיוואן היא סין\" - בטאיפיי מתחו ביקורת"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23300,10 +23302,10 @@
   "https://www.wattan.net/ar/news/505492.html",
   "https://www.wattan.net/ar/news/505493.html",
   "https://www.wattan.net/ar/news/505494.html",
-  "https://www.wattan.net/ar/news/505495.html"
+  "https://www.wattan.net/ar/news/505495.html",
+  "https://www.wattan.net/ar/news/505496.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529375",
   "https://alquds.com/ar/posts/529377",
   "https://alquds.com/ar/posts/529378",
   "https://alquds.com/ar/posts/529379",
@@ -26302,10 +26304,10 @@
   "https://alquds.com/ar/posts/533926",
   "https://alquds.com/ar/community/5700",
   "https://alquds.com/ar/posts/533928",
-  "https://alquds.com/ar/posts/533929"
+  "https://alquds.com/ar/posts/533929",
+  "https://alquds.com/ar/community/5701"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797148135",
   "https://www.aljazeera.net/?t=1797153874",
   "https://www.aljazeera.net/?t=1797154368",
   "https://www.aljazeera.net/?t=1797152288",
@@ -29304,7 +29306,8 @@
   "https://www.aljazeera.net/?t=1798535500",
   "https://www.aljazeera.net/?t=1798447919",
   "https://www.aljazeera.net/?t=1797889660",
-  "https://www.aljazeera.net/?t=1798538157"
+  "https://www.aljazeera.net/?t=1798538157",
+  "https://www.aljazeera.net/?t=1798536316"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -30132,7 +30135,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
