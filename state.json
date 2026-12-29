@@ -2716,7 +2716,8 @@
   "https://www.ynet.co.il/news/article/bk7vd7wgxx",
   "https://www.ynet.co.il/news/article/h1gnxewg7e",
   "https://www.ynet.co.il/news/article/rjm5enwgxl",
-  "https://www.ynet.co.il/news/article/hjtzhebgxl"
+  "https://www.ynet.co.il/news/article/hjtzhebgxl",
+  "https://www.ynet.co.il/news/article/h1i9rebgxg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -18415,7 +18416,9 @@
   "https://www.calcalist.co.il/local_news/article/hjeb007wzqe",
   "https://www.calcalist.co.il/local_news/article/r1uudmwmmx",
   "https://www.calcalist.co.il/local_news/article/hjpw8qbmqe",
-  "https://www.calcalist.co.il/local_news/article/rkyhvmwzqx"
+  "https://www.calcalist.co.il/local_news/article/rkyhvmwzqx",
+  "https://www.calcalist.co.il/article/s1zcsv11mql",
+  "https://www.calcalist.co.il/local_news/article/hkdsrvzmxg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19940,7 +19943,8 @@
   "2026-12-29 13:34 צעירה כבת 20 מאשדוד נהרגה בתאונת טרקטורון בגאורגיה",
   "2026-12-29 13:22 צעירה בת 20 מאשדוד נהרגה בתאונת טרקטורון בגיאורגיה",
   "2026-12-29 14:38 מנהיגה הרוחני של ש\"ס נגד השתתפות בהפגנות: \"עד שיעבור זעם\"",
-  "2026-12-29 15:21 דיווחים בלבנון: צה\"ל תקף בדרום המדינה"
+  "2026-12-29 15:21 דיווחים בלבנון: צה\"ל תקף בדרום המדינה",
+  "2026-12-29 15:40 בן 20 מהיישוב לקיה נעצר בחשד לאיומים על ח\"כ אלמוג כהן ומשפחתו"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -21293,7 +21297,8 @@
   "https://www.sadanews.ps/news/365984.html",
   "https://www.sadanews.ps/business/366023.html",
   "https://www.sadanews.ps/news/366031.html",
-  "https://www.sadanews.ps/news/366035.html"
+  "https://www.sadanews.ps/news/366035.html",
+  "https://www.sadanews.ps/news/366047.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -23414,8 +23419,6 @@
   "https://www.wattan.net/ar/news/505521.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529456",
-  "https://alquds.com/ar/posts/529457",
   "https://alquds.com/ar/posts/529459",
   "https://alquds.com/ar/posts/529462",
   "https://alquds.com/ar/community/5390",
@@ -26413,13 +26416,11 @@
   "https://alquds.com/ar/posts/533997",
   "https://alquds.com/ar/posts/533998",
   "https://alquds.com/ar/posts/533999",
-  "https://alquds.com/ar/posts/534000"
+  "https://alquds.com/ar/posts/534000",
+  "https://alquds.com/ar/posts/534001",
+  "https://alquds.com/ar/posts/534002"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797155972",
-  "https://www.aljazeera.net/?t=1796533807",
-  "https://www.aljazeera.net/?t=1797155783",
-  "https://www.aljazeera.net/?t=1796811263",
   "https://www.aljazeera.net/?t=1797152364",
   "https://www.aljazeera.net/?t=1797164232",
   "https://www.aljazeera.net/?t=1796963867",
@@ -29415,7 +29416,11 @@
   "https://www.aljazeera.net/?t=1798498240",
   "https://www.aljazeera.net/?t=1798545867",
   "https://www.aljazeera.net/?t=1798538692",
-  "https://www.aljazeera.net/?t=1798547663"
+  "https://www.aljazeera.net/?t=1798547663",
+  "https://www.aljazeera.net/?t=1798535504",
+  "https://www.aljazeera.net/?t=1798535711",
+  "https://www.aljazeera.net/?t=1798542805",
+  "https://www.aljazeera.net/?t=1798550801"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
