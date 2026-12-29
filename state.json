@@ -2732,7 +2732,8 @@
   "https://www.ynet.co.il/news/article/rkuhlv11gmg",
   "https://www.ynet.co.il/news/article/sji00wdwg7l",
   "https://www.ynet.co.il/news/article/b1008mp11fxx",
-  "https://www.ynet.co.il/news/article/sjwtuwbmqx"
+  "https://www.ynet.co.il/news/article/sjwtuwbmqx",
+  "https://www.ynet.co.il/news/article/h1cw9pwfqe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7022,7 +7023,8 @@
   "1403696",
   "1403698",
   "1403706",
-  "1403712"
+  "1403712",
+  "1403716"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -18524,7 +18526,7 @@
   "https://www.calcalist.co.il/market/article/1lcda37u0",
   "https://www.calcalist.co.il/local_news/article/hjiyyvwfxx"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -23560,7 +23562,6 @@
   "https://www.wattan.net/ar/news/505543.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529527",
   "https://alquds.com/ar/posts/529528",
   "https://alquds.com/ar/posts/529529",
   "https://alquds.com/ar/posts/529534",
@@ -26559,10 +26560,10 @@
   "https://alquds.com/ar/posts/534074",
   "https://alquds.com/ar/posts/534075",
   "https://alquds.com/ar/posts/534077",
-  "https://alquds.com/ar/posts/534080"
+  "https://alquds.com/ar/posts/534080",
+  "https://alquds.com/ar/posts/534082"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797172547",
   "https://www.aljazeera.net/?t=1797176218",
   "https://www.aljazeera.net/?t=1797180257",
   "https://www.aljazeera.net/?t=1797177669",
@@ -29561,7 +29562,8 @@
   "https://www.aljazeera.net/?t=1798559238",
   "https://www.aljazeera.net/?t=1798557654",
   "https://www.aljazeera.net/?t=1798555419",
-  "https://www.aljazeera.net/?t=1798555727"
+  "https://www.aljazeera.net/?t=1798555727",
+  "https://www.aljazeera.net/?t=1798538562"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -30400,7 +30402,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/",
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
