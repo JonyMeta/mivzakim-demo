@@ -2679,7 +2679,8 @@
   "https://www.ynet.co.il/news/article/bk11uxdgfqx",
   "https://www.ynet.co.il/news/article/b1tu9wegxe",
   "https://www.ynet.co.il/news/article/bjazawgfmx",
-  "https://www.ynet.co.il/news/article/hyvfmdggxg"
+  "https://www.ynet.co.il/news/article/hyvfmdggxg",
+  "https://www.ynet.co.il/news/article/hk9mq00efxx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -15034,7 +15035,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919629",
   "https://www.jpost.com/israel-news/article-919627",
   "https://www.jpost.com/israel-news/article-919631",
-  "https://www.jpost.com/israel-news/article-919632"
+  "https://www.jpost.com/israel-news/article-919632",
+  "https://www.jpost.com/israel-news/article-919635"
  ],
  "globes": [
   "1001565252",
@@ -18154,7 +18156,7 @@
   "https://www.calcalist.co.il/world_news/article/s12fqmxfmx",
   "https://www.calcalist.co.il/world_news/article/hkc115bxf7e"
  ],
- "_model": "gemini-3.1-flash-lite-preview",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -26041,7 +26043,6 @@
   "https://alquds.com/ar/posts/533771"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797088151",
   "https://www.aljazeera.net/?t=1797067322",
   "https://www.aljazeera.net/?t=1796559566",
   "https://www.aljazeera.net/?t=1797112290",
@@ -29040,7 +29041,8 @@
   "https://www.aljazeera.net/?t=1798491843",
   "https://www.aljazeera.net/?t=1798493473",
   "https://www.aljazeera.net/?t=1798487755",
-  "https://www.aljazeera.net/?t=1798491950"
+  "https://www.aljazeera.net/?t=1798491950",
+  "https://www.aljazeera.net/?t=1798488100"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
