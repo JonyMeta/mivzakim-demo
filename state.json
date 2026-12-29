@@ -4826,7 +4826,8 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-5-hamas-operatives-including-one-who-invaded-on-oct-7-killed-in-recent-gaza-strikes/",
   "https://www.timesofisrael.com/liveblog_entry/hamas-says-it-will-fulfill-commitments-if-israel-stops-assassinations-withdraws-report/",
   "https://www.timesofisrael.com/liveblog_entry/national-security-council-chair-set-to-meet-with-vance-to-discuss-iran-regional-issues/",
-  "https://www.timesofisrael.com/liveblog_entry/two-teens-arrested-over-attack-on-arab-bus-driver-in-modiin-illit/"
+  "https://www.timesofisrael.com/liveblog_entry/two-teens-arrested-over-attack-on-arab-bus-driver-in-modiin-illit/",
+  "https://www.timesofisrael.com/liveblog_entry/trump-claims-iran-desperate-to-sign-deal-to-end-war-but-holding-out-due-to-democrats/"
  ],
  "maariv": [
   "1393456",
@@ -7010,7 +7011,8 @@
   "1403676",
   "1403679",
   "1403688",
-  "1403691"
+  "1403691",
+  "1403696"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -15242,7 +15244,8 @@
   "https://www.jpost.com/israel-news/article-919650",
   "https://www.jpost.com/israel-news/defense-news/article-919703",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919706",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919714"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919714",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919718"
  ],
  "globes": [
   "1001565252",
@@ -16494,7 +16497,8 @@
   "1001569317",
   "1001569297",
   "1001569432",
-  "1001569467"
+  "1001569467",
+  "1001569490"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -18490,9 +18494,10 @@
   "https://www.calcalist.co.il/b1dsrl11gqx",
   "https://www.calcalistech.com/ctechnews/article/23v5cc0xq",
   "https://www.calcalist.co.il/local_news/article/b1dsrl11gqx",
-  "https://www.calcalist.co.il/market/article/0rog53cbz"
+  "https://www.calcalist.co.il/market/article/0rog53cbz",
+  "https://www.calcalist.co.il/world_news/article/rjlbnuwmme"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -20022,7 +20027,8 @@
   "2026-12-29 17:55 צה\"ל: 5 מחבלי חמאס חוסלו בסוף השבוע שעבר, אחד מהם פשט לישראל ב-7 באוקטובר",
   "2026-12-29 18:02 שתי נשים נפצעו קשה ובינוני בהתנגשות רכב פרטי בתחנת אוטובוס ברמת גן",
   "2026-12-29 16:55 שרת האוצר לירן אבישר בן חורין: העלאת המע\"מ לא על הפרק",
-  "2026-12-29 18:11 גורם ישראלי: ראש המל\"ל ניצן אלון ייפגש הלילה עם סגן נשיא ארה\"ב ג'יי די וואנס"
+  "2026-12-29 18:11 גורם ישראלי: ראש המל\"ל ניצן אלון ייפגש הלילה עם סגן נשיא ארה\"ב ג'יי די וואנס",
+  "2026-12-29 18:11 גורם ישראלי: ראש המל\"ל ניצן אלון ייפגש הלילה עם סגן נשיא ארה\"ב ג'יי די ואנס"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -21378,7 +21384,8 @@
   "https://www.sadanews.ps/news/366035.html",
   "https://www.sadanews.ps/news/366047.html",
   "https://www.sadanews.ps/news/366051.html",
-  "https://www.sadanews.ps/news/366055.html"
+  "https://www.sadanews.ps/news/366055.html",
+  "https://www.sadanews.ps/news/366059.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -23514,7 +23521,6 @@
   "https://www.wattan.net/ar/news/505537.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529510",
   "https://alquds.com/ar/posts/529514",
   "https://alquds.com/ar/posts/529515",
   "https://alquds.com/ar/posts/529516",
@@ -26513,14 +26519,10 @@
   "https://alquds.com/ar/posts/534058",
   "https://alquds.com/ar/posts/534059",
   "https://alquds.com/ar/posts/534060",
-  "https://alquds.com/ar/posts/534061"
+  "https://alquds.com/ar/posts/534061",
+  "https://alquds.com/ar/posts/534062"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797154098",
-  "https://www.aljazeera.net/?t=1797169546",
-  "https://www.aljazeera.net/?t=1797161344",
-  "https://www.aljazeera.net/?t=1797175734",
-  "https://www.aljazeera.net/?t=1797174343",
   "https://www.aljazeera.net/?t=1797167405",
   "https://www.aljazeera.net/?t=1797173649",
   "https://www.aljazeera.net/?t=1796982647",
@@ -29515,7 +29517,12 @@
   "https://www.aljazeera.net/?t=1798556458",
   "https://www.aljazeera.net/?t=1798552662",
   "https://www.aljazeera.net/?t=1798551034",
-  "https://www.aljazeera.net/?t=1798545819"
+  "https://www.aljazeera.net/?t=1798545819",
+  "https://www.aljazeera.net/?t=1798557437",
+  "https://www.aljazeera.net/?t=1798553631",
+  "https://www.aljazeera.net/?t=1798487117",
+  "https://www.aljazeera.net/?t=1796887139",
+  "https://www.aljazeera.net/?t=1798489228"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -30352,8 +30359,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/",
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
