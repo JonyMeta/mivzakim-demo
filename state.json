@@ -18469,7 +18469,9 @@
   "https://www.calcalist.co.il/local_news/article/hytb11hbfxl",
   "https://www.calcalist.co.il/local_news/article/rkk004rwmqe",
   "https://www.calcalist.co.il/local_news/article/rkaofh11zme",
-  "https://www.calcalist.co.il/shopping/article/h1t1tsbzmx"
+  "https://www.calcalist.co.il/shopping/article/h1t1tsbzmx",
+  "https://www.calcalist.co.il/calcalistech/article/bkizxuzg7l",
+  "https://www.calcalist.co.il/local_news/article/b1ikrrbzxg"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
@@ -19996,7 +19998,8 @@
   "2026-12-29 14:38 מנהיגה הרוחני של ש\"ס נגד השתתפות בהפגנות: \"עד שיעבור זעם\"",
   "2026-12-29 15:21 דיווחים בלבנון: צה\"ל תקף בדרום המדינה",
   "2026-12-29 15:40 בן 20 מהיישוב לקיה נעצר בחשד לאיומים על ח\"כ אלמוג כהן ומשפחתו",
-  "2026-12-29 17:13 דיווח: איראן הגבירה את אספקת הנשק והכסף לחיזבאללה כדי לבלום את מאמצי ממשלת לבנון לפרקו"
+  "2026-12-29 17:13 דיווח: איראן הגבירה את אספקת הנשק והכסף לחיזבאללה כדי לבלום את מאמצי ממשלת לבנון לפרקו",
+  "2026-12-29 17:13 דיווח: איראן הגבירה את אספקת הנשק והכסף לגדודי חיזבאללה בעיראק כדי לבלום את המאמץ לפרקם"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23486,7 +23489,6 @@
   "https://www.wattan.net/ar/news/505536.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529501",
   "https://alquds.com/ar/posts/529502",
   "https://alquds.com/ar/community/5394",
   "https://alquds.com/ar/posts/529503",
@@ -26485,7 +26487,8 @@
   "https://alquds.com/ar/posts/534044",
   "https://alquds.com/ar/posts/534049",
   "https://alquds.com/ar/posts/534051",
-  "https://alquds.com/ar/posts/534052"
+  "https://alquds.com/ar/posts/534052",
+  "https://alquds.com/ar/posts/534053"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797162134",
