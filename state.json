@@ -21235,7 +21235,8 @@
   "https://www.sadanews.ps/business/365939.html",
   "https://www.sadanews.ps/news/365943.html",
   "https://www.sadanews.ps/news/365954.html",
-  "https://www.sadanews.ps/news/365958.html"
+  "https://www.sadanews.ps/news/365958.html",
+  "https://www.sadanews.ps/business/365969.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -23350,7 +23351,6 @@
   "https://www.wattan.net/ar/news/505511.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529395",
   "https://alquds.com/ar/posts/529398",
   "https://alquds.com/ar/posts/529399",
   "https://alquds.com/ar/posts/529402",
@@ -26349,7 +26349,8 @@
   "https://alquds.com/ar/posts/533946",
   "https://alquds.com/ar/posts/533947",
   "https://alquds.com/ar/posts/533948",
-  "https://alquds.com/ar/posts/533949"
+  "https://alquds.com/ar/posts/533949",
+  "https://alquds.com/ar/posts/533952"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?p=10247335",
@@ -30181,6 +30182,7 @@
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2,
+  "Calcalist: no pude leer la fuente": 1
  }
 }
