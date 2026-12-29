@@ -2734,7 +2734,9 @@
   "https://www.ynet.co.il/news/article/b1008mp11fxx",
   "https://www.ynet.co.il/news/article/sjwtuwbmqx",
   "https://www.ynet.co.il/news/article/h1cw9pwfqe",
-  "https://www.ynet.co.il/news/article/rkszxu11gxg"
+  "https://www.ynet.co.il/news/article/rkszxu11gxg",
+  "https://www.ynet.co.il/news/article/rkhmfd11gmg",
+  "https://www.ynet.co.il/news/article/hyzzkd11gqx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -11200,7 +11202,8 @@
   "https://www.haaretz.co.il/opinions/2026-12-29/ty-article-opinion/.premium/000001a2-c20f-d083-a3aa-ff9fede10000",
   "https://www.haaretz.co.il/opinions/2026-12-29/ty-article-opinion/.premium/000001a2-c24d-d347-a7a3-c7cd5a140000",
   "https://www.haaretz.co.il/opinions/2026-12-29/ty-article-opinion/.premium/000001a2-c26f-d347-a7a3-c7ef6aa20000",
-  "https://www.haaretz.co.il/opinions/2026-12-29/ty-article-opinion/.premium/000001a2-c29a-da91-afeb-ea9fab3e0000"
+  "https://www.haaretz.co.il/opinions/2026-12-29/ty-article-opinion/.premium/000001a2-c29a-da91-afeb-ea9fab3e0000",
+  "https://www.haaretz.co.il/news/weather/2026-12-29/ty-article/.premium/000001a2-c251-d115-a9ff-df5ba2050000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22077839",
@@ -15272,7 +15275,8 @@
   "https://www.jpost.com/israel-news/article-919725",
   "https://www.jpost.com/israel-news/culture/article-919727",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919729",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919731"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919731",
+  "https://www.jpost.com/israel-news/defense-news/article-919733"
  ],
  "globes": [
   "1001565252",
@@ -18536,7 +18540,8 @@
   "https://www.calcalist.co.il/style/article/hyupzdwzml",
   "https://www.calcalist.co.il/market/article/1lcda37u0",
   "https://www.calcalist.co.il/local_news/article/hjiyyvwfxx",
-  "https://www.calcalist.co.il/local_news/article/h1qag00bm7g"
+  "https://www.calcalist.co.il/local_news/article/h1qag00bm7g",
+  "https://www.calcalist.co.il/world_news/article/b1xxa811mql"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -26582,10 +26587,6 @@
   "https://alquds.com/ar/posts/534102"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797182030",
-  "https://www.aljazeera.net/?t=1797170351",
-  "https://www.aljazeera.net/?t=1797175206",
-  "https://www.aljazeera.net/?t=1797156683",
   "https://www.aljazeera.net/?t=1797179546",
   "https://www.aljazeera.net/?t=1797164615",
   "https://www.aljazeera.net/?t=1797169624",
@@ -29581,7 +29582,11 @@
   "https://www.aljazeera.net/?t=1798560956",
   "https://www.aljazeera.net/?t=1798561708",
   "https://www.aljazeera.net/?t=1798541077",
-  "https://www.aljazeera.net/?t=1798562255"
+  "https://www.aljazeera.net/?t=1798562255",
+  "https://www.aljazeera.net/?t=1798555370",
+  "https://www.aljazeera.net/?t=1798564038",
+  "https://www.aljazeera.net/?t=1798563251",
+  "https://www.aljazeera.net/?t=1798561323"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -29890,7 +29895,8 @@
   "https://www.iranintl.com/en/202612290055",
   "https://www.iranintl.com/en/202612296298",
   "https://www.iranintl.com/en/202612298520",
-  "https://www.iranintl.com/en/202612294243"
+  "https://www.iranintl.com/en/202612294243",
+  "https://www.iranintl.com/en/202612296287"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
