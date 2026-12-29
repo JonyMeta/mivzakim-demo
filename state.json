@@ -2740,7 +2740,8 @@
   "https://www.ynet.co.il/news/article/sjlgqo11z7e",
   "https://www.ynet.co.il/news/article/sy47xt11fxl",
   "https://www.ynet.co.il/news/article/h19m4y11m7x",
-  "https://www.ynet.co.il/news/article/hy8iuq11gxl"
+  "https://www.ynet.co.il/news/article/hy8iuq11gxl",
+  "https://www.ynet.co.il/news/article/syvva9wzqg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -11224,7 +11225,9 @@
   "https://www.haaretz.co.il/news/law/2026-12-29/ty-article-magazine/000001a2-c32f-d347-a7a3-c7af5ced0000",
   "https://www.haaretz.co.il/news/law/2026-12-29/ty-article-magazine/.premium/000001a2-c32f-d347-a7a3-c7af5ced0000",
   "https://www.haaretz.co.il/sport/israel-soccer/2026-12-29/ty-article/000001a2-c355-d347-a7a3-c7d5cb3b0000",
-  "https://www.haaretz.co.il/news/world/america/2026-12-29/ty-article/.premium/000001a2-c370-de37-a5b6-c7feebde0000"
+  "https://www.haaretz.co.il/news/world/america/2026-12-29/ty-article/.premium/000001a2-c370-de37-a5b6-c7feebde0000",
+  "https://www.haaretz.co.il/news/politics/2026-12-29/ty-article/000001a2-c382-d02c-affb-ef865fa80000",
+  "https://www.haaretz.co.il/sport/israel-soccer/2026-12-29/ty-article/000001a2-c370-df37-aff6-dbf296c90000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/forreal/localy/article/22078342",
@@ -23638,7 +23641,6 @@
   "https://www.wattan.net/ar/news/505557.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529622",
   "https://alquds.com/ar/posts/529638",
   "https://alquds.com/ar/posts/529639",
   "https://alquds.com/ar/posts/529640",
@@ -26637,7 +26639,8 @@
   "https://alquds.com/ar/posts/534154",
   "https://alquds.com/ar/posts/534155",
   "https://alquds.com/ar/posts/534158",
-  "https://alquds.com/ar/posts/534164"
+  "https://alquds.com/ar/posts/534164",
+  "https://alquds.com/ar/posts/534165"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797155753",
@@ -30480,5 +30483,7 @@
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/",
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
