@@ -15263,7 +15263,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919714",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919718",
   "https://www.jpost.com/israel-news/article-919725",
-  "https://www.jpost.com/israel-news/culture/article-919727"
+  "https://www.jpost.com/israel-news/culture/article-919727",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919729"
  ],
  "globes": [
   "1001565252",
@@ -18525,9 +18526,10 @@
   "https://www.calcalist.co.il/real-estate/article/r1rbo8bzxe",
   "https://www.calcalist.co.il/style/article/hyupzdwzml",
   "https://www.calcalist.co.il/market/article/1lcda37u0",
-  "https://www.calcalist.co.il/local_news/article/hjiyyvwfxx"
+  "https://www.calcalist.co.il/local_news/article/hjiyyvwfxx",
+  "https://www.calcalist.co.il/local_news/article/h1qag00bm7g"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -20061,7 +20063,9 @@
   "2026-12-29 18:11 גורם ישראלי: ראש המל\"ל ניצן אלון ייפגש הלילה עם סגן נשיא ארה\"ב ג'יי די ואנס",
   "2026-12-29 18:41 במשטרה חושדים: \"תאונת העבודה\" הבוקר ברהט, בה נהרג תושב השטחים שעבד במקום - היא בעצם רצח",
   "2026-12-29 19:02 דיווח לבנוני: הפיצוץ שלשום בדאחיה של ביירות \"במפעל נעליים\" - היה במפעל לייצור כטב\"מים",
-  "2026-12-29 19:18 איזנקוט: יש לי אמון בראש שב\"כ; הכנסת ארגונים ביטחוניים לוויכוח פנים-ישראלי לא רצויה"
+  "2026-12-29 19:18 איזנקוט: יש לי אמון בראש שב\"כ; הכנסת ארגונים ביטחוניים לוויכוח פנים-ישראלי לא רצויה",
+  "2026-12-29 19:54 אמילי אלפסי, בת 22 מאשדוד, היא ההרוגה בתאונת הטרקטורון בגאורגיה: \"הייתה אמא במשרה מלאה\"",
+  "2026-12-29 19:59 אלפים באצטדיון טדי שרים \"אחמד טיבי מת\" לפני המשחק בין בית\"ר ירושלים לבני סכנין"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23564,8 +23568,6 @@
   "https://www.wattan.net/ar/news/505544.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529529",
-  "https://alquds.com/ar/posts/529534",
   "https://alquds.com/ar/community/5397",
   "https://alquds.com/ar/posts/529535",
   "https://alquds.com/ar/posts/529538",
@@ -26563,13 +26565,11 @@
   "https://alquds.com/ar/posts/534077",
   "https://alquds.com/ar/posts/534080",
   "https://alquds.com/ar/posts/534082",
-  "https://alquds.com/ar/posts/534083"
+  "https://alquds.com/ar/posts/534083",
+  "https://alquds.com/ar/posts/534085",
+  "https://alquds.com/ar/posts/534088"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797176218",
-  "https://www.aljazeera.net/?t=1797180257",
-  "https://www.aljazeera.net/?t=1797177669",
-  "https://www.aljazeera.net/?t=1797181708",
   "https://www.aljazeera.net/?t=1797175242",
   "https://www.aljazeera.net/?t=1797172422",
   "https://www.aljazeera.net/?t=1797182030",
@@ -29565,7 +29565,11 @@
   "https://www.aljazeera.net/?t=1798557654",
   "https://www.aljazeera.net/?t=1798555419",
   "https://www.aljazeera.net/?t=1798555727",
-  "https://www.aljazeera.net/?t=1798538562"
+  "https://www.aljazeera.net/?t=1798538562",
+  "https://www.aljazeera.net/?t=1798542971",
+  "https://www.aljazeera.net/?t=1798563762",
+  "https://www.aljazeera.net/?t=1798560956",
+  "https://www.aljazeera.net/?t=1798561708"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
