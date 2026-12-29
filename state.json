@@ -2719,7 +2719,8 @@
   "https://www.ynet.co.il/news/article/hjtzhebgxl",
   "https://www.ynet.co.il/news/article/h1i9rebgxg",
   "https://www.ynet.co.il/news/article/bylfyvwg7g",
-  "https://www.ynet.co.il/news/article/b1zqeb11mql"
+  "https://www.ynet.co.il/news/article/b1zqeb11mql",
+  "https://www.ynet.co.il/news/article/bkuofrwg7g"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -6989,7 +6990,8 @@
   "1403658",
   "1403662",
   "1403666",
-  "1403668"
+  "1403668",
+  "1403669"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -16462,7 +16464,8 @@
   "1001569410",
   "1001569413",
   "1001569414",
-  "1001569279"
+  "1001569279",
+  "1001569423"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -18450,9 +18453,10 @@
   "https://www.calcalist.co.il/local_news/article/r1svxrzfxe",
   "https://www.calcalist.co.il/real-estate/article/rynqt4wgqg",
   "https://www.calcalist.co.il/local_news/article/hytb11hbfxl",
-  "https://www.calcalist.co.il/local_news/article/rkk004rwmqe"
+  "https://www.calcalist.co.il/local_news/article/rkk004rwmqe",
+  "https://www.calcalist.co.il/local_news/article/rkaofh11zme"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -23457,12 +23461,10 @@
   "https://www.wattan.net/ar/news/505526.html",
   "https://www.wattan.net/ar/news/505527.html",
   "https://www.wattan.net/ar/news/505528.html",
-  "https://www.wattan.net/ar/news/505529.html"
+  "https://www.wattan.net/ar/news/505529.html",
+  "https://www.wattan.net/ar/news/505531.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529479",
-  "https://alquds.com/ar/posts/529480",
-  "https://alquds.com/ar/posts/529481",
   "https://alquds.com/ar/posts/529484",
   "https://alquds.com/ar/posts/529485",
   "https://alquds.com/ar/posts/529486",
@@ -26459,7 +26461,10 @@
   "https://alquds.com/ar/posts/534024",
   "https://alquds.com/ar/posts/534025",
   "https://alquds.com/ar/posts/534026",
-  "https://alquds.com/ar/posts/534027"
+  "https://alquds.com/ar/posts/534027",
+  "https://alquds.com/ar/posts/534028",
+  "https://alquds.com/ar/posts/534029",
+  "https://alquds.com/ar/posts/534030"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797168092",
