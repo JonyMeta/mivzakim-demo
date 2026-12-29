@@ -2714,7 +2714,9 @@
   "https://www.ynet.co.il/news/article/hyddbxbm7g",
   "https://www.ynet.co.il/news/article/rkxcdqbf7x",
   "https://www.ynet.co.il/news/article/bk7vd7wgxx",
-  "https://www.ynet.co.il/news/article/h1gnxewg7e"
+  "https://www.ynet.co.il/news/article/h1gnxewg7e",
+  "https://www.ynet.co.il/news/article/rjm5enwgxl",
+  "https://www.ynet.co.il/news/article/hjtzhebgxl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4801,7 +4803,8 @@
   "https://www.timesofisrael.com/liveblog_entry/over-21000-people-immigrated-to-israel-in-2026-as-arrivals-from-france-and-uk-surge-but-overall-rate-declines/",
   "https://www.timesofisrael.com/liveblog_entry/projectile-exploded-near-tanker-off-iraqi-coast-maritime-agency-says/",
   "https://www.timesofisrael.com/liveblog_entry/saada-taieb-elected-to-head-knesset-committees-ben-gvir-set-to-chair-childrens-rights-panel/",
-  "https://www.timesofisrael.com/liveblog_entry/golan-when-residents-lock-themselves-in-safe-rooms-to-escape-a-violent-mob-thats-terrorism/"
+  "https://www.timesofisrael.com/liveblog_entry/golan-when-residents-lock-themselves-in-safe-rooms-to-escape-a-violent-mob-thats-terrorism/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-strikes-reported-in-southern-lebanon-towns-of-mays-al-jabal-mhaibib/"
  ],
  "maariv": [
   "1393456",
@@ -6970,7 +6973,8 @@
   "1403603",
   "1403605",
   "1403613",
-  "1403625"
+  "1403625",
+  "1403628"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11129,11 +11133,6 @@
   "https://www.haaretz.co.il/digital/podcast/weekly/2026-12-29/ty-article-podcast/000001a2-c126-df37-aff6-dbb6f2a10000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/opinions/article/22075766",
-  "https://www.israelhayom.co.il/health/article/22075310",
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22061779",
-  "https://www.israelhayom.co.il/news/politics/article/22075847",
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22072142",
   "https://www.israelhayom.co.il/news/welfare/article/22075877",
   "https://www.israelhayom.co.il/food/recipes/article/21758948",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22075496",
@@ -14128,7 +14127,12 @@
   "https://www.israelhayom.co.il/news/defense/article/22167552",
   "https://www.israelhayom.co.il/news/politics/article/22167544",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22167491",
-  "https://www.israelhayom.co.il/forreal/localy/article/22166515"
+  "https://www.israelhayom.co.il/forreal/localy/article/22166515",
+  "https://www.israelhayom.co.il/sport/offside/article/22166421",
+  "https://www.israelhayom.co.il/news/crime/article/22167566",
+  "https://www.israelhayom.co.il/travel/travel-abroad/article/22166995",
+  "https://www.israelhayom.co.il/news/local/article/22167558",
+  "https://www.israelhayom.co.il/sport/sports-economics/article/22167577"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -23402,10 +23406,10 @@
   "https://www.wattan.net/ar/news/505513.html",
   "https://www.wattan.net/ar/news/505514.html",
   "https://www.wattan.net/ar/news/505515.html",
-  "https://www.wattan.net/ar/news/505516.html"
+  "https://www.wattan.net/ar/news/505516.html",
+  "https://www.wattan.net/ar/news/505521.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529452",
   "https://alquds.com/ar/posts/529453",
   "https://alquds.com/ar/posts/529454",
   "https://alquds.com/ar/posts/529455",
@@ -26404,10 +26408,10 @@
   "https://alquds.com/ar/posts/533991",
   "https://alquds.com/ar/posts/533992",
   "https://alquds.com/ar/posts/533993",
-  "https://alquds.com/ar/posts/533994"
+  "https://alquds.com/ar/posts/533994",
+  "https://alquds.com/ar/posts/533997"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797158275",
   "https://www.aljazeera.net/?t=1797155972",
   "https://www.aljazeera.net/?t=1796533807",
   "https://www.aljazeera.net/?t=1797155783",
@@ -29406,7 +29410,8 @@
   "https://www.aljazeera.net/?t=1798543629",
   "https://www.aljazeera.net/?t=1798498240",
   "https://www.aljazeera.net/?t=1798545867",
-  "https://www.aljazeera.net/?t=1798538692"
+  "https://www.aljazeera.net/?t=1798538692",
+  "https://www.aljazeera.net/?t=1798547663"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
