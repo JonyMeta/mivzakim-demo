@@ -23620,9 +23620,6 @@
   "https://www.wattan.net/ar/news/505553.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529591",
-  "https://alquds.com/ar/posts/529592",
-  "https://alquds.com/ar/posts/529595",
   "https://alquds.com/ar/posts/529598",
   "https://alquds.com/ar/posts/529599",
   "https://alquds.com/ar/posts/529602",
@@ -26619,12 +26616,12 @@
   "https://alquds.com/ar/posts/534134",
   "https://alquds.com/ar/posts/534135",
   "https://alquds.com/ar/posts/534136",
-  "https://alquds.com/ar/posts/534137"
+  "https://alquds.com/ar/posts/534137",
+  "https://alquds.com/ar/posts/534138",
+  "https://alquds.com/ar/posts/534139",
+  "https://alquds.com/ar/posts/534140"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797170085",
-  "https://www.aljazeera.net/?t=1797187604",
-  "https://www.aljazeera.net/?t=1797179373",
   "https://www.aljazeera.net/?t=1797188485",
   "https://www.aljazeera.net/?t=1797184844",
   "https://www.aljazeera.net/?t=1797189140",
@@ -29621,7 +29618,10 @@
   "https://www.aljazeera.net/?t=1798569091",
   "https://www.aljazeera.net/?t=1798556830",
   "https://www.aljazeera.net/?t=1798571491",
-  "https://www.aljazeera.net/?t=1798568894"
+  "https://www.aljazeera.net/?t=1798568894",
+  "https://www.aljazeera.net/?t=1798567480",
+  "https://www.aljazeera.net/?t=1798570258",
+  "https://www.aljazeera.net/?t=1798570128"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -30463,6 +30463,6 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/"
  ],
  "_racha": {
-  "Calcalist: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 1
  }
 }
