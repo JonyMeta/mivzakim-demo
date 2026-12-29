@@ -11105,7 +11105,8 @@
   "https://www.haaretz.co.il/news/politics/2026-12-29/ty-article/000001a2-c115-d02c-affb-ef171af90000",
   "https://www.haaretz.co.il/news/world/asia/2026-12-29/ty-article-magazine/.premium/000001a2-c132-d347-a7a3-c5b286e50000",
   "https://www.haaretz.co.il/nature/2026-12-29/ty-article/.premium/000001a2-c0bc-d7bb-afa6-f9bd5df40000",
-  "https://www.haaretz.co.il/sport/world-soccer/2026-12-29/ty-article/000001a2-c18f-d02c-affb-ef8f040a0000"
+  "https://www.haaretz.co.il/sport/world-soccer/2026-12-29/ty-article/000001a2-c18f-d02c-affb-ef8f040a0000",
+  "https://www.haaretz.co.il/gallery/galleryfriday/ktikshoret/2026-12-29/ty-article/.highlight/000001a2-c105-df37-aff6-dbb7d2a10000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/horoscopes/virgo/article/22039967",
@@ -18367,7 +18368,8 @@
   "https://www.calcalist.co.il/real-estate/article/skoarbzgxl",
   "https://www.calcalist.co.il/conferences/article/skyfaelm7e",
   "https://www.calcalist.co.il/local_news/car/article/skakkzzzxg",
-  "https://www.calcalist.co.il/local_news/article/bkmbsfbzql"
+  "https://www.calcalist.co.il/local_news/article/bkmbsfbzql",
+  "https://www.calcalist.co.il/local_news/article/sjn11pm11zxg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19888,7 +19890,8 @@
   "2026-12-29 12:38 אחרי דברי היועמ\"שית: המשטרה הונחתה להיערך לאכיפה נגד הקריאה \"מוות לערבים\", בשטח וברשתות",
   "2026-12-29 13:22 צעירה בת 20 מאשדוד נהרגה בתאונת טרקטורון בגיאורגיה; זק\"א ומשרד החוץ פועלים להשבת גופתה",
   "2026-12-29 13:30 יחידת האבטחה בתחבורה הציבורית חזרה לפעול בשש ערים ברחבי הארץ",
-  "2026-12-29 13:34 צעירה כבת 20, תושבת אשדוד, נהרגה בתאונת טרקטורון בגאורגיה"
+  "2026-12-29 13:34 צעירה כבת 20, תושבת אשדוד, נהרגה בתאונת טרקטורון בגאורגיה",
+  "2026-12-29 13:34 צעירה כבת 20 מאשדוד נהרגה בתאונת טרקטורון בגאורגיה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23348,10 +23351,10 @@
   "https://www.wattan.net/ar/news/505503.html",
   "https://www.wattan.net/ar/news/505508.html",
   "https://www.wattan.net/ar/news/505509.html",
-  "https://www.wattan.net/ar/news/505511.html"
+  "https://www.wattan.net/ar/news/505511.html",
+  "https://www.wattan.net/ar/news/505512.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529398",
   "https://alquds.com/ar/posts/529399",
   "https://alquds.com/ar/posts/529402",
   "https://alquds.com/ar/posts/529404",
@@ -26350,12 +26353,10 @@
   "https://alquds.com/ar/posts/533947",
   "https://alquds.com/ar/posts/533948",
   "https://alquds.com/ar/posts/533949",
-  "https://alquds.com/ar/posts/533952"
+  "https://alquds.com/ar/posts/533952",
+  "https://alquds.com/ar/posts/533953"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?p=10247335",
-  "https://www.aljazeera.net/?t=1797146734",
-  "https://www.aljazeera.net/?t=1797155798",
   "https://www.aljazeera.net/?t=1797157097",
   "https://www.aljazeera.net/?t=1797157336",
   "https://www.aljazeera.net/?t=1797154739",
@@ -29352,7 +29353,10 @@
   "https://www.aljazeera.net/?t=1798530414",
   "https://www.aljazeera.net/?t=1798483727",
   "https://www.aljazeera.net/?t=1798541396",
-  "https://www.aljazeera.net/?t=1798539773"
+  "https://www.aljazeera.net/?t=1798539773",
+  "https://www.aljazeera.net/?t=1798530624",
+  "https://www.aljazeera.net/?t=1798541399",
+  "https://www.aljazeera.net/?t=1798494701"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -29657,7 +29661,8 @@
   "https://www.iranintl.com/en/202612298442",
   "https://www.iranintl.com/en/202612295268",
   "https://www.iranintl.com/en/202612283589",
-  "https://www.iranintl.com/en/202612294657"
+  "https://www.iranintl.com/en/202612294657",
+  "https://www.iranintl.com/en/202612290055"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -30181,8 +30186,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2,
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
