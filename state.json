@@ -18239,7 +18239,8 @@
   "https://www.calcalist.co.il/local_news/article/hjvqqvabxx",
   "https://www.calcalist.co.il/local_news/article/r1e2gur117e",
   "https://www.calcalist.co.il/local_news/article/ryttuaefxl",
-  "https://www.calcalist.co.il/market/article/syflgclgqx"
+  "https://www.calcalist.co.il/market/article/syflgclgqx",
+  "https://www.calcalist.co.il/local_news/article/by8imagfme"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -21067,7 +21068,9 @@
   "https://www.sadanews.ps/news/365796.html",
   "https://www.sadanews.ps/news/365800.html",
   "https://www.sadanews.ps/business/365804.html",
-  "https://www.sadanews.ps/news/365816.html"
+  "https://www.sadanews.ps/news/365816.html",
+  "https://www.sadanews.ps/news/365820.html",
+  "https://www.sadanews.ps/news/365824.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -23158,7 +23161,6 @@
   "https://www.wattan.net/ar/news/505475.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529288",
   "https://alquds.com/ar/posts/529289",
   "https://alquds.com/ar/posts/529290",
   "https://alquds.com/ar/posts/529292",
@@ -26157,7 +26159,8 @@
   "https://alquds.com/ar/posts/533820",
   "https://alquds.com/ar/posts/533830",
   "https://alquds.com/ar/posts/533836",
-  "https://alquds.com/ar/community/5695"
+  "https://alquds.com/ar/community/5695",
+  "https://alquds.com/ar/posts/533839"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797135629",
@@ -29982,7 +29985,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 2
- }
+ "_racha": {}
 }
