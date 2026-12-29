@@ -2724,7 +2724,8 @@
   "https://www.ynet.co.il/news/article/s1mmjhbgme",
   "https://www.ynet.co.il/news/article/b1bs00bzgme",
   "https://www.ynet.co.il/news/article/sykhpbwgml",
-  "https://www.ynet.co.il/news/article/ry0ywlzm7x"
+  "https://www.ynet.co.il/news/article/ry0ywlzm7x",
+  "https://www.ynet.co.il/news/article/rjc3o8wgxx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4820,7 +4821,8 @@
   "https://www.timesofisrael.com/liveblog_entry/five-settlers-detained-following-overnight-riot-against-demolition-of-illegal-west-bank-outposts/",
   "https://www.timesofisrael.com/liveblog_entry/man-suffers-fatal-heart-attack-during-police-search-of-home-in-taibeh-over-protest/",
   "https://www.timesofisrael.com/liveblog_entry/likud-slams-eisenkot-for-slashing-idf-wartime-bonuses-a-decision-made-by-netanyahu-government/",
-  "https://www.timesofisrael.com/liveblog_entry/democratic-us-senators-urge-eisenkot-to-scale-up-gaza-medevacs-as-nod-to-trumps-plan/"
+  "https://www.timesofisrael.com/liveblog_entry/democratic-us-senators-urge-eisenkot-to-scale-up-gaza-medevacs-as-nod-to-trumps-plan/",
+  "https://www.timesofisrael.com/liveblog_entry/beirut-explosion-that-hezbollah-blamed-on-shoe-factory-was-actually-caused-by-drone-factory-report/"
  ],
  "maariv": [
   "1393456",
@@ -7003,7 +7005,8 @@
   "1403673",
   "1403676",
   "1403679",
-  "1403688"
+  "1403688",
+  "1403691"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11166,15 +11169,10 @@
   "https://www.haaretz.co.il/news/world/asia/2026-12-29/ty-article/.premium/000001a2-c202-de37-a5b6-c79ee11b0000",
   "https://www.haaretz.co.il/news/politi/2026-12-29/ty-article/000001a2-c248-da91-afeb-eadf7f910000",
   "https://www.haaretz.co.il/opinions/2026-12-29/ty-article-opinion/.premium/000001a2-c25b-d347-a7a3-c7dbbddb0000",
-  "https://www.haaretz.co.il/news/world/america/2026-12-29/ty-article/.premium/000001a2-c242-de37-a5b6-c7de4b300000"
+  "https://www.haaretz.co.il/news/world/america/2026-12-29/ty-article/.premium/000001a2-c242-de37-a5b6-c7de4b300000",
+  "https://www.haaretz.co.il/digital/daily/2026-12-29/ty-article/.premium/000001a2-c25f-d32d-adea-f67fd9260000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/localy/article/22076691",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22075572",
-  "https://www.israelhayom.co.il/health/article/22076827",
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/22076967",
-  "https://www.israelhayom.co.il/culture/films/article/22076714",
-  "https://www.israelhayom.co.il/health/article/22077004",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22076756",
   "https://www.israelhayom.co.il/news/education/article/22076903",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22076876",
@@ -14168,7 +14166,13 @@
   "https://www.israelhayom.co.il/travel/tourism-news/article/22169173",
   "https://www.israelhayom.co.il/news/local/article/22169389",
   "https://www.israelhayom.co.il/food/recipes/article/22167706",
-  "https://www.israelhayom.co.il/news/politics/article/22169221"
+  "https://www.israelhayom.co.il/news/politics/article/22169221",
+  "https://www.israelhayom.co.il/news/world-news/other/article/22168400",
+  "https://www.israelhayom.co.il/news/local/article/22169295",
+  "https://www.israelhayom.co.il/sport/offside/article/22166724",
+  "https://www.israelhayom.co.il/culture/tv/article/22169603",
+  "https://www.israelhayom.co.il/news/politics/article/22169445",
+  "https://www.israelhayom.co.il/news/local/article/22169748"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -18479,9 +18483,11 @@
   "https://www.calcalist.co.il/calcalistech/article/bkizxuzg7l",
   "https://www.calcalist.co.il/local_news/article/b1ikrrbzxg",
   "https://www.calcalist.co.il/b1dsrl11gqx",
-  "https://www.calcalistech.com/ctechnews/article/23v5cc0xq"
+  "https://www.calcalistech.com/ctechnews/article/23v5cc0xq",
+  "https://www.calcalist.co.il/local_news/article/b1dsrl11gqx",
+  "https://www.calcalist.co.il/market/article/0rog53cbz"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -20008,7 +20014,8 @@
   "2026-12-29 15:40 בן 20 מהיישוב לקיה נעצר בחשד לאיומים על ח\"כ אלמוג כהן ומשפחתו",
   "2026-12-29 17:13 דיווח: איראן הגבירה את אספקת הנשק והכסף לחיזבאללה כדי לבלום את מאמצי ממשלת לבנון לפרקו",
   "2026-12-29 17:13 דיווח: איראן הגבירה את אספקת הנשק והכסף לגדודי חיזבאללה בעיראק כדי לבלום את המאמץ לפרקם",
-  "2026-12-29 17:55 צה\"ל: 5 מחבלי חמאס חוסלו בסוף השבוע שעבר, אחד מהם פשט לישראל ב-7 באוקטובר"
+  "2026-12-29 17:55 צה\"ל: 5 מחבלי חמאס חוסלו בסוף השבוע שעבר, אחד מהם פשט לישראל ב-7 באוקטובר",
+  "2026-12-29 18:02 שתי נשים נפצעו קשה ובינוני בהתנגשות רכב פרטי בתחנת אוטובוס ברמת גן"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23499,7 +23506,6 @@
   "https://www.wattan.net/ar/news/505537.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5394",
   "https://alquds.com/ar/posts/529503",
   "https://alquds.com/ar/posts/529504",
   "https://alquds.com/ar/posts/529505",
@@ -26498,7 +26504,8 @@
   "https://alquds.com/ar/posts/534051",
   "https://alquds.com/ar/posts/534052",
   "https://alquds.com/ar/posts/534053",
-  "https://alquds.com/ar/community/5706"
+  "https://alquds.com/ar/community/5706",
+  "https://alquds.com/ar/community/5707"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797162134",
