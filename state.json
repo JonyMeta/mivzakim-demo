@@ -21051,7 +21051,8 @@
   "https://www.sadanews.ps/news/365784.html",
   "https://www.sadanews.ps/business/365788.html",
   "https://www.sadanews.ps/news/365792.html",
-  "https://www.sadanews.ps/news/365796.html"
+  "https://www.sadanews.ps/news/365796.html",
+  "https://www.sadanews.ps/news/365800.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -23133,13 +23134,11 @@
   "https://www.wattan.net/ar/news/505466.html",
   "https://www.wattan.net/ar/news/505467.html",
   "https://www.wattan.net/ar/news/505468.html",
-  "https://www.wattan.net/ar/news/505469.html"
+  "https://www.wattan.net/ar/news/505469.html",
+  "https://www.wattan.net/ar/news/505470.html",
+  "https://www.wattan.net/ar/news/505471.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5384",
-  "https://alquds.com/ar/posts/529280",
-  "https://alquds.com/ar/posts/529282",
-  "https://alquds.com/ar/posts/529283",
   "https://alquds.com/ar/posts/529284",
   "https://alquds.com/ar/posts/529285",
   "https://alquds.com/ar/posts/529286",
@@ -26135,7 +26134,11 @@
   "https://alquds.com/ar/posts/533805",
   "https://alquds.com/ar/posts/533806",
   "https://alquds.com/ar/posts/533811",
-  "https://alquds.com/ar/posts/533814"
+  "https://alquds.com/ar/posts/533814",
+  "https://alquds.com/ar/posts/533815",
+  "https://alquds.com/ar/posts/533816",
+  "https://alquds.com/ar/posts/533817",
+  "https://alquds.com/ar/posts/533819"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797135681",
@@ -29960,7 +29963,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
