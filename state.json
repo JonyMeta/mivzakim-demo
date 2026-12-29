@@ -11120,7 +11120,9 @@
   "https://www.haaretz.co.il/food/10-recipes/2026-12-29/ty-article-magazine/0000017f-f2b6-d8a1-a5ff-f2bec88f0000",
   "https://www.haaretz.co.il/news/politics/2026-12-29/ty-article-magazine/.premium/000001a2-b91a-dba8-a5f6-bdda998f0000",
   "https://www.haaretz.co.il/news/politi/2026-12-29/ty-article/.premium/000001a2-c1a5-d347-a7a3-c5a533e10000",
-  "https://www.haaretz.co.il/food/2026-12-29/ty-article-magazine/.premium/000001a2-bc39-dba8-a5f6-bdfb15850000"
+  "https://www.haaretz.co.il/food/2026-12-29/ty-article-magazine/.premium/000001a2-bc39-dba8-a5f6-bdfb15850000",
+  "https://www.haaretz.co.il/gallery/art/2026-12-29/ty-article-magazine/.premium/000001a2-7f0f-d102-a7f2-ff8fc24d0000",
+  "https://www.haaretz.co.il/digital/podcast/weekly/2026-12-29/ty-article-podcast/000001a2-c126-df37-aff6-dbb6f2a10000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/world-news/usa/article/22075564",
@@ -18394,7 +18396,8 @@
   "https://www.calcalist.co.il/market/article/byn110zbgxx",
   "https://www.calcalist.co.il/local_news/article/h1hw11711mmx",
   "https://www.calcalist.co.il/market/article/bksvexbgxl",
-  "https://www.calcalist.co.il/article/9gxegfoqb"
+  "https://www.calcalist.co.il/article/9gxegfoqb",
+  "https://www.calcalistech.com/ctechnews/article/p0aznh0y9"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -23389,12 +23392,6 @@
   "https://www.wattan.net/ar/news/505516.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529426",
-  "https://alquds.com/ar/posts/529427",
-  "https://alquds.com/ar/posts/529428",
-  "https://alquds.com/ar/posts/529429",
-  "https://alquds.com/ar/posts/529431",
-  "https://alquds.com/ar/posts/529432",
   "https://alquds.com/ar/posts/529433",
   "https://alquds.com/ar/posts/529434",
   "https://alquds.com/ar/community/5388",
@@ -26388,12 +26385,15 @@
   "https://alquds.com/ar/posts/533971",
   "https://alquds.com/ar/posts/533973",
   "https://alquds.com/ar/posts/533975",
-  "https://alquds.com/ar/community/5704"
+  "https://alquds.com/ar/community/5704",
+  "https://alquds.com/ar/posts/533977",
+  "https://alquds.com/ar/posts/533978",
+  "https://alquds.com/ar/posts/533979",
+  "https://alquds.com/ar/posts/533980",
+  "https://alquds.com/ar/posts/533981",
+  "https://alquds.com/ar/posts/533982"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797160821",
-  "https://www.aljazeera.net/?t=1797075356",
-  "https://www.aljazeera.net/?t=1797158162",
   "https://www.aljazeera.net/?t=1797163073",
   "https://www.aljazeera.net/?t=1797162408",
   "https://www.aljazeera.net/?t=1797153477",
@@ -29390,7 +29390,10 @@
   "https://www.aljazeera.net/?t=1798535902",
   "https://www.aljazeera.net/?t=1798271332",
   "https://www.aljazeera.net/?t=1798541852",
-  "https://www.aljazeera.net/?t=1798544357"
+  "https://www.aljazeera.net/?t=1798544357",
+  "https://www.aljazeera.net/?t=1798458900",
+  "https://www.aljazeera.net/?t=1798013240",
+  "https://www.aljazeera.net/?t=1798543629"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -30221,7 +30224,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
