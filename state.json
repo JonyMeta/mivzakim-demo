@@ -6984,7 +6984,8 @@
   "1403635",
   "1403646",
   "1403649",
-  "1403658"
+  "1403658",
+  "1403662"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -15209,7 +15210,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919681",
   "https://www.jpost.com/israel-news/article-919661",
   "https://www.jpost.com/israel-news/article-919650",
-  "https://www.jpost.com/israel-news/defense-news/article-919703"
+  "https://www.jpost.com/israel-news/defense-news/article-919703",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919706"
  ],
  "globes": [
   "1001565252",
@@ -18443,7 +18445,8 @@
   "https://www.calcalist.co.il/calcalistech/article/rjj6qfwg7e",
   "https://www.calcalist.co.il/local_news/article/r1svxrzfxe",
   "https://www.calcalist.co.il/real-estate/article/rynqt4wgqg",
-  "https://www.calcalist.co.il/local_news/article/hytb11hbfxl"
+  "https://www.calcalist.co.il/local_news/article/hytb11hbfxl",
+  "https://www.calcalist.co.il/local_news/article/rkk004rwmqe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -21323,7 +21326,8 @@
   "https://www.sadanews.ps/business/366023.html",
   "https://www.sadanews.ps/news/366031.html",
   "https://www.sadanews.ps/news/366035.html",
-  "https://www.sadanews.ps/news/366047.html"
+  "https://www.sadanews.ps/news/366047.html",
+  "https://www.sadanews.ps/news/366051.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -23447,11 +23451,11 @@
   "https://www.wattan.net/ar/news/505524.html",
   "https://www.wattan.net/ar/news/505525.html",
   "https://www.wattan.net/ar/news/505526.html",
-  "https://www.wattan.net/ar/news/505527.html"
+  "https://www.wattan.net/ar/news/505527.html",
+  "https://www.wattan.net/ar/news/505528.html",
+  "https://www.wattan.net/ar/news/505529.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529476",
-  "https://alquds.com/ar/posts/529477",
   "https://alquds.com/ar/posts/529478",
   "https://alquds.com/ar/posts/529479",
   "https://alquds.com/ar/posts/529480",
@@ -26449,7 +26453,9 @@
   "https://alquds.com/ar/posts/534017",
   "https://alquds.com/ar/posts/534022",
   "https://alquds.com/ar/posts/534023",
-  "https://alquds.com/ar/posts/534024"
+  "https://alquds.com/ar/posts/534024",
+  "https://alquds.com/ar/posts/534025",
+  "https://alquds.com/ar/posts/534026"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797168092",
