@@ -6909,7 +6909,8 @@
   "1403455",
   "1403458",
   "1403461",
-  "1403466"
+  "1403466",
+  "1403478"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11037,7 +11038,8 @@
   "https://www.haaretz.co.il/opinions/2026-12-29/ty-article-opinion/.premium/000001a2-bda4-dcd0-adbf-bdb55d390000",
   "https://www.haaretz.co.il/news/law/2026-12-29/ty-article/000001a2-c069-d02c-affb-ef6f8e8d0000",
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-29/ty-article/000001a2-c07a-da91-afeb-e8ff737b0000",
-  "https://www.haaretz.co.il/news/world/europe/2026-12-29/ty-article/.premium/000001a2-c083-da8c-a9e3-daff57380000"
+  "https://www.haaretz.co.il/news/world/europe/2026-12-29/ty-article/.premium/000001a2-c083-da8c-a9e3-daff57380000",
+  "https://www.haaretz.co.il/news/world/middle-east/2026-12-29/ty-article/.premium/000001a2-c0a3-da8c-a9e3-daffde090000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/environment/article/22070962",
@@ -21082,7 +21084,8 @@
   "https://www.sadanews.ps/news/365832.html",
   "https://www.sadanews.ps/news/365840.html",
   "https://www.sadanews.ps/business/365836.html",
-  "https://www.sadanews.ps/articles/365851.html"
+  "https://www.sadanews.ps/articles/365851.html",
+  "https://www.sadanews.ps/news/365855.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -23176,8 +23179,6 @@
   "https://www.wattan.net/ar/news/505478.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529302",
-  "https://alquds.com/ar/posts/529303",
   "https://alquds.com/ar/posts/529304",
   "https://alquds.com/ar/posts/529305",
   "https://alquds.com/ar/posts/529306",
@@ -26175,7 +26176,9 @@
   "https://alquds.com/ar/posts/533845",
   "https://alquds.com/ar/posts/533848",
   "https://alquds.com/ar/posts/533849",
-  "https://alquds.com/ar/posts/533856"
+  "https://alquds.com/ar/posts/533856",
+  "https://alquds.com/ar/community/5696",
+  "https://alquds.com/ar/posts/533858"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797139118",
