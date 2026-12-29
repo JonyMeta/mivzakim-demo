@@ -2695,7 +2695,8 @@
   "https://www.ynet.co.il/news/article/b1rlzalmqx",
   "https://www.ynet.co.il/news/article/s1qe20xmqg",
   "https://www.ynet.co.il/news/article/rjrsi0ef7e",
-  "https://www.ynet.co.il/news/article/s1458k11g7g"
+  "https://www.ynet.co.il/news/article/s1458k11g7g",
+  "https://www.ynet.co.il/news/article/b10h31bzxg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4765,7 +4766,8 @@
   "https://www.timesofisrael.com/liveblog_entry/south-koreas-parliament-approves-expanding-naval-mission-closer-to-strait-of-hormuz/",
   "https://www.timesofisrael.com/liveblog_entry/alan-gross-who-was-jailed-in-cuba-for-helping-jewish-community-says-us-strikes-will-achieve-nothing/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-to-skip-davos-forum-to-deal-with-domestic-front/",
-  "https://www.timesofisrael.com/liveblog_entry/hezbollah-took-advantage-of-assads-fall-to-loot-weapons-recruit-syrian-chemical-weapons-experts-nyt/"
+  "https://www.timesofisrael.com/liveblog_entry/hezbollah-took-advantage-of-assads-fall-to-loot-weapons-recruit-syrian-chemical-weapons-experts-nyt/",
+  "https://www.timesofisrael.com/liveblog_entry/9-arrested-over-taibeh-riot-ahead-of-apparent-planned-right-wing-protest-last-week/"
  ],
  "maariv": [
   "1393456",
@@ -15101,7 +15103,8 @@
   "https://www.jpost.com/israel-news/defense-news/article-919617",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919645",
   "https://www.jpost.com/israel-news/article-919646",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919648"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919648",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919656"
  ],
  "globes": [
   "1001565252",
@@ -16324,7 +16327,9 @@
   "1001569355",
   "1001569166",
   "1001569356",
-  "1001569360"
+  "1001569360",
+  "1001569357",
+  "1001569363"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -18264,7 +18269,8 @@
   "https://www.calcalist.co.il/calcalistech/article/r1jljrgz7e",
   "https://www.calcalist.co.il/local_news/article/h16qz1wmxe",
   "https://www.calcalist.co.il/local_news/car/article/rjemb1zg7g",
-  "https://www.calcalist.co.il/local_news/article/hkpa5yzzml"
+  "https://www.calcalist.co.il/local_news/article/hkpa5yzzml",
+  "https://www.calcalist.co.il/article/s13nkxxzqe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -23208,7 +23214,6 @@
   "https://www.wattan.net/ar/news/505480.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529328",
   "https://alquds.com/ar/posts/529329",
   "https://alquds.com/ar/posts/529330",
   "https://alquds.com/ar/posts/529331",
@@ -26207,7 +26212,8 @@
   "https://alquds.com/ar/posts/533875",
   "https://alquds.com/ar/posts/533876",
   "https://alquds.com/ar/community/5697",
-  "https://alquds.com/ar/posts/533880"
+  "https://alquds.com/ar/posts/533880",
+  "https://alquds.com/ar/posts/533884"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797086591",
@@ -30033,5 +30039,8 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
