@@ -2705,7 +2705,8 @@
   "https://www.ynet.co.il/news/article/bk5grezfqe",
   "https://www.ynet.co.il/news/article/rye3rgzm7x",
   "https://www.ynet.co.il/news/article/rjnxv11bf7l",
-  "https://www.ynet.co.il/news/article/hkxnem11zxe"
+  "https://www.ynet.co.il/news/article/hkxnem11zxe",
+  "https://www.ynet.co.il/news/article/h1xafmzf7e"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -11096,14 +11097,6 @@
   "https://www.haaretz.co.il/news/world/asia/2026-12-29/ty-article-magazine/.premium/000001a2-c132-d347-a7a3-c5b286e50000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/localy/article/22074019",
-  "https://www.israelhayom.co.il/business/article/22074324",
-  "https://www.israelhayom.co.il/forreal/localy/article/22074436",
-  "https://www.israelhayom.co.il/culture/films/article/22074512",
-  "https://www.israelhayom.co.il/opinions/article/22074438",
-  "https://www.israelhayom.co.il/business/article/22074275",
-  "https://www.israelhayom.co.il/news/geopolitics/article/22074564",
-  "https://www.israelhayom.co.il/opinions/article/22074579",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22074724",
   "https://www.israelhayom.co.il/news/local/article/22074765",
   "https://www.israelhayom.co.il/news/politics/article/21896674",
@@ -14095,7 +14088,15 @@
   "https://www.israelhayom.co.il/food/food-news/article/22165197",
   "https://www.israelhayom.co.il/news/defense/article/22166034",
   "https://www.israelhayom.co.il/news/municipal/article/22166125",
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/22166066"
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22166066",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22166022",
+  "https://www.israelhayom.co.il/travel/aviation/article/22166073",
+  "https://www.israelhayom.co.il/news/law/article/22166134",
+  "https://www.israelhayom.co.il/news/local/article/22166243",
+  "https://www.israelhayom.co.il/news/transportation/article/22166354",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22166355",
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22150996",
+  "https://www.israelhayom.co.il/news/politics/article/22166319"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16384,7 +16385,9 @@
   "1001569372",
   "1001569382",
   "1001569295",
-  "1001569381"
+  "1001569381",
+  "1001569380",
+  "1001569386"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -18344,7 +18347,8 @@
   "https://www.calcalist.co.il/world_news/article/syptf11bgmx",
   "https://www.calcalist.co.il/local_news/article/hkbznbwfmg",
   "https://www.calcalist.co.il/calcalistech/article/skgapz11zxl",
-  "https://www.calcalist.co.il/real-estate/article/skoarbzgxl"
+  "https://www.calcalist.co.il/real-estate/article/skoarbzgxl",
+  "https://www.calcalist.co.il/conferences/article/skyfaelm7e"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -30150,5 +30154,7 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
