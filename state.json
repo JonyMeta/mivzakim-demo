@@ -6892,7 +6892,10 @@
   "1403440",
   "1403441",
   "1403447",
-  "1403449"
+  "1403449",
+  "1403451",
+  "1403452",
+  "1403453"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11019,8 +11022,6 @@
   "https://www.haaretz.co.il/blogs/fromthearchives/2026-12-29/ty-article/000001a2-ae87-da91-afeb-ee9f947e0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/food/recommendations/article/22061238",
-  "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22059776",
   "https://www.israelhayom.co.il/culture/tv/article/22070149",
   "https://www.israelhayom.co.il/news/local/article/22070775",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22070687",
@@ -14018,7 +14019,9 @@
   "https://www.israelhayom.co.il/health/article/22159936",
   "https://www.israelhayom.co.il/news/defense/article/22163380",
   "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22104239",
-  "https://www.israelhayom.co.il/news/politics/article/22163511"
+  "https://www.israelhayom.co.il/news/politics/article/22163511",
+  "https://www.israelhayom.co.il/food/restaurant-reviews/article/22161384",
+  "https://www.israelhayom.co.il/food/recipes/article/22150750"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -23094,7 +23097,8 @@
   "https://www.wattan.net/ar/news/505460.html",
   "https://www.wattan.net/ar/news/505461.html",
   "https://www.wattan.net/ar/news/505462.html",
-  "https://www.wattan.net/ar/news/505463.html"
+  "https://www.wattan.net/ar/news/505463.html",
+  "https://www.wattan.net/ar/news/505464.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/529274",
@@ -29921,7 +29925,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
