@@ -2711,7 +2711,8 @@
   "https://www.ynet.co.il/news/article/ryuorgwmmg",
   "https://www.ynet.co.il/news/article/h1a11dgzgqg",
   "https://www.ynet.co.il/news/article/s1iidm11fxg",
-  "https://www.ynet.co.il/news/article/hyddbxbm7g"
+  "https://www.ynet.co.il/news/article/hyddbxbm7g",
+  "https://www.ynet.co.il/news/article/rkxcdqbf7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -6962,7 +6963,8 @@
   "1403574",
   "1403575",
   "1403581",
-  "1403603"
+  "1403603",
+  "1403605"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -16417,7 +16419,8 @@
   "1001569396",
   "1001569391",
   "1001569392",
-  "1001569397"
+  "1001569397",
+  "1001569271"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -18386,7 +18389,8 @@
   "https://www.calcalist.co.il/local_news/article/skrpog11mxg",
   "https://www.calcalist.co.il/market/article/byn110zbgxx",
   "https://www.calcalist.co.il/local_news/article/h1hw11711mmx",
-  "https://www.calcalist.co.il/market/article/bksvexbgxl"
+  "https://www.calcalist.co.il/market/article/bksvexbgxl",
+  "https://www.calcalist.co.il/article/9gxegfoqb"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -23374,11 +23378,10 @@
   "https://www.wattan.net/ar/news/505511.html",
   "https://www.wattan.net/ar/news/505512.html",
   "https://www.wattan.net/ar/news/505513.html",
-  "https://www.wattan.net/ar/news/505514.html"
+  "https://www.wattan.net/ar/news/505514.html",
+  "https://www.wattan.net/ar/news/505515.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529419",
-  "https://alquds.com/ar/posts/529421",
   "https://alquds.com/ar/posts/529423",
   "https://alquds.com/ar/posts/529424",
   "https://alquds.com/ar/posts/529425",
@@ -26376,7 +26379,9 @@
   "https://alquds.com/ar/posts/533962",
   "https://alquds.com/ar/posts/533963",
   "https://alquds.com/ar/posts/533964",
-  "https://alquds.com/ar/posts/533965"
+  "https://alquds.com/ar/posts/533965",
+  "https://alquds.com/ar/posts/533970",
+  "https://alquds.com/ar/posts/533971"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797154959",
