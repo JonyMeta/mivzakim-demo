@@ -18311,7 +18311,8 @@
   "https://www.calcalist.co.il/local_news/article/byjc7lbzme",
   "https://www.calcalist.co.il/local_news/article/hyytelzmqx",
   "https://www.calcalist.co.il/local_news/car/article/r1aa1ebmxe",
-  "https://www.calcalist.co.il/local_news/article/bjuspezf7x"
+  "https://www.calcalist.co.il/local_news/article/bjuspezf7x",
+  "https://www.calcalist.co.il/world_news/article/byeqyw11gqx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -23266,15 +23267,10 @@
   "https://www.wattan.net/ar/news/505484.html",
   "https://www.wattan.net/ar/news/505485.html",
   "https://www.wattan.net/ar/news/505486.html",
-  "https://www.wattan.net/ar/news/505487.html"
+  "https://www.wattan.net/ar/news/505487.html",
+  "https://www.wattan.net/ar/news/505488.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529362",
-  "https://alquds.com/ar/posts/529363",
-  "https://alquds.com/ar/posts/529364",
-  "https://alquds.com/ar/posts/529365",
-  "https://alquds.com/ar/posts/529366",
-  "https://alquds.com/ar/posts/529367",
   "https://alquds.com/ar/posts/529368",
   "https://alquds.com/ar/community/5387",
   "https://alquds.com/ar/posts/529370",
@@ -26268,7 +26264,13 @@
   "https://alquds.com/ar/posts/533916",
   "https://alquds.com/ar/posts/533917",
   "https://alquds.com/ar/posts/533918",
-  "https://alquds.com/ar/community/5699"
+  "https://alquds.com/ar/community/5699",
+  "https://alquds.com/ar/posts/533919",
+  "https://alquds.com/ar/posts/533920",
+  "https://alquds.com/ar/posts/533921",
+  "https://alquds.com/ar/posts/533922",
+  "https://alquds.com/ar/posts/533923",
+  "https://alquds.com/ar/posts/533924"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797140306",
@@ -30098,7 +30100,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
