@@ -16557,7 +16557,8 @@
   "1001569458",
   "1001569444",
   "1001569475",
-  "1001569588"
+  "1001569588",
+  "1001569589"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -23617,11 +23618,10 @@
   "https://www.wattan.net/ar/news/505549.html",
   "https://www.wattan.net/ar/news/505550.html",
   "https://www.wattan.net/ar/news/505552.html",
-  "https://www.wattan.net/ar/news/505553.html"
+  "https://www.wattan.net/ar/news/505553.html",
+  "https://www.wattan.net/ar/news/505554.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529598",
-  "https://alquds.com/ar/posts/529599",
   "https://alquds.com/ar/posts/529602",
   "https://alquds.com/ar/posts/529603",
   "https://alquds.com/ar/posts/529604",
@@ -26619,7 +26619,9 @@
   "https://alquds.com/ar/posts/534137",
   "https://alquds.com/ar/posts/534138",
   "https://alquds.com/ar/posts/534139",
-  "https://alquds.com/ar/posts/534140"
+  "https://alquds.com/ar/posts/534140",
+  "https://alquds.com/ar/posts/534141",
+  "https://alquds.com/ar/posts/534142"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797188485",
@@ -30462,7 +30464,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/",
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
