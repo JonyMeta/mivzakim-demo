@@ -6925,7 +6925,8 @@
   "1403480",
   "1403499",
   "1403510",
-  "1403512"
+  "1403512",
+  "1403520"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -18293,7 +18294,8 @@
   "https://www.calcalist.co.il/local_news/article/h1s11qebgxx",
   "https://www.calcalist.co.il/local_news/article/byjc7lbzme",
   "https://www.calcalist.co.il/local_news/article/hyytelzmqx",
-  "https://www.calcalist.co.il/local_news/car/article/r1aa1ebmxe"
+  "https://www.calcalist.co.il/local_news/car/article/r1aa1ebmxe",
+  "https://www.calcalist.co.il/local_news/article/bjuspezf7x"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19802,7 +19804,8 @@
   "2026-12-29 09:20 דיווח: חיזבאללה ניצל את נפילת משטר אסד - וגייס אנשי ביטחון לשעבר כדי לפתח נשק כימי",
   "2026-12-29 09:36 ישראכרט מתכננת לרכוש את בנק וואן זירו בכ-750 מיליון שקל",
   "2026-12-29 10:31 יו\"ר הכנסת מתן כהנא: יש צורך ברפורמה משפטית",
-  "2026-12-29 10:49 היועמ\"שית: 'מוות לערבים' היא הסתה מסוכנת; סלחנות לאלימות - תופנה כלפי כל אחד מאיתנו"
+  "2026-12-29 10:49 היועמ\"שית: 'מוות לערבים' היא הסתה מסוכנת; סלחנות לאלימות - תופנה כלפי כל אחד מאיתנו",
+  "2026-12-29 11:05 הפצ\"ר: הפשיעה הלאומנית ביהודה ושומרון היא \"תופעה חמורה ובזויה\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23238,10 +23241,10 @@
   "https://www.wattan.net/ar/news/505478.html",
   "https://www.wattan.net/ar/news/505479.html",
   "https://www.wattan.net/ar/news/505480.html",
-  "https://www.wattan.net/ar/news/505481.html"
+  "https://www.wattan.net/ar/news/505481.html",
+  "https://www.wattan.net/ar/news/505483.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529344",
   "https://alquds.com/ar/posts/529346",
   "https://alquds.com/ar/posts/529352",
   "https://alquds.com/ar/posts/529354",
@@ -26240,11 +26243,10 @@
   "https://alquds.com/ar/posts/533893",
   "https://alquds.com/ar/posts/533894",
   "https://alquds.com/ar/posts/533897",
-  "https://alquds.com/ar/posts/533898"
+  "https://alquds.com/ar/posts/533898",
+  "https://alquds.com/ar/posts/533903"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797144663",
-  "https://www.aljazeera.net/?t=1797124283",
   "https://www.aljazeera.net/?t=1797148733",
   "https://www.aljazeera.net/?t=1797140104",
   "https://www.aljazeera.net/?t=1797140306",
@@ -29242,7 +29244,9 @@
   "https://www.aljazeera.net/?t=1798527125",
   "https://www.aljazeera.net/?t=1798519438",
   "https://www.aljazeera.net/?t=1798519717",
-  "https://www.aljazeera.net/?t=1798458478"
+  "https://www.aljazeera.net/?t=1798458478",
+  "https://www.aljazeera.net/?t=1798531333",
+  "https://www.aljazeera.net/?t=1798529220"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
