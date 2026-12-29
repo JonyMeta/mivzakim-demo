@@ -11216,8 +11216,6 @@
   "https://www.haaretz.co.il/sport/nba/2026-12-29/ty-article/000001a2-c317-df37-aff6-dbb7b2570000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/local/article/22077970",
-  "https://www.israelhayom.co.il/forreal/global/article/22077968",
   "https://www.israelhayom.co.il/news/local/article/22077997",
   "https://www.israelhayom.co.il/forreal/localy/article/22077404",
   "https://www.israelhayom.co.il/tech/animals/article/22071682",
@@ -14215,7 +14213,9 @@
   "https://www.israelhayom.co.il/opinions/article/22171085",
   "https://www.israelhayom.co.il/news/politics/article/22171095",
   "https://www.israelhayom.co.il/tech/tech-news/article/22171142",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22170558"
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22170558",
+  "https://www.israelhayom.co.il/opinions/article/22171144",
+  "https://www.israelhayom.co.il/opinions/article/22171242"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -23609,11 +23609,11 @@
   "https://www.wattan.net/ar/news/505547.html",
   "https://www.wattan.net/ar/news/505548.html",
   "https://www.wattan.net/ar/news/505549.html",
-  "https://www.wattan.net/ar/news/505550.html"
+  "https://www.wattan.net/ar/news/505550.html",
+  "https://www.wattan.net/ar/news/505552.html",
+  "https://www.wattan.net/ar/news/505553.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529578",
-  "https://alquds.com/ar/posts/529579",
   "https://alquds.com/ar/posts/529583",
   "https://alquds.com/ar/posts/529584",
   "https://alquds.com/ar/posts/529585",
@@ -26611,11 +26611,11 @@
   "https://alquds.com/ar/community/5710",
   "https://alquds.com/ar/posts/534128",
   "https://alquds.com/ar/posts/534129",
-  "https://alquds.com/ar/community/5711"
+  "https://alquds.com/ar/community/5711",
+  "https://alquds.com/ar/posts/534130",
+  "https://alquds.com/ar/community/5712"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797181096",
-  "https://www.aljazeera.net/?t=1797185108",
   "https://www.aljazeera.net/?t=1797185687",
   "https://www.aljazeera.net/?t=1797180279",
   "https://www.aljazeera.net/?t=1797183462",
@@ -29613,7 +29613,9 @@
   "https://www.aljazeera.net/?t=1798564522",
   "https://www.aljazeera.net/?t=1798565249",
   "https://www.aljazeera.net/?t=1798563145",
-  "https://www.aljazeera.net/?t=1798486357"
+  "https://www.aljazeera.net/?t=1798486357",
+  "https://www.aljazeera.net/?t=1798556334",
+  "https://www.aljazeera.net/?t=1798569091"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
