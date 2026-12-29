@@ -11163,9 +11163,6 @@
   "https://www.haaretz.co.il/news/politi/2026-12-29/ty-article/000001a2-c248-da91-afeb-eadf7f910000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/crime/article/22076824",
-  "https://www.israelhayom.co.il/news/local/article/22076682",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22076869",
   "https://www.israelhayom.co.il/forreal/localy/article/22076691",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22075572",
   "https://www.israelhayom.co.il/health/article/22076827",
@@ -14162,7 +14159,10 @@
   "https://www.israelhayom.co.il/mumlazim/article/22169212",
   "https://www.israelhayom.co.il/news/crime/article/22168330",
   "https://www.israelhayom.co.il/tech/apps/article/22168559",
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22169173"
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22169173",
+  "https://www.israelhayom.co.il/news/local/article/22169389",
+  "https://www.israelhayom.co.il/food/recipes/article/22167706",
+  "https://www.israelhayom.co.il/news/politics/article/22169221"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15226,7 +15226,8 @@
   "https://www.jpost.com/israel-news/article-919661",
   "https://www.jpost.com/israel-news/article-919650",
   "https://www.jpost.com/israel-news/defense-news/article-919703",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919706"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919706",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919714"
  ],
  "globes": [
   "1001565252",
@@ -18467,7 +18468,7 @@
   "https://www.calcalist.co.il/local_news/article/rkaofh11zme",
   "https://www.calcalist.co.il/shopping/article/h1t1tsbzmx"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -23476,10 +23477,10 @@
   "https://www.wattan.net/ar/news/505529.html",
   "https://www.wattan.net/ar/news/505531.html",
   "https://www.wattan.net/ar/news/505532.html",
-  "https://www.wattan.net/ar/news/505533.html"
+  "https://www.wattan.net/ar/news/505533.html",
+  "https://www.wattan.net/ar/news/505534.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529496",
   "https://alquds.com/ar/posts/529497",
   "https://alquds.com/ar/posts/529500",
   "https://alquds.com/ar/posts/529501",
@@ -26478,7 +26479,8 @@
   "https://alquds.com/ar/posts/534038",
   "https://alquds.com/ar/posts/534039",
   "https://alquds.com/ar/posts/534045",
-  "https://alquds.com/ar/posts/534044"
+  "https://alquds.com/ar/posts/534044",
+  "https://alquds.com/ar/posts/534049"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797161831",
