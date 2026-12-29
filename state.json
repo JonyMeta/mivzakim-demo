@@ -2725,7 +2725,9 @@
   "https://www.ynet.co.il/news/article/b1bs00bzgme",
   "https://www.ynet.co.il/news/article/sykhpbwgml",
   "https://www.ynet.co.il/news/article/ry0ywlzm7x",
-  "https://www.ynet.co.il/news/article/rjc3o8wgxx"
+  "https://www.ynet.co.il/news/article/rjc3o8wgxx",
+  "https://www.ynet.co.il/news/article/h1vmplzgql",
+  "https://www.ynet.co.il/news/article/ryov9lzmxg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7012,7 +7014,8 @@
   "1403679",
   "1403688",
   "1403691",
-  "1403696"
+  "1403696",
+  "1403698"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -18495,7 +18498,8 @@
   "https://www.calcalistech.com/ctechnews/article/23v5cc0xq",
   "https://www.calcalist.co.il/local_news/article/b1dsrl11gqx",
   "https://www.calcalist.co.il/market/article/0rog53cbz",
-  "https://www.calcalist.co.il/world_news/article/rjlbnuwmme"
+  "https://www.calcalist.co.il/world_news/article/rjlbnuwmme",
+  "https://www.calcalist.co.il/local_news/article/h1p568wfqe"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -23518,11 +23522,11 @@
   "https://www.wattan.net/ar/news/505534.html",
   "https://www.wattan.net/ar/news/505535.html",
   "https://www.wattan.net/ar/news/505536.html",
-  "https://www.wattan.net/ar/news/505537.html"
+  "https://www.wattan.net/ar/news/505537.html",
+  "https://www.wattan.net/ar/news/505538.html",
+  "https://www.wattan.net/ar/news/505539.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529514",
-  "https://alquds.com/ar/posts/529515",
   "https://alquds.com/ar/posts/529516",
   "https://alquds.com/ar/posts/529517",
   "https://alquds.com/ar/posts/529518",
@@ -26520,7 +26524,9 @@
   "https://alquds.com/ar/posts/534059",
   "https://alquds.com/ar/posts/534060",
   "https://alquds.com/ar/posts/534061",
-  "https://alquds.com/ar/posts/534062"
+  "https://alquds.com/ar/posts/534062",
+  "https://alquds.com/ar/posts/534063",
+  "https://alquds.com/ar/posts/534064"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797167405",
