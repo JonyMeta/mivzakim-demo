@@ -11057,14 +11057,6 @@
   "https://www.haaretz.co.il/gallery/music/2026-12-29/ty-article/000001a2-c0af-dd7b-a3aa-e3ff690c0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22071216",
-  "https://www.israelhayom.co.il/food/recommendations/article/22062687",
-  "https://www.israelhayom.co.il/health/article/22069806",
-  "https://www.israelhayom.co.il/news/law/article/22002887",
-  "https://www.israelhayom.co.il/culture/music/article/22071746",
-  "https://www.israelhayom.co.il/news/world-news/article/22071991",
-  "https://www.israelhayom.co.il/business/article/22071917",
-  "https://www.israelhayom.co.il/news/trending-online/article/22071985",
   "https://www.israelhayom.co.il/news/politics/article/22072064",
   "https://www.israelhayom.co.il/forreal/localy/article/22071894",
   "https://www.israelhayom.co.il/news/world-news/other/article/22071581",
@@ -14056,7 +14048,15 @@
   "https://www.israelhayom.co.il/news/local/article/22164107",
   "https://www.israelhayom.co.il/culture/music/article/22164105",
   "https://www.israelhayom.co.il/news/local/article/22164486",
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/22164558"
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22164558",
+  "https://www.israelhayom.co.il/culture/tv/article/22164598",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22164698",
+  "https://www.israelhayom.co.il/news/politics/article/22164701",
+  "https://www.israelhayom.co.il/lifestyle/article/22164525",
+  "https://www.israelhayom.co.il/news/local/article/22164438",
+  "https://www.israelhayom.co.il/news/crime/article/22164693",
+  "https://www.israelhayom.co.il/forreal/localy/article/22164483",
+  "https://www.israelhayom.co.il/weather/article/22164581"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -18274,7 +18274,8 @@
   "https://www.calcalist.co.il/local_news/article/h16qz1wmxe",
   "https://www.calcalist.co.il/local_news/car/article/rjemb1zg7g",
   "https://www.calcalist.co.il/local_news/article/hkpa5yzzml",
-  "https://www.calcalist.co.il/article/s13nkxxzqe"
+  "https://www.calcalist.co.il/article/s13nkxxzqe",
+  "https://www.calcalist.co.il/local_news/article/rje11jlzzqx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -29522,7 +29523,8 @@
   "https://www.iranintl.com/en/202612284379",
   "https://www.iranintl.com/en/202612281850",
   "https://www.iranintl.com/en/202612284270",
-  "https://www.iranintl.com/en/202612298442"
+  "https://www.iranintl.com/en/202612298442",
+  "https://www.iranintl.com/en/202612295268"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
