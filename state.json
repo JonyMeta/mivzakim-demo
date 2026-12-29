@@ -2684,7 +2684,9 @@
   "https://www.ynet.co.il/news/article/r1echkemmg",
   "https://www.ynet.co.il/news/article/h1nnkcefqx",
   "https://www.ynet.co.il/news/article/rkpmkieg7e",
-  "https://www.ynet.co.il/news/article/rylerjefqx"
+  "https://www.ynet.co.il/news/article/rylerjefqx",
+  "https://www.ynet.co.il/news/article/s103u2lfqx",
+  "https://www.ynet.co.il/news/article/bjkyd2gfme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -11006,7 +11008,8 @@
   "https://www.haaretz.co.il/news/law/2026-12-29/ty-article/.premium/000001a2-bcc2-df37-aff6-bff2a3550000",
   "https://www.haaretz.co.il/news/law/2026-12-29/ty-article/.premium/000001a2-bcfa-da91-afeb-fcff25d60000",
   "https://www.haaretz.co.il/news/magazine/2026-12-29/ty-article-magazine/.premium/000001a2-b20e-dcd0-adbf-be1f3b690000",
-  "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-29/ty-article/.premium/000001a2-bdfa-da91-afeb-fdfff90e0000"
+  "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-29/ty-article/.premium/000001a2-bdfa-da91-afeb-fdfff90e0000",
+  "https://www.haaretz.co.il/sport/nba/2026-12-29/ty-article/000001a2-bfe9-da91-afeb-fffff7de0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/business/real-estate/article/22069284",
@@ -18190,7 +18193,8 @@
   "https://www.calcalist.co.il/market/article/h1xpszxgxg",
   "https://www.calcalist.co.il/local_news/article/s1mgcwxz7e",
   "https://www.calcalist.co.il/shopping/article/sytd2wgzxe",
-  "https://www.calcalist.co.il/local_news/article/sjmvjgxm7l"
+  "https://www.calcalist.co.il/local_news/article/sjmvjgxm7l",
+  "https://www.calcalist.co.il/style/article/h1mscllzqe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -29904,7 +29908,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
