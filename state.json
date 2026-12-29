@@ -4780,7 +4780,8 @@
   "https://www.timesofisrael.com/liveblog_entry/isracard-signs-nonbinding-memorandum-of-understanding-to-acquire-one-zero-bank/",
   "https://www.timesofisrael.com/liveblog_entry/ag-chants-of-death-to-arabs-are-dangerous-and-unlawful-incitement-law-enforcement-must-act-to-safeguard-arab-citizens/",
   "https://www.timesofisrael.com/liveblog_entry/idfs-top-lawyer-slams-rise-in-settler-violence-says-draft-law-must-meet-military-needs/",
-  "https://www.timesofisrael.com/liveblog_entry/justice-minister-announces-working-group-to-complete-israels-constitution/"
+  "https://www.timesofisrael.com/liveblog_entry/justice-minister-announces-working-group-to-complete-israels-constitution/",
+  "https://www.timesofisrael.com/liveblog_entry/herzog-to-attend-world-economic-forum-in-davos-will-likely-meet-zelensky/"
  ],
  "maariv": [
   "1393456",
@@ -15138,7 +15139,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919656",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919658",
   "https://www.jpost.com/israel-news/article-919662",
-  "https://www.jpost.com/israel-news/article-919663"
+  "https://www.jpost.com/israel-news/article-919663",
+  "https://www.jpost.com/israel-news/article-919668"
  ],
  "globes": [
   "1001565252",
@@ -18319,7 +18321,11 @@
   "https://www.calcalist.co.il/local_news/article/bjuspezf7x",
   "https://www.calcalist.co.il/world_news/article/byeqyw11gqx",
   "https://www.calcalist.co.il/conferences/article/hj6onjzf7x",
-  "https://www.calcalist.co.il/market/article/hkfbqz11zqg"
+  "https://www.calcalist.co.il/market/article/hkfbqz11zqg",
+  "https://www.calcalist.co.il/local_news/article/bkqcaxbgxx",
+  "https://www.calcalist.co.il/shopping/article/hk7sg1111gmx",
+  "https://www.calcalist.co.il/local_news/article/sjr6xwwzqe",
+  "https://www.calcalist.co.il/local_news/article/r1007vzbm7l"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -30112,5 +30118,7 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
