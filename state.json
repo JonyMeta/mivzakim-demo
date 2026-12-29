@@ -2730,7 +2730,8 @@
   "https://www.ynet.co.il/news/article/ryov9lzmxg",
   "https://www.ynet.co.il/news/article/bk4wewzf7x",
   "https://www.ynet.co.il/news/article/rkuhlv11gmg",
-  "https://www.ynet.co.il/news/article/sji00wdwg7l"
+  "https://www.ynet.co.il/news/article/sji00wdwg7l",
+  "https://www.ynet.co.il/news/article/b1008mp11fxx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -16506,7 +16507,8 @@
   "1001569467",
   "1001569490",
   "1001569421",
-  "1001569448"
+  "1001569448",
+  "1001568874"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -18506,7 +18508,8 @@
   "https://www.calcalist.co.il/world_news/article/rjlbnuwmme",
   "https://www.calcalist.co.il/local_news/article/h1p568wfqe",
   "https://www.calcalist.co.il/local_news/article/bk2x1vzfqg",
-  "https://www.calcalist.co.il/real-estate/article/r1rbo8bzxe"
+  "https://www.calcalist.co.il/real-estate/article/r1rbo8bzxe",
+  "https://www.calcalist.co.il/style/article/hyupzdwzml"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -23534,10 +23537,10 @@
   "https://www.wattan.net/ar/news/505537.html",
   "https://www.wattan.net/ar/news/505538.html",
   "https://www.wattan.net/ar/news/505539.html",
-  "https://www.wattan.net/ar/news/505540.html"
+  "https://www.wattan.net/ar/news/505540.html",
+  "https://www.wattan.net/ar/news/505541.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529520",
   "https://alquds.com/ar/posts/529521",
   "https://alquds.com/ar/posts/529522",
   "https://alquds.com/ar/community/5396",
@@ -26536,7 +26539,8 @@
   "https://alquds.com/ar/posts/534065",
   "https://alquds.com/ar/posts/534066",
   "https://alquds.com/ar/posts/534068",
-  "https://alquds.com/ar/posts/534069"
+  "https://alquds.com/ar/posts/534069",
+  "https://alquds.com/ar/posts/534070"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797173649",
@@ -29996,7 +30000,8 @@
   "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
   "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
   "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html",
-  "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html"
+  "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+  "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -30375,7 +30380,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/",
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
