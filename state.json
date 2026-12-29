@@ -7019,7 +7019,8 @@
   "1403688",
   "1403691",
   "1403696",
-  "1403698"
+  "1403698",
+  "1403706"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11184,7 +11185,8 @@
   "https://www.haaretz.co.il/opinions/2026-12-29/ty-article-opinion/.premium/000001a2-c25b-d347-a7a3-c7dbbddb0000",
   "https://www.haaretz.co.il/news/world/america/2026-12-29/ty-article/.premium/000001a2-c242-de37-a5b6-c7de4b300000",
   "https://www.haaretz.co.il/digital/daily/2026-12-29/ty-article/.premium/000001a2-c25f-d32d-adea-f67fd9260000",
-  "https://www.haaretz.co.il/news/politi/2026-12-29/ty-article/.premium/000001a2-c248-da91-afeb-eadf7f910000"
+  "https://www.haaretz.co.il/news/politi/2026-12-29/ty-article/.premium/000001a2-c248-da91-afeb-eadf7f910000",
+  "https://www.haaretz.co.il/sport/nba/2026-12-29/ty-article/000001a2-c247-da91-afeb-eadf0d3f0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/travel/israelisabroad/article/22077039",
@@ -18512,7 +18514,7 @@
   "https://www.calcalist.co.il/real-estate/article/r1rbo8bzxe",
   "https://www.calcalist.co.il/style/article/hyupzdwzml"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -20044,7 +20046,8 @@
   "2026-12-29 16:55 שרת האוצר לירן אבישר בן חורין: העלאת המע\"מ לא על הפרק",
   "2026-12-29 18:11 גורם ישראלי: ראש המל\"ל ניצן אלון ייפגש הלילה עם סגן נשיא ארה\"ב ג'יי די וואנס",
   "2026-12-29 18:11 גורם ישראלי: ראש המל\"ל ניצן אלון ייפגש הלילה עם סגן נשיא ארה\"ב ג'יי די ואנס",
-  "2026-12-29 18:41 במשטרה חושדים: \"תאונת העבודה\" הבוקר ברהט, בה נהרג תושב השטחים שעבד במקום - היא בעצם רצח"
+  "2026-12-29 18:41 במשטרה חושדים: \"תאונת העבודה\" הבוקר ברהט, בה נהרג תושב השטחים שעבד במקום - היא בעצם רצח",
+  "2026-12-29 19:02 דיווח לבנוני: הפיצוץ שלשום בדאחיה של ביירות \"במפעל נעליים\" - היה במפעל לייצור כטב\"מים"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23542,7 +23545,6 @@
   "https://www.wattan.net/ar/news/505541.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529524",
   "https://alquds.com/ar/posts/529525",
   "https://alquds.com/ar/posts/529526",
   "https://alquds.com/ar/posts/529527",
@@ -26541,11 +26543,10 @@
   "https://alquds.com/ar/posts/534071",
   "https://alquds.com/ar/posts/534072",
   "https://alquds.com/ar/posts/534073",
-  "https://alquds.com/ar/posts/534074"
+  "https://alquds.com/ar/posts/534074",
+  "https://alquds.com/ar/posts/534075"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797171138",
-  "https://www.aljazeera.net/?t=1797173717",
   "https://www.aljazeera.net/?t=1797171438",
   "https://www.aljazeera.net/?t=1797157764",
   "https://www.aljazeera.net/?t=1797178594",
@@ -29543,7 +29544,9 @@
   "https://www.aljazeera.net/?t=1798489228",
   "https://www.aljazeera.net/?t=1798555994",
   "https://www.aljazeera.net/?t=1798552649",
-  "https://www.aljazeera.net/?t=1798551960"
+  "https://www.aljazeera.net/?t=1798551960",
+  "https://www.aljazeera.net/?t=1798554439",
+  "https://www.aljazeera.net/?t=1798558245"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -30381,7 +30384,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/",
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
