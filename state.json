@@ -18505,9 +18505,10 @@
   "https://www.calcalist.co.il/market/article/0rog53cbz",
   "https://www.calcalist.co.il/world_news/article/rjlbnuwmme",
   "https://www.calcalist.co.il/local_news/article/h1p568wfqe",
-  "https://www.calcalist.co.il/local_news/article/bk2x1vzfqg"
+  "https://www.calcalist.co.il/local_news/article/bk2x1vzfqg",
+  "https://www.calcalist.co.il/real-estate/article/r1rbo8bzxe"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -23536,7 +23537,6 @@
   "https://www.wattan.net/ar/news/505540.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529519",
   "https://alquds.com/ar/posts/529520",
   "https://alquds.com/ar/posts/529521",
   "https://alquds.com/ar/posts/529522",
@@ -26535,7 +26535,8 @@
   "https://alquds.com/ar/posts/534064",
   "https://alquds.com/ar/posts/534065",
   "https://alquds.com/ar/posts/534066",
-  "https://alquds.com/ar/posts/534068"
+  "https://alquds.com/ar/posts/534068",
+  "https://alquds.com/ar/posts/534069"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797173649",
@@ -30374,5 +30375,7 @@
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/",
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
