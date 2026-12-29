@@ -4845,7 +4845,8 @@
   "https://www.timesofisrael.com/liveblog_entry/man-stabbed-moderately-injured-in-bnei-brak-circumstances-under-investigation/",
   "https://www.timesofisrael.com/liveblog_entry/trump-seriously-considering-renewing-iran-war-report/",
   "https://www.timesofisrael.com/liveblog_entry/noa-zomer-named-as-head-of-idf-court-of-appeals-israels-4th-ever-female-general/",
-  "https://www.timesofisrael.com/liveblog_entry/shin-bet-officials-concerned-that-unrest-could-turn-into-full-revolt-report/"
+  "https://www.timesofisrael.com/liveblog_entry/shin-bet-officials-concerned-that-unrest-could-turn-into-full-revolt-report/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-i-trust-the-shin-bet-director-we-must-not-politicize-the-organization/"
  ],
  "maariv": [
   "1393456",
@@ -18565,7 +18566,7 @@
   "https://www.calcalist.co.il/conferences/article/s1ex9owz7x",
   "https://www.calcalist.co.il/world_news/article/sjvrypwm7l"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -23617,7 +23618,6 @@
   "https://www.wattan.net/ar/news/505553.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529586",
   "https://alquds.com/ar/community/5399",
   "https://alquds.com/ar/posts/529591",
   "https://alquds.com/ar/posts/529592",
@@ -26616,7 +26616,8 @@
   "https://alquds.com/ar/community/5712",
   "https://alquds.com/ar/posts/534133",
   "https://alquds.com/ar/posts/534134",
-  "https://alquds.com/ar/posts/534135"
+  "https://alquds.com/ar/posts/534135",
+  "https://alquds.com/ar/posts/534136"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797183462",
@@ -29928,7 +29929,8 @@
   "https://www.iranintl.com/en/202612296298",
   "https://www.iranintl.com/en/202612298520",
   "https://www.iranintl.com/en/202612294243",
-  "https://www.iranintl.com/en/202612296287"
+  "https://www.iranintl.com/en/202612296287",
+  "https://www.iranintl.com/en/202612291644"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
