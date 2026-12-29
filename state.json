@@ -15258,7 +15258,9 @@
   "https://www.jpost.com/israel-news/defense-news/article-919703",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919706",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919714",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919718"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919718",
+  "https://www.jpost.com/israel-news/article-919725",
+  "https://www.jpost.com/israel-news/culture/article-919727"
  ],
  "globes": [
   "1001565252",
@@ -16516,7 +16518,8 @@
   "1001569448",
   "1001568874",
   "1001569484",
-  "1001569486"
+  "1001569486",
+  "1001569458"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -26559,7 +26562,6 @@
   "https://alquds.com/ar/posts/534080"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797174837",
   "https://www.aljazeera.net/?t=1797172547",
   "https://www.aljazeera.net/?t=1797176218",
   "https://www.aljazeera.net/?t=1797180257",
@@ -29558,7 +29560,8 @@
   "https://www.aljazeera.net/?t=1798559173",
   "https://www.aljazeera.net/?t=1798559238",
   "https://www.aljazeera.net/?t=1798557654",
-  "https://www.aljazeera.net/?t=1798555419"
+  "https://www.aljazeera.net/?t=1798555419",
+  "https://www.aljazeera.net/?t=1798555727"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -30397,5 +30400,7 @@
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/",
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
