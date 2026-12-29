@@ -4775,7 +4775,8 @@
   "https://www.timesofisrael.com/liveblog_entry/9-arrested-over-taibeh-riot-ahead-of-apparent-planned-right-wing-protest-last-week/",
   "https://www.timesofisrael.com/liveblog_entry/red-cross-magen-david-adom-reach-cooperation-agreement-for-next-3-years/",
   "https://www.timesofisrael.com/liveblog_entry/bar-association-head-israels-next-political-assassination-is-only-a-matter-of-time/",
-  "https://www.timesofisrael.com/liveblog_entry/isracard-signs-nonbinding-memorandum-of-understanding-to-acquire-one-zero-bank/"
+  "https://www.timesofisrael.com/liveblog_entry/isracard-signs-nonbinding-memorandum-of-understanding-to-acquire-one-zero-bank/",
+  "https://www.timesofisrael.com/liveblog_entry/ag-chants-of-death-to-arabs-are-dangerous-and-unlawful-incitement-law-enforcement-must-act-to-safeguard-arab-citizens/"
  ],
  "maariv": [
   "1393456",
@@ -11070,12 +11071,6 @@
   "https://www.haaretz.co.il/food/2026-12-29/ty-article-magazine/.premium/000001a2-bc4f-da91-afeb-fcdf8e050000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/tv/article/22072668",
-  "https://www.israelhayom.co.il/business/real-estate/article/22071522",
-  "https://www.israelhayom.co.il/tech/space/article/22072803",
-  "https://www.israelhayom.co.il/news/world-news/other/article/22072699",
-  "https://www.israelhayom.co.il/forreal/localy/article/22072818",
-  "https://www.israelhayom.co.il/business/article/22072858",
   "https://www.israelhayom.co.il/news/law/article/22073111",
   "https://www.israelhayom.co.il/lifestyle/beauty/article/22073113",
   "https://www.israelhayom.co.il/business/article/22073194",
@@ -14069,7 +14064,13 @@
   "https://www.israelhayom.co.il/news/law/article/22164833",
   "https://www.israelhayom.co.il/culture/films/article/22164708",
   "https://www.israelhayom.co.il/business/article/22164910",
-  "https://www.israelhayom.co.il/travel/aviation/article/22164927"
+  "https://www.israelhayom.co.il/travel/aviation/article/22164927",
+  "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22165070",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22164874",
+  "https://www.israelhayom.co.il/sport/sports-economics/article/22165030",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22165044",
+  "https://www.israelhayom.co.il/news/municipal/article/22165163",
+  "https://www.israelhayom.co.il/sport/other-sports/article/22164602"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -23245,11 +23246,10 @@
   "https://www.wattan.net/ar/news/505479.html",
   "https://www.wattan.net/ar/news/505480.html",
   "https://www.wattan.net/ar/news/505481.html",
-  "https://www.wattan.net/ar/news/505483.html"
+  "https://www.wattan.net/ar/news/505483.html",
+  "https://www.wattan.net/ar/news/505484.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529352",
-  "https://alquds.com/ar/posts/529354",
   "https://alquds.com/ar/posts/529355",
   "https://alquds.com/ar/community/5386",
   "https://alquds.com/ar/posts/529356",
@@ -26247,10 +26247,11 @@
   "https://alquds.com/ar/posts/533897",
   "https://alquds.com/ar/posts/533898",
   "https://alquds.com/ar/posts/533903",
-  "https://alquds.com/ar/community/5698"
+  "https://alquds.com/ar/community/5698",
+  "https://alquds.com/ar/posts/533904",
+  "https://alquds.com/ar/posts/533906"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797148733",
   "https://www.aljazeera.net/?t=1797140104",
   "https://www.aljazeera.net/?t=1797140306",
   "https://www.aljazeera.net/?t=1797142872",
@@ -29249,7 +29250,8 @@
   "https://www.aljazeera.net/?t=1798519717",
   "https://www.aljazeera.net/?t=1798458478",
   "https://www.aljazeera.net/?t=1798531333",
-  "https://www.aljazeera.net/?t=1798529220"
+  "https://www.aljazeera.net/?t=1798529220",
+  "https://www.aljazeera.net/?t=1798462021"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
