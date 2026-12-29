@@ -4793,7 +4793,8 @@
   "https://www.timesofisrael.com/liveblog_entry/report-shas-to-back-governments-haredi-draft-exemption-bill-press-likud-to-do-the-same/",
   "https://www.timesofisrael.com/liveblog_entry/arab-doctor-verbally-abused-by-patients-relative-in-racist-attack-at-tel-avivs-ichilov-hospital/",
   "https://www.timesofisrael.com/liveblog_entry/senior-police-official-said-to-order-arrest-swift-prosecution-of-anyone-calling-for-death-to-arabs/",
-  "https://www.timesofisrael.com/liveblog_entry/ministers-scrap-planned-public-transportation-fare-hike/"
+  "https://www.timesofisrael.com/liveblog_entry/ministers-scrap-planned-public-transportation-fare-hike/",
+  "https://www.timesofisrael.com/liveblog_entry/over-21000-people-immigrated-to-israel-in-2026-as-arrivals-from-france-and-uk-surge-but-overall-rate-declines/"
  ],
  "maariv": [
   "1393456",
@@ -11107,7 +11108,8 @@
   "https://www.haaretz.co.il/nature/2026-12-29/ty-article/.premium/000001a2-c0bc-d7bb-afa6-f9bd5df40000",
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-29/ty-article/000001a2-c18f-d02c-affb-ef8f040a0000",
   "https://www.haaretz.co.il/gallery/galleryfriday/ktikshoret/2026-12-29/ty-article/.highlight/000001a2-c105-df37-aff6-dbb7d2a10000",
-  "https://www.haaretz.co.il/gallery/music/2026-12-29/ty-article-magazine/.premium/000001a2-b844-da70-a9bf-f9dccbf40000"
+  "https://www.haaretz.co.il/gallery/music/2026-12-29/ty-article-magazine/.premium/000001a2-b844-da70-a9bf-f9dccbf40000",
+  "https://www.haaretz.co.il/gallery/art/2026-12-29/ty-article-magazine/.premium/000001a2-bc00-d0fc-ade3-be3416960000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/politics/article/22074659",
@@ -21249,7 +21251,8 @@
   "https://www.sadanews.ps/news/365954.html",
   "https://www.sadanews.ps/news/365958.html",
   "https://www.sadanews.ps/business/365969.html",
-  "https://www.sadanews.ps/news/365980.html"
+  "https://www.sadanews.ps/news/365980.html",
+  "https://www.sadanews.ps/news/365984.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -23367,8 +23370,6 @@
   "https://www.wattan.net/ar/news/505514.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529405",
-  "https://alquds.com/ar/posts/529410",
   "https://alquds.com/ar/posts/529411",
   "https://alquds.com/ar/posts/529412",
   "https://alquds.com/ar/posts/529413",
@@ -26366,7 +26367,9 @@
   "https://alquds.com/ar/posts/533953",
   "https://alquds.com/ar/posts/533954",
   "https://alquds.com/ar/community/5703",
-  "https://alquds.com/ar/posts/533955"
+  "https://alquds.com/ar/posts/533955",
+  "https://alquds.com/ar/posts/533956",
+  "https://alquds.com/ar/posts/533957"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797157336",
@@ -30199,5 +30202,8 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
