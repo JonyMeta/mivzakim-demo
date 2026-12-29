@@ -2704,7 +2704,8 @@
   "https://www.ynet.co.il/news/article/bjesdewgxl",
   "https://www.ynet.co.il/news/article/bk5grezfqe",
   "https://www.ynet.co.il/news/article/rye3rgzm7x",
-  "https://www.ynet.co.il/news/article/rjnxv11bf7l"
+  "https://www.ynet.co.il/news/article/rjnxv11bf7l",
+  "https://www.ynet.co.il/news/article/hkxnem11zxe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -15149,7 +15150,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919658",
   "https://www.jpost.com/israel-news/article-919662",
   "https://www.jpost.com/israel-news/article-919663",
-  "https://www.jpost.com/israel-news/article-919668"
+  "https://www.jpost.com/israel-news/article-919668",
+  "https://www.jpost.com/israel-news/crime-in-israel/article-919674"
  ],
  "globes": [
   "1001565252",
@@ -18341,7 +18343,8 @@
   "https://www.calcalist.co.il/local_news/article/r1007vzbm7l",
   "https://www.calcalist.co.il/world_news/article/syptf11bgmx",
   "https://www.calcalist.co.il/local_news/article/hkbznbwfmg",
-  "https://www.calcalist.co.il/calcalistech/article/skgapz11zxl"
+  "https://www.calcalist.co.il/calcalistech/article/skgapz11zxl",
+  "https://www.calcalist.co.il/real-estate/article/skoarbzgxl"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -19856,7 +19859,8 @@
   "2026-12-29 11:41 מד\"א: פועל בן 25 נהרג בתאונת עבודה במועצה המקומית חורה שבנגב",
   "2026-12-29 11:51 שתי צעירות אושפזו אחרי שהזריקו רטאטרוטייד - חומר להרזיה שלא אושר לשיווק",
   "2026-12-29 12:19 טראמפ שוב טען: \"טאיוואן היא סין\" - בטאיפיי מתחו ביקורת",
-  "2026-12-29 12:32 אביה של קצינת התותחנים הראשית הראשונה: \"היא עובדת קשה וכולם לידה נותנים 150%\""
+  "2026-12-29 12:32 אביה של קצינת התותחנים הראשית הראשונה: \"היא עובדת קשה וכולם לידה נותנים 150%\"",
+  "2026-12-29 12:54 משרד התחבורה והאוצר סיכמו: מחירי התחבורה הציבורית לא יעלו בחודש ינואר"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23312,7 +23316,9 @@
   "https://www.wattan.net/ar/news/505495.html",
   "https://www.wattan.net/ar/news/505496.html",
   "https://www.wattan.net/ar/news/505499.html",
-  "https://www.wattan.net/ar/news/505503.html"
+  "https://www.wattan.net/ar/news/505503.html",
+  "https://www.wattan.net/ar/news/505508.html",
+  "https://www.wattan.net/ar/news/505509.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/529389",
@@ -26317,7 +26323,6 @@
   "https://alquds.com/ar/posts/533938"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797147508",
   "https://www.aljazeera.net/?t=1797145892",
   "https://www.aljazeera.net/?t=1797147627",
   "https://www.aljazeera.net/?t=1797145030",
@@ -29316,7 +29321,8 @@
   "https://www.aljazeera.net/?t=1798450307",
   "https://www.aljazeera.net/?t=1798532925",
   "https://www.aljazeera.net/?t=1798537059",
-  "https://www.aljazeera.net/?t=1798534813"
+  "https://www.aljazeera.net/?t=1798534813",
+  "https://www.aljazeera.net/?t=1798530414"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -30144,7 +30150,5 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
