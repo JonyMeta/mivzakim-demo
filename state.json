@@ -2774,7 +2774,8 @@
   "https://www.ynet.co.il/news/article/syf4esmg7l",
   "https://www.ynet.co.il/news/article/hj6hrsmf7l",
   "https://www.ynet.co.il/news/article/sylvrhmzxg",
-  "https://www.ynet.co.il/news/article/skogdrfgqg"
+  "https://www.ynet.co.il/news/article/skogdrfgqg",
+  "https://www.ynet.co.il/news/article/rkwyorzgxe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4900,7 +4901,9 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-says-it-killed-3-hamas-operatives-including-one-who-held-5-hostages-another-who-invaded-on-oct-7/",
   "https://www.timesofisrael.com/liveblog_entry/tanker-at-saudi-refinery-hit-by-projectile-maritime-agency-says/",
   "https://www.timesofisrael.com/liveblog_entry/5-settlers-suspected-of-crimes-against-palestinians-arrested-last-night-in-west-bank/",
-  "https://www.timesofisrael.com/liveblog_entry/in-breakthrough-after-26-years-west-bank-resident-arrested-on-suspicion-of-murdering-israeli-man/"
+  "https://www.timesofisrael.com/liveblog_entry/in-breakthrough-after-26-years-west-bank-resident-arrested-on-suspicion-of-murdering-israeli-man/",
+  "https://www.timesofisrael.com/liveblog_entry/deputy-ministers-new-spokesman-steps-down-amid-backlash-over-past-pro-palestinian-social-media-posts/",
+  "https://www.timesofisrael.com/liveblog_entry/uae-orders-trial-of-copilot-in-flydubai-terror-hijacking-attempt/"
  ],
  "maariv": [
   "1393456",
@@ -23881,7 +23884,6 @@
   "https://www.wattan.net/ar/news/505586.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529814",
   "https://alquds.com/ar/posts/529816",
   "https://alquds.com/ar/posts/529818",
   "https://alquds.com/ar/posts/529819",
@@ -26880,7 +26882,8 @@
   "https://alquds.com/ar/posts/534342",
   "https://alquds.com/ar/posts/534345",
   "https://alquds.com/ar/posts/534346",
-  "https://alquds.com/ar/posts/534347"
+  "https://alquds.com/ar/posts/534347",
+  "https://alquds.com/ar/posts/534348"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797227863",
@@ -30731,5 +30734,8 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
