@@ -19049,7 +19049,8 @@
   "https://www.calcalist.co.il/world_news/article/s1ihgpzzml",
   "https://www.calcalist.co.il/world_news/article/bylbytgmme",
   "https://www.calcalist.co.il/market/article/r19azafmqx",
-  "https://www.calcalist.co.il/local_news/article/hjxwrammmx"
+  "https://www.calcalist.co.il/local_news/article/hjxwrammmx",
+  "https://www.calcalist.co.il/market/article/s1sfuczmxx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -31135,6 +31136,6 @@
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2
  }
 }
