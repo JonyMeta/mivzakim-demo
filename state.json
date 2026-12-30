@@ -20156,7 +20156,8 @@
   "2026-12-29 22:00 ליגת העל בכדורגל: בית\"ר ירושלים ניצחה 0:2 את בני סכנין",
   "2026-12-29 22:57 צה\"ל: חוסל מחבל שחצה את הקו הצהוב בצפון רצועת עזה והתקרב לכוחות באופן שהיווה עליהם איום",
   "2026-12-30 00:22 מודיעין ישראלי התריע לטראמפ: קובה רכשה כטב\"מים איראניים שאיימו לתקוף את אחוזתו",
-  "2026-12-30 02:32 טראמפ: \"אנו בוחנים מהיכן הצטיידה קובה בכטב\"מים. יכול להיות שמאיראן\""
+  "2026-12-30 02:32 טראמפ: \"אנו בוחנים מהיכן הצטיידה קובה בכטב\"מים. יכול להיות שמאיראן\"",
+  "2026-12-30 02:37 שלושה לכודים בתאונת דרכים קשה בצומת יד מרדכי, כוחות כיבוי והצלה פועלים לחילוצם"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23676,7 +23677,6 @@
   "https://www.wattan.net/ar/news/505560.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529700",
   "https://alquds.com/ar/community/5411",
   "https://alquds.com/ar/posts/529701",
   "https://alquds.com/ar/community/5412",
@@ -26675,7 +26675,8 @@
   "https://alquds.com/ar/posts/534208",
   "https://alquds.com/ar/posts/534209",
   "https://alquds.com/ar/posts/534210",
-  "https://alquds.com/ar/posts/534211"
+  "https://alquds.com/ar/posts/534211",
+  "https://alquds.com/ar/community/5718"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797197798",
@@ -30519,8 +30520,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2,
-  "Israel Hayom: no pude leer la fuente": 2
- }
+ "_racha": {}
 }
