@@ -11253,7 +11253,6 @@
   "https://www.haaretz.co.il/news/world/america/2026-12-30/ty-article/000001a2-c3e6-df74-a3ff-dfe623550000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22078567",
   "https://www.israelhayom.co.il/culture/music/article/22078622",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22078657",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22079209",
@@ -14252,7 +14251,8 @@
   "https://www.israelhayom.co.il/horoscopes/pisces/article/22040294",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22171848",
   "https://www.israelhayom.co.il/news/law/article/22171891",
-  "https://www.israelhayom.co.il/news/politics/article/22171901"
+  "https://www.israelhayom.co.il/news/politics/article/22171901",
+  "https://www.israelhayom.co.il/news/local/article/22171923"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -30523,5 +30523,7 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
