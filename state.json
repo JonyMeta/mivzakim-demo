@@ -19024,9 +19024,10 @@
   "https://www.calcalist.co.il/local_news/article/hk6hasgmmx",
   "https://www.calcalist.co.il/local_news/article/ryrpk2zfxe",
   "https://www.calcalist.co.il/conferences/article/r1ovungzxg",
-  "https://www.calcalist.co.il/local_news/article/bjzy7pzm7e"
+  "https://www.calcalist.co.il/local_news/article/bjzy7pzm7e",
+  "https://www.calcalist.co.il/local_news/article/hytoupmzxx"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -31100,6 +31101,7 @@
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
  "_racha": {
-  "Calcalist: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
  }
 }
