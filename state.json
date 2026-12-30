@@ -4883,7 +4883,8 @@
   "https://www.timesofisrael.com/liveblog_entry/iraqs-kataeb-hezbollah-reaffirms-backing-for-arms-control-pact/",
   "https://www.timesofisrael.com/liveblog_entry/in-message-to-hamas-funders-idf-urges-them-to-sever-all-ties-contact-new-hotline/",
   "https://www.timesofisrael.com/liveblog_entry/us-envoy-says-no-date-or-format-yet-for-next-israel-syria-talks-as-he-urges-no-preconditions/",
-  "https://www.timesofisrael.com/liveblog_entry/idf-says-it-killed-3-hamas-operatives-including-one-who-held-5-hostages-another-who-invaded-on-oct-7/"
+  "https://www.timesofisrael.com/liveblog_entry/idf-says-it-killed-3-hamas-operatives-including-one-who-held-5-hostages-another-who-invaded-on-oct-7/",
+  "https://www.timesofisrael.com/liveblog_entry/tanker-at-saudi-refinery-hit-by-projectile-maritime-agency-says/"
  ],
  "maariv": [
   "1393456",
@@ -21608,7 +21609,9 @@
   "https://www.sadanews.ps/news/366114.html",
   "https://www.sadanews.ps/news/366122.html",
   "https://www.sadanews.ps/news/366118.html",
-  "https://www.sadanews.ps/news/366154.html"
+  "https://www.sadanews.ps/news/366154.html",
+  "https://www.sadanews.ps/news/366165.html",
+  "https://www.sadanews.ps/news/366169.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -23778,7 +23781,6 @@
   "https://www.wattan.net/ar/news/505572.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529748",
   "https://alquds.com/ar/posts/529750",
   "https://alquds.com/ar/posts/529751",
   "https://alquds.com/ar/posts/529752",
@@ -26777,7 +26779,8 @@
   "https://alquds.com/ar/posts/534276",
   "https://alquds.com/ar/posts/534277",
   "https://alquds.com/ar/posts/534279",
-  "https://alquds.com/ar/posts/534280"
+  "https://alquds.com/ar/posts/534280",
+  "https://alquds.com/ar/posts/534282"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796993221",
@@ -30624,5 +30627,7 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
