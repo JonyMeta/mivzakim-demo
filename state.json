@@ -7112,7 +7112,9 @@
   "1403865",
   "1403866",
   "1403870",
-  "1403873"
+  "1403873",
+  "1403875",
+  "1403878"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11324,10 +11326,6 @@
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-30/ty-article/000001a2-c5df-da91-afeb-eddfd0a50000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/localy/article/22080999",
-  "https://www.israelhayom.co.il/lifestyle/relationship/article/22080425",
-  "https://www.israelhayom.co.il/news/defense/article/22081128",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22080968",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22081038",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22081228",
   "https://www.israelhayom.co.il/news/local/article/22081001",
@@ -14323,7 +14321,11 @@
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22172981",
   "https://www.israelhayom.co.il/lifestyle/fashion/article/22173161",
   "https://www.israelhayom.co.il/sport/opinions-sport/article/22173053",
-  "https://www.israelhayom.co.il/forreal/localy/article/22173079"
+  "https://www.israelhayom.co.il/forreal/localy/article/22173079",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22173246",
+  "https://www.israelhayom.co.il/sport/offside/article/22172956",
+  "https://www.israelhayom.co.il/news/trending-online/article/22173077",
+  "https://www.israelhayom.co.il/news/crime/article/22173321"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -20289,7 +20291,8 @@
   "2026-12-30 10:06 לאחר הסערה בעקבות הפוסטים שכתב: דוברו של סגן שר החוץ שפר התפטר מתפקידו",
   "2026-12-30 10:06 לאחר הסערה בעקבות פוסטים פרו-פלסטיניים שכתב: דוברו של סגן השר שפר התפטר מתפקידו",
   "2026-12-30 10:15 כחלק מהתנאים לקבלת F-35: טורקיה הודיעה שהוציאה משימוש את מערכות ההגנה האווירית הרוסיות",
-  "2026-12-30 09:45 25 שנה אחרי: נעצר חשוד נוסף במעורבות בפיגוע בו נרצח מוטי כהן"
+  "2026-12-30 09:45 25 שנה אחרי: נעצר חשוד נוסף במעורבות בפיגוע בו נרצח מוטי כהן",
+  "2026-12-30 10:34 בן 14 נעצר בבני ברק בחשד לביצוע מעשים מגונים בקטינות בעיר"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23849,7 +23852,6 @@
   "https://www.wattan.net/ar/news/505581.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529794",
   "https://alquds.com/ar/posts/529795",
   "https://alquds.com/ar/posts/529796",
   "https://alquds.com/ar/posts/529797",
@@ -26848,7 +26850,8 @@
   "https://alquds.com/ar/posts/534325",
   "https://alquds.com/ar/posts/534326",
   "https://alquds.com/ar/posts/534329",
-  "https://alquds.com/ar/posts/534330"
+  "https://alquds.com/ar/posts/534330",
+  "https://alquds.com/ar/posts/534332"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797227193",
