@@ -7094,7 +7094,9 @@
   "1403813",
   "1403814",
   "1403816",
-  "1403829"
+  "1403829",
+  "1403835",
+  "1403836"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11301,15 +11303,10 @@
   "https://www.haaretz.co.il/gallery/galleryfriday/2026-12-30/ty-article-magazine/.highlight/000001a2-c140-da8c-a9e3-dbfe5b0c0000",
   "https://www.haaretz.co.il/sport/nba/2026-12-30/ty-article/000001a2-c546-d347-a7a3-c5c638820000",
   "https://www.haaretz.co.il/news/world/america/2026-12-30/ty-article-magazine/.premium/000001a2-c320-dc61-a9fb-f36ad1b60000",
-  "https://www.haaretz.co.il/gallery/trip/shabbat/2026-12-30/ty-article-magazine/.premium/000001a2-c0a5-dd7b-a3aa-e3f77d8a0000"
+  "https://www.haaretz.co.il/gallery/trip/shabbat/2026-12-30/ty-article-magazine/.premium/000001a2-c0a5-dd7b-a3aa-e3f77d8a0000",
+  "https://www.haaretz.co.il/news/world/europe/2026-12-30/ty-article/.premium/000001a2-c5be-d347-a7a3-c5beac730000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22080099",
-  "https://www.israelhayom.co.il/culture/music/article/22077741",
-  "https://www.israelhayom.co.il/news/politics/article/22080084",
-  "https://www.israelhayom.co.il/news/geopolitics/article/22080126",
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/22078497",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22080160",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22079018",
   "https://www.israelhayom.co.il/business/article/22080485",
   "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22080533",
@@ -14303,7 +14300,13 @@
   "https://www.israelhayom.co.il/news/crime/article/22172487",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22172547",
   "https://www.israelhayom.co.il/news/local/article/22172460",
-  "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22172453"
+  "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22172453",
+  "https://www.israelhayom.co.il/sport/article/22172502",
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22170475",
+  "https://www.israelhayom.co.il/lifestyle/article/22172650",
+  "https://www.israelhayom.co.il/news/crime/article/22172534",
+  "https://www.israelhayom.co.il/news/transportation/article/22172757",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22172690"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -21626,7 +21629,8 @@
   "https://www.sadanews.ps/news/366181.html",
   "https://www.sadanews.ps/news/366185.html",
   "https://www.sadanews.ps/news/366189.html",
-  "https://www.sadanews.ps/news/366193.html"
+  "https://www.sadanews.ps/news/366193.html",
+  "https://www.sadanews.ps/news/366197.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -23799,7 +23803,6 @@
   "https://www.wattan.net/ar/news/505575.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5418",
   "https://alquds.com/ar/posts/529771",
   "https://alquds.com/ar/posts/529772",
   "https://alquds.com/ar/posts/529773",
@@ -26798,7 +26801,8 @@
   "https://alquds.com/ar/posts/534300",
   "https://alquds.com/ar/posts/534301",
   "https://alquds.com/ar/posts/534302",
-  "https://alquds.com/ar/posts/534304"
+  "https://alquds.com/ar/posts/534304",
+  "https://alquds.com/ar/posts/534307"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797147712",
@@ -30645,7 +30649,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
