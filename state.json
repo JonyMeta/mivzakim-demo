@@ -4981,7 +4981,8 @@
   "https://www.timesofisrael.com/liveblog_entry/police-official-reportedly-says-cops-did-not-anticipate-violence-on-this-scale-at-protests/",
   "https://www.timesofisrael.com/liveblog_entry/report-eisenkot-netanyahu-set-to-become-neighbors-amid-dispute-over-pms-residence/",
   "https://www.timesofisrael.com/liveblog_entry/idf-troops-come-under-fire-in-southern-syria-none-hurt-says-military/",
-  "https://www.timesofisrael.com/liveblog_entry/senior-cops-said-to-criticize-restraint-at-right-wing-riots-say-arab-protests-would-face-harsher-response/"
+  "https://www.timesofisrael.com/liveblog_entry/senior-cops-said-to-criticize-restraint-at-right-wing-riots-say-arab-protests-would-face-harsher-response/",
+  "https://www.timesofisrael.com/liveblog_entry/supreme-court-chief-settler-violence-suspects-are-jewish-terrorists-and-state-must-treat-them-that-way/"
  ],
  "maariv": [
   "1393456",
@@ -11519,13 +11520,10 @@
   "https://www.haaretz.co.il/news/politics/2026-12-30/ty-article/000001a2-c81c-de77-a7e7-fabd9ae10000",
   "https://www.haaretz.co.il/news/politics/2026-12-30/ty-article/.highlight/000001a2-c839-d295-a7ef-def95ea50000",
   "https://www.haaretz.co.il/haaretzabroad/2026-12-30/ty-article-magazine/.premium/000001a2-c70e-dc56-a5ef-d73f30f40000",
-  "https://www.haaretz.co.il/news/world/2026-12-30/ty-article/.premium/000001a2-c7fa-dc65-a1ff-f7ffa16c0000"
+  "https://www.haaretz.co.il/news/world/2026-12-30/ty-article/.premium/000001a2-c7fa-dc65-a1ff-f7ffa16c0000",
+  "https://www.haaretz.co.il/sport/israel-soccer/2026-12-30/ty-article/000001a2-c882-de77-a7e7-fab391660000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/geopolitics/article/22086138",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22086143",
-  "https://www.israelhayom.co.il/news/law/article/22086242",
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/22085601",
   "https://www.israelhayom.co.il/tech/how-to/article/22085735",
   "https://www.israelhayom.co.il/forreal/localy/article/22085759",
   "https://www.israelhayom.co.il/news/defense/article/22085789",
@@ -14521,7 +14519,11 @@
   "https://www.israelhayom.co.il/news/local/article/22179542",
   "https://www.israelhayom.co.il/lifestyle/the-british-family/article/22179576",
   "https://www.israelhayom.co.il/news/politics/article/22179566",
-  "https://www.israelhayom.co.il/culture/music/article/22179549"
+  "https://www.israelhayom.co.il/culture/music/article/22179549",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22179694",
+  "https://www.israelhayom.co.il/news/defense/article/22179752",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22179718",
+  "https://www.israelhayom.co.il/culture/tv/article/22156093"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -24290,7 +24292,8 @@
   "https://www.wattan.net/ar/news/505634.html",
   "https://www.wattan.net/ar/news/505635.html",
   "https://www.wattan.net/ar/news/505636.html",
-  "https://www.wattan.net/ar/news/505637.html"
+  "https://www.wattan.net/ar/news/505637.html",
+  "https://www.wattan.net/ar/news/505638.html"
  ],
  "alquds": [
   "https://alquds.com/ar/community/5439",
@@ -30768,7 +30771,8 @@
   "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
   "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html",
   "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
-  "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html"
+  "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
+  "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -31156,8 +31160,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
