@@ -11460,9 +11460,6 @@
   "https://www.haaretz.co.il/news/world/america/2026-12-30/ty-article/.premium/000001a2-c739-dde9-adeb-d7b9250a0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22084520",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22084564",
-  "https://www.israelhayom.co.il/tech/tech-news/article/22084517",
   "https://www.israelhayom.co.il/news/politics/article/22084583",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22084648",
   "https://www.israelhayom.co.il/tech/animals/article/22084592",
@@ -14459,7 +14456,10 @@
   "https://www.israelhayom.co.il/business/consumers/article/22177022",
   "https://www.israelhayom.co.il/sport/offside/article/22177002",
   "https://www.israelhayom.co.il/culture/tv/article/22176518",
-  "https://www.israelhayom.co.il/health/article/22176954"
+  "https://www.israelhayom.co.il/health/article/22176954",
+  "https://www.israelhayom.co.il/mumlazim/article/22177204",
+  "https://www.israelhayom.co.il/lifestyle/article/22177214",
+  "https://www.israelhayom.co.il/news/crime/article/22177005"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16859,7 +16859,8 @@
   "1001569473",
   "1001569648",
   "1001569655",
-  "1001569646"
+  "1001569646",
+  "1001569544"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -18957,7 +18958,7 @@
   "https://www.calcalist.co.il/local_news/article/skown5ggmx",
   "https://www.calcalist.co.il/local_news/car/article/hjq6j5fm7e"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -24145,9 +24146,6 @@
   "https://www.wattan.net/ar/news/505615.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5434",
-  "https://alquds.com/ar/posts/529961",
-  "https://alquds.com/ar/posts/529964",
   "https://alquds.com/ar/posts/529965",
   "https://alquds.com/ar/posts/529966",
   "https://alquds.com/ar/posts/529967",
@@ -27144,10 +27142,12 @@
   "https://alquds.com/ar/posts/534505",
   "https://alquds.com/ar/posts/534506",
   "https://alquds.com/ar/posts/534507",
-  "https://alquds.com/ar/posts/534508"
+  "https://alquds.com/ar/posts/534508",
+  "https://alquds.com/ar/posts/534510",
+  "https://alquds.com/ar/posts/534515",
+  "https://alquds.com/ar/posts/534516"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797253699",
   "https://www.aljazeera.net/?t=1797253894",
   "https://www.aljazeera.net/?t=1797249891",
   "https://www.aljazeera.net/?t=1797247165",
@@ -30146,7 +30146,8 @@
   "https://www.aljazeera.net/?t=1798640893",
   "https://www.aljazeera.net/?t=1798638913",
   "https://www.aljazeera.net/?t=1798639449",
-  "https://www.aljazeera.net/?t=1798642188"
+  "https://www.aljazeera.net/?t=1798642188",
+  "https://www.aljazeera.net/?t=1798640161"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -30467,7 +30468,8 @@
   "https://www.iranintl.com/en/202612302264",
   "https://www.iranintl.com/en/202612300646",
   "https://www.iranintl.com/en/202612309543",
-  "https://www.iranintl.com/en/202612300501"
+  "https://www.iranintl.com/en/202612300501",
+  "https://www.iranintl.com/en/202612302572"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
