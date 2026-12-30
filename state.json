@@ -15463,7 +15463,8 @@
   "https://www.jpost.com/israel-news/article-919781",
   "https://www.jpost.com/israel-news/crime-in-israel/article-919786",
   "https://www.jpost.com/israel-news/article-919789",
-  "https://www.jpost.com/israel-news/article-919797"
+  "https://www.jpost.com/israel-news/article-919797",
+  "https://www.jpost.com/israel-news/article-919798"
  ],
  "globes": [
   "1001565252",
@@ -18802,7 +18803,11 @@
   "https://www.calcalist.co.il/local_news/article/bjmntigz7g",
   "https://www.calcalist.co.il/conferences/article/sk60duzfqe",
   "https://www.calcalist.co.il/conferences/article/jac6dlh1m",
-  "https://www.calcalist.co.il/conferences/article/r125h8zg7e"
+  "https://www.calcalist.co.il/conferences/article/r125h8zg7e",
+  "https://www.calcalist.co.il/conferences/article/hjcs118gf7e",
+  "https://www.calcalist.co.il/local_news/article/s1oxilzfqg",
+  "https://www.calcalist.co.il/conferences/article/bjzna8mm7x",
+  "https://www.calcalist.co.il/conferences/article/rra1iqi0o"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -23944,12 +23949,10 @@
   "https://www.wattan.net/ar/news/505586.html",
   "https://www.wattan.net/ar/news/505587.html",
   "https://www.wattan.net/ar/news/505588.html",
-  "https://www.wattan.net/ar/news/505589.html"
+  "https://www.wattan.net/ar/news/505589.html",
+  "https://www.wattan.net/ar/news/505590.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529840",
-  "https://alquds.com/ar/posts/529841",
-  "https://alquds.com/ar/posts/529842",
   "https://alquds.com/ar/posts/529843",
   "https://alquds.com/ar/posts/529844",
   "https://alquds.com/ar/posts/529845",
@@ -26946,7 +26949,10 @@
   "https://alquds.com/ar/posts/534391",
   "https://alquds.com/ar/posts/534392",
   "https://alquds.com/ar/posts/534393",
-  "https://alquds.com/ar/posts/534394"
+  "https://alquds.com/ar/posts/534394",
+  "https://alquds.com/ar/posts/534397",
+  "https://alquds.com/ar/posts/534398",
+  "https://alquds.com/ar/posts/534399"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797232959",
