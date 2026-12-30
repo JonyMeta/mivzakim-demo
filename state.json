@@ -11458,16 +11458,6 @@
   "https://www.haaretz.co.il/news/world/america/2026-12-30/ty-article/.premium/000001a2-c739-dde9-adeb-d7b9250a0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/22083697",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/21662631",
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22081162",
-  "https://www.israelhayom.co.il/tech/animals/article/22079661",
-  "https://www.israelhayom.co.il/food/restaurant-reviews/article/22054800",
-  "https://www.israelhayom.co.il/food/recipes/article/22078550",
-  "https://www.israelhayom.co.il/news/defense/article/22084441",
-  "https://www.israelhayom.co.il/sport/article/22084456",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22084458",
-  "https://www.israelhayom.co.il/news/local/article/22084512",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22084520",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22084564",
   "https://www.israelhayom.co.il/tech/tech-news/article/22084517",
@@ -14457,7 +14447,17 @@
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22176338",
   "https://www.israelhayom.co.il/business/consumers/article/22176638",
   "https://www.israelhayom.co.il/travel/aviation/article/22176748",
-  "https://www.israelhayom.co.il/food/new-products/article/22176304"
+  "https://www.israelhayom.co.il/food/new-products/article/22176304",
+  "https://www.israelhayom.co.il/news/crime/article/22176873",
+  "https://www.israelhayom.co.il/news/welfare/article/22176529",
+  "https://www.israelhayom.co.il/news/education/article/22176852",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22176891",
+  "https://www.israelhayom.co.il/news/defense/article/22176946",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22176613",
+  "https://www.israelhayom.co.il/business/consumers/article/22177022",
+  "https://www.israelhayom.co.il/sport/offside/article/22177002",
+  "https://www.israelhayom.co.il/culture/tv/article/22176518",
+  "https://www.israelhayom.co.il/health/article/22176954"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -18951,9 +18951,11 @@
   "https://www.calcalist.co.il/local_news/article/bkxc9kzgql",
   "https://www.calcalist.co.il/local_news/article/syprz9fmqe",
   "https://www.calcalist.co.il/market/article/skz2m9mf7l",
-  "https://www.calcalist.co.il/market/article/r1ckp9zfqx"
+  "https://www.calcalist.co.il/market/article/r1ckp9zfqx",
+  "https://www.calcalist.co.il/local_news/article/skown5ggmx",
+  "https://www.calcalist.co.il/local_news/car/article/hjq6j5fm7e"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -24138,7 +24140,6 @@
   "https://www.wattan.net/ar/news/505613.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529954",
   "https://alquds.com/ar/posts/529957",
   "https://alquds.com/ar/posts/529958",
   "https://alquds.com/ar/posts/529959",
@@ -27137,7 +27138,8 @@
   "https://alquds.com/ar/posts/534501",
   "https://alquds.com/ar/posts/534502",
   "https://alquds.com/ar/posts/534503",
-  "https://alquds.com/ar/posts/534504"
+  "https://alquds.com/ar/posts/534504",
+  "https://alquds.com/ar/community/5734"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796822408",
@@ -30801,7 +30803,8 @@
   "https://www.cnn.com/2026/12/28/world/video/hezbollah-supportersmourn-military-chief-killed-in-israeli-strike-digvid",
   "https://www.cnn.com/2026/12/29/business/cuba-economy-sanctions-iran-venezuela-china-analysis",
   "https://www.cnn.com/politics/video/ebof-leon-panetta-trump-cuba-iran-claims-us-forces-weaker",
-  "https://www.cnn.com/2026/12/30/us/video/us-cuba-trump-permission-defend-intldsk"
+  "https://www.cnn.com/2026/12/30/us/video/us-cuba-trump-permission-defend-intldsk",
+  "https://www.cnn.com/2026/12/30/middleeast/netanyahu-israel-prime-minister-residence-intl"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
