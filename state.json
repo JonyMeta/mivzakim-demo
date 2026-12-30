@@ -2776,7 +2776,8 @@
   "https://www.ynet.co.il/news/article/sylvrhmzxg",
   "https://www.ynet.co.il/news/article/skogdrfgqg",
   "https://www.ynet.co.il/news/article/rkwyorzgxe",
-  "https://www.ynet.co.il/news/article/rjemnlmmmg"
+  "https://www.ynet.co.il/news/article/rjemnlmmmg",
+  "https://www.ynet.co.il/news/article/rj005hizmxx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -11356,7 +11357,9 @@
   "https://www.haaretz.co.il/blogs/photoblog/2026-12-30/ty-article-magazine/000001a2-c1ca-df43-abe2-e3db64360000",
   "https://www.haaretz.co.il/gallery/galleryfriday/2026-12-30/ty-article-magazine/.highlight/000001a2-c1c4-db4d-abaf-fffd2c7c0000",
   "https://www.haaretz.co.il/nature/2026-12-30/ty-article/.premium/000001a2-c600-d3ed-adbb-d73067c30000",
-  "https://www.haaretz.co.il/news/world/america/2026-12-30/ty-article-magazine/.premium/000001a2-c64f-da91-afeb-eedfbd980000"
+  "https://www.haaretz.co.il/news/world/america/2026-12-30/ty-article-magazine/.premium/000001a2-c64f-da91-afeb-eedfbd980000",
+  "https://www.haaretz.co.il/news/politics/2026-12-30/ty-article/.premium/000001a2-c623-d1ea-adee-e7ffff520000",
+  "https://www.haaretz.co.il/sport/other/2026-12-30/ty-article-magazine/.premium/000001a2-bc02-dcd0-adbf-bc174e920000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/culture/radio/article/22082376",
@@ -20346,7 +20349,8 @@
   "2026-12-30 10:34 בן 14 נעצר בבני ברק בחשד לביצוע מעשים מגונים בקטינות בעיר",
   "2026-12-30 10:34 בן 14 מבני ברק נעצר בחשד כי ביצע מעשים מגונים בקטינות בכמה אירועים שונים בעיר",
   "2026-12-30 10:46 בעקבות תקלה טכנית: שיבושים קשים בתנועת הרכבות באזור תל אביב",
-  "2026-12-30 11:14 בגין \"פשעי טרור\": איחוד האמירויות הגישה כתב אישום נגד הטייס העומאני מטיסת פליי דובאי"
+  "2026-12-30 11:14 בגין \"פשעי טרור\": איחוד האמירויות הגישה כתב אישום נגד הטייס העומאני מטיסת פליי דובאי",
+  "2026-12-30 12:03 לאחר הדיווחים על מקרי סרטן בתלמידים בגליל ים: משרד הבריאות לא מצא צבר חריג של תחלואה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23916,10 +23920,6 @@
   "https://www.wattan.net/ar/news/505587.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529825",
-  "https://alquds.com/ar/posts/529826",
-  "https://alquds.com/ar/posts/529827",
-  "https://alquds.com/ar/posts/529828",
   "https://alquds.com/ar/posts/529830",
   "https://alquds.com/ar/posts/529831",
   "https://alquds.com/ar/posts/529832",
@@ -26915,7 +26915,11 @@
   "https://alquds.com/ar/posts/534367",
   "https://alquds.com/ar/posts/534369",
   "https://alquds.com/ar/posts/534372",
-  "https://alquds.com/ar/posts/534373"
+  "https://alquds.com/ar/posts/534373",
+  "https://alquds.com/ar/posts/534374",
+  "https://alquds.com/ar/posts/534375",
+  "https://alquds.com/ar/posts/534376",
+  "https://alquds.com/ar/posts/534377"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797229544",
@@ -30767,5 +30771,7 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
