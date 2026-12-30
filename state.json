@@ -2754,7 +2754,8 @@
   "https://www.ynet.co.il/news/article/rky4klzzmg",
   "https://www.ynet.co.il/news/article/h17kpggzqx",
   "https://www.ynet.co.il/news/article/rylp5zggmx",
-  "https://www.ynet.co.il/news/article/hkydwgzm7e"
+  "https://www.ynet.co.il/news/article/hkydwgzm7e",
+  "https://www.ynet.co.il/news/article/hyz6fgfzqg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -11280,9 +11281,6 @@
   "https://www.haaretz.co.il/blogs/photoblog/2026-12-30/ty-article-magazine/000001a2-bb07-df37-aff6-bbb7ea250000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/business/real-estate/article/22030381",
-  "https://www.israelhayom.co.il/news/law/article/22079582",
-  "https://www.israelhayom.co.il/travel/travel-abroad/article/22079364",
   "https://www.israelhayom.co.il/travel/travel-in-israel/article/22079558",
   "https://www.israelhayom.co.il/sport/sports-economics/article/22079474",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22079406",
@@ -14279,7 +14277,10 @@
   "https://www.israelhayom.co.il/health/article/22170628",
   "https://www.israelhayom.co.il/culture/tv/article/22165286",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22171993",
-  "https://www.israelhayom.co.il/forreal/15_minutes/article/22171982"
+  "https://www.israelhayom.co.il/forreal/15_minutes/article/22171982",
+  "https://www.israelhayom.co.il/food/recipes/article/22157959",
+  "https://www.israelhayom.co.il/food/recipes/article/22168403",
+  "https://www.israelhayom.co.il/news/local/article/22172098"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -30584,5 +30585,8 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
