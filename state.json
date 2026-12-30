@@ -4928,7 +4928,8 @@
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-denies-knowing-about-any-cuban-threat-to-the-us-or-briefing-trump-on-the-issue/",
   "https://www.timesofisrael.com/liveblog_entry/iran-accuses-israel-of-assassinating-its-reported-chemical-weapons-program-chief/",
   "https://www.timesofisrael.com/liveblog_entry/thousands-of-jewish-students-worldwide-compete-in-hebrew-language-olympiad/",
-  "https://www.timesofisrael.com/liveblog_entry/german-indian-austrian-foreign-ministers-due-in-jerusalem-in-january/"
+  "https://www.timesofisrael.com/liveblog_entry/german-indian-austrian-foreign-ministers-due-in-jerusalem-in-january/",
+  "https://www.timesofisrael.com/liveblog_entry/fuel-prices-in-israel-to-go-up-2-1-on-january-1/"
  ],
  "maariv": [
   "1393456",
@@ -18877,7 +18878,8 @@
   "https://www.calcalist.co.il/conferences/article/hjdohvgfxe",
   "https://www.calcalist.co.il/article/rjkpcdgzxx",
   "https://www.calcalist.co.il/conferences/article/hyps100gmml",
-  "https://www.calcalist.co.il/market/article/hkzstsfz7e"
+  "https://www.calcalist.co.il/market/article/hkzstsfz7e",
+  "https://www.calcalist.co.il/local_news/article/sj000mogzxe"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -24038,7 +24040,6 @@
   "https://www.wattan.net/ar/news/505602.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529873",
   "https://alquds.com/ar/posts/529874",
   "https://alquds.com/ar/posts/529877",
   "https://alquds.com/ar/posts/529878",
@@ -27037,7 +27038,8 @@
   "https://alquds.com/ar/posts/534428",
   "https://alquds.com/ar/posts/534430",
   "https://alquds.com/ar/posts/534431",
-  "https://alquds.com/ar/posts/534432"
+  "https://alquds.com/ar/posts/534432",
+  "https://alquds.com/ar/posts/534433"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797238049",
@@ -30896,5 +30898,7 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
