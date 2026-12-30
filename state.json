@@ -11316,15 +11316,6 @@
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-30/ty-article/000001a2-c5df-da91-afeb-eddfd0a50000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/magazine/shishabat/article/22080317",
-  "https://www.israelhayom.co.il/news/politics/article/22080487",
-  "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22079626",
-  "https://www.israelhayom.co.il/culture/tv/article/22079117",
-  "https://www.israelhayom.co.il/news/law/article/22080610",
-  "https://www.israelhayom.co.il/forreal/localy/article/22080664",
-  "https://www.israelhayom.co.il/food/recipes/article/22078332",
-  "https://www.israelhayom.co.il/forreal/localy/article/22080662",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22080787",
   "https://www.israelhayom.co.il/lifestyle/design/article/22080821",
   "https://www.israelhayom.co.il/news/politics/article/22080594",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22080615",
@@ -14315,7 +14306,16 @@
   "https://www.israelhayom.co.il/news/world-news/europe/article/22172690",
   "https://www.israelhayom.co.il/culture/tv/article/22172647",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22172695",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22165419"
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22165419",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22172223",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22172838",
+  "https://www.israelhayom.co.il/maariv-lanoar/teen-magazine/article/22172983",
+  "https://www.israelhayom.co.il/news/crime/article/22173010",
+  "https://www.israelhayom.co.il/news/defense/article/22172958",
+  "https://www.israelhayom.co.il/news/politics/article/22172811",
+  "https://www.israelhayom.co.il/sport/sports-economics/article/22172985",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22173068",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22172981"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -18712,7 +18712,8 @@
   "https://www.calcalist.co.il/local_news/article/bkw6xvmfmg",
   "https://www.calcalist.co.il/article/hy2if4mg7x",
   "https://www.calcalistech.com/ctechnews/article/rk11t84zfmg",
-  "https://www.calcalist.co.il/world_news/article/b11w0gzfqg"
+  "https://www.calcalist.co.il/world_news/article/b11w0gzfqg",
+  "https://www.calcalist.co.il/calcalistech/article/rksl84mzxl"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -20269,7 +20270,8 @@
   "2026-12-30 08:34 שר התרבות והספורט נגד האלימות של אוהדי בית\"ר: מחליא ומסוכן, לא נותיר את ההסתה ללא תגובה",
   "2026-12-30 08:34 שר התרבות והספורט קריב נגד הגזענות בטדי: \"מחליא ומסוכן, לא נותיר את ההסתה ללא תגובה\"",
   "2026-12-30 09:31 סמוטריץ' נגד המשטרה: אם היא לא תתפוס את המתפרעים בהפגנות, סימן שהיא רוצה שזה יקרה",
-  "2026-12-30 09:45 25 שנים אחרי: נעצר חשוד נוסף ברצח מוטי כהן בשטחי יהודה ושומרון"
+  "2026-12-30 09:45 25 שנים אחרי: נעצר חשוד נוסף ברצח מוטי כהן בשטחי יהודה ושומרון",
+  "2026-12-30 09:45 25 שנה אחרי: נעצר חשוד נוסף במעורבות ברצח מוטי כהן"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23827,9 +23829,6 @@
   "https://www.wattan.net/ar/news/505581.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529781",
-  "https://alquds.com/ar/posts/529782",
-  "https://alquds.com/ar/posts/529786",
   "https://alquds.com/ar/posts/529790",
   "https://alquds.com/ar/posts/529791",
   "https://alquds.com/ar/posts/529792",
@@ -26826,7 +26825,10 @@
   "https://alquds.com/ar/community/5724",
   "https://alquds.com/ar/community/5723",
   "https://alquds.com/ar/posts/534318",
-  "https://alquds.com/ar/posts/534319"
+  "https://alquds.com/ar/posts/534319",
+  "https://alquds.com/ar/posts/534321",
+  "https://alquds.com/ar/posts/534322",
+  "https://alquds.com/ar/posts/534323"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797196553",
