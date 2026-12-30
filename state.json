@@ -7242,7 +7242,8 @@
   "1404087",
   "1404099",
   "1404104",
-  "1404110"
+  "1404110",
+  "1404114"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -19072,7 +19073,7 @@
   "https://www.calcalist.co.il/market/article/s1sfuczmxx",
   "https://www.calcalistech.com/ctechnews/article/i4s4zxurm"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -22078,7 +22079,8 @@
   "https://www.sadanews.ps/news/366375.html",
   "https://www.sadanews.ps/business/366379.html",
   "https://www.sadanews.ps/news/366383.html",
-  "https://www.sadanews.ps/news/366387.html"
+  "https://www.sadanews.ps/news/366387.html",
+  "https://www.sadanews.ps/news/366391.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -24298,12 +24300,11 @@
   "https://www.wattan.net/ar/news/505635.html",
   "https://www.wattan.net/ar/news/505636.html",
   "https://www.wattan.net/ar/news/505637.html",
-  "https://www.wattan.net/ar/news/505638.html"
+  "https://www.wattan.net/ar/news/505638.html",
+  "https://www.wattan.net/ar/news/505639.html",
+  "https://www.wattan.net/ar/news/505640.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530071",
-  "https://alquds.com/ar/posts/530072",
-  "https://alquds.com/ar/posts/530073",
   "https://alquds.com/ar/posts/530077",
   "https://alquds.com/ar/posts/530078",
   "https://alquds.com/ar/posts/530081",
@@ -27300,7 +27301,10 @@
   "https://alquds.com/ar/posts/534605",
   "https://alquds.com/ar/posts/534607",
   "https://alquds.com/ar/posts/534610",
-  "https://alquds.com/ar/posts/534611"
+  "https://alquds.com/ar/posts/534611",
+  "https://alquds.com/ar/posts/534612",
+  "https://alquds.com/ar/posts/534613",
+  "https://alquds.com/ar/posts/534614"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797260507",
