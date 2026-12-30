@@ -2756,7 +2756,9 @@
   "https://www.ynet.co.il/news/article/rylp5zggmx",
   "https://www.ynet.co.il/news/article/hkydwgzm7e",
   "https://www.ynet.co.il/news/article/hyz6fgfzqg",
-  "https://www.ynet.co.il/news/article/syi6hfzfxg"
+  "https://www.ynet.co.il/news/article/syi6hfzfxg",
+  "https://www.ynet.co.il/news/article/hk3qwzmgqg",
+  "https://www.ynet.co.il/news/article/r111cvzgmqx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -18669,7 +18671,7 @@
   "https://www.calcalist.co.il/market/article/gyeu3chai",
   "https://www.calcalist.co.il/local_news/article/by2mlzfm7e"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -20217,7 +20219,8 @@
   "2026-12-30 02:37 שלושה לכודים בתאונת דרכים קשה בצומת יד מרדכי, כוחות כיבוי והצלה פועלים לחילוצם",
   "2026-12-30 02:55 התאונה ביד מרדכי: גבר כבן 60 ונער כבן 16 נהרגו, בן 64 ובן 26 פונו במצב קשה ובינוני",
   "2026-12-30 05:04 חברת התעופה איבריה תחדש את הטיסות הישירות לישראל החל מחודש ינואר",
-  "2026-12-30 07:22 צה\"ל הזהיר את לבנון מרמטכ\"ל חיזבאללה לפני שחוסל: \"הוא יביא עליכם חורבן\""
+  "2026-12-30 07:22 צה\"ל הזהיר את לבנון מרמטכ\"ל חיזבאללה לפני שחוסל: \"הוא יביא עליכם חורבן\"",
+  "2026-12-30 07:35 דני אבדיה קבע שיא עונתי עם 34 נקודות, פורטלנד ניצחה את ברוקלין ב-NBA"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23741,10 +23744,10 @@
   "https://www.wattan.net/ar/news/505563.html",
   "https://www.wattan.net/ar/news/505564.html",
   "https://www.wattan.net/ar/news/505565.html",
-  "https://www.wattan.net/ar/news/505566.html"
+  "https://www.wattan.net/ar/news/505566.html",
+  "https://www.wattan.net/ar/news/505567.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529730",
   "https://alquds.com/ar/posts/529739",
   "https://alquds.com/ar/posts/529740",
   "https://alquds.com/ar/posts/529741",
@@ -26743,10 +26746,10 @@
   "https://alquds.com/ar/posts/534264",
   "https://alquds.com/ar/posts/534266",
   "https://alquds.com/ar/community/5720",
-  "https://alquds.com/ar/posts/534267"
+  "https://alquds.com/ar/posts/534267",
+  "https://alquds.com/ar/posts/534270"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797203983",
   "https://www.aljazeera.net/?t=1797204101",
   "https://www.aljazeera.net/?t=1797206827",
   "https://www.aljazeera.net/?t=1797214346",
@@ -29745,7 +29748,8 @@
   "https://www.aljazeera.net/?t=1798497431",
   "https://www.aljazeera.net/?t=1798577247",
   "https://www.aljazeera.net/?t=1798580103",
-  "https://www.aljazeera.net/?t=1798606334"
+  "https://www.aljazeera.net/?t=1798606334",
+  "https://www.aljazeera.net/?t=1797946953"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
