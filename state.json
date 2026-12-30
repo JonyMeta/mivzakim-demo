@@ -4930,7 +4930,8 @@
   "https://www.timesofisrael.com/liveblog_entry/iran-accuses-israel-of-assassinating-its-reported-chemical-weapons-program-chief/",
   "https://www.timesofisrael.com/liveblog_entry/thousands-of-jewish-students-worldwide-compete-in-hebrew-language-olympiad/",
   "https://www.timesofisrael.com/liveblog_entry/german-indian-austrian-foreign-ministers-due-in-jerusalem-in-january/",
-  "https://www.timesofisrael.com/liveblog_entry/fuel-prices-in-israel-to-go-up-2-1-on-january-1/"
+  "https://www.timesofisrael.com/liveblog_entry/fuel-prices-in-israel-to-go-up-2-1-on-january-1/",
+  "https://www.timesofisrael.com/liveblog_entry/greek-pm-slams-trial-in-israeli-made-spyware-scandal-claims-classified-docs-passed-around-like-leaflets/"
  ],
  "maariv": [
   "1393456",
@@ -16800,7 +16801,8 @@
   "1001569417",
   "1001569636",
   "1001569637",
-  "1001569639"
+  "1001569639",
+  "1001569622"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -18883,7 +18885,8 @@
   "https://www.calcalist.co.il/market/article/hkzstsfz7e",
   "https://www.calcalist.co.il/local_news/article/sj000mogzxe",
   "https://www.calcalist.co.il/world_news/article/hj0zvofmxl",
-  "https://www.calcalist.co.il/real-estate/article/hyoer00gzxl"
+  "https://www.calcalist.co.il/real-estate/article/hyoer00gzxl",
+  "https://www.calcalist.co.il/conferences/article/h1csj00zzql"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -24046,9 +24049,6 @@
   "https://www.wattan.net/ar/news/505604.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529874",
-  "https://alquds.com/ar/posts/529877",
-  "https://alquds.com/ar/posts/529878",
   "https://alquds.com/ar/posts/529881",
   "https://alquds.com/ar/posts/529882",
   "https://alquds.com/ar/community/5425",
@@ -27045,7 +27045,10 @@
   "https://alquds.com/ar/posts/534430",
   "https://alquds.com/ar/posts/534431",
   "https://alquds.com/ar/posts/534432",
-  "https://alquds.com/ar/posts/534433"
+  "https://alquds.com/ar/posts/534433",
+  "https://alquds.com/ar/posts/534435",
+  "https://alquds.com/ar/posts/534437",
+  "https://alquds.com/ar/posts/534438"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797224728",
