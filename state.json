@@ -7198,7 +7198,9 @@
   "1404015",
   "1404016",
   "1404023",
-  "1404029"
+  "1404029",
+  "1404034",
+  "1404035"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -20536,7 +20538,8 @@
   "2026-12-30 15:57 חברי כנסת מהרשימה המשותפת פנו לפיפ\"א בעקבות אירועי הגזענות בטדי",
   "2026-12-30 16:32 דיווחים ראשוניים על תקיפת כטב\"ם בעיר טריפולי שבעומק לבנון",
   "2026-12-30 16:32 חיל האויר תקף אוטובוס שהעביר אמצעי לחימה בטריפולי שבעומק לבנון",
-  "2026-12-30 16:54 על האוטובוס שהותקף בלבנון - לוחית רישוי סורית"
+  "2026-12-30 16:54 על האוטובוס שהותקף בלבנון - לוחית רישוי סורית",
+  "2026-12-30 16:54 על האוטובוס שהותקף בלבנון הייתה לוחית רישוי סורית"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -24138,12 +24141,10 @@
   "https://www.wattan.net/ar/news/505608.html",
   "https://www.wattan.net/ar/news/505611.html",
   "https://www.wattan.net/ar/news/505612.html",
-  "https://www.wattan.net/ar/news/505613.html"
+  "https://www.wattan.net/ar/news/505613.html",
+  "https://www.wattan.net/ar/news/505615.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529958",
-  "https://alquds.com/ar/posts/529959",
-  "https://alquds.com/ar/posts/529960",
   "https://alquds.com/ar/community/5434",
   "https://alquds.com/ar/posts/529961",
   "https://alquds.com/ar/posts/529964",
@@ -27140,13 +27141,12 @@
   "https://alquds.com/ar/posts/534503",
   "https://alquds.com/ar/posts/534504",
   "https://alquds.com/ar/community/5734",
-  "https://alquds.com/ar/posts/534505"
+  "https://alquds.com/ar/posts/534505",
+  "https://alquds.com/ar/posts/534506",
+  "https://alquds.com/ar/posts/534507",
+  "https://alquds.com/ar/posts/534508"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796822408",
-  "https://www.aljazeera.net/?t=1797250347",
-  "https://www.aljazeera.net/?t=1797245895",
-  "https://www.aljazeera.net/?t=1797249320",
   "https://www.aljazeera.net/?t=1797253699",
   "https://www.aljazeera.net/?t=1797253894",
   "https://www.aljazeera.net/?t=1797249891",
@@ -30142,7 +30142,11 @@
   "https://www.aljazeera.net/?p=10335817",
   "https://www.aljazeera.net/?t=1798624801",
   "https://www.aljazeera.net/?t=1798618639",
-  "https://www.aljazeera.net/?t=1798466797"
+  "https://www.aljazeera.net/?t=1798466797",
+  "https://www.aljazeera.net/?t=1798640893",
+  "https://www.aljazeera.net/?t=1798638913",
+  "https://www.aljazeera.net/?t=1798639449",
+  "https://www.aljazeera.net/?t=1798642188"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -31001,7 +31005,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
