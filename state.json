@@ -18652,9 +18652,10 @@
   "https://www.calcalist.co.il/shopping/article/bk4sk00wmqg",
   "https://www.calcalist.co.il/local_news/article/bjcgjuwg7x",
   "https://www.calcalist.co.il/local_news/article/bk3l11uwgmx",
-  "https://www.calcalist.co.il/local_news/article/hydc3v11zql"
+  "https://www.calcalist.co.il/local_news/article/hydc3v11zql",
+  "https://www.calcalist.co.il/style/article/hkzz11dbmmg"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
