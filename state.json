@@ -18955,7 +18955,7 @@
   "https://www.calcalist.co.il/local_news/article/skown5ggmx",
   "https://www.calcalist.co.il/local_news/car/article/hjq6j5fm7e"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -21940,7 +21940,8 @@
   "https://www.sadanews.ps/news/366323.html",
   "https://www.sadanews.ps/articles/366327.html",
   "https://www.sadanews.ps/business/366331.html",
-  "https://www.sadanews.ps/news/366342.html"
+  "https://www.sadanews.ps/news/366342.html",
+  "https://www.sadanews.ps/news/366353.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -24140,7 +24141,6 @@
   "https://www.wattan.net/ar/news/505613.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529957",
   "https://alquds.com/ar/posts/529958",
   "https://alquds.com/ar/posts/529959",
   "https://alquds.com/ar/posts/529960",
@@ -27139,7 +27139,8 @@
   "https://alquds.com/ar/posts/534502",
   "https://alquds.com/ar/posts/534503",
   "https://alquds.com/ar/posts/534504",
-  "https://alquds.com/ar/community/5734"
+  "https://alquds.com/ar/community/5734",
+  "https://alquds.com/ar/posts/534505"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796822408",
@@ -31000,5 +31001,7 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
