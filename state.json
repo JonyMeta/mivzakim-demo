@@ -2781,7 +2781,8 @@
   "https://www.ynet.co.il/news/article/hjnffigg7e",
   "https://www.ynet.co.il/news/article/hypayifgxe",
   "https://www.ynet.co.il/news/article/skrptigzxx",
-  "https://www.ynet.co.il/news/article/bkr9fpfmme"
+  "https://www.ynet.co.il/news/article/bkr9fpfmme",
+  "https://www.ynet.co.il/news/article/hkh0xdgzxe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -18818,7 +18819,9 @@
   "https://www.calcalist.co.il/conferences/article/hk5fgpggxl",
   "https://www.calcalist.co.il/conferences/article/hjn2ypwfqe",
   "https://www.calcalist.co.il/conferences/article/skwvipzgml",
-  "https://www.calcalist.co.il/conferences/article/rjmfdv11fml"
+  "https://www.calcalist.co.il/conferences/article/rjmfdv11fml",
+  "https://www.calcalist.co.il/article/bykngdmzqg",
+  "https://www.calcalist.co.il/conferences/article/hyqzbvmfmx"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -30819,5 +30822,8 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
