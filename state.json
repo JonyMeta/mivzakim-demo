@@ -2789,7 +2789,8 @@
   "https://www.ynet.co.il/news/article/ryiatwfmmg",
   "https://www.ynet.co.il/news/article/h10pivzz7g",
   "https://www.ynet.co.il/news/article/skkozdfgqe",
-  "https://www.ynet.co.il/news/article/sknvi00fz7x"
+  "https://www.ynet.co.il/news/article/sknvi00fz7x",
+  "https://www.ynet.co.il/news/article/s1r1ydmmmx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -11411,9 +11412,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-30/ty-article/000001a2-c64a-dc82-a3e7-ff7bc2020000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/weather/article/22083899",
-  "https://www.israelhayom.co.il/news/local/article/22084075",
-  "https://www.israelhayom.co.il/horoscopes/aries/article/22039946",
   "https://www.israelhayom.co.il/horoscopes/taurus/article/22039948",
   "https://www.israelhayom.co.il/horoscopes/gemini/article/22039950",
   "https://www.israelhayom.co.il/horoscopes/cancer/article/22039951",
@@ -14410,7 +14408,10 @@
   "https://www.israelhayom.co.il/news/politics/article/22175387",
   "https://www.israelhayom.co.il/you-may-find-interesting/article/22175501",
   "https://www.israelhayom.co.il/culture/music/article/22175535",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22175708"
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22175708",
+  "https://www.israelhayom.co.il/business/real-estate/article/22175738",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22175697",
+  "https://www.israelhayom.co.il/lifestyle/design/article/22175134"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -20452,7 +20453,8 @@
   "2026-12-30 13:07 החל מ-1 בינואר: מחיריהן של כ-1,500 תרופות מרשם יוזלו",
   "2026-12-30 13:20 ממחר בחצות: מחיר הדלק יעלה ב-16 אגורות לליטר",
   "2026-12-30 13:51 איראן מאשימה: ישראל אחראית לחיסול המדען בפיצוץ הרכב בשבוע שעבר",
-  "2026-12-30 14:09 שר החקלאות אלעזר שטרן יתפטר מהכנסת במסגרת החוק הנורווגי"
+  "2026-12-30 14:09 שר החקלאות אלעזר שטרן יתפטר מהכנסת במסגרת החוק הנורווגי",
+  "2026-12-30 14:09 שר החקלאות אלעזר שטרן יתפטר מהכנסת במסגרת החוק הנורווגי; ליאן פולק-דוד תושבע במקומו"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -24037,7 +24039,8 @@
   "https://www.wattan.net/ar/news/505599.html",
   "https://www.wattan.net/ar/news/505600.html",
   "https://www.wattan.net/ar/news/505601.html",
-  "https://www.wattan.net/ar/news/505602.html"
+  "https://www.wattan.net/ar/news/505602.html",
+  "https://www.wattan.net/ar/news/505604.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/529874",
@@ -30899,6 +30902,6 @@
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Calcalist: no pude leer la fuente": 1
  }
 }
