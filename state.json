@@ -2797,7 +2797,8 @@
   "https://www.ynet.co.il/news/article/sycwpymg7x",
   "https://www.ynet.co.il/news/article/bktbcfzzxe",
   "https://www.ynet.co.il/news/article/h11wotzmql",
-  "https://www.ynet.co.il/news/article/h1sxe5fgmx"
+  "https://www.ynet.co.il/news/article/h1sxe5fgmx",
+  "https://www.ynet.co.il/news/article/hjqz7qfzmx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -16836,7 +16837,8 @@
   "1001569645",
   "1001569473",
   "1001569648",
-  "1001569655"
+  "1001569655",
+  "1001569646"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -18926,9 +18928,12 @@
   "https://www.calcalist.co.il/local_news/article/ryfhyoffqg",
   "https://www.calcalist.co.il/local_news/article/bkcu5dzfxl",
   "https://www.calcalist.co.il/local_news/article/hjvuvifg7l",
-  "https://www.calcalist.co.il/local_news/article/r19esfgzmx"
+  "https://www.calcalist.co.il/local_news/article/r19esfgzmx",
+  "https://www.calcalist.co.il/local_news/article/bkxc9kzgql",
+  "https://www.calcalist.co.il/local_news/article/syprz9fmqe",
+  "https://www.calcalist.co.il/market/article/skz2m9mf7l"
  ],
- "_model": "gemini-3.1-flash-lite-preview",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -24109,7 +24114,6 @@
   "https://www.wattan.net/ar/news/505613.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529903",
   "https://alquds.com/ar/posts/529908",
   "https://alquds.com/ar/posts/529910",
   "https://alquds.com/ar/posts/529913",
@@ -27108,7 +27112,8 @@
   "https://alquds.com/ar/posts/534466",
   "https://alquds.com/ar/posts/534467",
   "https://alquds.com/ar/posts/534468",
-  "https://alquds.com/ar/posts/534469"
+  "https://alquds.com/ar/posts/534469",
+  "https://alquds.com/ar/posts/534471"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797235527",
@@ -30968,7 +30973,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
