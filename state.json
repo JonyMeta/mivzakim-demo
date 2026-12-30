@@ -4964,7 +4964,8 @@
   "https://www.timesofisrael.com/liveblog_entry/yemens-houthis-claim-to-have-attacked-four-sites-across-saudi-arabia/",
   "https://www.timesofisrael.com/liveblog_entry/ron-lauder-to-step-down-as-president-of-world-jewish-congress-after-two-decades/",
   "https://www.timesofisrael.com/liveblog_entry/us-says-it-is-tracking-israeli-detention-of-palestinian-american-hatem-mohtaseb/",
-  "https://www.timesofisrael.com/liveblog_entry/eisenkot-vows-new-national-security-concept-in-140-days-notes-war-goals-still-unattained/"
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-vows-new-national-security-concept-in-140-days-notes-war-goals-still-unattained/",
+  "https://www.timesofisrael.com/liveblog_entry/2-reported-killed-in-israeli-airstrike-in-central-gaza/"
  ],
  "maariv": [
   "1393456",
@@ -16898,7 +16899,8 @@
   "1001569667",
   "1001569728",
   "1001569726",
-  "1001569729"
+  "1001569729",
+  "1001569674"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -19003,7 +19005,7 @@
   "https://www.calcalist.co.il/local_news/article/ryrpk2zfxe",
   "https://www.calcalist.co.il/conferences/article/r1ovungzxg"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -21998,7 +22000,8 @@
   "https://www.sadanews.ps/news/366342.html",
   "https://www.sadanews.ps/news/366353.html",
   "https://www.sadanews.ps/articles/366364.html",
-  "https://www.sadanews.ps/news/366375.html"
+  "https://www.sadanews.ps/news/366375.html",
+  "https://www.sadanews.ps/business/366379.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -27211,7 +27214,6 @@
   "https://alquds.com/ar/posts/534560"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797257895",
   "https://www.aljazeera.net/?t=1797261913",
   "https://www.aljazeera.net/?t=1797250293",
   "https://www.aljazeera.net/?t=1797260556",
@@ -30210,7 +30212,8 @@
   "https://www.aljazeera.net/?t=1798625626",
   "https://www.aljazeera.net/?t=1798647625",
   "https://www.aljazeera.net/?t=1798648607",
-  "https://www.aljazeera.net/?t=1798630419"
+  "https://www.aljazeera.net/?t=1798630419",
+  "https://www.aljazeera.net/?t=1798628388"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
