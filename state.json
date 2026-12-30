@@ -7123,7 +7123,8 @@
   "1403883",
   "1403884",
   "1403885",
-  "1403886"
+  "1403886",
+  "1403894"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11337,7 +11338,9 @@
   "https://www.haaretz.co.il/news/politi/2026-12-30/ty-article/000001a2-c5f5-d02c-affb-eff73aab0000",
   "https://www.haaretz.co.il/gallery/art/artreview/2026-12-30/ty-article-magazine/.premium/000001a2-c0ba-d115-a9ff-dfba336f0000",
   "https://www.haaretz.co.il/gallery/cinema/2026-12-30/ty-article-magazine/.premium/000001a2-c205-de37-a5b6-c79f16580000",
-  "https://www.haaretz.co.il/sport/israel-soccer/2026-12-30/ty-article/000001a2-c621-d1ea-adee-e7fd014c0000"
+  "https://www.haaretz.co.il/sport/israel-soccer/2026-12-30/ty-article/000001a2-c621-d1ea-adee-e7fd014c0000",
+  "https://www.haaretz.co.il/opinions/2026-12-30/ty-article-opinion/.premium/000001a2-c5b0-da8c-a9e3-dffe90de0000",
+  "https://www.haaretz.co.il/news/world/america/2026-12-30/ty-article-magazine/.premium/000001a2-c617-d347-a7a3-c7970b770000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/culture/music/article/22081414",
@@ -15429,7 +15432,8 @@
   "https://www.jpost.com/israel-news/article-919769",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919770",
   "https://www.jpost.com/israel-news/article-919773",
-  "https://www.jpost.com/israel-news/article-919779"
+  "https://www.jpost.com/israel-news/article-919779",
+  "https://www.jpost.com/israel-news/article-919781"
  ],
  "globes": [
   "1001565252",
@@ -23873,12 +23877,10 @@
   "https://www.wattan.net/ar/news/505582.html",
   "https://www.wattan.net/ar/news/505583.html",
   "https://www.wattan.net/ar/news/505584.html",
-  "https://www.wattan.net/ar/news/505585.html"
+  "https://www.wattan.net/ar/news/505585.html",
+  "https://www.wattan.net/ar/news/505586.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529810",
-  "https://alquds.com/ar/posts/529811",
-  "https://alquds.com/ar/posts/529812",
   "https://alquds.com/ar/posts/529814",
   "https://alquds.com/ar/posts/529816",
   "https://alquds.com/ar/posts/529818",
@@ -26875,7 +26877,10 @@
   "https://alquds.com/ar/posts/534337",
   "https://alquds.com/ar/posts/534338",
   "https://alquds.com/ar/posts/534339",
-  "https://alquds.com/ar/posts/534342"
+  "https://alquds.com/ar/posts/534342",
+  "https://alquds.com/ar/posts/534345",
+  "https://alquds.com/ar/posts/534346",
+  "https://alquds.com/ar/posts/534347"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797227863",
@@ -30191,7 +30196,8 @@
   "https://www.iranintl.com/en/202612291644",
   "https://www.iranintl.com/en/202612309680",
   "https://www.iranintl.com/en/202612305108",
-  "https://www.iranintl.com/en/202612307931"
+  "https://www.iranintl.com/en/202612307931",
+  "https://www.iranintl.com/en/202612300126"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
