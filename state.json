@@ -21623,7 +21623,10 @@
   "https://www.sadanews.ps/news/366169.html",
   "https://www.sadanews.ps/news/366173.html",
   "https://www.sadanews.ps/news/366177.html",
-  "https://www.sadanews.ps/news/366181.html"
+  "https://www.sadanews.ps/news/366181.html",
+  "https://www.sadanews.ps/news/366185.html",
+  "https://www.sadanews.ps/news/366189.html",
+  "https://www.sadanews.ps/news/366193.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -23796,14 +23799,6 @@
   "https://www.wattan.net/ar/news/505575.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529766",
-  "https://alquds.com/ar/posts/529767",
-  "https://alquds.com/ar/posts/529768",
-  "https://alquds.com/ar/posts/529769",
-  "https://alquds.com/ar/community/5414",
-  "https://alquds.com/ar/community/5415",
-  "https://alquds.com/ar/community/5416",
-  "https://alquds.com/ar/community/5417",
   "https://alquds.com/ar/community/5418",
   "https://alquds.com/ar/posts/529771",
   "https://alquds.com/ar/posts/529772",
@@ -26795,7 +26790,15 @@
   "https://alquds.com/ar/posts/534292",
   "https://alquds.com/ar/posts/534293",
   "https://alquds.com/ar/posts/534294",
-  "https://alquds.com/ar/posts/534295"
+  "https://alquds.com/ar/posts/534295",
+  "https://alquds.com/ar/posts/534296",
+  "https://alquds.com/ar/posts/534297",
+  "https://alquds.com/ar/posts/534298",
+  "https://alquds.com/ar/posts/534299",
+  "https://alquds.com/ar/posts/534300",
+  "https://alquds.com/ar/posts/534301",
+  "https://alquds.com/ar/posts/534302",
+  "https://alquds.com/ar/posts/534304"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797147712",
@@ -30642,5 +30645,7 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
