@@ -2784,7 +2784,8 @@
   "https://www.ynet.co.il/news/article/bkr9fpfmme",
   "https://www.ynet.co.il/news/article/hkh0xdgzxe",
   "https://www.ynet.co.il/news/article/rybewwmzqg",
-  "https://www.ynet.co.il/news/article/bkzyuwmmmg"
+  "https://www.ynet.co.il/news/article/bkzyuwmmmg",
+  "https://www.ynet.co.il/news/article/s13eypzgqe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4918,7 +4919,8 @@
   "https://www.timesofisrael.com/liveblog_entry/us-treasury-secretary-boasts-about-working-with-thailand-to-strand-vacationing-irgc-members/",
   "https://www.timesofisrael.com/liveblog_entry/agriculture-minister-elazar-stern-said-to-resign-from-knesset-making-way-for-ex-nsc-member/",
   "https://www.timesofisrael.com/liveblog_entry/addressing-concerns-health-ministry-review-finds-no-excess-of-pediatric-cancer-cases-in-herzliya/",
-  "https://www.timesofisrael.com/liveblog_entry/2-settler-teens-arrested-over-saturday-rioting-in-bat-ayin/"
+  "https://www.timesofisrael.com/liveblog_entry/2-settler-teens-arrested-over-saturday-rioting-in-bat-ayin/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-denies-report-hes-agreed-to-withdraw-from-syrian-territory-says-hes-open-to-talks-with-damascus/"
  ],
  "maariv": [
   "1393456",
@@ -7150,7 +7152,8 @@
   "1403924",
   "1403931",
   "1403946",
-  "1403953"
+  "1403953",
+  "1403954"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -18835,7 +18838,8 @@
   "https://www.calcalist.co.il/conferences/article/skwvipzgml",
   "https://www.calcalist.co.il/conferences/article/rjmfdv11fml",
   "https://www.calcalist.co.il/article/bykngdmzqg",
-  "https://www.calcalist.co.il/conferences/article/hyqzbvmfmx"
+  "https://www.calcalist.co.il/conferences/article/hyqzbvmfmx",
+  "https://www.calcalist.co.il/local_news/article/sjvcupmg7l"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -20405,7 +20409,8 @@
   "2026-12-30 12:03 לאחר הדיווחים על מקרי סרטן בתלמידים בגליל ים: משרד הבריאות לא מצא צבר חריג של תחלואה",
   "2026-12-30 12:03 אחרי הדיווחים על מקרי סרטן בגליל ים – משרד הבריאות: אין צבר תחלואה חריג בשכונה",
   "2026-12-30 12:35 לשכת איזנקוט: \"לא התקיים שיח לגבי פריסת הכוחות והסידורים הביטחוניים בגבול סוריה\"",
-  "2026-12-30 13:07 החל מ-1 בינואר: מחיריהן של כ-1,500 תרופות מרשם יוזלו"
+  "2026-12-30 13:07 החל מ-1 בינואר: מחיריהן של כ-1,500 תרופות מרשם יוזלו",
+  "2026-12-30 13:20 ממחר בחצות: מחיר הדלק יעלה ב-16 אגורות לליטר"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23984,8 +23989,6 @@
   "https://www.wattan.net/ar/news/505591.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529847",
-  "https://alquds.com/ar/community/5421",
   "https://alquds.com/ar/posts/529848",
   "https://alquds.com/ar/posts/529849",
   "https://alquds.com/ar/posts/529850",
@@ -26983,7 +26986,9 @@
   "https://alquds.com/ar/posts/534403",
   "https://alquds.com/ar/posts/534404",
   "https://alquds.com/ar/posts/534405",
-  "https://alquds.com/ar/posts/534406"
+  "https://alquds.com/ar/posts/534406",
+  "https://alquds.com/ar/posts/534408",
+  "https://alquds.com/ar/posts/534409"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797233846",
@@ -30837,7 +30842,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
