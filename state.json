@@ -11343,18 +11343,10 @@
   "https://www.haaretz.co.il/gallery/cinema/2026-12-30/ty-article-magazine/.premium/000001a2-c205-de37-a5b6-c79f16580000",
   "https://www.haaretz.co.il/sport/israel-soccer/2026-12-30/ty-article/000001a2-c621-d1ea-adee-e7fd014c0000",
   "https://www.haaretz.co.il/opinions/2026-12-30/ty-article-opinion/.premium/000001a2-c5b0-da8c-a9e3-dffe90de0000",
-  "https://www.haaretz.co.il/news/world/america/2026-12-30/ty-article-magazine/.premium/000001a2-c617-d347-a7a3-c7970b770000"
+  "https://www.haaretz.co.il/news/world/america/2026-12-30/ty-article-magazine/.premium/000001a2-c617-d347-a7a3-c7970b770000",
+  "https://www.haaretz.co.il/food/2026-12-30/ty-article-magazine/.premium/000001a2-a76e-ddd9-a7ef-f77eca1c0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/music/article/22081414",
-  "https://www.israelhayom.co.il/news/crime/article/22081431",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22081509",
-  "https://www.israelhayom.co.il/sport/offside/article/22081145",
-  "https://www.israelhayom.co.il/business/article/22081525",
-  "https://www.israelhayom.co.il/news/local/article/22081631",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22081549",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22081629",
-  "https://www.israelhayom.co.il/mumlazim/article/22081870",
   "https://www.israelhayom.co.il/news/defense/article/22081571",
   "https://www.israelhayom.co.il/sport/sports-economics/article/22081493",
   "https://www.israelhayom.co.il/magazine/shishabat/article/22081600",
@@ -14345,7 +14337,16 @@
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22173413",
   "https://www.israelhayom.co.il/lifestyle/faith-and-tradition/article/22173403",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22173062",
-  "https://www.israelhayom.co.il/lifestyle/the-british-family/article/22173604"
+  "https://www.israelhayom.co.il/lifestyle/the-british-family/article/22173604",
+  "https://www.israelhayom.co.il/news/education/article/22173436",
+  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22173606",
+  "https://www.israelhayom.co.il/culture/radio/article/22173544",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22173621",
+  "https://www.israelhayom.co.il/sport/sports-economics/article/22173479",
+  "https://www.israelhayom.co.il/culture/books/article/22170221",
+  "https://www.israelhayom.co.il/forreal/localy/article/22173454",
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22170754",
+  "https://www.israelhayom.co.il/culture/music/article/22173447"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15436,7 +15437,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919770",
   "https://www.jpost.com/israel-news/article-919773",
   "https://www.jpost.com/israel-news/article-919779",
-  "https://www.jpost.com/israel-news/article-919781"
+  "https://www.jpost.com/israel-news/article-919781",
+  "https://www.jpost.com/israel-news/crime-in-israel/article-919786"
  ],
  "globes": [
   "1001565252",
@@ -18753,7 +18755,9 @@
   "https://www.calcalist.co.il/article/r1bsyegzxe",
   "https://www.calcalist.co.il/conferences/article/bymk2nzzml",
   "https://www.calcalist.co.il/article/hj23ksfz7e",
-  "https://www.calcalist.co.il/conferences/article/bjwfaegmxx"
+  "https://www.calcalist.co.il/conferences/article/bjwfaegmxx",
+  "https://www.calcalist.co.il/conferences/article/s12jdhzmqe",
+  "https://www.calcalist.co.il/local_news/article/sypiqhfmxg"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -20318,7 +20322,8 @@
   "2026-12-30 09:45 25 שנה אחרי: נעצר חשוד נוסף במעורבות בפיגוע בו נרצח מוטי כהן",
   "2026-12-30 10:34 בן 14 נעצר בבני ברק בחשד לביצוע מעשים מגונים בקטינות בעיר",
   "2026-12-30 10:34 בן 14 מבני ברק נעצר בחשד כי ביצע מעשים מגונים בקטינות בכמה אירועים שונים בעיר",
-  "2026-12-30 10:46 בעקבות תקלה טכנית: שיבושים קשים בתנועת הרכבות באזור תל אביב"
+  "2026-12-30 10:46 בעקבות תקלה טכנית: שיבושים קשים בתנועת הרכבות באזור תל אביב",
+  "2026-12-30 11:14 בגין \"פשעי טרור\": איחוד האמירויות הגישה כתב אישום נגד הטייס העומאני מטיסת פליי דובאי"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23884,7 +23889,6 @@
   "https://www.wattan.net/ar/news/505586.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529816",
   "https://alquds.com/ar/posts/529818",
   "https://alquds.com/ar/posts/529819",
   "https://alquds.com/ar/posts/529820",
@@ -26883,7 +26887,8 @@
   "https://alquds.com/ar/posts/534345",
   "https://alquds.com/ar/posts/534346",
   "https://alquds.com/ar/posts/534347",
-  "https://alquds.com/ar/posts/534348"
+  "https://alquds.com/ar/posts/534348",
+  "https://alquds.com/ar/posts/534349"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797227863",
@@ -30734,8 +30739,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
