@@ -4993,7 +4993,8 @@
   "https://www.timesofisrael.com/liveblog_entry/trump-to-hold-cabinet-meeting-today-to-discuss-iran-says-us-official/",
   "https://www.timesofisrael.com/liveblog_entry/new-years-ceasefire-between-russia-and-ukraine-comes-into-effect/",
   "https://www.timesofisrael.com/liveblog_entry/iranian-state-media-carry-video-threatening-assassination-of-trump/",
-  "https://www.timesofisrael.com/liveblog_entry/idf-says-it-struck-and-destroyed-hezbollah-tunnel-next-to-mosque-in-south-lebanon/"
+  "https://www.timesofisrael.com/liveblog_entry/idf-says-it-struck-and-destroyed-hezbollah-tunnel-next-to-mosque-in-south-lebanon/",
+  "https://www.timesofisrael.com/liveblog_entry/utj-mk-who-entered-knesset-through-norwegian-law-tapped-as-deputy-minister/"
  ],
  "maariv": [
   "1393456",
@@ -24333,8 +24334,6 @@
   "https://www.wattan.net/ar/news/505643.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530114",
-  "https://alquds.com/ar/community/5440",
   "https://alquds.com/ar/posts/530115",
   "https://alquds.com/ar/community/5441",
   "https://alquds.com/ar/posts/530116",
@@ -27332,7 +27331,9 @@
   "https://alquds.com/ar/posts/534646",
   "https://alquds.com/ar/posts/534649",
   "https://alquds.com/ar/posts/534650",
-  "https://alquds.com/ar/posts/534651"
+  "https://alquds.com/ar/posts/534651",
+  "https://alquds.com/ar/posts/534652",
+  "https://alquds.com/ar/community/5747"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797255385",
@@ -31200,5 +31201,7 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
