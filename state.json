@@ -11386,17 +11386,14 @@
   "https://www.haaretz.co.il/news/world/america/2026-12-30/ty-article/.premium/000001a2-c3e6-df74-a3ff-dfe623550000",
   "https://www.haaretz.co.il/literature/tarbut-sifrot/2026-12-30/ty-article-magazine/.premium/000001a2-c367-da8c-a9e3-dbff0f040000",
   "https://www.haaretz.co.il/literature/tarbut-sifrot/2026-12-30/ty-article-magazine/.premium/000001a2-c37f-da8c-a9e3-dbff16ba0000",
-  "https://www.haaretz.co.il/literature/tarbut-sifrot/2026-12-30/ty-article-magazine/.premium/000001a2-c39d-df37-aff6-dbbf4f880000"
+  "https://www.haaretz.co.il/literature/tarbut-sifrot/2026-12-30/ty-article-magazine/.premium/000001a2-c39d-df37-aff6-dbbf4f880000",
+  "https://www.haaretz.co.il/literature/tarbut-sifrot/2026-12-30/ty-article-magazine/.premium/000001a2-c3c3-d347-a7a3-c7c3f8ae0000",
+  "https://www.haaretz.co.il/literature/prose/2026-12-30/ty-article-magazine/.premium/000001a2-c3de-d347-a7a3-c7decdcb0000",
+  "https://www.haaretz.co.il/literature/tarbut-sifrot/2026-12-30/ty-article-magazine/.premium/000001a2-c3b0-da8c-a9e3-dbfea71c0000",
+  "https://www.haaretz.co.il/literature/tarbut-sifrot/2026-12-30/ty-article-magazine/.premium/000001a2-c57e-d347-a7a3-c5fef3750000",
+  "https://www.haaretz.co.il/literature/prose/2026-12-30/ty-article/.premium/000001a2-c58a-d02c-affb-ef8e11990000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22083167",
-  "https://www.israelhayom.co.il/forreal/localy/article/22083185",
-  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22083161",
-  "https://www.israelhayom.co.il/news/law/article/22083205",
-  "https://www.israelhayom.co.il/news/local/article/22083156",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22083386",
-  "https://www.israelhayom.co.il/news/local/article/22083421",
-  "https://www.israelhayom.co.il/opinions/article/22083483",
   "https://www.israelhayom.co.il/opinions/article/22083497",
   "https://www.israelhayom.co.il/forreal/localy/article/22083476",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22083189",
@@ -14388,7 +14385,15 @@
   "https://www.israelhayom.co.il/news/local/article/22174874",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22174249",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22174815",
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/22174975"
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22174975",
+  "https://www.israelhayom.co.il/forreal/localy/article/22174948",
+  "https://www.israelhayom.co.il/news/local/article/22174585",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22174913",
+  "https://www.israelhayom.co.il/culture/films/article/22174695",
+  "https://www.israelhayom.co.il/health/article/22174998",
+  "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22174688",
+  "https://www.israelhayom.co.il/food/recommendations/article/22174811",
+  "https://www.israelhayom.co.il/food/recipes/article/22174988"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -18839,7 +18844,8 @@
   "https://www.calcalist.co.il/conferences/article/rjmfdv11fml",
   "https://www.calcalist.co.il/article/bykngdmzqg",
   "https://www.calcalist.co.il/conferences/article/hyqzbvmfmx",
-  "https://www.calcalist.co.il/local_news/article/sjvcupmg7l"
+  "https://www.calcalist.co.il/local_news/article/sjvcupmg7l",
+  "https://www.calcalist.co.il/local_news/car/article/bkeqovzf7l"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -26991,11 +26997,6 @@
   "https://alquds.com/ar/posts/534409"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797233846",
-  "https://www.aljazeera.net/?t=1797235859",
-  "https://www.aljazeera.net/?t=1797238463",
-  "https://www.aljazeera.net/?t=1797239125",
-  "https://www.aljazeera.net/?t=1797235163",
   "https://www.aljazeera.net/?t=1797239763",
   "https://www.aljazeera.net/?t=1797234195",
   "https://www.aljazeera.net/?t=1797230747",
@@ -29990,7 +29991,12 @@
   "https://www.aljazeera.net/?t=1798616994",
   "https://www.aljazeera.net/?t=1798616231",
   "https://www.aljazeera.net/?t=1798573768",
-  "https://www.aljazeera.net/?t=1798622006"
+  "https://www.aljazeera.net/?t=1798622006",
+  "https://www.aljazeera.net/?t=1798539959",
+  "https://www.aljazeera.net/?t=1798628616",
+  "https://www.aljazeera.net/?t=1798629021",
+  "https://www.aljazeera.net/?t=1798622066",
+  "https://www.aljazeera.net/?t=1798545081"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -30306,7 +30312,8 @@
   "https://www.iranintl.com/en/202612305108",
   "https://www.iranintl.com/en/202612307931",
   "https://www.iranintl.com/en/202612300126",
-  "https://www.iranintl.com/en/202612299226"
+  "https://www.iranintl.com/en/202612299226",
+  "https://www.iranintl.com/en/202612294549"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -30842,5 +30849,7 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
