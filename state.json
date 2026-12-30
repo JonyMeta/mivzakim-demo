@@ -23679,7 +23679,6 @@
   "https://www.wattan.net/ar/news/505560.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529701",
   "https://alquds.com/ar/community/5412",
   "https://alquds.com/ar/posts/529702",
   "https://alquds.com/ar/posts/529703",
@@ -26678,10 +26677,10 @@
   "https://alquds.com/ar/posts/534210",
   "https://alquds.com/ar/posts/534211",
   "https://alquds.com/ar/community/5718",
-  "https://alquds.com/ar/posts/534214"
+  "https://alquds.com/ar/posts/534214",
+  "https://alquds.com/ar/posts/534215"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797197798",
   "https://www.aljazeera.net/?t=1797195706",
   "https://www.aljazeera.net/?t=1797197087",
   "https://www.aljazeera.net/?t=1797192358",
@@ -29680,7 +29679,8 @@
   "https://www.aljazeera.net/?t=1798579185",
   "https://www.aljazeera.net/?t=1798585177",
   "https://www.aljazeera.net/?t=1798574271",
-  "https://www.aljazeera.net/?t=1798582971"
+  "https://www.aljazeera.net/?t=1798582971",
+  "https://www.aljazeera.net/?t=1798572097"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -30524,6 +30524,6 @@
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
  "_racha": {
-  "Calcalist: no pude leer la fuente": 1
+  "Calcalist: no pude leer la fuente": 2
  }
 }
