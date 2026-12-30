@@ -7172,7 +7172,9 @@
   "1403967",
   "1403970",
   "1403990",
-  "1403992"
+  "1403992",
+  "1403996",
+  "1403998"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11419,13 +11421,10 @@
   "https://www.haaretz.co.il/news/politics/2026-12-30/ty-article/000001a2-c64a-dc82-a3e7-ff7bc2020000",
   "https://www.haaretz.co.il/news/law/2026-12-30/ty-article/.premium/000001a2-c5db-df37-aff6-dffb8eaa0000",
   "https://www.haaretz.co.il/news/politics/2026-12-30/ty-article/000001a2-c704-d295-a7ef-dfcd5db00000",
-  "https://www.haaretz.co.il/news/politi/2026-12-30/ty-article/.premium/000001a2-c355-d347-a7a3-c7d5a2eb0000"
+  "https://www.haaretz.co.il/news/politi/2026-12-30/ty-article/.premium/000001a2-c355-d347-a7a3-c7d5a2eb0000",
+  "https://www.haaretz.co.il/magazine/the-edge/mehasafa/2026-12-30/ty-article/.highlight/000001a2-c705-d15b-a3ee-cfff338b0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/horoscopes/aquarius/article/22039960",
-  "https://www.israelhayom.co.il/horoscopes/pisces/article/22039961",
-  "https://www.israelhayom.co.il/news/geopolitics/article/22084097",
-  "https://www.israelhayom.co.il/weather/article/21886899",
   "https://www.israelhayom.co.il/news/world-news/europe/article/21881395",
   "https://www.israelhayom.co.il/news/world-news/article/21828511",
   "https://www.israelhayom.co.il/news/politics/article/21817982",
@@ -14421,7 +14420,11 @@
   "https://www.israelhayom.co.il/news/law/article/22176006",
   "https://www.israelhayom.co.il/culture/films/article/22175889",
   "https://www.israelhayom.co.il/news/geopolitics/article/22176126",
-  "https://www.israelhayom.co.il/food/recommendations/article/22175645"
+  "https://www.israelhayom.co.il/food/recommendations/article/22175645",
+  "https://www.israelhayom.co.il/sport/sports-economics/article/22176104",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22176143",
+  "https://www.israelhayom.co.il/forreal/localy/article/22176180",
+  "https://www.israelhayom.co.il/news/crime/article/22176230"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15519,7 +15522,8 @@
   "https://www.jpost.com/israel-news/article-919798",
   "https://www.jpost.com/israel-news/article-919813",
   "https://www.jpost.com/israel-news/article-919810",
-  "https://www.jpost.com/israel-news/article-919827"
+  "https://www.jpost.com/israel-news/article-919827",
+  "https://www.jpost.com/israel-news/article-919828"
  ],
  "globes": [
   "1001565252",
@@ -16812,7 +16816,8 @@
   "1001569637",
   "1001569639",
   "1001569622",
-  "1001569644"
+  "1001569644",
+  "1001569645"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -20475,7 +20480,8 @@
   "2026-12-30 14:49 ראש אכ״א למשרתי הקבע: \"ער לשיח על העדכון במענקים; פתחנו במו\"מ להתאמתם למלחמה המתמשכת\"",
   "2026-12-30 14:49 ראש אכ״א למשרתי הקבע אחרי סערת המענקים: \"ער לשיח; פתחנו במו\"מ להתאמתם למלחמה המתמשכת\"",
   "2026-12-30 15:07 שגריר ישראל באיחוד האמירויות יוסי שלי הוחזר ארצה להתייעצויות בנוגע להמשך כהונתו",
-  "2026-12-30 15:14 ישראל החזירה לסוריה את גופות ששת המחבלים שחוסלו בזמן שניסו לבצע פיגוע ענק ברמת הגולן"
+  "2026-12-30 15:14 ישראל החזירה לסוריה את גופות ששת המחבלים שחוסלו בזמן שניסו לבצע פיגוע ענק ברמת הגולן",
+  "2026-12-30 15:26 טרגדיה בברזיל: שוער קבוצת סנטוס דיוגנס ויניסיוס ומשפחתו נהרגו בתאונת שיט"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -30930,7 +30936,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
