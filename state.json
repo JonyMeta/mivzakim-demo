@@ -11534,14 +11534,6 @@
   "https://www.haaretz.co.il/news/world/middle-east/2026-12-30/ty-article/.premium/000001a2-c899-def8-a1aa-ff9b24650000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/other/article/22085948",
-  "https://www.israelhayom.co.il/forreal/localy/article/22086079",
-  "https://www.israelhayom.co.il/sport/other-sports/article/22086313",
-  "https://www.israelhayom.co.il/news/local/article/22086409",
-  "https://www.israelhayom.co.il/culture/music/article/22086427",
-  "https://www.israelhayom.co.il/news/transportation/article/22086420",
-  "https://www.israelhayom.co.il/news/world-news/other/article/22086557",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22086693",
   "https://www.israelhayom.co.il/culture/films/article/22086127",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22086468",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22086518",
@@ -14533,7 +14525,15 @@
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22179763",
   "https://www.israelhayom.co.il/culture/music/article/22179824",
   "https://www.israelhayom.co.il/the-11th-million/article/22179839",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22179895"
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22179895",
+  "https://www.israelhayom.co.il/forreal/localy/article/22179864",
+  "https://www.israelhayom.co.il/health/article/22179964",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22179977",
+  "https://www.israelhayom.co.il/news/defense/article/22179812",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22179933",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22179099",
+  "https://www.israelhayom.co.il/news/politics/article/22180081",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22180004"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -30829,7 +30829,8 @@
   "https://www.axios.com/2026/12/28/cuba-drone-program-us-strikes",
   "https://www.axios.com/2026/12/28/trump-cuba-strikes-iran-war-rhetoric",
   "https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel",
-  "https://www.axios.com/2026/12/30/google-trends-2026-iran-world-cup-trump-ai"
+  "https://www.axios.com/2026/12/30/google-trends-2026-iran-world-cup-trump-ai",
+  "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
  ],
  "cnn": [
   "https://www.cnn.com/2026/11/30/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk",
@@ -31177,5 +31178,7 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
