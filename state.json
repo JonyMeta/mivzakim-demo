@@ -11308,9 +11308,6 @@
   "https://www.haaretz.co.il/news/world/europe/2026-12-30/ty-article/.premium/000001a2-c5be-d347-a7a3-c5beac730000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22079018",
-  "https://www.israelhayom.co.il/business/article/22080485",
-  "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22080533",
   "https://www.israelhayom.co.il/magazine/shishabat/article/22080317",
   "https://www.israelhayom.co.il/news/politics/article/22080487",
   "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22079626",
@@ -14307,7 +14304,10 @@
   "https://www.israelhayom.co.il/lifestyle/article/22172650",
   "https://www.israelhayom.co.il/news/crime/article/22172534",
   "https://www.israelhayom.co.il/news/transportation/article/22172757",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22172690"
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22172690",
+  "https://www.israelhayom.co.il/culture/tv/article/22172647",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22172695",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22165419"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -18698,7 +18698,8 @@
   "https://www.calcalist.co.il/local_news/car/article/sysc8gff7g",
   "https://www.calcalist.co.il/magazine/article/enpqxymd3",
   "https://www.calcalist.co.il/article/bjhkkvzg7e",
-  "https://www.calcalist.co.il/calcalistech/article/hjozaqff7x"
+  "https://www.calcalist.co.il/calcalistech/article/hjozaqff7x",
+  "https://www.calcalist.co.il/market/article/syr7q4gm7g"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -20253,7 +20254,8 @@
   "2026-12-30 06:14 מדד הבריאות: 1 מתוך 3 ישראלים נזקק לסיוע נפשי; זינוק בביקוש לתרופות הרזיה",
   "2026-12-30 08:19 צה\"ל ושב\"כ: חוסל מחבל חמאס שהחזיק בחטופים",
   "2026-12-30 08:34 שר התרבות והספורט נגד האלימות של אוהדי בית\"ר: מחליא ומסוכן, לא נותיר את ההסתה ללא תגובה",
-  "2026-12-30 08:34 שר התרבות והספורט קריב נגד הגזענות בטדי: \"מחליא ומסוכן, לא נותיר את ההסתה ללא תגובה\""
+  "2026-12-30 08:34 שר התרבות והספורט קריב נגד הגזענות בטדי: \"מחליא ומסוכן, לא נותיר את ההסתה ללא תגובה\"",
+  "2026-12-30 09:31 סמוטריץ' נגד המשטרה: אם היא לא תתפוס את המתפרעים בהפגנות, סימן שהיא רוצה שזה יקרה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23805,11 +23807,10 @@
   "https://www.wattan.net/ar/news/505573.html",
   "https://www.wattan.net/ar/news/505574.html",
   "https://www.wattan.net/ar/news/505575.html",
-  "https://www.wattan.net/ar/news/505576.html"
+  "https://www.wattan.net/ar/news/505576.html",
+  "https://www.wattan.net/ar/news/505577.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529771",
-  "https://alquds.com/ar/posts/529772",
   "https://alquds.com/ar/posts/529773",
   "https://alquds.com/ar/posts/529774",
   "https://alquds.com/ar/posts/529775",
@@ -26807,7 +26808,9 @@
   "https://alquds.com/ar/posts/534301",
   "https://alquds.com/ar/posts/534302",
   "https://alquds.com/ar/posts/534304",
-  "https://alquds.com/ar/posts/534307"
+  "https://alquds.com/ar/posts/534307",
+  "https://alquds.com/ar/posts/534310",
+  "https://alquds.com/ar/posts/534311"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797147712",
@@ -30655,7 +30658,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
