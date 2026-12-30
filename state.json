@@ -11409,7 +11409,8 @@
   "https://www.haaretz.co.il/literature/tarbut-sifrot/2026-12-30/ty-article-magazine/.premium/000001a2-c5b1-da8c-a9e3-dfff4ade0000",
   "https://www.haaretz.co.il/gallery/theater/2026-12-30/ty-article/000001a2-c6a9-de37-a5b6-c7bfc31f0000",
   "https://www.haaretz.co.il/news/world/middle-east/2026-12-30/ty-article/.premium/000001a2-c6c7-d077-adbe-d7e780cc0000",
-  "https://www.haaretz.co.il/news/politics/2026-12-30/ty-article/000001a2-c64a-dc82-a3e7-ff7bc2020000"
+  "https://www.haaretz.co.il/news/politics/2026-12-30/ty-article/000001a2-c64a-dc82-a3e7-ff7bc2020000",
+  "https://www.haaretz.co.il/news/law/2026-12-30/ty-article/.premium/000001a2-c5db-df37-aff6-dffb8eaa0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/horoscopes/taurus/article/22039948",
@@ -18880,7 +18881,9 @@
   "https://www.calcalist.co.il/article/rjkpcdgzxx",
   "https://www.calcalist.co.il/conferences/article/hyps100gmml",
   "https://www.calcalist.co.il/market/article/hkzstsfz7e",
-  "https://www.calcalist.co.il/local_news/article/sj000mogzxe"
+  "https://www.calcalist.co.il/local_news/article/sj000mogzxe",
+  "https://www.calcalist.co.il/world_news/article/hj0zvofmxl",
+  "https://www.calcalist.co.il/real-estate/article/hyoer00gzxl"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -27045,8 +27048,6 @@
   "https://alquds.com/ar/posts/534433"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797238049",
-  "https://www.aljazeera.net/?t=1797237997",
   "https://www.aljazeera.net/?t=1797224728",
   "https://www.aljazeera.net/?t=1797153061",
   "https://www.aljazeera.net/?t=1797240480",
@@ -30044,7 +30045,9 @@
   "https://www.aljazeera.net/?t=1798627185",
   "https://www.aljazeera.net/?t=1798612161",
   "https://www.aljazeera.net/?t=1798626277",
-  "https://www.aljazeera.net/?t=1798629802"
+  "https://www.aljazeera.net/?t=1798629802",
+  "https://www.aljazeera.net/?t=1798619242",
+  "https://www.aljazeera.net/?t=1798362534"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -30901,7 +30904,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
