@@ -2790,7 +2790,9 @@
   "https://www.ynet.co.il/news/article/h10pivzz7g",
   "https://www.ynet.co.il/news/article/skkozdfgqe",
   "https://www.ynet.co.il/news/article/sknvi00fz7x",
-  "https://www.ynet.co.il/news/article/s1r1ydmmmx"
+  "https://www.ynet.co.il/news/article/s1r1ydmmmx",
+  "https://www.ynet.co.il/news/article/hkw7aozf7e",
+  "https://www.ynet.co.il/news/article/sjkvadmzme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -18886,7 +18888,8 @@
   "https://www.calcalist.co.il/local_news/article/sj000mogzxe",
   "https://www.calcalist.co.il/world_news/article/hj0zvofmxl",
   "https://www.calcalist.co.il/real-estate/article/hyoer00gzxl",
-  "https://www.calcalist.co.il/conferences/article/h1csj00zzql"
+  "https://www.calcalist.co.il/conferences/article/h1csj00zzql",
+  "https://www.calcalist.co.il/conferences/article/rkk1odffqg"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -20460,7 +20463,8 @@
   "2026-12-30 13:20 ממחר בחצות: מחיר הדלק יעלה ב-16 אגורות לליטר",
   "2026-12-30 13:51 איראן מאשימה: ישראל אחראית לחיסול המדען בפיצוץ הרכב בשבוע שעבר",
   "2026-12-30 14:09 שר החקלאות אלעזר שטרן יתפטר מהכנסת במסגרת החוק הנורווגי",
-  "2026-12-30 14:09 שר החקלאות אלעזר שטרן יתפטר מהכנסת במסגרת החוק הנורווגי; ליאן פולק-דוד תושבע במקומו"
+  "2026-12-30 14:09 שר החקלאות אלעזר שטרן יתפטר מהכנסת במסגרת החוק הנורווגי; ליאן פולק-דוד תושבע במקומו",
+  "2026-12-30 14:49 ראש אכ״א למשרתי הקבע: \"ער לשיח על העדכון במענקים; פתחנו במו\"מ להתאמתם למלחמה המתמשכת\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -24047,10 +24051,10 @@
   "https://www.wattan.net/ar/news/505600.html",
   "https://www.wattan.net/ar/news/505601.html",
   "https://www.wattan.net/ar/news/505602.html",
-  "https://www.wattan.net/ar/news/505604.html"
+  "https://www.wattan.net/ar/news/505604.html",
+  "https://www.wattan.net/ar/news/505605.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529882",
   "https://alquds.com/ar/community/5425",
   "https://alquds.com/ar/posts/529885",
   "https://alquds.com/ar/posts/529886",
@@ -27049,16 +27053,10 @@
   "https://alquds.com/ar/posts/534435",
   "https://alquds.com/ar/posts/534437",
   "https://alquds.com/ar/posts/534438",
-  "https://alquds.com/ar/posts/534439"
+  "https://alquds.com/ar/posts/534439",
+  "https://alquds.com/ar/posts/534440"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797224728",
-  "https://www.aljazeera.net/?t=1797153061",
-  "https://www.aljazeera.net/?t=1797240480",
-  "https://www.aljazeera.net/?t=1797245695",
-  "https://www.aljazeera.net/?t=1797241121",
-  "https://www.aljazeera.net/?t=1797239712",
-  "https://www.aljazeera.net/?t=1797235987",
   "https://www.aljazeera.net/?t=1797245120",
   "https://www.aljazeera.net/?t=1797242499",
   "https://www.aljazeera.net/?t=1797239204",
@@ -30051,7 +30049,14 @@
   "https://www.aljazeera.net/?t=1798626277",
   "https://www.aljazeera.net/?t=1798629802",
   "https://www.aljazeera.net/?t=1798619242",
-  "https://www.aljazeera.net/?t=1798362534"
+  "https://www.aljazeera.net/?t=1798362534",
+  "https://www.aljazeera.net/?t=1798633804",
+  "https://www.aljazeera.net/?t=1798627562",
+  "https://www.aljazeera.net/?t=1798627140",
+  "https://www.aljazeera.net/?t=1798624177",
+  "https://www.aljazeera.net/?t=1798627687",
+  "https://www.aljazeera.net/?t=1798606516",
+  "https://www.aljazeera.net/?t=1798629226"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
