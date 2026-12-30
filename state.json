@@ -15393,7 +15393,8 @@
   "https://www.jpost.com/israel-news/crime-in-israel/article-919757",
   "https://www.jpost.com/israel-news/crime-in-israel/article-919756",
   "https://www.jpost.com/israel-news/defense-news/article-919758",
-  "https://www.jpost.com/israel-news/article-919763"
+  "https://www.jpost.com/israel-news/article-919763",
+  "https://www.jpost.com/israel-news/article-919769"
  ],
  "globes": [
   "1001565252",
@@ -18696,7 +18697,8 @@
   "https://www.calcalist.co.il/local_news/article/by2mlzfm7e",
   "https://www.calcalist.co.il/local_news/car/article/sysc8gff7g",
   "https://www.calcalist.co.il/magazine/article/enpqxymd3",
-  "https://www.calcalist.co.il/article/bjhkkvzg7e"
+  "https://www.calcalist.co.il/article/bjhkkvzg7e",
+  "https://www.calcalist.co.il/calcalistech/article/hjozaqff7x"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -30119,7 +30121,8 @@
   "https://www.iranintl.com/en/202612294243",
   "https://www.iranintl.com/en/202612296287",
   "https://www.iranintl.com/en/202612291644",
-  "https://www.iranintl.com/en/202612309680"
+  "https://www.iranintl.com/en/202612309680",
+  "https://www.iranintl.com/en/202612305108"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -30652,5 +30655,7 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
