@@ -18845,7 +18845,9 @@
   "https://www.calcalist.co.il/article/bykngdmzqg",
   "https://www.calcalist.co.il/conferences/article/hyqzbvmfmx",
   "https://www.calcalist.co.il/local_news/article/sjvcupmg7l",
-  "https://www.calcalist.co.il/local_news/car/article/bkeqovzf7l"
+  "https://www.calcalist.co.il/local_news/car/article/bkeqovzf7l",
+  "https://www.calcalistech.com/ctechnews/article/vxkmft3ix",
+  "https://www.calcalist.co.il/market/article/dic5xfj6j"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -21808,7 +21810,8 @@
   "https://www.sadanews.ps/articles/366236.html",
   "https://www.sadanews.ps/news/366240.html",
   "https://www.sadanews.ps/news/366244.html",
-  "https://www.sadanews.ps/news/366255.html"
+  "https://www.sadanews.ps/news/366255.html",
+  "https://www.sadanews.ps/business/366259.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -23992,10 +23995,10 @@
   "https://www.wattan.net/ar/news/505588.html",
   "https://www.wattan.net/ar/news/505589.html",
   "https://www.wattan.net/ar/news/505590.html",
-  "https://www.wattan.net/ar/news/505591.html"
+  "https://www.wattan.net/ar/news/505591.html",
+  "https://www.wattan.net/ar/news/505597.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529848",
   "https://alquds.com/ar/posts/529849",
   "https://alquds.com/ar/posts/529850",
   "https://alquds.com/ar/posts/529851",
@@ -26994,7 +26997,8 @@
   "https://alquds.com/ar/posts/534405",
   "https://alquds.com/ar/posts/534406",
   "https://alquds.com/ar/posts/534408",
-  "https://alquds.com/ar/posts/534409"
+  "https://alquds.com/ar/posts/534409",
+  "https://alquds.com/ar/community/5725"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797239763",
@@ -30849,7 +30853,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
