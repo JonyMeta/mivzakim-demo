@@ -11250,7 +11250,6 @@
   "https://www.haaretz.co.il/news/world/america/2026-12-30/ty-article/000001a2-c3e6-df74-a3ff-dfe623550000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/food/food-news/article/22078734",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22078567",
   "https://www.israelhayom.co.il/culture/music/article/22078622",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22078657",
@@ -14249,7 +14248,8 @@
   "https://www.israelhayom.co.il/horoscopes/aquarius/article/22040293",
   "https://www.israelhayom.co.il/horoscopes/pisces/article/22040294",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22171848",
-  "https://www.israelhayom.co.il/news/law/article/22171891"
+  "https://www.israelhayom.co.il/news/law/article/22171891",
+  "https://www.israelhayom.co.il/news/politics/article/22171901"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -20152,7 +20152,8 @@
   "2026-12-29 20:48 גורמים ישראלים: הפיצוץ בדאחייה - התלקחות חומרי נפץ במפעל כטב\"מים",
   "2026-12-29 20:31 ארגוני זכויות אדם בקובה מדווחים על גל מעצרים בקרב אנשי אופוזיציה לאחר התקיפה האמריקנית",
   "2026-12-29 22:00 ליגת העל בכדורגל: בית\"ר ירושלים ניצחה 0:2 את בני סכנין",
-  "2026-12-29 22:57 צה\"ל: חוסל מחבל שחצה את הקו הצהוב בצפון רצועת עזה והתקרב לכוחות באופן שהיווה עליהם איום"
+  "2026-12-29 22:57 צה\"ל: חוסל מחבל שחצה את הקו הצהוב בצפון רצועת עזה והתקרב לכוחות באופן שהיווה עליהם איום",
+  "2026-12-30 00:22 מודיעין ישראלי התריע לטראמפ: קובה רכשה כטב\"מים איראניים שאיימו לתקוף את אחוזתו"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23672,10 +23673,6 @@
   "https://www.wattan.net/ar/news/505560.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529691",
-  "https://alquds.com/ar/posts/529692",
-  "https://alquds.com/ar/posts/529693",
-  "https://alquds.com/ar/posts/529695",
   "https://alquds.com/ar/posts/529696",
   "https://alquds.com/ar/posts/529697",
   "https://alquds.com/ar/posts/529698",
@@ -26671,7 +26668,11 @@
   "https://alquds.com/ar/posts/534200",
   "https://alquds.com/ar/posts/534201",
   "https://alquds.com/ar/community/5717",
-  "https://alquds.com/ar/posts/534202"
+  "https://alquds.com/ar/posts/534202",
+  "https://alquds.com/ar/posts/534203",
+  "https://alquds.com/ar/posts/534205",
+  "https://alquds.com/ar/posts/534206",
+  "https://alquds.com/ar/posts/534207"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797109030",
