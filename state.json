@@ -26681,7 +26681,6 @@
   "https://alquds.com/ar/posts/534215"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797195706",
   "https://www.aljazeera.net/?t=1797197087",
   "https://www.aljazeera.net/?t=1797192358",
   "https://www.aljazeera.net/?t=1797198937",
@@ -29680,7 +29679,8 @@
   "https://www.aljazeera.net/?t=1798585177",
   "https://www.aljazeera.net/?t=1798574271",
   "https://www.aljazeera.net/?t=1798582971",
-  "https://www.aljazeera.net/?t=1798572097"
+  "https://www.aljazeera.net/?t=1798572097",
+  "https://www.aljazeera.net/?t=1798582508"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -30523,7 +30523,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 2
- }
+ "_racha": {}
 }
