@@ -4962,7 +4962,8 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-confirms-strike-in-lebanons-tripoli-says-it-targeted-hezbollah-arms-shipment/",
   "https://www.timesofisrael.com/liveblog_entry/police-said-to-request-opening-of-132-incitement-cases-linked-to-anti-government-riots/",
   "https://www.timesofisrael.com/liveblog_entry/yemens-houthis-claim-to-have-attacked-four-sites-across-saudi-arabia/",
-  "https://www.timesofisrael.com/liveblog_entry/ron-lauder-to-step-down-as-president-of-world-jewish-congress-after-two-decades/"
+  "https://www.timesofisrael.com/liveblog_entry/ron-lauder-to-step-down-as-president-of-world-jewish-congress-after-two-decades/",
+  "https://www.timesofisrael.com/liveblog_entry/us-says-it-is-tracking-israeli-detention-of-palestinian-american-hatem-mohtaseb/"
  ],
  "maariv": [
   "1393456",
@@ -11487,13 +11488,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-30/ty-article/.premium/000001a2-c754-dc56-a5ef-d775d2be0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/22085063",
-  "https://www.israelhayom.co.il/tech/tech-news/article/22084963",
-  "https://www.israelhayom.co.il/culture/music/article/22085081",
-  "https://www.israelhayom.co.il/culture/music/article/22084888",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22085137",
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/22085181",
-  "https://www.israelhayom.co.il/travel/aviation/article/22085135",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22085194",
   "https://www.israelhayom.co.il/business/consumers/article/22084772",
   "https://www.israelhayom.co.il/news/crime/article/22085291",
@@ -14486,7 +14480,14 @@
   "https://www.israelhayom.co.il/news/politics/article/22177638",
   "https://www.israelhayom.co.il/sport/offside/article/22177800",
   "https://www.israelhayom.co.il/news/crime/article/22177840",
-  "https://www.israelhayom.co.il/culture/tv/article/22177767"
+  "https://www.israelhayom.co.il/culture/tv/article/22177767",
+  "https://www.israelhayom.co.il/news/politics/article/22177798",
+  "https://www.israelhayom.co.il/news/politics/article/22177897",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22177881",
+  "https://www.israelhayom.co.il/news/politics/article/22178036",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22178057",
+  "https://www.israelhayom.co.il/forreal/localy/article/22178055",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22176977"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -18995,9 +18996,10 @@
   "https://www.calcalist.co.il/real-estate/article/syafusffqx",
   "https://www.calcalist.co.il/market/article/skw0bogg7x",
   "https://www.calcalist.co.il/local_news/article/hk6hasgmmx",
-  "https://www.calcalist.co.il/local_news/article/ryrpk2zfxe"
+  "https://www.calcalist.co.il/local_news/article/ryrpk2zfxe",
+  "https://www.calcalist.co.il/conferences/article/r1ovungzxg"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -20583,7 +20585,8 @@
   "2026-12-30 17:15 צעיר בן 21 נפצע קשה בתאונת דרכים סמוך לחורה שבנגב",
   "2026-12-30 17:36 נציגי המשטרה בדיון חסוי: ביקשנו לפתוח בחקירה נגד 132 אנשים בחשד להסתה במחאה נגד הממשלה",
   "2026-12-30 16:54 התקיפה בלבנון: האוטובוס נשא לוחית רישוי סורית",
-  "2026-12-30 17:36 נציגי המשטרה בדיון חסוי: ביקשנו לפתוח בחקירה נגד 132 אנשים בחשד להסתה בהפגנה נגד הממשלה"
+  "2026-12-30 17:36 נציגי המשטרה בדיון חסוי: ביקשנו לפתוח בחקירה נגד 132 אנשים בחשד להסתה בהפגנה נגד הממשלה",
+  "2026-12-30 18:56 מרד בגולני: שמונה לוחמים נשלחו לכלא - וגדוד 13 נשאר ללא מחלקת רחפנים"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -24200,7 +24203,6 @@
   "https://www.wattan.net/ar/news/505624.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5436",
   "https://alquds.com/ar/posts/530020",
   "https://alquds.com/ar/posts/530021",
   "https://alquds.com/ar/posts/530022",
@@ -27199,7 +27201,8 @@
   "https://alquds.com/ar/posts/534548",
   "https://alquds.com/ar/posts/534550",
   "https://alquds.com/ar/posts/534553",
-  "https://alquds.com/ar/posts/534554"
+  "https://alquds.com/ar/posts/534554",
+  "https://alquds.com/ar/posts/534556"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797250278",
@@ -31061,8 +31064,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
