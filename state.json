@@ -7209,7 +7209,9 @@
   "1404035",
   "1404047",
   "1404049",
-  "1404054"
+  "1404054",
+  "1404059",
+  "1404060"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -18985,7 +18987,8 @@
   "https://www.calcalist.co.il/calcalistech/article/h1nezjmzxg",
   "https://www.calcalist.co.il/real-estate/article/syafusffqx",
   "https://www.calcalist.co.il/market/article/skw0bogg7x",
-  "https://www.calcalist.co.il/local_news/article/hk6hasgmmx"
+  "https://www.calcalist.co.il/local_news/article/hk6hasgmmx",
+  "https://www.calcalist.co.il/local_news/article/ryrpk2zfxe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
