@@ -2812,7 +2812,8 @@
   "https://www.ynet.co.il/news/article/r1rxshggme",
   "https://www.ynet.co.il/news/article/bk97whzgme",
   "https://www.ynet.co.il/news/article/skbcpnmgmx",
-  "https://www.ynet.co.il/news/article/bkjbvaffxl"
+  "https://www.ynet.co.il/news/article/bkjbvaffxl",
+  "https://www.ynet.co.il/news/article/ry3po6gmxx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -19034,7 +19035,8 @@
   "https://www.calcalist.co.il/local_news/article/ryrpk2zfxe",
   "https://www.calcalist.co.il/conferences/article/r1ovungzxg",
   "https://www.calcalist.co.il/local_news/article/bjzy7pzm7e",
-  "https://www.calcalist.co.il/local_news/article/hytoupmzxx"
+  "https://www.calcalist.co.il/local_news/article/hytoupmzxx",
+  "https://www.calcalist.co.il/local_news/article/s11btpzzxg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -31113,7 +31115,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
