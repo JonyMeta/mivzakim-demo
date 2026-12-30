@@ -7226,7 +7226,8 @@
   "1404054",
   "1404059",
   "1404060",
-  "1404079"
+  "1404079",
+  "1404087"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -15616,7 +15617,9 @@
   "https://www.jpost.com/israel-news/article-919861",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919863",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919866",
-  "https://www.jpost.com/israel-news/defense-news/article-919859"
+  "https://www.jpost.com/israel-news/defense-news/article-919859",
+  "https://www.jpost.com/israel-news/defense-news/article-919845",
+  "https://www.jpost.com/israel-news/article-919865"
  ],
  "globes": [
   "1001565252",
@@ -19031,7 +19034,7 @@
   "https://www.calcalist.co.il/local_news/article/bjzy7pzm7e",
   "https://www.calcalist.co.il/local_news/article/hytoupmzxx"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -24242,12 +24245,10 @@
   "https://www.wattan.net/ar/news/505626.html",
   "https://www.wattan.net/ar/news/505627.html",
   "https://www.wattan.net/ar/news/505629.html",
-  "https://www.wattan.net/ar/news/505630.html"
+  "https://www.wattan.net/ar/news/505630.html",
+  "https://www.wattan.net/ar/news/505631.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530040",
-  "https://alquds.com/ar/posts/530041",
-  "https://alquds.com/ar/posts/530042",
   "https://alquds.com/ar/posts/530043",
   "https://alquds.com/ar/posts/530044",
   "https://alquds.com/ar/posts/530045",
@@ -27244,7 +27245,10 @@
   "https://alquds.com/ar/posts/534575",
   "https://alquds.com/ar/posts/534579",
   "https://alquds.com/ar/posts/534580",
-  "https://alquds.com/ar/posts/534581"
+  "https://alquds.com/ar/posts/534581",
+  "https://alquds.com/ar/community/5739",
+  "https://alquds.com/ar/posts/534583",
+  "https://alquds.com/ar/posts/534584"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797261587",
@@ -30568,7 +30572,8 @@
   "https://www.iranintl.com/en/202612300646",
   "https://www.iranintl.com/en/202612309543",
   "https://www.iranintl.com/en/202612300501",
-  "https://www.iranintl.com/en/202612302572"
+  "https://www.iranintl.com/en/202612302572",
+  "https://www.iranintl.com/en/202612303873"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
