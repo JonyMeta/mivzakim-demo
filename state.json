@@ -7186,7 +7186,8 @@
   "1404007",
   "1404009",
   "1404013",
-  "1404015"
+  "1404015",
+  "1404016"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -15537,7 +15538,8 @@
   "https://www.jpost.com/israel-news/article-919813",
   "https://www.jpost.com/israel-news/article-919810",
   "https://www.jpost.com/israel-news/article-919827",
-  "https://www.jpost.com/israel-news/article-919828"
+  "https://www.jpost.com/israel-news/article-919828",
+  "https://www.jpost.com/israel-news/defense-news/article-919833"
  ],
  "globes": [
   "1001565252",
@@ -16833,7 +16835,8 @@
   "1001569644",
   "1001569645",
   "1001569473",
-  "1001569648"
+  "1001569648",
+  "1001569655"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -21905,7 +21908,8 @@
   "https://www.sadanews.ps/news/366304.html",
   "https://www.sadanews.ps/business/366315.html",
   "https://www.sadanews.ps/news/366323.html",
-  "https://www.sadanews.ps/articles/366327.html"
+  "https://www.sadanews.ps/articles/366327.html",
+  "https://www.sadanews.ps/business/366331.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -24101,10 +24105,10 @@
   "https://www.wattan.net/ar/news/505607.html",
   "https://www.wattan.net/ar/news/505608.html",
   "https://www.wattan.net/ar/news/505611.html",
-  "https://www.wattan.net/ar/news/505612.html"
+  "https://www.wattan.net/ar/news/505612.html",
+  "https://www.wattan.net/ar/news/505613.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529902",
   "https://alquds.com/ar/posts/529903",
   "https://alquds.com/ar/posts/529908",
   "https://alquds.com/ar/posts/529910",
@@ -27103,7 +27107,8 @@
   "https://alquds.com/ar/posts/534463",
   "https://alquds.com/ar/posts/534466",
   "https://alquds.com/ar/posts/534467",
-  "https://alquds.com/ar/posts/534468"
+  "https://alquds.com/ar/posts/534468",
+  "https://alquds.com/ar/posts/534469"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797235527",
@@ -30963,5 +30968,7 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
