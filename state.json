@@ -4934,7 +4934,8 @@
   "https://www.timesofisrael.com/liveblog_entry/thousands-of-jewish-students-worldwide-compete-in-hebrew-language-olympiad/",
   "https://www.timesofisrael.com/liveblog_entry/german-indian-austrian-foreign-ministers-due-in-jerusalem-in-january/",
   "https://www.timesofisrael.com/liveblog_entry/fuel-prices-in-israel-to-go-up-2-1-on-january-1/",
-  "https://www.timesofisrael.com/liveblog_entry/greek-pm-slams-trial-in-israeli-made-spyware-scandal-claims-classified-docs-passed-around-like-leaflets/"
+  "https://www.timesofisrael.com/liveblog_entry/greek-pm-slams-trial-in-israeli-made-spyware-scandal-claims-classified-docs-passed-around-like-leaflets/",
+  "https://www.timesofisrael.com/liveblog_entry/israels-uae-envoy-yossi-shelley-faces-potential-ouster-as-lapid-calls-him-back-for-consultations/"
  ],
  "maariv": [
   "1393456",
@@ -16810,7 +16811,8 @@
   "1001569636",
   "1001569637",
   "1001569639",
-  "1001569622"
+  "1001569622",
+  "1001569644"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -21872,7 +21874,8 @@
   "https://www.sadanews.ps/news/366292.html",
   "https://www.sadanews.ps/news/366296.html",
   "https://www.sadanews.ps/news/366300.html",
-  "https://www.sadanews.ps/news/366304.html"
+  "https://www.sadanews.ps/news/366304.html",
+  "https://www.sadanews.ps/business/366315.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -27071,7 +27074,6 @@
   "https://alquds.com/ar/posts/534451"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797241013",
   "https://www.aljazeera.net/?t=1797241395",
   "https://www.aljazeera.net/?t=1797243724",
   "https://www.aljazeera.net/?t=1797229934",
@@ -30070,7 +30072,8 @@
   "https://www.aljazeera.net/?t=1798629226",
   "https://www.aljazeera.net/?t=1798630279",
   "https://www.aljazeera.net/?t=1798634916",
-  "https://www.aljazeera.net/?t=1798631621"
+  "https://www.aljazeera.net/?t=1798631621",
+  "https://www.aljazeera.net/?t=1798212427"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -30927,5 +30930,7 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
