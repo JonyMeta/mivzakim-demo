@@ -4953,7 +4953,8 @@
   "https://www.timesofisrael.com/liveblog_entry/israeli-strike-said-to-target-bus-in-northern-lebanon/",
   "https://www.timesofisrael.com/liveblog_entry/joint-list-appeals-to-fifa-over-anti-arab-chants-death-threats-at-jerusalem-soccer-game/",
   "https://www.timesofisrael.com/liveblog_entry/idf-confirms-strike-in-lebanons-tripoli-says-it-targeted-hezbollah-arms-shipment/",
-  "https://www.timesofisrael.com/liveblog_entry/police-said-to-request-opening-of-132-incitement-cases-linked-to-anti-government-riots/"
+  "https://www.timesofisrael.com/liveblog_entry/police-said-to-request-opening-of-132-incitement-cases-linked-to-anti-government-riots/",
+  "https://www.timesofisrael.com/liveblog_entry/yemens-houthis-claim-to-have-attacked-four-sites-across-saudi-arabia/"
  ],
  "maariv": [
   "1393456",
@@ -7203,7 +7204,8 @@
   "1404029",
   "1404034",
   "1404035",
-  "1404047"
+  "1404047",
+  "1404049"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11465,7 +11467,8 @@
   "https://www.haaretz.co.il/sport/other/2026-12-30/ty-article-magazine/.premium/000001a2-c33f-d347-a7a3-c7bf555e0000",
   "https://www.haaretz.co.il/sport/israel-soccer/2026-12-30/ty-article/000001a2-c77d-d337-adb3-df7d500a0000",
   "https://www.haaretz.co.il/news/weather/2026-12-30/ty-article/.premium/000001a2-c704-def8-a1aa-ff17cff00000",
-  "https://www.haaretz.co.il/news/law/2026-12-30/ty-article/.premium/000001a2-c78c-de77-a7e7-f7bd8af40000"
+  "https://www.haaretz.co.il/news/law/2026-12-30/ty-article/.premium/000001a2-c78c-de77-a7e7-f7bd8af40000",
+  "https://www.haaretz.co.il/magazine/blacklist/2026-12-30/ty-article/.highlight/000001a2-c789-d5cd-a1e3-effddc7a0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/sport/other-sports/article/22084735",
@@ -18971,7 +18974,7 @@
   "https://www.calcalist.co.il/calcalistech/article/h1nezjmzxg",
   "https://www.calcalist.co.il/real-estate/article/syafusffqx"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -20554,7 +20557,8 @@
   "2026-12-30 16:32 חיל האויר תקף אוטובוס שהעביר אמצעי לחימה בטריפולי שבעומק לבנון",
   "2026-12-30 16:54 על האוטובוס שהותקף בלבנון - לוחית רישוי סורית",
   "2026-12-30 16:54 על האוטובוס שהותקף בלבנון הייתה לוחית רישוי סורית",
-  "2026-12-30 17:15 צעיר בן 21 נפצע קשה בתאונת דרכים סמוך לחורה שבנגב"
+  "2026-12-30 17:15 צעיר בן 21 נפצע קשה בתאונת דרכים סמוך לחורה שבנגב",
+  "2026-12-30 17:36 נציגי המשטרה בדיון חסוי: ביקשנו לפתוח בחקירה נגד 132 אנשים בחשד להסתה במחאה נגד הממשלה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -21959,7 +21963,8 @@
   "https://www.sadanews.ps/articles/366327.html",
   "https://www.sadanews.ps/business/366331.html",
   "https://www.sadanews.ps/news/366342.html",
-  "https://www.sadanews.ps/news/366353.html"
+  "https://www.sadanews.ps/news/366353.html",
+  "https://www.sadanews.ps/articles/366364.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -24161,7 +24166,9 @@
   "https://www.wattan.net/ar/news/505616.html",
   "https://www.wattan.net/ar/news/505617.html",
   "https://www.wattan.net/ar/news/505618.html",
-  "https://www.wattan.net/ar/news/505619.html"
+  "https://www.wattan.net/ar/news/505619.html",
+  "https://www.wattan.net/ar/news/505620.html",
+  "https://www.wattan.net/ar/news/505621.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/529981",
