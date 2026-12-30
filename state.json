@@ -11425,7 +11425,8 @@
   "https://www.haaretz.co.il/news/law/2026-12-30/ty-article/.premium/000001a2-c5db-df37-aff6-dffb8eaa0000",
   "https://www.haaretz.co.il/news/politics/2026-12-30/ty-article/000001a2-c704-d295-a7ef-dfcd5db00000",
   "https://www.haaretz.co.il/news/politi/2026-12-30/ty-article/.premium/000001a2-c355-d347-a7a3-c7d5a2eb0000",
-  "https://www.haaretz.co.il/magazine/the-edge/mehasafa/2026-12-30/ty-article/.highlight/000001a2-c705-d15b-a3ee-cfff338b0000"
+  "https://www.haaretz.co.il/magazine/the-edge/mehasafa/2026-12-30/ty-article/.highlight/000001a2-c705-d15b-a3ee-cfff338b0000",
+  "https://www.haaretz.co.il/sport/world-soccer/2026-12-30/ty-article/000001a2-c71e-dc56-a5ef-d73fa00d0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/world-news/europe/article/21881395",
@@ -16820,7 +16821,8 @@
   "1001569639",
   "1001569622",
   "1001569644",
-  "1001569645"
+  "1001569645",
+  "1001569473"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -18905,7 +18907,11 @@
   "https://www.calcalist.co.il/world_news/article/hj0zvofmxl",
   "https://www.calcalist.co.il/real-estate/article/hyoer00gzxl",
   "https://www.calcalist.co.il/conferences/article/h1csj00zzql",
-  "https://www.calcalist.co.il/conferences/article/rkk1odffqg"
+  "https://www.calcalist.co.il/conferences/article/rkk1odffqg",
+  "https://www.calcalist.co.il/local_news/article/h1psiugfxl",
+  "https://www.calcalist.co.il/local_news/article/ryfhyoffqg",
+  "https://www.calcalist.co.il/local_news/article/bkcu5dzfxl",
+  "https://www.calcalist.co.il/local_news/article/hjvuvifg7l"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -21884,7 +21890,8 @@
   "https://www.sadanews.ps/news/366296.html",
   "https://www.sadanews.ps/news/366300.html",
   "https://www.sadanews.ps/news/366304.html",
-  "https://www.sadanews.ps/business/366315.html"
+  "https://www.sadanews.ps/business/366315.html",
+  "https://www.sadanews.ps/news/366323.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -27083,8 +27090,6 @@
   "https://alquds.com/ar/posts/534451"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797241395",
-  "https://www.aljazeera.net/?t=1797243724",
   "https://www.aljazeera.net/?t=1797229934",
   "https://www.aljazeera.net/?t=1797161712",
   "https://www.aljazeera.net/?t=1797241059",
@@ -30082,7 +30087,9 @@
   "https://www.aljazeera.net/?t=1798630279",
   "https://www.aljazeera.net/?t=1798634916",
   "https://www.aljazeera.net/?t=1798631621",
-  "https://www.aljazeera.net/?t=1798212427"
+  "https://www.aljazeera.net/?t=1798212427",
+  "https://www.aljazeera.net/?t=1798636500",
+  "https://www.aljazeera.net/?t=1798631885"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -30939,7 +30946,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
