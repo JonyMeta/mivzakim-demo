@@ -11463,12 +11463,6 @@
   "https://www.haaretz.co.il/sport/other/2026-12-30/ty-article-magazine/.premium/000001a2-c33f-d347-a7a3-c7bf555e0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/22084583",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22084648",
-  "https://www.israelhayom.co.il/tech/animals/article/22084592",
-  "https://www.israelhayom.co.il/news/crime/article/21962364",
-  "https://www.israelhayom.co.il/news/defense/article/22084674",
-  "https://www.israelhayom.co.il/travel/aviation/article/22084599",
   "https://www.israelhayom.co.il/sport/other-sports/article/22084735",
   "https://www.israelhayom.co.il/culture/tv/article/22084709",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22084715",
@@ -14462,7 +14456,13 @@
   "https://www.israelhayom.co.il/health/article/22176954",
   "https://www.israelhayom.co.il/mumlazim/article/22177204",
   "https://www.israelhayom.co.il/lifestyle/article/22177214",
-  "https://www.israelhayom.co.il/news/crime/article/22177005"
+  "https://www.israelhayom.co.il/news/crime/article/22177005",
+  "https://www.israelhayom.co.il/sport/opinions-sport/article/22177289",
+  "https://www.israelhayom.co.il/news/defense/article/22177264",
+  "https://www.israelhayom.co.il/travel/travel-in-israel/article/22177311",
+  "https://www.israelhayom.co.il/forreal/localy/article/22176213",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22176972",
+  "https://www.israelhayom.co.il/news/local/article/22177426"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -18962,7 +18962,7 @@
   "https://www.calcalist.co.il/local_news/car/article/hjq6j5fm7e",
   "https://www.calcalist.co.il/real-estate/article/b29b8j6bn"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -31011,5 +31011,7 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
