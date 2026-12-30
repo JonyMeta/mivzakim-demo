@@ -2782,7 +2782,8 @@
   "https://www.ynet.co.il/news/article/hypayifgxe",
   "https://www.ynet.co.il/news/article/skrptigzxx",
   "https://www.ynet.co.il/news/article/bkr9fpfmme",
-  "https://www.ynet.co.il/news/article/hkh0xdgzxe"
+  "https://www.ynet.co.il/news/article/hkh0xdgzxe",
+  "https://www.ynet.co.il/news/article/rybewwmzqg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7147,7 +7148,8 @@
   "1403922",
   "1403924",
   "1403931",
-  "1403946"
+  "1403946",
+  "1403953"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -23976,10 +23978,6 @@
   "https://www.wattan.net/ar/news/505591.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529843",
-  "https://alquds.com/ar/posts/529844",
-  "https://alquds.com/ar/posts/529845",
-  "https://alquds.com/ar/posts/529846",
   "https://alquds.com/ar/posts/529847",
   "https://alquds.com/ar/community/5421",
   "https://alquds.com/ar/posts/529848",
@@ -26975,7 +26973,11 @@
   "https://alquds.com/ar/posts/534394",
   "https://alquds.com/ar/posts/534397",
   "https://alquds.com/ar/posts/534398",
-  "https://alquds.com/ar/posts/534399"
+  "https://alquds.com/ar/posts/534399",
+  "https://alquds.com/ar/posts/534403",
+  "https://alquds.com/ar/posts/534404",
+  "https://alquds.com/ar/posts/534405",
+  "https://alquds.com/ar/posts/534406"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797233846",
@@ -30829,7 +30831,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
