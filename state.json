@@ -11504,7 +11504,6 @@
   "https://www.haaretz.co.il/news/world/asia/2026-12-30/ty-article/.premium/000001a2-c807-ddf1-abba-fda7015e0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/tv/article/22085598",
   "https://www.israelhayom.co.il/forreal/localy/article/22085460",
   "https://www.israelhayom.co.il/sport/offside/article/22085603",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22085568",
@@ -14503,7 +14502,8 @@
   "https://www.israelhayom.co.il/news/education/article/22178647",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22178848",
   "https://www.israelhayom.co.il/culture/tv/article/22178544",
-  "https://www.israelhayom.co.il/sport/offside/article/22178991"
+  "https://www.israelhayom.co.il/sport/offside/article/22178991",
+  "https://www.israelhayom.co.il/news/politics/article/22178548"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15613,7 +15613,8 @@
   "https://www.jpost.com/israel-news/sports/article-919860",
   "https://www.jpost.com/israel-news/sports/article-919862",
   "https://www.jpost.com/israel-news/article-919861",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919863"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919863",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919866"
  ],
  "globes": [
   "1001565252",
@@ -24236,10 +24237,10 @@
   "https://www.wattan.net/ar/news/505624.html",
   "https://www.wattan.net/ar/news/505625.html",
   "https://www.wattan.net/ar/news/505626.html",
-  "https://www.wattan.net/ar/news/505627.html"
+  "https://www.wattan.net/ar/news/505627.html",
+  "https://www.wattan.net/ar/news/505629.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530037",
   "https://alquds.com/ar/posts/530038",
   "https://alquds.com/ar/posts/530039",
   "https://alquds.com/ar/posts/530040",
@@ -27238,14 +27239,10 @@
   "https://alquds.com/ar/posts/534571",
   "https://alquds.com/ar/posts/534573",
   "https://alquds.com/ar/posts/534574",
-  "https://alquds.com/ar/posts/534575"
+  "https://alquds.com/ar/posts/534575",
+  "https://alquds.com/ar/posts/534579"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797160865",
-  "https://www.aljazeera.net/?t=1797254657",
-  "https://www.aljazeera.net/?p=10255222",
-  "https://www.aljazeera.net/?t=1797260545",
-  "https://www.aljazeera.net/?t=1797261487",
   "https://www.aljazeera.net/?t=1797261587",
   "https://www.aljazeera.net/?t=1797245011",
   "https://www.aljazeera.net/?t=1797258682",
@@ -30240,7 +30237,12 @@
   "https://www.aljazeera.net/?t=1798635096",
   "https://www.aljazeera.net/?t=1798644472",
   "https://www.aljazeera.net/?t=1798649201",
-  "https://www.aljazeera.net/?t=1798643133"
+  "https://www.aljazeera.net/?t=1798643133",
+  "https://www.aljazeera.net/?t=1798641934",
+  "https://www.aljazeera.net/?t=1798634535",
+  "https://www.aljazeera.net/?t=1798648769",
+  "https://www.aljazeera.net/?t=1798642783",
+  "https://www.aljazeera.net/?t=1798647351"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -31100,8 +31102,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
