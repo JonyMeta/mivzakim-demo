@@ -2770,7 +2770,8 @@
   "https://www.ynet.co.il/news/article/by5blefm7e",
   "https://www.ynet.co.il/news/article/s1oydnmzqe",
   "https://www.ynet.co.il/news/article/rk3waezgxg",
-  "https://www.ynet.co.il/news/article/hylianmmxe"
+  "https://www.ynet.co.il/news/article/hylianmmxe",
+  "https://www.ynet.co.il/news/article/syf4esmg7l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7110,7 +7111,8 @@
   "1403863",
   "1403865",
   "1403866",
-  "1403870"
+  "1403870",
+  "1403873"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -16686,7 +16688,8 @@
   "1001569454",
   "1001569598",
   "1001569591",
-  "1001569480"
+  "1001569480",
+  "1001569602"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -18723,7 +18726,8 @@
   "https://www.calcalist.co.il/calcalistech/article/rksl84mzxl",
   "https://www.calcalist.co.il/conferences/article/ryyj5f11mqg",
   "https://www.calcalist.co.il/article/r1bsyegzxe",
-  "https://www.calcalist.co.il/conferences/article/bymk2nzzml"
+  "https://www.calcalist.co.il/conferences/article/bymk2nzzml",
+  "https://www.calcalist.co.il/article/hj23ksfz7e"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -20284,7 +20288,8 @@
   "2026-12-30 09:45 25 שנה אחרי: נעצר חשוד נוסף במעורבות ברצח מוטי כהן",
   "2026-12-30 10:06 לאחר הסערה בעקבות הפוסטים שכתב: דוברו של סגן שר החוץ שפר התפטר מתפקידו",
   "2026-12-30 10:06 לאחר הסערה בעקבות פוסטים פרו-פלסטיניים שכתב: דוברו של סגן השר שפר התפטר מתפקידו",
-  "2026-12-30 10:15 כחלק מהתנאים לקבלת F-35: טורקיה הודיעה שהוציאה משימוש את מערכות ההגנה האווירית הרוסיות"
+  "2026-12-30 10:15 כחלק מהתנאים לקבלת F-35: טורקיה הודיעה שהוציאה משימוש את מערכות ההגנה האווירית הרוסיות",
+  "2026-12-30 09:45 25 שנה אחרי: נעצר חשוד נוסף במעורבות בפיגוע בו נרצח מוטי כהן"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23844,8 +23849,6 @@
   "https://www.wattan.net/ar/news/505581.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529792",
-  "https://alquds.com/ar/posts/529793",
   "https://alquds.com/ar/posts/529794",
   "https://alquds.com/ar/posts/529795",
   "https://alquds.com/ar/posts/529796",
@@ -26843,7 +26846,9 @@
   "https://alquds.com/ar/posts/534322",
   "https://alquds.com/ar/posts/534323",
   "https://alquds.com/ar/posts/534325",
-  "https://alquds.com/ar/posts/534326"
+  "https://alquds.com/ar/posts/534326",
+  "https://alquds.com/ar/posts/534329",
+  "https://alquds.com/ar/posts/534330"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797227193",
@@ -30158,7 +30163,8 @@
   "https://www.iranintl.com/en/202612296287",
   "https://www.iranintl.com/en/202612291644",
   "https://www.iranintl.com/en/202612309680",
-  "https://www.iranintl.com/en/202612305108"
+  "https://www.iranintl.com/en/202612305108",
+  "https://www.iranintl.com/en/202612307931"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
