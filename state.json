@@ -15603,7 +15603,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919853",
   "https://www.jpost.com/israel-news/sports/article-919860",
   "https://www.jpost.com/israel-news/sports/article-919862",
-  "https://www.jpost.com/israel-news/article-919861"
+  "https://www.jpost.com/israel-news/article-919861",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919863"
  ],
  "globes": [
   "1001565252",
@@ -16908,7 +16909,8 @@
   "1001569726",
   "1001569729",
   "1001569674",
-  "1001569687"
+  "1001569687",
+  "1001569679"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -31084,5 +31086,7 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
