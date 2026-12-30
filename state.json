@@ -7133,7 +7133,9 @@
   "1403885",
   "1403886",
   "1403894",
-  "1403916"
+  "1403916",
+  "1403918",
+  "1403919"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11357,18 +11359,6 @@
   "https://www.haaretz.co.il/news/world/america/2026-12-30/ty-article-magazine/.premium/000001a2-c64f-da91-afeb-eedfbd980000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/mumlazim/article/22081878",
-  "https://www.israelhayom.co.il/news/politics/article/22081559",
-  "https://www.israelhayom.co.il/sport/offside/article/22081790",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22081950",
-  "https://www.israelhayom.co.il/news/crime/article/22081718",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22081944",
-  "https://www.israelhayom.co.il/news/local/article/22081938",
-  "https://www.israelhayom.co.il/news/local/article/22082050",
-  "https://www.israelhayom.co.il/lifestyle/relationship/article/22081972",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22082094",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22081160",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22082237",
   "https://www.israelhayom.co.il/culture/radio/article/22082376",
   "https://www.israelhayom.co.il/news/politics/article/22082327",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22081576",
@@ -14356,7 +14346,19 @@
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22173822",
   "https://www.israelhayom.co.il/food/food-news/article/22173325",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22173826",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22173943"
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22173943",
+  "https://www.israelhayom.co.il/health/article/22173824",
+  "https://www.israelhayom.co.il/news/crime/article/22173613",
+  "https://www.israelhayom.co.il/forreal/localy/article/22173951",
+  "https://www.israelhayom.co.il/news/law/article/22173872",
+  "https://www.israelhayom.co.il/news/crime/article/22174025",
+  "https://www.israelhayom.co.il/business/real-estate/article/22173948",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22173722",
+  "https://www.israelhayom.co.il/news/geopolitics/article/22173420",
+  "https://www.israelhayom.co.il/business/consumers/article/22173543",
+  "https://www.israelhayom.co.il/forreal/global/article/22174141",
+  "https://www.israelhayom.co.il/forreal/localy/article/22173973",
+  "https://www.israelhayom.co.il/news/politics/article/22174150"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -18776,7 +18778,9 @@
   "https://www.calcalist.co.il/conferences/article/sy42hrmzqx",
   "https://www.calcalist.co.il/local_news/article/hkriwigf7x",
   "https://www.calcalist.co.il/market/article/rylfb8mzme",
-  "https://www.calcalist.co.il/conferences/article/ryo8osmmqx"
+  "https://www.calcalist.co.il/conferences/article/ryo8osmmqx",
+  "https://www.calcalist.co.il/conferences/article/s17nqmzz7e",
+  "https://www.calcalist.co.il/local_news/article/rkfisifgxx"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -21727,7 +21731,9 @@
   "https://www.sadanews.ps/business/366208.html",
   "https://www.sadanews.ps/news/366212.html",
   "https://www.sadanews.ps/news/366216.html",
-  "https://www.sadanews.ps/business/366220.html"
+  "https://www.sadanews.ps/business/366220.html",
+  "https://www.sadanews.ps/business/366224.html",
+  "https://www.sadanews.ps/news/366228.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -23910,8 +23916,6 @@
   "https://www.wattan.net/ar/news/505587.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529823",
-  "https://alquds.com/ar/posts/529822",
   "https://alquds.com/ar/posts/529825",
   "https://alquds.com/ar/posts/529826",
   "https://alquds.com/ar/posts/529827",
@@ -26909,7 +26913,9 @@
   "https://alquds.com/ar/posts/534350",
   "https://alquds.com/ar/posts/534351",
   "https://alquds.com/ar/posts/534367",
-  "https://alquds.com/ar/posts/534369"
+  "https://alquds.com/ar/posts/534369",
+  "https://alquds.com/ar/posts/534372",
+  "https://alquds.com/ar/posts/534373"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797229544",
@@ -30415,7 +30421,8 @@
   "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks",
   "https://www.axios.com/2026/12/28/cuba-drone-program-us-strikes",
   "https://www.axios.com/2026/12/28/trump-cuba-strikes-iran-war-rhetoric",
-  "https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel"
+  "https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel",
+  "https://www.axios.com/2026/12/30/google-trends-2026-iran-world-cup-trump-ai"
  ],
  "cnn": [
   "https://www.cnn.com/2026/11/30/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk",
