@@ -20696,7 +20696,8 @@
   "2026-12-30 22:15 דיווח ברשת CBS: טראמפ מכנס את בכירי הממשל לדיון קבינט בנוגע לאיראן",
   "2026-12-30 22:27 בורחת לליגה: מכבי ת\"א ניצחה 1:3 את הפועל ב\"ש, יחזקאל כבש שלושער",
   "2026-12-31 00:00 צה\"ל תקף והשמיד פיר תת-קרקעי של חיזבאללה סמוך למסגד בדרום לבנון",
-  "2026-12-31 00:29 גורם אמריקני: תקיפה מוגבלת באיראן בין האפשרויות שיידונו בקבינט, כדי להחזיר אותה למו\"מ"
+  "2026-12-31 00:29 גורם אמריקני: תקיפה מוגבלת באיראן בין האפשרויות שיידונו בקבינט, כדי להחזיר אותה למו\"מ",
+  "2026-12-31 01:01 דיווחים פלסטיניים: כמה פצועים בתקיפת צה\"ל בדירת מגורים במרכז העיר עזה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -24333,7 +24334,8 @@
   "https://www.wattan.net/ar/news/505640.html",
   "https://www.wattan.net/ar/news/505641.html",
   "https://www.wattan.net/ar/news/505642.html",
-  "https://www.wattan.net/ar/news/505643.html"
+  "https://www.wattan.net/ar/news/505643.html",
+  "https://www.wattan.net/ar/news/505644.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/530115",
@@ -27338,8 +27340,6 @@
   "https://alquds.com/ar/community/5747"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797255385",
-  "https://www.aljazeera.net/?t=1797279863",
   "https://www.aljazeera.net/?t=1797280183",
   "https://www.aljazeera.net/?t=1797276624",
   "https://www.aljazeera.net/?t=1797278367",
@@ -30337,7 +30337,9 @@
   "https://www.aljazeera.net/?t=1798667021",
   "https://www.aljazeera.net/?t=1798667474",
   "https://www.aljazeera.net/?t=1798663862",
-  "https://www.aljazeera.net/?t=1798667326"
+  "https://www.aljazeera.net/?t=1798667326",
+  "https://www.aljazeera.net/?t=1798666246",
+  "https://www.aljazeera.net/?t=1798662404"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -31204,7 +31206,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
