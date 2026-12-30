@@ -7136,7 +7136,9 @@
   "1403894",
   "1403916",
   "1403918",
-  "1403919"
+  "1403919",
+  "1403922",
+  "1403924"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -18783,7 +18785,9 @@
   "https://www.calcalist.co.il/market/article/rylfb8mzme",
   "https://www.calcalist.co.il/conferences/article/ryo8osmmqx",
   "https://www.calcalist.co.il/conferences/article/s17nqmzz7e",
-  "https://www.calcalist.co.il/local_news/article/rkfisifgxx"
+  "https://www.calcalist.co.il/local_news/article/rkfisifgxx",
+  "https://www.calcalist.co.il/conferences/article/hk2ssuzmxx",
+  "https://www.calcalist.co.il/conferences/article/hyxwv8zmqe"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -20350,7 +20354,8 @@
   "2026-12-30 10:34 בן 14 מבני ברק נעצר בחשד כי ביצע מעשים מגונים בקטינות בכמה אירועים שונים בעיר",
   "2026-12-30 10:46 בעקבות תקלה טכנית: שיבושים קשים בתנועת הרכבות באזור תל אביב",
   "2026-12-30 11:14 בגין \"פשעי טרור\": איחוד האמירויות הגישה כתב אישום נגד הטייס העומאני מטיסת פליי דובאי",
-  "2026-12-30 12:03 לאחר הדיווחים על מקרי סרטן בתלמידים בגליל ים: משרד הבריאות לא מצא צבר חריג של תחלואה"
+  "2026-12-30 12:03 לאחר הדיווחים על מקרי סרטן בתלמידים בגליל ים: משרד הבריאות לא מצא צבר חריג של תחלואה",
+  "2026-12-30 12:03 אחרי הדיווחים על מקרי סרטן בגליל ים – משרד הבריאות: אין צבר תחלואה חריג בשכונה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -21737,7 +21742,8 @@
   "https://www.sadanews.ps/news/366216.html",
   "https://www.sadanews.ps/business/366220.html",
   "https://www.sadanews.ps/business/366224.html",
-  "https://www.sadanews.ps/news/366228.html"
+  "https://www.sadanews.ps/news/366228.html",
+  "https://www.sadanews.ps/business/366232.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -30771,7 +30777,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
