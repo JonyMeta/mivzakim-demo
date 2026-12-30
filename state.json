@@ -4949,7 +4949,9 @@
   "https://www.timesofisrael.com/liveblog_entry/greek-government-bans-officials-from-testifying-in-trial-over-israeli-made-spyware/",
   "https://www.timesofisrael.com/liveblog_entry/trump-says-putin-gave-him-strong-feeling-that-he-wants-to-end-ukraine-war/",
   "https://www.timesofisrael.com/liveblog_entry/israel-returns-bodies-of-6-gunmen-to-syria-weeks-after-border-clash/",
-  "https://www.timesofisrael.com/liveblog_entry/israeli-strike-said-to-target-bus-in-northern-lebanon/"
+  "https://www.timesofisrael.com/liveblog_entry/israeli-strike-said-to-target-bus-in-northern-lebanon/",
+  "https://www.timesofisrael.com/liveblog_entry/joint-list-appeals-to-fifa-over-anti-arab-chants-death-threats-at-jerusalem-soccer-game/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-confirms-strike-in-lebanons-tripoli-says-it-targeted-hezbollah-arms-shipment/"
  ],
  "maariv": [
   "1393456",
@@ -15556,7 +15558,8 @@
   "https://www.jpost.com/israel-news/article-919827",
   "https://www.jpost.com/israel-news/article-919828",
   "https://www.jpost.com/israel-news/defense-news/article-919833",
-  "https://www.jpost.com/israel-news/sports/article-919836"
+  "https://www.jpost.com/israel-news/sports/article-919836",
+  "https://www.jpost.com/israel-news/defense-news/article-919837"
  ],
  "globes": [
   "1001565252",
@@ -18949,7 +18952,7 @@
   "https://www.calcalist.co.il/local_news/article/syprz9fmqe",
   "https://www.calcalist.co.il/market/article/skz2m9mf7l"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -20529,7 +20532,8 @@
   "2026-12-30 15:26 טרגדיה בברזיל: שוער קבוצת סנטוס דיוגנס ויניסיוס ומשפחתו נהרגו בתאונת שיט",
   "2026-12-30 15:57 חברי כנסת מהרשימה המשותפת פנו לפיפ\"א בעקבות אירועי הגזענות בטדי",
   "2026-12-30 16:32 דיווחים ראשוניים על תקיפת כטב\"ם בעיר טריפולי שבעומק לבנון",
-  "2026-12-30 16:32 חיל האויר תקף אוטובוס שהעביר אמצעי לחימה בטריפולי שבעומק לבנון"
+  "2026-12-30 16:32 חיל האויר תקף אוטובוס שהעביר אמצעי לחימה בטריפולי שבעומק לבנון",
+  "2026-12-30 16:54 על האוטובוס שהותקף בלבנון - לוחית רישוי סורית"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -21932,7 +21936,8 @@
   "https://www.sadanews.ps/business/366315.html",
   "https://www.sadanews.ps/news/366323.html",
   "https://www.sadanews.ps/articles/366327.html",
-  "https://www.sadanews.ps/business/366331.html"
+  "https://www.sadanews.ps/business/366331.html",
+  "https://www.sadanews.ps/news/366342.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -24132,8 +24137,6 @@
   "https://www.wattan.net/ar/news/505613.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529952",
-  "https://alquds.com/ar/posts/529953",
   "https://alquds.com/ar/posts/529954",
   "https://alquds.com/ar/posts/529957",
   "https://alquds.com/ar/posts/529958",
@@ -27131,7 +27134,9 @@
   "https://alquds.com/ar/posts/534498",
   "https://alquds.com/ar/posts/534500",
   "https://alquds.com/ar/posts/534501",
-  "https://alquds.com/ar/posts/534502"
+  "https://alquds.com/ar/posts/534502",
+  "https://alquds.com/ar/posts/534503",
+  "https://alquds.com/ar/posts/534504"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796822408",
