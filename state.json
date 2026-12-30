@@ -11479,8 +11479,6 @@
   "https://www.haaretz.co.il/magazine/2026-12-30/ty-article-magazine/.highlight/000001a2-c67d-df37-aff6-dfff0ff40000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/lifestyle/relationship/article/22084803",
-  "https://www.israelhayom.co.il/news/defense/article/22084951",
   "https://www.israelhayom.co.il/news/politics/article/22085063",
   "https://www.israelhayom.co.il/tech/tech-news/article/22084963",
   "https://www.israelhayom.co.il/culture/music/article/22085081",
@@ -14478,7 +14476,9 @@
   "https://www.israelhayom.co.il/magazine/hashavua/article/22177101",
   "https://www.israelhayom.co.il/forreal/localy/article/22176696",
   "https://www.israelhayom.co.il/news/politics/article/22177638",
-  "https://www.israelhayom.co.il/sport/offside/article/22177800"
+  "https://www.israelhayom.co.il/sport/offside/article/22177800",
+  "https://www.israelhayom.co.il/news/crime/article/22177840",
+  "https://www.israelhayom.co.il/culture/tv/article/22177767"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15583,7 +15583,8 @@
   "https://www.jpost.com/israel-news/defense-news/article-919837",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919834",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919847",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919850"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919850",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919853"
  ],
  "globes": [
   "1001565252",
@@ -20571,7 +20572,8 @@
   "2026-12-30 16:54 על האוטובוס שהותקף בלבנון הייתה לוחית רישוי סורית",
   "2026-12-30 17:15 צעיר בן 21 נפצע קשה בתאונת דרכים סמוך לחורה שבנגב",
   "2026-12-30 17:36 נציגי המשטרה בדיון חסוי: ביקשנו לפתוח בחקירה נגד 132 אנשים בחשד להסתה במחאה נגד הממשלה",
-  "2026-12-30 16:54 התקיפה בלבנון: האוטובוס נשא לוחית רישוי סורית"
+  "2026-12-30 16:54 התקיפה בלבנון: האוטובוס נשא לוחית רישוי סורית",
+  "2026-12-30 17:36 נציגי המשטרה בדיון חסוי: ביקשנו לפתוח בחקירה נגד 132 אנשים בחשד להסתה בהפגנה נגד הממשלה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -27188,8 +27190,6 @@
   "https://alquds.com/ar/posts/534550"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797248474",
-  "https://www.aljazeera.net/?t=1797258338",
   "https://www.aljazeera.net/?t=1797245766",
   "https://www.aljazeera.net/?t=1797253444",
   "https://www.aljazeera.net/?t=1797250278",
@@ -30187,7 +30187,9 @@
   "https://www.aljazeera.net/?t=1797850534",
   "https://www.aljazeera.net/?t=1798622452",
   "https://www.aljazeera.net/?t=1798645530",
-  "https://www.aljazeera.net/?t=1798633602"
+  "https://www.aljazeera.net/?t=1798633602",
+  "https://www.aljazeera.net/?t=1798637451",
+  "https://www.aljazeera.net/?t=1798644867"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
