@@ -2798,7 +2798,8 @@
   "https://www.ynet.co.il/news/article/bktbcfzzxe",
   "https://www.ynet.co.il/news/article/h11wotzmql",
   "https://www.ynet.co.il/news/article/h1sxe5fgmx",
-  "https://www.ynet.co.il/news/article/hjqz7qfzmx"
+  "https://www.ynet.co.il/news/article/hjqz7qfzmx",
+  "https://www.ynet.co.il/news/article/rji4n5ggql"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -11441,9 +11442,6 @@
   "https://www.haaretz.co.il/news/politics/2026-12-30/ty-article/.premium/000001a2-c704-d295-a7ef-dfcd5db00000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/article/21711648",
-  "https://www.israelhayom.co.il/news/world-news/article/21696264",
-  "https://www.israelhayom.co.il/news/local/article/21695990",
   "https://www.israelhayom.co.il/news/politics/article/22083697",
   "https://www.israelhayom.co.il/news/world-news/usa/article/21662631",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22081162",
@@ -14440,7 +14438,10 @@
   "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22176428",
   "https://www.israelhayom.co.il/news/world-news/other/article/22176355",
   "https://www.israelhayom.co.il/news/local/article/22176531",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22176338"
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22176338",
+  "https://www.israelhayom.co.il/business/consumers/article/22176638",
+  "https://www.israelhayom.co.il/travel/aviation/article/22176748",
+  "https://www.israelhayom.co.il/food/new-products/article/22176304"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -24114,9 +24115,6 @@
   "https://www.wattan.net/ar/news/505613.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529908",
-  "https://alquds.com/ar/posts/529910",
-  "https://alquds.com/ar/posts/529913",
   "https://alquds.com/ar/posts/529920",
   "https://alquds.com/ar/posts/529924",
   "https://alquds.com/ar/posts/529930",
@@ -27113,10 +27111,12 @@
   "https://alquds.com/ar/posts/534467",
   "https://alquds.com/ar/posts/534468",
   "https://alquds.com/ar/posts/534469",
-  "https://alquds.com/ar/posts/534471"
+  "https://alquds.com/ar/posts/534471",
+  "https://alquds.com/ar/posts/534472",
+  "https://alquds.com/ar/posts/534475",
+  "https://alquds.com/ar/posts/534476"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797235527",
   "https://www.aljazeera.net/?t=1796917415",
   "https://www.aljazeera.net/?t=1797243819",
   "https://www.aljazeera.net/?t=1797234889",
@@ -30115,7 +30115,8 @@
   "https://www.aljazeera.net/?t=1798543418",
   "https://www.aljazeera.net/?t=1798626630",
   "https://www.aljazeera.net/?t=1798633560",
-  "https://www.aljazeera.net/?t=1798634320"
+  "https://www.aljazeera.net/?t=1798634320",
+  "https://www.aljazeera.net/?t=1798622508"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
