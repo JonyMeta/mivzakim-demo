@@ -4952,7 +4952,8 @@
   "https://www.timesofisrael.com/liveblog_entry/israel-returns-bodies-of-6-gunmen-to-syria-weeks-after-border-clash/",
   "https://www.timesofisrael.com/liveblog_entry/israeli-strike-said-to-target-bus-in-northern-lebanon/",
   "https://www.timesofisrael.com/liveblog_entry/joint-list-appeals-to-fifa-over-anti-arab-chants-death-threats-at-jerusalem-soccer-game/",
-  "https://www.timesofisrael.com/liveblog_entry/idf-confirms-strike-in-lebanons-tripoli-says-it-targeted-hezbollah-arms-shipment/"
+  "https://www.timesofisrael.com/liveblog_entry/idf-confirms-strike-in-lebanons-tripoli-says-it-targeted-hezbollah-arms-shipment/",
+  "https://www.timesofisrael.com/liveblog_entry/police-said-to-request-opening-of-132-incitement-cases-linked-to-anti-government-riots/"
  ],
  "maariv": [
   "1393456",
@@ -7201,7 +7202,8 @@
   "1404023",
   "1404029",
   "1404034",
-  "1404035"
+  "1404035",
+  "1404047"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -15567,7 +15569,8 @@
   "https://www.jpost.com/israel-news/article-919828",
   "https://www.jpost.com/israel-news/defense-news/article-919833",
   "https://www.jpost.com/israel-news/sports/article-919836",
-  "https://www.jpost.com/israel-news/defense-news/article-919837"
+  "https://www.jpost.com/israel-news/defense-news/article-919837",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919834"
  ],
  "globes": [
   "1001565252",
@@ -18965,7 +18968,8 @@
   "https://www.calcalist.co.il/local_news/article/skown5ggmx",
   "https://www.calcalist.co.il/local_news/car/article/hjq6j5fm7e",
   "https://www.calcalist.co.il/real-estate/article/b29b8j6bn",
-  "https://www.calcalist.co.il/calcalistech/article/h1nezjmzxg"
+  "https://www.calcalist.co.il/calcalistech/article/h1nezjmzxg",
+  "https://www.calcalist.co.il/real-estate/article/syafusffqx"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
@@ -24156,12 +24160,10 @@
   "https://www.wattan.net/ar/news/505615.html",
   "https://www.wattan.net/ar/news/505616.html",
   "https://www.wattan.net/ar/news/505617.html",
-  "https://www.wattan.net/ar/news/505618.html"
+  "https://www.wattan.net/ar/news/505618.html",
+  "https://www.wattan.net/ar/news/505619.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529978",
-  "https://alquds.com/ar/posts/529979",
-  "https://alquds.com/ar/posts/529980",
   "https://alquds.com/ar/posts/529981",
   "https://alquds.com/ar/posts/529982",
   "https://alquds.com/ar/posts/529983",
@@ -27158,11 +27160,12 @@
   "https://alquds.com/ar/community/5736",
   "https://alquds.com/ar/posts/534526",
   "https://alquds.com/ar/posts/534527",
-  "https://alquds.com/ar/posts/534528"
+  "https://alquds.com/ar/posts/534528",
+  "https://alquds.com/ar/posts/534529",
+  "https://alquds.com/ar/posts/534530",
+  "https://alquds.com/ar/posts/534531"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797241364",
-  "https://www.aljazeera.net/?t=1797256316",
   "https://www.aljazeera.net/?t=1797256312",
   "https://www.aljazeera.net/?t=1797250326",
   "https://www.aljazeera.net/?t=1796646405",
@@ -30160,7 +30163,9 @@
   "https://www.aljazeera.net/?t=1798643548",
   "https://www.aljazeera.net/?t=1798633417",
   "https://www.aljazeera.net/?t=1798633679",
-  "https://www.aljazeera.net/?t=1798644268"
+  "https://www.aljazeera.net/?t=1798644268",
+  "https://www.aljazeera.net/?t=1798640703",
+  "https://www.aljazeera.net/?t=1798631953"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
