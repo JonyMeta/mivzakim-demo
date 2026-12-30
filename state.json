@@ -7098,7 +7098,10 @@
   "1403816",
   "1403829",
   "1403835",
-  "1403836"
+  "1403836",
+  "1403849",
+  "1403851",
+  "1403852"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -15395,7 +15398,8 @@
   "https://www.jpost.com/israel-news/crime-in-israel/article-919756",
   "https://www.jpost.com/israel-news/defense-news/article-919758",
   "https://www.jpost.com/israel-news/article-919763",
-  "https://www.jpost.com/israel-news/article-919769"
+  "https://www.jpost.com/israel-news/article-919769",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919770"
  ],
  "globes": [
   "1001565252",
@@ -18700,7 +18704,9 @@
   "https://www.calcalist.co.il/magazine/article/enpqxymd3",
   "https://www.calcalist.co.il/article/bjhkkvzg7e",
   "https://www.calcalist.co.il/calcalistech/article/hjozaqff7x",
-  "https://www.calcalist.co.il/market/article/syr7q4gm7g"
+  "https://www.calcalist.co.il/market/article/syr7q4gm7g",
+  "https://www.calcalist.co.il/local_news/article/bkw6xvmfmg",
+  "https://www.calcalist.co.il/article/hy2if4mg7x"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -20256,7 +20262,8 @@
   "2026-12-30 08:19 צה\"ל ושב\"כ: חוסל מחבל חמאס שהחזיק בחטופים",
   "2026-12-30 08:34 שר התרבות והספורט נגד האלימות של אוהדי בית\"ר: מחליא ומסוכן, לא נותיר את ההסתה ללא תגובה",
   "2026-12-30 08:34 שר התרבות והספורט קריב נגד הגזענות בטדי: \"מחליא ומסוכן, לא נותיר את ההסתה ללא תגובה\"",
-  "2026-12-30 09:31 סמוטריץ' נגד המשטרה: אם היא לא תתפוס את המתפרעים בהפגנות, סימן שהיא רוצה שזה יקרה"
+  "2026-12-30 09:31 סמוטריץ' נגד המשטרה: אם היא לא תתפוס את המתפרעים בהפגנות, סימן שהיא רוצה שזה יקרה",
+  "2026-12-30 09:45 25 שנים אחרי: נעצר חשוד נוסף ברצח מוטי כהן בשטחי יהודה ושומרון"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23813,8 +23820,6 @@
   "https://www.wattan.net/ar/news/505578.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529777",
-  "https://alquds.com/ar/posts/529778",
   "https://alquds.com/ar/posts/529779",
   "https://alquds.com/ar/posts/529780",
   "https://alquds.com/ar/posts/529781",
@@ -26812,7 +26817,9 @@
   "https://alquds.com/ar/posts/534311",
   "https://alquds.com/ar/posts/534313",
   "https://alquds.com/ar/posts/534314",
-  "https://alquds.com/ar/posts/534317"
+  "https://alquds.com/ar/posts/534317",
+  "https://alquds.com/ar/community/5724",
+  "https://alquds.com/ar/community/5723"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1795680308",
@@ -30660,8 +30667,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
