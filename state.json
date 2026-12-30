@@ -2785,7 +2785,9 @@
   "https://www.ynet.co.il/news/article/hkh0xdgzxe",
   "https://www.ynet.co.il/news/article/rybewwmzqg",
   "https://www.ynet.co.il/news/article/bkzyuwmmmg",
-  "https://www.ynet.co.il/news/article/s13eypzgqe"
+  "https://www.ynet.co.il/news/article/s13eypzgqe",
+  "https://www.ynet.co.il/news/article/ryiatwfmmg",
+  "https://www.ynet.co.il/news/article/h10pivzz7g"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7153,7 +7155,9 @@
   "1403931",
   "1403946",
   "1403953",
-  "1403954"
+  "1403954",
+  "1403967",
+  "1403970"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11393,7 +11397,9 @@
   "https://www.haaretz.co.il/literature/tarbut-sifrot/2026-12-30/ty-article-magazine/.premium/000001a2-c57e-d347-a7a3-c5fef3750000",
   "https://www.haaretz.co.il/literature/prose/2026-12-30/ty-article/.premium/000001a2-c58a-d02c-affb-ef8e11990000",
   "https://www.haaretz.co.il/gallery/music/2026-12-30/ty-article-magazine/.premium/000001a2-9783-db17-afa6-f79f876e0000",
-  "https://www.haaretz.co.il/literature/tarbut-sifrot/2026-12-30/ty-article-magazine/.premium/000001a2-c597-d347-a7a3-c5974ac60000"
+  "https://www.haaretz.co.il/literature/tarbut-sifrot/2026-12-30/ty-article-magazine/.premium/000001a2-c597-d347-a7a3-c5974ac60000",
+  "https://www.haaretz.co.il/literature/tarbut-sifrot/2026-12-30/ty-article-magazine/.premium/000001a2-c5b1-da8c-a9e3-dfff4ade0000",
+  "https://www.haaretz.co.il/gallery/theater/2026-12-30/ty-article/000001a2-c6a9-de37-a5b6-c7bfc31f0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/opinions/article/22083497",
@@ -15490,7 +15496,8 @@
   "https://www.jpost.com/israel-news/crime-in-israel/article-919786",
   "https://www.jpost.com/israel-news/article-919789",
   "https://www.jpost.com/israel-news/article-919797",
-  "https://www.jpost.com/israel-news/article-919798"
+  "https://www.jpost.com/israel-news/article-919798",
+  "https://www.jpost.com/israel-news/article-919813"
  ],
  "globes": [
   "1001565252",
@@ -16777,7 +16784,8 @@
   "1001569620",
   "1001569623",
   "1001569246",
-  "1001569625"
+  "1001569625",
+  "1001569417"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -18851,7 +18859,9 @@
   "https://www.calcalist.co.il/local_news/car/article/bkeqovzf7l",
   "https://www.calcalistech.com/ctechnews/article/vxkmft3ix",
   "https://www.calcalist.co.il/market/article/dic5xfj6j",
-  "https://www.calcalist.co.il/local_news/article/rkg6jwfmqg"
+  "https://www.calcalist.co.il/local_news/article/rkg6jwfmqg",
+  "https://www.calcalist.co.il/shopping/article/syebiwzmql",
+  "https://www.calcalist.co.il/conferences/article/syvm2wzzqg"
  ],
  "_model": "gemini-3.1-flash-lite-preview",
  "kan": [
@@ -21817,7 +21827,8 @@
   "https://www.sadanews.ps/news/366255.html",
   "https://www.sadanews.ps/business/366259.html",
   "https://www.sadanews.ps/business/366270.html",
-  "https://www.sadanews.ps/business/366285.html"
+  "https://www.sadanews.ps/business/366285.html",
+  "https://www.sadanews.ps/news/366292.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -24002,10 +24013,10 @@
   "https://www.wattan.net/ar/news/505589.html",
   "https://www.wattan.net/ar/news/505590.html",
   "https://www.wattan.net/ar/news/505591.html",
-  "https://www.wattan.net/ar/news/505597.html"
+  "https://www.wattan.net/ar/news/505597.html",
+  "https://www.wattan.net/ar/news/505599.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529854",
   "https://alquds.com/ar/community/5424",
   "https://alquds.com/ar/posts/529857",
   "https://alquds.com/ar/posts/529858",
@@ -27004,7 +27015,8 @@
   "https://alquds.com/ar/posts/534413",
   "https://alquds.com/ar/posts/534414",
   "https://alquds.com/ar/posts/534415",
-  "https://alquds.com/ar/posts/534416"
+  "https://alquds.com/ar/posts/534416",
+  "https://alquds.com/ar/posts/534420"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797239763",
@@ -30860,7 +30872,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
