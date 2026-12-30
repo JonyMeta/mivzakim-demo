@@ -11471,11 +11471,6 @@
   "https://www.haaretz.co.il/magazine/blacklist/2026-12-30/ty-article/.highlight/000001a2-c789-d5cd-a1e3-effddc7a0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/other-sports/article/22084735",
-  "https://www.israelhayom.co.il/culture/tv/article/22084709",
-  "https://www.israelhayom.co.il/lifestyle/relationship/article/22084715",
-  "https://www.israelhayom.co.il/culture/tv/article/22084822",
-  "https://www.israelhayom.co.il/news/trending-online/article/22080555",
   "https://www.israelhayom.co.il/tech/tech-news/article/22084707",
   "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22079409",
   "https://www.israelhayom.co.il/news/local/article/22084899",
@@ -14470,7 +14465,12 @@
   "https://www.israelhayom.co.il/travel/travel-in-israel/article/22177311",
   "https://www.israelhayom.co.il/forreal/localy/article/22176213",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22176972",
-  "https://www.israelhayom.co.il/news/local/article/22177426"
+  "https://www.israelhayom.co.il/news/local/article/22177426",
+  "https://www.israelhayom.co.il/tech/animals/article/22176876",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22177555",
+  "https://www.israelhayom.co.il/news/politics/article/22177545",
+  "https://www.israelhayom.co.il/culture/films/article/22177628",
+  "https://www.israelhayom.co.il/business/article/22177205"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15573,7 +15573,8 @@
   "https://www.jpost.com/israel-news/defense-news/article-919833",
   "https://www.jpost.com/israel-news/sports/article-919836",
   "https://www.jpost.com/israel-news/defense-news/article-919837",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919834"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919834",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919847"
  ],
  "globes": [
   "1001565252",
@@ -20558,7 +20559,8 @@
   "2026-12-30 16:54 על האוטובוס שהותקף בלבנון - לוחית רישוי סורית",
   "2026-12-30 16:54 על האוטובוס שהותקף בלבנון הייתה לוחית רישוי סורית",
   "2026-12-30 17:15 צעיר בן 21 נפצע קשה בתאונת דרכים סמוך לחורה שבנגב",
-  "2026-12-30 17:36 נציגי המשטרה בדיון חסוי: ביקשנו לפתוח בחקירה נגד 132 אנשים בחשד להסתה במחאה נגד הממשלה"
+  "2026-12-30 17:36 נציגי המשטרה בדיון חסוי: ביקשנו לפתוח בחקירה נגד 132 אנשים בחשד להסתה במחאה נגד הממשלה",
+  "2026-12-30 16:54 התקיפה בלבנון: האוטובוס נשא לוחית רישוי סורית"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -24168,11 +24170,10 @@
   "https://www.wattan.net/ar/news/505618.html",
   "https://www.wattan.net/ar/news/505619.html",
   "https://www.wattan.net/ar/news/505620.html",
-  "https://www.wattan.net/ar/news/505621.html"
+  "https://www.wattan.net/ar/news/505621.html",
+  "https://www.wattan.net/ar/news/505622.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529981",
-  "https://alquds.com/ar/posts/529982",
   "https://alquds.com/ar/posts/529983",
   "https://alquds.com/ar/posts/530002",
   "https://alquds.com/ar/posts/530003",
@@ -27170,7 +27171,9 @@
   "https://alquds.com/ar/posts/534528",
   "https://alquds.com/ar/posts/534529",
   "https://alquds.com/ar/posts/534530",
-  "https://alquds.com/ar/posts/534531"
+  "https://alquds.com/ar/posts/534531",
+  "https://alquds.com/ar/posts/534533",
+  "https://alquds.com/ar/posts/534534"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797256312",
