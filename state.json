@@ -4985,7 +4985,8 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-troops-come-under-fire-in-southern-syria-none-hurt-says-military/",
   "https://www.timesofisrael.com/liveblog_entry/senior-cops-said-to-criticize-restraint-at-right-wing-riots-say-arab-protests-would-face-harsher-response/",
   "https://www.timesofisrael.com/liveblog_entry/supreme-court-chief-settler-violence-suspects-are-jewish-terrorists-and-state-must-treat-them-that-way/",
-  "https://www.timesofisrael.com/liveblog_entry/herzog-vows-zero-tolerance-for-racism-in-meeting-with-israeli-arabs/"
+  "https://www.timesofisrael.com/liveblog_entry/herzog-vows-zero-tolerance-for-racism-in-meeting-with-israeli-arabs/",
+  "https://www.timesofisrael.com/liveblog_entry/trump-to-hold-cabinet-meeting-today-to-discuss-iran-says-us-official/"
  ],
  "maariv": [
   "1393456",
@@ -7245,7 +7246,8 @@
   "1404099",
   "1404104",
   "1404110",
-  "1404114"
+  "1404114",
+  "1404117"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11528,7 +11530,8 @@
   "https://www.haaretz.co.il/news/world/2026-12-30/ty-article/.premium/000001a2-c7fa-dc65-a1ff-f7ffa16c0000",
   "https://www.haaretz.co.il/sport/israel-soccer/2026-12-30/ty-article/000001a2-c882-de77-a7e7-fab391660000",
   "https://www.haaretz.co.il/news/world/middle-east/2026-12-30/ty-article/000001a2-c899-def8-a1aa-ff9b24650000",
-  "https://www.haaretz.co.il/news/world/europe/2026-12-30/ty-article/.premium/000001a2-c881-da05-adbb-e9dd33e10000"
+  "https://www.haaretz.co.il/news/world/europe/2026-12-30/ty-article/.premium/000001a2-c881-da05-adbb-e9dd33e10000",
+  "https://www.haaretz.co.il/news/world/middle-east/2026-12-30/ty-article/.premium/000001a2-c899-def8-a1aa-ff9b24650000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/world-news/other/article/22085948",
@@ -19076,7 +19079,7 @@
   "https://www.calcalist.co.il/market/article/s1sfuczmxx",
   "https://www.calcalistech.com/ctechnews/article/i4s4zxurm"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -24308,7 +24311,6 @@
   "https://www.wattan.net/ar/news/505640.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530083",
   "https://alquds.com/ar/posts/530084",
   "https://alquds.com/ar/posts/530085",
   "https://alquds.com/ar/posts/530088",
@@ -27307,18 +27309,10 @@
   "https://alquds.com/ar/posts/534615",
   "https://alquds.com/ar/posts/534616",
   "https://alquds.com/ar/posts/534617",
-  "https://alquds.com/ar/posts/534618"
+  "https://alquds.com/ar/posts/534618",
+  "https://alquds.com/ar/posts/534621"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797271004",
-  "https://www.aljazeera.net/?t=1797262382",
-  "https://www.aljazeera.net/?t=1797263289",
-  "https://www.aljazeera.net/?t=1797271972",
-  "https://www.aljazeera.net/?t=1797236191",
-  "https://www.aljazeera.net/?t=1797263007",
-  "https://www.aljazeera.net/?t=1796734743",
-  "https://www.aljazeera.net/?t=1797271982",
-  "https://www.aljazeera.net/?t=1797256521",
   "https://www.aljazeera.net/?t=1797265906",
   "https://www.aljazeera.net/?t=1797270916",
   "https://www.aljazeera.net/?t=1797247446",
@@ -30309,7 +30303,16 @@
   "https://www.aljazeera.net/?t=1798643468",
   "https://www.aljazeera.net/?t=1798627131",
   "https://www.aljazeera.net/?t=1798646863",
-  "https://www.aljazeera.net/?t=1798659992"
+  "https://www.aljazeera.net/?t=1798659992",
+  "https://www.aljazeera.net/?t=1798650044",
+  "https://www.aljazeera.net/?t=1798634988",
+  "https://www.aljazeera.net/?t=1798651479",
+  "https://www.aljazeera.net/?t=1798634777",
+  "https://www.aljazeera.net/?t=1798651482",
+  "https://www.aljazeera.net/?t=1798661163",
+  "https://www.aljazeera.net/?t=1798640492",
+  "https://www.aljazeera.net/?t=1798657910",
+  "https://www.aljazeera.net/?t=1798653871"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
