@@ -2777,7 +2777,9 @@
   "https://www.ynet.co.il/news/article/skogdrfgqg",
   "https://www.ynet.co.il/news/article/rkwyorzgxe",
   "https://www.ynet.co.il/news/article/rjemnlmmmg",
-  "https://www.ynet.co.il/news/article/rj005hizmxx"
+  "https://www.ynet.co.il/news/article/rj005hizmxx",
+  "https://www.ynet.co.il/news/article/hjnffigg7e",
+  "https://www.ynet.co.il/news/article/hypayifgxe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -11364,9 +11366,6 @@
   "https://www.haaretz.co.il/sport/other/2026-12-30/ty-article-magazine/.premium/000001a2-bc02-dcd0-adbf-bc174e920000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/radio/article/22082376",
-  "https://www.israelhayom.co.il/news/politics/article/22082327",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22081576",
   "https://www.israelhayom.co.il/news/politics/article/22082318",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22080513",
   "https://www.israelhayom.co.il/culture/radio/article/22082521",
@@ -14363,7 +14362,10 @@
   "https://www.israelhayom.co.il/business/consumers/article/22173543",
   "https://www.israelhayom.co.il/forreal/global/article/22174141",
   "https://www.israelhayom.co.il/forreal/localy/article/22173973",
-  "https://www.israelhayom.co.il/news/politics/article/22174150"
+  "https://www.israelhayom.co.il/news/politics/article/22174150",
+  "https://www.israelhayom.co.il/lifestyle/design/article/22174310",
+  "https://www.israelhayom.co.il/culture/music/article/22173843",
+  "https://www.israelhayom.co.il/health/article/22174314"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16736,7 +16738,9 @@
   "1001569602",
   "1001569477",
   "1001569419",
-  "1001569612"
+  "1001569612",
+  "1001569621",
+  "1001569618"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -21743,7 +21747,8 @@
   "https://www.sadanews.ps/business/366220.html",
   "https://www.sadanews.ps/business/366224.html",
   "https://www.sadanews.ps/news/366228.html",
-  "https://www.sadanews.ps/business/366232.html"
+  "https://www.sadanews.ps/business/366232.html",
+  "https://www.sadanews.ps/articles/366236.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -23926,7 +23931,6 @@
   "https://www.wattan.net/ar/news/505587.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/529830",
   "https://alquds.com/ar/posts/529831",
   "https://alquds.com/ar/posts/529832",
   "https://alquds.com/ar/posts/529833",
@@ -26925,7 +26929,8 @@
   "https://alquds.com/ar/posts/534374",
   "https://alquds.com/ar/posts/534375",
   "https://alquds.com/ar/posts/534376",
-  "https://alquds.com/ar/posts/534377"
+  "https://alquds.com/ar/posts/534377",
+  "https://alquds.com/ar/posts/534383"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797229544",
@@ -30242,7 +30247,8 @@
   "https://www.iranintl.com/en/202612309680",
   "https://www.iranintl.com/en/202612305108",
   "https://www.iranintl.com/en/202612307931",
-  "https://www.iranintl.com/en/202612300126"
+  "https://www.iranintl.com/en/202612300126",
+  "https://www.iranintl.com/en/202612299226"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
