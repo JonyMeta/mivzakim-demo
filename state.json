@@ -11283,7 +11283,9 @@
   "https://www.haaretz.co.il/gallery/television/tv-review/2026-12-30/ty-article/.premium/000001a2-c376-df37-aff6-dbf647330000",
   "https://www.haaretz.co.il/news/politi/2026-12-30/ty-article/.premium/000001a2-c37d-da91-afeb-ebffd18a0000",
   "https://www.haaretz.co.il/sport/nba/2026-12-30/ty-article/000001a2-c50a-d347-a7a3-c58aa8870000",
-  "https://www.haaretz.co.il/blogs/photoblog/2026-12-30/ty-article-magazine/000001a2-bb07-df37-aff6-bbb7ea250000"
+  "https://www.haaretz.co.il/blogs/photoblog/2026-12-30/ty-article-magazine/000001a2-bb07-df37-aff6-bbb7ea250000",
+  "https://www.haaretz.co.il/gallery/galleryfriday/2026-12-30/ty-article-magazine/.highlight/000001a2-c140-da8c-a9e3-dbfe5b0c0000",
+  "https://www.haaretz.co.il/sport/nba/2026-12-30/ty-article/000001a2-c546-d347-a7a3-c5c638820000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/health/article/22079588",
@@ -18670,7 +18672,8 @@
   "https://www.calcalist.co.il/local_news/article/hydc3v11zql",
   "https://www.calcalist.co.il/style/article/hkzz11dbmmg",
   "https://www.calcalist.co.il/market/article/gyeu3chai",
-  "https://www.calcalist.co.il/local_news/article/by2mlzfm7e"
+  "https://www.calcalist.co.il/local_news/article/by2mlzfm7e",
+  "https://www.calcalist.co.il/local_news/car/article/sysc8gff7g"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -30596,5 +30599,7 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
