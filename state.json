@@ -2806,7 +2806,8 @@
   "https://www.ynet.co.il/news/article/hybokszzqg",
   "https://www.ynet.co.il/news/article/hyvsosffmg",
   "https://www.ynet.co.il/news/article/ryhsuomfme",
-  "https://www.ynet.co.il/news/article/ryv3aogfxg"
+  "https://www.ynet.co.il/news/article/ryv3aogfxg",
+  "https://www.ynet.co.il/news/article/byk813mgme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -4957,7 +4958,8 @@
   "https://www.timesofisrael.com/liveblog_entry/joint-list-appeals-to-fifa-over-anti-arab-chants-death-threats-at-jerusalem-soccer-game/",
   "https://www.timesofisrael.com/liveblog_entry/idf-confirms-strike-in-lebanons-tripoli-says-it-targeted-hezbollah-arms-shipment/",
   "https://www.timesofisrael.com/liveblog_entry/police-said-to-request-opening-of-132-incitement-cases-linked-to-anti-government-riots/",
-  "https://www.timesofisrael.com/liveblog_entry/yemens-houthis-claim-to-have-attacked-four-sites-across-saudi-arabia/"
+  "https://www.timesofisrael.com/liveblog_entry/yemens-houthis-claim-to-have-attacked-four-sites-across-saudi-arabia/",
+  "https://www.timesofisrael.com/liveblog_entry/ron-lauder-to-step-down-as-president-of-world-jewish-congress-after-two-decades/"
  ],
  "maariv": [
   "1393456",
@@ -24191,7 +24193,6 @@
   "https://www.wattan.net/ar/news/505623.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530016",
   "https://alquds.com/ar/posts/530019",
   "https://alquds.com/ar/community/5436",
   "https://alquds.com/ar/posts/530020",
@@ -27190,7 +27191,8 @@
   "https://alquds.com/ar/posts/534546",
   "https://alquds.com/ar/posts/534547",
   "https://alquds.com/ar/posts/534548",
-  "https://alquds.com/ar/posts/534550"
+  "https://alquds.com/ar/posts/534550",
+  "https://alquds.com/ar/posts/534553"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797245766",
@@ -31052,5 +31054,7 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
