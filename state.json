@@ -4969,7 +4969,8 @@
   "https://www.timesofisrael.com/liveblog_entry/2-reported-killed-in-israeli-airstrike-in-central-gaza/",
   "https://www.timesofisrael.com/liveblog_entry/setting-up-test-for-opposition-barkat-submits-candidacy-for-judicial-selection-committee/",
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-assails-eisenkot-over-lack-of-jewish-majority-support-in-the-knesset-for-his-coalition/",
-  "https://www.timesofisrael.com/liveblog_entry/publishing-video-of-apartment-likud-accuses-eisenkot-of-lying-about-pms-residence/"
+  "https://www.timesofisrael.com/liveblog_entry/publishing-video-of-apartment-likud-accuses-eisenkot-of-lying-about-pms-residence/",
+  "https://www.timesofisrael.com/liveblog_entry/netanyahu-again-vows-to-back-government-if-it-carries-out-strike-on-iran/"
  ],
  "maariv": [
   "1393456",
@@ -11494,7 +11495,13 @@
   "https://www.haaretz.co.il/magazine/2026-12-30/ty-article-magazine/.highlight/000001a2-c67d-df37-aff6-dfff0ff40000",
   "https://www.haaretz.co.il/news/politics/2026-12-30/ty-article/.premium/000001a2-c754-dc56-a5ef-d775d2be0000",
   "https://www.haaretz.co.il/news/world/america/2026-12-30/ty-article/.premium/000001a2-c7be-dc65-a1ff-f7ffa4da0000",
-  "https://www.haaretz.co.il/digital/daily/2026-12-30/ty-article/.premium/000001a2-c7ac-da74-abb6-cfedd05a0000"
+  "https://www.haaretz.co.il/digital/daily/2026-12-30/ty-article/.premium/000001a2-c7ac-da74-abb6-cfedd05a0000",
+  "https://www.haaretz.co.il/opinions/letters/2026-12-30/ty-article-opinion/.premium/000001a2-c61d-d02c-affb-ef1f85530000",
+  "https://www.haaretz.co.il/opinions/2026-12-30/ty-article-opinion/.premium/000001a2-c7ee-dc56-a5ef-d7ffbfbd0000",
+  "https://www.haaretz.co.il/opinions/2026-12-30/ty-article-opinion/.premium/000001a2-c7d3-dc56-a5ef-d7f3f9a50000",
+  "https://www.haaretz.co.il/opinions/letters/2026-12-30/ty-article-opinion/.premium/000001a2-c6ab-da91-afeb-eebf3d950000",
+  "https://www.haaretz.co.il/opinions/zafrir/2026-12-30/ty-article-opinion/.premium/000001a2-c6df-d295-a7ef-dedf88d40000",
+  "https://www.haaretz.co.il/news/world/asia/2026-12-30/ty-article/.premium/000001a2-c807-ddf1-abba-fda7015e0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/culture/tv/article/22085598",
@@ -19019,7 +19026,7 @@
   "https://www.calcalist.co.il/conferences/article/r1ovungzxg",
   "https://www.calcalist.co.il/local_news/article/bjzy7pzm7e"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -24231,7 +24238,6 @@
   "https://www.wattan.net/ar/news/505627.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530036",
   "https://alquds.com/ar/posts/530037",
   "https://alquds.com/ar/posts/530038",
   "https://alquds.com/ar/posts/530039",
@@ -27230,7 +27236,8 @@
   "https://alquds.com/ar/posts/534570",
   "https://alquds.com/ar/posts/534571",
   "https://alquds.com/ar/posts/534573",
-  "https://alquds.com/ar/posts/534574"
+  "https://alquds.com/ar/posts/534574",
+  "https://alquds.com/ar/posts/534575"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797160865",
@@ -31092,5 +31099,7 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
