@@ -5109,7 +5109,8 @@
   "https://www.timesofisrael.com/liveblog_entry/southern-israel-experiences-magnitude-3-8-earthquake/",
   "https://www.timesofisrael.com/liveblog_entry/survivors-bereaved-brace-for-1st-anniversary-of-swiss-fire-tragedy/",
   "https://www.timesofisrael.com/liveblog_entry/jewish-groups-blast-chicago-mayor-for-tying-budget-fight-to-supremacists-who-obejct-to-his-2024-gaza-ceasefire-vote/",
-  "https://www.timesofisrael.com/liveblog_entry/new-transport-minister-backs-plan-to-open-another-international-airport-in-israel/"
+  "https://www.timesofisrael.com/liveblog_entry/new-transport-minister-backs-plan-to-open-another-international-airport-in-israel/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-chief-voices-support-for-battalion-commanders-questioned-for-using-human-shields-in-gaza/"
  ],
  "maariv": [
   "1393456",
@@ -7436,7 +7437,8 @@
   "1404428",
   "1404429",
   "1404434",
-  "1404436"
+  "1404436",
+  "1404442"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -19496,7 +19498,7 @@
   "https://www.calcalist.co.il/local_news/article/rjn0yx4f7g",
   "https://www.calcalist.co.il/local_news/article/hkgekg4mmg"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -24842,12 +24844,6 @@
   "https://www.wattan.net/ar/news/505682.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530429",
-  "https://alquds.com/ar/posts/530430",
-  "https://alquds.com/ar/posts/530431",
-  "https://alquds.com/ar/posts/530432",
-  "https://alquds.com/ar/posts/530434",
-  "https://alquds.com/ar/posts/530435",
   "https://alquds.com/ar/posts/530436",
   "https://alquds.com/ar/posts/530437",
   "https://alquds.com/ar/community/5456",
@@ -27841,7 +27837,13 @@
   "https://alquds.com/ar/posts/534943",
   "https://alquds.com/ar/posts/534944",
   "https://alquds.com/ar/community/5769",
-  "https://alquds.com/ar/posts/534945"
+  "https://alquds.com/ar/posts/534945",
+  "https://alquds.com/ar/posts/534947",
+  "https://alquds.com/ar/posts/534948",
+  "https://alquds.com/ar/posts/534949",
+  "https://alquds.com/ar/posts/534950",
+  "https://alquds.com/ar/posts/534951",
+  "https://alquds.com/ar/posts/534952"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797324886",
