@@ -22245,7 +22245,8 @@
   "https://www.sadanews.ps/business/366410.html",
   "https://www.sadanews.ps/news/366414.html",
   "https://www.sadanews.ps/news/366418.html",
-  "https://www.sadanews.ps/news/366422.html"
+  "https://www.sadanews.ps/news/366422.html",
+  "https://www.sadanews.ps/news/366426.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -24487,8 +24488,6 @@
   "https://www.wattan.net/ar/news/505657.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530159",
-  "https://alquds.com/ar/posts/530160",
   "https://alquds.com/ar/posts/530161",
   "https://alquds.com/ar/posts/530162",
   "https://alquds.com/ar/posts/530163",
@@ -27486,7 +27485,9 @@
   "https://alquds.com/ar/posts/534720",
   "https://alquds.com/ar/community/5753",
   "https://alquds.com/ar/community/5754",
-  "https://alquds.com/ar/posts/534722"
+  "https://alquds.com/ar/posts/534722",
+  "https://alquds.com/ar/posts/534723",
+  "https://alquds.com/ar/posts/534724"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797301867",
@@ -31361,7 +31362,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
