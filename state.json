@@ -2902,7 +2902,8 @@
   "https://www.ynet.co.il/news/article/bk11vobemxx",
   "https://www.ynet.co.il/news/article/hyvi2zvg7g",
   "https://www.ynet.co.il/news/article/rkqmemezxx",
-  "https://www.ynet.co.il/news/article/rk1vmgvzqg"
+  "https://www.ynet.co.il/news/article/rk1vmgvzqg",
+  "https://www.ynet.co.il/news/article/b1l11dzvfme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7448,7 +7449,9 @@
   "1404436",
   "1404442",
   "1404454",
-  "1404461"
+  "1404461",
+  "1404464",
+  "1404465"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11825,15 +11828,17 @@
   "https://www.haaretz.co.il/sport/israel-soccer/2026-12-31/ty-article-magazine/.premium/000001a2-cca1-de77-a7e7-feb14a820000",
   "https://www.haaretz.co.il/news/education/2026-12-31/ty-article/.premium/000001a2-ccbf-d607-a7ff-febfc66f0000",
   "https://www.haaretz.co.il/digital/daily/2026-12-31/ty-article/.premium/000001a2-cca0-d295-a7ef-dee9a6030000",
-  "https://www.haaretz.co.il/news/world/europe/2026-12-31/ty-article-magazine/.premium/000001a2-ccfc-d304-a5e7-fdfffca00000"
+  "https://www.haaretz.co.il/news/world/europe/2026-12-31/ty-article-magazine/.premium/000001a2-ccfc-d304-a5e7-fdfffca00000",
+  "https://www.haaretz.co.il/news/politics/2026-12-31/ty-article/000001a2-cd07-de77-a7e7-ffb7f1ed0000",
+  "https://www.haaretz.co.il/opinions/letters/2026-12-31/ty-article-opinion/.premium/000001a2-cc01-de77-a7e7-feb14ab00000",
+  "https://www.haaretz.co.il/opinions/2026-12-31/ty-article-opinion/.premium/000001a2-c99d-dc56-a5ef-dfbd4a5d0000",
+  "https://www.haaretz.co.il/opinions/2026-12-31/ty-article-opinion/.premium/000001a2-cc8a-d607-a7ff-fe9f41e00000",
+  "https://www.haaretz.co.il/opinions/2026-12-31/ty-article-opinion/.premium/000001a2-c925-de77-a7e7-fbb5246f0000",
+  "https://www.haaretz.co.il/opinions/2026-12-31/ty-article-opinion/.premium/000001a2-cb89-de77-a7e7-fbb964630000",
+  "https://www.haaretz.co.il/opinions/letters/2026-12-31/ty-article-opinion/.premium/000001a2-cbeb-d295-a7ef-dfebf36f0000",
+  "https://www.haaretz.co.il/opinions/2026-12-31/ty-article-opinion/.premium/000001a2-cbfe-d295-a7ef-dfff033b0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/offside/article/22093289",
-  "https://www.israelhayom.co.il/news/politics/article/22093440",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22091784",
-  "https://www.israelhayom.co.il/forreal/global/article/22093450",
-  "https://www.israelhayom.co.il/news/politics/article/22093414",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22093401",
   "https://www.israelhayom.co.il/business/article/22093474",
   "https://www.israelhayom.co.il/travel/aviation/article/22093534",
   "https://www.israelhayom.co.il/news/crime/article/22093571",
@@ -14827,7 +14832,13 @@
   "https://www.israelhayom.co.il/news/politics/article/22186848",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22186836",
   "https://www.israelhayom.co.il/magazine/shishabat/article/22179058",
-  "https://www.israelhayom.co.il/news/local/article/22186614"
+  "https://www.israelhayom.co.il/news/local/article/22186614",
+  "https://www.israelhayom.co.il/opinions/article/22186801",
+  "https://www.israelhayom.co.il/magazine/hashavua/article/22186774",
+  "https://www.israelhayom.co.il/news/crime/article/22187065",
+  "https://www.israelhayom.co.il/health/article/22186997",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22187030",
+  "https://www.israelhayom.co.il/culture/books/article/22178712"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17327,7 +17338,8 @@
   "1001569935",
   "1001569702",
   "1001569828",
-  "1001569922"
+  "1001569922",
+  "1001569894"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -19518,7 +19530,7 @@
   "https://www.calcalist.co.il/market/article/hkiyvb4zmx",
   "https://www.calcalist.co.il/local_news/article/hkiyvb4zmx"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -24874,7 +24886,6 @@
   "https://www.wattan.net/ar/news/505689.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530467",
   "https://alquds.com/ar/posts/530469",
   "https://alquds.com/ar/posts/530470",
   "https://alquds.com/ar/posts/530471",
@@ -27873,7 +27884,8 @@
   "https://alquds.com/ar/posts/534981",
   "https://alquds.com/ar/posts/534982",
   "https://alquds.com/ar/posts/534987",
-  "https://alquds.com/ar/posts/534988"
+  "https://alquds.com/ar/posts/534988",
+  "https://alquds.com/ar/posts/534989"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797329209",
@@ -31367,7 +31379,8 @@
   "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
   "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
   "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
-  "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html"
+  "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
+  "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -31703,7 +31716,8 @@
   "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026/card/what-more-iran-strikes-likely-means-for-oil-markets-j7268Nj8PekuCCtRQ9ep",
   "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026/card/treasury-yields-climb-as-threat-of-iran-strikes-stokes-inflation-fears-4L6DyEIizvj0aZM8q8Qg",
   "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026",
-  "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026/card/iran-inflation-risks-lift-dollar-to-highest-level-in-nearly-two-years-kY0EI57VJ2IF5jax64KU"
+  "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026/card/iran-inflation-risks-lift-dollar-to-highest-level-in-nearly-two-years-kY0EI57VJ2IF5jax64KU",
+  "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
