@@ -11632,14 +11632,6 @@
   "https://www.haaretz.co.il/blogs/vitakairys/2026-12-31/ty-article-magazine/000001a2-b801-da8c-a9e3-faff2cee0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/magazine/shishabat/article/22070513",
-  "https://www.israelhayom.co.il/tech/space/article/22087144",
-  "https://www.israelhayom.co.il/culture/films/article/22087296",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22088147",
-  "https://www.israelhayom.co.il/food/recommendations/article/22060921",
-  "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22086912",
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22088175",
-  "https://www.israelhayom.co.il/news/geopolitics/article/22088157",
   "https://www.israelhayom.co.il/forreal/localy/article/22088293",
   "https://www.israelhayom.co.il/news/politics/article/22088492",
   "https://www.israelhayom.co.il/news/crime/article/22088649",
@@ -14631,7 +14623,15 @@
   "https://www.israelhayom.co.il/news/politics/article/22180918",
   "https://www.israelhayom.co.il/news/defense/article/22180964",
   "https://www.israelhayom.co.il/news/local/article/22175103",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22181005"
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22181005",
+  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22181018",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22181078",
+  "https://www.israelhayom.co.il/culture/tv/article/22180950",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22181097",
+  "https://www.israelhayom.co.il/business/article/22181069",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22181140",
+  "https://www.israelhayom.co.il/health/article/22181281",
+  "https://www.israelhayom.co.il/news/politics/article/22181236"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -15759,7 +15759,8 @@
   "https://www.jpost.com/israel-news/defense-news/article-919881",
   "https://www.jpost.com/israel-news/article-919890",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919892",
-  "https://www.jpost.com/israel-news/culture/article-919903"
+  "https://www.jpost.com/israel-news/culture/article-919903",
+  "https://www.jpost.com/israel-news/culture/article-919910"
  ],
  "globes": [
   "1001565252",
@@ -20837,7 +20838,9 @@
   "2026-12-31 07:42 שגרירות ארה\"ב בהוואנה מציעה לאזרחים אמריקנים בקובה לשקול ולעזוב אותה בשל המצב הביטחוני",
   "2026-12-31 08:33 שלושה קצינים ששירתו כמג\"דים במהלך המלחמה בעזה נחקרו במצ\"ח בחשד לשימוש ב\"נוהל יתוש\"",
   "2026-12-31 09:02 דיווח: המודיעין האמריקני לא מצא הוכחות שקובה מפתחת טילים שמאיימים על ארה\"ב",
-  "2026-12-31 09:51 יו\"ר ועדת החוץ והביטחון על המתיחות מול איראן: ההנהגה הנוכחית לא תלך להרפתקה בלי מטרה"
+  "2026-12-31 09:51 יו\"ר ועדת החוץ והביטחון על המתיחות מול איראן: ההנהגה הנוכחית לא תלך להרפתקה בלי מטרה",
+  "2026-12-31 09:58 מנכ\"ל המשרד לביטחון הפנים: \"צריך יועצים חינוכיים לנערים שמתפרעים בהפגנות - ולא שב\"כ\"",
+  "2026-12-31 10:03 שר החוץ האיראני עראקצ'י: אנחנו מוכנים למלחמה יותר מאי פעם"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -22256,7 +22259,8 @@
   "https://www.sadanews.ps/news/366418.html",
   "https://www.sadanews.ps/news/366422.html",
   "https://www.sadanews.ps/news/366426.html",
-  "https://www.sadanews.ps/business/366430.html"
+  "https://www.sadanews.ps/business/366430.html",
+  "https://www.sadanews.ps/news/366434.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -24498,7 +24502,6 @@
   "https://www.wattan.net/ar/news/505657.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530181",
   "https://alquds.com/ar/posts/530182",
   "https://alquds.com/ar/posts/530183",
   "https://alquds.com/ar/posts/530184",
@@ -27497,11 +27500,10 @@
   "https://alquds.com/ar/posts/534732",
   "https://alquds.com/ar/posts/534733",
   "https://alquds.com/ar/posts/534735",
-  "https://alquds.com/ar/posts/534737"
+  "https://alquds.com/ar/posts/534737",
+  "https://alquds.com/ar/community/5757"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797299111",
-  "https://www.aljazeera.net/?t=1797294472",
   "https://www.aljazeera.net/?t=1797292917",
   "https://www.aljazeera.net/?t=1797303009",
   "https://www.aljazeera.net/?t=1797303338",
@@ -30499,7 +30501,9 @@
   "https://www.aljazeera.net/?t=1798700395",
   "https://www.aljazeera.net/?t=1798695494",
   "https://www.aljazeera.net/?t=1798696385",
-  "https://www.aljazeera.net/?t=1798700086"
+  "https://www.aljazeera.net/?t=1798700086",
+  "https://www.aljazeera.net/?t=1797148955",
+  "https://www.aljazeera.net/?t=1798698422"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -31372,8 +31376,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
