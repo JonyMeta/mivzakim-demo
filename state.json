@@ -2871,7 +2871,8 @@
   "https://www.ynet.co.il/news/article/hkk0mhqfxe",
   "https://www.ynet.co.il/news/article/rj7eah7gme",
   "https://www.ynet.co.il/news/article/bkkbgp7zmg",
-  "https://www.ynet.co.il/news/article/b1xa76qfqx"
+  "https://www.ynet.co.il/news/article/b1xa76qfqx",
+  "https://www.ynet.co.il/news/article/ryol86qzxe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5067,7 +5068,8 @@
   "https://www.timesofisrael.com/liveblog_entry/bereaved-minister-verbally-attacked-by-man-shouting-terror-supporter-eisenkot-opposition-fueling-dangerous-incitement/",
   "https://www.timesofisrael.com/liveblog_entry/may-her-name-be-erased-israel-railways-employee-summoned-to-hearing-over-curse-against-transportation-minister/",
   "https://www.timesofisrael.com/liveblog_entry/israels-population-grows-to-10-37-million-in-2026-as-migration-deficit-narrows-sharply/",
-  "https://www.timesofisrael.com/liveblog_entry/kkl-jnf-announces-plan-to-boost-zionist-settlement-in-mixed-jewish-arab-cities-in-galilee/"
+  "https://www.timesofisrael.com/liveblog_entry/kkl-jnf-announces-plan-to-boost-zionist-settlement-in-mixed-jewish-arab-cities-in-galilee/",
+  "https://www.timesofisrael.com/liveblog_entry/senior-iranian-official-we-will-inflict-painful-blows-across-region-if-attacked/"
  ],
  "maariv": [
   "1393456",
@@ -17194,7 +17196,8 @@
   "1001569809",
   "1001569817",
   "1001569816",
-  "1001569819"
+  "1001569819",
+  "1001569698"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -19358,7 +19361,9 @@
   "https://www.calcalist.co.il/local_news/article/s1udcnxzml",
   "https://www.calcalist.co.il/local_news/article/s1dusiqm7e",
   "https://www.calcalist.co.il/conferences/article/r1o1i6qm7e",
-  "https://www.calcalist.co.il/local_news/article/r18t46mfxe"
+  "https://www.calcalist.co.il/local_news/article/r18t46mfxe",
+  "https://www.calcalist.co.il/article/sjebl67z7l",
+  "https://www.calcalist.co.il/local_news/article/rjliv6mf7g"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -24668,10 +24673,10 @@
   "https://www.wattan.net/ar/news/505669.html",
   "https://www.wattan.net/ar/news/505670.html",
   "https://www.wattan.net/ar/news/505671.html",
-  "https://www.wattan.net/ar/news/505672.html"
+  "https://www.wattan.net/ar/news/505672.html",
+  "https://www.wattan.net/ar/news/505673.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530312",
   "https://alquds.com/ar/posts/530313",
   "https://alquds.com/ar/posts/530314",
   "https://alquds.com/ar/posts/530317",
@@ -27670,7 +27675,8 @@
   "https://alquds.com/ar/posts/534858",
   "https://alquds.com/ar/posts/534859",
   "https://alquds.com/ar/posts/534860",
-  "https://alquds.com/ar/posts/534862"
+  "https://alquds.com/ar/posts/534862",
+  "https://alquds.com/ar/posts/534863"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797316342",
