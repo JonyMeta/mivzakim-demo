@@ -5154,7 +5154,8 @@
   "https://www.timesofisrael.com/liveblog_entry/trump-names-lee-zeldin-as-acting-us-ambassador-to-un/",
   "https://www.timesofisrael.com/liveblog_entry/barnea-i-argued-with-netanyahu-about-qatari-payments-to-gaza-but-he-didnt-listen/",
   "https://www.timesofisrael.com/liveblog_entry/report-shin-bet-recruited-far-right-provocateur-mordechai-david-as-informant-in-2023/",
-  "https://www.timesofisrael.com/liveblog_entry/ex-mossad-director-syrias-president-sharaa-is-someone-israel-can-make-a-deal-with/"
+  "https://www.timesofisrael.com/liveblog_entry/ex-mossad-director-syrias-president-sharaa-is-someone-israel-can-make-a-deal-with/",
+  "https://www.timesofisrael.com/liveblog_entry/barnea-israel-could-have-rescued-more-living-hostages-if-it-was-willing-to-pay-higher-price/"
  ],
  "maariv": [
   "1393456",
@@ -24979,8 +24980,6 @@
   "https://www.wattan.net/ar/news/505699.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530519",
-  "https://alquds.com/ar/posts/530520",
   "https://alquds.com/ar/posts/530521",
   "https://alquds.com/ar/posts/530523",
   "https://alquds.com/ar/posts/530524",
@@ -27978,12 +27977,11 @@
   "https://alquds.com/ar/posts/535055",
   "https://alquds.com/ar/posts/535056",
   "https://alquds.com/ar/posts/535057",
-  "https://alquds.com/ar/posts/535058"
+  "https://alquds.com/ar/posts/535058",
+  "https://alquds.com/ar/posts/535059",
+  "https://alquds.com/ar/posts/535060"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797328335",
-  "https://www.aljazeera.net/?t=1797265355",
-  "https://www.aljazeera.net/?p=10261155",
   "https://www.aljazeera.net/?t=1797328991",
   "https://www.aljazeera.net/?t=1797346462",
   "https://www.aljazeera.net/?t=1797348836",
@@ -30980,7 +30978,10 @@
   "https://www.aljazeera.net/?t=1798752082",
   "https://www.aljazeera.net/?t=1798675108",
   "https://www.aljazeera.net/?t=1798744412",
-  "https://www.aljazeera.net/?t=1798737666"
+  "https://www.aljazeera.net/?t=1798737666",
+  "https://www.aljazeera.net/?t=1798751964",
+  "https://www.aljazeera.net/?t=1798731739",
+  "https://www.aljazeera.net/?t=1798749035"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -31885,5 +31886,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
