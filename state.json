@@ -15705,7 +15705,8 @@
   "https://www.jpost.com/israel-news/article-919880",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919883",
   "https://www.jpost.com/israel-news/crime-in-israel/article-919884",
-  "https://www.jpost.com/israel-news/defense-news/article-919881"
+  "https://www.jpost.com/israel-news/defense-news/article-919881",
+  "https://www.jpost.com/israel-news/article-919890"
  ],
  "globes": [
   "1001565252",
@@ -19144,7 +19145,7 @@
   "https://www.calcalist.co.il/local_news/article/hyynlufmxe",
   "https://www.calcalist.co.il/local_news/article/h1z8ynmmqe"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -20747,7 +20748,8 @@
   "2026-12-31 01:01 דיווחים פלסטיניים: כמה פצועים בתקיפת צה\"ל בדירת מגורים במרכז העיר עזה",
   "2026-12-31 01:16 החות'ים איימו לתקוף את מגדל אל-מג'דול בריאד וקראו לפנות אותו",
   "2026-12-31 03:42 דיווח בסוריה: צה\"ל עצר שני אנשים בכפר עאבדין, תושב נפצע מירי של חיל האוויר",
-  "2026-12-31 05:49 גבר כבן 50 נורה בטמרה, מצבו קשה"
+  "2026-12-31 05:49 גבר כבן 50 נורה בטמרה, מצבו קשה",
+  "2026-12-31 06:00 סיכום השנה של צה\"ל: יותר מ-4,000 מטרות הותקפו באיראן, כ-38 אלף תשתיות טרור הושמדו בצפון"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -31192,7 +31194,8 @@
   "https://www.wsj.com/business/energy-oil/this-analyst-nailed-the-iran-wars-impact-on-oil-heres-what-she-thinks-is-next-2b162c8f",
   "https://www.wsj.com/business/energy-oil/oil-prices-fall-despite-fresh-houthi-strikes-43bb5f7e",
   "https://www.wsj.com/world/middle-east/u-a-e-says-co-pilot-in-flydubai-attack-made-video-praising-al-qaeda-9cab3df1",
-  "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a"
+  "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a",
+  "https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
