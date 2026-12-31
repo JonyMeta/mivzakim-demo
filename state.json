@@ -7474,7 +7474,8 @@
   "1404473",
   "1404481",
   "1404483",
-  "1404487"
+  "1404487",
+  "1404490"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -21211,7 +21212,8 @@
   "2026-12-31 19:18 הליכוד נגד מינויי איזנקוט בוועדה האחראית על אבטחת אישים: \"מסכן את חיי נתניהו ומשפחתו\"",
   "2026-12-31 21:18 בישראל חוששים מתקיפה איראנית; גורמים בממשל: טראמפ טרם קיבל החלטה",
   "2026-12-31 21:19 בכיר במשטרה על הטיפול בפורעים ביו\"ש: \"צריך בעל בית אחד עם סמכות ואחריות\"",
-  "2026-12-31 21:19 הפגנות נגד הממשלה בכמה מוקדים בארץ, מוחים חסמו כבישים בירושלים"
+  "2026-12-31 21:19 הפגנות נגד הממשלה בכמה מוקדים בארץ, מוחים חסמו כבישים בירושלים",
+  "2026-12-31 21:46 טראמפ: המודיעין הישראלי העביר מידע לפיו כטב\"מים מקובה יכלו לתקוף את אחוזת מאר א-לאגו"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -24937,8 +24939,6 @@
   "https://www.wattan.net/ar/news/505694.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530482",
-  "https://alquds.com/ar/posts/530483",
   "https://alquds.com/ar/posts/530484",
   "https://alquds.com/ar/posts/530485",
   "https://alquds.com/ar/posts/530486",
@@ -27936,7 +27936,9 @@
   "https://alquds.com/ar/posts/535006",
   "https://alquds.com/ar/posts/535007",
   "https://alquds.com/ar/posts/535008",
-  "https://alquds.com/ar/posts/535012"
+  "https://alquds.com/ar/posts/535012",
+  "https://alquds.com/ar/posts/535013",
+  "https://alquds.com/ar/posts/535014"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797337428",
@@ -31840,7 +31842,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/irans-foreign-minister-says-country-is-primed-more-war-2027/",
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2
- }
+ "_racha": {}
 }
