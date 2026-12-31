@@ -7414,7 +7414,8 @@
   "1404395",
   "1404400",
   "1404402",
-  "1404403"
+  "1404403",
+  "1404407"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11787,9 +11788,6 @@
   "https://www.haaretz.co.il/news/picofweek/2026-12-31/ty-article-magazine/.premium/000001a2-cc59-d607-a7ff-fe5db4cc0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22091570",
-  "https://www.israelhayom.co.il/weather/article/22092532",
-  "https://www.israelhayom.co.il/news/local/article/22092606",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22092584",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22092668",
   "https://www.israelhayom.co.il/culture/tv/article/22088326",
@@ -14786,7 +14784,10 @@
   "https://www.israelhayom.co.il/sport/world-basketball/article/22185080",
   "https://www.israelhayom.co.il/news/politics/article/22185625",
   "https://www.israelhayom.co.il/news/crime/article/22185705",
-  "https://www.israelhayom.co.il/forreal/localy/article/22185799"
+  "https://www.israelhayom.co.il/forreal/localy/article/22185799",
+  "https://www.israelhayom.co.il/news/local/article/22185145",
+  "https://www.israelhayom.co.il/forreal/global/article/22185838",
+  "https://www.israelhayom.co.il/culture/music/article/22177769"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -24797,7 +24798,6 @@
   "https://www.wattan.net/ar/news/505681.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530409",
   "https://alquds.com/ar/posts/530410",
   "https://alquds.com/ar/posts/530411",
   "https://alquds.com/ar/posts/530413",
@@ -27796,11 +27796,10 @@
   "https://alquds.com/ar/posts/534929",
   "https://alquds.com/ar/posts/534932",
   "https://alquds.com/ar/posts/534934",
-  "https://alquds.com/ar/posts/534935"
+  "https://alquds.com/ar/posts/534935",
+  "https://alquds.com/ar/posts/534936"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797332564",
-  "https://www.aljazeera.net/?t=1797325114",
   "https://www.aljazeera.net/?t=1797333126",
   "https://www.aljazeera.net/?t=1797327783",
   "https://www.aljazeera.net/?t=1797331192",
@@ -30798,7 +30797,9 @@
   "https://www.aljazeera.net/?t=1798708478",
   "https://www.aljazeera.net/?t=1798725512",
   "https://www.aljazeera.net/?t=1798697843",
-  "https://www.aljazeera.net/?t=1798721024"
+  "https://www.aljazeera.net/?t=1798721024",
+  "https://www.aljazeera.net/?t=1798729469",
+  "https://www.aljazeera.net/?t=1798728640"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -31286,7 +31287,8 @@
   "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
   "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
   "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
-  "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html"
+  "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+  "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -31685,7 +31687,8 @@
   "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/",
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/",
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
-  "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
+  "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/",
+  "https://www.washingtonpost.com/world/2026/12/31/irans-foreign-minister-says-country-is-primed-more-war-2027/"
  ],
  "_racha": {}
 }
