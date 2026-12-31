@@ -19204,7 +19204,8 @@
   "https://www.calcalist.co.il/magazine/article/3ct0tohs6",
   "https://www.calcalist.co.il/magazine/article/82e3p4996",
   "https://www.calcalist.co.il/magazine/article/vlust88er",
-  "https://www.calcalist.co.il/magazine/article/9mxnszjws"
+  "https://www.calcalist.co.il/magazine/article/9mxnszjws",
+  "https://www.calcalist.co.il/local_news/article/bkwkruqgqe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -20813,7 +20814,8 @@
   "2026-12-31 06:00 סיכום השנה של צה\"ל: יותר מ-4,000 מטרות הותקפו באיראן, כ-38 אלף תשתיות טרור הושמדו בצפון",
   "2026-12-31 06:46 רוכב קורקינט חשמלי כבן 25 נפצע קשה מפגיעת רכב סמוך לצומת רחובות מזרח",
   "2026-12-31 07:42 שגרירות ארה\"ב בהוואנה מציעה לאזרחים אמריקנים בקובה לשקול ולעזוב אותה בשל המצב הביטחוני",
-  "2026-12-31 08:33 שלושה קצינים ששירתו כמג\"דים במהלך המלחמה בעזה נחקרו במצ\"ח בחשד לשימוש ב\"נוהל יתוש\""
+  "2026-12-31 08:33 שלושה קצינים ששירתו כמג\"דים במהלך המלחמה בעזה נחקרו במצ\"ח בחשד לשימוש ב\"נוהל יתוש\"",
+  "2026-12-31 09:02 דיווח: המודיעין האמריקני לא מצא הוכחות שקובה מפתחת טילים שמאיימים על ארה\"ב"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -31344,7 +31346,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2
- }
+ "_racha": {}
 }
