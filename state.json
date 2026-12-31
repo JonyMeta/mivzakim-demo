@@ -2873,7 +2873,8 @@
   "https://www.ynet.co.il/news/article/bkkbgp7zmg",
   "https://www.ynet.co.il/news/article/b1xa76qfqx",
   "https://www.ynet.co.il/news/article/ryol86qzxe",
-  "https://www.ynet.co.il/news/article/synif6xzxx"
+  "https://www.ynet.co.il/news/article/synif6xzxx",
+  "https://www.ynet.co.il/news/article/b1g11naxmqx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -17200,7 +17201,8 @@
   "1001569816",
   "1001569819",
   "1001569698",
-  "1001569752"
+  "1001569752",
+  "1001569842"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -31568,5 +31570,7 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
