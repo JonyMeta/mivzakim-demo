@@ -2874,7 +2874,8 @@
   "https://www.ynet.co.il/news/article/b1xa76qfqx",
   "https://www.ynet.co.il/news/article/ryol86qzxe",
   "https://www.ynet.co.il/news/article/synif6xzxx",
-  "https://www.ynet.co.il/news/article/b1g11naxmqx"
+  "https://www.ynet.co.il/news/article/b1g11naxmqx",
+  "https://www.ynet.co.il/news/article/r100lapxg7l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -11723,7 +11724,8 @@
   "https://www.haaretz.co.il/gallery/cinema/movie-reviews/2026-12-31/ty-article-review/.premium/000001a2-cba1-ded7-a7ff-dbb1d8be0000",
   "https://www.haaretz.co.il/news/world/america/2026-12-31/ty-article-magazine/.premium/000001a2-cb52-d607-a7ff-fb5ffc510000",
   "https://www.haaretz.co.il/news/law/2026-12-31/ty-article/.highlight/000001a2-cb65-d607-a7ff-fb7d5c010000",
-  "https://www.haaretz.co.il/digital/podcast/weekly/2026-12-31/ty-article-podcast/000001a2-cb9f-d607-a7ff-fb9f93e80000"
+  "https://www.haaretz.co.il/digital/podcast/weekly/2026-12-31/ty-article-podcast/000001a2-cb9f-d607-a7ff-fb9f93e80000",
+  "https://www.haaretz.co.il/food/2026-12-31/ty-article-magazine/.premium/000001a2-50d4-d276-abae-dbd7e6b20000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22091142",
@@ -19369,7 +19371,8 @@
   "https://www.calcalist.co.il/local_news/article/r18t46mfxe",
   "https://www.calcalist.co.il/article/sjebl67z7l",
   "https://www.calcalist.co.il/local_news/article/rjliv6mf7g",
-  "https://www.calcalist.co.il/local_news/quiz/article/skqdy9xfml"
+  "https://www.calcalist.co.il/local_news/quiz/article/skqdy9xfml",
+  "https://www.calcalist.co.il/local_news/article/rjlhptqgqe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -20991,7 +20994,8 @@
   "2026-12-31 12:58 אדם התפרץ לעבר השרה שירה שפירא, מפלגת ישר: \"נתניהו חייב לרדת מהמרפסת, למילים יש משמעות\"",
   "2026-12-31 13:19 שני בני 15 מאזור ירושלים יואשמו בהצתת פח בהפגנה נגד הממשלה בתל אביב",
   "2026-12-31 13:53 שר הביטחון: ערוכים לכל התפתחות בכל הזירות, גם באיראן. כרגע אין שינוי בהנחיות",
-  "2026-12-31 13:57 בכיר איראני ל-CNN: אם ארה\"ב תתקוף, נצא למלחמה מלאה ורחבה יותר"
+  "2026-12-31 13:57 בכיר איראני ל-CNN: אם ארה\"ב תתקוף, נצא למלחמה מלאה ורחבה יותר",
+  "2026-12-31 14:24 מד\"א: פועל בן 25 נפצע קשה במהלך עבודות גיזום עצים במבשרת ציון"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -22427,7 +22431,8 @@
   "https://www.sadanews.ps/news/366486.html",
   "https://www.sadanews.ps/news/366490.html",
   "https://www.sadanews.ps/news/366494.html",
-  "https://www.sadanews.ps/news/366498.html"
+  "https://www.sadanews.ps/news/366498.html",
+  "https://www.sadanews.ps/news/366502.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -31570,7 +31575,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
