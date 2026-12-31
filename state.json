@@ -5104,7 +5104,8 @@
   "https://www.timesofisrael.com/liveblog_entry/iran-linked-hackers-publish-cctv-footage-falsely-claim-it-was-filmed-inside-airbase/",
   "https://www.timesofisrael.com/liveblog_entry/saudi-led-coalition-says-houthis-have-begun-laying-naval-mines-in-southern-red-sea/",
   "https://www.timesofisrael.com/liveblog_entry/mansour-abbas-asked-if-hamas-is-a-terror-organization-says-absolutely-yes/",
-  "https://www.timesofisrael.com/liveblog_entry/southern-israel-experiences-magnitude-3-8-earthquake/"
+  "https://www.timesofisrael.com/liveblog_entry/southern-israel-experiences-magnitude-3-8-earthquake/",
+  "https://www.timesofisrael.com/liveblog_entry/survivors-bereaved-brace-for-1st-anniversary-of-swiss-fire-tragedy/"
  ],
  "maariv": [
   "1393456",
@@ -7427,7 +7428,9 @@
   "1404420",
   "1404421",
   "1404422",
-  "1404426"
+  "1404426",
+  "1404428",
+  "1404429"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11800,13 +11803,10 @@
   "https://www.haaretz.co.il/news/picofweek/2026-12-31/ty-article-magazine/.premium/000001a2-cc59-d607-a7ff-fe5db4cc0000",
   "https://www.haaretz.co.il/news/weather/2026-12-31/ty-article/.premium/000001a2-cc8c-de77-a7e7-febde5820000",
   "https://www.haaretz.co.il/news/world/america/2026-12-31/ty-article/.premium/000001a2-cc57-d607-a7ff-fe5f04550000",
-  "https://www.haaretz.co.il/news/politi/2026-12-31/ty-article/000001a2-cc32-d295-a7ef-defb340e0000"
+  "https://www.haaretz.co.il/news/politi/2026-12-31/ty-article/000001a2-cc32-d295-a7ef-defb340e0000",
+  "https://www.haaretz.co.il/sport/israel-soccer/2026-12-31/ty-article-magazine/.premium/000001a2-cca1-de77-a7e7-feb14a820000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22092850",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22092949",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22092591",
-  "https://www.israelhayom.co.il/sport/article/22092984",
   "https://www.israelhayom.co.il/news/local/article/22093013",
   "https://www.israelhayom.co.il/news/local/article/22093045",
   "https://www.israelhayom.co.il/sport/opinions-sport/article/22092904",
@@ -14802,7 +14802,11 @@
   "https://www.israelhayom.co.il/magazine/hashavua/article/22185609",
   "https://www.israelhayom.co.il/magazine/hashavua/article/22186002",
   "https://www.israelhayom.co.il/forreal/localy/article/22184556",
-  "https://www.israelhayom.co.il/culture/books/article/22178568"
+  "https://www.israelhayom.co.il/culture/books/article/22178568",
+  "https://www.israelhayom.co.il/health/article/22186294",
+  "https://www.israelhayom.co.il/culture/tv/article/22186331",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22186373",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22186329"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17294,7 +17298,8 @@
   "1001569906",
   "1001569379",
   "1001569931",
-  "1001569910"
+  "1001569910",
+  "1001569934"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -21119,7 +21124,8 @@
   "2026-12-31 17:20 רעידת אדמה בעוצמה 3.8 הורגשה באזור הערבה",
   "2026-12-31 18:03 מד\"א: 4 נפצעו בתאונת דרכים בנגב, בהם נער בן 15 שנפצע קשה",
   "2026-12-31 18:08 כשנה וחצי אחרי: נעצר חשוד נוסף במעורבות ברצח אחמד בדראן",
-  "2026-12-31 18:13 תינוקת בת 4 חודשים מתה באיכילוב, החשד: נדבקה בחיידק זיהומי אלים"
+  "2026-12-31 18:13 תינוקת בת 4 חודשים מתה באיכילוב, החשד: נדבקה בחיידק זיהומי אלים",
+  "2026-12-31 18:13 תינוקת בת 4 חודשים מתה, החשד: נדבקה בחיידק זיהומי אלים"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -24827,7 +24833,6 @@
   "https://www.wattan.net/ar/news/505682.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530428",
   "https://alquds.com/ar/posts/530429",
   "https://alquds.com/ar/posts/530430",
   "https://alquds.com/ar/posts/530431",
@@ -27826,7 +27831,8 @@
   "https://alquds.com/ar/posts/534942",
   "https://alquds.com/ar/posts/534943",
   "https://alquds.com/ar/posts/534944",
-  "https://alquds.com/ar/community/5769"
+  "https://alquds.com/ar/community/5769",
+  "https://alquds.com/ar/posts/534945"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797330626",
