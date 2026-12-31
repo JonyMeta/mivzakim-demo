@@ -15863,7 +15863,9 @@
   "https://www.jpost.com/israel-news/defense-news/article-919929",
   "https://www.jpost.com/israel-news/defense-news/article-919941",
   "https://www.jpost.com/israel-news/culture/article-919947",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919945"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919945",
+  "https://www.jpost.com/israel-news/crime-in-israel/article-919959",
+  "https://www.jpost.com/israel-news/defense-news/article-919960"
  ],
  "globes": [
   "1001565252",
@@ -19372,7 +19374,8 @@
   "https://www.calcalist.co.il/article/sjebl67z7l",
   "https://www.calcalist.co.il/local_news/article/rjliv6mf7g",
   "https://www.calcalist.co.il/local_news/quiz/article/skqdy9xfml",
-  "https://www.calcalist.co.il/local_news/article/rjlhptqgqe"
+  "https://www.calcalist.co.il/local_news/article/rjlhptqgqe",
+  "https://www.calcalist.co.il/local_news/article/b1he2pxgmx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -24688,10 +24691,10 @@
   "https://www.wattan.net/ar/news/505671.html",
   "https://www.wattan.net/ar/news/505672.html",
   "https://www.wattan.net/ar/news/505673.html",
-  "https://www.wattan.net/ar/news/505674.html"
+  "https://www.wattan.net/ar/news/505674.html",
+  "https://www.wattan.net/ar/news/505675.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530327",
   "https://alquds.com/ar/posts/530328",
   "https://alquds.com/ar/posts/530335",
   "https://alquds.com/ar/posts/530336",
@@ -27690,7 +27693,8 @@
   "https://alquds.com/ar/posts/534870",
   "https://alquds.com/ar/posts/534871",
   "https://alquds.com/ar/posts/534872",
-  "https://alquds.com/ar/posts/534873"
+  "https://alquds.com/ar/posts/534873",
+  "https://alquds.com/ar/posts/534874"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797319202",
