@@ -2851,7 +2851,8 @@
   "https://www.ynet.co.il/news/article/rjrkgkqmxx",
   "https://www.ynet.co.il/news/article/hkma7kxzmx",
   "https://www.ynet.co.il/news/article/r1911uymgxl",
-  "https://www.ynet.co.il/news/article/rjozrk7g7e"
+  "https://www.ynet.co.il/news/article/rjozrk7g7e",
+  "https://www.ynet.co.il/news/article/bkt5ot7fqg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -11629,7 +11630,9 @@
   "https://www.haaretz.co.il/magazine/flights/2026-12-31/ty-article-magazine/.highlight/000001a2-c76c-dd3a-aba2-d7fe11790000",
   "https://www.haaretz.co.il/magazine/on-the-line/2026-12-31/ty-article/.highlight/000001a2-c709-d295-a7ef-dfc98d940000",
   "https://www.haaretz.co.il/gallery/music/2026-12-30/ty-article/.premium/000001a2-9783-db17-afa6-f79f876e0000",
-  "https://www.haaretz.co.il/blogs/vitakairys/2026-12-31/ty-article-magazine/000001a2-b801-da8c-a9e3-faff2cee0000"
+  "https://www.haaretz.co.il/blogs/vitakairys/2026-12-31/ty-article-magazine/000001a2-b801-da8c-a9e3-faff2cee0000",
+  "https://www.haaretz.co.il/news/education/2026-12-31/ty-article/.premium/000001a2-cada-d295-a7ef-dedb3ef80000",
+  "https://www.haaretz.co.il/gallery/music/2026-12-31/ty-article/.premium/000001a2-cb09-d304-a5e7-fbef49480000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/forreal/localy/article/22088293",
@@ -19227,7 +19230,8 @@
   "https://www.calcalist.co.il/local_news/article/bkaoekxmxx",
   "https://www.calcalist.co.il/world_news/article/hkyo0sfg7x",
   "https://www.calcalist.co.il/local_news/article/bkpsbk7zxg",
-  "https://www.calcalist.co.il/local_news/article/sjbmskmfml"
+  "https://www.calcalist.co.il/local_news/article/sjbmskmfml",
+  "https://www.calcalist.co.il/local_news/article/sk3uofqgxl"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -22260,7 +22264,8 @@
   "https://www.sadanews.ps/news/366422.html",
   "https://www.sadanews.ps/news/366426.html",
   "https://www.sadanews.ps/business/366430.html",
-  "https://www.sadanews.ps/news/366434.html"
+  "https://www.sadanews.ps/news/366434.html",
+  "https://www.sadanews.ps/articles/366438.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -24502,10 +24507,6 @@
   "https://www.wattan.net/ar/news/505657.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530182",
-  "https://alquds.com/ar/posts/530183",
-  "https://alquds.com/ar/posts/530184",
-  "https://alquds.com/ar/posts/530185",
   "https://alquds.com/ar/posts/530186",
   "https://alquds.com/ar/posts/530191",
   "https://alquds.com/ar/posts/530192",
@@ -27501,7 +27502,11 @@
   "https://alquds.com/ar/posts/534733",
   "https://alquds.com/ar/posts/534735",
   "https://alquds.com/ar/posts/534737",
-  "https://alquds.com/ar/community/5757"
+  "https://alquds.com/ar/community/5757",
+  "https://alquds.com/ar/posts/534740",
+  "https://alquds.com/ar/posts/534741",
+  "https://alquds.com/ar/posts/534743",
+  "https://alquds.com/ar/posts/534744"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797292917",
@@ -30830,7 +30835,8 @@
   "https://www.iranintl.com/en/202612309992",
   "https://www.iranintl.com/en/202612304170",
   "https://www.iranintl.com/en/202612303036",
-  "https://www.iranintl.com/en/202612311624"
+  "https://www.iranintl.com/en/202612311624",
+  "https://www.iranintl.com/en/202612314484"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -31308,7 +31314,8 @@
   "https://www.wsj.com/business/energy-oil/oil-prices-fall-despite-fresh-houthi-strikes-43bb5f7e",
   "https://www.wsj.com/world/middle-east/u-a-e-says-co-pilot-in-flydubai-attack-made-video-praising-al-qaeda-9cab3df1",
   "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a",
-  "https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447"
+  "https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447",
+  "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
