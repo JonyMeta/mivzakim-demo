@@ -19464,7 +19464,9 @@
   "https://www.calcalist.co.il/local_news/article/hjfqhy4mxl",
   "https://www.calcalist.co.il/market/article/xtxyhroru",
   "https://www.calcalist.co.il/real-estate/article/rkpcryvmmx",
-  "https://www.calcalist.co.il/market/article/skx00lenzxl"
+  "https://www.calcalist.co.il/market/article/skx00lenzxl",
+  "https://www.calcalist.co.il/market/article/b1eebur11xe",
+  "https://www.calcalist.co.il/local_news/article/rju64evfqx"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -27808,10 +27810,6 @@
   "https://alquds.com/ar/posts/534938"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797333126",
-  "https://www.aljazeera.net/?t=1797327783",
-  "https://www.aljazeera.net/?t=1797331192",
-  "https://www.aljazeera.net/?t=1797332093",
   "https://www.aljazeera.net/?t=1797326891",
   "https://www.aljazeera.net/?t=1797322984",
   "https://www.aljazeera.net/?t=1797332678",
@@ -30807,7 +30805,11 @@
   "https://www.aljazeera.net/?t=1798697843",
   "https://www.aljazeera.net/?t=1798721024",
   "https://www.aljazeera.net/?t=1798729469",
-  "https://www.aljazeera.net/?t=1798728640"
+  "https://www.aljazeera.net/?t=1798728640",
+  "https://www.aljazeera.net/?t=1798728043",
+  "https://www.aljazeera.net/?t=1798725486",
+  "https://www.aljazeera.net/?t=1798718606",
+  "https://www.aljazeera.net/?t=1798722029"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -31700,7 +31702,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/",
   "https://www.washingtonpost.com/world/2026/12/31/irans-foreign-minister-says-country-is-primed-more-war-2027/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
