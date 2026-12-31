@@ -2885,7 +2885,8 @@
   "https://www.ynet.co.il/news/article/bjg0gjemqe",
   "https://www.ynet.co.il/news/article/rJwS4J4Gmx",
   "https://www.ynet.co.il/news/article/bk4j4jng7x",
-  "https://www.ynet.co.il/news/article/r1umhkemxl"
+  "https://www.ynet.co.il/news/article/r1umhkemxl",
+  "https://www.ynet.co.il/news/article/b1saiyvfxg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -11759,17 +11760,10 @@
   "https://www.haaretz.co.il/food/10-recipes/2026-12-31/ty-article-magazine/0000017f-e58a-d62c-a1ff-fdfb09140000",
   "https://www.haaretz.co.il/food/oracoren/2026-12-31/ty-article-recipe/000001a2-c70e-d441-a5a6-cf8e7acc0000",
   "https://www.haaretz.co.il/digital/podcast/2026-12-31/ty-article-podcast/000001a2-cc6d-de77-a7e7-fefd219e0000",
-  "https://www.haaretz.co.il/food/sandwiches/breads/2026-12-31/ty-article-recipe/.premium/000001a2-c6f3-de77-a7e7-f6f326030000"
+  "https://www.haaretz.co.il/food/sandwiches/breads/2026-12-31/ty-article-recipe/.premium/000001a2-c6f3-de77-a7e7-f6f326030000",
+  "https://www.haaretz.co.il/travel/2026-12-31/ty-article-magazine/.premium/000001a2-cb9a-de77-a7e7-fbbb7d580000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22092327",
-  "https://www.israelhayom.co.il/sport/offside/article/22092402",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22092441",
-  "https://www.israelhayom.co.il/horoscopes/aries/article/22061655",
-  "https://www.israelhayom.co.il/horoscopes/taurus/article/22061656",
-  "https://www.israelhayom.co.il/horoscopes/gemini/article/22061657",
-  "https://www.israelhayom.co.il/horoscopes/cancer/article/22061658",
-  "https://www.israelhayom.co.il/horoscopes/leo/article/22061660",
   "https://www.israelhayom.co.il/horoscopes/virgo/article/22061662",
   "https://www.israelhayom.co.il/horoscopes/libra/article/22061663",
   "https://www.israelhayom.co.il/horoscopes/scorpio/article/22061665",
@@ -14761,7 +14755,15 @@
   "https://www.israelhayom.co.il/culture/tv/article/22184765",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22184772",
   "https://www.israelhayom.co.il/travel/aviation/article/22185140",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22184944"
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22184944",
+  "https://www.israelhayom.co.il/food/recipes/article/22185008",
+  "https://www.israelhayom.co.il/business/article/22185234",
+  "https://www.israelhayom.co.il/news/world-news/article/22185193",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22185153",
+  "https://www.israelhayom.co.il/tech/how-to/article/22184874",
+  "https://www.israelhayom.co.il/business/article/22185351",
+  "https://www.israelhayom.co.il/news/local/article/22185407",
+  "https://www.israelhayom.co.il/food/recommendations/article/22184959"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -19423,7 +19425,8 @@
   "https://www.calcalist.co.il/market/article/sku8kammxl",
   "https://www.calcalist.co.il/local_news/article/r1xmhc7m7e",
   "https://www.calcalist.co.il/local_news/article/bkuks0qfme",
-  "https://www.calcalist.co.il/local_news/car/article/byo0prmgme"
+  "https://www.calcalist.co.il/local_news/car/article/byo0prmgme",
+  "https://www.calcalist.co.il/article/s1ypv1ezmx"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -21053,7 +21056,8 @@
   "2026-12-31 16:07 צה\"ל על פריצת האקרים האיראנית: מצלמות בסיס חצרים לא נפרצו, אלא מצלמות הקיבוץ הסמוך",
   "2026-12-31 16:14 חשד לאירוע ביטחוני בנתב\"ג: רכב ניסה לפרוץ את השערים, המאבטחים ירו באוויר",
   "2026-12-31 16:21 שבוע לאחר תאונת הקורקינטים בקרית אתא: מת מפצעיו נער בן 14",
-  "2026-12-31 16:29 פריצת השער בנתב\"ג: מסתמן כי הרקע לאירוע פלילי, נהג הרכב נפצע מירי המאבטחים"
+  "2026-12-31 16:29 פריצת השער בנתב\"ג: מסתמן כי הרקע לאירוע פלילי, נהג הרכב נפצע מירי המאבטחים",
+  "2026-12-31 16:05 איזנקוט שוחח עם נשיא ארגנטינה והזמין אותו לבקר בישראל: \"להמשיך ולהעמיק את הקשר\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
