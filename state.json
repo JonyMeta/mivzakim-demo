@@ -5046,7 +5046,9 @@
   "https://www.timesofisrael.com/liveblog_entry/cabinet-to-vote-sunday-on-committee-to-advance-israels-role-in-stalled-india-middle-east-trade-corridor/",
   "https://www.timesofisrael.com/liveblog_entry/amid-speculation-about-new-us-strikes-iranian-fm-says-country-more-ready-for-war-than-ever/",
   "https://www.timesofisrael.com/liveblog_entry/iron-dome-completes-test-incorporating-lessons-from-war-new-capabilities/",
-  "https://www.timesofisrael.com/liveblog_entry/hezbollah-supporters-block-roads-in-beiruts-banking-district-in-fresh-protest-against-government/"
+  "https://www.timesofisrael.com/liveblog_entry/hezbollah-supporters-block-roads-in-beiruts-banking-district-in-fresh-protest-against-government/",
+  "https://www.timesofisrael.com/liveblog_entry/liberman-over-500-ultra-orthodox-men-drafted-into-idf-in-past-two-days/",
+  "https://www.timesofisrael.com/liveblog_entry/defense-minister-says-no-change-to-civilian-guidelines-amid-speculation-about-renewed-conflict-with-iran/"
  ],
  "maariv": [
   "1393456",
@@ -7330,7 +7332,8 @@
   "1404200",
   "1404225",
   "1404239",
-  "1404242"
+  "1404242",
+  "1404250"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11658,11 +11661,6 @@
   "https://www.haaretz.co.il/gallery/galleryfriday/targeting/2026-12-31/ty-article-magazine/.highlight/000001a2-bc71-dcd0-adbf-bc7537860000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/magazine/shishabat/article/22070784",
-  "https://www.israelhayom.co.il/sport/sports-economics/article/22089302",
-  "https://www.israelhayom.co.il/magazine/shishabat/article/22073764",
-  "https://www.israelhayom.co.il/news/local/article/22089048",
-  "https://www.israelhayom.co.il/sport/offside/article/22089398",
   "https://www.israelhayom.co.il/magazine/hashavua/article/22078992",
   "https://www.israelhayom.co.il/magazine/hashavua/article/22079847",
   "https://www.israelhayom.co.il/magazine/hashavua/article/22088072",
@@ -14657,7 +14655,12 @@
   "https://www.israelhayom.co.il/news/defense/article/22181849",
   "https://www.israelhayom.co.il/news/law/article/22181931",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22181985",
-  "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22182059"
+  "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22182059",
+  "https://www.israelhayom.co.il/sport/offside/article/22182205",
+  "https://www.israelhayom.co.il/forreal/localy/article/22182095",
+  "https://www.israelhayom.co.il/business/article/22182157",
+  "https://www.israelhayom.co.il/business/article/22182300",
+  "https://www.israelhayom.co.il/business/real-estate/article/22182062"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -24552,10 +24555,10 @@
   "https://www.wattan.net/ar/news/505660.html",
   "https://www.wattan.net/ar/news/505661.html",
   "https://www.wattan.net/ar/news/505662.html",
-  "https://www.wattan.net/ar/news/505663.html"
+  "https://www.wattan.net/ar/news/505663.html",
+  "https://www.wattan.net/ar/news/505664.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530237",
   "https://alquds.com/ar/posts/530240",
   "https://alquds.com/ar/posts/530241",
   "https://alquds.com/ar/posts/530243",
@@ -27554,7 +27557,8 @@
   "https://alquds.com/ar/posts/534775",
   "https://alquds.com/ar/posts/534776",
   "https://alquds.com/ar/posts/534778",
-  "https://alquds.com/ar/posts/534779"
+  "https://alquds.com/ar/posts/534779",
+  "https://alquds.com/ar/community/5760"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797312253",
@@ -31432,8 +31436,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
