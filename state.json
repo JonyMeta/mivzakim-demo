@@ -2905,7 +2905,8 @@
   "https://www.ynet.co.il/news/article/rk1vmgvzqg",
   "https://www.ynet.co.il/news/article/b1l11dzvfme",
   "https://www.ynet.co.il/news/article/skqqjznfqg",
-  "https://www.ynet.co.il/news/article/rk0000znzmg"
+  "https://www.ynet.co.il/news/article/rk0000znzmg",
+  "https://www.ynet.co.il/news/article/hknwxmnz7l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5122,7 +5123,8 @@
   "https://www.timesofisrael.com/liveblog_entry/dozens-of-settlers-block-west-bank-road-as-security-forces-dismantle-wildcat-outpost/",
   "https://www.timesofisrael.com/liveblog_entry/pakistan-says-45-militants-23-soldiers-killed-in-two-separate-clashes/",
   "https://www.timesofisrael.com/liveblog_entry/keep-fighting-netanyahu-calls-for-another-saturday-night-anti-government-protest/",
-  "https://www.timesofisrael.com/liveblog_entry/police-working-to-disperse-right-wing-protest-blocking-roads-at-jerusalems-entrance/"
+  "https://www.timesofisrael.com/liveblog_entry/police-working-to-disperse-right-wing-protest-blocking-roads-at-jerusalems-entrance/",
+  "https://www.timesofisrael.com/liveblog_entry/likud-claims-eisenkot-is-endangering-the-life-of-netanyahu-the-most-threatened-person-in-the-world/"
  ],
  "maariv": [
   "1393456",
@@ -7454,7 +7456,9 @@
   "1404454",
   "1404461",
   "1404464",
-  "1404465"
+  "1404465",
+  "1404469",
+  "1404470"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11843,7 +11847,6 @@
   "https://www.haaretz.co.il/news/law/2026-12-31/ty-article/.premium/000001a2-cc4a-d295-a7ef-decb8af30000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22092527",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22093626",
   "https://www.israelhayom.co.il/news/local/article/22093728",
   "https://www.israelhayom.co.il/sport/other-sports/tennis/article/22086629",
@@ -14842,7 +14845,8 @@
   "https://www.israelhayom.co.il/culture/books/article/22178712",
   "https://www.israelhayom.co.il/health/article/22187073",
   "https://www.israelhayom.co.il/news/local/article/22187152",
-  "https://www.israelhayom.co.il/magazine/hashavua/article/22186382"
+  "https://www.israelhayom.co.il/magazine/hashavua/article/22186382",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22187006"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -19536,7 +19540,8 @@
   "https://www.calcalist.co.il/market/article/hkiyvb4zmx",
   "https://www.calcalist.co.il/local_news/article/hkiyvb4zmx",
   "https://www.calcalist.co.il/local_news/article/rkq92gezmg",
-  "https://www.calcalist.co.il/local_news/article/rkhd5mvgme"
+  "https://www.calcalist.co.il/local_news/article/rkhd5mvgme",
+  "https://www.calcalist.co.il/market/article/ryizaznzmx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -22625,7 +22630,8 @@
   "https://www.sadanews.ps/news/366554.html",
   "https://www.sadanews.ps/news/366565.html",
   "https://www.sadanews.ps/news/366569.html",
-  "https://www.sadanews.ps/news/366609.html"
+  "https://www.sadanews.ps/news/366609.html",
+  "https://www.sadanews.ps/articles/366610.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -24895,7 +24901,9 @@
   "https://www.wattan.net/ar/news/505686.html",
   "https://www.wattan.net/ar/news/505687.html",
   "https://www.wattan.net/ar/news/505688.html",
-  "https://www.wattan.net/ar/news/505689.html"
+  "https://www.wattan.net/ar/news/505689.html",
+  "https://www.wattan.net/ar/news/505690.html",
+  "https://www.wattan.net/ar/news/505691.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/530470",
@@ -31798,8 +31806,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/",
   "https://www.washingtonpost.com/world/2026/12/31/irans-foreign-minister-says-country-is-primed-more-war-2027/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
