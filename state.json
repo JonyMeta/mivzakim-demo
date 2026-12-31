@@ -2876,7 +2876,8 @@
   "https://www.ynet.co.il/news/article/synif6xzxx",
   "https://www.ynet.co.il/news/article/b1g11naxmqx",
   "https://www.ynet.co.il/news/article/r100lapxg7l",
-  "https://www.ynet.co.il/news/article/b1qi40qgxl"
+  "https://www.ynet.co.il/news/article/b1qi40qgxl",
+  "https://www.ynet.co.il/news/article/hjmri0qgql"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -11734,7 +11735,9 @@
   "https://www.haaretz.co.il/magazine/2026-12-31/ty-article-magazine/.highlight/000001a2-c6fa-def8-a1aa-fffbc5810000",
   "https://www.haaretz.co.il/magazine/haaretzlogicpuzzle/2026-12-31/ty-article-magazine/.premium/000001a2-cc30-d607-a7ff-fe3d27a50000",
   "https://www.haaretz.co.il/news/politics/2026-12-31/ty-article-static/.premium/000001a2-9d12-d9ee-afe3-9d5712d70000",
-  "https://www.haaretz.co.il/magazine/photosynthesis/2026-12-31/ty-article/.premium/000001a2-cc36-d295-a7ef-deff77100000"
+  "https://www.haaretz.co.il/magazine/photosynthesis/2026-12-31/ty-article/.premium/000001a2-cc36-d295-a7ef-deff77100000",
+  "https://www.haaretz.co.il/magazine/pinatlituf/2026-12-31/ty-article/.premium/000001a2-cc3d-dc56-a5ef-df3d86000000",
+  "https://www.haaretz.co.il/food/10-recipes/2026-12-31/ty-article-magazine/0000017f-e58a-d62c-a1ff-fdfb09140000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22091630",
@@ -17216,7 +17219,8 @@
   "1001569698",
   "1001569752",
   "1001569842",
-  "1001569848"
+  "1001569848",
+  "1001569849"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -19387,7 +19391,8 @@
   "https://www.calcalist.co.il/local_news/article/rjlhptqgqe",
   "https://www.calcalist.co.il/local_news/article/b1he2pxgmx",
   "https://www.calcalist.co.il/market/article/skrcptmzqg",
-  "https://www.calcalist.co.il/calcalistech/article/s1axzrmf7g"
+  "https://www.calcalist.co.il/calcalistech/article/s1axzrmf7g",
+  "https://www.calcalist.co.il/article/h1mmi0mmqg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -24707,10 +24712,10 @@
   "https://www.wattan.net/ar/news/505675.html",
   "https://www.wattan.net/ar/news/505676.html",
   "https://www.wattan.net/ar/news/505677.html",
-  "https://www.wattan.net/ar/news/505678.html"
+  "https://www.wattan.net/ar/news/505678.html",
+  "https://www.wattan.net/ar/news/505679.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530344",
   "https://alquds.com/ar/posts/530348",
   "https://alquds.com/ar/posts/530350",
   "https://alquds.com/ar/posts/530353",
@@ -27709,7 +27714,8 @@
   "https://alquds.com/ar/posts/534879",
   "https://alquds.com/ar/posts/534880",
   "https://alquds.com/ar/posts/534883",
-  "https://alquds.com/ar/posts/534884"
+  "https://alquds.com/ar/posts/534884",
+  "https://alquds.com/ar/posts/534885"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797318118",
@@ -31596,7 +31602,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
