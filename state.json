@@ -15688,7 +15688,8 @@
   "https://www.jpost.com/israel-news/article-919877",
   "https://www.jpost.com/israel-news/article-919880",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919883",
-  "https://www.jpost.com/israel-news/crime-in-israel/article-919884"
+  "https://www.jpost.com/israel-news/crime-in-israel/article-919884",
+  "https://www.jpost.com/israel-news/defense-news/article-919881"
  ],
  "globes": [
   "1001565252",
@@ -31039,7 +31040,8 @@
   "https://www.cnn.com/2026/12/30/us/video/us-cuba-trump-permission-defend-intldsk",
   "https://www.cnn.com/2026/12/30/middleeast/netanyahu-israel-prime-minister-residence-intl",
   "https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout",
-  "https://www.cnn.com/2026/12/30/politics/iran-strikes-meeting-trump"
+  "https://www.cnn.com/2026/12/30/politics/iran-strikes-meeting-trump",
+  "https://www.cnn.com/2026/12/30/us/video/trump-iran-strikes-meeting"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
@@ -31236,5 +31238,7 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
