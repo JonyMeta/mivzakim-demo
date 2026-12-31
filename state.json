@@ -11821,7 +11821,8 @@
   "https://www.haaretz.co.il/news/politi/2026-12-31/ty-article/000001a2-cc32-d295-a7ef-defb340e0000",
   "https://www.haaretz.co.il/sport/israel-soccer/2026-12-31/ty-article-magazine/.premium/000001a2-cca1-de77-a7e7-feb14a820000",
   "https://www.haaretz.co.il/news/education/2026-12-31/ty-article/.premium/000001a2-ccbf-d607-a7ff-febfc66f0000",
-  "https://www.haaretz.co.il/digital/daily/2026-12-31/ty-article/.premium/000001a2-cca0-d295-a7ef-dee9a6030000"
+  "https://www.haaretz.co.il/digital/daily/2026-12-31/ty-article/.premium/000001a2-cca0-d295-a7ef-dee9a6030000",
+  "https://www.haaretz.co.il/news/world/europe/2026-12-31/ty-article-magazine/.premium/000001a2-ccfc-d304-a5e7-fdfffca00000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/sport/offside/article/22093289",
@@ -24867,8 +24868,6 @@
   "https://www.wattan.net/ar/news/505689.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530458",
-  "https://alquds.com/ar/posts/530460",
   "https://alquds.com/ar/posts/530461",
   "https://alquds.com/ar/posts/530462",
   "https://alquds.com/ar/posts/530463",
@@ -27866,13 +27865,11 @@
   "https://alquds.com/ar/posts/534973",
   "https://alquds.com/ar/posts/534974",
   "https://alquds.com/ar/community/5770",
-  "https://alquds.com/ar/posts/534977"
+  "https://alquds.com/ar/posts/534977",
+  "https://alquds.com/ar/posts/534979",
+  "https://alquds.com/ar/posts/534980"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797263648",
-  "https://www.aljazeera.net/?t=1797237205",
-  "https://www.aljazeera.net/?t=1797330159",
-  "https://www.aljazeera.net/?t=1797339416",
   "https://www.aljazeera.net/?t=1797329209",
   "https://www.aljazeera.net/?t=1797341251",
   "https://www.aljazeera.net/?t=1797336951",
@@ -30868,7 +30865,11 @@
   "https://www.aljazeera.net/?t=1798730876",
   "https://www.aljazeera.net/?t=1798653781",
   "https://www.aljazeera.net/?t=1798732922",
-  "https://www.aljazeera.net/?t=1798722053"
+  "https://www.aljazeera.net/?t=1798722053",
+  "https://www.aljazeera.net/?t=1798720958",
+  "https://www.aljazeera.net/?t=1798726944",
+  "https://www.aljazeera.net/?t=1798733436",
+  "https://www.aljazeera.net/?t=1798722258"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -31763,5 +31764,7 @@
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/",
   "https://www.washingtonpost.com/world/2026/12/31/irans-foreign-minister-says-country-is-primed-more-war-2027/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
