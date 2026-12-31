@@ -19194,7 +19194,16 @@
   "https://www.calcalist.co.il/style/article/rkuradmfqx",
   "https://www.calcalist.co.il/market/article/rjfr4umfmg",
   "https://www.calcalist.co.il/local_news/car/article/hyxzvumfml",
-  "https://www.calcalist.co.il/article/bj6ofoqfqx"
+  "https://www.calcalist.co.il/article/bj6ofoqfqx",
+  "https://www.calcalist.co.il/local_news/article/skfzhuxzqe",
+  "https://www.calcalist.co.il/local_news/article/h1oijuxgqg",
+  "https://www.calcalist.co.il/magazine/article/c2yb3r8tm",
+  "https://www.calcalist.co.il/magazine/article/qqi2hdqmn",
+  "https://www.calcalist.co.il/magazine/article/6hhxgprw6",
+  "https://www.calcalist.co.il/magazine/article/3ct0tohs6",
+  "https://www.calcalist.co.il/magazine/article/82e3p4996",
+  "https://www.calcalist.co.il/magazine/article/vlust88er",
+  "https://www.calcalist.co.il/magazine/article/9mxnszjws"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -24460,8 +24469,6 @@
   "https://www.wattan.net/ar/news/505657.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530147",
-  "https://alquds.com/ar/posts/530148",
   "https://alquds.com/ar/posts/530149",
   "https://alquds.com/ar/posts/530150",
   "https://alquds.com/ar/posts/530151",
@@ -27459,7 +27466,9 @@
   "https://alquds.com/ar/posts/534707",
   "https://alquds.com/ar/posts/534710",
   "https://alquds.com/ar/posts/534711",
-  "https://alquds.com/ar/posts/534712"
+  "https://alquds.com/ar/posts/534712",
+  "https://alquds.com/ar/posts/534713",
+  "https://alquds.com/ar/posts/534714"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797245845",
@@ -31334,5 +31343,7 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
