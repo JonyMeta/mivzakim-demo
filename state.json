@@ -11791,7 +11791,8 @@
   "https://www.haaretz.co.il/gallery/media/2026-12-31/ty-article/.premium/000001a2-cbb7-dc82-a3a2-dbb72a670000",
   "https://www.haaretz.co.il/news/picofweek/2026-12-31/ty-article-magazine/.premium/000001a2-cc59-d607-a7ff-fe5db4cc0000",
   "https://www.haaretz.co.il/news/weather/2026-12-31/ty-article/.premium/000001a2-cc8c-de77-a7e7-febde5820000",
-  "https://www.haaretz.co.il/news/world/america/2026-12-31/ty-article/.premium/000001a2-cc57-d607-a7ff-fe5f04550000"
+  "https://www.haaretz.co.il/news/world/america/2026-12-31/ty-article/.premium/000001a2-cc57-d607-a7ff-fe5f04550000",
+  "https://www.haaretz.co.il/news/politi/2026-12-31/ty-article/000001a2-cc32-d295-a7ef-defb340e0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/world-news/usa/article/22092584",
@@ -17281,7 +17282,9 @@
   "1001569864",
   "1001569704",
   "1001569893",
-  "1001569906"
+  "1001569906",
+  "1001569379",
+  "1001569931"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -24808,7 +24811,6 @@
   "https://www.wattan.net/ar/news/505682.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530416",
   "https://alquds.com/ar/posts/530419",
   "https://alquds.com/ar/posts/530420",
   "https://alquds.com/ar/posts/530424",
@@ -27807,7 +27809,8 @@
   "https://alquds.com/ar/posts/534936",
   "https://alquds.com/ar/community/5768",
   "https://alquds.com/ar/posts/534937",
-  "https://alquds.com/ar/posts/534938"
+  "https://alquds.com/ar/posts/534938",
+  "https://alquds.com/ar/posts/534940"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797326891",
@@ -31702,5 +31705,7 @@
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/",
   "https://www.washingtonpost.com/world/2026/12/31/irans-foreign-minister-says-country-is-primed-more-war-2027/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
