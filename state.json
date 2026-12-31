@@ -2856,7 +2856,8 @@
   "https://www.ynet.co.il/news/article/hyh66kmgxx",
   "https://www.ynet.co.il/news/article/r1isq57g7g",
   "https://www.ynet.co.il/news/article/r1xx4qqzqe",
-  "https://www.ynet.co.il/news/article/bj9fb97fxx"
+  "https://www.ynet.co.il/news/article/bj9fb97fxx",
+  "https://www.ynet.co.il/news/article/b1jfaumzqx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5039,7 +5040,9 @@
   "https://www.timesofisrael.com/liveblog_entry/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-strait-of-hormuz/",
   "https://www.timesofisrael.com/liveblog_entry/two-arrested-on-suspicion-of-attacking-arab-bus-driver-in-jerusalems-har-nof-neighborhood/",
   "https://www.timesofisrael.com/liveblog_entry/idf-readies-for-gradual-unifil-withdrawal-from-south-lebanon-as-mandate-expires/",
-  "https://www.timesofisrael.com/liveblog_entry/cabinet-to-vote-sunday-on-committee-to-advance-israels-role-in-stalled-india-middle-east-trade-corridor/"
+  "https://www.timesofisrael.com/liveblog_entry/cabinet-to-vote-sunday-on-committee-to-advance-israels-role-in-stalled-india-middle-east-trade-corridor/",
+  "https://www.timesofisrael.com/liveblog_entry/amid-speculation-about-new-us-strikes-iranian-fm-says-country-more-ready-for-war-than-ever/",
+  "https://www.timesofisrael.com/liveblog_entry/iron-dome-completes-test-incorporating-lessons-from-war-new-capabilities/"
  ],
  "maariv": [
   "1393456",
@@ -11647,16 +11650,6 @@
   "https://www.haaretz.co.il/gallery/television/2026-12-31/ty-article-timeline/.premium/000001a2-c6dc-def8-a1aa-ffdfc3950000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/magazine/hashavua/article/21747258",
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22088840",
-  "https://www.israelhayom.co.il/culture/music/article/22088778",
-  "https://www.israelhayom.co.il/news/defense/article/22088800",
-  "https://www.israelhayom.co.il/news/crime/article/22089041",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22088915",
-  "https://www.israelhayom.co.il/culture/tv/article/22089069",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22089112",
-  "https://www.israelhayom.co.il/business/real-estate/article/22085483",
-  "https://www.israelhayom.co.il/sport/opinions-sport/article/22088702",
   "https://www.israelhayom.co.il/news/world-news/other/article/22088810",
   "https://www.israelhayom.co.il/magazine/hashavua/article/22087194",
   "https://www.israelhayom.co.il/culture/tv/article/22088869",
@@ -14646,7 +14639,17 @@
   "https://www.israelhayom.co.il/sport/world-basketball/article/22172841",
   "https://www.israelhayom.co.il/culture/article/22181458",
   "https://www.israelhayom.co.il/culture/music/article/22181424",
-  "https://www.israelhayom.co.il/news/politics/article/22181624"
+  "https://www.israelhayom.co.il/news/politics/article/22181624",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22181715",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22181520",
+  "https://www.israelhayom.co.il/sport/sports-economics/article/22181708",
+  "https://www.israelhayom.co.il/forreal/localy/article/22181619",
+  "https://www.israelhayom.co.il/lifestyle/relationship/article/22181291",
+  "https://www.israelhayom.co.il/news/crime/article/22181907",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22181921",
+  "https://www.israelhayom.co.il/sport/offside/article/22181628",
+  "https://www.israelhayom.co.il/news/defense/article/22181536",
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22169357"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -19251,9 +19254,10 @@
   "https://www.calcalist.co.il/local_news/article/s1070fmg7g",
   "https://www.calcalist.co.il/calcalistech/article/bkminkmmqx",
   "https://www.calcalist.co.il/real-estate/article/syez757gxl",
-  "https://www.calcalistech.com/ctechnews/article/skyowqqzqg"
+  "https://www.calcalistech.com/ctechnews/article/skyowqqzqg",
+  "https://www.calcalist.co.il/local_news/article/bkqou9qz7l"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -24536,7 +24540,6 @@
   "https://www.wattan.net/ar/news/505663.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530215",
   "https://alquds.com/ar/posts/530216",
   "https://alquds.com/ar/posts/530219",
   "https://alquds.com/ar/community/5446",
@@ -27535,7 +27538,8 @@
   "https://alquds.com/ar/posts/534762",
   "https://alquds.com/ar/posts/534767",
   "https://alquds.com/ar/posts/534768",
-  "https://alquds.com/ar/posts/534769"
+  "https://alquds.com/ar/posts/534769",
+  "https://alquds.com/ar/posts/534770"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?p=10257364",
