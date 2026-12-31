@@ -5151,7 +5151,8 @@
   "https://www.timesofisrael.com/liveblog_entry/qatari-emir-trump-discuss-efforts-to-prevent-widening-of-regional-conflict-statement-says/",
   "https://www.timesofisrael.com/liveblog_entry/ex-mossad-chief-we-didnt-tell-biden-administration-about-nasrallah-strike-they-would-have-blocked-it/",
   "https://www.timesofisrael.com/liveblog_entry/iran-to-host-regional-summit-with-egypt-saudi-arabia-among-expected-attendees-as-trump-threatens-to-attack/",
-  "https://www.timesofisrael.com/liveblog_entry/trump-names-lee-zeldin-as-acting-us-ambassador-to-un/"
+  "https://www.timesofisrael.com/liveblog_entry/trump-names-lee-zeldin-as-acting-us-ambassador-to-un/",
+  "https://www.timesofisrael.com/liveblog_entry/barnea-i-argued-with-netanyahu-about-qatari-payments-to-gaza-but-he-didnt-listen/"
  ],
  "maariv": [
   "1393456",
@@ -19590,7 +19591,8 @@
   "https://www.calcalist.co.il/local_news/article/hkiyvb4zmx",
   "https://www.calcalist.co.il/local_news/article/rkq92gezmg",
   "https://www.calcalist.co.il/local_news/article/rkhd5mvgme",
-  "https://www.calcalist.co.il/market/article/ryizaznzmx"
+  "https://www.calcalist.co.il/market/article/ryizaznzmx",
+  "https://www.calcalist.co.il/local_news/article/r1totrvmmg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -24969,8 +24971,6 @@
   "https://www.wattan.net/ar/news/505699.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530502",
-  "https://alquds.com/ar/posts/530503",
   "https://alquds.com/ar/posts/530507",
   "https://alquds.com/ar/posts/530509",
   "https://alquds.com/ar/posts/530510",
@@ -27968,7 +27968,9 @@
   "https://alquds.com/ar/posts/535034",
   "https://alquds.com/ar/posts/535035",
   "https://alquds.com/ar/posts/535040",
-  "https://alquds.com/ar/posts/535041"
+  "https://alquds.com/ar/posts/535041",
+  "https://alquds.com/ar/posts/535042",
+  "https://alquds.com/ar/posts/535043"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797321808",
@@ -31875,7 +31877,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Sada News: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
