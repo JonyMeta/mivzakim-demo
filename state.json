@@ -5108,7 +5108,8 @@
   "https://www.timesofisrael.com/liveblog_entry/mansour-abbas-asked-if-hamas-is-a-terror-organization-says-absolutely-yes/",
   "https://www.timesofisrael.com/liveblog_entry/southern-israel-experiences-magnitude-3-8-earthquake/",
   "https://www.timesofisrael.com/liveblog_entry/survivors-bereaved-brace-for-1st-anniversary-of-swiss-fire-tragedy/",
-  "https://www.timesofisrael.com/liveblog_entry/jewish-groups-blast-chicago-mayor-for-tying-budget-fight-to-supremacists-who-obejct-to-his-2024-gaza-ceasefire-vote/"
+  "https://www.timesofisrael.com/liveblog_entry/jewish-groups-blast-chicago-mayor-for-tying-budget-fight-to-supremacists-who-obejct-to-his-2024-gaza-ceasefire-vote/",
+  "https://www.timesofisrael.com/liveblog_entry/new-transport-minister-backs-plan-to-open-another-international-airport-in-israel/"
  ],
  "maariv": [
   "1393456",
@@ -7434,7 +7435,8 @@
   "1404426",
   "1404428",
   "1404429",
-  "1404434"
+  "1404434",
+  "1404436"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -17304,7 +17306,8 @@
   "1001569931",
   "1001569910",
   "1001569934",
-  "1001569782"
+  "1001569782",
+  "1001569935"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -19493,7 +19496,7 @@
   "https://www.calcalist.co.il/local_news/article/rjn0yx4f7g",
   "https://www.calcalist.co.il/local_news/article/hkgekg4mmg"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
