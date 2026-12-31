@@ -11707,7 +11707,10 @@
   "https://www.haaretz.co.il/magazine/2026-12-31/ty-article-magazine/.highlight/000001a2-c78c-dc56-a5ef-d7bdb8650000",
   "https://www.haaretz.co.il/news/education/2026-12-31/ty-article/.premium/000001a2-cae3-de77-a7e7-faf3156c0000",
   "https://www.haaretz.co.il/magazine/obit/2026-12-31/ty-article-opinion/000001a2-cbbf-d304-a5e7-fbff253e0000",
-  "https://www.haaretz.co.il/gallery/cinema/movie-reviews/2026-12-31/ty-article-review/.premium/000001a2-cba1-ded7-a7ff-dbb1d8be0000"
+  "https://www.haaretz.co.il/gallery/cinema/movie-reviews/2026-12-31/ty-article-review/.premium/000001a2-cba1-ded7-a7ff-dbb1d8be0000",
+  "https://www.haaretz.co.il/news/world/america/2026-12-31/ty-article-magazine/.premium/000001a2-cb52-d607-a7ff-fb5ffc510000",
+  "https://www.haaretz.co.il/news/law/2026-12-31/ty-article/.highlight/000001a2-cb65-d607-a7ff-fb7d5c010000",
+  "https://www.haaretz.co.il/digital/podcast/weekly/2026-12-31/ty-article-podcast/000001a2-cb9f-d607-a7ff-fb9f93e80000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/lifestyle/fashion/article/22090627",
@@ -17181,7 +17184,8 @@
   "1001569796",
   "1001569797",
   "1001569809",
-  "1001569817"
+  "1001569817",
+  "1001569816"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -22388,7 +22392,8 @@
   "https://www.sadanews.ps/business/366462.html",
   "https://www.sadanews.ps/news/366466.html",
   "https://www.sadanews.ps/news/366470.html",
-  "https://www.sadanews.ps/news/366474.html"
+  "https://www.sadanews.ps/news/366474.html",
+  "https://www.sadanews.ps/news/366478.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -31524,5 +31529,7 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
