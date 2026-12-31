@@ -7296,7 +7296,8 @@
   "1404167",
   "1404168",
   "1404170",
-  "1404177"
+  "1404177",
+  "1404178"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11608,12 +11609,6 @@
   "https://www.haaretz.co.il/news/world/europe/2026-12-31/ty-article-magazine/.premium/000001a2-c8a4-d179-afa3-cda462210000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/magazine/hashavua/article/22082066",
-  "https://www.israelhayom.co.il/magazine/hashavua/article/22087445",
-  "https://www.israelhayom.co.il/culture/films/article/22087426",
-  "https://www.israelhayom.co.il/sport/sports-economics/article/22087769",
-  "https://www.israelhayom.co.il/sport/opinions-sport/article/22083928",
-  "https://www.israelhayom.co.il/you-may-find-interesting/article/22087926",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22087908",
   "https://www.israelhayom.co.il/news/crime/article/22087856",
   "https://www.israelhayom.co.il/news/local/article/22088170",
@@ -14607,7 +14602,13 @@
   "https://www.israelhayom.co.il/sport/world-soccer/article/22180515",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22180585",
   "https://www.israelhayom.co.il/news/local/article/22180517",
-  "https://www.israelhayom.co.il/sport/article/22180616"
+  "https://www.israelhayom.co.il/sport/article/22180616",
+  "https://www.israelhayom.co.il/auto/article/22180670",
+  "https://www.israelhayom.co.il/auto/article/22180660",
+  "https://www.israelhayom.co.il/auto/article/22180647",
+  "https://www.israelhayom.co.il/auto/article/22180632",
+  "https://www.israelhayom.co.il/news/politics/article/22180611",
+  "https://www.israelhayom.co.il/news/local/article/22180685"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -19178,7 +19179,8 @@
   "https://www.calcalist.co.il/conferences/article/sy11wmczz7l",
   "https://www.calcalist.co.il/conferences/article/syl8ucfmmg",
   "https://www.calcalist.co.il/conferences/article/qscc3nfjw",
-  "https://www.calcalist.co.il/conferences/article/s5p1l1pqt"
+  "https://www.calcalist.co.il/conferences/article/s5p1l1pqt",
+  "https://www.calcalist.co.il/style/article/rkuradmfqx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -22199,7 +22201,8 @@
   "https://www.sadanews.ps/news/366387.html",
   "https://www.sadanews.ps/news/366391.html",
   "https://www.sadanews.ps/news/366402.html",
-  "https://www.sadanews.ps/news/366406.html"
+  "https://www.sadanews.ps/news/366406.html",
+  "https://www.sadanews.ps/business/366410.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
