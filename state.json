@@ -11856,10 +11856,6 @@
   "https://www.haaretz.co.il/news/world/middle-east/2026-12-31/ty-article/.premium/000001a2-cd5d-d304-a5e7-fdff01270000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22093626",
-  "https://www.israelhayom.co.il/news/local/article/22093728",
-  "https://www.israelhayom.co.il/sport/other-sports/tennis/article/22086629",
-  "https://www.israelhayom.co.il/travel/aviation/article/22093758",
   "https://www.israelhayom.co.il/culture/books/article/22079164",
   "https://www.israelhayom.co.il/news/defense/article/22093680",
   "https://www.israelhayom.co.il/news/local/article/22093779",
@@ -14855,7 +14851,11 @@
   "https://www.israelhayom.co.il/health/article/22187073",
   "https://www.israelhayom.co.il/news/local/article/22187152",
   "https://www.israelhayom.co.il/magazine/hashavua/article/22186382",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22187006"
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22187006",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22187320",
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22172791",
+  "https://www.israelhayom.co.il/news/local/article/22187375",
+  "https://www.israelhayom.co.il/news/defense/article/22187174"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17362,7 +17362,8 @@
   "1001569922",
   "1001569894",
   "1001569885",
-  "1001569952"
+  "1001569952",
+  "1001569564"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -27923,8 +27924,6 @@
   "https://alquds.com/ar/posts/535000"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797340412",
-  "https://www.aljazeera.net/?t=1797319335",
   "https://www.aljazeera.net/?t=1797333617",
   "https://www.aljazeera.net/?t=1797330075",
   "https://www.aljazeera.net/?t=1797337428",
@@ -30922,7 +30921,9 @@
   "https://www.aljazeera.net/?t=1798706636",
   "https://www.aljazeera.net/?t=1798732031",
   "https://www.aljazeera.net/?t=1798734023",
-  "https://www.aljazeera.net/?t=1798720473"
+  "https://www.aljazeera.net/?t=1798720473",
+  "https://www.aljazeera.net/?t=1798742128",
+  "https://www.aljazeera.net/?t=1798725827"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -31819,7 +31820,10 @@
   "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/",
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/",
-  "https://www.washingtonpost.com/world/2026/12/31/irans-foreign-minister-says-country-is-primed-more-war-2027/"
+  "https://www.washingtonpost.com/world/2026/12/31/irans-foreign-minister-says-country-is-primed-more-war-2027/",
+  "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
