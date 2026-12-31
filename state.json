@@ -7412,7 +7412,9 @@
   "1404389",
   "1404391",
   "1404395",
-  "1404400"
+  "1404400",
+  "1404402",
+  "1404403"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11781,7 +11783,8 @@
   "https://www.haaretz.co.il/food/drinks/2026-12-31/ty-article-magazine/.premium/000001a2-7048-de27-affe-f05c862b0000",
   "https://www.haaretz.co.il/gallery/cinema/2026-12-31/ty-article-magazine/.premium/000001a2-cc01-d304-a5e7-fde7ad580000",
   "https://www.haaretz.co.il/news/politi/2026-12-31/ty-article/.premium/000001a2-cc00-dc56-a5ef-df31ad170000",
-  "https://www.haaretz.co.il/gallery/media/2026-12-31/ty-article/.premium/000001a2-cbb7-dc82-a3a2-dbb72a670000"
+  "https://www.haaretz.co.il/gallery/media/2026-12-31/ty-article/.premium/000001a2-cbb7-dc82-a3a2-dbb72a670000",
+  "https://www.haaretz.co.il/news/picofweek/2026-12-31/ty-article-magazine/.premium/000001a2-cc59-d607-a7ff-fe5db4cc0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22091570",
@@ -19451,7 +19454,9 @@
   "https://www.calcalist.co.il/calcalistech/article/skdfuyvgxx",
   "https://www.calcalist.co.il/real-estate/article/synmdyngme",
   "https://www.calcalist.co.il/local_news/article/hjfqhy4mxl",
-  "https://www.calcalist.co.il/market/article/xtxyhroru"
+  "https://www.calcalist.co.il/market/article/xtxyhroru",
+  "https://www.calcalist.co.il/real-estate/article/rkpcryvmmx",
+  "https://www.calcalist.co.il/market/article/skx00lenzxl"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
@@ -21084,7 +21089,9 @@
   "2026-12-31 16:29 פריצת השער בנתב\"ג: מסתמן כי הרקע לאירוע פלילי, נהג הרכב נפצע מירי המאבטחים",
   "2026-12-31 16:05 איזנקוט שוחח עם נשיא ארגנטינה והזמין אותו לבקר בישראל: \"להמשיך ולהעמיק את הקשר\"",
   "2026-12-31 17:02 איזנקוט שוחח עם ראש ממשלת הולנד: \"אנו מייחסים חשיבות לביטחונה של ישראל\"",
-  "2026-12-31 17:05 איזנקוט מינה מחדש את הוועדה שתקבע סידורי אבטחה לבכירים"
+  "2026-12-31 17:05 איזנקוט מינה מחדש את הוועדה שתקבע סידורי אבטחה לבכירים",
+  "2026-12-31 17:18 חשד לעבירות מין בקטינות באמצעות סנאפצ'אט: נעצר תושב ירושלים בשנות ה-30 לחייו",
+  "2026-12-31 17:20 רעידת אדמה בעוצמה 3.8 הורגשה באזור הערבה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -31611,7 +31618,8 @@
   "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026/card/oil-jumps-on-trump-weighing-new-iran-strikes-HMlQgNBdelhhR53XIOyr",
   "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5",
   "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748",
-  "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026/card/what-more-iran-strikes-likely-means-for-oil-markets-j7268Nj8PekuCCtRQ9ep"
+  "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026/card/what-more-iran-strikes-likely-means-for-oil-markets-j7268Nj8PekuCCtRQ9ep",
+  "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026/card/treasury-yields-climb-as-threat-of-iran-strikes-stokes-inflation-fears-4L6DyEIizvj0aZM8q8Qg"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
@@ -31679,7 +31687,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
