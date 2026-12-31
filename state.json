@@ -7338,7 +7338,11 @@
   "1404239",
   "1404242",
   "1404250",
-  "1404253"
+  "1404253",
+  "1404259",
+  "1404261",
+  "1404262",
+  "1404264"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11670,7 +11674,10 @@
   "https://www.haaretz.co.il/news/law/2026-12-31/ty-article/000001a2-cb70-d304-a5e7-fbf7ae810000",
   "https://www.haaretz.co.il/sport/magazine/sport/2026-12-31/ty-article-timeline/000001a2-c6ee-dc56-a5ef-d7ff985e0000",
   "https://www.haaretz.co.il/opinions/2026-12-31/ty-article-opinion/.highlight/000001a2-cb52-d607-a7ff-fb5fba710000",
-  "https://www.haaretz.co.il/news/law/2026-12-31/ty-article/000001a2-cb7e-dc56-a5ef-df7fd2fc0000"
+  "https://www.haaretz.co.il/news/law/2026-12-31/ty-article/000001a2-cb7e-dc56-a5ef-df7fd2fc0000",
+  "https://www.haaretz.co.il/magazine/panim/2026-12-31/ty-article-face/.highlight/000001a2-c84d-de77-a7e7-fafd5bdc0000",
+  "https://www.haaretz.co.il/magazine/20questions/2026-12-31/ty-article-20q/.highlight/000001a2-c817-de77-a7e7-fab79b520000",
+  "https://www.haaretz.co.il/magazine/20questions/2026-12-31/ty-article-20q/.highlight/000001a2-c829-d9fc-adba-e87f40920000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/magazine/hashavua/article/22078992",
@@ -20903,7 +20910,8 @@
   "2026-12-31 09:58 מנכ\"ל המשרד לביטחון הפנים: \"צריך יועצים חינוכיים לנערים שמתפרעים בהפגנות - ולא שב\"כ\"",
   "2026-12-31 10:03 שר החוץ האיראני עראקצ'י: אנחנו מוכנים למלחמה יותר מאי פעם",
   "2026-12-31 10:27 ג'ארד קושנר צפוי להגיע לישראל בשבוע הבא לקידום יוזמת השלום של טראמפ בעזה",
-  "2026-12-31 11:00 אחרי כמעט 50 שנה: כוחות יוניפי\"ל יחלו בנסיגה מדרום לבנון"
+  "2026-12-31 11:00 אחרי כמעט 50 שנה: כוחות יוניפי\"ל יחלו בנסיגה מדרום לבנון",
+  "2026-12-31 11:51 חשד לרצח: גבר נורה למוות בתל שבע"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -24577,12 +24585,10 @@
   "https://www.wattan.net/ar/news/505662.html",
   "https://www.wattan.net/ar/news/505663.html",
   "https://www.wattan.net/ar/news/505664.html",
-  "https://www.wattan.net/ar/news/505665.html"
+  "https://www.wattan.net/ar/news/505665.html",
+  "https://www.wattan.net/ar/news/505666.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530240",
-  "https://alquds.com/ar/posts/530241",
-  "https://alquds.com/ar/posts/530243",
   "https://alquds.com/ar/posts/530244",
   "https://alquds.com/ar/posts/530247",
   "https://alquds.com/ar/posts/530248",
@@ -27579,14 +27585,12 @@
   "https://alquds.com/ar/posts/534776",
   "https://alquds.com/ar/posts/534778",
   "https://alquds.com/ar/posts/534779",
-  "https://alquds.com/ar/community/5760"
+  "https://alquds.com/ar/community/5760",
+  "https://alquds.com/ar/posts/534782",
+  "https://alquds.com/ar/posts/534783",
+  "https://alquds.com/ar/posts/534785"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797309564",
-  "https://www.aljazeera.net/?t=1797310189",
-  "https://www.aljazeera.net/?t=1797314004",
-  "https://www.aljazeera.net/?t=1797310709",
-  "https://www.aljazeera.net/?t=1797313773",
   "https://www.aljazeera.net/?t=1796822720",
   "https://www.aljazeera.net/?t=1797238795",
   "https://www.aljazeera.net/?t=1797233569",
@@ -30581,7 +30585,12 @@
   "https://www.aljazeera.net/?t=1798701533",
   "https://www.aljazeera.net/?t=1798658869",
   "https://www.aljazeera.net/?t=1798674815",
-  "https://www.aljazeera.net/?t=1798709686"
+  "https://www.aljazeera.net/?t=1798709686",
+  "https://www.aljazeera.net/?t=1798703710",
+  "https://www.aljazeera.net/?t=1798704731",
+  "https://www.aljazeera.net/?t=1798703308",
+  "https://www.aljazeera.net/?t=1798374490",
+  "https://www.aljazeera.net/?t=1798698725"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -31457,7 +31466,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2
- }
+ "_racha": {}
 }
