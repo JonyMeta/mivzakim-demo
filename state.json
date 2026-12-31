@@ -2911,7 +2911,8 @@
   "https://www.ynet.co.il/news/article/hjwvxxezqg",
   "https://www.ynet.co.il/news/article/hjqohxngqe",
   "https://www.ynet.co.il/news/article/rk14rmvz7x",
-  "https://www.ynet.co.il/news/article/hkj500qnf7x"
+  "https://www.ynet.co.il/news/article/hkj500qnf7x",
+  "https://www.ynet.co.il/news/article/rkpm57nzxe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -11858,9 +11859,6 @@
   "https://www.haaretz.co.il/news/world/middle-east/2026-12-31/ty-article/.premium/000001a2-cd5d-d304-a5e7-fdff01270000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/books/article/22079164",
-  "https://www.israelhayom.co.il/news/defense/article/22093680",
-  "https://www.israelhayom.co.il/news/local/article/22093779",
   "https://www.israelhayom.co.il/news/local/article/22093913",
   "https://www.israelhayom.co.il/news/law/article/22093968",
   "https://www.israelhayom.co.il/forreal/localy/article/22093915",
@@ -14857,7 +14855,10 @@
   "https://www.israelhayom.co.il/sport/world-basketball/article/22187320",
   "https://www.israelhayom.co.il/magazine/shishabat/article/22172791",
   "https://www.israelhayom.co.il/news/local/article/22187375",
-  "https://www.israelhayom.co.il/news/defense/article/22187174"
+  "https://www.israelhayom.co.il/news/defense/article/22187174",
+  "https://www.israelhayom.co.il/magazine/hashavua/article/22187490",
+  "https://www.israelhayom.co.il/news/geopolitics/article/22187612",
+  "https://www.israelhayom.co.il/news/local/article/22187600"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -24926,9 +24927,6 @@
   "https://www.wattan.net/ar/news/505693.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530477",
-  "https://alquds.com/ar/posts/530478",
-  "https://alquds.com/ar/posts/530479",
   "https://alquds.com/ar/posts/530480",
   "https://alquds.com/ar/posts/530481",
   "https://alquds.com/ar/posts/530482",
@@ -27925,7 +27923,10 @@
   "https://alquds.com/ar/posts/534998",
   "https://alquds.com/ar/posts/534999",
   "https://alquds.com/ar/posts/535000",
-  "https://alquds.com/ar/posts/535003"
+  "https://alquds.com/ar/posts/535003",
+  "https://alquds.com/ar/posts/535005",
+  "https://alquds.com/ar/posts/535006",
+  "https://alquds.com/ar/posts/535007"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797333617",
@@ -31827,5 +31828,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/irans-foreign-minister-says-country-is-primed-more-war-2027/",
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
