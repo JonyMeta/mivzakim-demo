@@ -5113,7 +5113,8 @@
   "https://www.timesofisrael.com/liveblog_entry/jewish-groups-blast-chicago-mayor-for-tying-budget-fight-to-supremacists-who-obejct-to-his-2024-gaza-ceasefire-vote/",
   "https://www.timesofisrael.com/liveblog_entry/new-transport-minister-backs-plan-to-open-another-international-airport-in-israel/",
   "https://www.timesofisrael.com/liveblog_entry/idf-chief-voices-support-for-battalion-commanders-questioned-for-using-human-shields-in-gaza/",
-  "https://www.timesofisrael.com/liveblog_entry/dozens-of-settlers-block-west-bank-road-as-security-forces-dismantle-wildcat-outpost/"
+  "https://www.timesofisrael.com/liveblog_entry/dozens-of-settlers-block-west-bank-road-as-security-forces-dismantle-wildcat-outpost/",
+  "https://www.timesofisrael.com/liveblog_entry/pakistan-says-45-militants-23-soldiers-killed-in-two-separate-clashes/"
  ],
  "maariv": [
   "1393456",
@@ -15957,7 +15958,8 @@
   "https://www.jpost.com/israel-news/crime-in-israel/article-919959",
   "https://www.jpost.com/israel-news/defense-news/article-919960",
   "https://www.jpost.com/israel-news/article-919968",
-  "https://www.jpost.com/israel-news/article-919971"
+  "https://www.jpost.com/israel-news/article-919971",
+  "https://www.jpost.com/israel-news/defense-news/article-919992"
  ],
  "globes": [
   "1001565252",
@@ -19500,9 +19502,10 @@
   "https://www.calcalist.co.il/market/article/b1eebur11xe",
   "https://www.calcalist.co.il/local_news/article/rju64evfqx",
   "https://www.calcalist.co.il/local_news/article/rjn0yx4f7g",
-  "https://www.calcalist.co.il/local_news/article/hkgekg4mmg"
+  "https://www.calcalist.co.il/local_news/article/hkgekg4mmg",
+  "https://www.calcalist.co.il/market/article/hkiyvb4zmx"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -24851,10 +24854,10 @@
   "https://www.wattan.net/ar/news/505682.html",
   "https://www.wattan.net/ar/news/505684.html",
   "https://www.wattan.net/ar/news/505685.html",
-  "https://www.wattan.net/ar/news/505686.html"
+  "https://www.wattan.net/ar/news/505686.html",
+  "https://www.wattan.net/ar/news/505687.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530437",
   "https://alquds.com/ar/community/5456",
   "https://alquds.com/ar/posts/530440",
   "https://alquds.com/ar/posts/530442",
@@ -27853,11 +27856,10 @@
   "https://alquds.com/ar/posts/534950",
   "https://alquds.com/ar/posts/534951",
   "https://alquds.com/ar/posts/534952",
-  "https://alquds.com/ar/posts/534959"
+  "https://alquds.com/ar/posts/534959",
+  "https://alquds.com/ar/posts/534960"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797324886",
-  "https://www.aljazeera.net/?t=1797337446",
   "https://www.aljazeera.net/?t=1797309969",
   "https://www.aljazeera.net/?t=1797333612",
   "https://www.aljazeera.net/?t=1797337236",
@@ -30855,7 +30857,9 @@
   "https://www.aljazeera.net/?t=1798701518",
   "https://www.aljazeera.net/?t=1798723820",
   "https://www.aljazeera.net/?t=1798729466",
-  "https://www.aljazeera.net/?t=1798730598"
+  "https://www.aljazeera.net/?t=1798730598",
+  "https://www.aljazeera.net/?t=1798730827",
+  "https://www.aljazeera.net/?t=1798714079"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -31680,7 +31684,8 @@
   "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748",
   "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026/card/what-more-iran-strikes-likely-means-for-oil-markets-j7268Nj8PekuCCtRQ9ep",
   "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026/card/treasury-yields-climb-as-threat-of-iran-strikes-stokes-inflation-fears-4L6DyEIizvj0aZM8q8Qg",
-  "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026"
+  "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026",
+  "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026/card/iran-inflation-risks-lift-dollar-to-highest-level-in-nearly-two-years-kY0EI57VJ2IF5jax64KU"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
