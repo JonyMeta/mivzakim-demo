@@ -5016,7 +5016,8 @@
   "https://www.timesofisrael.com/liveblog_entry/syria-says-israeli-forces-killed-one-person-during-incursion/",
   "https://www.timesofisrael.com/liveblog_entry/guterres-praises-un-force-in-lebanon-as-its-withdrawal-commences/",
   "https://www.timesofisrael.com/liveblog_entry/saudi-led-coalition-says-it-intercepted-houthi-missile-targeting-riyadh/",
-  "https://www.timesofisrael.com/liveblog_entry/top-eisenkot-aide-slated-to-brief-security-cabinet-on-iran-meeting-with-vance/"
+  "https://www.timesofisrael.com/liveblog_entry/top-eisenkot-aide-slated-to-brief-security-cabinet-on-iran-meeting-with-vance/",
+  "https://www.timesofisrael.com/liveblog_entry/military-police-questioned-3-senior-officers-on-suspicion-of-using-palestinian-civilians-as-human-shields-in-gaza-report/"
  ],
  "maariv": [
   "1393456",
@@ -24416,7 +24417,6 @@
   "https://www.wattan.net/ar/news/505650.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530141",
   "https://alquds.com/ar/posts/530142",
   "https://alquds.com/ar/posts/530143",
   "https://alquds.com/ar/posts/530144",
@@ -27415,7 +27415,8 @@
   "https://alquds.com/ar/posts/534696",
   "https://alquds.com/ar/community/5751",
   "https://alquds.com/ar/posts/534699",
-  "https://alquds.com/ar/posts/534702"
+  "https://alquds.com/ar/posts/534702",
+  "https://alquds.com/ar/posts/534704"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797278478",
@@ -31290,5 +31291,7 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
