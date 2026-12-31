@@ -5076,7 +5076,8 @@
   "https://www.timesofisrael.com/liveblog_entry/israels-population-grows-to-10-37-million-in-2026-as-migration-deficit-narrows-sharply/",
   "https://www.timesofisrael.com/liveblog_entry/kkl-jnf-announces-plan-to-boost-zionist-settlement-in-mixed-jewish-arab-cities-in-galilee/",
   "https://www.timesofisrael.com/liveblog_entry/senior-iranian-official-we-will-inflict-painful-blows-across-region-if-attacked/",
-  "https://www.timesofisrael.com/liveblog_entry/unifil-to-begin-withdrawal-process-tomorrow-leaving-lebanon-in-tense-volatile-state-spokesperson-says/"
+  "https://www.timesofisrael.com/liveblog_entry/unifil-to-begin-withdrawal-process-tomorrow-leaving-lebanon-in-tense-volatile-state-spokesperson-says/",
+  "https://www.timesofisrael.com/liveblog_entry/us-welcomes-turkeys-removal-of-russian-defense-system/"
  ],
  "maariv": [
   "1393456",
@@ -7379,7 +7380,9 @@
   "1404331",
   "1404340",
   "1404344",
-  "1404353"
+  "1404353",
+  "1404367",
+  "1404368"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -21021,7 +21024,8 @@
   "2026-12-31 13:19 שני בני 15 מאזור ירושלים יואשמו בהצתת פח בהפגנה נגד הממשלה בתל אביב",
   "2026-12-31 13:53 שר הביטחון: ערוכים לכל התפתחות בכל הזירות, גם באיראן. כרגע אין שינוי בהנחיות",
   "2026-12-31 13:57 בכיר איראני ל-CNN: אם ארה\"ב תתקוף, נצא למלחמה מלאה ורחבה יותר",
-  "2026-12-31 14:24 מד\"א: פועל בן 25 נפצע קשה במהלך עבודות גיזום עצים במבשרת ציון"
+  "2026-12-31 14:24 מד\"א: פועל בן 25 נפצע קשה במהלך עבודות גיזום עצים במבשרת ציון",
+  "2026-12-31 15:20 יו\"ר הכנסת מתן כהנא: הטענות שנאסרה כניסת אורחים לדיוני ועדות – שקריות"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -24724,9 +24728,6 @@
   "https://www.wattan.net/ar/news/505680.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530364",
-  "https://alquds.com/ar/posts/530367",
-  "https://alquds.com/ar/posts/530368",
   "https://alquds.com/ar/community/5453",
   "https://alquds.com/ar/posts/530371",
   "https://alquds.com/ar/posts/530372",
@@ -27723,10 +27724,12 @@
   "https://alquds.com/ar/posts/534889",
   "https://alquds.com/ar/posts/534890",
   "https://alquds.com/ar/posts/534891",
-  "https://alquds.com/ar/posts/534892"
+  "https://alquds.com/ar/posts/534892",
+  "https://alquds.com/ar/posts/534894",
+  "https://alquds.com/ar/posts/534895",
+  "https://alquds.com/ar/posts/534896"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797323649",
   "https://www.aljazeera.net/?t=1797329330",
   "https://www.aljazeera.net/?t=1797324092",
   "https://www.aljazeera.net/?t=1797331461",
@@ -30725,7 +30728,8 @@
   "https://www.aljazeera.net/?t=1798717484",
   "https://www.aljazeera.net/?t=1798722274",
   "https://www.aljazeera.net/?t=1798681770",
-  "https://www.aljazeera.net/?t=1798722883"
+  "https://www.aljazeera.net/?t=1798722883",
+  "https://www.aljazeera.net/?t=1798715036"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -31611,7 +31615,6 @@
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
+  "Calcalist: no pude leer la fuente": 1
  }
 }
