@@ -15965,7 +15965,8 @@
   "https://www.jpost.com/israel-news/defense-news/article-919960",
   "https://www.jpost.com/israel-news/article-919968",
   "https://www.jpost.com/israel-news/article-919971",
-  "https://www.jpost.com/israel-news/defense-news/article-919992"
+  "https://www.jpost.com/israel-news/defense-news/article-919992",
+  "https://www.jpost.com/israel-news/defense-news/article-919996"
  ],
  "globes": [
   "1001565252",
@@ -17321,7 +17322,8 @@
   "1001569934",
   "1001569782",
   "1001569935",
-  "1001569702"
+  "1001569702",
+  "1001569828"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -24868,8 +24870,6 @@
   "https://www.wattan.net/ar/news/505689.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530461",
-  "https://alquds.com/ar/posts/530462",
   "https://alquds.com/ar/posts/530463",
   "https://alquds.com/ar/posts/530464",
   "https://alquds.com/ar/posts/530467",
@@ -27867,7 +27867,9 @@
   "https://alquds.com/ar/community/5770",
   "https://alquds.com/ar/posts/534977",
   "https://alquds.com/ar/posts/534979",
-  "https://alquds.com/ar/posts/534980"
+  "https://alquds.com/ar/posts/534980",
+  "https://alquds.com/ar/posts/534981",
+  "https://alquds.com/ar/posts/534982"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797329209",
@@ -31765,6 +31767,6 @@
   "https://www.washingtonpost.com/world/2026/12/31/irans-foreign-minister-says-country-is-primed-more-war-2027/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2
  }
 }
