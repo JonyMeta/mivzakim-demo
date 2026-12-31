@@ -11654,7 +11654,8 @@
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-31/ty-article-magazine/.premium/000001a2-cb18-d304-a5e7-fbff95110000",
   "https://www.haaretz.co.il/gallery/cinema/movie-reviews/2026-12-31/ty-article-review/.premium/000001a2-cae8-d79d-a9ab-fae8f9770000",
   "https://www.haaretz.co.il/gallery/television/2026-12-31/ty-article-timeline/.premium/000001a2-c6dc-def8-a1aa-ffdfc3950000",
-  "https://www.haaretz.co.il/gallery/television/lazy-eye/2026-12-31/ty-article-magazine/.highlight/000001a2-c6bc-da91-afeb-eebf87940000"
+  "https://www.haaretz.co.il/gallery/television/lazy-eye/2026-12-31/ty-article-magazine/.highlight/000001a2-c6bc-da91-afeb-eebf87940000",
+  "https://www.haaretz.co.il/gallery/galleryfriday/targeting/2026-12-31/ty-article-magazine/.highlight/000001a2-bc71-dcd0-adbf-bc7537860000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/magazine/shishabat/article/22070784",
@@ -15787,7 +15788,8 @@
   "https://www.jpost.com/israel-news/culture/article-919903",
   "https://www.jpost.com/israel-news/culture/article-919910",
   "https://www.jpost.com/israel-news/defense-news/article-919912",
-  "https://www.jpost.com/israel-news/article-919925"
+  "https://www.jpost.com/israel-news/article-919925",
+  "https://www.jpost.com/israel-news/defense-news/article-919923"
  ],
  "globes": [
   "1001565252",
@@ -31430,5 +31432,8 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
