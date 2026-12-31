@@ -22393,7 +22393,9 @@
   "https://www.sadanews.ps/news/366466.html",
   "https://www.sadanews.ps/news/366470.html",
   "https://www.sadanews.ps/news/366474.html",
-  "https://www.sadanews.ps/news/366478.html"
+  "https://www.sadanews.ps/news/366478.html",
+  "https://www.sadanews.ps/articles/366482.html",
+  "https://www.sadanews.ps/news/366486.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -24646,10 +24648,10 @@
   "https://www.wattan.net/ar/news/505668.html",
   "https://www.wattan.net/ar/news/505669.html",
   "https://www.wattan.net/ar/news/505670.html",
-  "https://www.wattan.net/ar/news/505671.html"
+  "https://www.wattan.net/ar/news/505671.html",
+  "https://www.wattan.net/ar/news/505672.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530294",
   "https://alquds.com/ar/posts/530296",
   "https://alquds.com/ar/posts/530298",
   "https://alquds.com/ar/posts/530301",
@@ -27648,11 +27650,10 @@
   "https://alquds.com/ar/posts/534846",
   "https://alquds.com/ar/posts/534847",
   "https://alquds.com/ar/posts/534848",
-  "https://alquds.com/ar/posts/534849"
+  "https://alquds.com/ar/posts/534849",
+  "https://alquds.com/ar/community/5765"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797317279",
-  "https://www.aljazeera.net/?t=1797274351",
   "https://www.aljazeera.net/?t=1797322007",
   "https://www.aljazeera.net/?t=1797318517",
   "https://www.aljazeera.net/?t=1797316225",
@@ -30650,7 +30651,9 @@
   "https://www.aljazeera.net/?t=1798711061",
   "/opinions/2026/12/28",
   "https://www.aljazeera.net/?t=1798274404",
-  "https://www.aljazeera.net/?t=1797780653"
+  "https://www.aljazeera.net/?t=1797780653",
+  "https://www.aljazeera.net/?t=1798711065",
+  "https://www.aljazeera.net/?t=1797963098"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -31529,7 +31532,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
