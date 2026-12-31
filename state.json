@@ -5066,7 +5066,8 @@
   "https://www.timesofisrael.com/liveblog_entry/opposition-to-boycott-knesset-delegations-abroad-over-restrictions-on-bereaved-families-veterans-addressing-committee-report/",
   "https://www.timesofisrael.com/liveblog_entry/bereaved-minister-verbally-attacked-by-man-shouting-terror-supporter-eisenkot-opposition-fueling-dangerous-incitement/",
   "https://www.timesofisrael.com/liveblog_entry/may-her-name-be-erased-israel-railways-employee-summoned-to-hearing-over-curse-against-transportation-minister/",
-  "https://www.timesofisrael.com/liveblog_entry/israels-population-grows-to-10-37-million-in-2026-as-migration-deficit-narrows-sharply/"
+  "https://www.timesofisrael.com/liveblog_entry/israels-population-grows-to-10-37-million-in-2026-as-migration-deficit-narrows-sharply/",
+  "https://www.timesofisrael.com/liveblog_entry/kkl-jnf-announces-plan-to-boost-zionist-settlement-in-mixed-jewish-arab-cities-in-galilee/"
  ],
  "maariv": [
   "1393456",
@@ -11720,8 +11721,6 @@
   "https://www.haaretz.co.il/digital/podcast/weekly/2026-12-31/ty-article-podcast/000001a2-cb9f-d607-a7ff-fb9f93e80000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22091065",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22090831",
   "https://www.israelhayom.co.il/travel/aviation/article/22091202",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22091160",
   "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22091142",
@@ -14719,7 +14718,9 @@
   "https://www.israelhayom.co.il/sport/world-soccer/article/22183834",
   "https://www.israelhayom.co.il/news/world-news/article/22183542",
   "https://www.israelhayom.co.il/news/defense/article/22183817",
-  "https://www.israelhayom.co.il/forreal/localy/article/22183071"
+  "https://www.israelhayom.co.il/forreal/localy/article/22183071",
+  "https://www.israelhayom.co.il/news/education/article/22183908",
+  "https://www.israelhayom.co.il/business/consumers/article/22183848"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17192,7 +17193,8 @@
   "1001569797",
   "1001569809",
   "1001569817",
-  "1001569816"
+  "1001569816",
+  "1001569819"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -19354,7 +19356,9 @@
   "https://www.calcalist.co.il/local_news/article/b13cgaqz7e",
   "https://www.calcalist.co.il/local_news/article/hjtzjtxmmg",
   "https://www.calcalist.co.il/local_news/article/s1udcnxzml",
-  "https://www.calcalist.co.il/local_news/article/s1dusiqm7e"
+  "https://www.calcalist.co.il/local_news/article/s1dusiqm7e",
+  "https://www.calcalist.co.il/conferences/article/r1o1i6qm7e",
+  "https://www.calcalist.co.il/local_news/article/r18t46mfxe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -27669,10 +27673,6 @@
   "https://alquds.com/ar/posts/534862"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797322007",
-  "https://www.aljazeera.net/?t=1797318517",
-  "https://www.aljazeera.net/?t=1797316225",
-  "https://www.aljazeera.net/?t=1797321882",
   "https://www.aljazeera.net/?t=1797316342",
   "https://www.aljazeera.net/?t=1797322786",
   "https://www.aljazeera.net/?t=1797273209",
@@ -30668,7 +30668,11 @@
   "https://www.aljazeera.net/?t=1798274404",
   "https://www.aljazeera.net/?t=1797780653",
   "https://www.aljazeera.net/?t=1798711065",
-  "https://www.aljazeera.net/?t=1797963098"
+  "https://www.aljazeera.net/?t=1797963098",
+  "https://www.aljazeera.net/?t=1798698027",
+  "https://www.aljazeera.net/?t=1798711622",
+  "https://www.aljazeera.net/?t=1798693039",
+  "https://www.aljazeera.net/?t=1798717810"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
