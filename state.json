@@ -2863,7 +2863,8 @@
   "https://www.ynet.co.il/news/article/hjqn6cqfxl",
   "https://www.ynet.co.il/news/article/hkw5xiqz7g",
   "https://www.ynet.co.il/news/article/bkf2xj7zxx",
-  "https://www.ynet.co.il/news/article/hy11ivsxgmx"
+  "https://www.ynet.co.il/news/article/hy11ivsxgmx",
+  "https://www.ynet.co.il/news/article/hyfqgjmgql"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -17148,7 +17149,9 @@
   "1001569787",
   "1001569785",
   "1001569790",
-  "1001569792"
+  "1001569792",
+  "1001569793",
+  "1001569794"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -24603,10 +24606,6 @@
   "https://www.wattan.net/ar/news/505668.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530251",
-  "https://alquds.com/ar/posts/530252",
-  "https://alquds.com/ar/posts/530253",
-  "https://alquds.com/ar/posts/530254",
   "https://alquds.com/ar/posts/530255",
   "https://alquds.com/ar/posts/530257",
   "https://alquds.com/ar/posts/530258",
@@ -27602,12 +27601,13 @@
   "https://alquds.com/ar/posts/534788",
   "https://alquds.com/ar/posts/534789",
   "https://alquds.com/ar/posts/534790",
-  "https://alquds.com/ar/posts/534791"
+  "https://alquds.com/ar/posts/534791",
+  "https://alquds.com/ar/posts/534792",
+  "https://alquds.com/ar/community/5761",
+  "https://alquds.com/ar/posts/534793",
+  "https://alquds.com/ar/posts/534794"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797233569",
-  "https://www.aljazeera.net/?t=1797313777",
-  "https://www.aljazeera.net/?t=1797262061",
   "https://www.aljazeera.net/?t=1797315090",
   "https://www.aljazeera.net/?t=1797315998",
   "https://www.aljazeera.net/?t=1797309268",
@@ -30604,7 +30604,10 @@
   "https://www.aljazeera.net/?t=1798374490",
   "https://www.aljazeera.net/?t=1798698725",
   "https://www.aljazeera.net/?t=1798707386",
-  "https://www.aljazeera.net/?t=1798704785"
+  "https://www.aljazeera.net/?t=1798704785",
+  "https://www.aljazeera.net/?t=1798706377",
+  "https://www.aljazeera.net/?t=1798674020",
+  "https://www.aljazeera.net/?t=1798705141"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -31085,7 +31088,8 @@
   "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
   "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
   "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
-  "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html"
+  "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
+  "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
