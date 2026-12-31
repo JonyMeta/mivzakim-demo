@@ -2858,7 +2858,9 @@
   "https://www.ynet.co.il/news/article/r1xx4qqzqe",
   "https://www.ynet.co.il/news/article/bj9fb97fxx",
   "https://www.ynet.co.il/news/article/b1jfaumzqx",
-  "https://www.ynet.co.il/news/article/sjb4j9qgqg"
+  "https://www.ynet.co.il/news/article/sjb4j9qgqg",
+  "https://www.ynet.co.il/news/article/hknncc7zqg",
+  "https://www.ynet.co.il/news/article/hjqn6cqfxl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5043,7 +5045,8 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-readies-for-gradual-unifil-withdrawal-from-south-lebanon-as-mandate-expires/",
   "https://www.timesofisrael.com/liveblog_entry/cabinet-to-vote-sunday-on-committee-to-advance-israels-role-in-stalled-india-middle-east-trade-corridor/",
   "https://www.timesofisrael.com/liveblog_entry/amid-speculation-about-new-us-strikes-iranian-fm-says-country-more-ready-for-war-than-ever/",
-  "https://www.timesofisrael.com/liveblog_entry/iron-dome-completes-test-incorporating-lessons-from-war-new-capabilities/"
+  "https://www.timesofisrael.com/liveblog_entry/iron-dome-completes-test-incorporating-lessons-from-war-new-capabilities/",
+  "https://www.timesofisrael.com/liveblog_entry/hezbollah-supporters-block-roads-in-beiruts-banking-district-in-fresh-protest-against-government/"
  ],
  "maariv": [
   "1393456",
@@ -7326,7 +7329,8 @@
   "1404194",
   "1404200",
   "1404225",
-  "1404239"
+  "1404239",
+  "1404242"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11649,13 +11653,10 @@
   "https://www.haaretz.co.il/news/world/middle-east/2026-12-31/ty-article/.premium/000001a2-cad2-d304-a5e7-fbf770380000",
   "https://www.haaretz.co.il/sport/world-soccer/2026-12-31/ty-article-magazine/.premium/000001a2-cb18-d304-a5e7-fbff95110000",
   "https://www.haaretz.co.il/gallery/cinema/movie-reviews/2026-12-31/ty-article-review/.premium/000001a2-cae8-d79d-a9ab-fae8f9770000",
-  "https://www.haaretz.co.il/gallery/television/2026-12-31/ty-article-timeline/.premium/000001a2-c6dc-def8-a1aa-ffdfc3950000"
+  "https://www.haaretz.co.il/gallery/television/2026-12-31/ty-article-timeline/.premium/000001a2-c6dc-def8-a1aa-ffdfc3950000",
+  "https://www.haaretz.co.il/gallery/television/lazy-eye/2026-12-31/ty-article-magazine/.highlight/000001a2-c6bc-da91-afeb-eebf87940000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/other/article/22088810",
-  "https://www.israelhayom.co.il/magazine/hashavua/article/22087194",
-  "https://www.israelhayom.co.il/culture/tv/article/22088869",
-  "https://www.israelhayom.co.il/news/crime/article/22089089",
   "https://www.israelhayom.co.il/magazine/shishabat/article/22070784",
   "https://www.israelhayom.co.il/sport/sports-economics/article/22089302",
   "https://www.israelhayom.co.il/magazine/shishabat/article/22073764",
@@ -14651,7 +14652,11 @@
   "https://www.israelhayom.co.il/culture/internet-culture/article/22181921",
   "https://www.israelhayom.co.il/sport/offside/article/22181628",
   "https://www.israelhayom.co.il/news/defense/article/22181536",
-  "https://www.israelhayom.co.il/magazine/shishabat/article/22169357"
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22169357",
+  "https://www.israelhayom.co.il/news/defense/article/22181849",
+  "https://www.israelhayom.co.il/news/law/article/22181931",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22181985",
+  "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22182059"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -19258,9 +19263,10 @@
   "https://www.calcalist.co.il/calcalistech/article/bkminkmmqx",
   "https://www.calcalist.co.il/real-estate/article/syez757gxl",
   "https://www.calcalistech.com/ctechnews/article/skyowqqzqg",
-  "https://www.calcalist.co.il/local_news/article/bkqou9qz7l"
+  "https://www.calcalist.co.il/local_news/article/bkqou9qz7l",
+  "https://www.calcalist.co.il/shopping/article/mdsxf1w3w"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -22296,7 +22302,9 @@
   "https://www.sadanews.ps/news/366434.html",
   "https://www.sadanews.ps/articles/366438.html",
   "https://www.sadanews.ps/business/366442.html",
-  "https://www.sadanews.ps/news/366446.html"
+  "https://www.sadanews.ps/news/366446.html",
+  "https://www.sadanews.ps/news/366450.html",
+  "https://www.sadanews.ps/news/366454.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -24544,7 +24552,6 @@
   "https://www.wattan.net/ar/news/505663.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530221",
   "https://alquds.com/ar/posts/530223",
   "https://alquds.com/ar/posts/530224",
   "https://alquds.com/ar/posts/530237",
@@ -27543,7 +27550,8 @@
   "https://alquds.com/ar/posts/534771",
   "https://alquds.com/ar/posts/534773",
   "https://alquds.com/ar/posts/534774",
-  "https://alquds.com/ar/posts/534775"
+  "https://alquds.com/ar/posts/534775",
+  "https://alquds.com/ar/posts/534776"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?p=10257364",
@@ -30873,7 +30881,8 @@
   "https://www.iranintl.com/en/202612304170",
   "https://www.iranintl.com/en/202612303036",
   "https://www.iranintl.com/en/202612311624",
-  "https://www.iranintl.com/en/202612314484"
+  "https://www.iranintl.com/en/202612314484",
+  "https://www.iranintl.com/en/202612306290"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
