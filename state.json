@@ -11681,14 +11681,11 @@
   "https://www.haaretz.co.il/magazine/panim/2026-12-31/ty-article-face/.highlight/000001a2-c84d-de77-a7e7-fafd5bdc0000",
   "https://www.haaretz.co.il/magazine/20questions/2026-12-31/ty-article-20q/.highlight/000001a2-c817-de77-a7e7-fab79b520000",
   "https://www.haaretz.co.il/magazine/20questions/2026-12-31/ty-article-20q/.highlight/000001a2-c829-d9fc-adba-e87f40920000",
-  "https://www.haaretz.co.il/magazine/20questions-kids/2026-12-31/ty-article-20q/.highlight/000001a2-c829-d9fc-adba-e87f40920000"
+  "https://www.haaretz.co.il/magazine/20questions-kids/2026-12-31/ty-article-20q/.highlight/000001a2-c829-d9fc-adba-e87f40920000",
+  "https://www.haaretz.co.il/gallery/galleryfriday/2026-12-31/ty-article-magazine/.highlight/000001a2-bcd7-da8c-a9e3-feff3f680000",
+  "https://www.haaretz.co.il/gallery/galleryfriday/2026-12-31/ty-article-magazine/.highlight/000001a2-c61c-d02c-affb-ef1efd2c0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/education/article/22089450",
-  "https://www.israelhayom.co.il/food/food-news/article/22062464",
-  "https://www.israelhayom.co.il/business/article/22089818",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22090098",
-  "https://www.israelhayom.co.il/news/education/article/22089775",
   "https://www.israelhayom.co.il/lifestyle/fashion/article/22089853",
   "https://www.israelhayom.co.il/business/article/22090066",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22090181",
@@ -14683,7 +14680,12 @@
   "https://www.israelhayom.co.il/business/real-estate/article/22182629",
   "https://www.israelhayom.co.il/sport/sports-economics/article/22176710",
   "https://www.israelhayom.co.il/news/crime/article/22182468",
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22182410"
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22182410",
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22176712",
+  "https://www.israelhayom.co.il/culture/tv/article/22182608",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22182773",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22182698",
+  "https://www.israelhayom.co.il/magazine/shishabat/article/22175783"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17144,7 +17146,8 @@
   "1001569689",
   "1001569787",
   "1001569785",
-  "1001569790"
+  "1001569790",
+  "1001569792"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -19299,7 +19302,8 @@
   "https://www.calcalist.co.il/local_news/article/bkqou9qz7l",
   "https://www.calcalist.co.il/shopping/article/mdsxf1w3w",
   "https://www.calcalist.co.il/local_news/article/sjvikiqfxg",
-  "https://www.calcalist.co.il/local_news/car/article/ry15boxzql"
+  "https://www.calcalist.co.il/local_news/car/article/ry15boxzql",
+  "https://www.calcalist.co.il/local_news/article/h1f5domzml"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -20916,7 +20920,8 @@
   "2026-12-31 10:27 ג'ארד קושנר צפוי להגיע לישראל בשבוע הבא לקידום יוזמת השלום של טראמפ בעזה",
   "2026-12-31 11:00 אחרי כמעט 50 שנה: כוחות יוניפי\"ל יחלו בנסיגה מדרום לבנון",
   "2026-12-31 11:51 חשד לרצח: גבר נורה למוות בתל שבע",
-  "2026-12-31 11:47 תינוק סבל מפריחה - \"מיוז\" המליץ לפנות אותו לביה\"ח, והתגלה חיידק מסכן חיים"
+  "2026-12-31 11:47 תינוק סבל מפריחה - \"מיוז\" המליץ לפנות אותו לביה\"ח, והתגלה חיידק מסכן חיים",
+  "2026-12-31 12:17 בפיקוד העורף הבהירו לערים במרכז שאין צורך בפתיחת מקלטים"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -24595,7 +24600,6 @@
   "https://www.wattan.net/ar/news/505667.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530248",
   "https://alquds.com/ar/posts/530250",
   "https://alquds.com/ar/posts/530251",
   "https://alquds.com/ar/posts/530252",
@@ -27594,7 +27598,8 @@
   "https://alquds.com/ar/posts/534783",
   "https://alquds.com/ar/posts/534785",
   "https://alquds.com/ar/posts/534788",
-  "https://alquds.com/ar/posts/534789"
+  "https://alquds.com/ar/posts/534789",
+  "https://alquds.com/ar/posts/534790"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797233569",
