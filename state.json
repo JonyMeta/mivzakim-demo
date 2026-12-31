@@ -2839,7 +2839,8 @@
   "https://www.ynet.co.il/news/article/hydos8mgxl",
   "https://www.ynet.co.il/news/article/hyvfwpqfxl",
   "https://www.ynet.co.il/news/article/s1kv00pxg7e",
-  "https://www.ynet.co.il/news/article/s1oe5dqg7e"
+  "https://www.ynet.co.il/news/article/s1oe5dqg7e",
+  "https://www.ynet.co.il/news/article/rybp3pxfmx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5017,7 +5018,8 @@
   "https://www.timesofisrael.com/liveblog_entry/guterres-praises-un-force-in-lebanon-as-its-withdrawal-commences/",
   "https://www.timesofisrael.com/liveblog_entry/saudi-led-coalition-says-it-intercepted-houthi-missile-targeting-riyadh/",
   "https://www.timesofisrael.com/liveblog_entry/top-eisenkot-aide-slated-to-brief-security-cabinet-on-iran-meeting-with-vance/",
-  "https://www.timesofisrael.com/liveblog_entry/military-police-questioned-3-senior-officers-on-suspicion-of-using-palestinian-civilians-as-human-shields-in-gaza-report/"
+  "https://www.timesofisrael.com/liveblog_entry/military-police-questioned-3-senior-officers-on-suspicion-of-using-palestinian-civilians-as-human-shields-in-gaza-report/",
+  "https://www.timesofisrael.com/liveblog_entry/government-to-establish-crime-cabinet-sunday-to-tackle-crime-in-arab-community/"
  ],
  "maariv": [
   "1393456",
@@ -7290,7 +7292,8 @@
   "1404163",
   "1404166",
   "1404167",
-  "1404168"
+  "1404168",
+  "1404170"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -19166,7 +19169,11 @@
   "https://www.calcalist.co.il/local_news/article/hyynlufmxe",
   "https://www.calcalist.co.il/local_news/article/h1z8ynmmqe",
   "https://www.calcalist.co.il/style/article/rypva0fzqe",
-  "https://www.calcalist.co.il/market/article/f8h3airrh"
+  "https://www.calcalist.co.il/market/article/f8h3airrh",
+  "https://www.calcalist.co.il/conferences/article/sy11wmczz7l",
+  "https://www.calcalist.co.il/conferences/article/syl8ucfmmg",
+  "https://www.calcalist.co.il/conferences/article/qscc3nfjw",
+  "https://www.calcalist.co.il/conferences/article/s5p1l1pqt"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -31296,7 +31303,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
