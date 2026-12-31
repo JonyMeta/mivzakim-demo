@@ -11728,7 +11728,9 @@
   "https://www.haaretz.co.il/news/law/2026-12-31/ty-article/.highlight/000001a2-cb65-d607-a7ff-fb7d5c010000",
   "https://www.haaretz.co.il/digital/podcast/weekly/2026-12-31/ty-article-podcast/000001a2-cb9f-d607-a7ff-fb9f93e80000",
   "https://www.haaretz.co.il/food/2026-12-31/ty-article-magazine/.premium/000001a2-50d4-d276-abae-dbd7e6b20000",
-  "https://www.haaretz.co.il/news/politics/2026-12-31/ty-article/000001a2-cc15-d607-a7ff-fe1dedad0000"
+  "https://www.haaretz.co.il/news/politics/2026-12-31/ty-article/000001a2-cc15-d607-a7ff-fe1dedad0000",
+  "https://www.haaretz.co.il/magazine/2026-12-31/ty-article-magazine/.highlight/000001a2-c6fa-def8-a1aa-fffbc5810000",
+  "https://www.haaretz.co.il/magazine/haaretzlogicpuzzle/2026-12-31/ty-article-magazine/.premium/000001a2-cc30-d607-a7ff-fe3d27a50000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/mumlazim/article/22091596",
@@ -17209,7 +17211,8 @@
   "1001569819",
   "1001569698",
   "1001569752",
-  "1001569842"
+  "1001569842",
+  "1001569848"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -19379,7 +19382,8 @@
   "https://www.calcalist.co.il/local_news/quiz/article/skqdy9xfml",
   "https://www.calcalist.co.il/local_news/article/rjlhptqgqe",
   "https://www.calcalist.co.il/local_news/article/b1he2pxgmx",
-  "https://www.calcalist.co.il/market/article/skrcptmzqg"
+  "https://www.calcalist.co.il/market/article/skrcptmzqg",
+  "https://www.calcalist.co.il/calcalistech/article/s1axzrmf7g"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -24700,10 +24704,6 @@
   "https://www.wattan.net/ar/news/505676.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530335",
-  "https://alquds.com/ar/posts/530336",
-  "https://alquds.com/ar/posts/530337",
-  "https://alquds.com/ar/posts/530338",
   "https://alquds.com/ar/posts/530339",
   "https://alquds.com/ar/posts/530343",
   "https://alquds.com/ar/posts/530344",
@@ -27699,7 +27699,11 @@
   "https://alquds.com/ar/posts/534872",
   "https://alquds.com/ar/posts/534873",
   "https://alquds.com/ar/posts/534874",
-  "https://alquds.com/ar/posts/534875"
+  "https://alquds.com/ar/posts/534875",
+  "https://alquds.com/ar/posts/534876",
+  "https://alquds.com/ar/posts/534877",
+  "https://alquds.com/ar/posts/534879",
+  "https://alquds.com/ar/posts/534880"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?p=10258454",
@@ -31188,7 +31192,8 @@
   "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
   "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
   "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
-  "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html"
+  "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
+  "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -31585,5 +31590,8 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
