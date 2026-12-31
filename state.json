@@ -2860,7 +2860,8 @@
   "https://www.ynet.co.il/news/article/b1jfaumzqx",
   "https://www.ynet.co.il/news/article/sjb4j9qgqg",
   "https://www.ynet.co.il/news/article/hknncc7zqg",
-  "https://www.ynet.co.il/news/article/hjqn6cqfxl"
+  "https://www.ynet.co.il/news/article/hjqn6cqfxl",
+  "https://www.ynet.co.il/news/article/hkw5xiqz7g"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7333,7 +7334,8 @@
   "1404225",
   "1404239",
   "1404242",
-  "1404250"
+  "1404250",
+  "1404253"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11658,7 +11660,10 @@
   "https://www.haaretz.co.il/gallery/cinema/movie-reviews/2026-12-31/ty-article-review/.premium/000001a2-cae8-d79d-a9ab-fae8f9770000",
   "https://www.haaretz.co.il/gallery/television/2026-12-31/ty-article-timeline/.premium/000001a2-c6dc-def8-a1aa-ffdfc3950000",
   "https://www.haaretz.co.il/gallery/television/lazy-eye/2026-12-31/ty-article-magazine/.highlight/000001a2-c6bc-da91-afeb-eebf87940000",
-  "https://www.haaretz.co.il/gallery/galleryfriday/targeting/2026-12-31/ty-article-magazine/.highlight/000001a2-bc71-dcd0-adbf-bc7537860000"
+  "https://www.haaretz.co.il/gallery/galleryfriday/targeting/2026-12-31/ty-article-magazine/.highlight/000001a2-bc71-dcd0-adbf-bc7537860000",
+  "https://www.haaretz.co.il/gallery/cinema/movie-reviews/2026-12-31/ty-article-review/.premium/000001a2-cae0-db56-a3aa-cbed13550000",
+  "https://www.haaretz.co.il/gallery/galleryfriday/the-scream/2026-12-31/ty-article-magazine/.highlight/000001a2-bc4e-dba8-a5f6-bdde49660000",
+  "https://www.haaretz.co.il/gallery/galleryfriday/watercooler-chat/2026-12-31/ty-article-magazine/.highlight/000001a2-c6ef-de77-a7e7-f6ffd1a00000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/magazine/hashavua/article/22078992",
@@ -17117,7 +17122,9 @@
   "1001569781",
   "1001569664",
   "1001569716",
-  "1001569689"
+  "1001569689",
+  "1001569787",
+  "1001569785"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -19270,7 +19277,8 @@
   "https://www.calcalist.co.il/real-estate/article/syez757gxl",
   "https://www.calcalistech.com/ctechnews/article/skyowqqzqg",
   "https://www.calcalist.co.il/local_news/article/bkqou9qz7l",
-  "https://www.calcalist.co.il/shopping/article/mdsxf1w3w"
+  "https://www.calcalist.co.il/shopping/article/mdsxf1w3w",
+  "https://www.calcalist.co.il/local_news/article/sjvikiqfxg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -22310,7 +22318,8 @@
   "https://www.sadanews.ps/business/366442.html",
   "https://www.sadanews.ps/news/366446.html",
   "https://www.sadanews.ps/news/366450.html",
-  "https://www.sadanews.ps/news/366454.html"
+  "https://www.sadanews.ps/news/366454.html",
+  "https://www.sadanews.ps/news/366458.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -24556,7 +24565,8 @@
   "https://www.wattan.net/ar/news/505661.html",
   "https://www.wattan.net/ar/news/505662.html",
   "https://www.wattan.net/ar/news/505663.html",
-  "https://www.wattan.net/ar/news/505664.html"
+  "https://www.wattan.net/ar/news/505664.html",
+  "https://www.wattan.net/ar/news/505665.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/530240",
