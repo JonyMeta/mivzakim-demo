@@ -7354,7 +7354,8 @@
   "1404274",
   "1404278",
   "1404287",
-  "1404298"
+  "1404298",
+  "1404300"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11698,7 +11699,9 @@
   "https://www.haaretz.co.il/science/space/2026-12-31/ty-article-magazine/.premium/000001a2-cb42-d64e-affe-ff7ec5430000",
   "https://www.haaretz.co.il/gallery/galleryfriday/2026-12-31/ty-article-magazine/.highlight/000001a2-c224-d347-a7a3-c7a4c8140000",
   "https://www.haaretz.co.il/blogs/midatova/2026-12-31/ty-article-magazine/000001a2-8469-d04e-adbf-c57b882c0000",
-  "https://www.haaretz.co.il/gallery/art/artreview/2026-12-31/ty-article-magazine/.highlight/000001a2-c65d-da91-afeb-eedf3fd50000"
+  "https://www.haaretz.co.il/gallery/art/artreview/2026-12-31/ty-article-magazine/.highlight/000001a2-c65d-da91-afeb-eedf3fd50000",
+  "https://www.haaretz.co.il/gallery/music/selective-hearing/2026-12-31/ty-article-magazine/.highlight/000001a2-c68d-df37-aff6-dfbfa9300000",
+  "https://www.haaretz.co.il/magazine/2026-12-31/ty-article-magazine/.highlight/000001a2-c78c-dc56-a5ef-d7bdb8650000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/world-news/article/22090123",
@@ -15833,7 +15836,8 @@
   "https://www.jpost.com/israel-news/defense-news/article-919912",
   "https://www.jpost.com/israel-news/article-919925",
   "https://www.jpost.com/israel-news/defense-news/article-919923",
-  "https://www.jpost.com/israel-news/defense-news/article-919929"
+  "https://www.jpost.com/israel-news/defense-news/article-919929",
+  "https://www.jpost.com/israel-news/defense-news/article-919941"
  ],
  "globes": [
   "1001565252",
@@ -17166,7 +17170,8 @@
   "1001569793",
   "1001569794",
   "1001569791",
-  "1001569796"
+  "1001569796",
+  "1001569797"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -31504,7 +31509,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
