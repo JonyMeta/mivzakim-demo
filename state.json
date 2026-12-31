@@ -24994,7 +24994,6 @@
   "https://www.wattan.net/ar/news/505700.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530537",
   "https://alquds.com/ar/posts/530539",
   "https://alquds.com/ar/posts/530540",
   "https://alquds.com/ar/community/5458",
@@ -27993,7 +27992,8 @@
   "https://alquds.com/ar/posts/535076",
   "https://alquds.com/ar/posts/535077",
   "https://alquds.com/ar/posts/535078",
-  "https://alquds.com/ar/posts/535079"
+  "https://alquds.com/ar/posts/535079",
+  "https://alquds.com/ar/posts/535082"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797351732",
@@ -31900,7 +31900,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
