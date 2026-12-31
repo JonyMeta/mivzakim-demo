@@ -2892,7 +2892,9 @@
   "https://www.ynet.co.il/news/article/hkjary4fxe",
   "https://www.ynet.co.il/news/article/r1xuwxegqx",
   "https://www.ynet.co.il/news/article/SypFGe4MXg",
-  "https://www.ynet.co.il/news/article/bjxlvxnfme"
+  "https://www.ynet.co.il/news/article/bjxlvxnfme",
+  "https://www.ynet.co.il/news/article/s1xvienf7e",
+  "https://www.ynet.co.il/news/article/hjnvzevgme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7419,7 +7421,8 @@
   "1404402",
   "1404403",
   "1404407",
-  "1404409"
+  "1404409",
+  "1404417"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -24811,8 +24814,6 @@
   "https://www.wattan.net/ar/news/505682.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530419",
-  "https://alquds.com/ar/posts/530420",
   "https://alquds.com/ar/posts/530424",
   "https://alquds.com/ar/posts/530425",
   "https://alquds.com/ar/posts/530427",
@@ -27810,10 +27811,11 @@
   "https://alquds.com/ar/community/5768",
   "https://alquds.com/ar/posts/534937",
   "https://alquds.com/ar/posts/534938",
-  "https://alquds.com/ar/posts/534940"
+  "https://alquds.com/ar/posts/534940",
+  "https://alquds.com/ar/posts/534941",
+  "https://alquds.com/ar/posts/534942"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797326891",
   "https://www.aljazeera.net/?t=1797322984",
   "https://www.aljazeera.net/?t=1797332678",
   "https://www.aljazeera.net/?t=1797330626",
@@ -30812,7 +30814,8 @@
   "https://www.aljazeera.net/?t=1798728043",
   "https://www.aljazeera.net/?t=1798725486",
   "https://www.aljazeera.net/?t=1798718606",
-  "https://www.aljazeera.net/?t=1798722029"
+  "https://www.aljazeera.net/?t=1798722029",
+  "https://www.aljazeera.net/?t=1798729798"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -31705,7 +31708,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/",
   "https://www.washingtonpost.com/world/2026/12/31/irans-foreign-minister-says-country-is-primed-more-war-2027/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
