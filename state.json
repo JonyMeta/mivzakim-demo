@@ -11597,12 +11597,10 @@
   "https://www.haaretz.co.il/news/politi/2026-12-31/ty-article/.premium/000001a2-c8be-de77-a7e7-fabfc6d30000",
   "https://www.haaretz.co.il/news/world/america/2026-12-31/ty-article/000001a2-c787-da81-a5e2-cfc7ffd50000",
   "https://www.haaretz.co.il/news/politics/2026-12-31/ty-article/000001a2-c7f5-d295-a7ef-dffdf8ec0000",
-  "https://www.haaretz.co.il/sport/nba/2026-12-31/ty-article/000001a2-ca41-d304-a5e7-fbe7f8560000"
+  "https://www.haaretz.co.il/sport/nba/2026-12-31/ty-article/000001a2-ca41-d304-a5e7-fbe7f8560000",
+  "https://www.haaretz.co.il/news/politics/2026-12-31/ty-article/.premium/000001a2-c7f5-d295-a7ef-dffdf8ec0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/magazine/shishabat/article/22073549",
-  "https://www.israelhayom.co.il/news/politics/article/22087810",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22086654",
   "https://www.israelhayom.co.il/magazine/hashavua/article/22082066",
   "https://www.israelhayom.co.il/magazine/hashavua/article/22087445",
   "https://www.israelhayom.co.il/culture/films/article/22087426",
@@ -14599,7 +14597,10 @@
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22180486",
   "https://www.israelhayom.co.il/food/recipes/article/22176483",
   "https://www.israelhayom.co.il/food/restaurant-reviews/article/22178120",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22180515"
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22180515",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22180585",
+  "https://www.israelhayom.co.il/news/local/article/22180517",
+  "https://www.israelhayom.co.il/sport/article/22180616"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -27423,8 +27424,6 @@
   "https://alquds.com/ar/posts/534704"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797278478",
-  "https://www.aljazeera.net/?t=1797280200",
   "https://www.aljazeera.net/?t=1797276453",
   "https://www.aljazeera.net/?t=1797245845",
   "https://www.aljazeera.net/?t=1797281384",
@@ -30422,7 +30421,9 @@
   "https://www.aljazeera.net/?t=1798685624",
   "https://www.aljazeera.net/?t=1798691048",
   "https://www.aljazeera.net/?t=1798654300",
-  "https://www.aljazeera.net/?t=1798641631"
+  "https://www.aljazeera.net/?t=1798641631",
+  "https://www.aljazeera.net/?t=1798693005",
+  "https://www.aljazeera.net/?t=1798692907"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -31295,5 +31296,7 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
