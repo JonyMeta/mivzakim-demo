@@ -11634,7 +11634,9 @@
   "https://www.haaretz.co.il/blogs/vitakairys/2026-12-31/ty-article-magazine/000001a2-b801-da8c-a9e3-faff2cee0000",
   "https://www.haaretz.co.il/news/education/2026-12-31/ty-article/.premium/000001a2-cada-d295-a7ef-dedb3ef80000",
   "https://www.haaretz.co.il/gallery/music/2026-12-31/ty-article/.premium/000001a2-cb09-d304-a5e7-fbef49480000",
-  "https://www.haaretz.co.il/news/picoftheday/2026-12-31/ty-article-static/.premium/000001a2-036b-d381-ade7-6beb02530000"
+  "https://www.haaretz.co.il/news/picoftheday/2026-12-31/ty-article-static/.premium/000001a2-036b-d381-ade7-6beb02530000",
+  "https://www.haaretz.co.il/news/world/middle-east/2026-12-31/ty-article/.premium/000001a2-cad2-d304-a5e7-fbf770380000",
+  "https://www.haaretz.co.il/sport/world-soccer/2026-12-31/ty-article-magazine/.premium/000001a2-cb18-d304-a5e7-fbff95110000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/defense/article/22088718",
@@ -19235,7 +19237,8 @@
   "https://www.calcalist.co.il/local_news/article/bkpsbk7zxg",
   "https://www.calcalist.co.il/local_news/article/sjbmskmfml",
   "https://www.calcalist.co.il/local_news/article/sk3uofqgxl",
-  "https://www.calcalist.co.il/local_news/article/s1070fmg7g"
+  "https://www.calcalist.co.il/local_news/article/s1070fmg7g",
+  "https://www.calcalist.co.il/calcalistech/article/bkminkmmqx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -20848,7 +20851,8 @@
   "2026-12-31 09:02 דיווח: המודיעין האמריקני לא מצא הוכחות שקובה מפתחת טילים שמאיימים על ארה\"ב",
   "2026-12-31 09:51 יו\"ר ועדת החוץ והביטחון על המתיחות מול איראן: ההנהגה הנוכחית לא תלך להרפתקה בלי מטרה",
   "2026-12-31 09:58 מנכ\"ל המשרד לביטחון הפנים: \"צריך יועצים חינוכיים לנערים שמתפרעים בהפגנות - ולא שב\"כ\"",
-  "2026-12-31 10:03 שר החוץ האיראני עראקצ'י: אנחנו מוכנים למלחמה יותר מאי פעם"
+  "2026-12-31 10:03 שר החוץ האיראני עראקצ'י: אנחנו מוכנים למלחמה יותר מאי פעם",
+  "2026-12-31 10:27 ג'ארד קושנר צפוי להגיע לישראל בשבוע הבא לקידום יוזמת השלום של טראמפ בעזה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -22270,7 +22274,8 @@
   "https://www.sadanews.ps/business/366430.html",
   "https://www.sadanews.ps/news/366434.html",
   "https://www.sadanews.ps/articles/366438.html",
-  "https://www.sadanews.ps/business/366442.html"
+  "https://www.sadanews.ps/business/366442.html",
+  "https://www.sadanews.ps/news/366446.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -24513,14 +24518,6 @@
   "https://www.wattan.net/ar/news/505658.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530195",
-  "https://alquds.com/ar/posts/530196",
-  "https://alquds.com/ar/posts/530199",
-  "https://alquds.com/ar/posts/530200",
-  "https://alquds.com/ar/posts/530201",
-  "https://alquds.com/ar/posts/530202",
-  "https://alquds.com/ar/posts/530203",
-  "https://alquds.com/ar/posts/530206",
   "https://alquds.com/ar/community/5444",
   "https://alquds.com/ar/posts/530209",
   "https://alquds.com/ar/posts/530212",
@@ -27512,7 +27509,15 @@
   "https://alquds.com/ar/posts/534749",
   "https://alquds.com/ar/posts/534750",
   "https://alquds.com/ar/posts/534751",
-  "https://alquds.com/ar/community/5758"
+  "https://alquds.com/ar/community/5758",
+  "https://alquds.com/ar/posts/534752",
+  "https://alquds.com/ar/posts/534753",
+  "https://alquds.com/ar/posts/534754",
+  "https://alquds.com/ar/posts/534756",
+  "https://alquds.com/ar/posts/534755",
+  "https://alquds.com/ar/posts/534757",
+  "https://alquds.com/ar/posts/534758",
+  "https://alquds.com/ar/posts/534759"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797292917",
