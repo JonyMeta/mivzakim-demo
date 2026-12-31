@@ -2915,7 +2915,8 @@
   "https://www.ynet.co.il/news/article/rkpm57nzxe",
   "https://www.ynet.co.il/news/article/hkb00kv4mqg",
   "https://www.ynet.co.il/news/article/b1pimnemxx",
-  "https://www.ynet.co.il/news/article/bkqrrnnfqg"
+  "https://www.ynet.co.il/news/article/bkqrrnnfqg",
+  "https://www.ynet.co.il/news/article/hkc85nngqx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -24948,7 +24949,6 @@
   "https://www.wattan.net/ar/news/505694.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530495",
   "https://alquds.com/ar/posts/530496",
   "https://alquds.com/ar/posts/530497",
   "https://alquds.com/ar/posts/530498",
@@ -27947,11 +27947,10 @@
   "https://alquds.com/ar/posts/535022",
   "https://alquds.com/ar/posts/535023",
   "https://alquds.com/ar/posts/535024",
-  "https://alquds.com/ar/posts/535029"
+  "https://alquds.com/ar/posts/535029",
+  "https://alquds.com/ar/posts/535031"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797343157",
-  "https://www.aljazeera.net/?t=1797345436",
   "https://www.aljazeera.net/?t=1797338688",
   "https://www.aljazeera.net/?t=1797338709",
   "https://www.aljazeera.net/?t=1797330128",
@@ -30949,7 +30948,9 @@
   "https://www.aljazeera.net/?t=1798734606",
   "https://www.aljazeera.net/?t=1798742474",
   "https://www.aljazeera.net/?t=1798744045",
-  "https://www.aljazeera.net/?t=1798739282"
+  "https://www.aljazeera.net/?t=1798739282",
+  "https://www.aljazeera.net/?t=1798734380",
+  "https://www.aljazeera.net/?t=1798745505"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -31851,5 +31852,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/irans-foreign-minister-says-country-is-primed-more-war-2027/",
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
