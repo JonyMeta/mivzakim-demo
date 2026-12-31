@@ -24947,11 +24947,6 @@
   "https://www.wattan.net/ar/news/505694.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530486",
-  "https://alquds.com/ar/posts/530488",
-  "https://alquds.com/ar/posts/530492",
-  "https://alquds.com/ar/posts/530493",
-  "https://alquds.com/ar/posts/530494",
   "https://alquds.com/ar/posts/530495",
   "https://alquds.com/ar/posts/530496",
   "https://alquds.com/ar/posts/530497",
@@ -27946,7 +27941,12 @@
   "https://alquds.com/ar/posts/535013",
   "https://alquds.com/ar/posts/535014",
   "https://alquds.com/ar/community/5771",
-  "https://alquds.com/ar/posts/535019"
+  "https://alquds.com/ar/posts/535019",
+  "https://alquds.com/ar/posts/535021",
+  "https://alquds.com/ar/posts/535022",
+  "https://alquds.com/ar/posts/535023",
+  "https://alquds.com/ar/posts/535024",
+  "https://alquds.com/ar/posts/535029"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796744955",
@@ -31851,7 +31851,6 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2
  }
 }
