@@ -11818,11 +11818,6 @@
   "https://www.haaretz.co.il/sport/israel-soccer/2026-12-31/ty-article-magazine/.premium/000001a2-cca1-de77-a7e7-feb14a820000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/opinions-sport/article/22092904",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22093171",
-  "https://www.israelhayom.co.il/culture/books/article/22079349",
-  "https://www.israelhayom.co.il/news/local/article/22093185",
-  "https://www.israelhayom.co.il/news/world-news/other/article/22093187",
   "https://www.israelhayom.co.il/sport/opinions-sport/article/22092387",
   "https://www.israelhayom.co.il/business/article/22093263",
   "https://www.israelhayom.co.il/forreal/15_minutes/article/22093199",
@@ -14817,7 +14812,12 @@
   "https://www.israelhayom.co.il/culture/internet-culture/article/22186373",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22186329",
   "https://www.israelhayom.co.il/food/food-news/article/22186201",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22186325"
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22186325",
+  "https://www.israelhayom.co.il/magazine/hashavua/article/22181993",
+  "https://www.israelhayom.co.il/news/local/article/22186541",
+  "https://www.israelhayom.co.il/news/defense/article/22186591",
+  "https://www.israelhayom.co.il/culture/music/article/22184434",
+  "https://www.israelhayom.co.il/news/local/article/22186687"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17312,7 +17312,8 @@
   "1001569910",
   "1001569934",
   "1001569782",
-  "1001569935"
+  "1001569935",
+  "1001569702"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -19501,7 +19502,7 @@
   "https://www.calcalist.co.il/local_news/article/rjn0yx4f7g",
   "https://www.calcalist.co.il/local_news/article/hkgekg4mmg"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -24849,10 +24850,10 @@
   "https://www.wattan.net/ar/news/505681.html",
   "https://www.wattan.net/ar/news/505682.html",
   "https://www.wattan.net/ar/news/505684.html",
-  "https://www.wattan.net/ar/news/505685.html"
+  "https://www.wattan.net/ar/news/505685.html",
+  "https://www.wattan.net/ar/news/505686.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530436",
   "https://alquds.com/ar/posts/530437",
   "https://alquds.com/ar/community/5456",
   "https://alquds.com/ar/posts/530440",
@@ -27851,7 +27852,8 @@
   "https://alquds.com/ar/posts/534949",
   "https://alquds.com/ar/posts/534950",
   "https://alquds.com/ar/posts/534951",
-  "https://alquds.com/ar/posts/534952"
+  "https://alquds.com/ar/posts/534952",
+  "https://alquds.com/ar/posts/534959"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797324886",
