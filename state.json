@@ -2891,7 +2891,8 @@
   "https://www.ynet.co.il/news/article/syld6j4fme",
   "https://www.ynet.co.il/news/article/hkjary4fxe",
   "https://www.ynet.co.il/news/article/r1xuwxegqx",
-  "https://www.ynet.co.il/news/article/SypFGe4MXg"
+  "https://www.ynet.co.il/news/article/SypFGe4MXg",
+  "https://www.ynet.co.il/news/article/bjxlvxnfme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5099,7 +5100,8 @@
   "https://www.timesofisrael.com/liveblog_entry/kahana-denies-issuing-instructions-barring-members-of-public-from-knesset-committee-meetings/",
   "https://www.timesofisrael.com/liveblog_entry/iran-linked-hackers-publish-cctv-footage-falsely-claim-it-was-filmed-inside-airbase/",
   "https://www.timesofisrael.com/liveblog_entry/saudi-led-coalition-says-houthis-have-begun-laying-naval-mines-in-southern-red-sea/",
-  "https://www.timesofisrael.com/liveblog_entry/mansour-abbas-asked-if-hamas-is-a-terror-organization-says-absolutely-yes/"
+  "https://www.timesofisrael.com/liveblog_entry/mansour-abbas-asked-if-hamas-is-a-terror-organization-says-absolutely-yes/",
+  "https://www.timesofisrael.com/liveblog_entry/southern-israel-experiences-magnitude-3-8-earthquake/"
  ],
  "maariv": [
   "1393456",
@@ -19464,7 +19466,7 @@
   "https://www.calcalist.co.il/real-estate/article/rkpcryvmmx",
   "https://www.calcalist.co.il/market/article/skx00lenzxl"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -31698,5 +31700,7 @@
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/",
   "https://www.washingtonpost.com/world/2026/12/31/irans-foreign-minister-says-country-is-primed-more-war-2027/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
