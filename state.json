@@ -7373,7 +7373,8 @@
   "1404325",
   "1404326",
   "1404328",
-  "1404331"
+  "1404331",
+  "1404340"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -11726,7 +11727,8 @@
   "https://www.haaretz.co.il/news/world/america/2026-12-31/ty-article-magazine/.premium/000001a2-cb52-d607-a7ff-fb5ffc510000",
   "https://www.haaretz.co.il/news/law/2026-12-31/ty-article/.highlight/000001a2-cb65-d607-a7ff-fb7d5c010000",
   "https://www.haaretz.co.il/digital/podcast/weekly/2026-12-31/ty-article-podcast/000001a2-cb9f-d607-a7ff-fb9f93e80000",
-  "https://www.haaretz.co.il/food/2026-12-31/ty-article-magazine/.premium/000001a2-50d4-d276-abae-dbd7e6b20000"
+  "https://www.haaretz.co.il/food/2026-12-31/ty-article-magazine/.premium/000001a2-50d4-d276-abae-dbd7e6b20000",
+  "https://www.haaretz.co.il/news/politics/2026-12-31/ty-article/000001a2-cc15-d607-a7ff-fe1dedad0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/mumlazim/article/22091596",
@@ -19376,7 +19378,8 @@
   "https://www.calcalist.co.il/local_news/article/rjliv6mf7g",
   "https://www.calcalist.co.il/local_news/quiz/article/skqdy9xfml",
   "https://www.calcalist.co.il/local_news/article/rjlhptqgqe",
-  "https://www.calcalist.co.il/local_news/article/b1he2pxgmx"
+  "https://www.calcalist.co.il/local_news/article/b1he2pxgmx",
+  "https://www.calcalist.co.il/market/article/skrcptmzqg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -24693,7 +24696,8 @@
   "https://www.wattan.net/ar/news/505672.html",
   "https://www.wattan.net/ar/news/505673.html",
   "https://www.wattan.net/ar/news/505674.html",
-  "https://www.wattan.net/ar/news/505675.html"
+  "https://www.wattan.net/ar/news/505675.html",
+  "https://www.wattan.net/ar/news/505676.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/530335",
@@ -31581,8 +31585,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
