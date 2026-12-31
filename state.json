@@ -20723,7 +20723,8 @@
   "2026-12-31 00:29 גורם אמריקני: תקיפה מוגבלת באיראן בין האפשרויות שיידונו בקבינט, כדי להחזיר אותה למו\"מ",
   "2026-12-31 01:01 דיווחים פלסטיניים: כמה פצועים בתקיפת צה\"ל בדירת מגורים במרכז העיר עזה",
   "2026-12-31 01:16 החות'ים איימו לתקוף את מגדל אל-מג'דול בריאד וקראו לפנות אותו",
-  "2026-12-31 03:42 דיווח בסוריה: צה\"ל עצר שני אנשים בכפר עאבדין, תושב נפצע מירי של חיל האוויר"
+  "2026-12-31 03:42 דיווח בסוריה: צה\"ל עצר שני אנשים בכפר עאבדין, תושב נפצע מירי של חיל האוויר",
+  "2026-12-31 05:49 גבר כבן 50 נורה בטמרה, מצבו קשה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -24364,9 +24365,6 @@
   "https://www.wattan.net/ar/news/505644.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530133",
-  "https://alquds.com/ar/posts/530134",
-  "https://alquds.com/ar/posts/530135",
   "https://alquds.com/ar/posts/530136",
   "https://alquds.com/ar/posts/530137",
   "https://alquds.com/ar/posts/530138",
@@ -27363,7 +27361,10 @@
   "https://alquds.com/ar/posts/534674",
   "https://alquds.com/ar/posts/534675",
   "https://alquds.com/ar/community/5749",
-  "https://alquds.com/ar/posts/534678"
+  "https://alquds.com/ar/posts/534678",
+  "https://alquds.com/ar/posts/534687",
+  "https://alquds.com/ar/posts/534688",
+  "https://alquds.com/ar/posts/534689"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797276515",
@@ -31235,7 +31236,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2
- }
+ "_racha": {}
 }
