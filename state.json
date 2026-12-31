@@ -11888,7 +11888,6 @@
   "https://www.haaretz.co.il/news/world/america/2026-12-31/ty-article/.premium/000001a2-cda3-d295-a7ef-dfeb1a930000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22094161",
   "https://www.israelhayom.co.il/news/crime/article/22094284",
   "https://www.israelhayom.co.il/sport/opinions-sport/article/22094239",
   "https://www.israelhayom.co.il/culture/tv/article/22094163",
@@ -14887,7 +14886,8 @@
   "https://www.israelhayom.co.il/forreal/localy/article/22187819",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22187896",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22188101",
-  "https://www.israelhayom.co.il/news/geopolitics/article/22188096"
+  "https://www.israelhayom.co.il/news/geopolitics/article/22188096",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22188247"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -27971,8 +27971,6 @@
   "https://alquds.com/ar/posts/535041"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797348775",
-  "https://www.aljazeera.net/?t=1797342376",
   "https://www.aljazeera.net/?t=1797321808",
   "https://www.aljazeera.net/?t=1797348020",
   "https://www.aljazeera.net/?t=1797348983",
@@ -30970,7 +30968,9 @@
   "https://www.aljazeera.net/?t=1798748853",
   "https://www.aljazeera.net/?t=1798745083",
   "https://www.aljazeera.net/?t=1798745794",
-  "https://www.aljazeera.net/?t=1798747562"
+  "https://www.aljazeera.net/?t=1798747562",
+  "https://www.aljazeera.net/?t=1798750996",
+  "https://www.aljazeera.net/?t=1798746247"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -31875,5 +31875,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Sada News: no pude leer la fuente": 1
+ }
 }
