@@ -2914,7 +2914,8 @@
   "https://www.ynet.co.il/news/article/hkj500qnf7x",
   "https://www.ynet.co.il/news/article/rkpm57nzxe",
   "https://www.ynet.co.il/news/article/hkb00kv4mqg",
-  "https://www.ynet.co.il/news/article/b1pimnemxx"
+  "https://www.ynet.co.il/news/article/b1pimnemxx",
+  "https://www.ynet.co.il/news/article/bkqrrnnfqg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5137,7 +5138,9 @@
   "https://www.timesofisrael.com/liveblog_entry/police-jerusalem-anti-government-protester-detained-was-ordered-away-from-illegal-gatherings/",
   "https://www.timesofisrael.com/liveblog_entry/report-iranian-network-aiming-to-inflame-anti-government-protests-in-israel/",
   "https://www.timesofisrael.com/liveblog_entry/cuba-leader-calls-for-respectful-dialogue-after-us-strike/",
-  "https://www.timesofisrael.com/liveblog_entry/trucker-drives-into-arad-anti-government-protest-is-arrested-on-suspicion-of-driving-drunk/"
+  "https://www.timesofisrael.com/liveblog_entry/trucker-drives-into-arad-anti-government-protest-is-arrested-on-suspicion-of-driving-drunk/",
+  "https://www.timesofisrael.com/liveblog_entry/trump-says-he-was-briefed-on-israeli-intel-that-cuban-drones-could-target-mar-a-lago/",
+  "https://www.timesofisrael.com/liveblog_entry/board-of-peace-gaza-must-never-threaten-israel-again-palestinians-must-be-free-from-hamas/"
  ],
  "maariv": [
   "1393456",
@@ -31847,5 +31850,8 @@
   "https://www.washingtonpost.com/world/2026/12/31/irans-foreign-minister-says-country-is-primed-more-war-2027/",
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
