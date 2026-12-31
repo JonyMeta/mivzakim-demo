@@ -2919,7 +2919,8 @@
   "https://www.ynet.co.il/news/article/hkc85nngqx",
   "https://www.ynet.co.il/news/article/hjvrn44mxx",
   "https://www.ynet.co.il/news/article/syfy8hnf7l",
-  "https://www.ynet.co.il/news/article/sj1rningxl"
+  "https://www.ynet.co.il/news/article/sj1rningxl",
+  "https://www.ynet.co.il/news/article/byd00md4zme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5160,7 +5161,8 @@
   "https://www.timesofisrael.com/liveblog_entry/ex-mossad-chief-doesnt-rule-out-politics-says-he-likely-wouldve-entered-already-if-it-were-legal/",
   "https://www.timesofisrael.com/liveblog_entry/israelis-ring-in-2027-pulling-curtains-on-year-that-saw-iran-war-and-establishment-of-new-govt/",
   "https://www.timesofisrael.com/liveblog_entry/ex-mossad-chief-our-plan-to-topple-iran-regime-would-have-worked-if-implemented-as-intended/",
-  "https://www.timesofisrael.com/liveblog_entry/young-children-filmed-shouting-death-to-arabs-at-anti-government-protest-in-northern-israel/"
+  "https://www.timesofisrael.com/liveblog_entry/young-children-filmed-shouting-death-to-arabs-at-anti-government-protest-in-northern-israel/",
+  "https://www.timesofisrael.com/liveblog_entry/netanyahu-i-told-trump-his-impression-of-sharaa-completely-mistaken-rejected-us-call-to-withdraw-from-syria/"
  ],
  "maariv": [
   "1393456",
@@ -19613,7 +19615,7 @@
   "https://www.calcalist.co.il/market/article/ryizaznzmx",
   "https://www.calcalist.co.il/local_news/article/r1totrvmmg"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -24991,7 +24993,6 @@
   "https://www.wattan.net/ar/news/505700.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530532",
   "https://alquds.com/ar/posts/530533",
   "https://alquds.com/ar/posts/530536",
   "https://alquds.com/ar/posts/530537",
@@ -27990,7 +27991,8 @@
   "https://alquds.com/ar/posts/535065",
   "https://alquds.com/ar/posts/535073",
   "https://alquds.com/ar/posts/535074",
-  "https://alquds.com/ar/posts/535076"
+  "https://alquds.com/ar/posts/535076",
+  "https://alquds.com/ar/posts/535077"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797348836",
