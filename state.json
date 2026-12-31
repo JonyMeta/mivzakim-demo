@@ -11565,7 +11565,6 @@
   "https://www.haaretz.co.il/gallery/music/classicalmusic/2026-12-31/ty-article/000001a2-c207-dd7b-a3aa-e3f7852b0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/22087329",
   "https://www.israelhayom.co.il/food/recommendations/article/22060719",
   "https://www.israelhayom.co.il/magazine/hashavua/article/22085576",
   "https://www.israelhayom.co.il/food/food-news/article/22087646",
@@ -14564,7 +14563,8 @@
   "https://www.israelhayom.co.il/news/world-news/article/22180423",
   "https://www.israelhayom.co.il/culture/tv/article/22176234",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22180438",
-  "https://www.israelhayom.co.il/news/world-news/article/22180450"
+  "https://www.israelhayom.co.il/news/world-news/article/22180450",
+  "https://www.israelhayom.co.il/food/recommendations/article/22177484"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -19120,7 +19120,12 @@
   "https://www.calcalist.co.il/market/article/r19azafmqx",
   "https://www.calcalist.co.il/local_news/article/hjxwrammmx",
   "https://www.calcalist.co.il/market/article/s1sfuczmxx",
-  "https://www.calcalistech.com/ctechnews/article/i4s4zxurm"
+  "https://www.calcalistech.com/ctechnews/article/i4s4zxurm",
+  "https://www.calcalist.co.il/local_news/article/rji3vvbfxl",
+  "https://www.calcalist.co.il/local_news/article/ryrnuqzmml",
+  "https://www.calcalist.co.il/market/article/h1dlw2ffqx",
+  "https://www.calcalist.co.il/market/article/s1vmunzmme",
+  "https://www.calcalist.co.il/local_news/article/hyynlufmxe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -31238,7 +31243,5 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
