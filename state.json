@@ -11798,22 +11798,6 @@
   "https://www.haaretz.co.il/news/politi/2026-12-31/ty-article/000001a2-cc32-d295-a7ef-defb340e0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22092584",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22092668",
-  "https://www.israelhayom.co.il/culture/tv/article/22088326",
-  "https://www.israelhayom.co.il/news/world-news/article/22092698",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22092717",
-  "https://www.israelhayom.co.il/news/world-news/article/22092746",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22092758",
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22086589",
-  "https://www.israelhayom.co.il/culture/books/article/22084981",
-  "https://www.israelhayom.co.il/food/restaurant-reviews/article/22069101",
-  "https://www.israelhayom.co.il/forreal/paparazzi/article/22092783",
-  "https://www.israelhayom.co.il/news/world-news/article/22092788",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22092801",
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/22086669",
-  "https://www.israelhayom.co.il/news/defense/article/22092852",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22067758",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22092850",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22092949",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22092591",
@@ -14797,7 +14781,23 @@
   "https://www.israelhayom.co.il/forreal/localy/article/22185799",
   "https://www.israelhayom.co.il/news/local/article/22185145",
   "https://www.israelhayom.co.il/forreal/global/article/22185838",
-  "https://www.israelhayom.co.il/culture/music/article/22177769"
+  "https://www.israelhayom.co.il/culture/music/article/22177769",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22185487",
+  "https://www.israelhayom.co.il/culture/music/article/22179442",
+  "https://www.israelhayom.co.il/news/municipal/article/22185840",
+  "https://www.israelhayom.co.il/magazine/hashavua/article/22183150",
+  "https://www.israelhayom.co.il/food/recommendations/article/22185535",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22185689",
+  "https://www.israelhayom.co.il/culture/music/article/22185985",
+  "https://www.israelhayom.co.il/magazine/hashavua/article/22184895",
+  "https://www.israelhayom.co.il/news/local/article/22186009",
+  "https://www.israelhayom.co.il/sport/sports-economics/article/22184937",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22186137",
+  "https://www.israelhayom.co.il/culture/music/article/22177450",
+  "https://www.israelhayom.co.il/magazine/hashavua/article/22185609",
+  "https://www.israelhayom.co.il/magazine/hashavua/article/22186002",
+  "https://www.israelhayom.co.il/forreal/localy/article/22184556",
+  "https://www.israelhayom.co.il/culture/books/article/22178568"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17287,7 +17287,8 @@
   "1001569893",
   "1001569906",
   "1001569379",
-  "1001569931"
+  "1001569931",
+  "1001569910"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -19472,7 +19473,8 @@
   "https://www.calcalist.co.il/real-estate/article/rkpcryvmmx",
   "https://www.calcalist.co.il/market/article/skx00lenzxl",
   "https://www.calcalist.co.il/market/article/b1eebur11xe",
-  "https://www.calcalist.co.il/local_news/article/rju64evfqx"
+  "https://www.calcalist.co.il/local_news/article/rju64evfqx",
+  "https://www.calcalist.co.il/local_news/article/rjn0yx4f7g"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -21107,7 +21109,8 @@
   "2026-12-31 17:02 איזנקוט שוחח עם ראש ממשלת הולנד: \"אנו מייחסים חשיבות לביטחונה של ישראל\"",
   "2026-12-31 17:05 איזנקוט מינה מחדש את הוועדה שתקבע סידורי אבטחה לבכירים",
   "2026-12-31 17:18 חשד לעבירות מין בקטינות באמצעות סנאפצ'אט: נעצר תושב ירושלים בשנות ה-30 לחייו",
-  "2026-12-31 17:20 רעידת אדמה בעוצמה 3.8 הורגשה באזור הערבה"
+  "2026-12-31 17:20 רעידת אדמה בעוצמה 3.8 הורגשה באזור הערבה",
+  "2026-12-31 18:03 מד\"א: 4 נפצעו בתאונת דרכים בנגב, בהם נער בן 15 שנפצע קשה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -22547,7 +22550,8 @@
   "https://www.sadanews.ps/news/366502.html",
   "https://www.sadanews.ps/news/366520.html",
   "https://www.sadanews.ps/news/366538.html",
-  "https://www.sadanews.ps/business/366542.html"
+  "https://www.sadanews.ps/business/366542.html",
+  "https://www.sadanews.ps/news/366546.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -27816,7 +27820,6 @@
   "https://alquds.com/ar/posts/534942"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797322984",
   "https://www.aljazeera.net/?t=1797332678",
   "https://www.aljazeera.net/?t=1797330626",
   "https://www.aljazeera.net/?t=1797333647",
@@ -30815,7 +30818,8 @@
   "https://www.aljazeera.net/?t=1798725486",
   "https://www.aljazeera.net/?t=1798718606",
   "https://www.aljazeera.net/?t=1798722029",
-  "https://www.aljazeera.net/?t=1798729798"
+  "https://www.aljazeera.net/?t=1798729798",
+  "https://www.aljazeera.net/?t=1798730027"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
