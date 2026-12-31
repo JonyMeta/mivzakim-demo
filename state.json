@@ -7426,7 +7426,8 @@
   "1404417",
   "1404420",
   "1404421",
-  "1404422"
+  "1404422",
+  "1404426"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -19482,7 +19483,7 @@
   "https://www.calcalist.co.il/local_news/article/rjn0yx4f7g",
   "https://www.calcalist.co.il/local_news/article/hkgekg4mmg"
  ],
- "_model": "gemini-flash-lite-latest",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -21117,7 +21118,8 @@
   "2026-12-31 17:18 חשד לעבירות מין בקטינות באמצעות סנאפצ'אט: נעצר תושב ירושלים בשנות ה-30 לחייו",
   "2026-12-31 17:20 רעידת אדמה בעוצמה 3.8 הורגשה באזור הערבה",
   "2026-12-31 18:03 מד\"א: 4 נפצעו בתאונת דרכים בנגב, בהם נער בן 15 שנפצע קשה",
-  "2026-12-31 18:08 כשנה וחצי אחרי: נעצר חשוד נוסף במעורבות ברצח אחמד בדראן"
+  "2026-12-31 18:08 כשנה וחצי אחרי: נעצר חשוד נוסף במעורבות ברצח אחמד בדראן",
+  "2026-12-31 18:13 תינוקת בת 4 חודשים מתה באיכילוב, החשד: נדבקה בחיידק זיהומי אלים"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -24825,7 +24827,6 @@
   "https://www.wattan.net/ar/news/505682.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530427",
   "https://alquds.com/ar/posts/530428",
   "https://alquds.com/ar/posts/530429",
   "https://alquds.com/ar/posts/530430",
@@ -27824,10 +27825,10 @@
   "https://alquds.com/ar/posts/534941",
   "https://alquds.com/ar/posts/534942",
   "https://alquds.com/ar/posts/534943",
-  "https://alquds.com/ar/posts/534944"
+  "https://alquds.com/ar/posts/534944",
+  "https://alquds.com/ar/community/5769"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797332678",
   "https://www.aljazeera.net/?t=1797330626",
   "https://www.aljazeera.net/?t=1797333647",
   "https://www.aljazeera.net/?t=1797331545",
@@ -30826,7 +30827,8 @@
   "https://www.aljazeera.net/?t=1798718606",
   "https://www.aljazeera.net/?t=1798722029",
   "https://www.aljazeera.net/?t=1798729798",
-  "https://www.aljazeera.net/?t=1798730027"
+  "https://www.aljazeera.net/?t=1798730027",
+  "https://www.aljazeera.net/?t=1798731058"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
