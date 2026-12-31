@@ -2887,7 +2887,8 @@
   "https://www.ynet.co.il/news/article/bk4j4jng7x",
   "https://www.ynet.co.il/news/article/r1umhkemxl",
   "https://www.ynet.co.il/news/article/b1saiyvfxg",
-  "https://www.ynet.co.il/news/article/bkkpjynmqx"
+  "https://www.ynet.co.il/news/article/bkkpjynmqx",
+  "https://www.ynet.co.il/news/article/syld6j4fme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5091,7 +5092,9 @@
   "https://www.timesofisrael.com/liveblog_entry/60-reserve-officers-demand-halt-to-probe-of-3-commanders-who-used-palestinian-human-shields/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-invites-argentinas-milei-to-visit-israel/",
   "https://www.timesofisrael.com/liveblog_entry/new-years-capital-sydney-ushers-in-2027-with-fireworks/",
-  "https://www.timesofisrael.com/liveblog_entry/man-shot-by-security-after-breaching-checkpoint-at-ben-gurion-airport-terror-not-suspected/"
+  "https://www.timesofisrael.com/liveblog_entry/man-shot-by-security-after-breaching-checkpoint-at-ben-gurion-airport-terror-not-suspected/",
+  "https://www.timesofisrael.com/liveblog_entry/kahana-denies-issuing-instructions-barring-members-of-public-from-knesset-committee-meetings/",
+  "https://www.timesofisrael.com/liveblog_entry/iran-linked-hackers-publish-cctv-footage-falsely-claim-it-was-filmed-inside-airbase/"
  ],
  "maariv": [
   "1393456",
@@ -11771,14 +11774,11 @@
   "https://www.haaretz.co.il/travel/2026-12-31/ty-article-magazine/.premium/000001a2-cb9a-de77-a7e7-fbbb7d580000",
   "https://www.haaretz.co.il/food/2026-12-31/ty-article-magazine/000001a2-50d4-d276-abae-dbd7e6b20000",
   "https://www.haaretz.co.il/food/drinks/2026-12-31/ty-article-magazine/.premium/000001a2-7048-de27-affe-f05c862b0000",
-  "https://www.haaretz.co.il/gallery/cinema/2026-12-31/ty-article-magazine/.premium/000001a2-cc01-d304-a5e7-fde7ad580000"
+  "https://www.haaretz.co.il/gallery/cinema/2026-12-31/ty-article-magazine/.premium/000001a2-cc01-d304-a5e7-fde7ad580000",
+  "https://www.haaretz.co.il/news/politi/2026-12-31/ty-article/.premium/000001a2-cc00-dc56-a5ef-df31ad170000",
+  "https://www.haaretz.co.il/gallery/media/2026-12-31/ty-article/.premium/000001a2-cbb7-dc82-a3a2-dbb72a670000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/horoscopes/virgo/article/22061662",
-  "https://www.israelhayom.co.il/horoscopes/libra/article/22061663",
-  "https://www.israelhayom.co.il/horoscopes/scorpio/article/22061665",
-  "https://www.israelhayom.co.il/horoscopes/sagittarius/article/22061667",
-  "https://www.israelhayom.co.il/horoscopes/capricorn/article/22061668",
   "https://www.israelhayom.co.il/horoscopes/aquarius/article/22061669",
   "https://www.israelhayom.co.il/horoscopes/pisces/article/22061670",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22091570",
@@ -14773,7 +14773,12 @@
   "https://www.israelhayom.co.il/tech/how-to/article/22184874",
   "https://www.israelhayom.co.il/business/article/22185351",
   "https://www.israelhayom.co.il/news/local/article/22185407",
-  "https://www.israelhayom.co.il/food/recommendations/article/22184959"
+  "https://www.israelhayom.co.il/food/recommendations/article/22184959",
+  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22184910",
+  "https://www.israelhayom.co.il/news/local/article/22185279",
+  "https://www.israelhayom.co.il/news/local/article/22185478",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22185080",
+  "https://www.israelhayom.co.il/news/politics/article/22185625"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -19438,7 +19443,8 @@
   "https://www.calcalist.co.il/local_news/car/article/byo0prmgme",
   "https://www.calcalist.co.il/article/s1ypv1ezmx",
   "https://www.calcalist.co.il/calcalistech/article/skdfuyvgxx",
-  "https://www.calcalist.co.il/real-estate/article/synmdyngme"
+  "https://www.calcalist.co.il/real-estate/article/synmdyngme",
+  "https://www.calcalist.co.il/local_news/article/hjfqhy4mxl"
  ],
  "_model": "gemini-flash-lite-latest",
  "kan": [
@@ -24775,9 +24781,6 @@
   "https://www.wattan.net/ar/news/505681.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530393",
-  "https://alquds.com/ar/posts/530394",
-  "https://alquds.com/ar/posts/530396",
   "https://alquds.com/ar/posts/530395",
   "https://alquds.com/ar/posts/530397",
   "https://alquds.com/ar/community/5455",
@@ -27774,7 +27777,10 @@
   "https://alquds.com/ar/posts/534920",
   "https://alquds.com/ar/posts/534922",
   "https://alquds.com/ar/posts/534921",
-  "https://alquds.com/ar/posts/534925"
+  "https://alquds.com/ar/posts/534925",
+  "https://alquds.com/ar/posts/534926",
+  "https://alquds.com/ar/posts/534927",
+  "https://alquds.com/ar/posts/534928"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797330596",
@@ -31594,7 +31600,8 @@
   "https://www.wsj.com/finance/stocks/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-92842447",
   "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1",
   "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026/card/oil-jumps-on-trump-weighing-new-iran-strikes-HMlQgNBdelhhR53XIOyr",
-  "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5"
+  "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5",
+  "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
@@ -31662,5 +31669,7 @@
   "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
   "https://www.washingtonpost.com/world/2026/12/29/netanyahu-wont-vacate-state-owned-apartment-after-losing-israeli-election/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
