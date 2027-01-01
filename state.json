@@ -7580,7 +7580,9 @@
   "1404617",
   "1404620",
   "1404623",
-  "1404625"
+  "1404625",
+  "1404627",
+  "1404629"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -19748,7 +19750,8 @@
   "https://www.calcalist.co.il/world_news/article/skdcb1rgme",
   "https://www.calcalist.co.il/world_news/article/hysn11xbmqx",
   "https://www.calcalist.co.il/calcalistech/article/hycoblbfqe",
-  "https://www.calcalist.co.il/local_news/article/hj11btxszmg"
+  "https://www.calcalist.co.il/local_news/article/hj11btxszmg",
+  "https://www.calcalist.co.il/local_news/article/skqvu11bzmx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -25179,7 +25182,9 @@
   "https://www.wattan.net/ar/news/505720.html",
   "https://www.wattan.net/ar/news/505721.html",
   "https://www.wattan.net/ar/news/505722.html",
-  "https://www.wattan.net/ar/news/505723.html"
+  "https://www.wattan.net/ar/news/505723.html",
+  "https://www.wattan.net/ar/news/505724.html",
+  "https://www.wattan.net/ar/news/505725.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/530656",
