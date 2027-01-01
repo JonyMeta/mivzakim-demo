@@ -11928,7 +11928,6 @@
   "https://www.haaretz.co.il/news/world/middle-east/2027-01-01/ty-article/.premium/000001a2-cefd-d295-a7ef-defd47210000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/local/article/22095013",
   "https://www.israelhayom.co.il/culture/music/article/22095022",
   "https://www.israelhayom.co.il/news/world-news/usa/article/21615542",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22095040",
@@ -14927,7 +14926,8 @@
   "https://www.israelhayom.co.il/culture/tv/article/22184946",
   "https://www.israelhayom.co.il/news/local/article/22188448",
   "https://www.israelhayom.co.il/news/politics/article/22188456",
-  "https://www.israelhayom.co.il/weather/article/22188470"
+  "https://www.israelhayom.co.il/weather/article/22188470",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22188477"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -31927,5 +31927,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
