@@ -11951,7 +11951,8 @@
   "https://www.haaretz.co.il/news/magazine/2027-01-01/ty-article-magazine/.premium/000001a2-caea-d607-a7ff-faffcd9f0000",
   "https://www.haaretz.co.il/news/magazine/2027-01-01/ty-article-magazine/.premium/000001a2-bc30-df37-aff6-bfb274050000",
   "https://www.haaretz.co.il/news/law/2027-01-01/ty-article/.premium/000001a2-cdac-d295-a7ef-dfed54c40000",
-  "https://www.haaretz.co.il/news/world/middle-east/2027-01-01/ty-article/.premium/000001a2-cdac-de77-a7e7-ffbd97620000"
+  "https://www.haaretz.co.il/news/world/middle-east/2027-01-01/ty-article/.premium/000001a2-cdac-de77-a7e7-ffbd97620000",
+  "https://www.haaretz.co.il/news/twilightzone/2027-01-01/ty-article/.highlight/000001a2-cdac-d304-a5e7-fdefb8970000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/world-news/usa/article/22095304",
@@ -22792,7 +22793,10 @@
   "https://www.sadanews.ps/news/366643.html",
   "https://www.sadanews.ps/news/366647.html",
   "https://www.sadanews.ps/news/366651.html",
-  "https://www.sadanews.ps/news/366662.html"
+  "https://www.sadanews.ps/news/366662.html",
+  "https://www.sadanews.ps/news/366687.html",
+  "https://www.sadanews.ps/news/366691.html",
+  "https://www.sadanews.ps/news/366695.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -31994,5 +31998,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
