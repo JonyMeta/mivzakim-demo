@@ -25156,7 +25156,6 @@
   "https://www.wattan.net/ar/news/505719.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530624",
   "https://alquds.com/ar/posts/530625",
   "https://alquds.com/ar/posts/530629",
   "https://alquds.com/ar/posts/530630",
@@ -28155,7 +28154,8 @@
   "https://alquds.com/ar/posts/535169",
   "https://alquds.com/ar/posts/535170",
   "https://alquds.com/ar/posts/535171",
-  "https://alquds.com/ar/posts/535172"
+  "https://alquds.com/ar/posts/535172",
+  "https://alquds.com/ar/posts/535173"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797365336",
@@ -31656,7 +31656,8 @@
   "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
   "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
   "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html",
-  "https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html"
+  "https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html",
+  "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -32070,5 +32071,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
