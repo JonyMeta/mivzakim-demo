@@ -2958,7 +2958,8 @@
   "https://www.ynet.co.il/news/article/rjvxabsgqg",
   "https://www.ynet.co.il/news/article/symeqihzml",
   "https://www.ynet.co.il/news/article/skh9iibzqe",
-  "https://www.ynet.co.il/news/article/hjuhkvbfqx"
+  "https://www.ynet.co.il/news/article/hjuhkvbfqx",
+  "https://www.ynet.co.il/news/article/Sk0CGvHM7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7633,7 +7634,8 @@
   "1404668",
   "1404669",
   "1404672",
-  "1404673"
+  "1404673",
+  "1404689"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -19858,7 +19860,8 @@
   "https://www.calcalist.co.il/local_news/article/skkv84hgmx",
   "https://www.calcalist.co.il/local_news/article/bj8xqsrmxx",
   "https://www.calcalist.co.il/local_news/article/rktq9hhzxx",
-  "https://www.calcalist.co.il/local_news/article/sysublhz7e"
+  "https://www.calcalist.co.il/local_news/article/sysublhz7e",
+  "https://www.calcalist.co.il/local_news/article/bkg2ldbfxe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -28337,12 +28340,6 @@
   "https://alquds.com/ar/posts/535304"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797401224",
-  "https://www.aljazeera.net/?t=1797409418",
-  "https://www.aljazeera.net/?t=1797395761",
-  "https://www.aljazeera.net/?t=1797275111",
-  "https://www.aljazeera.net/?t=1797401715",
-  "https://www.aljazeera.net/?t=1797402976",
   "https://www.aljazeera.net/?t=1797398460",
   "https://www.aljazeera.net/?t=1796985698",
   "https://www.aljazeera.net/?t=1797401255",
@@ -31336,7 +31333,13 @@
   "https://www.aljazeera.net/?t=1798818233",
   "https://www.aljazeera.net/?t=1798816410",
   "https://www.aljazeera.net/?t=1798788462",
-  "https://www.aljazeera.net/?t=1798813461"
+  "https://www.aljazeera.net/?t=1798813461",
+  "https://www.aljazeera.net/?t=1798822120",
+  "https://www.aljazeera.net/?t=1798819920",
+  "https://www.aljazeera.net/?t=1798820025",
+  "https://www.aljazeera.net/?t=1798816858",
+  "https://www.aljazeera.net/?t=1798814028",
+  "https://www.aljazeera.net/?t=1798820555"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
