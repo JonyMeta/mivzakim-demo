@@ -7616,7 +7616,8 @@
   "1404662",
   "1404668",
   "1404669",
-  "1404672"
+  "1404672",
+  "1404673"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -12041,10 +12042,6 @@
   "https://www.haaretz.co.il/news/education/2027-01-01/ty-article/000001a2-d172-d607-a7ff-fb7f10400000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/localy/article/22097747",
-  "https://www.israelhayom.co.il/food/food-news/article/22097753",
-  "https://www.israelhayom.co.il/news/local/article/22097670",
-  "https://www.israelhayom.co.il/sport/world-soccer/article/22097771",
   "https://www.israelhayom.co.il/sport/article/22097877",
   "https://www.israelhayom.co.il/culture/tv/article/22097927",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22097800",
@@ -15040,7 +15037,11 @@
   "https://www.israelhayom.co.il/news/politics/article/22190807",
   "https://www.israelhayom.co.il/forreal/localy/article/22190951",
   "https://www.israelhayom.co.il/lifestyle/fashion/article/22191052",
-  "https://www.israelhayom.co.il/news/education/article/22190993"
+  "https://www.israelhayom.co.il/news/education/article/22190993",
+  "https://www.israelhayom.co.il/forreal/localy/article/22191094",
+  "https://www.israelhayom.co.il/news/local/article/22191149",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22191058",
+  "https://www.israelhayom.co.il/news/politics/article/22191175"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -25292,9 +25293,6 @@
   "https://www.wattan.net/ar/news/505735.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530711",
-  "https://alquds.com/ar/posts/530712",
-  "https://alquds.com/ar/posts/530717",
   "https://alquds.com/ar/posts/530718",
   "https://alquds.com/ar/posts/530719",
   "https://alquds.com/ar/posts/530720",
@@ -28291,10 +28289,12 @@
   "https://alquds.com/ar/posts/535257",
   "https://alquds.com/ar/posts/535258",
   "https://alquds.com/ar/posts/535259",
-  "https://alquds.com/ar/posts/535260"
+  "https://alquds.com/ar/posts/535260",
+  "https://alquds.com/ar/posts/535262",
+  "https://alquds.com/ar/posts/535264",
+  "https://alquds.com/ar/community/5785"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797370372",
   "https://www.aljazeera.net/?t=1797344603",
   "https://www.aljazeera.net/?t=1797402700",
   "https://www.aljazeera.net/?t=1797254833",
@@ -31293,7 +31293,8 @@
   "https://www.aljazeera.net/?t=1798808451",
   "https://www.aljazeera.net/?t=1798786991",
   "https://www.aljazeera.net/?t=1798807638",
-  "https://www.aljazeera.net/?t=1798789401"
+  "https://www.aljazeera.net/?t=1798789401",
+  "https://www.aljazeera.net/?t=1798810514"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -31635,7 +31636,8 @@
   "https://www.iranintl.com/en/202701014883",
   "https://www.iranintl.com/en/202701012703",
   "https://www.iranintl.com/en/202701018922",
-  "https://www.iranintl.com/en/202701019400"
+  "https://www.iranintl.com/en/202701019400",
+  "https://www.iranintl.com/en/202701017142"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -31999,7 +32001,8 @@
   "https://www.cnn.com/2026/12/31/middleeast/trump-iran-strikes-latam-intl",
   "https://www.cnn.com/2026/12/31/us/east-palestine-train-derailment-settlement",
   "https://www.cnn.com/2026/12/31/politics/trump-iran-attack-strike",
-  "https://www.cnn.com/2027/01/01/middleeast/netanyahu-protests-eisenkot-israel-government"
+  "https://www.cnn.com/2027/01/01/middleeast/netanyahu-protests-eisenkot-israel-government",
+  "https://www.cnn.com/2027/01/01/middleeast/gaza-eisenkot-new-year-intl"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
