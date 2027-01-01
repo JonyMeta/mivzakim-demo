@@ -7591,7 +7591,8 @@
   "1404633",
   "1404637",
   "1404639",
-  "1404640"
+  "1404640",
+  "1404644"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -25216,9 +25217,6 @@
   "https://www.wattan.net/ar/news/505728.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530668",
-  "https://alquds.com/ar/posts/530671",
-  "https://alquds.com/ar/posts/530670",
   "https://alquds.com/ar/posts/530672",
   "https://alquds.com/ar/posts/530673",
   "https://alquds.com/ar/posts/530675",
@@ -28215,7 +28213,10 @@
   "https://alquds.com/ar/posts/535203",
   "https://alquds.com/ar/posts/535204",
   "https://alquds.com/ar/posts/535207",
-  "https://alquds.com/ar/posts/535208"
+  "https://alquds.com/ar/posts/535208",
+  "https://alquds.com/ar/posts/535209",
+  "https://alquds.com/ar/posts/535210",
+  "https://alquds.com/ar/posts/535213"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797376369",
@@ -32134,5 +32135,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
