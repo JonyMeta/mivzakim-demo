@@ -7678,7 +7678,9 @@
   "1404726",
   "1404729",
   "1404730",
-  "1404732"
+  "1404732",
+  "1404733",
+  "1404735"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -25418,10 +25420,11 @@
   "https://www.wattan.net/ar/news/505753.html",
   "https://www.wattan.net/ar/news/505754.html",
   "https://www.wattan.net/ar/news/505755.html",
-  "https://www.wattan.net/ar/news/505756.html"
+  "https://www.wattan.net/ar/news/505756.html",
+  "https://www.wattan.net/ar/news/505757.html",
+  "https://www.wattan.net/ar/news/505758.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530823",
   "https://alquds.com/ar/posts/530824",
   "https://alquds.com/ar/posts/530825",
   "https://alquds.com/ar/posts/530828",
@@ -28420,13 +28423,10 @@
   "https://alquds.com/ar/posts/535356",
   "https://alquds.com/ar/posts/535357",
   "https://alquds.com/ar/posts/535358",
-  "https://alquds.com/ar/posts/535359"
+  "https://alquds.com/ar/posts/535359",
+  "https://alquds.com/ar/posts/535364"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797419133",
-  "https://www.aljazeera.net/?t=1797359673",
-  "https://www.aljazeera.net/?t=1797420407",
-  "https://www.aljazeera.net/?t=1797383763",
   "https://www.aljazeera.net/?t=1795683021",
   "https://www.aljazeera.net/?t=1797404229",
   "https://www.aljazeera.net/?t=1797415510",
@@ -31422,7 +31422,11 @@
   "https://www.aljazeera.net/?t=1798830471",
   "https://www.aljazeera.net/?t=1798829706",
   "https://www.aljazeera.net/?t=1798831922",
-  "https://www.aljazeera.net/?t=1798829739"
+  "https://www.aljazeera.net/?t=1798829739",
+  "https://www.aljazeera.net/?t=1798827841",
+  "https://www.aljazeera.net/?p=10346646",
+  "https://www.aljazeera.net/?t=1798829433",
+  "https://www.aljazeera.net/?t=1798831735"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -32347,7 +32351,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
