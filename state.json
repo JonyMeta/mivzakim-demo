@@ -2924,7 +2924,8 @@
   "https://www.ynet.co.il/news/article/bjjl4unfmg",
   "https://www.ynet.co.il/news/article/syhmdt4gmg",
   "https://www.ynet.co.il/news/article/s100doyemxx",
-  "https://www.ynet.co.il/news/article/r1ck9ynfxx"
+  "https://www.ynet.co.il/news/article/r1ck9ynfxx",
+  "https://www.ynet.co.il/news/article/r1nxvo4gxl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -11928,10 +11929,6 @@
   "https://www.haaretz.co.il/news/world/middle-east/2027-01-01/ty-article/.premium/000001a2-cefd-d295-a7ef-defd47210000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/music/article/22095022",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/21615542",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22095040",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22095075",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22095009",
   "https://www.israelhayom.co.il/health/article/22095113",
   "https://www.israelhayom.co.il/news/world-news/usa/article/21591535",
@@ -14927,7 +14924,11 @@
   "https://www.israelhayom.co.il/news/local/article/22188448",
   "https://www.israelhayom.co.il/news/politics/article/22188456",
   "https://www.israelhayom.co.il/weather/article/22188470",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22188477"
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22188477",
+  "https://www.israelhayom.co.il/tech/animals/article/22188502",
+  "https://www.israelhayom.co.il/news/law/article/22188098",
+  "https://www.israelhayom.co.il/news/defense/article/22188244",
+  "https://www.israelhayom.co.il/news/defense/article/22187586"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16080,7 +16081,8 @@
   "https://www.jpost.com/israel-news/crime-in-israel/article-920009",
   "https://www.jpost.com/israel-news/article-920021",
   "https://www.jpost.com/israel-news/crime-in-israel/article-920004",
-  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-920027"
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-920027",
+  "https://www.jpost.com/israel-news/article-919993"
  ],
  "globes": [
   "1001565252",
@@ -19636,7 +19638,8 @@
   "https://www.calcalist.co.il/local_news/article/rkq92gezmg",
   "https://www.calcalist.co.il/local_news/article/rkhd5mvgme",
   "https://www.calcalist.co.il/market/article/ryizaznzmx",
-  "https://www.calcalist.co.il/local_news/article/r1totrvmmg"
+  "https://www.calcalist.co.il/local_news/article/r1totrvmmg",
+  "https://www.calcalist.co.il/local_news/article/b1aj6eezxx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -28022,7 +28025,6 @@
   "https://alquds.com/ar/posts/535110"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797329256",
   "https://www.aljazeera.net/?t=1797336761",
   "https://www.aljazeera.net/?t=1797340719",
   "https://www.aljazeera.net/?t=1797350883",
@@ -31021,7 +31023,8 @@
   "https://www.aljazeera.net/?t=1798758762",
   "https://www.aljazeera.net/?t=1798734619",
   "https://www.aljazeera.net/?t=1798757090",
-  "https://www.aljazeera.net/?t=1798763107"
+  "https://www.aljazeera.net/?t=1798763107",
+  "https://www.aljazeera.net/?t=1798764110"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -31931,5 +31934,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
