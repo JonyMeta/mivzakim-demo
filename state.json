@@ -5206,7 +5206,8 @@
   "https://www.timesofisrael.com/liveblog_entry/ahead-of-right-wing-protest-senior-police-commander-asks-where-are-the-parents/",
   "https://www.timesofisrael.com/liveblog_entry/tens-of-thousands-join-rally-for-gaza-in-istanbul/",
   "https://www.timesofisrael.com/liveblog_entry/15-said-killed-in-gaza-in-israeli-strikes-gunfire-since-midnight/",
-  "https://www.timesofisrael.com/liveblog_entry/police-allege-man-who-drove-into-protesters-in-arad-had-nationalist-motives/"
+  "https://www.timesofisrael.com/liveblog_entry/police-allege-man-who-drove-into-protesters-in-arad-had-nationalist-motives/",
+  "https://www.timesofisrael.com/liveblog_entry/coalition-whip-its-likely-shas-will-join-government-after-haredi-conscription-law/"
  ],
  "maariv": [
   "1393456",
@@ -19786,7 +19787,9 @@
   "https://www.calcalist.co.il/local_news/article/r1ujwfhgxx",
   "https://www.calcalist.co.il/local_news/article/hjzxdzhmxe",
   "https://www.calcalist.co.il/local_news/article/skag5zbgxl",
-  "https://www.calcalist.co.il/local_news/article/h1ug3fsg7g"
+  "https://www.calcalist.co.il/local_news/article/h1ug3fsg7g",
+  "https://www.calcalist.co.il/local_news/article/bjclszbzxg",
+  "https://www.calcalist.co.il/local_news/article/rjma0mhzxg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -25235,7 +25238,6 @@
   "https://www.wattan.net/ar/news/505730.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530678",
   "https://alquds.com/ar/posts/530681",
   "https://alquds.com/ar/posts/530683",
   "https://alquds.com/ar/posts/530685",
@@ -28234,7 +28236,8 @@
   "https://alquds.com/ar/posts/535214",
   "https://alquds.com/ar/posts/535215",
   "https://alquds.com/ar/community/5782",
-  "https://alquds.com/ar/community/5781"
+  "https://alquds.com/ar/community/5781",
+  "https://alquds.com/ar/community/5783"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797385863",
@@ -32153,7 +32156,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
