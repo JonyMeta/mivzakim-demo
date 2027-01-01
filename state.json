@@ -2997,7 +2997,8 @@
   "https://www.ynet.co.il/news/article/rjqbwnbm7x",
   "https://www.ynet.co.il/news/article/sybqd2sm7l",
   "https://www.ynet.co.il/news/article/rjvvonszqx",
-  "https://www.ynet.co.il/news/article/hyvuo2rm7g"
+  "https://www.ynet.co.il/news/article/hyvuo2rm7g",
+  "https://www.ynet.co.il/news/article/hyuby2szme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7752,7 +7753,8 @@
   "1404758",
   "1404761",
   "1404762",
-  "1404764"
+  "1404764",
+  "1404765"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -25515,8 +25517,6 @@
   "https://www.wattan.net/ar/news/505762.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530854",
-  "https://alquds.com/ar/posts/530855",
   "https://alquds.com/ar/posts/530856",
   "https://alquds.com/ar/posts/530867",
   "https://alquds.com/ar/posts/530871",
@@ -28514,7 +28514,9 @@
   "https://alquds.com/ar/posts/535379",
   "https://alquds.com/ar/posts/535382",
   "https://alquds.com/ar/posts/535381",
-  "https://alquds.com/ar/posts/535384"
+  "https://alquds.com/ar/posts/535384",
+  "https://alquds.com/ar/posts/535385",
+  "https://alquds.com/ar/posts/535387"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797416805",
@@ -32034,7 +32036,9 @@
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-israeli-military-announced-a-joint-us-operation-against-iran",
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/explosions-heard-in-tehran",
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/in-israel-the-sound-of-jets-sirens-and-cellphone-warnings-split-the-night",
-  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khameni-strikes-mashad"
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khameni-strikes-mashad",
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-closes-airspace-after-attacks",
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jeffries-promises-binding-legislation-to-end-us-attacks-on-iran"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -32396,7 +32400,10 @@
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/explosions-heard-in-tehran-isfahan-and-karaj-according-to-iran-state-media-XKA45UIRiEJkbZ8LiH8N",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-had-rejected-u-s-move-for-direct-negotiations-EHgGqbN4SoG114APzG0U",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/trump-s-advisers-were-divided-over-renewed-attack-YedP5LuTreO3xaIcLsp6",
-  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/trump-outlines-reasons-for-renewed-attacks-on-iran-voNybkzhgPIj4pNTE4ob"
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/trump-outlines-reasons-for-renewed-attacks-on-iran-voNybkzhgPIj4pNTE4ob",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/-an-absolute-duty-to-act-trump-says-of-new-u-s-attacks-on-iran-GC601siBI7gzc4e3wMEA",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-strikes-came-amid-diplomatic-efforts-MfdMNh9EwvUEbWmDnbJT",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-halts-school-exams-puts-hospitals-on-standby-lN1B9I1qNfhOKrGLOVlM"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
