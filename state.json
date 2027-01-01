@@ -16078,7 +16078,8 @@
   "https://www.jpost.com/israel-news/defense-news/article-920008",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-920019",
   "https://www.jpost.com/israel-news/crime-in-israel/article-920009",
-  "https://www.jpost.com/israel-news/article-920021"
+  "https://www.jpost.com/israel-news/article-920021",
+  "https://www.jpost.com/israel-news/crime-in-israel/article-920004"
  ],
  "globes": [
   "1001565252",
@@ -25017,7 +25018,6 @@
   "https://www.wattan.net/ar/news/505700.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530564",
   "https://alquds.com/ar/posts/530565",
   "https://alquds.com/ar/posts/530566",
   "https://alquds.com/ar/posts/530567",
@@ -28016,7 +28016,8 @@
   "https://alquds.com/ar/posts/535098",
   "https://alquds.com/ar/posts/535103",
   "https://alquds.com/ar/posts/535104",
-  "https://alquds.com/ar/posts/535105"
+  "https://alquds.com/ar/posts/535105",
+  "https://alquds.com/ar/posts/535108"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797329256",
@@ -31927,7 +31928,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
