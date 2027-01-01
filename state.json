@@ -28039,7 +28039,6 @@
   "https://alquds.com/ar/posts/535110"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797336761",
   "https://www.aljazeera.net/?t=1797340719",
   "https://www.aljazeera.net/?t=1797350883",
   "https://www.aljazeera.net/?t=1797341210",
@@ -31038,7 +31037,8 @@
   "https://www.aljazeera.net/?t=1798734619",
   "https://www.aljazeera.net/?t=1798757090",
   "https://www.aljazeera.net/?t=1798763107",
-  "https://www.aljazeera.net/?t=1798764110"
+  "https://www.aljazeera.net/?t=1798764110",
+  "https://www.aljazeera.net/?t=1798772886"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -31948,5 +31948,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
