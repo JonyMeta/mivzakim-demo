@@ -12020,7 +12020,6 @@
   "https://www.haaretz.co.il/sport/world-soccer/2027-01-01/ty-article-magazine/.premium/000001a2-c30b-d347-a7a3-c78b5b600000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22097081",
   "https://www.israelhayom.co.il/news/article/22096606",
   "https://www.israelhayom.co.il/food/recipes/article/22090326",
   "https://www.israelhayom.co.il/magazine/shishabat/article/22095302",
@@ -15019,7 +15018,8 @@
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22190064",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22190037",
   "https://www.israelhayom.co.il/forreal/localy/article/22189893",
-  "https://www.israelhayom.co.il/news/crime/article/22190340"
+  "https://www.israelhayom.co.il/news/crime/article/22190340",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22190275"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17561,7 +17561,8 @@
   "1001569971",
   "1001569968",
   "1001569970",
-  "1001569973"
+  "1001569973",
+  "1001569974"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -19782,7 +19783,8 @@
   "https://www.calcalist.co.il/local_news/article/sjfclmrg7g",
   "https://www.calcalist.co.il/local_news/article/b17qsgrmxg",
   "https://www.calcalist.co.il/local_news/article/r1ujwfhgxx",
-  "https://www.calcalist.co.il/local_news/article/hjzxdzhmxe"
+  "https://www.calcalist.co.il/local_news/article/hjzxdzhmxe",
+  "https://www.calcalist.co.il/local_news/article/skag5zbgxl"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -21446,7 +21448,8 @@
   "2027-01-01 11:14 רוכב אופנוע בן 33 במצב קשה לאחר שהחליק בכביש 6 בסמוך למחלף קריית גת",
   "2027-01-01 11:35 המשטרה לבג\"ץ: האלימות בהפגנות מאפשרת שימוש בגז מדמיע מרחפנים, נקטנו גישה מרוסנת",
   "2027-01-01 12:39 שרת האוצר הציגה את חוק ההסדרים לשנתיים הקרובות",
-  "2027-01-01 14:21 בכיר לשעבר במוסד: איראן לא תוכל להתקיים ב-2027 אם המצור יימשך; נתחיל לראות סדקים"
+  "2027-01-01 14:21 בכיר לשעבר במוסד: איראן לא תוכל להתקיים ב-2027 אם המצור יימשך; נתחיל לראות סדקים",
+  "2027-01-01 14:31 ילד בן 4 נהרג מפגיעת רכב בכסייפה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -32148,7 +32151,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
