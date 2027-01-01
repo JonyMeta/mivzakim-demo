@@ -11984,12 +11984,10 @@
   "https://www.haaretz.co.il/news/politics/2027-01-01/ty-article/000001a2-d05a-d304-a5e7-f9ff8c090000",
   "https://www.haaretz.co.il/news/politics/2027-01-01/ty-article/000001a2-cd8f-de77-a7e7-ffbf3c510000",
   "https://www.haaretz.co.il/news/politi/2027-01-01/ty-article/000001a2-d072-d304-a5e7-f9f7de790000",
-  "https://www.haaretz.co.il/news/world/2027-01-01/ty-article/000001a2-d07c-de77-a7e7-f2fd826c0000"
+  "https://www.haaretz.co.il/news/world/2027-01-01/ty-article/000001a2-d07c-de77-a7e7-f2fd826c0000",
+  "https://www.haaretz.co.il/news/politics/2027-01-01/ty-article/.premium/000001a2-cd8f-de77-a7e7-ffbf3c510000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22096620",
-  "https://www.israelhayom.co.il/news/law/article/22096532",
-  "https://www.israelhayom.co.il/forreal/localy/article/22096587",
   "https://www.israelhayom.co.il/forreal/localy/article/22090488",
   "https://www.israelhayom.co.il/sport/other-sports/article/22096641",
   "https://www.israelhayom.co.il/news/geopolitics/article/22096809",
@@ -14986,7 +14984,10 @@
   "https://www.israelhayom.co.il/news/politics/article/22189316",
   "https://www.israelhayom.co.il/forreal/localy/article/22189623",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22189509",
-  "https://www.israelhayom.co.il/news/crime/article/22189734"
+  "https://www.israelhayom.co.il/news/crime/article/22189734",
+  "https://www.israelhayom.co.il/news/politics/article/22189747",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22189783",
+  "https://www.israelhayom.co.il/business/article/22189833"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17517,7 +17518,9 @@
   "1001569824",
   "1001569959",
   "1001569960",
-  "1001569961"
+  "1001569961",
+  "1001569963",
+  "1001569788"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -32072,6 +32075,6 @@
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2
  }
 }
