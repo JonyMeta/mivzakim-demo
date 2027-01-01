@@ -7585,7 +7585,9 @@
   "1404627",
   "1404629",
   "1404630",
-  "1404631"
+  "1404631",
+  "1404633",
+  "1404637"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -19757,7 +19759,9 @@
   "https://www.calcalist.co.il/calcalistech/article/hycoblbfqe",
   "https://www.calcalist.co.il/local_news/article/hj11btxszmg",
   "https://www.calcalist.co.il/local_news/article/skqvu11bzmx",
-  "https://www.calcalist.co.il/local_news/article/rkeli11bgqx"
+  "https://www.calcalist.co.il/local_news/article/rkeli11bgqx",
+  "https://www.calcalist.co.il/local_news/article/h13ja11rzqg",
+  "https://www.calcalist.co.il/local_news/article/rjkrhzsmqe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -25194,7 +25198,8 @@
   "https://www.wattan.net/ar/news/505722.html",
   "https://www.wattan.net/ar/news/505723.html",
   "https://www.wattan.net/ar/news/505724.html",
-  "https://www.wattan.net/ar/news/505725.html"
+  "https://www.wattan.net/ar/news/505725.html",
+  "https://www.wattan.net/ar/news/505726.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/530660",
@@ -31699,7 +31704,8 @@
   "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
   "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html",
   "https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html",
-  "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html"
+  "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
+  "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -32113,7 +32119,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
