@@ -5209,7 +5209,8 @@
   "https://www.timesofisrael.com/liveblog_entry/tens-of-thousands-join-rally-for-gaza-in-istanbul/",
   "https://www.timesofisrael.com/liveblog_entry/15-said-killed-in-gaza-in-israeli-strikes-gunfire-since-midnight/",
   "https://www.timesofisrael.com/liveblog_entry/police-allege-man-who-drove-into-protesters-in-arad-had-nationalist-motives/",
-  "https://www.timesofisrael.com/liveblog_entry/coalition-whip-its-likely-shas-will-join-government-after-haredi-conscription-law/"
+  "https://www.timesofisrael.com/liveblog_entry/coalition-whip-its-likely-shas-will-join-government-after-haredi-conscription-law/",
+  "https://www.timesofisrael.com/liveblog_entry/lebanon-says-24-soldiers-wounded-in-hezbollahs-new-years-eve-protests/"
  ],
  "maariv": [
   "1393456",
@@ -19796,7 +19797,8 @@
   "https://www.calcalist.co.il/local_news/article/bjclszbzxg",
   "https://www.calcalist.co.il/local_news/article/rjma0mhzxg",
   "https://www.calcalist.co.il/local_news/article/rjxtymhf7x",
-  "https://www.calcalist.co.il/local_news/article/hy11nzxsfqe"
+  "https://www.calcalist.co.il/local_news/article/hy11nzxsfqe",
+  "https://www.calcalist.co.il/local_news/article/r113qxbfql"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -25246,9 +25248,6 @@
   "https://www.wattan.net/ar/news/505730.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530681",
-  "https://alquds.com/ar/posts/530683",
-  "https://alquds.com/ar/posts/530685",
   "https://alquds.com/ar/posts/530686",
   "https://alquds.com/ar/posts/530687",
   "https://alquds.com/ar/posts/530688",
@@ -28245,7 +28244,10 @@
   "https://alquds.com/ar/posts/535215",
   "https://alquds.com/ar/community/5782",
   "https://alquds.com/ar/community/5781",
-  "https://alquds.com/ar/community/5783"
+  "https://alquds.com/ar/community/5783",
+  "https://alquds.com/ar/posts/535229",
+  "https://alquds.com/ar/posts/535230",
+  "https://alquds.com/ar/posts/535231"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797362267",
