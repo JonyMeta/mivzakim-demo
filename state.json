@@ -7607,7 +7607,8 @@
   "1404644",
   "1404645",
   "1404646",
-  "1404656"
+  "1404656",
+  "1404662"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -12032,11 +12033,6 @@
   "https://www.haaretz.co.il/news/education/2027-01-01/ty-article/000001a2-d172-d607-a7ff-fb7f10400000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22097327",
-  "https://www.israelhayom.co.il/forreal/localy/article/22097192",
-  "https://www.israelhayom.co.il/news/local/article/22097452",
-  "https://www.israelhayom.co.il/news/politics/article/22097580",
-  "https://www.israelhayom.co.il/news/local/article/22097499",
   "https://www.israelhayom.co.il/news/politics/article/22097653",
   "https://www.israelhayom.co.il/lifestyle/relationship/article/22097679",
   "https://www.israelhayom.co.il/business/article/22097749",
@@ -15031,7 +15027,12 @@
   "https://www.israelhayom.co.il/travel/aviation/article/22190610",
   "https://www.israelhayom.co.il/news/local/article/22190766",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22190655",
-  "https://www.israelhayom.co.il/forreal/localy/article/22190633"
+  "https://www.israelhayom.co.il/forreal/localy/article/22190633",
+  "https://www.israelhayom.co.il/tech/space/article/22190831",
+  "https://www.israelhayom.co.il/news/politics/article/22190859",
+  "https://www.israelhayom.co.il/magazine/hashavua/article/22190691",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22190582",
+  "https://www.israelhayom.co.il/news/politics/article/22190807"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -19814,7 +19815,8 @@
   "https://www.calcalist.co.il/local_news/article/hy11nzxsfqe",
   "https://www.calcalist.co.il/local_news/article/r113qxbfql",
   "https://www.calcalist.co.il/local_news/article/sjy47xrf7e",
-  "https://www.calcalist.co.il/local_news/article/h1lak4szxg"
+  "https://www.calcalist.co.il/local_news/article/h1lak4szxg",
+  "https://www.calcalist.co.il/local_news/article/rkgr7vsfme"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -21484,7 +21486,8 @@
   "2027-01-01 15:11 איזנקוט בצל המתיחות עם איראן: \"רק האינטרס הישראלי ארוך הטווח ינחה את צעדינו\"",
   "2027-01-01 15:21 דיווחים בלבנון: צה\"ל תקף בכפר אל-מנסורי שבדרום-מערב המדינה",
   "2027-01-01 15:40 הרב ברוך אבוחצירא, בנו של הבאבא סאלי, הלך לעולמו בגיל 85",
-  "2027-01-01 16:12 צעיר בן 21 נורה בבסמ\"ה שבצפון, מצבו קשה"
+  "2027-01-01 16:12 צעיר בן 21 נורה בבסמ\"ה שבצפון, מצבו קשה",
+  "2027-01-01 16:16 טראמפ נשאל אם נתן \"אור ירוק\" לתקיפה ישראלית באיראן, והשיב: \"אתם תשמעו על זה\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
