@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/syvxxjcjqx",
   "https://www.ynet.co.il/news/article/s1ozekcjme",
   "https://www.ynet.co.il/news/article/rkqg8j5kxg",
   "https://www.ynet.co.il/news/article/ByI449Ky7l",
@@ -2998,7 +2997,9 @@
   "https://www.ynet.co.il/news/article/sybqd2sm7l",
   "https://www.ynet.co.il/news/article/rjvvonszqx",
   "https://www.ynet.co.il/news/article/hyvuo2rm7g",
-  "https://www.ynet.co.il/news/article/hyuby2szme"
+  "https://www.ynet.co.il/news/article/hyuby2szme",
+  "https://www.ynet.co.il/news/article/rjbalnbgme",
+  "https://www.ynet.co.il/news/article/syqdq2bg7l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -17759,7 +17760,8 @@
   "1001569984",
   "1001569918",
   "1001569985",
-  "1001569986"
+  "1001569986",
+  "1001569987"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -19998,7 +20000,8 @@
   "https://www.calcalist.co.il/local_news/article/bkg2ldbfxe",
   "https://www.calcalist.co.il/calcalistech/article/b1ydpthg7g",
   "https://www.calcalist.co.il/world_news/article/skbkctbgxg",
-  "https://www.calcalist.co.il/world_news/article/sjivajbgxg"
+  "https://www.calcalist.co.il/world_news/article/sjivajbgxg",
+  "https://www.calcalist.co.il/local_news/article/hyltu3rfme"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -32038,7 +32041,9 @@
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/in-israel-the-sound-of-jets-sirens-and-cellphone-warnings-split-the-night",
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khameni-strikes-mashad",
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-closes-airspace-after-attacks",
-  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jeffries-promises-binding-legislation-to-end-us-attacks-on-iran"
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jeffries-promises-binding-legislation-to-end-us-attacks-on-iran",
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/two-top-senate-democrats-say-they-were-briefed-by-the-trump-administration",
+  "https://www.nytimes.com/2027/01/01/world/middleeast/trump-cites-irans-conduct-and-diplomatic-failures-in-announcing-the-new-strikes.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -32403,7 +32408,10 @@
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/trump-outlines-reasons-for-renewed-attacks-on-iran-voNybkzhgPIj4pNTE4ob",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/-an-absolute-duty-to-act-trump-says-of-new-u-s-attacks-on-iran-GC601siBI7gzc4e3wMEA",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-strikes-came-amid-diplomatic-efforts-MfdMNh9EwvUEbWmDnbJT",
-  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-halts-school-exams-puts-hospitals-on-standby-lN1B9I1qNfhOKrGLOVlM"
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-halts-school-exams-puts-hospitals-on-standby-lN1B9I1qNfhOKrGLOVlM",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/israel-closes-airspace-tRdtj9N0IgJIKgodyFmp",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/israel-tried-to-kill-iran-s-supreme-leader-MG3Hdq3ty11JMX2inBQJ",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/israel-detects-missile-launch-from-iran-KWbuis4eFnBM8VH8UJ0d"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
