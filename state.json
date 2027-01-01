@@ -11955,9 +11955,6 @@
   "https://www.haaretz.co.il/news/twilightzone/2027-01-01/ty-article/.highlight/000001a2-cdac-d304-a5e7-fdefb8970000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22095304",
-  "https://www.israelhayom.co.il/culture/tv/article/22088421",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22095392",
   "https://www.israelhayom.co.il/sport/article/22095408",
   "https://www.israelhayom.co.il/tech/apps/article/22095462",
   "https://www.israelhayom.co.il/news/local/article/22095539",
@@ -14954,7 +14951,10 @@
   "https://www.israelhayom.co.il/news/local/article/22188601",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22188570",
   "https://www.israelhayom.co.il/news/geopolitics/article/22188651",
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/22181935"
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22181935",
+  "https://www.israelhayom.co.il/business/article/22188704",
+  "https://www.israelhayom.co.il/travel/travel-abroad/article/22183015",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22188686"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -22797,7 +22797,8 @@
   "https://www.sadanews.ps/news/366687.html",
   "https://www.sadanews.ps/news/366691.html",
   "https://www.sadanews.ps/news/366695.html",
-  "https://www.sadanews.ps/news/366699.html"
+  "https://www.sadanews.ps/news/366699.html",
+  "https://www.sadanews.ps/news/366703.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -28090,9 +28091,6 @@
   "https://alquds.com/ar/community/5777"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797356450",
-  "https://www.aljazeera.net/?t=1797273631",
-  "https://www.aljazeera.net/?t=1797344465",
   "https://www.aljazeera.net/?t=1797265240",
   "https://www.aljazeera.net/?t=1797353068",
   "https://www.aljazeera.net/?t=1797348794",
@@ -31089,7 +31087,10 @@
   "https://www.aljazeera.net/?t=1798779686",
   "https://www.aljazeera.net/?t=1798778610",
   "https://www.aljazeera.net/?t=1798534496",
-  "https://www.aljazeera.net/?t=1798778634"
+  "https://www.aljazeera.net/?t=1798778634",
+  "https://www.aljazeera.net/?t=1798781854",
+  "https://www.aljazeera.net/?t=1798711539",
+  "https://www.aljazeera.net/?t=1798778169"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -32000,5 +32001,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
