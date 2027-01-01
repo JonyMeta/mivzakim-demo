@@ -19798,7 +19798,8 @@
   "https://www.calcalist.co.il/local_news/article/rjma0mhzxg",
   "https://www.calcalist.co.il/local_news/article/rjxtymhf7x",
   "https://www.calcalist.co.il/local_news/article/hy11nzxsfqe",
-  "https://www.calcalist.co.il/local_news/article/r113qxbfql"
+  "https://www.calcalist.co.il/local_news/article/r113qxbfql",
+  "https://www.calcalist.co.il/local_news/article/sjy47xrf7e"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -21465,7 +21466,8 @@
   "2027-01-01 14:21 בכיר לשעבר במוסד: איראן לא תוכל להתקיים ב-2027 אם המצור יימשך; נתחיל לראות סדקים",
   "2027-01-01 14:31 ילד בן 4 נהרג מפגיעת רכב בכסייפה",
   "2027-01-01 14:57 איזנקוט בפנייה לציבור: \"השקרים והספינים יחמירו בתקופה הקרובה, הממשלה תגיב בעובדות\"",
-  "2027-01-01 15:11 איזנקוט בצל המתיחות עם איראן: \"רק האינטרס הישראלי ארוך הטווח ינחה את צעדינו\""
+  "2027-01-01 15:11 איזנקוט בצל המתיחות עם איראן: \"רק האינטרס הישראלי ארוך הטווח ינחה את צעדינו\"",
+  "2027-01-01 15:21 דיווחים בלבנון: צה\"ל תקף בכפר אל-מנסורי שבדרום-מערב המדינה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -25250,8 +25252,6 @@
   "https://www.wattan.net/ar/news/505731.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530688",
-  "https://alquds.com/ar/posts/530689",
   "https://alquds.com/ar/posts/530690",
   "https://alquds.com/ar/posts/530691",
   "https://alquds.com/ar/posts/530692",
@@ -28249,7 +28249,9 @@
   "https://alquds.com/ar/posts/535230",
   "https://alquds.com/ar/posts/535231",
   "https://alquds.com/ar/posts/535232",
-  "https://alquds.com/ar/posts/535234"
+  "https://alquds.com/ar/posts/535234",
+  "https://alquds.com/ar/posts/535236",
+  "https://alquds.com/ar/posts/535237"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797397501",
