@@ -5246,7 +5246,8 @@
   "https://www.timesofisrael.com/liveblog_entry/trump-said-to-hold-second-iran-meeting-with-national-security-team-in-3-days/",
   "https://www.timesofisrael.com/liveblog_entry/uk-temporarily-pulls-diplomats-out-of-iran-amid-speculation-of-imminent-us-strike/",
   "https://www.timesofisrael.com/liveblog_entry/report-israel-on-maximal-alert-ahead-of-trump-decision-on-iran-israel-would-participate-if-he-goes-ahead/",
-  "https://www.timesofisrael.com/liveblog_entry/senior-defense-official-israel-has-no-choice-regarding-iran-attack-will-follow-us-lead/"
+  "https://www.timesofisrael.com/liveblog_entry/senior-defense-official-israel-has-no-choice-regarding-iran-attack-will-follow-us-lead/",
+  "https://www.timesofisrael.com/liveblog_entry/iran-arrests-dozens-over-alleged-links-to-anti-government-protests/"
  ],
  "maariv": [
   "1393456",
@@ -7646,7 +7647,8 @@
   "1404689",
   "1404690",
   "1404691",
-  "1404692"
+  "1404692",
+  "1404698"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -12075,7 +12077,6 @@
   "https://www.haaretz.co.il/sport/world-soccer/2027-01-01/ty-article/000001a2-d26a-d607-a7ff-fa7f16c60000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/law/article/22098544",
   "https://www.israelhayom.co.il/news/politics/article/22098592",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22098524",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22098590",
@@ -15074,7 +15075,8 @@
   "https://www.israelhayom.co.il/news/world-news/usa/article/22191641",
   "https://www.israelhayom.co.il/tech/tech-news/article/22191126",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22191732",
-  "https://www.israelhayom.co.il/news/defense/article/22191758"
+  "https://www.israelhayom.co.il/news/defense/article/22191758",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22191242"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -25363,7 +25365,6 @@
   "https://www.wattan.net/ar/news/505746.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530787",
   "https://alquds.com/ar/posts/530789",
   "https://alquds.com/ar/posts/530791",
   "https://alquds.com/ar/posts/530793",
@@ -28362,10 +28363,10 @@
   "https://alquds.com/ar/posts/535317",
   "https://alquds.com/ar/posts/535318",
   "https://alquds.com/ar/posts/535319",
-  "https://alquds.com/ar/posts/535322"
+  "https://alquds.com/ar/posts/535322",
+  "https://alquds.com/ar/posts/535324"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797407171",
   "https://www.aljazeera.net/?t=1797404061",
   "https://www.aljazeera.net/?t=1797413450",
   "https://www.aljazeera.net/?t=1797343517",
@@ -31364,7 +31365,8 @@
   "https://www.aljazeera.net/?t=1798825163",
   "https://www.aljazeera.net/?t=1798428627",
   "https://www.aljazeera.net/?t=1798814610",
-  "https://www.aljazeera.net/?t=1798712207"
+  "https://www.aljazeera.net/?t=1798712207",
+  "https://www.aljazeera.net/?t=1798815963"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -32288,6 +32290,6 @@
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Calcalist: no pude leer la fuente": 1
  }
 }
