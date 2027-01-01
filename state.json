@@ -12053,10 +12053,6 @@
   "https://www.haaretz.co.il/sport/world-soccer/2027-01-01/ty-article/000001a2-d1e4-d607-a7ff-fbfdf98a0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/offside/article/22098159",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22098187",
-  "https://www.israelhayom.co.il/forreal/localy/article/22098198",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22098218",
   "https://www.israelhayom.co.il/forreal/localy/article/22098371",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22098383",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22098379",
@@ -15052,7 +15048,11 @@
   "https://www.israelhayom.co.il/news/world-news/article/22191227",
   "https://www.israelhayom.co.il/news/local/article/22191429",
   "https://www.israelhayom.co.il/sport/other-sports/article/22191427",
-  "https://www.israelhayom.co.il/tech/space/article/22191435"
+  "https://www.israelhayom.co.il/tech/space/article/22191435",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22191405",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22191532",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22191536",
+  "https://www.israelhayom.co.il/news/education/article/22191534"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16215,7 +16215,8 @@
   "https://www.jpost.com/judaism/article-920048",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-920049",
   "https://www.jpost.com/israel-news/crime-in-israel/article-920051",
-  "https://www.jpost.com/israel-news/article-919981"
+  "https://www.jpost.com/israel-news/article-919981",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-920055"
  ],
  "globes": [
   "1001565252",
@@ -17614,7 +17615,8 @@
   "1001568501",
   "1001569982",
   "1001569683",
-  "1001569983"
+  "1001569983",
+  "1001569572"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -21522,7 +21524,8 @@
   "2027-01-01 16:12 צעיר בן 21 נורה בבסמ\"ה שבצפון, מצבו קשה",
   "2027-01-01 16:16 טראמפ נשאל אם נתן \"אור ירוק\" לתקיפה ישראלית באיראן, והשיב: \"אתם תשמעו על זה\"",
   "2027-01-01 16:56 נער בן 15 החליק והידרדר במדרון באתר החרמון, מצבו בינוני",
-  "2027-01-01 17:35 גבר בן 42 נורה סמוך למחסום שועפאט, מצבו קשה"
+  "2027-01-01 17:35 גבר בן 42 נורה סמוך למחסום שועפאט, מצבו קשה",
+  "2027-01-01 19:00 צעיר בן 23 נפצע באורח קשה מדקירה בלוד, המשטרה פתחה בחקירה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -22996,7 +22999,8 @@
   "https://www.sadanews.ps/news/366799.html",
   "https://www.sadanews.ps/articles/366810.html",
   "https://www.sadanews.ps/news/366814.html",
-  "https://www.sadanews.ps/news/366818.html"
+  "https://www.sadanews.ps/news/366818.html",
+  "https://www.sadanews.ps/news/366822.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -25321,8 +25325,6 @@
   "https://www.wattan.net/ar/news/505741.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530753",
-  "https://alquds.com/ar/posts/530754",
   "https://alquds.com/ar/posts/530755",
   "https://alquds.com/ar/posts/530756",
   "https://alquds.com/ar/posts/530766",
@@ -28320,7 +28322,9 @@
   "https://alquds.com/ar/posts/535294",
   "https://alquds.com/ar/community/5788",
   "https://alquds.com/ar/posts/535295",
-  "https://alquds.com/ar/posts/535296"
+  "https://alquds.com/ar/posts/535296",
+  "https://alquds.com/ar/posts/535297",
+  "https://alquds.com/ar/posts/535298"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797401224",
