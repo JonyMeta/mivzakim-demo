@@ -2935,7 +2935,8 @@
   "https://www.ynet.co.il/news/article/b1mia04zxe",
   "https://www.ynet.co.il/news/article/rybfbyhg7e",
   "https://www.ynet.co.il/news/article/rj9bijhm7g",
-  "https://www.ynet.co.il/news/article/hjpt8kbgqg"
+  "https://www.ynet.co.il/news/article/hjpt8kbgqg",
+  "https://www.ynet.co.il/news/article/s11b0jsf7l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7561,7 +7562,9 @@
   "1404557",
   "1404571",
   "1404578",
-  "1404585"
+  "1404585",
+  "1404593",
+  "1404594"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -21373,7 +21376,9 @@
   "2027-01-01 07:21 אדם נספה בשרפה במבנה בנתניה",
   "2027-01-01 09:31 באמירויות מזהירים מפני חידוש המערכה באיראן: \"הסלמה לא מסייעת בשינוי המציאות\"",
   "2027-01-01 09:40 צה\"ל ושב\"כ: חיסלנו שני מחבלי חמאס, ביניהם אחד שפשט לשטח ישראל במהלך טבח 7 באוקטובר",
-  "2027-01-01 10:28 טרגדיה: שופט הכדוריד הבכיר מתן לינדבאום מת בגיל 41 במהלך טיול בנחל צאלים"
+  "2027-01-01 10:28 טרגדיה: שופט הכדוריד הבכיר מתן לינדבאום מת בגיל 41 במהלך טיול בנחל צאלים",
+  "2027-01-01 11:01 גבר כבן 50 טבע למוות בחוף ים בנהריה",
+  "2027-01-01 11:14 רוכב אופנוע בן 33 במצב קשה לאחר שהחליק בכביש 6 בסמוך למחלף קריית גת"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -32048,7 +32053,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2
- }
+ "_racha": {}
 }
