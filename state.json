@@ -5164,7 +5164,8 @@
   "https://www.timesofisrael.com/liveblog_entry/young-children-filmed-shouting-death-to-arabs-at-anti-government-protest-in-northern-israel/",
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-i-told-trump-his-impression-of-sharaa-completely-mistaken-rejected-us-call-to-withdraw-from-syria/",
   "https://www.timesofisrael.com/liveblog_entry/explosions-reported-in-south-iran-areas-thatus-has-repeatedly-targeted-in-recent-months/",
-  "https://www.timesofisrael.com/liveblog_entry/iran-trump-claim-that-we-provided-drones-offensive-weapons-to-cuba-an-absolute-lie/"
+  "https://www.timesofisrael.com/liveblog_entry/iran-trump-claim-that-we-provided-drones-offensive-weapons-to-cuba-an-absolute-lie/",
+  "https://www.timesofisrael.com/liveblog_entry/us-denies-carrying-out-strikes-in-iran-amid-reported-explosions-in-countrys-south/"
  ],
  "maariv": [
   "1393456",
@@ -16065,7 +16066,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919995",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-920005",
   "https://www.jpost.com/israel-news/article-920006",
-  "https://www.jpost.com/israel-news/defense-news/article-920008"
+  "https://www.jpost.com/israel-news/defense-news/article-920008",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-920019"
  ],
  "globes": [
   "1001565252",
@@ -21269,7 +21271,8 @@
   "2026-12-31 21:19 בכיר במשטרה על הטיפול בפורעים ביו\"ש: \"צריך בעל בית אחד עם סמכות ואחריות\"",
   "2026-12-31 21:19 הפגנות נגד הממשלה בכמה מוקדים בארץ, מוחים חסמו כבישים בירושלים",
   "2026-12-31 21:46 טראמפ: המודיעין הישראלי העביר מידע לפיו כטב\"מים מקובה יכלו לתקוף את אחוזת מאר א-לאגו",
-  "2026-12-31 22:37 צה\"ל: מאות פורעים חסמו צירים ויידו אבנים על כוחות שאכפו מאחז; חשודים עוכבו"
+  "2026-12-31 22:37 צה\"ל: מאות פורעים חסמו צירים ויידו אבנים על כוחות שאכפו מאחז; חשודים עוכבו",
+  "2027-01-01 02:38 דיווח: משלחת ממדינות ערב צפויה להגיע לאיראן בראשון ברקע המתיחות הגוברת"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -25001,7 +25004,6 @@
   "https://www.wattan.net/ar/news/505700.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5458",
   "https://alquds.com/ar/posts/530541",
   "https://alquds.com/ar/posts/530542",
   "https://alquds.com/ar/posts/530543",
@@ -28000,11 +28002,10 @@
   "https://alquds.com/ar/posts/535079",
   "https://alquds.com/ar/posts/535082",
   "https://alquds.com/ar/posts/535083",
-  "https://alquds.com/ar/posts/535086"
+  "https://alquds.com/ar/posts/535086",
+  "https://alquds.com/ar/community/5774"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797351732",
-  "https://www.aljazeera.net/?t=1797352461",
   "https://www.aljazeera.net/?t=1797344269",
   "https://www.aljazeera.net/?t=1797352888",
   "https://www.aljazeera.net/?t=1797329256",
@@ -31002,7 +31003,9 @@
   "https://www.aljazeera.net/?t=1798749035",
   "https://www.aljazeera.net/?t=1798753035",
   "https://www.aljazeera.net/?t=1798753945",
-  "https://www.aljazeera.net/?t=1798751975"
+  "https://www.aljazeera.net/?t=1798751975",
+  "https://www.aljazeera.net/?t=1798758762",
+  "https://www.aljazeera.net/?t=1798734619"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -31908,8 +31911,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
