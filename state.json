@@ -19785,7 +19785,8 @@
   "https://www.calcalist.co.il/local_news/article/b17qsgrmxg",
   "https://www.calcalist.co.il/local_news/article/r1ujwfhgxx",
   "https://www.calcalist.co.il/local_news/article/hjzxdzhmxe",
-  "https://www.calcalist.co.il/local_news/article/skag5zbgxl"
+  "https://www.calcalist.co.il/local_news/article/skag5zbgxl",
+  "https://www.calcalist.co.il/local_news/article/h1ug3fsg7g"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -25234,7 +25235,6 @@
   "https://www.wattan.net/ar/news/505730.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530676",
   "https://alquds.com/ar/posts/530678",
   "https://alquds.com/ar/posts/530681",
   "https://alquds.com/ar/posts/530683",
@@ -28233,7 +28233,8 @@
   "https://alquds.com/ar/posts/535213",
   "https://alquds.com/ar/posts/535214",
   "https://alquds.com/ar/posts/535215",
-  "https://alquds.com/ar/community/5782"
+  "https://alquds.com/ar/community/5782",
+  "https://alquds.com/ar/community/5781"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797385863",
@@ -32152,5 +32153,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
