@@ -7545,7 +7545,8 @@
   "1404539",
   "1404540",
   "1404541",
-  "1404542"
+  "1404542",
+  "1404557"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -17479,7 +17480,8 @@
   "1001569834",
   "1001569912",
   "1001569951",
-  "1001569957"
+  "1001569957",
+  "1001569899"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -25091,10 +25093,10 @@
   "https://www.wattan.net/ar/news/505707.html",
   "https://www.wattan.net/ar/news/505708.html",
   "https://www.wattan.net/ar/news/505706.html",
-  "https://www.wattan.net/ar/news/505709.html"
+  "https://www.wattan.net/ar/news/505709.html",
+  "https://www.wattan.net/ar/news/505710.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530580",
   "https://alquds.com/ar/posts/530581",
   "https://alquds.com/ar/posts/530582",
   "https://alquds.com/ar/posts/530583",
@@ -28093,7 +28095,8 @@
   "https://alquds.com/ar/community/5776",
   "https://alquds.com/ar/community/5777",
   "https://alquds.com/ar/posts/535126",
-  "https://alquds.com/ar/posts/535127"
+  "https://alquds.com/ar/posts/535127",
+  "https://alquds.com/ar/posts/535128"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797265240",
@@ -32006,7 +32009,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2
- }
+ "_racha": {}
 }
