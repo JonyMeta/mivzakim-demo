@@ -28447,7 +28447,6 @@
   "https://alquds.com/ar/posts/535368"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797404229",
   "https://www.aljazeera.net/?t=1797415510",
   "https://www.aljazeera.net/?t=1797415333",
   "https://www.aljazeera.net/?t=1797419944",
@@ -31446,7 +31445,8 @@
   "https://www.aljazeera.net/?p=10346646",
   "https://www.aljazeera.net/?t=1798829433",
   "https://www.aljazeera.net/?t=1798831735",
-  "https://www.aljazeera.net/?t=1798836901"
+  "https://www.aljazeera.net/?t=1798836901",
+  "https://www.aljazeera.net/?t=1798832997"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -32302,7 +32302,8 @@
   "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e",
   "https://www.wsj.com/world/middle-east/afghanistans-opium-business-is-back-and-spreading-beyond-its-borders-44edfe91",
   "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-rising-iran-tensions-end-year-on-dour-note-46cd863a",
-  "https://www.wsj.com/opinion/israel-cant-afford-to-withdraw-from-syria-b8b87e72"
+  "https://www.wsj.com/opinion/israel-cant-afford-to-withdraw-from-syria-b8b87e72",
+  "https://www.wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
@@ -32373,5 +32374,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
