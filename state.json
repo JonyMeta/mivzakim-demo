@@ -11943,9 +11943,6 @@
   "https://www.haaretz.co.il/news/world/middle-east/2027-01-01/ty-article/.premium/000001a2-cdac-de77-a7e7-ffbd97620000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/usa/article/21591535",
-  "https://www.israelhayom.co.il/lifestyle/design/article/22095133",
-  "https://www.israelhayom.co.il/travel/aviation/article/22095183",
   "https://www.israelhayom.co.il/news/world-news/article/21577264",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22095203",
   "https://www.israelhayom.co.il/culture/tv/article/22095220",
@@ -14942,7 +14939,10 @@
   "https://www.israelhayom.co.il/news/defense/article/22188244",
   "https://www.israelhayom.co.il/news/defense/article/22187586",
   "https://www.israelhayom.co.il/news/local/article/22188522",
-  "https://www.israelhayom.co.il/culture/books/article/22182057"
+  "https://www.israelhayom.co.il/culture/books/article/22182057",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22188543",
+  "https://www.israelhayom.co.il/forreal/localy/article/22188535",
+  "https://www.israelhayom.co.il/forreal/global/article/22188563"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -22764,7 +22764,8 @@
   "https://www.sadanews.ps/articles/366610.html",
   "https://www.sadanews.ps/news/366623.html",
   "https://www.sadanews.ps/news/366627.html",
-  "https://www.sadanews.ps/business/366631.html"
+  "https://www.sadanews.ps/business/366631.html",
+  "https://www.sadanews.ps/news/366635.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -25048,7 +25049,8 @@
   "https://www.wattan.net/ar/news/505700.html",
   "https://www.wattan.net/ar/news/505701.html",
   "https://www.wattan.net/ar/news/505702.html",
-  "https://www.wattan.net/ar/news/505703.html"
+  "https://www.wattan.net/ar/news/505703.html",
+  "https://www.wattan.net/ar/news/505704.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/530569",
