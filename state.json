@@ -7676,7 +7676,9 @@
   "1404721",
   "1404723",
   "1404726",
-  "1404729"
+  "1404729",
+  "1404730",
+  "1404732"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -12103,7 +12105,8 @@
   "https://www.haaretz.co.il/news/world/middle-east/2027-01-01/ty-article/.premium/000001a2-d243-dc56-a5ef-d7735e2c0000",
   "https://www.haaretz.co.il/sport/world-soccer/2027-01-01/ty-article/000001a2-d25a-de77-a7e7-f2fbabb40000",
   "https://www.haaretz.co.il/sport/world-soccer/2027-01-01/ty-article/000001a2-d26a-d607-a7ff-fa7f16c60000",
-  "https://www.haaretz.co.il/news/world/middle-east/2027-01-01/ty-article-magazine/.premium/000001a2-d27a-d304-a5e7-fbffa2db0000"
+  "https://www.haaretz.co.il/news/world/middle-east/2027-01-01/ty-article-magazine/.premium/000001a2-d27a-d304-a5e7-fbffa2db0000",
+  "https://www.haaretz.co.il/news/politics/2027-01-01/ty-article-live/.premium/000001a2-d283-d295-a7ef-decb2e310000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22098937",
@@ -25414,7 +25417,8 @@
   "https://www.wattan.net/ar/news/505752.html",
   "https://www.wattan.net/ar/news/505753.html",
   "https://www.wattan.net/ar/news/505754.html",
-  "https://www.wattan.net/ar/news/505755.html"
+  "https://www.wattan.net/ar/news/505755.html",
+  "https://www.wattan.net/ar/news/505756.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/530823",
@@ -32343,7 +32347,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
