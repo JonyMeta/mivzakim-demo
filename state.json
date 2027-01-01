@@ -2990,7 +2990,9 @@
   "https://www.ynet.co.il/news/article/bklje2hmxg",
   "https://www.ynet.co.il/news/article/rkcg4hrmxx",
   "https://www.ynet.co.il/news/article/hyfue2rzxg",
-  "https://www.ynet.co.il/news/article/ry00xh3sfxx"
+  "https://www.ynet.co.il/news/article/ry00xh3sfxx",
+  "https://www.ynet.co.il/news/article/hysqs2rgxe",
+  "https://www.ynet.co.il/news/article/rydlunbgqe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5303,7 +5305,8 @@
   "https://www.timesofisrael.com/liveblog_entry/israel-tried-to-assassinate-irans-supreme-leader-mojtaba-khamenei/",
   "https://www.timesofisrael.com/liveblog_entry/idf-says-it-identified-ballistic-missile-launch-from-iran-sirens-expected-in-central-israel/",
   "https://www.timesofisrael.com/liveblog_entry/jeffries-vows-to-end-trumps-iran-war-of-choice-in-first-100-hours-of-democratic-congress/",
-  "https://www.timesofisrael.com/liveblog_entry/sirens-sound-in-central-israel-amid-iranian-missile-attack/"
+  "https://www.timesofisrael.com/liveblog_entry/sirens-sound-in-central-israel-amid-iranian-missile-attack/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-confirms-joint-campaign-with-us-against-iran-says-opening-strikes-targeted-military-commanders-and-missile-sites/"
  ],
  "maariv": [
   "1393456",
@@ -7737,7 +7740,11 @@
   "1404753",
   "1404754",
   "1404755",
-  "1404756"
+  "1404756",
+  "1404757",
+  "1404758",
+  "1404761",
+  "1404762"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -21670,7 +21677,10 @@
   "2027-01-02 00:53 דיווחים: ארה\"ב וישראל תוקפות באיראן",
   "2027-01-02 01:04 פיקוד העורף: בעקבות המצב הביטחוני יש לשהות בקרבת מרחב מוגן",
   "2027-01-02 01:10 השם הרשמי למבצע באיראן: \"ברית אמת\"",
-  "2027-01-02 01:13 דיווח: ישראל ניסתה לחסל את מוג'תבא חמינאי"
+  "2027-01-02 01:13 דיווח: ישראל ניסתה לחסל את מוג'תבא חמינאי",
+  "2027-01-02 01:14 פיקוד העורף: אין פעילות חינוכית, התקהלויות ופעילות במקומות העבודה עד ליום ראשון בערב",
+  "2027-01-02 01:21 זוהו שיגורים מאיראן לעבר ישראל",
+  "2027-01-02 01:24 אזעקות הופעלו ברחבי הארץ"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -32011,7 +32021,8 @@
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/top-trump-officials-iran-strikes",
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-heard-around-iran",
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-officials-iran-letter-direct-talks",
-  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/israel-closes-its-airspace-to-civilian-flights"
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/israel-closes-its-airspace-to-civilian-flights",
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-israeli-military-announced-a-joint-us-operation-against-iran"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -32367,7 +32378,9 @@
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-israel-launch-strikes-on-iran-wDqZXPZN8IwXEAZVkqb7",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/trump-discussed-options-friday-kLfzXhEobTpa0EZEBkZB",
-  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-s-state-media-claims-strikes-were-launched-from-iraq-and-kuwait-Aajk3fIkcZbyzal9gC6H"
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-s-state-media-claims-strikes-were-launched-from-iraq-and-kuwait-Aajk3fIkcZbyzal9gC6H",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/explosions-heard-in-tehran-isfahan-and-karaj-according-to-iran-state-media-XKA45UIRiEJkbZ8LiH8N",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-had-rejected-u-s-move-for-direct-negotiations-EHgGqbN4SoG114APzG0U"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
@@ -32438,8 +32451,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
