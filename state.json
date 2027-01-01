@@ -5239,7 +5239,9 @@
   "https://www.timesofisrael.com/liveblog_entry/joint-list-says-new-governments-gaza-strikes-belie-its-repair-and-change-pledge/",
   "https://www.timesofisrael.com/liveblog_entry/kushner-touts-2026-having-been-1st-year-in-over-quarter-century-when-no-gaza-rockets-were-fired-at-israel/",
   "https://www.timesofisrael.com/liveblog_entry/death-toll-from-days-gaza-strikes-climbs-to-20/",
-  "https://www.timesofisrael.com/liveblog_entry/idf-says-it-killed-5-terror-operatives-in-days-strikes-that-also-killed-two-children/"
+  "https://www.timesofisrael.com/liveblog_entry/idf-says-it-killed-5-terror-operatives-in-days-strikes-that-also-killed-two-children/",
+  "https://www.timesofisrael.com/liveblog_entry/axios-reveals-trump-call-with-eisenkot-after-president-claimed-he-didnt-discuss-strikes-with-pm/",
+  "https://www.timesofisrael.com/liveblog_entry/trump-said-to-hold-second-iran-meeting-with-national-security-team-in-3-days/"
  ],
  "maariv": [
   "1393456",
@@ -12063,7 +12065,8 @@
   "https://www.haaretz.co.il/sport/world-soccer/2027-01-01/ty-article-magazine/.premium/000001a2-c30b-d347-a7a3-c78b5b600000",
   "https://www.haaretz.co.il/news/education/2027-01-01/ty-article/000001a2-d172-d607-a7ff-fb7f10400000",
   "https://www.haaretz.co.il/sport/world-soccer/2027-01-01/ty-article/000001a2-d1e4-d607-a7ff-fbfdf98a0000",
-  "https://www.haaretz.co.il/news/world/middle-east/2027-01-01/ty-article/.premium/000001a2-d243-dc56-a5ef-d7735e2c0000"
+  "https://www.haaretz.co.il/news/world/middle-east/2027-01-01/ty-article/.premium/000001a2-d243-dc56-a5ef-d7735e2c0000",
+  "https://www.haaretz.co.il/sport/world-soccer/2027-01-01/ty-article/000001a2-d25a-de77-a7e7-f2fbabb40000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/law/article/22098544",
@@ -21544,7 +21547,8 @@
   "2027-01-01 17:35 גבר בן 42 נורה סמוך למחסום שועפאט, מצבו קשה",
   "2027-01-01 19:00 צעיר בן 23 נפצע באורח קשה מדקירה בלוד, המשטרה פתחה בחקירה",
   "2027-01-01 19:21 צה\"ל על התקיפות בעזה: חיסלנו לפחות חמישה מחבלים, בהם צלף שפשט לישראל ב-7 באוקטובר",
-  "2027-01-01 19:50 הרשימה המשותפת על התקיפות בעזה: \"הדם הפלסטיני ממשיך להישפך, הממשלה אחראית\""
+  "2027-01-01 19:50 הרשימה המשותפת על התקיפות בעזה: \"הדם הפלסטיני ממשיך להישפך, הממשלה אחראית\"",
+  "2027-01-01 20:01 במקרה של תקיפה ישראלית באיראן: הפלת המשטר לא תוגדר כמטרה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -25349,8 +25353,6 @@
   "https://www.wattan.net/ar/news/505745.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530780",
-  "https://alquds.com/ar/posts/530781",
   "https://alquds.com/ar/posts/530782",
   "https://alquds.com/ar/posts/530784",
   "https://alquds.com/ar/posts/530785",
@@ -28348,13 +28350,11 @@
   "https://alquds.com/ar/community/5789",
   "https://alquds.com/ar/posts/535310",
   "https://alquds.com/ar/posts/535311",
-  "https://alquds.com/ar/posts/535312"
+  "https://alquds.com/ar/posts/535312",
+  "https://alquds.com/ar/posts/535313",
+  "https://alquds.com/ar/posts/535314"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796985698",
-  "https://www.aljazeera.net/?t=1797401255",
-  "https://www.aljazeera.net/?t=1797408076",
-  "https://www.aljazeera.net/?t=1797403736",
   "https://www.aljazeera.net/?t=1797408799",
   "https://www.aljazeera.net/?t=1797404526",
   "https://www.aljazeera.net/?t=1797407171",
@@ -31350,7 +31350,11 @@
   "https://www.aljazeera.net/?t=1798816858",
   "https://www.aljazeera.net/?t=1798814028",
   "https://www.aljazeera.net/?t=1798820555",
-  "https://www.aljazeera.net/?t=1798824563"
+  "https://www.aljazeera.net/?t=1798824563",
+  "https://www.aljazeera.net/?t=1798821505",
+  "https://www.aljazeera.net/?t=1798823067",
+  "https://www.aljazeera.net/?t=1798825163",
+  "https://www.aljazeera.net/?t=1798428627"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -32273,5 +32277,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
