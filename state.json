@@ -5269,7 +5269,8 @@
   "https://www.timesofisrael.com/liveblog_entry/iran-any-aggression-will-be-met-with-offensive-capability-unlike-anything-seen-before/",
   "https://www.timesofisrael.com/liveblog_entry/unconfirmed-reports-claim-warplanes-flying-over-syria-iraq/",
   "https://www.timesofisrael.com/liveblog_entry/report-trump-has-made-up-his-mind-in-favor-of-ordering-strikes-on-iran/",
-  "https://www.timesofisrael.com/liveblog_entry/idf-says-it-bombed-south-lebanon-building-used-by-hezbollah-operatives/"
+  "https://www.timesofisrael.com/liveblog_entry/idf-says-it-bombed-south-lebanon-building-used-by-hezbollah-operatives/",
+  "https://www.timesofisrael.com/liveblog_entry/syrian-reports-claim-israeli-warplanes-downed-iranian-drone-over-countrys-south/"
  ],
  "maariv": [
   "1393456",
@@ -25441,9 +25442,6 @@
   "https://www.wattan.net/ar/news/505760.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530825",
-  "https://alquds.com/ar/posts/530828",
-  "https://alquds.com/ar/posts/530830",
   "https://alquds.com/ar/community/5483",
   "https://alquds.com/ar/posts/530831",
   "https://alquds.com/ar/posts/530834",
@@ -28440,7 +28438,10 @@
   "https://alquds.com/ar/posts/535358",
   "https://alquds.com/ar/posts/535359",
   "https://alquds.com/ar/posts/535364",
-  "https://alquds.com/ar/posts/535365"
+  "https://alquds.com/ar/posts/535365",
+  "https://alquds.com/ar/posts/535366",
+  "https://alquds.com/ar/posts/535367",
+  "https://alquds.com/ar/posts/535368"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797404229",
@@ -32370,6 +32371,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2,
+  "Israel Hayom: no pude leer la fuente": 1
  }
 }
