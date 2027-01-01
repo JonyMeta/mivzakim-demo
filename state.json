@@ -2962,7 +2962,8 @@
   "https://www.ynet.co.il/news/article/Sk0CGvHM7x",
   "https://www.ynet.co.il/news/article/rk4h7phm7e",
   "https://www.ynet.co.il/news/article/hjvgcwhgxe",
-  "https://www.ynet.co.il/news/article/sylnawbzmx"
+  "https://www.ynet.co.il/news/article/sylnawbzmx",
+  "https://www.ynet.co.il/news/article/b1b6hohm7g"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -25377,7 +25378,8 @@
   "https://www.wattan.net/ar/news/505748.html",
   "https://www.wattan.net/ar/news/505749.html",
   "https://www.wattan.net/ar/news/505750.html",
-  "https://www.wattan.net/ar/news/505751.html"
+  "https://www.wattan.net/ar/news/505751.html",
+  "https://www.wattan.net/ar/news/505752.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/530801",
@@ -28382,12 +28384,6 @@
   "https://alquds.com/ar/posts/535335"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797411327",
-  "https://www.aljazeera.net/?t=1797408250",
-  "https://www.aljazeera.net/?t=1797339106",
-  "https://www.aljazeera.net/?t=1797413567",
-  "https://www.aljazeera.net/?t=1797403128",
-  "https://www.aljazeera.net/?t=1797409030",
   "https://www.aljazeera.net/?t=1797416287",
   "https://www.aljazeera.net/?t=1797417698",
   "https://www.aljazeera.net/?t=1797411230",
@@ -31381,7 +31377,13 @@
   "https://www.aljazeera.net/?t=1798827302",
   "https://www.aljazeera.net/?t=1798799146",
   "https://www.aljazeera.net/?t=1798824237",
-  "https://www.aljazeera.net/?t=1798730304"
+  "https://www.aljazeera.net/?t=1798730304",
+  "https://www.aljazeera.net/?t=1798829772",
+  "https://www.aljazeera.net/?t=1798818491",
+  "https://www.aljazeera.net/?t=1798824962",
+  "https://www.aljazeera.net/?t=1798809627",
+  "https://www.aljazeera.net/?t=1798818960",
+  "https://www.aljazeera.net/?t=1798828639"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -32304,7 +32306,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
