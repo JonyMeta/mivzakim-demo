@@ -11971,7 +11971,6 @@
   "https://www.haaretz.co.il/news/world/middle-east/2027-01-01/ty-article/000001a2-d02f-d295-a7ef-deefca7a0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/tech/tech-news/article/22096169",
   "https://www.israelhayom.co.il/news/local/article/22096315",
   "https://www.israelhayom.co.il/forreal/paparazzi/article/22096307",
   "https://www.israelhayom.co.il/tech/tech-news/article/22096343",
@@ -14970,7 +14969,8 @@
   "https://www.israelhayom.co.il/mumlazim/article/22189248",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22189064",
   "https://www.israelhayom.co.il/news/defense/article/22188786",
-  "https://www.israelhayom.co.il/culture/music/article/22189199"
+  "https://www.israelhayom.co.il/culture/music/article/22189199",
+  "https://www.israelhayom.co.il/news/local/article/22189349"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17497,7 +17497,8 @@
   "1001569899",
   "1001569958",
   "1001569824",
-  "1001569959"
+  "1001569959",
+  "1001569960"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -19704,7 +19705,8 @@
   "https://www.calcalist.co.il/world_news/article/bkiqydfzqg",
   "https://www.calcalist.co.il/local_news/article/rjuxztezml",
   "https://www.calcalist.co.il/world_news/article/hylii6ezxg",
-  "https://www.calcalist.co.il/market/article/w9dwo3p54"
+  "https://www.calcalist.co.il/market/article/w9dwo3p54",
+  "https://www.calcalist.co.il/local_news/article/okvmuhwb0"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -21362,7 +21364,8 @@
   "2027-01-01 06:38 הולך רגל כבן 20 נפצע קשה לאחר שנפגע מרכב בכביש 4 סמוך למחלף אשדוד",
   "2027-01-01 07:21 אדם נספה בשרפה במבנה בנתניה",
   "2027-01-01 09:31 באמירויות מזהירים מפני חידוש המערכה באיראן: \"הסלמה לא מסייעת בשינוי המציאות\"",
-  "2027-01-01 09:40 צה\"ל ושב\"כ: חיסלנו שני מחבלי חמאס, ביניהם אחד שפשט לשטח ישראל במהלך טבח 7 באוקטובר"
+  "2027-01-01 09:40 צה\"ל ושב\"כ: חיסלנו שני מחבלי חמאס, ביניהם אחד שפשט לשטח ישראל במהלך טבח 7 באוקטובר",
+  "2027-01-01 10:28 טרגדיה: שופט הכדוריד הבכיר מתן לינדבאום מת בגיל 41 במהלך טיול בנחל צאלים"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -25123,7 +25126,6 @@
   "https://www.wattan.net/ar/news/505714.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530596",
   "https://alquds.com/ar/posts/530597",
   "https://alquds.com/ar/posts/530598",
   "https://alquds.com/ar/posts/530600",
@@ -28122,11 +28124,10 @@
   "https://alquds.com/ar/posts/535143",
   "https://alquds.com/ar/posts/535146",
   "https://alquds.com/ar/community/5779",
-  "https://alquds.com/ar/posts/535147"
+  "https://alquds.com/ar/posts/535147",
+  "https://alquds.com/ar/posts/535151"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797349982",
-  "https://www.aljazeera.net/?t=1797244912",
   "https://www.aljazeera.net/?t=1797361729",
   "https://www.aljazeera.net/?t=1797360995",
   "https://www.aljazeera.net/?t=1797354787",
@@ -31124,7 +31125,9 @@
   "https://www.aljazeera.net/?t=1798782208",
   "https://www.aljazeera.net/?t=1798780525",
   "https://www.aljazeera.net/?t=1798780800",
-  "https://www.aljazeera.net/?t=1798789455"
+  "https://www.aljazeera.net/?t=1798789455",
+  "https://www.aljazeera.net/?t=1798788946",
+  "https://www.aljazeera.net/?t=1798671262"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
