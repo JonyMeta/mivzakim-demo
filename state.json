@@ -11954,8 +11954,6 @@
   "https://www.haaretz.co.il/news/world/middle-east/2027-01-01/ty-article/.premium/000001a2-cdac-de77-a7e7-ffbd97620000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22095282",
-  "https://www.israelhayom.co.il/news/defense/article/22095290",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22095304",
   "https://www.israelhayom.co.il/culture/tv/article/22088421",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22095392",
@@ -14953,7 +14951,9 @@
   "https://www.israelhayom.co.il/food/recommendations/article/22186574",
   "https://www.israelhayom.co.il/sport/article/22188577",
   "https://www.israelhayom.co.il/news/local/article/22188601",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22188570"
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22188570",
+  "https://www.israelhayom.co.il/news/geopolitics/article/22188651",
+  "https://www.israelhayom.co.il/lifestyle/fashion/article/22181935"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -19678,7 +19678,9 @@
   "https://www.calcalist.co.il/local_news/article/byklaw4zmg",
   "https://www.calcalist.co.il/calcalistech/article/bj34rknzmg",
   "https://www.calcalist.co.il/calcalistech/article/h1dgakegxg",
-  "https://www.calcalist.co.il/calcalistech/article/bkrx00e4zme"
+  "https://www.calcalist.co.il/calcalistech/article/bkrx00e4zme",
+  "https://www.calcalist.co.il/world_news/article/sja6wvwfqg",
+  "https://www.calcalist.co.il/world_news/article/bkiqydfzqg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -25076,10 +25078,10 @@
   "https://www.wattan.net/ar/news/505702.html",
   "https://www.wattan.net/ar/news/505703.html",
   "https://www.wattan.net/ar/news/505704.html",
-  "https://www.wattan.net/ar/news/505705.html"
+  "https://www.wattan.net/ar/news/505705.html",
+  "https://www.wattan.net/ar/news/505707.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530575",
   "https://alquds.com/ar/posts/530576",
   "https://alquds.com/ar/posts/530577",
   "https://alquds.com/ar/posts/530580",
@@ -28078,10 +28080,10 @@
   "https://alquds.com/ar/posts/535114",
   "https://alquds.com/ar/posts/535117",
   "https://alquds.com/ar/posts/535119",
-  "https://alquds.com/ar/community/5776"
+  "https://alquds.com/ar/community/5776",
+  "https://alquds.com/ar/community/5777"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797347573",
   "https://www.aljazeera.net/?t=1797356450",
   "https://www.aljazeera.net/?t=1797273631",
   "https://www.aljazeera.net/?t=1797344465",
@@ -31080,7 +31082,8 @@
   "https://www.aljazeera.net/?t=1798739148",
   "https://www.aljazeera.net/?t=1798779686",
   "https://www.aljazeera.net/?t=1798778610",
-  "https://www.aljazeera.net/?t=1798534496"
+  "https://www.aljazeera.net/?t=1798534496",
+  "https://www.aljazeera.net/?t=1798778634"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -31991,7 +31994,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 3
- }
+ "_racha": {}
 }
