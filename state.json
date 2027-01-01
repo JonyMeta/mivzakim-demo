@@ -2946,7 +2946,8 @@
   "https://www.ynet.co.il/news/article/sj3mobsfml",
   "https://www.ynet.co.il/news/article/syu5bzrfql",
   "https://www.ynet.co.il/news/article/SkOhsMSf7x",
-  "https://www.ynet.co.il/news/article/b1asaghmqe"
+  "https://www.ynet.co.il/news/article/b1asaghmqe",
+  "https://www.ynet.co.il/news/article/syqdqqrm7l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -12022,10 +12023,6 @@
   "https://www.haaretz.co.il/sport/world-soccer/2027-01-01/ty-article-magazine/.premium/000001a2-c30b-d347-a7a3-c78b5b600000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/article/22096606",
-  "https://www.israelhayom.co.il/food/recipes/article/22090326",
-  "https://www.israelhayom.co.il/magazine/shishabat/article/22095302",
-  "https://www.israelhayom.co.il/culture/tv/article/22097177",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22097146",
   "https://www.israelhayom.co.il/food/recommendations/article/22054476",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22097286",
@@ -15021,7 +15018,11 @@
   "https://www.israelhayom.co.il/culture/internet-culture/article/22190037",
   "https://www.israelhayom.co.il/forreal/localy/article/22189893",
   "https://www.israelhayom.co.il/news/crime/article/22190340",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22190275"
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22190275",
+  "https://www.israelhayom.co.il/news/crime/article/22190408",
+  "https://www.israelhayom.co.il/culture/music/article/22190430",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22190470",
+  "https://www.israelhayom.co.il/news/politics/article/22190522"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17567,7 +17568,8 @@
   "1001569974",
   "1001569975",
   "1001569976",
-  "1001569783"
+  "1001569783",
+  "1001569977"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -19793,7 +19795,8 @@
   "https://www.calcalist.co.il/local_news/article/h1ug3fsg7g",
   "https://www.calcalist.co.il/local_news/article/bjclszbzxg",
   "https://www.calcalist.co.il/local_news/article/rjma0mhzxg",
-  "https://www.calcalist.co.il/local_news/article/rjxtymhf7x"
+  "https://www.calcalist.co.il/local_news/article/rjxtymhf7x",
+  "https://www.calcalist.co.il/local_news/article/hy11nzxsfqe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
