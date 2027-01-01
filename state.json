@@ -2928,7 +2928,8 @@
   "https://www.ynet.co.il/news/article/r1nxvo4gxl",
   "https://www.ynet.co.il/news/article/sy11vghvf7e",
   "https://www.ynet.co.il/news/article/b1lhw3vz7g",
-  "https://www.ynet.co.il/news/article/SyzSPhVf7g"
+  "https://www.ynet.co.il/news/article/SyzSPhVf7g",
+  "https://www.ynet.co.il/news/article/hj11d724m7g"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -19682,7 +19683,8 @@
   "https://www.calcalist.co.il/calcalistech/article/h1dgakegxg",
   "https://www.calcalist.co.il/calcalistech/article/bkrx00e4zme",
   "https://www.calcalist.co.il/world_news/article/sja6wvwfqg",
-  "https://www.calcalist.co.il/world_news/article/bkiqydfzqg"
+  "https://www.calcalist.co.il/world_news/article/bkiqydfzqg",
+  "https://www.calcalist.co.il/local_news/article/rjuxztezml"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -32004,5 +32006,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
