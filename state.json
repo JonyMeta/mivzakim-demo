@@ -2984,7 +2984,10 @@
   "https://www.ynet.co.il/news/article/sygzknbfxe",
   "https://www.ynet.co.il/news/article/h1ni1nhmml",
   "https://www.ynet.co.il/news/article/bkytlnbgme",
-  "https://www.ynet.co.il/news/article/rke2wnsmmx"
+  "https://www.ynet.co.il/news/article/rke2wnsmmx",
+  "https://www.ynet.co.il/news/article/rkw5fhsmxe",
+  "https://www.ynet.co.il/news/article/hkd873bmxl",
+  "https://www.ynet.co.il/news/article/bklje2hmxg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5292,7 +5295,9 @@
   "https://www.timesofisrael.com/liveblog_entry/israel-and-us-reportedly-conducting-joint-strikes-against-multiple-targets-in-iran/",
   "https://www.timesofisrael.com/liveblog_entry/report-us-and-israeli-attacks-are-targeting-iranian-leaders-nuclear-facilities-and-other-targets/",
   "https://www.timesofisrael.com/liveblog_entry/sirens-wail-in-israel-to-prepare-the-public-for-possible-missile-fire-as-us-and-israel-launch-new-strikes-on-iran/",
-  "https://www.timesofisrael.com/liveblog_entry/idf-home-front-command-restricts-gatherings-as-israel-and-us-launch-joint-strikes-on-iran/"
+  "https://www.timesofisrael.com/liveblog_entry/idf-home-front-command-restricts-gatherings-as-israel-and-us-launch-joint-strikes-on-iran/",
+  "https://www.timesofisrael.com/liveblog_entry/israel-closes-civilian-airspace-after-israel-and-us-launch-strikes-on-iran/",
+  "https://www.timesofisrael.com/liveblog_entry/israel-tried-to-assassinate-irans-supreme-leader-mojtaba-khamenei/"
  ],
  "maariv": [
   "1393456",
@@ -16326,7 +16331,8 @@
   "https://www.jpost.com/israel-news/defense-news/article-920058",
   "https://www.jpost.com/israel-news/article-920059",
   "https://www.jpost.com/israel-news/defense-news/article-920061",
-  "https://www.jpost.com/israel-news/defense-news/article-920057"
+  "https://www.jpost.com/israel-news/defense-news/article-920057",
+  "https://www.jpost.com/israel-news/article-920068"
  ],
  "globes": [
   "1001565252",
@@ -28486,7 +28492,6 @@
   "https://alquds.com/ar/posts/535379"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797424208",
   "https://www.aljazeera.net/?t=1797364928",
   "https://www.aljazeera.net/?t=1797415552",
   "https://www.aljazeera.net/?t=1797411773",
@@ -31485,7 +31490,8 @@
   "https://www.aljazeera.net/?p=10346776",
   "https://www.aljazeera.net/?t=1798839501",
   "https://www.aljazeera.net/?t=1798838116",
-  "https://www.aljazeera.net/?t=1798842098"
+  "https://www.aljazeera.net/?t=1798842098",
+  "https://www.aljazeera.net/?t=1798829260"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -31997,7 +32003,9 @@
   "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest",
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/top-trump-officials-iran-strikes",
-  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-heard-around-iran"
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-heard-around-iran",
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-officials-iran-letter-direct-talks",
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/israel-closes-its-airspace-to-civilian-flights"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -32205,7 +32213,8 @@
   "https://www.cnn.com/2027/01/01/middleeast/netanyahu-protests-eisenkot-israel-government",
   "https://www.cnn.com/2027/01/01/middleeast/gaza-eisenkot-new-year-intl",
   "https://www.cnn.com/world/video/trump-iran-military-sot-vo-010127seg2-cnni-world-fast",
-  "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+  "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+  "https://www.cnn.com/2027/01/01/world/video/us-strikes-iran-israel-treene-intl"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
@@ -32348,7 +32357,10 @@
   "https://www.wsj.com/world/middle-east/afghanistans-opium-business-is-back-and-spreading-beyond-its-borders-44edfe91",
   "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-rising-iran-tensions-end-year-on-dour-note-46cd863a",
   "https://www.wsj.com/opinion/israel-cant-afford-to-withdraw-from-syria-b8b87e72",
-  "https://www.wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de"
+  "https://www.wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-israel-launch-strikes-on-iran-wDqZXPZN8IwXEAZVkqb7",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/trump-discussed-options-friday-kLfzXhEobTpa0EZEBkZB"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
@@ -32419,5 +32431,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
