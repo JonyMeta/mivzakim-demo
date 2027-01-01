@@ -11952,8 +11952,6 @@
   "https://www.haaretz.co.il/news/world/middle-east/2027-01-01/ty-article/.premium/000001a2-cdac-de77-a7e7-ffbd97620000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/article/21577264",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22095203",
   "https://www.israelhayom.co.il/culture/tv/article/22095220",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22095235",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22095282",
@@ -14951,7 +14949,9 @@
   "https://www.israelhayom.co.il/culture/books/article/22182057",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22188543",
   "https://www.israelhayom.co.il/forreal/localy/article/22188535",
-  "https://www.israelhayom.co.il/forreal/global/article/22188563"
+  "https://www.israelhayom.co.il/forreal/global/article/22188563",
+  "https://www.israelhayom.co.il/food/recommendations/article/22186574",
+  "https://www.israelhayom.co.il/sport/article/22188577"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -28073,8 +28073,6 @@
   "https://alquds.com/ar/posts/535117"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797341210",
-  "https://www.aljazeera.net/?t=1797351402",
   "https://www.aljazeera.net/?t=1797354884",
   "https://www.aljazeera.net/?t=1797347573",
   "https://www.aljazeera.net/?t=1797356450",
@@ -31072,7 +31070,9 @@
   "https://www.aljazeera.net/?t=1798764110",
   "https://www.aljazeera.net/?t=1798772886",
   "https://www.aljazeera.net/?t=1798771334",
-  "https://www.aljazeera.net/?t=1798739148"
+  "https://www.aljazeera.net/?t=1798739148",
+  "https://www.aljazeera.net/?t=1798779686",
+  "https://www.aljazeera.net/?t=1798778610"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -31983,5 +31983,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
