@@ -5261,7 +5261,8 @@
   "https://www.timesofisrael.com/liveblog_entry/two-tanker-incidents-reported-off-omans-sohar/",
   "https://www.timesofisrael.com/liveblog_entry/portable-stove-belonging-to-man-living-in-his-truck-in-nyc-said-to-cause-blast-that-wounded-3/",
   "https://www.timesofisrael.com/liveblog_entry/us-intel-report-sent-to-congress-says-cuba-was-developing-drone-weapons/",
-  "https://www.timesofisrael.com/liveblog_entry/iran-any-aggression-will-be-met-with-offensive-capability-unlike-anything-seen-before/"
+  "https://www.timesofisrael.com/liveblog_entry/iran-any-aggression-will-be-met-with-offensive-capability-unlike-anything-seen-before/",
+  "https://www.timesofisrael.com/liveblog_entry/unconfirmed-reports-claim-warplanes-flying-over-syria-iraq/"
  ],
  "maariv": [
   "1393456",
@@ -25416,7 +25417,6 @@
   "https://www.wattan.net/ar/news/505755.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530822",
   "https://alquds.com/ar/posts/530823",
   "https://alquds.com/ar/posts/530824",
   "https://alquds.com/ar/posts/530825",
@@ -28415,7 +28415,8 @@
   "https://alquds.com/ar/posts/535355",
   "https://alquds.com/ar/posts/535356",
   "https://alquds.com/ar/posts/535357",
-  "https://alquds.com/ar/posts/535358"
+  "https://alquds.com/ar/posts/535358",
+  "https://alquds.com/ar/posts/535359"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797419743",
@@ -32342,5 +32343,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
