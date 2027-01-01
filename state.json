@@ -19711,7 +19711,8 @@
   "https://www.calcalist.co.il/local_news/article/rjuxztezml",
   "https://www.calcalist.co.il/world_news/article/hylii6ezxg",
   "https://www.calcalist.co.il/market/article/w9dwo3p54",
-  "https://www.calcalist.co.il/local_news/article/okvmuhwb0"
+  "https://www.calcalist.co.il/local_news/article/okvmuhwb0",
+  "https://www.calcalist.co.il/world_news/article/skdcb1rgme"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -32046,6 +32047,6 @@
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
  "_racha": {
-  "Calcalist: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 1
  }
 }
