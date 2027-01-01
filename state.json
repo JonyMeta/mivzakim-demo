@@ -2944,7 +2944,8 @@
   "https://www.ynet.co.il/news/article/r1zlewsmql",
   "https://www.ynet.co.il/news/article/hy8tuzrmqe",
   "https://www.ynet.co.il/news/article/sj3mobsfml",
-  "https://www.ynet.co.il/news/article/syu5bzrfql"
+  "https://www.ynet.co.il/news/article/syu5bzrfql",
+  "https://www.ynet.co.il/news/article/SkOhsMSf7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7594,7 +7595,8 @@
   "1404639",
   "1404640",
   "1404644",
-  "1404645"
+  "1404645",
+  "1404646"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -17558,7 +17560,8 @@
   "1001569969",
   "1001569971",
   "1001569968",
-  "1001569970"
+  "1001569970",
+  "1001569973"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -25222,7 +25225,9 @@
   "https://www.wattan.net/ar/news/505725.html",
   "https://www.wattan.net/ar/news/505726.html",
   "https://www.wattan.net/ar/news/505727.html",
-  "https://www.wattan.net/ar/news/505728.html"
+  "https://www.wattan.net/ar/news/505728.html",
+  "https://www.wattan.net/ar/news/505729.html",
+  "https://www.wattan.net/ar/news/505730.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/530675",
@@ -32143,5 +32148,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
