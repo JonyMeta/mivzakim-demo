@@ -11987,10 +11987,6 @@
   "https://www.haaretz.co.il/news/world/2027-01-01/ty-article/000001a2-d07c-de77-a7e7-f2fd826c0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/22096494",
-  "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22096543",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22096398",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22096604",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22096620",
   "https://www.israelhayom.co.il/news/law/article/22096532",
   "https://www.israelhayom.co.il/forreal/localy/article/22096587",
@@ -14986,7 +14982,11 @@
   "https://www.israelhayom.co.il/culture/tv/article/22183128",
   "https://www.israelhayom.co.il/culture/films/article/22189457",
   "https://www.israelhayom.co.il/forreal/15_minutes/article/22189415",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22189313"
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22189313",
+  "https://www.israelhayom.co.il/news/politics/article/22189316",
+  "https://www.israelhayom.co.il/forreal/localy/article/22189623",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22189509",
+  "https://www.israelhayom.co.il/news/crime/article/22189734"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16142,7 +16142,8 @@
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-920027",
   "https://www.jpost.com/israel-news/article-919993",
   "https://www.jpost.com/israel-news/culture/article-919920",
-  "https://www.jpost.com/israel-news/article-920025"
+  "https://www.jpost.com/israel-news/article-920025",
+  "https://www.jpost.com/israel-news/article-919994"
  ],
  "globes": [
   "1001565252",
@@ -28155,8 +28156,6 @@
   "https://alquds.com/ar/posts/535172"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797357814",
-  "https://www.aljazeera.net/?t=1797360641",
   "https://www.aljazeera.net/?t=1797349439",
   "https://www.aljazeera.net/?t=1797365336",
   "https://www.aljazeera.net/?t=1797360848",
@@ -31154,7 +31153,9 @@
   "https://www.aljazeera.net/?t=1798789007",
   "https://www.aljazeera.net/?t=1798787505",
   "https://www.aljazeera.net/?t=1798786218",
-  "https://www.aljazeera.net/?t=1798739355"
+  "https://www.aljazeera.net/?t=1798739355",
+  "https://www.aljazeera.net/?t=1798785217",
+  "https://www.aljazeera.net/?t=1798791651"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -31652,7 +31653,8 @@
   "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
   "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
   "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
-  "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html"
+  "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html",
+  "https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -32066,5 +32068,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
