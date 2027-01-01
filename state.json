@@ -11942,7 +11942,6 @@
   "https://www.haaretz.co.il/news/world/middle-east/2027-01-01/ty-article/.premium/000001a2-cdac-de77-a7e7-ffbd97620000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22095009",
   "https://www.israelhayom.co.il/health/article/22095113",
   "https://www.israelhayom.co.il/news/world-news/usa/article/21591535",
   "https://www.israelhayom.co.il/lifestyle/design/article/22095133",
@@ -14941,7 +14940,8 @@
   "https://www.israelhayom.co.il/tech/animals/article/22188502",
   "https://www.israelhayom.co.il/news/law/article/22188098",
   "https://www.israelhayom.co.il/news/defense/article/22188244",
-  "https://www.israelhayom.co.il/news/defense/article/22187586"
+  "https://www.israelhayom.co.il/news/defense/article/22187586",
+  "https://www.israelhayom.co.il/news/local/article/22188522"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -21305,7 +21305,8 @@
   "2027-01-01 04:18 בתוך דקות: שני גברים כבני 30 ו-40, נפצעו קשה במהלך רכיבה על קורקינט חשמלי",
   "2027-01-01 04:24 טראמפ על תקיפה באיראן: \"לא מתוכנן שום דבר מידי, אבל היא לא מתנהגת יפה\"",
   "2027-01-01 04:18 בתוך דקות: שני גברים כבני 30 ו-40, נפצעו קשה במהלך רכיבה על קורקינט חשמלי בתל אביב",
-  "2027-01-01 06:01 113 חללים נוספו למניין צה\"ל בשנת 2026; נרשמה עלייה מדאיגה במספר מקרי האובדנות"
+  "2027-01-01 06:01 113 חללים נוספו למניין צה\"ל בשנת 2026; נרשמה עלייה מדאיגה במספר מקרי האובדנות",
+  "2027-01-01 06:12 כוננות גבוהה בישראל לקראת החלטת טראמפ אם לתקוף באיראן; אין כוונה לצאת למערכה עצמאית"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -25034,11 +25035,10 @@
   "https://www.wattan.net/ar/news/505697.html",
   "https://www.wattan.net/ar/news/505698.html",
   "https://www.wattan.net/ar/news/505699.html",
-  "https://www.wattan.net/ar/news/505700.html"
+  "https://www.wattan.net/ar/news/505700.html",
+  "https://www.wattan.net/ar/news/505701.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530567",
-  "https://alquds.com/ar/posts/530568",
   "https://alquds.com/ar/posts/530569",
   "https://alquds.com/ar/posts/530570",
   "https://alquds.com/ar/posts/530573",
@@ -28036,10 +28036,11 @@
   "https://alquds.com/ar/posts/535105",
   "https://alquds.com/ar/posts/535108",
   "https://alquds.com/ar/posts/535109",
-  "https://alquds.com/ar/posts/535110"
+  "https://alquds.com/ar/posts/535110",
+  "https://alquds.com/ar/posts/535113",
+  "https://alquds.com/ar/posts/535114"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797340719",
   "https://www.aljazeera.net/?t=1797350883",
   "https://www.aljazeera.net/?t=1797341210",
   "https://www.aljazeera.net/?t=1797351402",
@@ -31038,7 +31039,8 @@
   "https://www.aljazeera.net/?t=1798757090",
   "https://www.aljazeera.net/?t=1798763107",
   "https://www.aljazeera.net/?t=1798764110",
-  "https://www.aljazeera.net/?t=1798772886"
+  "https://www.aljazeera.net/?t=1798772886",
+  "https://www.aljazeera.net/?t=1798771334"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -31948,8 +31950,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
