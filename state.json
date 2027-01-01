@@ -2982,7 +2982,8 @@
   "https://www.ynet.co.il/news/article/bkavoihf7l",
   "https://www.ynet.co.il/news/article/sjkxrjhmql",
   "https://www.ynet.co.il/news/article/sygzknbfxe",
-  "https://www.ynet.co.il/news/article/h1ni1nhmml"
+  "https://www.ynet.co.il/news/article/h1ni1nhmml",
+  "https://www.ynet.co.il/news/article/bkytlnbgme"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7720,7 +7721,8 @@
   "1404750",
   "1404751",
   "1404752",
-  "1404753"
+  "1404753",
+  "1404754"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -19964,7 +19966,7 @@
   "https://www.calcalist.co.il/world_news/article/skbkctbgxg",
   "https://www.calcalist.co.il/world_news/article/sjivajbgxg"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -21650,7 +21652,8 @@
   "2027-01-01 23:49 צה\"ל: הותקף מבנה ששימש את חיזבאללה בדרום לבנון",
   "2027-01-02 00:20 דיווחים באיראן: 3 פיצוצים נשמעו בעיר משהד שבצפון-מזרח המדינה",
   "2027-01-02 00:53 דיווחים: ארה\"ב וישראל תוקפות באיראן",
-  "2027-01-02 01:04 פיקוד העורף: בעקבות המצב הביטחוני יש לשהות בקרבת מרחב מוגן"
+  "2027-01-02 01:04 פיקוד העורף: בעקבות המצב הביטחוני יש לשהות בקרבת מרחב מוגן",
+  "2027-01-02 01:10 השם הרשמי למבצע באיראן: \"ברית אמת\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -25472,7 +25475,8 @@
   "https://www.wattan.net/ar/news/505758.html",
   "https://www.wattan.net/ar/news/505759.html",
   "https://www.wattan.net/ar/news/505760.html",
-  "https://www.wattan.net/ar/news/505761.html"
+  "https://www.wattan.net/ar/news/505761.html",
+  "https://www.wattan.net/ar/news/505762.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/530844",
@@ -31986,7 +31990,8 @@
   "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
   "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
   "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
-  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest"
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest",
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/top-trump-officials-iran-strikes"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -32030,7 +32035,8 @@
   "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team",
   "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision",
   "https://www.axios.com/2027/01/01/scoop-eisenkot-call-iran-strikes",
-  "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"
+  "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+  "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel"
  ],
  "cnn": [
   "https://www.cnn.com/2026/11/30/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk",
