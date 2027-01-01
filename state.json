@@ -7567,7 +7567,8 @@
   "1404578",
   "1404585",
   "1404593",
-  "1404594"
+  "1404594",
+  "1404610"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -19731,7 +19732,8 @@
   "https://www.calcalist.co.il/local_news/article/okvmuhwb0",
   "https://www.calcalist.co.il/world_news/article/skdcb1rgme",
   "https://www.calcalist.co.il/world_news/article/hysn11xbmqx",
-  "https://www.calcalist.co.il/calcalistech/article/hycoblbfqe"
+  "https://www.calcalist.co.il/calcalistech/article/hycoblbfqe",
+  "https://www.calcalist.co.il/local_news/article/hj11btxszmg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -28161,11 +28163,6 @@
   "https://alquds.com/ar/posts/535173"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797365336",
-  "https://www.aljazeera.net/?t=1797360848",
-  "https://www.aljazeera.net/?t=1797362628",
-  "https://www.aljazeera.net/?t=1797357138",
-  "https://www.aljazeera.net/?t=1797354821",
   "https://www.aljazeera.net/?t=1797358611",
   "https://www.aljazeera.net/?t=1797250933",
   "https://www.aljazeera.net/?t=1797352412",
@@ -31160,7 +31157,12 @@
   "https://www.aljazeera.net/?t=1798739355",
   "https://www.aljazeera.net/?t=1798785217",
   "https://www.aljazeera.net/?t=1798791651",
-  "https://www.aljazeera.net/?t=1798793274"
+  "https://www.aljazeera.net/?t=1798793274",
+  "https://www.aljazeera.net/?t=1798790534",
+  "https://www.aljazeera.net/?t=1798791991",
+  "https://www.aljazeera.net/?t=1798787547",
+  "https://www.aljazeera.net/?t=1798796646",
+  "https://www.aljazeera.net/?t=1798792239"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -32074,7 +32076,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2
- }
+ "_racha": {}
 }
