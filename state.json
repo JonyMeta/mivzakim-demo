@@ -5224,7 +5224,9 @@
   "https://www.timesofisrael.com/liveblog_entry/netanyahu-said-keeping-ben-gvir-from-addressing-anti-government-rally-amid-likud-concerns-over-his-popularity/",
   "https://www.timesofisrael.com/liveblog_entry/justice-minister-said-advancing-term-limit-law-for-pm-that-would-include-netanyahu/",
   "https://www.timesofisrael.com/liveblog_entry/lebanon-army-warns-protesters-as-soldiers-hurt-by-grenade/",
-  "https://www.timesofisrael.com/liveblog_entry/unifil-says-it-began-orderly-withdrawal-from-lebanon-to-be-completed-by-end-of-2027/"
+  "https://www.timesofisrael.com/liveblog_entry/unifil-says-it-began-orderly-withdrawal-from-lebanon-to-be-completed-by-end-of-2027/",
+  "https://www.timesofisrael.com/liveblog_entry/footage-shows-two-israeli-teens-hurling-stones-at-arab-bus-driver-on-thursday-night/",
+  "https://www.timesofisrael.com/liveblog_entry/settlers-filmed-raiding-palestinian-village-torching-vehicle-no-arrests-made/"
  ],
  "maariv": [
   "1393456",
@@ -19837,9 +19839,10 @@
   "https://www.calcalist.co.il/local_news/article/h1lak4szxg",
   "https://www.calcalist.co.il/local_news/article/rkgr7vsfme",
   "https://www.calcalist.co.il/local_news/article/skkv84hgmx",
-  "https://www.calcalist.co.il/local_news/article/bj8xqsrmxx"
+  "https://www.calcalist.co.il/local_news/article/bj8xqsrmxx",
+  "https://www.calcalist.co.il/local_news/article/rktq9hhzxx"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-flash-lite-latest",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -25303,8 +25306,6 @@
   "https://www.wattan.net/ar/news/505737.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530730",
-  "https://alquds.com/ar/community/5470",
   "https://alquds.com/ar/community/5471",
   "https://alquds.com/ar/community/5472",
   "https://alquds.com/ar/community/5473",
@@ -28302,7 +28303,9 @@
   "https://alquds.com/ar/community/5787",
   "https://alquds.com/ar/posts/535273",
   "https://alquds.com/ar/posts/535274",
-  "https://alquds.com/ar/posts/535276"
+  "https://alquds.com/ar/posts/535276",
+  "https://alquds.com/ar/posts/535277",
+  "https://alquds.com/ar/posts/535278"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797325818",
