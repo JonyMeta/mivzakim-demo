@@ -2954,7 +2954,8 @@
   "https://www.ynet.co.il/news/article/rjrf54rfxl",
   "https://www.ynet.co.il/news/article/sj3ntebmxg",
   "https://www.ynet.co.il/news/article/bkes7rsgxe",
-  "https://www.ynet.co.il/news/article/hylbthhzme"
+  "https://www.ynet.co.il/news/article/hylbthhzme",
+  "https://www.ynet.co.il/news/article/rjvxabsgqg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -28309,8 +28310,6 @@
   "https://alquds.com/ar/posts/535282"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797404783",
-  "https://www.aljazeera.net/?t=1797226300",
   "https://www.aljazeera.net/?t=1797395682",
   "https://www.aljazeera.net/?t=1797406315",
   "https://www.aljazeera.net/?t=1797345949",
@@ -31308,7 +31307,9 @@
   "https://www.aljazeera.net/?t=1798814164",
   "https://www.aljazeera.net/?t=1798815522",
   "https://www.aljazeera.net/?t=1798807996",
-  "https://www.aljazeera.net/?t=1798813850"
+  "https://www.aljazeera.net/?t=1798813850",
+  "https://www.aljazeera.net/?t=1798801607",
+  "https://www.aljazeera.net/?t=1798812317"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -31813,7 +31814,8 @@
   "https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html",
   "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
   "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
-  "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html"
+  "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+  "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -32228,5 +32230,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
