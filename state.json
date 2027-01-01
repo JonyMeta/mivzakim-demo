@@ -11971,7 +11971,9 @@
   "https://www.haaretz.co.il/news/twilightzone/2027-01-01/ty-article/.highlight/000001a2-cdac-d304-a5e7-fdefb8970000",
   "https://www.haaretz.co.il/news/law/2027-01-01/ty-article/.premium/000001a2-cdcb-d295-a7ef-dfcbcef90000",
   "https://www.haaretz.co.il/opinions/2027-01-01/ty-article-opinion/.premium/000001a2-cd96-dc56-a5ef-dfb7df3e0000",
-  "https://www.haaretz.co.il/news/world/middle-east/2027-01-01/ty-article/000001a2-d02f-d295-a7ef-deefca7a0000"
+  "https://www.haaretz.co.il/news/world/middle-east/2027-01-01/ty-article/000001a2-d02f-d295-a7ef-deefca7a0000",
+  "https://www.haaretz.co.il/sport/nba/2027-01-01/ty-article/000001a2-d050-d304-a5e7-f9f7c2150000",
+  "https://www.haaretz.co.il/news/politics/2027-01-01/ty-article/000001a2-d05a-d304-a5e7-f9ff8c090000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/local/article/22096315",
@@ -25130,7 +25132,6 @@
   "https://www.wattan.net/ar/news/505715.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530598",
   "https://alquds.com/ar/posts/530600",
   "https://alquds.com/ar/posts/530601",
   "https://alquds.com/ar/posts/530604",
@@ -28129,7 +28130,8 @@
   "https://alquds.com/ar/community/5779",
   "https://alquds.com/ar/posts/535147",
   "https://alquds.com/ar/posts/535151",
-  "https://alquds.com/ar/posts/535153"
+  "https://alquds.com/ar/posts/535153",
+  "https://alquds.com/ar/posts/535154"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797361729",
@@ -32043,5 +32045,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
