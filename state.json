@@ -2943,7 +2943,8 @@
   "https://www.ynet.co.il/news/article/b1k0mzrmxe",
   "https://www.ynet.co.il/news/article/r1zlewsmql",
   "https://www.ynet.co.il/news/article/hy8tuzrmqe",
-  "https://www.ynet.co.il/news/article/sj3mobsfml"
+  "https://www.ynet.co.il/news/article/sj3mobsfml",
+  "https://www.ynet.co.il/news/article/syu5bzrfql"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7592,7 +7593,8 @@
   "1404637",
   "1404639",
   "1404640",
-  "1404644"
+  "1404644",
+  "1404645"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -17554,7 +17556,9 @@
   "1001569966",
   "1001569967",
   "1001569969",
-  "1001569971"
+  "1001569971",
+  "1001569968",
+  "1001569970"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -19773,7 +19777,9 @@
   "https://www.calcalist.co.il/local_news/article/rjkrhzsmqe",
   "https://www.calcalist.co.il/local_news/article/ry61zmbzxx",
   "https://www.calcalist.co.il/local_news/article/sjfclmrg7g",
-  "https://www.calcalist.co.il/local_news/article/b17qsgrmxg"
+  "https://www.calcalist.co.il/local_news/article/b17qsgrmxg",
+  "https://www.calcalist.co.il/local_news/article/r1ujwfhgxx",
+  "https://www.calcalist.co.il/local_news/article/hjzxdzhmxe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -21436,7 +21442,8 @@
   "2027-01-01 11:01 גבר כבן 50 טבע למוות בחוף ים בנהריה",
   "2027-01-01 11:14 רוכב אופנוע בן 33 במצב קשה לאחר שהחליק בכביש 6 בסמוך למחלף קריית גת",
   "2027-01-01 11:35 המשטרה לבג\"ץ: האלימות בהפגנות מאפשרת שימוש בגז מדמיע מרחפנים, נקטנו גישה מרוסנת",
-  "2027-01-01 12:39 שרת האוצר הציגה את חוק ההסדרים לשנתיים הקרובות"
+  "2027-01-01 12:39 שרת האוצר הציגה את חוק ההסדרים לשנתיים הקרובות",
+  "2027-01-01 14:21 בכיר לשעבר במוסד: איראן לא תוכל להתקיים ב-2027 אם המצור יימשך; נתחיל לראות סדקים"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -22905,7 +22912,8 @@
   "https://www.sadanews.ps/news/366751.html",
   "https://www.sadanews.ps/news/366755.html",
   "https://www.sadanews.ps/news/366759.html",
-  "https://www.sadanews.ps/business/366770.html"
+  "https://www.sadanews.ps/business/366770.html",
+  "https://www.sadanews.ps/news/366781.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -25217,8 +25225,6 @@
   "https://www.wattan.net/ar/news/505728.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530672",
-  "https://alquds.com/ar/posts/530673",
   "https://alquds.com/ar/posts/530675",
   "https://alquds.com/ar/posts/530676",
   "https://alquds.com/ar/posts/530678",
@@ -28216,13 +28222,11 @@
   "https://alquds.com/ar/posts/535208",
   "https://alquds.com/ar/posts/535209",
   "https://alquds.com/ar/posts/535210",
-  "https://alquds.com/ar/posts/535213"
+  "https://alquds.com/ar/posts/535213",
+  "https://alquds.com/ar/posts/535214",
+  "https://alquds.com/ar/posts/535215"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797376369",
-  "https://www.aljazeera.net/?t=1797381087",
-  "https://www.aljazeera.net/?t=1797379558",
-  "https://www.aljazeera.net/?t=1797382819",
   "https://www.aljazeera.net/?t=1797385863",
   "https://www.aljazeera.net/?t=1797387356",
   "https://www.aljazeera.net/?t=1797362267",
@@ -31218,7 +31222,11 @@
   "https://www.aljazeera.net/?t=1798800203",
   "https://www.aljazeera.net/?t=1797924016",
   "https://www.aljazeera.net/?t=1798794354",
-  "https://www.aljazeera.net/?t=1798623193"
+  "https://www.aljazeera.net/?t=1798623193",
+  "https://www.aljazeera.net/?t=1798802928",
+  "https://www.aljazeera.net/?t=1798798709",
+  "https://www.aljazeera.net/?t=1798805127",
+  "https://www.aljazeera.net/?t=1798800752"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -32135,7 +32143,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
