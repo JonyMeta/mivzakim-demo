@@ -2934,7 +2934,8 @@
   "https://www.ynet.co.il/news/article/bk00wjr4z7e",
   "https://www.ynet.co.il/news/article/b1mia04zxe",
   "https://www.ynet.co.il/news/article/rybfbyhg7e",
-  "https://www.ynet.co.il/news/article/rj9bijhm7g"
+  "https://www.ynet.co.il/news/article/rj9bijhm7g",
+  "https://www.ynet.co.il/news/article/hjpt8kbgqg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -11976,7 +11977,6 @@
   "https://www.haaretz.co.il/news/politics/2027-01-01/ty-article/000001a2-d05a-d304-a5e7-f9ff8c090000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/local/article/22096315",
   "https://www.israelhayom.co.il/forreal/paparazzi/article/22096307",
   "https://www.israelhayom.co.il/tech/tech-news/article/22096343",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22096442",
@@ -14975,7 +14975,8 @@
   "https://www.israelhayom.co.il/sport/world-basketball/article/22189064",
   "https://www.israelhayom.co.il/news/defense/article/22188786",
   "https://www.israelhayom.co.il/culture/music/article/22189199",
-  "https://www.israelhayom.co.il/news/local/article/22189349"
+  "https://www.israelhayom.co.il/news/local/article/22189349",
+  "https://www.israelhayom.co.il/sport/opinions-sport/article/22189368"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -32046,5 +32047,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
