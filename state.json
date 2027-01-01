@@ -11959,10 +11959,6 @@
   "https://www.haaretz.co.il/news/law/2027-01-01/ty-article/.premium/000001a2-cdcb-d295-a7ef-dfcbcef90000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/tech/tech-news/article/22095529",
-  "https://www.israelhayom.co.il/tech/tech-news/article/22095493",
-  "https://www.israelhayom.co.il/news/crime/article/22095464",
-  "https://www.israelhayom.co.il/news/crime/article/22095541",
   "https://www.israelhayom.co.il/news/law/article/22095694",
   "https://www.israelhayom.co.il/health/article/22095734",
   "https://www.israelhayom.co.il/tech/tech-news/article/22095659",
@@ -14958,7 +14954,11 @@
   "https://www.israelhayom.co.il/sport/world-basketball/article/22188686",
   "https://www.israelhayom.co.il/business/article/22188762",
   "https://www.israelhayom.co.il/culture/tv/article/22188735",
-  "https://www.israelhayom.co.il/news/politics/article/22182837"
+  "https://www.israelhayom.co.il/news/politics/article/22182837",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22188833",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22188954",
+  "https://www.israelhayom.co.il/mumlazim/article/22189089",
+  "https://www.israelhayom.co.il/culture/books/article/22178082"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17483,7 +17483,8 @@
   "1001569951",
   "1001569957",
   "1001569899",
-  "1001569958"
+  "1001569958",
+  "1001569824"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -21345,7 +21346,8 @@
   "2027-01-01 06:01 113 חללים נוספו למניין צה\"ל בשנת 2026; נרשמה עלייה מדאיגה במספר מקרי האובדנות",
   "2027-01-01 06:12 כוננות גבוהה בישראל לקראת החלטת טראמפ אם לתקוף באיראן; אין כוונה לצאת למערכה עצמאית",
   "2027-01-01 06:38 הולך רגל כבן 20 נפצע קשה לאחר שנפגע מרכב בכביש 4 סמוך למחלף אשדוד",
-  "2027-01-01 07:21 אדם נספה בשרפה במבנה בנתניה"
+  "2027-01-01 07:21 אדם נספה בשרפה במבנה בנתניה",
+  "2027-01-01 09:31 באמירויות מזהירים מפני חידוש המערכה באיראן: \"הסלמה לא מסייעת בשינוי המציאות\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -25099,10 +25101,10 @@
   "https://www.wattan.net/ar/news/505706.html",
   "https://www.wattan.net/ar/news/505709.html",
   "https://www.wattan.net/ar/news/505710.html",
-  "https://www.wattan.net/ar/news/505711.html"
+  "https://www.wattan.net/ar/news/505711.html",
+  "https://www.wattan.net/ar/news/505712.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530590",
   "https://alquds.com/ar/community/5460",
   "https://alquds.com/ar/posts/530592",
   "https://alquds.com/ar/posts/530595",
@@ -28101,7 +28103,8 @@
   "https://alquds.com/ar/posts/535139",
   "https://alquds.com/ar/posts/535140",
   "https://alquds.com/ar/posts/535141",
-  "https://alquds.com/ar/posts/535142"
+  "https://alquds.com/ar/posts/535142",
+  "https://alquds.com/ar/posts/535143"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797358623",
