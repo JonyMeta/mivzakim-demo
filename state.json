@@ -11922,9 +11922,6 @@
   "https://www.haaretz.co.il/opinions/caricatures/2027-01-01/ty-article-opinion/000001a2-ccad-dc56-a5ef-dfbd85ba0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22094899",
-  "https://www.israelhayom.co.il/forreal/global/article/22094841",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22094728",
   "https://www.israelhayom.co.il/tech/tech-news/article/22094948",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22094986",
   "https://www.israelhayom.co.il/news/local/article/22095013",
@@ -14921,7 +14918,10 @@
   "https://www.israelhayom.co.il/news/world-news/usa/article/22188393",
   "https://www.israelhayom.co.il/opinions/article/22188408",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22188416",
-  "https://www.israelhayom.co.il/news/politics/article/22188434"
+  "https://www.israelhayom.co.il/news/politics/article/22188434",
+  "https://www.israelhayom.co.il/news/politics/article/22188441",
+  "https://www.israelhayom.co.il/culture/tv/article/22184946",
+  "https://www.israelhayom.co.il/news/local/article/22188448"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16071,7 +16071,8 @@
   "https://www.jpost.com/israel-news/article-920006",
   "https://www.jpost.com/israel-news/defense-news/article-920008",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-920019",
-  "https://www.jpost.com/israel-news/crime-in-israel/article-920009"
+  "https://www.jpost.com/israel-news/crime-in-israel/article-920009",
+  "https://www.jpost.com/israel-news/article-920021"
  ],
  "globes": [
   "1001565252",
