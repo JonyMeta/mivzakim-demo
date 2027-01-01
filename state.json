@@ -1,7 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/s1ozekcjme",
-  "https://www.ynet.co.il/news/article/rkqg8j5kxg",
   "https://www.ynet.co.il/news/article/ByI449Ky7l",
   "https://www.ynet.co.il/news/article/h1xtn9ykmx",
   "https://www.ynet.co.il/news/article/syfrbqt1xx",
@@ -2999,7 +2997,9 @@
   "https://www.ynet.co.il/news/article/hyvuo2rm7g",
   "https://www.ynet.co.il/news/article/hyuby2szme",
   "https://www.ynet.co.il/news/article/rjbalnbgme",
-  "https://www.ynet.co.il/news/article/syqdq2bg7l"
+  "https://www.ynet.co.il/news/article/syqdq2bg7l",
+  "https://www.ynet.co.il/news/article/rygkyhbz7l",
+  "https://www.ynet.co.il/news/article/r10jn3rmmx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5315,7 +5315,10 @@
   "https://www.timesofisrael.com/liveblog_entry/sirens-sound-in-central-israel-amid-iranian-missile-attack/",
   "https://www.timesofisrael.com/liveblog_entry/idf-confirms-joint-campaign-with-us-against-iran-says-opening-strikes-targeted-military-commanders-and-missile-sites/",
   "https://www.timesofisrael.com/liveblog_entry/trump-says-us-had-absolute-duty-to-act-against-iran-threatens-its-energy-infrastructure/",
-  "https://www.timesofisrael.com/liveblog_entry/more-iranian-missiles-fired-this-time-at-northern-israel/"
+  "https://www.timesofisrael.com/liveblog_entry/more-iranian-missiles-fired-this-time-at-northern-israel/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-operation-seeks-to-distance-nuclear-chemical-other-threats-posed-by-iran-weaken-regime/",
+  "https://www.timesofisrael.com/liveblog_entry/no-reports-of-direct-injuries-from-iranian-missile-attacks-to-date/",
+  "https://www.timesofisrael.com/liveblog_entry/israeli-airline-arkia-cancels-all-flights-through-saturday-night/"
  ],
  "maariv": [
   "1393456",
@@ -32254,7 +32257,8 @@
   "https://www.cnn.com/world/video/trump-iran-military-sot-vo-010127seg2-cnni-world-fast",
   "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
   "https://www.cnn.com/2027/01/01/world/video/us-strikes-iran-israel-treene-intl",
-  "https://www.cnn.com/2027/01/01/world/video/israel-tel-aviv-sirens-iran-latam-intl"
+  "https://www.cnn.com/2027/01/01/world/video/israel-tel-aviv-sirens-iran-latam-intl",
+  "https://www.cnn.com/2027/01/01/world/video/israel-us-iran-strike-tel-aviv-air-raid-siren-robertson"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
@@ -32482,5 +32486,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
