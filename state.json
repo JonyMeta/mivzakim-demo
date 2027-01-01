@@ -2970,7 +2970,8 @@
   "https://www.ynet.co.il/news/article/sjc0rybz7x",
   "https://www.ynet.co.il/news/article/rkvhe9rm7g",
   "https://www.ynet.co.il/news/article/hknnrkhgxl",
-  "https://www.ynet.co.il/news/article/rkboeqsfxx"
+  "https://www.ynet.co.il/news/article/rkboeqsfxx",
+  "https://www.ynet.co.il/news/article/bjv92qrgqg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5262,7 +5263,8 @@
   "https://www.timesofisrael.com/liveblog_entry/portable-stove-belonging-to-man-living-in-his-truck-in-nyc-said-to-cause-blast-that-wounded-3/",
   "https://www.timesofisrael.com/liveblog_entry/us-intel-report-sent-to-congress-says-cuba-was-developing-drone-weapons/",
   "https://www.timesofisrael.com/liveblog_entry/iran-any-aggression-will-be-met-with-offensive-capability-unlike-anything-seen-before/",
-  "https://www.timesofisrael.com/liveblog_entry/unconfirmed-reports-claim-warplanes-flying-over-syria-iraq/"
+  "https://www.timesofisrael.com/liveblog_entry/unconfirmed-reports-claim-warplanes-flying-over-syria-iraq/",
+  "https://www.timesofisrael.com/liveblog_entry/report-trump-has-made-up-his-mind-in-favor-of-ordering-strikes-on-iran/"
  ],
  "maariv": [
   "1393456",
@@ -7680,7 +7682,9 @@
   "1404730",
   "1404732",
   "1404733",
-  "1404735"
+  "1404735",
+  "1404737",
+  "1404738"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -19921,7 +19925,7 @@
   "https://www.calcalist.co.il/calcalistech/article/b1ydpthg7g",
   "https://www.calcalist.co.il/world_news/article/skbkctbgxg"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -31770,7 +31774,8 @@
   "https://www.iranintl.com/en/202701018922",
   "https://www.iranintl.com/en/202701019400",
   "https://www.iranintl.com/en/202701017142",
-  "https://www.iranintl.com/en/202701011985"
+  "https://www.iranintl.com/en/202701011985",
+  "https://www.iranintl.com/en/202701018553"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
