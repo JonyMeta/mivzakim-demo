@@ -7665,7 +7665,8 @@
   "1404716",
   "1404717",
   "1404718",
-  "1404719"
+  "1404719",
+  "1404721"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -12095,7 +12096,6 @@
   "https://www.haaretz.co.il/news/world/middle-east/2027-01-01/ty-article-magazine/.premium/000001a2-d27a-d304-a5e7-fbffa2db0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22098590",
   "https://www.israelhayom.co.il/news/politics/article/22097637",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22098662",
   "https://www.israelhayom.co.il/lifestyle/design/article/22098631",
@@ -15094,7 +15094,8 @@
   "https://www.israelhayom.co.il/news/defense/article/22191758",
   "https://www.israelhayom.co.il/tech/tech-news/article/22191242",
   "https://www.israelhayom.co.il/sport/offside/article/22191887",
-  "https://www.israelhayom.co.il/sport/offside/article/22192010"
+  "https://www.israelhayom.co.il/sport/offside/article/22192010",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22191870"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -21584,7 +21585,8 @@
   "2027-01-01 20:12 בכירים במערכת הביטחון: \"אין לנו שיקול דעת בסוגיה האיראנית. אם ארה\"ב תתקוף - נפעל בהתאם\"",
   "2027-01-01 22:14 דיווחים באיראן: נוכחות משמעותית של כוחות הביטחון של המשטר ברחובות",
   "2027-01-01 22:20 חשד לרצח באום אל-פחם: גבר נורה למוות, המשטרה פתחה בחקירה",
-  "2027-01-01 22:24 דיווח בסוריה: מטוסי חיל האוויר הישראלי נצפו בשמי מחוזות קונייטרה ודרעא שבדרום המדינה"
+  "2027-01-01 22:24 דיווח בסוריה: מטוסי חיל האוויר הישראלי נצפו בשמי מחוזות קונייטרה ודרעא שבדרום המדינה",
+  "2027-01-01 22:31 ראש המועצה לביטחון לאומי של איראן: על האויב לדעת שכל מתקפה תפגוש רמה חדשה של עוצמה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -28402,8 +28404,6 @@
   "https://alquds.com/ar/posts/535348"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797416182",
-  "https://www.aljazeera.net/?t=1797412907",
   "https://www.aljazeera.net/?t=1797406369",
   "https://www.aljazeera.net/?t=1797408828",
   "https://www.aljazeera.net/?t=1797407600",
@@ -31401,7 +31401,9 @@
   "https://www.aljazeera.net/?t=1798821826",
   "https://www.aljazeera.net/?t=1798829525",
   "https://www.aljazeera.net/?t=1798827337",
-  "https://www.aljazeera.net/?t=1798826336"
+  "https://www.aljazeera.net/?t=1798826336",
+  "https://www.aljazeera.net/?t=1798822384",
+  "https://www.aljazeera.net/?t=1798834581"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
