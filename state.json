@@ -12024,7 +12024,6 @@
   "https://www.haaretz.co.il/sport/world-soccer/2027-01-01/ty-article-magazine/.premium/000001a2-c30b-d347-a7a3-c78b5b600000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22097146",
   "https://www.israelhayom.co.il/food/recommendations/article/22054476",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22097286",
   "https://www.israelhayom.co.il/tech/tech-news/article/22097290",
@@ -15023,7 +15022,8 @@
   "https://www.israelhayom.co.il/news/crime/article/22190408",
   "https://www.israelhayom.co.il/culture/music/article/22190430",
   "https://www.israelhayom.co.il/tech/tech-news/article/22190470",
-  "https://www.israelhayom.co.il/news/politics/article/22190522"
+  "https://www.israelhayom.co.il/news/politics/article/22190522",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22190488"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -25250,8 +25250,6 @@
   "https://www.wattan.net/ar/news/505731.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530686",
-  "https://alquds.com/ar/posts/530687",
   "https://alquds.com/ar/posts/530688",
   "https://alquds.com/ar/posts/530689",
   "https://alquds.com/ar/posts/530690",
@@ -28249,10 +28247,11 @@
   "https://alquds.com/ar/community/5783",
   "https://alquds.com/ar/posts/535229",
   "https://alquds.com/ar/posts/535230",
-  "https://alquds.com/ar/posts/535231"
+  "https://alquds.com/ar/posts/535231",
+  "https://alquds.com/ar/posts/535232",
+  "https://alquds.com/ar/posts/535234"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797396832",
   "https://www.aljazeera.net/?t=1797397501",
   "https://www.aljazeera.net/?t=1797397468",
   "https://www.aljazeera.net/?t=1797363191",
@@ -31251,7 +31250,8 @@
   "https://www.aljazeera.net/?t=1798789227",
   "https://www.aljazeera.net/?t=1798805250",
   "https://www.aljazeera.net/?t=1798804547",
-  "https://www.aljazeera.net/?t=1798793532"
+  "https://www.aljazeera.net/?t=1798793532",
+  "https://www.aljazeera.net/?t=1798799978"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -31754,7 +31754,8 @@
   "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html",
   "https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html",
   "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
-  "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html"
+  "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+  "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
