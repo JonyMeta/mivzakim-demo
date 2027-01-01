@@ -16242,7 +16242,8 @@
   "https://www.jpost.com/israel-news/article-919981",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-920055",
   "https://www.jpost.com/israel-news/defense-news/article-920058",
-  "https://www.jpost.com/israel-news/article-920059"
+  "https://www.jpost.com/israel-news/article-920059",
+  "https://www.jpost.com/israel-news/defense-news/article-920061"
  ],
  "globes": [
   "1001565252",
@@ -17643,7 +17644,8 @@
   "1001569683",
   "1001569983",
   "1001569572",
-  "1001569984"
+  "1001569984",
+  "1001569918"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -25365,7 +25367,6 @@
   "https://www.wattan.net/ar/news/505746.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530789",
   "https://alquds.com/ar/posts/530791",
   "https://alquds.com/ar/posts/530793",
   "https://alquds.com/ar/posts/530794",
@@ -28364,7 +28365,8 @@
   "https://alquds.com/ar/posts/535318",
   "https://alquds.com/ar/posts/535319",
   "https://alquds.com/ar/posts/535322",
-  "https://alquds.com/ar/posts/535324"
+  "https://alquds.com/ar/posts/535324",
+  "https://alquds.com/ar/posts/535325"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797404061",
@@ -32289,7 +32291,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
