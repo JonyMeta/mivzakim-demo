@@ -2981,7 +2981,8 @@
   "https://www.ynet.co.il/news/article/hjayijrmql",
   "https://www.ynet.co.il/news/article/bkavoihf7l",
   "https://www.ynet.co.il/news/article/sjkxrjhmql",
-  "https://www.ynet.co.il/news/article/sygzknbfxe"
+  "https://www.ynet.co.il/news/article/sygzknbfxe",
+  "https://www.ynet.co.il/news/article/h1ni1nhmml"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5285,7 +5286,10 @@
   "https://www.timesofisrael.com/liveblog_entry/apparent-strike-in-irans-mashhad-targeted-high-ranking-official-saudi-outlet-reports/",
   "https://www.timesofisrael.com/liveblog_entry/multiple-explosions-reportedly-heard-in-irans-tehran-karaj-and-qom/",
   "https://www.timesofisrael.com/liveblog_entry/us-has-reportedly-launched-fresh-round-of-major-airstrikes-on-iran/",
-  "https://www.timesofisrael.com/liveblog_entry/strike-in-irans-mashhad-reported-assassination-attempt-by-israel-on-senior-iranian-leader/"
+  "https://www.timesofisrael.com/liveblog_entry/strike-in-irans-mashhad-reported-assassination-attempt-by-israel-on-senior-iranian-leader/",
+  "https://www.timesofisrael.com/liveblog_entry/israel-and-us-reportedly-conducting-joint-strikes-against-multiple-targets-in-iran/",
+  "https://www.timesofisrael.com/liveblog_entry/report-us-and-israeli-attacks-are-targeting-iranian-leaders-nuclear-facilities-and-other-targets/",
+  "https://www.timesofisrael.com/liveblog_entry/sirens-wail-in-israel-to-prepare-the-public-for-possible-missile-fire-as-us-and-israel-launch-new-strikes-on-iran/"
  ],
  "maariv": [
   "1393456",
@@ -7713,7 +7717,10 @@
   "1404745",
   "1404748",
   "1404749",
-  "1404750"
+  "1404750",
+  "1404751",
+  "1404752",
+  "1404753"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -19954,7 +19961,8 @@
   "https://www.calcalist.co.il/local_news/article/sysublhz7e",
   "https://www.calcalist.co.il/local_news/article/bkg2ldbfxe",
   "https://www.calcalist.co.il/calcalistech/article/b1ydpthg7g",
-  "https://www.calcalist.co.il/world_news/article/skbkctbgxg"
+  "https://www.calcalist.co.il/world_news/article/skbkctbgxg",
+  "https://www.calcalist.co.il/world_news/article/sjivajbgxg"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -21641,7 +21649,8 @@
   "2027-01-01 22:58 דיווח בארה\"ב: טראמפ צפוי לתת אור ירוק לתקיפה אווירית נגד איראן",
   "2027-01-01 23:49 צה\"ל: הותקף מבנה ששימש את חיזבאללה בדרום לבנון",
   "2027-01-02 00:20 דיווחים באיראן: 3 פיצוצים נשמעו בעיר משהד שבצפון-מזרח המדינה",
-  "2027-01-02 00:53 דיווחים: ארה\"ב וישראל תוקפות באיראן"
+  "2027-01-02 00:53 דיווחים: ארה\"ב וישראל תוקפות באיראן",
+  "2027-01-02 01:04 פיקוד העורף: בעקבות המצב הביטחוני יש לשהות בקרבת מרחב מוגן"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -25466,7 +25475,6 @@
   "https://www.wattan.net/ar/news/505761.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530841",
   "https://alquds.com/ar/posts/530844",
   "https://alquds.com/ar/community/5484",
   "https://alquds.com/ar/posts/530849",
@@ -28465,10 +28473,10 @@
   "https://alquds.com/ar/posts/535374",
   "https://alquds.com/ar/community/5791",
   "https://alquds.com/ar/posts/535375",
-  "https://alquds.com/ar/posts/535376"
+  "https://alquds.com/ar/posts/535376",
+  "https://alquds.com/ar/community/5792"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797418991",
   "https://www.aljazeera.net/?t=1797424208",
   "https://www.aljazeera.net/?t=1797364928",
   "https://www.aljazeera.net/?t=1797415552",
@@ -31467,7 +31475,8 @@
   "https://www.aljazeera.net/?t=1798832997",
   "https://www.aljazeera.net/?p=10346776",
   "https://www.aljazeera.net/?t=1798839501",
-  "https://www.aljazeera.net/?t=1798838116"
+  "https://www.aljazeera.net/?t=1798838116",
+  "https://www.aljazeera.net/?t=1798842098"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -31976,7 +31985,8 @@
   "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
   "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
   "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
-  "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html"
+  "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/heres-the-latest"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -32397,7 +32407,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
