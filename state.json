@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/rk53j0cjxl",
   "https://www.ynet.co.il/news/article/r1po11a5yml",
   "https://www.ynet.co.il/news/article/rj11cv05j7x",
   "https://www.ynet.co.il/news/article/h1biic5yxx",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/sycv2lugxx",
   "https://www.ynet.co.il/news/article/sysmpeig7g",
   "https://www.ynet.co.il/news/article/byb00ag8m7x",
-  "https://www.ynet.co.il/news/article/bkbqjbizmg"
+  "https://www.ynet.co.il/news/article/bkbqjbizmg",
+  "https://www.ynet.co.il/news/article/bjowe11ufml"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -25650,8 +25650,6 @@
   "https://www.wattan.net/ar/news/505765.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530919",
-  "https://alquds.com/ar/posts/530920",
   "https://alquds.com/ar/posts/530923",
   "https://alquds.com/ar/posts/530925",
   "https://alquds.com/ar/posts/530926",
@@ -28649,11 +28647,11 @@
   "https://alquds.com/ar/community/5794",
   "https://alquds.com/ar/posts/535430",
   "https://alquds.com/ar/posts/535432",
-  "https://alquds.com/ar/community/5795"
+  "https://alquds.com/ar/community/5795",
+  "https://alquds.com/ar/posts/535433",
+  "https://alquds.com/ar/posts/535434"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797430088",
-  "https://www.aljazeera.net/?t=1797420611",
   "https://www.aljazeera.net/?t=1797431955",
   "https://www.aljazeera.net/?t=1797408879",
   "https://www.aljazeera.net/?t=1797420355",
@@ -31651,7 +31649,9 @@
   "https://www.aljazeera.net/?t=1798841579",
   "https://www.aljazeera.net/?t=1798844892",
   "https://www.aljazeera.net/?t=1798857634",
-  "https://www.aljazeera.net/?t=1798841722"
+  "https://www.aljazeera.net/?t=1798841722",
+  "https://www.aljazeera.net/?t=1798854469",
+  "https://www.aljazeera.net/?t=1798859291"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
