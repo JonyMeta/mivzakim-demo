@@ -1,7 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/rjrqtwok7e",
-  "https://www.ynet.co.il/news/article/hkvfc11ijmg",
   "https://www.ynet.co.il/news/article/synryzik7l",
   "https://www.ynet.co.il/news/article/byud6wikml",
   "https://www.ynet.co.il/news/article/byim011j1xl",
@@ -2999,7 +2997,9 @@
   "https://www.ynet.co.il/news/article/byssqmummx",
   "https://www.ynet.co.il/news/article/hjbzvgugmx",
   "https://www.ynet.co.il/news/article/hym2nguzml",
-  "https://www.ynet.co.il/news/article/hy4ulflgmx"
+  "https://www.ynet.co.il/news/article/hy4ulflgmx",
+  "https://www.ynet.co.il/news/article/hjblpfimxx",
+  "https://www.ynet.co.il/news/article/bkhcpflz7l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5377,7 +5377,10 @@
   "https://www.timesofisrael.com/liveblog_entry/sirens-in-southern-israel-for-1st-time-amid-iran-conflict/",
   "https://www.timesofisrael.com/liveblog_entry/no-injuries-reported-in-latest-iranian-missile-attack-on-central-southern-israel/",
   "https://www.timesofisrael.com/liveblog_entry/white-house-says-says-iran-stepped-up-assassination-plots-targeting-trump-senior-us-officials/",
-  "https://www.timesofisrael.com/liveblog_entry/mda-calls-for-blood-donations-says-108-lightly-hurt-so-far-while-rushing-to-shelter/"
+  "https://www.timesofisrael.com/liveblog_entry/mda-calls-for-blood-donations-says-108-lightly-hurt-so-far-while-rushing-to-shelter/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-says-most-iranian-missiles-fired-at-israel-have-been-intercepted/",
+  "https://www.timesofisrael.com/liveblog_entry/debris-projectiles-fall-on-several-sites-in-oman-state-tv-reports/",
+  "https://www.timesofisrael.com/liveblog_entry/un-watchdog-iaea-seeks-nuclear-safety-information-from-iran/"
  ],
  "maariv": [
   "1393456",
@@ -23352,7 +23355,8 @@
   "https://www.sadanews.ps/news/366910.html",
   "https://www.sadanews.ps/news/366914.html",
   "https://www.sadanews.ps/news/366918.html",
-  "https://www.sadanews.ps/news/366922.html"
+  "https://www.sadanews.ps/news/366922.html",
+  "https://www.sadanews.ps/articles/366926.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -25704,10 +25708,10 @@
   "https://www.wattan.net/ar/news/505768.html",
   "https://www.wattan.net/ar/news/505769.html",
   "https://www.wattan.net/ar/news/505770.html",
-  "https://www.wattan.net/ar/news/505771.html"
+  "https://www.wattan.net/ar/news/505771.html",
+  "https://www.wattan.net/ar/news/505772.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530945",
   "https://alquds.com/ar/posts/530946",
   "https://alquds.com/ar/posts/530947",
   "https://alquds.com/ar/posts/530948",
@@ -28706,7 +28710,8 @@
   "https://alquds.com/ar/posts/535441",
   "https://alquds.com/ar/posts/535444",
   "https://alquds.com/ar/posts/535445",
-  "https://alquds.com/ar/posts/535460"
+  "https://alquds.com/ar/posts/535460",
+  "https://alquds.com/ar/posts/535463"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797416041",
