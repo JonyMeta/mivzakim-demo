@@ -1,7 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/ryu17l21qe",
-  "https://www.ynet.co.il/news/article/r1xbb8hkml",
   "https://www.ynet.co.il/news/article/hyz7ninjmg",
   "https://www.ynet.co.il/news/article/bjnvoi2kxg",
   "https://www.ynet.co.il/news/article/BycXmw21Xg",
@@ -2999,7 +2997,9 @@
   "https://www.ynet.co.il/news/article/rjcvzylgqe",
   "https://www.ynet.co.il/news/article/hjuoxf8g7l",
   "https://www.ynet.co.il/news/article/hjtebkugxx",
-  "https://www.ynet.co.il/news/article/skw1hf8zxg"
+  "https://www.ynet.co.il/news/article/skw1hf8zxg",
+  "https://www.ynet.co.il/news/article/rjqciyizxe",
+  "https://www.ynet.co.il/news/article/hy77tkum7l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -8039,7 +8039,8 @@
   "1404950",
   "1404952",
   "1404954",
-  "1404958"
+  "1404958",
+  "1404965"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -22109,7 +22110,8 @@
   "2027-01-02 15:42 איזנקוט: \"המערכה באיראן ממוקדת, אך יכולה להתפתח\"",
   "2027-01-02 16:11 דיווח באיראן: פרופסור לטכנולוגיה חוסל בתקיפות במדינה",
   "2027-01-02 12:03 מזכירו הצבאי של ראש הממשלה עדכן את ראש האופוזיציה נתניהו כמה שעות לפני התקיפה",
-  "2027-01-02 16:17 דיווח: קנצלר גרמניה שוחח עם איזנקוט וקרא לסיים את הלחימה בהקדם האפשרי"
+  "2027-01-02 16:17 דיווח: קנצלר גרמניה שוחח עם איזנקוט וקרא לסיים את הלחימה בהקדם האפשרי",
+  "2027-01-02 16:26 טראמפ: \"התקיפה באיראן נועדה להכות במשטר, היא הייתה קשה וכואבת ממכת הפתיחה הקודמת\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -26034,11 +26036,10 @@
   "https://www.wattan.net/ar/news/505812.html",
   "https://www.wattan.net/ar/news/505813.html",
   "https://www.wattan.net/ar/news/505814.html",
-  "https://www.wattan.net/ar/news/505815.html"
+  "https://www.wattan.net/ar/news/505815.html",
+  "https://www.wattan.net/ar/news/505816.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/531118",
-  "https://alquds.com/ar/posts/531119",
   "https://alquds.com/ar/posts/531120",
   "https://alquds.com/ar/posts/531121",
   "https://alquds.com/ar/community/5489",
@@ -29036,7 +29037,9 @@
   "https://alquds.com/ar/posts/535612",
   "https://alquds.com/ar/posts/535614",
   "https://alquds.com/ar/posts/535615",
-  "https://alquds.com/ar/posts/535616"
+  "https://alquds.com/ar/posts/535616",
+  "https://alquds.com/ar/posts/535617",
+  "https://alquds.com/ar/posts/535618"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?p=10267768",
