@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/b1rk7qckme",
   "https://www.ynet.co.il/news/article/bke0011eqjxx",
   "https://www.ynet.co.il/news/article/rypmfb51xg",
   "https://www.ynet.co.il/news/article/hy11y2rqymg",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/rjqjcrbmqx",
   "https://www.ynet.co.il/news/article/bkvj0asfmg",
   "https://www.ynet.co.il/news/article/skugjyifql",
-  "https://www.ynet.co.il/news/article/sysyxj8fql"
+  "https://www.ynet.co.il/news/article/sysyxj8fql",
+  "https://www.ynet.co.il/news/article/sjly11jum7g"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7803,7 +7803,10 @@
   "1404781",
   "1404782",
   "1404784",
-  "1404785"
+  "1404785",
+  "1404787",
+  "1404788",
+  "1404789"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -12239,8 +12242,6 @@
   "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/000001a2-d3dc-d295-a7ef-dfdd512d0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/horoscopes/virgo/article/22039939",
-  "https://www.israelhayom.co.il/horoscopes/libra/article/22039940",
   "https://www.israelhayom.co.il/horoscopes/scorpio/article/22039941",
   "https://www.israelhayom.co.il/horoscopes/sagittarius/article/22039942",
   "https://www.israelhayom.co.il/horoscopes/capricorn/article/22039943",
@@ -15238,7 +15239,9 @@
   "https://www.israelhayom.co.il/news/world-news/usa/article/22192625",
   "https://www.israelhayom.co.il/news/politics/article/22192700",
   "https://www.israelhayom.co.il/news/defense/article/22192704",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22192752"
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22192752",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22192787",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22192750"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -25605,12 +25608,6 @@
   "https://www.wattan.net/ar/news/505763.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530898",
-  "https://alquds.com/ar/posts/530899",
-  "https://alquds.com/ar/posts/530900",
-  "https://alquds.com/ar/posts/530901",
-  "https://alquds.com/ar/posts/530902",
-  "https://alquds.com/ar/posts/530903",
   "https://alquds.com/ar/posts/530904",
   "https://alquds.com/ar/posts/530905",
   "https://alquds.com/ar/posts/530906",
@@ -28604,7 +28601,13 @@
   "https://alquds.com/ar/posts/535410",
   "https://alquds.com/ar/posts/535411",
   "https://alquds.com/ar/posts/535417",
-  "https://alquds.com/ar/posts/535418"
+  "https://alquds.com/ar/posts/535418",
+  "https://alquds.com/ar/posts/535419",
+  "https://alquds.com/ar/posts/535420",
+  "https://alquds.com/ar/posts/535421",
+  "https://alquds.com/ar/posts/535423",
+  "https://alquds.com/ar/posts/535422",
+  "https://alquds.com/ar/posts/535424"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797423372",
@@ -32211,7 +32214,8 @@
   "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel",
   "https://www.axios.com/2027/01/01/trump-iran-war-new-strikes",
   "https://www.axios.com/2027/01/01/trump-iran-strikes-congress-reaction-war-powers",
-  "https://www.axios.com/2027/01/02/us-iran-strikes-moab-c130"
+  "https://www.axios.com/2027/01/02/us-iran-strikes-moab-c130",
+  "https://www.axios.com/2027/01/02/trump-iran-strikes-gulf-allies-retaliation"
  ],
  "cnn": [
   "https://www.cnn.com/2026/11/30/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk",
@@ -32582,7 +32586,9 @@
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/diplomats-race-to-stop-fresh-waves-of-attacks-on-iran-oMjML4wNyItlUNymh3o2",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-increased-plots-on-u-s-allies-since-the-war-started-u-s-intelligence-says-NpfF0ylnduvkGftPAh3b",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-faces-renewed-war-with-its-economy-buckling-f6TNR25dH7cKrMzWp4pi",
-  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/israel-warns-of-incoming-missile-threat-NChMSf0izR4LVgvrASDp"
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/israel-warns-of-incoming-missile-threat-NChMSf0izR4LVgvrASDp",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-intel-cited-iran-s-ability-to-put-chemical-weapons-on-missiles-l3W2b4R3hGmbpFcOJZ7U",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-a-e-warns-missiles-incoming-for-a-second-time-3gd4Qg65az557Q2cVuI4"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
