@@ -1,7 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/ryzeuhk1mg",
-  "https://www.ynet.co.il/news/article/ryhidnfkxg",
   "https://www.ynet.co.il/news/article/byrwentyme",
   "https://www.ynet.co.il/news/article/hkusi2fk7g",
   "https://www.ynet.co.il/news/article/hkmwwttkqg",
@@ -2999,7 +2997,9 @@
   "https://www.ynet.co.il/news/article/hy3unasfqx",
   "https://www.ynet.co.il/news/article/rjtre6hfxl",
   "https://www.ynet.co.il/news/article/rk9uqtszxg",
-  "https://www.ynet.co.il/news/article/s1ws8arzxl"
+  "https://www.ynet.co.il/news/article/s1ws8arzxl",
+  "https://www.ynet.co.il/news/article/r1gzwtbgql",
+  "https://www.ynet.co.il/news/article/bynpwphfql"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5324,7 +5324,8 @@
   "https://www.timesofisrael.com/liveblog_entry/israeli-military-publishes-footage-of-air-force-fighter-jets-taking-off-for-tonights-strikes-in-iran/",
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-operation-aims-at-inflicting-significant-long-term-damage-on-irans-accelerated-nuclear-and-military-efforts/",
   "https://www.timesofisrael.com/liveblog_entry/police-operating-at-several-impact-sites-in-tel-aviv-area-no-reports-of-direct-injuries-or-major-damage/",
-  "https://www.timesofisrael.com/liveblog_entry/some-30-ballistic-missiles-fired-by-iran-at-israel-so-far/"
+  "https://www.timesofisrael.com/liveblog_entry/some-30-ballistic-missiles-fired-by-iran-at-israel-so-far/",
+  "https://www.timesofisrael.com/liveblog_entry/government-approves-new-pmo-director-national-spokesman-in-overnight-phone-vote-amid-iran-war/"
  ],
  "maariv": [
   "1393456",
@@ -21713,7 +21714,8 @@
   "2027-01-02 01:24 אזעקות הופעלו ברחבי הארץ",
   "2027-01-02 01:54 גורם צבאי בכיר: נערכנו לירי מידי מאיראן, מערכות ההגנה האווירית פרוסות - גם בגבול הצפון",
   "2027-01-02 01:59 בכיר ישראלי: התקיפה סוכמה בפגישת איזנקוט וטראמפ במאר א-לאגו",
-  "2027-01-02 02:18 רה\"מ איזנקוט על התקיפה באיראן: אויבי ישראל בצפון, בדרום ובמזרח אל תחזרו על טעויות העבר"
+  "2027-01-02 02:18 רה\"מ איזנקוט על התקיפה באיראן: אויבי ישראל בצפון, בדרום ובמזרח אל תחזרו על טעויות העבר",
+  "2027-01-02 02:36 הערכות בישראל: המערכה תימשך מספר ימים; צה\"ל תגבר כוחות בגבול הצפון"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -25540,10 +25542,6 @@
   "https://www.wattan.net/ar/news/505763.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/community/5485",
-  "https://alquds.com/ar/posts/530873",
-  "https://alquds.com/ar/posts/530874",
-  "https://alquds.com/ar/community/5486",
   "https://alquds.com/ar/posts/530879",
   "https://alquds.com/ar/posts/530880",
   "https://alquds.com/ar/posts/530882",
@@ -28539,11 +28537,13 @@
   "https://alquds.com/ar/posts/535387",
   "https://alquds.com/ar/posts/535389",
   "https://alquds.com/ar/posts/535390",
-  "https://alquds.com/ar/posts/535392"
+  "https://alquds.com/ar/posts/535392",
+  "https://alquds.com/ar/posts/535393",
+  "https://alquds.com/ar/posts/535394",
+  "https://alquds.com/ar/posts/535395",
+  "https://alquds.com/ar/posts/535396"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797357730",
-  "https://www.aljazeera.net/?t=1797364877",
   "https://www.aljazeera.net/?t=1797425399",
   "https://www.aljazeera.net/?t=1797416482",
   "https://www.aljazeera.net/?t=1797425933",
@@ -31541,7 +31541,9 @@
   "https://www.aljazeera.net/?t=1798839046",
   "https://www.aljazeera.net/?p=10346972",
   "https://www.aljazeera.net/?t=1798834064",
-  "https://www.aljazeera.net/?t=1798831318"
+  "https://www.aljazeera.net/?t=1798831318",
+  "https://www.aljazeera.net/?t=1798848715",
+  "https://www.aljazeera.net/?t=1798848728"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -32074,7 +32076,12 @@
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-is-under-a-nearly-total-internet-blackout",
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/airstrikes-on-tehran-targeted-irans-senior-leadership",
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-reported-in-dubai",
-  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khanna-calls-for-impeachment-articles-against-trump"
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khanna-calls-for-impeachment-articles-against-trump",
+  "https://www.nytimes.com/2027/01/01/world/middleeast/khameni-strikes-mashad.html",
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-military-says-it-has-launched-a-crushing-response",
+  "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-on-tehran-targeted-irans-senior-leadership.html",
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/hours-ago-the-de-facto-saudi-leader-tried-to-stop-trump-from-resuming-major-strikes",
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/flights-are-suspended-at-tehrans-main-international-airport"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -32531,8 +32538,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
