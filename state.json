@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/rk5twrhkmg",
   "https://www.ynet.co.il/news/article/b1mnginkxe",
   "https://www.ynet.co.il/news/article/sydkpr2jxx",
   "https://www.ynet.co.il/news/article/ry4v00e3kmx",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/r1uecuuf7x",
   "https://www.ynet.co.il/news/article/sjomjy8fqe",
   "https://www.ynet.co.il/news/article/syzkyfifml",
-  "https://www.ynet.co.il/news/article/rjacr008z7x"
+  "https://www.ynet.co.il/news/article/rjacr008z7x",
+  "https://www.ynet.co.il/news/article/s1njey8mqe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5472,7 +5472,8 @@
   "https://www.timesofisrael.com/liveblog_entry/israeli-strikes-on-natanz-intended-to-bury-irans-enriched-uranium-stored-there-military-official-says/",
   "https://www.timesofisrael.com/liveblog_entry/iaf-has-conducted-joint-strikes-directly-alongside-us-in-current-iran-conflict-israel-also-struck-targets-in-iraq/",
   "https://www.timesofisrael.com/liveblog_entry/idf-detects-new-ballistic-missile-salvo-from-iran-sirens-expected-in-central-israel/",
-  "https://www.timesofisrael.com/liveblog_entry/idf-says-several-terror-operatives-targeted-in-gaza-strikes-amid-iran-conflict/"
+  "https://www.timesofisrael.com/liveblog_entry/idf-says-several-terror-operatives-targeted-in-gaza-strikes-amid-iran-conflict/",
+  "https://www.timesofisrael.com/liveblog_entry/burnham-says-uk-not-involved-in-strikes-on-iran-does-not-support-them/"
  ],
  "maariv": [
   "1393456",
@@ -8030,7 +8031,8 @@
   "1404943",
   "1404950",
   "1404952",
-  "1404954"
+  "1404954",
+  "1404958"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -23624,7 +23626,8 @@
   "https://www.sadanews.ps/news/367055.html",
   "https://www.sadanews.ps/news/367059.html",
   "https://www.sadanews.ps/news/367063.html",
-  "https://www.sadanews.ps/news/367067.html"
+  "https://www.sadanews.ps/news/367067.html",
+  "https://www.sadanews.ps/news/367071.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -26019,7 +26022,6 @@
   "https://www.wattan.net/ar/news/505813.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/531090",
   "https://alquds.com/ar/posts/531091",
   "https://alquds.com/ar/posts/531092",
   "https://alquds.com/ar/community/5488",
@@ -29018,11 +29020,10 @@
   "https://alquds.com/ar/posts/535596",
   "https://alquds.com/ar/posts/535597",
   "https://alquds.com/ar/posts/535601",
-  "https://alquds.com/ar/community/5804"
+  "https://alquds.com/ar/community/5804",
+  "https://alquds.com/ar/community/5805"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797443184",
-  "https://www.aljazeera.net/?t=1797444574",
   "https://www.aljazeera.net/?t=1797449905",
   "https://www.aljazeera.net/?t=1797451832",
   "https://www.aljazeera.net/?t=1797443864",
@@ -32020,7 +32021,9 @@
   "https://www.aljazeera.net/?t=1798894746",
   "https://www.aljazeera.net/?t=1798886463",
   "https://www.aljazeera.net/?t=1798893898",
-  "https://www.aljazeera.net/?t=1798895153"
+  "https://www.aljazeera.net/?t=1798895153",
+  "https://www.aljazeera.net/?t=1798895559",
+  "https://www.aljazeera.net/?t=1798895462"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
