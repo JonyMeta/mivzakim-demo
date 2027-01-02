@@ -1,7 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/synryzik7l",
-  "https://www.ynet.co.il/news/article/byud6wikml",
   "https://www.ynet.co.il/news/article/byim011j1xl",
   "https://www.ynet.co.il/news/article/skvuezjkqe",
   "https://www.ynet.co.il/news/article/skj6lzoyqx",
@@ -2999,7 +2997,9 @@
   "https://www.ynet.co.il/news/article/hym2nguzml",
   "https://www.ynet.co.il/news/article/hy4ulflgmx",
   "https://www.ynet.co.il/news/article/hjblpfimxx",
-  "https://www.ynet.co.il/news/article/bkhcpflz7l"
+  "https://www.ynet.co.il/news/article/bkhcpflz7l",
+  "https://www.ynet.co.il/news/article/h1jsoglgme",
+  "https://www.ynet.co.il/news/article/bjewkgumqx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5380,7 +5380,8 @@
   "https://www.timesofisrael.com/liveblog_entry/mda-calls-for-blood-donations-says-108-lightly-hurt-so-far-while-rushing-to-shelter/",
   "https://www.timesofisrael.com/liveblog_entry/idf-says-most-iranian-missiles-fired-at-israel-have-been-intercepted/",
   "https://www.timesofisrael.com/liveblog_entry/debris-projectiles-fall-on-several-sites-in-oman-state-tv-reports/",
-  "https://www.timesofisrael.com/liveblog_entry/un-watchdog-iaea-seeks-nuclear-safety-information-from-iran/"
+  "https://www.timesofisrael.com/liveblog_entry/un-watchdog-iaea-seeks-nuclear-safety-information-from-iran/",
+  "https://www.timesofisrael.com/liveblog_entry/us-israeli-strikes-kill-13-injure-20-in-southern-iran-state-media-reports/"
  ],
  "maariv": [
   "1393456",
@@ -7872,7 +7873,8 @@
   "1404825",
   "1404826",
   "1404827",
-  "1404829"
+  "1404829",
+  "1404831"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -21862,7 +21864,8 @@
   "2027-01-02 07:03 צה״ל: פתחנו בגל תקיפות נגד מערך הטילים הבליסטיים וההגנה של איראן",
   "2027-01-02 07:14 משמרות המהפכה מאיימים: כל מסוף נפט במפרץ שיאפשר עגינת מכליות מ-15:30 יהפוך למטרה",
   "2027-01-02 07:14 משמרות המהפכה מאיימים: החל מהערב, כל מכלית נפט שתעבור באזורינו היא מטרה לגיטימית",
-  "2027-01-02 08:14 הרמטכ\"ל ומפקד פיקוד מרכז האמריקני קיימו הערכת מצב: \"סיכמו את המשך הפעילות המשותפת\""
+  "2027-01-02 08:14 הרמטכ\"ל ומפקד פיקוד מרכז האמריקני קיימו הערכת מצב: \"סיכמו את המשך הפעילות המשותפת\"",
+  "2027-01-02 08:34 גורם ישראלי: מעריכים כי מוג׳תבא חמינאי חוסל"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23356,7 +23359,9 @@
   "https://www.sadanews.ps/news/366914.html",
   "https://www.sadanews.ps/news/366918.html",
   "https://www.sadanews.ps/news/366922.html",
-  "https://www.sadanews.ps/articles/366926.html"
+  "https://www.sadanews.ps/articles/366926.html",
+  "https://www.sadanews.ps/news/366930.html",
+  "https://www.sadanews.ps/news/366934.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -25709,7 +25714,8 @@
   "https://www.wattan.net/ar/news/505769.html",
   "https://www.wattan.net/ar/news/505770.html",
   "https://www.wattan.net/ar/news/505771.html",
-  "https://www.wattan.net/ar/news/505772.html"
+  "https://www.wattan.net/ar/news/505772.html",
+  "https://www.wattan.net/ar/news/505773.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/530946",
@@ -32728,7 +32734,8 @@
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/-island-targeted-with-huge-u-s-bomb-has-featured-in-past-u-s-disputes-BJGtny9Lk3DjSSFPKFqf",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/israel-says-it-launches-new-wave-of-attacks-targeting-iran-HBRTPcPiKzSn0mUgQzhK",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/top-iranian-security-official-vows-to-strike-back-at-u-s--vtbzZAJ0pQAqUqZHXaa9",
-  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-a-e-says-1-killed-by-interception-debris-P8QyixpOQV1R0AweqC52"
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-a-e-says-1-killed-by-interception-debris-P8QyixpOQV1R0AweqC52",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-threatens-mideast-oil-terminals-CwfkhyMJk99CujMQryd7"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
