@@ -1,7 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/b14ogatjmg",
-  "https://www.ynet.co.il/news/article/hj904ryjxe",
   "https://www.ynet.co.il/news/article/sksj7ctyxg",
   "https://www.ynet.co.il/news/article/bks8irtkxl",
   "https://www.ynet.co.il/news/article/bkdd9akyml",
@@ -2999,7 +2997,9 @@
   "https://www.ynet.co.il/news/article/byc0000asmxg",
   "https://www.ynet.co.il/news/article/ry00qktsfxl",
   "https://www.ynet.co.il/news/article/h12uoabgxx",
-  "https://www.ynet.co.il/news/article/hkgy9aszql"
+  "https://www.ynet.co.il/news/article/hkgy9aszql",
+  "https://www.ynet.co.il/news/article/rkbyjasmmg",
+  "https://www.ynet.co.il/news/article/bksj2arg7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -12207,8 +12207,6 @@
   "https://www.haaretz.co.il/news/dailynews/2027-01-02/ty-article-live/000001a2-d35f-d607-a7ff-fb5f9aaf0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/22099162",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22099080",
   "https://www.israelhayom.co.il/news/article/22099055",
   "https://www.israelhayom.co.il/news/politics/article/22099255",
   "https://www.israelhayom.co.il/forreal/localy/article/22099333",
@@ -15206,7 +15204,9 @@
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22192264",
   "https://www.israelhayom.co.il/travel/aviation/article/22192307",
   "https://www.israelhayom.co.il/news/geopolitics/article/22192339",
-  "https://www.israelhayom.co.il/news/geopolitics/article/22192396"
+  "https://www.israelhayom.co.il/news/geopolitics/article/22192396",
+  "https://www.israelhayom.co.il/travel/aviation/article/22192428",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22192458"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -32094,7 +32094,8 @@
   "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-on-tehran-targeted-irans-senior-leadership.html",
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/hours-ago-the-de-facto-saudi-leader-tried-to-stop-trump-from-resuming-major-strikes",
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/flights-are-suspended-at-tehrans-main-international-airport",
-  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/police-and-bomb-disposal-teams-scour-sites-in-israel"
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/police-and-bomb-disposal-teams-scour-sites-in-israel",
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/coons-calls-strikes-reckless-escalation"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -32558,6 +32559,6 @@
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2
  }
 }
