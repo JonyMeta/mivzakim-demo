@@ -1,7 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/rk6t60qkxe",
-  "https://www.ynet.co.il/news/article/skurxkokql",
   "https://www.ynet.co.il/news/article/b1oefkiyqe",
   "https://www.ynet.co.il/news/article/ry00eq1jjxe",
   "https://www.ynet.co.il/news/article/bypvs1jk7x",
@@ -2999,7 +2997,9 @@
   "https://www.ynet.co.il/news/article/rk5qsblm7e",
   "https://www.ynet.co.il/news/article/r1nbrbufmx",
   "https://www.ynet.co.il/news/article/hkcuzbimxl",
-  "https://www.ynet.co.il/news/article/sy6wvblfmg"
+  "https://www.ynet.co.il/news/article/sy6wvblfmg",
+  "https://www.ynet.co.il/news/article/hyz0pw8gxg",
+  "https://www.ynet.co.il/news/article/sy0d00118zmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5369,7 +5369,8 @@
   "https://www.timesofisrael.com/liveblog_entry/iranian-red-crescent-21-out-of-37-provinces-hit-in-us-israeli-strikes/",
   "https://www.timesofisrael.com/liveblog_entry/idf-posts-footage-showing-initial-strikes-on-iran-says-hundreds-of-military-targets-hit/",
   "https://www.timesofisrael.com/liveblog_entry/one-killed-two-others-hurt-from-interception-debris-in-dubai-amid-iranian-attacks/",
-  "https://www.timesofisrael.com/liveblog_entry/idf-announces-strikes-targeting-irans-ballistic-missile-and-air-defense-capabilities/"
+  "https://www.timesofisrael.com/liveblog_entry/idf-announces-strikes-targeting-irans-ballistic-missile-and-air-defense-capabilities/",
+  "https://www.timesofisrael.com/liveblog_entry/irgc-bans-oil-tankers-from-docking-at-persian-gulf-and-gulf-of-oman-terminals/"
  ],
  "maariv": [
   "1393456",
@@ -7844,7 +7845,9 @@
   "1404803",
   "1404805",
   "1404806",
-  "1404807"
+  "1404807",
+  "1404809",
+  "1404812"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -21829,7 +21832,8 @@
   "2027-01-02 05:13 איראן: מתקן הגרעין בפורדו הותקף בידי ישראל וארה\"ב",
   "2027-01-02 05:55 יו\"ר הפרלמנט האיראני, שדווח כי היה יעד למתקפה: \"ננקום את דם אחינו\"",
   "2027-01-02 07:03 צה״ל: פתחנו בגל תקיפות נגד מערך הטילים הבליסטיים וההגנה של איראן",
-  "2027-01-02 07:14 משמרות המהפכה מאיימים: כל מסוף נפט במפרץ שיאפשר עגינת מכליות מ-15:30 יהפוך למטרה"
+  "2027-01-02 07:14 משמרות המהפכה מאיימים: כל מסוף נפט במפרץ שיאפשר עגינת מכליות מ-15:30 יהפוך למטרה",
+  "2027-01-02 07:14 משמרות המהפכה מאיימים: החל מהערב, כל מכלית נפט שתעבור באזורינו היא מטרה לגיטימית"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23317,7 +23321,8 @@
   "https://www.sadanews.ps/news/366890.html",
   "https://www.sadanews.ps/news/366894.html",
   "https://www.sadanews.ps/news/366895.html",
-  "https://www.sadanews.ps/news/366896.html"
+  "https://www.sadanews.ps/news/366896.html",
+  "https://www.sadanews.ps/news/366906.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -25666,7 +25671,9 @@
   "https://www.wattan.net/ar/news/505765.html",
   "https://www.wattan.net/ar/news/505766.html",
   "https://www.wattan.net/ar/news/505767.html",
-  "https://www.wattan.net/ar/news/505768.html"
+  "https://www.wattan.net/ar/news/505768.html",
+  "https://www.wattan.net/ar/news/505769.html",
+  "https://www.wattan.net/ar/news/505770.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/530934",
@@ -32753,7 +32760,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
