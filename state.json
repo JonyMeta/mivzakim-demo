@@ -1,7 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/r1plab9yqg",
-  "https://www.ynet.co.il/news/article/skil1z9yql",
   "https://www.ynet.co.il/news/article/byinxg9jqg",
   "https://www.ynet.co.il/news/article/ryb6fgcyqx",
   "https://www.ynet.co.il/news/article/s1ijbz5kxl",
@@ -2999,7 +2997,9 @@
   "https://www.ynet.co.il/news/article/r1lhiarf7x",
   "https://www.ynet.co.il/news/article/bjevu0szmx",
   "https://www.ynet.co.il/news/article/hjs00trhgxe",
-  "https://www.ynet.co.il/news/article/bkkziarzmg"
+  "https://www.ynet.co.il/news/article/bkkziarzmg",
+  "https://www.ynet.co.il/news/article/byfv2rsmxx",
+  "https://www.ynet.co.il/news/article/rjqr2crf7l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -25599,11 +25599,6 @@
   "https://www.wattan.net/ar/news/505763.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530886",
-  "https://alquds.com/ar/posts/530887",
-  "https://alquds.com/ar/posts/530888",
-  "https://alquds.com/ar/posts/530890",
-  "https://alquds.com/ar/posts/530892",
   "https://alquds.com/ar/posts/530896",
   "https://alquds.com/ar/posts/530893",
   "https://alquds.com/ar/posts/530897",
@@ -28598,7 +28593,12 @@
   "https://alquds.com/ar/posts/535401",
   "https://alquds.com/ar/posts/535402",
   "https://alquds.com/ar/posts/535405",
-  "https://alquds.com/ar/community/5793"
+  "https://alquds.com/ar/community/5793",
+  "https://alquds.com/ar/posts/535406",
+  "https://alquds.com/ar/posts/535407",
+  "https://alquds.com/ar/posts/535408",
+  "https://alquds.com/ar/posts/535409",
+  "https://alquds.com/ar/posts/535410"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797419515",
@@ -32572,7 +32572,10 @@
   "https://www.wsj.com/world/trump-cuba-iran-83d862f6",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/saudi-arabia-intercepts-ballistic-missiles-south-of-riyadh-IaYRpchSsvTlr81mihuZ",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/kuwait-says-it-is-under-attack-Bng8owCTuIwbaxuW6YLI",
-  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-s-supreme-national-security-council-vows-to-retaliate-against-u-s-israel-LGlMrQntlPkIU9yLyHDO"
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-s-supreme-national-security-council-vows-to-retaliate-against-u-s-israel-LGlMrQntlPkIU9yLyHDO",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/diplomats-race-to-stop-fresh-waves-of-attacks-on-iran-oMjML4wNyItlUNymh3o2",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-increased-plots-on-u-s-allies-since-the-war-started-u-s-intelligence-says-NpfF0ylnduvkGftPAh3b",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-faces-renewed-war-with-its-economy-buckling-f6TNR25dH7cKrMzWp4pi"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
@@ -32643,5 +32646,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
