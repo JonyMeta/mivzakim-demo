@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/bysnxwi17g",
   "https://www.ynet.co.il/news/article/ryiambsjqe",
   "https://www.ynet.co.il/news/article/rjrqtwok7e",
   "https://www.ynet.co.il/news/article/hkvfc11ijmg",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/sjo9gmlgxx",
   "https://www.ynet.co.il/news/article/hklrfflfqx",
   "https://www.ynet.co.il/news/article/byssqmummx",
-  "https://www.ynet.co.il/news/article/hjbzvgugmx"
+  "https://www.ynet.co.il/news/article/hjbzvgugmx",
+  "https://www.ynet.co.il/news/article/hym2nguzml"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5375,7 +5375,9 @@
   "https://www.timesofisrael.com/liveblog_entry/sirens-set-to-sound-in-central-israel-as-iran-fires-more-missiles-2/",
   "https://www.timesofisrael.com/liveblog_entry/sirens-set-to-sound-in-southern-israel-for-1st-time-since-us-israeli-strikes-on-iran/",
   "https://www.timesofisrael.com/liveblog_entry/sirens-in-southern-israel-for-1st-time-amid-iran-conflict/",
-  "https://www.timesofisrael.com/liveblog_entry/no-injuries-reported-in-latest-iranian-missile-attack-on-central-southern-israel/"
+  "https://www.timesofisrael.com/liveblog_entry/no-injuries-reported-in-latest-iranian-missile-attack-on-central-southern-israel/",
+  "https://www.timesofisrael.com/liveblog_entry/white-house-says-says-iran-stepped-up-assassination-plots-targeting-trump-senior-us-officials/",
+  "https://www.timesofisrael.com/liveblog_entry/mda-calls-for-blood-donations-says-108-lightly-hurt-so-far-while-rushing-to-shelter/"
  ],
  "maariv": [
   "1393456",
@@ -7866,7 +7868,8 @@
   "1404824",
   "1404825",
   "1404826",
-  "1404827"
+  "1404827",
+  "1404829"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -21854,7 +21857,8 @@
   "2027-01-02 05:55 יו\"ר הפרלמנט האיראני, שדווח כי היה יעד למתקפה: \"ננקום את דם אחינו\"",
   "2027-01-02 07:03 צה״ל: פתחנו בגל תקיפות נגד מערך הטילים הבליסטיים וההגנה של איראן",
   "2027-01-02 07:14 משמרות המהפכה מאיימים: כל מסוף נפט במפרץ שיאפשר עגינת מכליות מ-15:30 יהפוך למטרה",
-  "2027-01-02 07:14 משמרות המהפכה מאיימים: החל מהערב, כל מכלית נפט שתעבור באזורינו היא מטרה לגיטימית"
+  "2027-01-02 07:14 משמרות המהפכה מאיימים: החל מהערב, כל מכלית נפט שתעבור באזורינו היא מטרה לגיטימית",
+  "2027-01-02 08:14 הרמטכ\"ל ומפקד פיקוד מרכז האמריקני קיימו הערכת מצב: \"סיכמו את המשך הפעילות המשותפת\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -28704,7 +28708,6 @@
   "https://alquds.com/ar/posts/535445"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797433247",
   "https://www.aljazeera.net/?t=1797416041",
   "https://www.aljazeera.net/?t=1797256051",
   "https://www.aljazeera.net/?t=1797432214",
@@ -31703,7 +31706,8 @@
   "https://www.aljazeera.net/?t=1798866300",
   "https://www.aljazeera.net/?t=1798868173",
   "https://www.aljazeera.net/?t=1798353125",
-  "https://www.aljazeera.net/?t=1798725219"
+  "https://www.aljazeera.net/?t=1798725219",
+  "https://www.aljazeera.net/?t=1798863227"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -32788,7 +32792,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
