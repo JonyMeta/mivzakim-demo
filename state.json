@@ -7841,7 +7841,9 @@
   "1404801",
   "1404802",
   "1404803",
-  "1404805"
+  "1404805",
+  "1404806",
+  "1404807"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -12280,7 +12282,6 @@
   "https://www.haaretz.co.il/sport/nba/2027-01-02/ty-article/000001a2-d47d-d295-a7ef-defd1d000000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/horoscopes/pisces/article/22039945",
   "https://www.israelhayom.co.il/news/politics/article/22099445",
   "https://www.israelhayom.co.il/sport/offside/article/22099459",
   "https://www.israelhayom.co.il/opinions/article/22099534",
@@ -15279,7 +15280,8 @@
   "https://www.israelhayom.co.il/travel/aviation/article/22192833",
   "https://www.israelhayom.co.il/weather/article/22192136",
   "https://www.israelhayom.co.il/health/article/22192900",
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22192969"
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22192969",
+  "https://www.israelhayom.co.il/news/education/article/22193012"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -21824,7 +21826,8 @@
   "2027-01-02 04:45 ליברמן בהצהרה ראשונה על המבצע: נגמר זמן הדיבורים - הגיע זמן המעשים",
   "2027-01-02 04:46 טראמפ: סיכוי של 50-50, אולי 70-30, שמוג'תבא חמינאי חוסל",
   "2027-01-02 05:13 איראן: מתקן הגרעין בפורדו הותקף בידי ישראל וארה\"ב",
-  "2027-01-02 05:55 יו\"ר הפרלמנט האיראני, שדווח כי היה יעד למתקפה: \"ננקום את דם אחינו\""
+  "2027-01-02 05:55 יו\"ר הפרלמנט האיראני, שדווח כי היה יעד למתקפה: \"ננקום את דם אחינו\"",
+  "2027-01-02 07:03 צה״ל: פתחנו בגל תקיפות נגד מערך הטילים הבליסטיים וההגנה של איראן"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23306,7 +23309,9 @@
   "https://www.sadanews.ps/news/366859.html",
   "https://www.sadanews.ps/news/366863.html",
   "https://www.sadanews.ps/news/366867.html",
-  "https://www.sadanews.ps/business/366871.html"
+  "https://www.sadanews.ps/business/366871.html",
+  "https://www.sadanews.ps/news/366875.html",
+  "https://www.sadanews.ps/business/366879.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
