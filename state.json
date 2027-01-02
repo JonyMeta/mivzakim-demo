@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/hk8wdx9kxl",
   "https://www.ynet.co.il/news/article/hjhmcg9yqx",
   "https://www.ynet.co.il/news/article/hju7ox51ql",
   "https://www.ynet.co.il/news/article/bjc8gzckmg",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/skycr6sz7x",
   "https://www.ynet.co.il/news/article/by1wkarfqe",
   "https://www.ynet.co.il/news/article/hk6caabgqx",
-  "https://www.ynet.co.il/news/article/rkbelrbfqg"
+  "https://www.ynet.co.il/news/article/rkbelrbfqg",
+  "https://www.ynet.co.il/news/article/skf2wcrmxx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5335,7 +5335,11 @@
   "https://www.timesofisrael.com/liveblog_entry/sirens-set-to-sound-in-central-israel-as-iran-fires-more-missiles/",
   "https://www.timesofisrael.com/liveblog_entry/fm-lapid-diplomacy-with-iran-failed-due-to-regimes-intransigence-goal-of-operation-is-focused-and-defined/",
   "https://www.timesofisrael.com/liveblog_entry/idf-home-front-command-says-civilians-can-leave-shelters-after-latest-iranian-missile-salvo/",
-  "https://www.timesofisrael.com/liveblog_entry/report-irgc-chief-was-with-khamenei-when-supreme-leaders-bunker-was-struck-ghalibafs-home-also-targeted/"
+  "https://www.timesofisrael.com/liveblog_entry/report-irgc-chief-was-with-khamenei-when-supreme-leaders-bunker-was-struck-ghalibafs-home-also-targeted/",
+  "https://www.timesofisrael.com/liveblog_entry/iraq-says-three-sites-belonging-to-iran-backed-militia-hit-in-attacks/",
+  "https://www.timesofisrael.com/liveblog_entry/us-has-used-mother-of-all-bombs-on-iranian-sites-us-official-tells-cnn/",
+  "https://www.timesofisrael.com/liveblog_entry/trump-to-hold-press-conference-with-defense-chiefs-later-today-on-iran-war/",
+  "https://www.timesofisrael.com/liveblog_entry/report-us-has-attacked-irans-pickaxe-mountain-heavily-fortified-site-linked-to-nuclear-program/"
  ],
  "maariv": [
   "1393456",
@@ -7784,7 +7788,8 @@
   "1404773",
   "1404774",
   "1404775",
-  "1404776"
+  "1404776",
+  "1404777"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -20043,7 +20048,8 @@
   "https://www.calcalist.co.il/local_news/article/rk2i7pbgme",
   "https://www.calcalist.co.il/local_news/article/b1feutrgxx",
   "https://www.calcalist.co.il/local_news/article/b1xodabgxg",
-  "https://www.calcalist.co.il/world_news/article/bkckcphfxl"
+  "https://www.calcalist.co.il/world_news/article/bkckcphfxl",
+  "https://www.calcalist.co.il/local_news/article/r1d2y0bf7x"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -21746,7 +21752,8 @@
   "2027-01-02 02:51 השיגורים מאיראן: אותרו רסיסים בגוש דן - אין נפגעים, נגרם נזק קל",
   "2027-01-02 02:58 דיווח: ארה\"ב השתמשה ב\"אם כל הפצצות\" בתקיפה באיראן",
   "2027-01-02 03:07 לפיד: ישראל לא מעוניינת להרחיב את העימות לזירות נוספות - אבל נגיב בחריפות לכל פרובוקציה",
-  "2027-01-02 03:16 ישראל ניסתה להתנקש בחייו של מוג'תבא חמינאי במשהד במכת הפתיחה"
+  "2027-01-02 03:16 ישראל ניסתה להתנקש בחייו של מוג'תבא חמינאי במשהד במכת הפתיחה",
+  "2027-01-02 03:29 דיווח: ארצות הברית תקפה את הר המכוש באיראן"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -32123,7 +32130,10 @@
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/saudi-arabia-urges-de-escalation",
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/renewed-strikes-follow-a-rushed-entry-into-war",
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran",
-  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-incoming-chair-of-the-senate-armed-forces-committee-criticizes-the-strikes"
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-incoming-chair-of-the-senate-armed-forces-committee-criticizes-the-strikes",
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jordan-says-it-is-facing-a-missile-attack",
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/reports-of-deaths-and-injuries-begin-to-surface-in-iranian-media",
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/democrats-threaten-to-withhold-funding-over-war"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -32521,7 +32531,8 @@
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/strikes-target-iranian-province-with-nuclear-and-missile-sites-kOty8P7O9LzrIwKkorlw",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-central-command-declares-major-combat-operations-against-iran-8CLOy2O5zOKERo4JIHVn",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-warns-citizens-not-to-travel-to-gulf-countries-z5oAFsOlNOQU5uaVImN7",
-  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/democrats-vow-action-to-rein-in-trump-after-iran-strike-Fu2Q2CCCNoOVMEVYi4Ku"
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/democrats-vow-action-to-rein-in-trump-after-iran-strike-Fu2Q2CCCNoOVMEVYi4Ku",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/map-of-explosions-in-iran-iQ0fngoQyKx1e5XRVvn6"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
