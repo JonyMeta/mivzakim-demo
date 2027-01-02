@@ -1,7 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/hka4h113kqg",
-  "https://www.ynet.co.il/news/article/s1f7twn1xe",
   "https://www.ynet.co.il/news/article/rjwp11g2kml",
   "https://www.ynet.co.il/news/article/ry6uqghjxx",
   "https://www.ynet.co.il/news/article/h1o6uf3k7x",
@@ -2999,7 +2997,9 @@
   "https://www.ynet.co.il/news/article/sjk00pu8mqg",
   "https://www.ynet.co.il/news/article/rjzkriuzml",
   "https://www.ynet.co.il/news/article/syrvyvum7g",
-  "https://www.ynet.co.il/news/article/hytigpim7e"
+  "https://www.ynet.co.il/news/article/hytigpim7e",
+  "https://www.ynet.co.il/news/article/syhkzwlzme",
+  "https://www.ynet.co.il/news/article/hy5smv8gmx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5448,7 +5448,11 @@
   "https://www.timesofisrael.com/liveblog_entry/germanys-security-cabinet-holds-45-minute-meeting-on-iran-situation/",
   "https://www.timesofisrael.com/liveblog_entry/iran-says-its-isfahan-nuclear-complex-targeted-much-of-irans-stockpile-of-60-enriched-uranium-believed-buried-there/",
   "https://www.timesofisrael.com/liveblog_entry/idf-shin-bet-say-palestinian-planning-imminent-terror-attack-arrested-in-west-bank/",
-  "https://www.timesofisrael.com/liveblog_entry/liberman-says-israel-has-much-work-to-do-in-iran-despite-initial-achievements/"
+  "https://www.timesofisrael.com/liveblog_entry/liberman-says-israel-has-much-work-to-do-in-iran-despite-initial-achievements/",
+  "https://www.timesofisrael.com/liveblog_entry/apparent-iranian-missile-debris-damages-residential-building-in-northern-west-bank/",
+  "https://www.timesofisrael.com/liveblog_entry/sirens-sound-across-central-israel-amid-fresh-iranian-ballistic-missile-attack/",
+  "https://www.timesofisrael.com/liveblog_entry/new-explosions-heard-near-kuwait-airport-after-alert/",
+  "https://www.timesofisrael.com/liveblog_entry/irans-health-ministry-says-us-israeli-strikes-killed-97-wounded-hundreds/"
  ],
  "maariv": [
   "1393456",
@@ -7982,7 +7986,8 @@
   "1404904",
   "1404908",
   "1404911",
-  "1404912"
+  "1404912",
+  "1404913"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -12431,7 +12436,8 @@
   "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/.premium/000001a2-d5ca-d295-a7ef-dfcb633c0000",
   "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/000001a2-d602-d295-a7ef-decb05160000",
   "https://www.haaretz.co.il/opinions/2027-01-02/ty-article-opinion/.premium/000001a2-d5f4-de77-a7e7-f7f5b9770000",
-  "https://www.haaretz.co.il/news/world/middle-east/2027-01-02/ty-article/.premium/000001a2-d5f7-d134-abb3-ffffe5340000"
+  "https://www.haaretz.co.il/news/world/middle-east/2027-01-02/ty-article/.premium/000001a2-d5f7-d134-abb3-ffffe5340000",
+  "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/.highlight/000001a2-d5f5-d304-a5e7-fdf778590000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/news/crime/article/22100169",
@@ -23545,7 +23551,8 @@
   "https://www.sadanews.ps/news/367008.html",
   "https://www.sadanews.ps/news/367012.html",
   "https://www.sadanews.ps/news/367016.html",
-  "https://www.sadanews.ps/news/367020.html"
+  "https://www.sadanews.ps/news/367020.html",
+  "https://www.sadanews.ps/news/367024.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -25927,7 +25934,9 @@
   "https://www.wattan.net/ar/news/505799.html",
   "https://www.wattan.net/ar/news/505800.html",
   "https://www.wattan.net/ar/news/505801.html",
-  "https://www.wattan.net/ar/news/505802.html"
+  "https://www.wattan.net/ar/news/505802.html",
+  "https://www.wattan.net/ar/news/505803.html",
+  "https://www.wattan.net/ar/news/505804.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/531060",
