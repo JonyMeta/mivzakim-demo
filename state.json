@@ -1,7 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/r1kwzfsyme",
-  "https://www.ynet.co.il/news/article/ryd8xmsjxl",
   "https://www.ynet.co.il/news/article/ry1hhzo1qg",
   "https://www.ynet.co.il/news/article/bkfbrmikql",
   "https://www.ynet.co.il/news/article/b1r6wfijmx",
@@ -2999,7 +2997,9 @@
   "https://www.ynet.co.il/news/article/bjewkgumqx",
   "https://www.ynet.co.il/news/article/rjpvfg8gqx",
   "https://www.ynet.co.il/news/article/rjv85f8gqe",
-  "https://www.ynet.co.il/news/article/byriqgizmx"
+  "https://www.ynet.co.il/news/article/byriqgizmx",
+  "https://www.ynet.co.il/news/article/skj91qim7g",
+  "https://www.ynet.co.il/news/article/byfae7izxg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -12321,12 +12321,10 @@
   "https://www.haaretz.co.il/sport/nba/2027-01-02/ty-article/000001a2-d47d-d295-a7ef-defd1d000000",
   "https://www.haaretz.co.il/gallery/2027-01-02/ty-article/.premium/000001a2-d44c-dd6f-a7ae-f76ff9c40000",
   "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article-live/000001a2-d4f9-de77-a7e7-f6f9328d0000",
-  "https://www.haaretz.co.il/gallery/art/2027-01-02/ty-article/000001a2-d51d-d27a-aff3-f51fd5ea0000"
+  "https://www.haaretz.co.il/gallery/art/2027-01-02/ty-article/000001a2-d51d-d27a-aff3-f51fd5ea0000",
+  "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/000001a2-d51e-d304-a5e7-fdfff3be0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/localy/article/22099552",
-  "https://www.israelhayom.co.il/opinions/article/22099616",
-  "https://www.israelhayom.co.il/opinions/article/22099635",
   "https://www.israelhayom.co.il/opinions/article/22099680",
   "https://www.israelhayom.co.il/news/politics/article/22099689",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22099726",
@@ -15323,7 +15321,10 @@
   "https://www.israelhayom.co.il/news/education/article/22193012",
   "https://www.israelhayom.co.il/forreal/global/article/22193071",
   "https://www.israelhayom.co.il/forreal/localy/article/22193101",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22193086"
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22193086",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22193255",
+  "https://www.israelhayom.co.il/health/article/22193274",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22182615"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -32093,7 +32094,8 @@
   "https://www.iranintl.com/en/202701029854",
   "https://www.iranintl.com/en/202701029819",
   "https://www.iranintl.com/en/202701026769",
-  "https://www.iranintl.com/en/202701025928"
+  "https://www.iranintl.com/en/202701025928",
+  "https://www.iranintl.com/en/202701027759"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -32833,5 +32835,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
