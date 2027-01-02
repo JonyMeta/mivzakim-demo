@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/bj00le65yme",
   "https://www.ynet.co.il/news/article/h1vagaqyxe",
   "https://www.ynet.co.il/news/article/b1t9xt9j7l",
   "https://www.ynet.co.il/news/article/r1rqiaq1ql",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/rknxsxufmg",
   "https://www.ynet.co.il/news/article/bkryulumqg",
   "https://www.ynet.co.il/news/article/ryrqwelm7e",
-  "https://www.ynet.co.il/news/article/bykwkglgxg"
+  "https://www.ynet.co.il/news/article/bykwkglgxg",
+  "https://www.ynet.co.il/news/article/bkqzcligqe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7832,7 +7832,8 @@
   "1404797",
   "1404798",
   "1404800",
-  "1404801"
+  "1404801",
+  "1404802"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -31989,7 +31990,8 @@
   "https://www.iranintl.com/en/202701011985",
   "https://www.iranintl.com/en/202701018553",
   "https://www.iranintl.com/en/202701013113",
-  "https://www.iranintl.com/en/202701029854"
+  "https://www.iranintl.com/en/202701029854",
+  "https://www.iranintl.com/en/202701029819"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -32203,7 +32205,10 @@
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
   "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html",
   "https://www.nytimes.com/2027/01/01/world/middleeast/congressional-democrats-vow-to-curb-trumps-use-of-military-force.html",
-  "https://www.nytimes.com/2027/01/01/world/middleeast/trump-in-interview-says-he-wants-victory-over-iran-not-a-deal.html"
+  "https://www.nytimes.com/2027/01/01/world/middleeast/trump-in-interview-says-he-wants-victory-over-iran-not-a-deal.html",
+  "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html",
+  "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html",
+  "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
