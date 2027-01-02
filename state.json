@@ -5383,7 +5383,8 @@
   "https://www.timesofisrael.com/liveblog_entry/un-watchdog-iaea-seeks-nuclear-safety-information-from-iran/",
   "https://www.timesofisrael.com/liveblog_entry/us-israeli-strikes-kill-13-injure-20-in-southern-iran-state-media-reports/",
   "https://www.timesofisrael.com/liveblog_entry/golan-holds-situational-assessment-with-security-rescue-agencies-amid-renewed-iran-fighting/",
-  "https://www.timesofisrael.com/liveblog_entry/us-intelligence-chiefs-say-iran-accelerating-chemical-weapons-development/"
+  "https://www.timesofisrael.com/liveblog_entry/us-intelligence-chiefs-say-iran-accelerating-chemical-weapons-development/",
+  "https://www.timesofisrael.com/liveblog_entry/abu-dhabi-reports-one-person-hurt-by-falling-debris-on-building/"
  ],
  "maariv": [
   "1393456",
@@ -20147,7 +20148,8 @@
   "https://www.calcalist.co.il/local_news/article/b1feutrgxx",
   "https://www.calcalist.co.il/local_news/article/b1xodabgxg",
   "https://www.calcalist.co.il/world_news/article/bkckcphfxl",
-  "https://www.calcalist.co.il/local_news/article/r1d2y0bf7x"
+  "https://www.calcalist.co.il/local_news/article/r1d2y0bf7x",
+  "https://www.calcalist.co.il/world_news/article/byx8kmumxe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -23365,7 +23367,14 @@
   "https://www.sadanews.ps/news/366930.html",
   "https://www.sadanews.ps/news/366934.html",
   "https://www.sadanews.ps/news/366938.html",
-  "https://www.sadanews.ps/news/366942.html"
+  "https://www.sadanews.ps/news/366942.html",
+  "https://www.sadanews.ps/news/366946.html",
+  "https://www.sadanews.ps/news/366950.html",
+  "https://www.sadanews.ps/news/366954.html",
+  "https://www.sadanews.ps/news/366958.html",
+  "https://www.sadanews.ps/news/366963.html",
+  "https://www.sadanews.ps/news/366962.html",
+  "https://www.sadanews.ps/news/366970.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -25720,7 +25729,8 @@
   "https://www.wattan.net/ar/news/505771.html",
   "https://www.wattan.net/ar/news/505772.html",
   "https://www.wattan.net/ar/news/505773.html",
-  "https://www.wattan.net/ar/news/505774.html"
+  "https://www.wattan.net/ar/news/505774.html",
+  "https://www.wattan.net/ar/news/505775.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/530946",
@@ -28725,8 +28735,6 @@
   "https://alquds.com/ar/posts/535463"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797416041",
-  "https://www.aljazeera.net/?t=1797256051",
   "https://www.aljazeera.net/?t=1797432214",
   "https://www.aljazeera.net/?t=1797418583",
   "https://www.aljazeera.net/?t=1797432723",
@@ -31724,7 +31732,9 @@
   "https://www.aljazeera.net/?t=1798868173",
   "https://www.aljazeera.net/?t=1798353125",
   "https://www.aljazeera.net/?t=1798725219",
-  "https://www.aljazeera.net/?t=1798863227"
+  "https://www.aljazeera.net/?t=1798863227",
+  "https://www.aljazeera.net/?t=1798868601",
+  "https://www.aljazeera.net/?t=1798870789"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -32341,7 +32351,8 @@
   "https://www.axios.com/2027/01/02/us-iran-strikes-moab-c130",
   "https://www.axios.com/2027/01/02/trump-iran-strikes-gulf-allies-retaliation",
   "https://www.axios.com/2027/01/02/us-iran-island-moab-c130",
-  "https://www.axios.com/2027/01/02/house-democrats-2027-congress-legislative-agenda"
+  "https://www.axios.com/2027/01/02/house-democrats-2027-congress-legislative-agenda",
+  "https://www.axios.com/2027/01/02/trump-eisenkot-decision-strike-iran-war"
  ],
  "cnn": [
   "https://www.cnn.com/2026/11/30/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk",
