@@ -5401,7 +5401,9 @@
   "https://www.timesofisrael.com/liveblog_entry/us-embassy-in-riyadh-hit-by-drones-sources-say/",
   "https://www.timesofisrael.com/liveblog_entry/un-watchdog-iaea-says-iran-confirms-attacks-on-fordo-nuclear-facility-no-radiation-reported/",
   "https://www.timesofisrael.com/liveblog_entry/rocket-sirens-sound-in-gaza-border-community-of-nahal-oz/",
-  "https://www.timesofisrael.com/liveblog_entry/idf-says-siren-in-nahal-oz-was-false-alarm/"
+  "https://www.timesofisrael.com/liveblog_entry/idf-says-siren-in-nahal-oz-was-false-alarm/",
+  "https://www.timesofisrael.com/liveblog_entry/iran-claims-it-arrested-members-of-armed-cells-affiliated-with-us-and-israel/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-confirms-it-targeted-khamenei-in-overnight-strike-fate-remains-unclear/"
  ],
  "maariv": [
   "1393456",
@@ -20196,7 +20198,8 @@
   "https://www.calcalist.co.il/world_news/article/byx8kmumxe",
   "https://www.calcalist.co.il/world_news/article/bklxbqizxx",
   "https://www.calcalist.co.il/local_news/article/rjui00x8m7l",
-  "https://www.calcalist.co.il/local_news/article/sjnt3mlzxe"
+  "https://www.calcalist.co.il/local_news/article/sjnt3mlzxe",
+  "https://www.calcalist.co.il/world_news/article/rjrbg4lgqx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -21921,7 +21924,8 @@
   "2027-01-02 09:29 מד\"א: גבר כבן 70 נכווה ונפצע בינוני במזרח ירושלים, ככל הנראה כתוצאה מרסיסים",
   "2027-01-02 09:29 מד\"א: גבר בן 64 נכווה ונפצע קשה במזרח ירושלים, ככל הנראה כתוצאה משברי יירוט",
   "2027-01-02 09:52 נשיא לבנון עאון: \"לא לפתוח חזיתות שאינן משרתות את האינטרסים של המדינה\"",
-  "2027-01-02 10:29 דובר צה״ל מאשר: ישראל תקפה את המנהיג העליון של איראן מוג׳תבא חמינאי"
+  "2027-01-02 10:29 דובר צה״ל מאשר: ישראל תקפה את המנהיג העליון של איראן מוג׳תבא חמינאי",
+  "2027-01-02 10:32 דובר צה״ל במענה לשאלת כאן חדשות: נערכנו למלחמה רב-זירתית, עיבינו את ההגנה בצפון"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -25804,7 +25808,6 @@
   "https://www.wattan.net/ar/news/505789.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530969",
   "https://alquds.com/ar/posts/530970",
   "https://alquds.com/ar/posts/530984",
   "https://alquds.com/ar/posts/530985",
@@ -28803,7 +28806,8 @@
   "https://alquds.com/ar/posts/535487",
   "https://alquds.com/ar/posts/535488",
   "https://alquds.com/ar/posts/535489",
-  "https://alquds.com/ar/posts/535490"
+  "https://alquds.com/ar/posts/535490",
+  "https://alquds.com/ar/posts/535491"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797417870",
@@ -32157,7 +32161,8 @@
   "https://www.iranintl.com/en/202701026769",
   "https://www.iranintl.com/en/202701025928",
   "https://www.iranintl.com/en/202701027759",
-  "https://www.iranintl.com/en/202701026091"
+  "https://www.iranintl.com/en/202701026091",
+  "https://www.iranintl.com/en/202701026539"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
