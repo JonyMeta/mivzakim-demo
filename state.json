@@ -5405,7 +5405,8 @@
   "https://www.timesofisrael.com/liveblog_entry/iran-claims-it-arrested-members-of-armed-cells-affiliated-with-us-and-israel/",
   "https://www.timesofisrael.com/liveblog_entry/idf-confirms-it-targeted-khamenei-in-overnight-strike-fate-remains-unclear/",
   "https://www.timesofisrael.com/liveblog_entry/in-unusual-move-cabinet-to-hold-weekly-meeting-on-saturday-focusing-on-iran-war/",
-  "https://www.timesofisrael.com/liveblog_entry/british-airways-cancels-flights-to-several-middle-eastern-cities/"
+  "https://www.timesofisrael.com/liveblog_entry/british-airways-cancels-flights-to-several-middle-eastern-cities/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-says-it-targeted-iranian-chemical-weapons-experts-no-immediate-threat-to-israel/"
  ],
  "maariv": [
   "1393456",
@@ -20203,9 +20204,10 @@
   "https://www.calcalist.co.il/local_news/article/rjui00x8m7l",
   "https://www.calcalist.co.il/local_news/article/sjnt3mlzxe",
   "https://www.calcalist.co.il/world_news/article/rjrbg4lgqx",
-  "https://www.calcalist.co.il/world_news/article/bkaqm48gxe"
+  "https://www.calcalist.co.il/world_news/article/bkaqm48gxe",
+  "https://www.calcalist.co.il/world_news/article/ry00gs4ifml"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -25812,7 +25814,6 @@
   "https://www.wattan.net/ar/news/505789.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530984",
   "https://alquds.com/ar/posts/530985",
   "https://alquds.com/ar/posts/530986",
   "https://alquds.com/ar/posts/530987",
@@ -28811,10 +28812,10 @@
   "https://alquds.com/ar/posts/535489",
   "https://alquds.com/ar/posts/535490",
   "https://alquds.com/ar/posts/535491",
-  "https://alquds.com/ar/posts/535493"
+  "https://alquds.com/ar/posts/535493",
+  "https://alquds.com/ar/posts/535494"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797417870",
   "https://www.aljazeera.net/?t=1797435648",
   "https://www.aljazeera.net/?t=1797432145",
   "https://www.aljazeera.net/?t=1797427420",
@@ -31813,7 +31814,8 @@
   "https://www.aljazeera.net/?t=1798355017",
   "https://www.aljazeera.net/?t=1798725479",
   "https://www.aljazeera.net/?t=1798874535",
-  "https://www.aljazeera.net/?t=1798788151"
+  "https://www.aljazeera.net/?t=1798788151",
+  "https://www.aljazeera.net/?t=1798824117"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
