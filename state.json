@@ -17981,7 +17981,8 @@
   "1001569998",
   "1001570000",
   "1001570001",
-  "1001570003"
+  "1001570003",
+  "1001570002"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -25850,8 +25851,6 @@
   "https://www.wattan.net/ar/news/505794.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530992",
-  "https://alquds.com/ar/posts/530993",
   "https://alquds.com/ar/posts/530994",
   "https://alquds.com/ar/posts/530995",
   "https://alquds.com/ar/posts/530997",
@@ -28849,7 +28848,9 @@
   "https://alquds.com/ar/posts/535501",
   "https://alquds.com/ar/posts/535502",
   "https://alquds.com/ar/posts/535503",
-  "https://alquds.com/ar/posts/535504"
+  "https://alquds.com/ar/posts/535504",
+  "https://alquds.com/ar/posts/535505",
+  "https://alquds.com/ar/posts/535508"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797433433",
@@ -32962,5 +32963,9 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1,
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
