@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/skj6lzoyqx",
   "https://www.ynet.co.il/news/article/r1kwzfsyme",
   "https://www.ynet.co.il/news/article/ryd8xmsjxl",
   "https://www.ynet.co.il/news/article/ry1hhzo1qg",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/h1jsoglgme",
   "https://www.ynet.co.il/news/article/bjewkgumqx",
   "https://www.ynet.co.il/news/article/rjpvfg8gqx",
-  "https://www.ynet.co.il/news/article/rjv85f8gqe"
+  "https://www.ynet.co.il/news/article/rjv85f8gqe",
+  "https://www.ynet.co.il/news/article/byriqgizmx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7881,7 +7881,8 @@
   "1404829",
   "1404831",
   "1404835",
-  "1404836"
+  "1404836",
+  "1404837"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -20157,7 +20158,7 @@
   "https://www.calcalist.co.il/local_news/article/r1d2y0bf7x",
   "https://www.calcalist.co.il/world_news/article/byx8kmumxe"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -25737,10 +25738,10 @@
   "https://www.wattan.net/ar/news/505772.html",
   "https://www.wattan.net/ar/news/505773.html",
   "https://www.wattan.net/ar/news/505774.html",
-  "https://www.wattan.net/ar/news/505775.html"
+  "https://www.wattan.net/ar/news/505775.html",
+  "https://www.wattan.net/ar/news/505776.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530948",
   "https://alquds.com/ar/posts/530951",
   "https://alquds.com/ar/posts/530952",
   "https://alquds.com/ar/posts/530953",
@@ -28739,10 +28740,10 @@
   "https://alquds.com/ar/posts/535460",
   "https://alquds.com/ar/posts/535463",
   "https://alquds.com/ar/posts/535468",
-  "https://alquds.com/ar/posts/535469"
+  "https://alquds.com/ar/posts/535469",
+  "https://alquds.com/ar/posts/535470"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797432214",
   "https://www.aljazeera.net/?t=1797418583",
   "https://www.aljazeera.net/?t=1797432723",
   "https://www.aljazeera.net/?t=1797426296",
@@ -31741,7 +31742,8 @@
   "https://www.aljazeera.net/?t=1798725219",
   "https://www.aljazeera.net/?t=1798863227",
   "https://www.aljazeera.net/?t=1798868601",
-  "https://www.aljazeera.net/?t=1798870789"
+  "https://www.aljazeera.net/?t=1798870789",
+  "https://www.aljazeera.net/?t=1798871082"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -32831,7 +32833,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
