@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/hyz7ninjmg",
   "https://www.ynet.co.il/news/article/bjnvoi2kxg",
   "https://www.ynet.co.il/news/article/BycXmw21Xg",
   "https://www.ynet.co.il/news/article/rjtnxw2kml",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/hjtebkugxx",
   "https://www.ynet.co.il/news/article/skw1hf8zxg",
   "https://www.ynet.co.il/news/article/rjqciyizxe",
-  "https://www.ynet.co.il/news/article/hy77tkum7l"
+  "https://www.ynet.co.il/news/article/hy77tkum7l",
+  "https://www.ynet.co.il/news/article/ry6mqk8mxe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -8040,7 +8040,8 @@
   "1404952",
   "1404954",
   "1404958",
-  "1404965"
+  "1404965",
+  "1404968"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -12498,8 +12499,6 @@
   "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/.premium/000001a2-d669-d295-a7ef-dee97e420000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/tech/tech-news/article/22100606",
-  "https://www.israelhayom.co.il/culture/tv/article/22100509",
   "https://www.israelhayom.co.il/news/local/article/22100745",
   "https://www.israelhayom.co.il/maariv-lanoar/test-yourself/article/22100894",
   "https://www.israelhayom.co.il/culture/tv/article/22100924",
@@ -15497,7 +15496,9 @@
   "https://www.israelhayom.co.il/business/article/22194875",
   "https://www.israelhayom.co.il/tech/tech-news/article/22194890",
   "https://www.israelhayom.co.il/news/crime/article/22195010",
-  "https://www.israelhayom.co.il/news/defense/article/22195056"
+  "https://www.israelhayom.co.il/news/defense/article/22195056",
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22195006",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22195119"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -29042,10 +29043,6 @@
   "https://alquds.com/ar/posts/535618"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?p=10267768",
-  "https://www.aljazeera.net/?t=1797441047",
-  "https://www.aljazeera.net/?t=1797441215",
-  "https://www.aljazeera.net/?t=1797441892",
   "https://www.aljazeera.net/?p=10267804",
   "https://www.aljazeera.net/?t=1797442696",
   "https://www.aljazeera.net/?t=1797450886",
@@ -32041,7 +32038,11 @@
   "https://www.aljazeera.net/?t=1798895462",
   "https://www.aljazeera.net/?t=1798711024",
   "https://www.aljazeera.net/?t=1798892744",
-  "https://www.aljazeera.net/?t=1798895965"
+  "https://www.aljazeera.net/?t=1798895965",
+  "https://www.aljazeera.net/?t=1798898593",
+  "https://www.aljazeera.net/?t=1798893620",
+  "https://www.aljazeera.net/?t=1798884965",
+  "https://www.aljazeera.net/?t=1798878050"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -33132,7 +33133,8 @@
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/traffic-in-strait-of-hormuz-grinds-to-a-halt-snnDyndTivVe7UXoktH7",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/watch-why-the-u-s-and-israel-are-reigniting-war-with-iran-HmB7LXvQO9F5t8TE0Bc1",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/lebanon-s-hezbollah-condemns-attacks-on-iran-but-stops-short-of-threatening-action-VU7y0LDoO6zhFLt0S9c9",
-  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/oil-futures-surge-towards-100-a-barrel-on-crypto-exchange-hyperliquid-R9JcPOgraYGgbCv6kPNr"
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/oil-futures-surge-towards-100-a-barrel-on-crypto-exchange-hyperliquid-R9JcPOgraYGgbCv6kPNr",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/trump-says-strikes-dwarfed-last-year-s-attacks-on-iran-Pf210JUdlLqKgC7vEYEC"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
