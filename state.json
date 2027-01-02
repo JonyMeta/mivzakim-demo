@@ -1,8 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/s1t7hxskme",
-  "https://www.ynet.co.il/news/article/rjb3ugsk7e",
-  "https://www.ynet.co.il/news/article/rjwbjgsyqe",
   "https://www.ynet.co.il/news/article/r1pt2gjyme",
   "https://www.ynet.co.il/news/article/hyv0cxjjql",
   "https://www.ynet.co.il/news/article/rjgy0xsj7x",
@@ -2999,7 +2996,10 @@
   "https://www.ynet.co.il/news/article/skxwkwufme",
   "https://www.ynet.co.il/news/article/skrrawlmmg",
   "https://www.ynet.co.il/news/article/bjxvyfugmg",
-  "https://www.ynet.co.il/news/article/sybk1muz7e"
+  "https://www.ynet.co.il/news/article/sybk1muz7e",
+  "https://www.ynet.co.il/news/article/ry2dlm8gxg",
+  "https://www.ynet.co.il/news/article/by7irzimqg",
+  "https://www.ynet.co.il/news/article/h1llbglgxx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7861,7 +7861,9 @@
   "1404820",
   "1404821",
   "1404822",
-  "1404823"
+  "1404823",
+  "1404824",
+  "1404825"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -12301,8 +12303,6 @@
   "https://www.haaretz.co.il/gallery/2027-01-02/ty-article/.premium/000001a2-d44c-dd6f-a7ae-f76ff9c40000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/offside/article/22099459",
-  "https://www.israelhayom.co.il/opinions/article/22099534",
   "https://www.israelhayom.co.il/forreal/localy/article/22099552",
   "https://www.israelhayom.co.il/opinions/article/22099616",
   "https://www.israelhayom.co.il/opinions/article/22099635",
@@ -15300,7 +15300,9 @@
   "https://www.israelhayom.co.il/health/article/22192900",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22192969",
   "https://www.israelhayom.co.il/news/education/article/22193012",
-  "https://www.israelhayom.co.il/forreal/global/article/22193071"
+  "https://www.israelhayom.co.il/forreal/global/article/22193071",
+  "https://www.israelhayom.co.il/forreal/localy/article/22193101",
+  "https://www.israelhayom.co.il/news/world-news/europe/article/22193086"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -23339,7 +23341,8 @@
   "https://www.sadanews.ps/news/366896.html",
   "https://www.sadanews.ps/news/366906.html",
   "https://www.sadanews.ps/news/366910.html",
-  "https://www.sadanews.ps/news/366914.html"
+  "https://www.sadanews.ps/news/366914.html",
+  "https://www.sadanews.ps/news/366918.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
