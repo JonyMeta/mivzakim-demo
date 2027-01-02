@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/rjsuug2jxx",
   "https://www.ynet.co.il/news/article/rjz6og217g",
   "https://www.ynet.co.il/news/article/h1dpienkqx",
   "https://www.ynet.co.il/news/article/h1xtrx2jqe",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/hjh00nrlzxx",
   "https://www.ynet.co.il/news/article/bycyyiifxx",
   "https://www.ynet.co.il/news/article/bjawxlufqg",
-  "https://www.ynet.co.il/news/article/by9zwilz7x"
+  "https://www.ynet.co.il/news/article/by9zwilz7x",
+  "https://www.ynet.co.il/news/article/sk00azuum7l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5430,7 +5430,8 @@
   "https://www.timesofisrael.com/liveblog_entry/report-netanyahu-was-briefed-on-iran-offensive-hours-before-launch-at-eisenkots-request/",
   "https://www.timesofisrael.com/liveblog_entry/uae-condemns-unprovoked-iranian-aggression-after-missile-debris-kills-one/",
   "https://www.timesofisrael.com/liveblog_entry/irgc-threatens-years-of-trade-disruption-as-war-resumes/",
-  "https://www.timesofisrael.com/liveblog_entry/iraqi-tv-channel-says-cameraman-killed-in-attack-on-karbala/"
+  "https://www.timesofisrael.com/liveblog_entry/iraqi-tv-channel-says-cameraman-killed-in-attack-on-karbala/",
+  "https://www.timesofisrael.com/liveblog_entry/police-respond-to-impact-site-in-tel-aviv-residential-building-lightly-damaged-no-reported-injuries/"
  ],
  "maariv": [
   "1393456",
@@ -12404,7 +12405,6 @@
   "https://www.haaretz.co.il/news/world/middle-east/2027-01-02/ty-article/.highlight/000001a2-d5ac-d79d-a9ab-f7acf7c30004"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/forreal/global/article/22099945",
   "https://www.israelhayom.co.il/food/recipes/article/21821925",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22099973",
   "https://www.israelhayom.co.il/news/world-news/other/article/22099976",
@@ -15403,7 +15403,8 @@
   "https://www.israelhayom.co.il/culture/internet-culture/article/22193934",
   "https://www.israelhayom.co.il/culture/music/article/22193832",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22193994",
-  "https://www.israelhayom.co.il/news/world-news/other/article/22193857"
+  "https://www.israelhayom.co.il/news/world-news/other/article/22193857",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22193920"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -25881,10 +25882,6 @@
   "https://www.wattan.net/ar/news/505796.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/531005",
-  "https://alquds.com/ar/posts/531006",
-  "https://alquds.com/ar/posts/531007",
-  "https://alquds.com/ar/posts/531008",
   "https://alquds.com/ar/posts/531009",
   "https://alquds.com/ar/posts/531011",
   "https://alquds.com/ar/posts/531012",
@@ -28880,7 +28877,11 @@
   "https://alquds.com/ar/posts/535517",
   "https://alquds.com/ar/posts/535518",
   "https://alquds.com/ar/posts/535523",
-  "https://alquds.com/ar/posts/535524"
+  "https://alquds.com/ar/posts/535524",
+  "https://alquds.com/ar/posts/535527",
+  "https://alquds.com/ar/posts/535528",
+  "https://alquds.com/ar/posts/535529",
+  "https://alquds.com/ar/posts/535530"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796827286",
@@ -32236,7 +32237,8 @@
   "https://www.iranintl.com/en/202701027759",
   "https://www.iranintl.com/en/202701026091",
   "https://www.iranintl.com/en/202701026539",
-  "https://www.iranintl.com/en/202701025167"
+  "https://www.iranintl.com/en/202701025167",
+  "https://www.iranintl.com/en/202701025301"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
