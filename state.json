@@ -1,7 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/ByI449Ky7l",
-  "https://www.ynet.co.il/news/article/h1xtn9ykmx",
   "https://www.ynet.co.il/news/article/syfrbqt1xx",
   "https://www.ynet.co.il/news/article/bk3er9fyxg",
   "https://www.ynet.co.il/news/article/sjriucy1mx",
@@ -2999,7 +2997,9 @@
   "https://www.ynet.co.il/news/article/rjbalnbgme",
   "https://www.ynet.co.il/news/article/syqdq2bg7l",
   "https://www.ynet.co.il/news/article/rygkyhbz7l",
-  "https://www.ynet.co.il/news/article/r10jn3rmmx"
+  "https://www.ynet.co.il/news/article/r10jn3rmmx",
+  "https://www.ynet.co.il/news/article/r100c6nsmxe",
+  "https://www.ynet.co.il/news/article/rkcsr3bgql"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -12191,9 +12191,6 @@
   "https://www.haaretz.co.il/news/dailynews/2027-01-02/ty-article-live/000001a2-d35f-d607-a7ff-fb5f9aaf0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22098937",
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22098889",
-  "https://www.israelhayom.co.il/forreal/localy/article/22098674",
   "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22099094",
   "https://www.israelhayom.co.il/food/recipes/article/22099050",
   "https://www.israelhayom.co.il/news/politics/article/22099162",
@@ -15190,7 +15187,10 @@
   "https://www.israelhayom.co.il/news/crime/article/22192040",
   "https://www.israelhayom.co.il/travel/israelisabroad/article/22192062",
   "https://www.israelhayom.co.il/tech/tech-news/article/22192056",
-  "https://www.israelhayom.co.il/news/defense/article/22190764"
+  "https://www.israelhayom.co.il/news/defense/article/22190764",
+  "https://www.israelhayom.co.il/news/defense/article/22192262",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22192264",
+  "https://www.israelhayom.co.il/travel/aviation/article/22192307"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17765,7 +17765,8 @@
   "1001569985",
   "1001569986",
   "1001569987",
-  "1001569988"
+  "1001569988",
+  "1001569989"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -32426,7 +32427,8 @@
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/israel-detects-missile-launch-from-iran-KWbuis4eFnBM8VH8UJ0d",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/tehran-residents-report-explosions-near-supreme-leader-s-compound-u4cQtHgmOnWfgUaXMX0B",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/renewed-strikes-threaten-oil-market-s-fragile-recovery-TA5i1XCBzLhAyKADEdU0",
-  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/israeli-military-declares-joint-campaign-with-u-s-in-iran-mQMQcukP02MzLzFaYBYO"
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/israeli-military-declares-joint-campaign-with-u-s-in-iran-mQMQcukP02MzLzFaYBYO",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/incoming-house-speaker-dems-will-look-to-end-iran-war-next-week-8OMjfVLqGQ8fFqLSikTF"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
@@ -32497,5 +32499,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
