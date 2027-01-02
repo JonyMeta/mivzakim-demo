@@ -1,7 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/bjkjc6qkme",
-  "https://www.ynet.co.il/news/article/b1ac3t9jqg",
   "https://www.ynet.co.il/news/article/rk53j0cjxl",
   "https://www.ynet.co.il/news/article/r1po11a5yml",
   "https://www.ynet.co.il/news/article/rj11cv05j7x",
@@ -2999,7 +2997,9 @@
   "https://www.ynet.co.il/news/article/skgjselzqe",
   "https://www.ynet.co.il/news/article/hj8q3eufqx",
   "https://www.ynet.co.il/news/article/sycv2lugxx",
-  "https://www.ynet.co.il/news/article/sysmpeig7g"
+  "https://www.ynet.co.il/news/article/sysmpeig7g",
+  "https://www.ynet.co.il/news/article/byb00ag8m7x",
+  "https://www.ynet.co.il/news/article/bkbqjbizmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5364,7 +5364,9 @@
   "https://www.timesofisrael.com/liveblog_entry/jordan-says-it-shot-down-seven-ballistic-missiles-fired-by-iran/",
   "https://www.timesofisrael.com/liveblog_entry/iranian-state-tv-says-4-killed-including-baby-girl-in-us-israeli-strikes-on-irans-bandar-abbas/",
   "https://www.timesofisrael.com/liveblog_entry/iran-calls-for-emergency-meeting-of-un-security-council-over-us-israeli-strikes/",
-  "https://www.timesofisrael.com/liveblog_entry/iran-launches-another-salvo-of-missiles-at-israel/"
+  "https://www.timesofisrael.com/liveblog_entry/iran-launches-another-salvo-of-missiles-at-israel/",
+  "https://www.timesofisrael.com/liveblog_entry/us-military-posts-footage-showing-aggressive-strikes-on-iran-this-morning/",
+  "https://www.timesofisrael.com/liveblog_entry/iranian-red-crescent-21-out-of-37-provinces-hit-in-us-israeli-strikes/"
  ],
  "maariv": [
   "1393456",
@@ -23298,7 +23300,8 @@
   "https://www.sadanews.ps/news/366844.html",
   "https://www.sadanews.ps/news/366848.html",
   "https://www.sadanews.ps/news/366859.html",
-  "https://www.sadanews.ps/news/366863.html"
+  "https://www.sadanews.ps/news/366863.html",
+  "https://www.sadanews.ps/news/366867.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -32729,7 +32732,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Sada News: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
