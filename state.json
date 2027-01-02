@@ -17764,7 +17764,8 @@
   "1001569918",
   "1001569985",
   "1001569986",
-  "1001569987"
+  "1001569987",
+  "1001569988"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -21697,7 +21698,9 @@
   "2027-01-02 01:13 דיווח: ישראל ניסתה לחסל את מוג'תבא חמינאי",
   "2027-01-02 01:14 פיקוד העורף: אין פעילות חינוכית, התקהלויות ופעילות במקומות העבודה עד ליום ראשון בערב",
   "2027-01-02 01:21 זוהו שיגורים מאיראן לעבר ישראל",
-  "2027-01-02 01:24 אזעקות הופעלו ברחבי הארץ"
+  "2027-01-02 01:24 אזעקות הופעלו ברחבי הארץ",
+  "2027-01-02 01:54 גורם צבאי בכיר: נערכנו לירי מידי מאיראן, מערכות ההגנה האווירית פרוסות - גם בגבול הצפון",
+  "2027-01-02 01:59 בכיר ישראלי: התקיפה סוכמה בפגישת איזנקוט וטראמפ במאר א-לאגו"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -32046,7 +32049,11 @@
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-closes-airspace-after-attacks",
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jeffries-promises-binding-legislation-to-end-us-attacks-on-iran",
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/two-top-senate-democrats-say-they-were-briefed-by-the-trump-administration",
-  "https://www.nytimes.com/2027/01/01/world/middleeast/trump-cites-irans-conduct-and-diplomatic-failures-in-announcing-the-new-strikes.html"
+  "https://www.nytimes.com/2027/01/01/world/middleeast/trump-cites-irans-conduct-and-diplomatic-failures-in-announcing-the-new-strikes.html",
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/video-shows-the-aftermath-of-blasts-in-mashhad",
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/us-targets-include-irans-nuclear-sites-and-military-facilities",
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles",
+  "https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -32092,7 +32099,8 @@
   "https://www.axios.com/2027/01/01/scoop-eisenkot-call-iran-strikes",
   "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
   "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel",
-  "https://www.axios.com/2027/01/01/trump-iran-war-new-strikes"
+  "https://www.axios.com/2027/01/01/trump-iran-war-new-strikes",
+  "https://www.axios.com/2027/01/01/trump-iran-strikes-congress-reaction-war-powers"
  ],
  "cnn": [
   "https://www.cnn.com/2026/11/30/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk",
@@ -32415,7 +32423,10 @@
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-halts-school-exams-puts-hospitals-on-standby-lN1B9I1qNfhOKrGLOVlM",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/israel-closes-airspace-tRdtj9N0IgJIKgodyFmp",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/israel-tried-to-kill-iran-s-supreme-leader-MG3Hdq3ty11JMX2inBQJ",
-  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/israel-detects-missile-launch-from-iran-KWbuis4eFnBM8VH8UJ0d"
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/israel-detects-missile-launch-from-iran-KWbuis4eFnBM8VH8UJ0d",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/tehran-residents-report-explosions-near-supreme-leader-s-compound-u4cQtHgmOnWfgUaXMX0B",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/renewed-strikes-threaten-oil-market-s-fragile-recovery-TA5i1XCBzLhAyKADEdU0",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/israeli-military-declares-joint-campaign-with-u-s-in-iran-mQMQcukP02MzLzFaYBYO"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
@@ -32486,7 +32497,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
