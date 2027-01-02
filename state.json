@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/rkdfdxnk7l",
   "https://www.ynet.co.il/news/article/r1q1d72k7l",
   "https://www.ynet.co.il/news/article/hkx6xeh1me",
   "https://www.ynet.co.il/news/article/sjssdxnyxx",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/hju09wumql",
   "https://www.ynet.co.il/news/article/hknj2plg7e",
   "https://www.ynet.co.il/news/article/hkvxtdifxg",
-  "https://www.ynet.co.il/news/article/bywftwimql"
+  "https://www.ynet.co.il/news/article/bywftwimql",
+  "https://www.ynet.co.il/news/article/sy3jpplg7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -8011,7 +8011,8 @@
   "1404929",
   "1404930",
   "1404931",
-  "1404932"
+  "1404932",
+  "1404934"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -12465,9 +12466,6 @@
   "https://www.haaretz.co.il/riddles/10questions/2027-01-02/ty-article/000001a2-d648-d295-a7ef-dec9cf950000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/other-sports/article/22100289",
-  "https://www.israelhayom.co.il/news/politics/article/22100314",
-  "https://www.israelhayom.co.il/news/politics/article/22100340",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22092643",
   "https://www.israelhayom.co.il/travel/travel-abroad/article/22100266",
   "https://www.israelhayom.co.il/culture/tv/article/22100320",
@@ -15464,7 +15462,10 @@
   "https://www.israelhayom.co.il/culture/internet-culture/article/22194335",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22194330",
   "https://www.israelhayom.co.il/business/article/22194432",
-  "https://www.israelhayom.co.il/lifestyle/the-british-family/article/22194418"
+  "https://www.israelhayom.co.il/lifestyle/the-british-family/article/22194418",
+  "https://www.israelhayom.co.il/news/local/article/22194459",
+  "https://www.israelhayom.co.il/news/defense/article/22194520",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22194535"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -25969,7 +25970,8 @@
   "https://www.wattan.net/ar/news/505803.html",
   "https://www.wattan.net/ar/news/505804.html",
   "https://www.wattan.net/ar/news/505806.html",
-  "https://www.wattan.net/ar/news/505807.html"
+  "https://www.wattan.net/ar/news/505807.html",
+  "https://www.wattan.net/ar/news/505808.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/531073",
@@ -33047,7 +33049,9 @@
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-spy-chiefs-say-iran-ramped-up-chemical-weapons-development-i5fi0F4nrIZ1IQzbeKOx",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/watch-why-the-u-s-and-israel-are-reigniting-war-with-iran-rOkgGQqgTTMx64EmYb0q",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-says-u-s-israeli-strikes-killed-97-wounded-389-2iMLVBx8BJDnaHVY24R6",
-  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/israel-suspends-gas-supplies-to-egypt-2jtVMkJxP21lxxqqOF5d"
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/israel-suspends-gas-supplies-to-egypt-2jtVMkJxP21lxxqqOF5d",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/how-the-strikes-have-affected-mideast-air-travel-5npHIHERe5EjZf78D6pQ",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-threatens-to-hit-regional-refineries-and-petrochemical-infrastructure-nbQlhX0l2bK8PnaehhFv"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
