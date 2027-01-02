@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/sjqoyc3j7g",
   "https://www.ynet.co.il/news/article/hyw21jn17e",
   "https://www.ynet.co.il/news/article/sjsd8i2yql",
   "https://www.ynet.co.il/news/article/hko4pjnyxg",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/b15qcc8z7l",
   "https://www.ynet.co.il/news/article/rjxf29umxl",
   "https://www.ynet.co.il/news/article/rjrch58mme",
-  "https://www.ynet.co.il/news/article/bynlrcuzml"
+  "https://www.ynet.co.il/news/article/bynlrcuzml",
+  "https://www.ynet.co.il/news/article/rj6bccizxx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5498,7 +5498,10 @@
   "https://www.timesofisrael.com/liveblog_entry/rubio-says-iran-strikes-necessary-because-islamic-republic-had-become-intolerable-risk-to-americans/",
   "https://www.timesofisrael.com/liveblog_entry/idf-says-it-has-mobilized-55500-reservists-amid-renewed-fighting-with-iran/",
   "https://www.timesofisrael.com/liveblog_entry/hegseth-lays-out-us-goals-for-iran-strikes-hit-irans-wmds-degrade-and-defund-irgc-prevent-it-from-threatening-us/",
-  "https://www.timesofisrael.com/liveblog_entry/shin-bet-warns-israelis-against-iranian-attempts-to-recruit-them-for-spying/"
+  "https://www.timesofisrael.com/liveblog_entry/shin-bet-warns-israelis-against-iranian-attempts-to-recruit-them-for-spying/",
+  "https://www.timesofisrael.com/liveblog_entry/netanyahu-offers-full-backing-for-government-says-iran-operation-is-result-of-his-planning-with-trump/",
+  "https://www.timesofisrael.com/liveblog_entry/israel-says-arrangements-to-be-changed-at-gaza-west-bank-crossings-amid-iran-fighting-aid-will-still-enter-strip/",
+  "https://www.timesofisrael.com/liveblog_entry/us-military-chief-first-wave-of-strikes-on-iran-attacked-their-ability-to-attack-back/"
  ],
  "maariv": [
   "1393456",
@@ -8071,7 +8074,8 @@
   "1404984",
   "1404987",
   "1404989",
-  "1404992"
+  "1404992",
+  "1405001"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -29103,7 +29107,6 @@
   "https://alquds.com/ar/posts/535637"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797455144",
   "https://www.aljazeera.net/?t=1797445284",
   "https://www.aljazeera.net/?t=1797445815",
   "https://www.aljazeera.net/?t=1797454735",
@@ -32102,7 +32105,8 @@
   "https://www.aljazeera.net/?t=1798897844",
   "https://www.aljazeera.net/?t=1798881977",
   "https://www.aljazeera.net/?t=1798899651",
-  "https://www.aljazeera.net/?t=1798897688"
+  "https://www.aljazeera.net/?t=1798897688",
+  "https://www.aljazeera.net/?t=1798900209"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -33226,7 +33230,8 @@
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-intel-chief-lists-six-reasons-for-iran-strikes-aZRf76Q94derLEkE74nB",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/waltz-confirms-iranian-attacks-on-u-s-embassies-w65ylVWJ12hpljevk0Pw",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/ratcliffe-and-clayton-to-go-to-the-hill-this-week-WPIWz9e0RXikyoArr06e",
-  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/waltz-cites-iran-threat-for-vance-absence-vmv1d867KlPx8SWV0BbN"
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/waltz-cites-iran-threat-for-vance-absence-vmv1d867KlPx8SWV0BbN",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/tanker-hit-by-unknown-projectile-near-saudi-arabian-port-city-1TjvW2zzmbjFu6P4KzwK"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
