@@ -1,7 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/h1xtrx2jqe",
-  "https://www.ynet.co.il/news/article/byq3bb3yqx",
   "https://www.ynet.co.il/news/article/b1aux112jqg",
   "https://www.ynet.co.il/news/article/hk0nvwnjmx",
   "https://www.ynet.co.il/news/article/bj5vhzn1me",
@@ -2999,7 +2997,9 @@
   "https://www.ynet.co.il/news/article/by9zwilz7x",
   "https://www.ynet.co.il/news/article/sk00azuum7l",
   "https://www.ynet.co.il/news/article/syg48l8mql",
-  "https://www.ynet.co.il/news/article/bytfpuigmg"
+  "https://www.ynet.co.il/news/article/bytfpuigmg",
+  "https://www.ynet.co.il/news/article/ryvsf8lg7g",
+  "https://www.ynet.co.il/news/article/rjpn5iif7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5436,7 +5436,9 @@
   "https://www.timesofisrael.com/liveblog_entry/eu-asks-all-parties-to-exercise-maximum-restraint-break-spiral-of-violence/",
   "https://www.timesofisrael.com/liveblog_entry/iran-revises-military-target-list-warns-neighbors-says-iranian-senior-official/",
   "https://www.timesofisrael.com/liveblog_entry/watch-idf-releases-footage-of-strike-on-ballistic-missile-launching-cell-in-western-iran/",
-  "https://www.timesofisrael.com/liveblog_entry/report-ben-gurion-airport-closed-until-tuesday-public-transit-to-partially-resume-tonight/"
+  "https://www.timesofisrael.com/liveblog_entry/report-ben-gurion-airport-closed-until-tuesday-public-transit-to-partially-resume-tonight/",
+  "https://www.timesofisrael.com/liveblog_entry/khamenei-irgc-chief-killed-in-overnight-airstrike-israeli-sources-say-iran-said-to-deny/",
+  "https://www.timesofisrael.com/liveblog_entry/kanye-wests-concert-in-abu-dhabi-will-not-take-place-amid-regional-escalation/"
  ],
  "maariv": [
   "1393456",
@@ -7964,7 +7966,10 @@
   "1404886",
   "1404889",
   "1404893",
-  "1404895"
+  "1404895",
+  "1404901",
+  "1404903",
+  "1404904"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -25896,11 +25901,11 @@
   "https://www.wattan.net/ar/news/505796.html",
   "https://www.wattan.net/ar/news/505797.html",
   "https://www.wattan.net/ar/news/505798.html",
-  "https://www.wattan.net/ar/news/505799.html"
+  "https://www.wattan.net/ar/news/505799.html",
+  "https://www.wattan.net/ar/news/505800.html",
+  "https://www.wattan.net/ar/news/505801.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/531046",
-  "https://alquds.com/ar/posts/531047",
   "https://alquds.com/ar/posts/531048",
   "https://alquds.com/ar/posts/531049",
   "https://alquds.com/ar/posts/531050",
@@ -28898,7 +28903,9 @@
   "https://alquds.com/ar/posts/535547",
   "https://alquds.com/ar/posts/535548",
   "https://alquds.com/ar/posts/535549",
-  "https://alquds.com/ar/posts/535550"
+  "https://alquds.com/ar/posts/535550",
+  "https://alquds.com/ar/posts/535553",
+  "https://alquds.com/ar/posts/535554"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797438105",
@@ -33022,7 +33029,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
