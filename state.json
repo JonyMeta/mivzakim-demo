@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/h1ou74iymx",
   "https://www.ynet.co.il/news/article/hjsx4nsj7g",
   "https://www.ynet.co.il/news/article/b1rarnskml",
   "https://www.ynet.co.il/news/article/b1qetnsyqg",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/rk5dvxig7x",
   "https://www.ynet.co.il/news/article/bjq0nxizqx",
   "https://www.ynet.co.il/news/article/s1wwrquz7e",
-  "https://www.ynet.co.il/news/article/bjybuximxl"
+  "https://www.ynet.co.il/news/article/bjybuximxl",
+  "https://www.ynet.co.il/news/article/b1tnlmuf7l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7893,7 +7893,8 @@
   "1404840",
   "1404841",
   "1404842",
-  "1404843"
+  "1404843",
+  "1404844"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -20169,7 +20170,8 @@
   "https://www.calcalist.co.il/local_news/article/b1xodabgxg",
   "https://www.calcalist.co.il/world_news/article/bkckcphfxl",
   "https://www.calcalist.co.il/local_news/article/r1d2y0bf7x",
-  "https://www.calcalist.co.il/world_news/article/byx8kmumxe"
+  "https://www.calcalist.co.il/world_news/article/byx8kmumxe",
+  "https://www.calcalist.co.il/world_news/article/bklxbqizxx"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -21890,7 +21892,8 @@
   "2027-01-02 07:14 משמרות המהפכה מאיימים: החל מהערב, כל מכלית נפט שתעבור באזורינו היא מטרה לגיטימית",
   "2027-01-02 08:14 הרמטכ\"ל ומפקד פיקוד מרכז האמריקני קיימו הערכת מצב: \"סיכמו את המשך הפעילות המשותפת\"",
   "2027-01-02 08:34 גורם ישראלי: מעריכים כי מוג׳תבא חמינאי חוסל",
-  "2027-01-02 08:48 טראמפ הסיר חיסיון ממידע מודיעיני: איראן תכננה להתנקש בי ובבכירים ופיתחה נשק כימי"
+  "2027-01-02 08:48 טראמפ הסיר חיסיון ממידע מודיעיני: איראן תכננה להתנקש בי ובבכירים ופיתחה נשק כימי",
+  "2027-01-02 09:29 מד\"א: גבר כבן 70 נכווה ונפצע בינוני במזרח ירושלים, ככל הנראה כתוצאה מרסיסים"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -25758,8 +25761,6 @@
   "https://www.wattan.net/ar/news/505779.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530953",
-  "https://alquds.com/ar/community/5487",
   "https://alquds.com/ar/posts/530957",
   "https://alquds.com/ar/posts/530958",
   "https://alquds.com/ar/posts/530959",
@@ -28757,7 +28758,9 @@
   "https://alquds.com/ar/posts/535469",
   "https://alquds.com/ar/posts/535470",
   "https://alquds.com/ar/posts/535473",
-  "https://alquds.com/ar/posts/535474"
+  "https://alquds.com/ar/posts/535474",
+  "https://alquds.com/ar/community/5798",
+  "https://alquds.com/ar/posts/535475"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797426296",
@@ -32783,7 +32786,8 @@
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-threatens-mideast-oil-terminals-CwfkhyMJk99CujMQryd7",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/oman-comes-under-attack-NEuqGnktxZkNfiGxYGoW",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/jordan-downs-iranian-ballistic-missiles-lneSSUzFymswn4fNhBk1",
-  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/white-house-says-iran-has-stepped-up-plots-against-trump-administration-officials-XfGwYboHfhnLPqQVSv7g"
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/white-house-says-iran-has-stepped-up-plots-against-trump-administration-officials-XfGwYboHfhnLPqQVSv7g",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iraq-closes-airspace-as-flight-disruptions-spread-9hbbxcCR3F9BLRP5GylT"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
@@ -32854,7 +32858,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
