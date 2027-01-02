@@ -1,7 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/rjbabgojxg",
-  "https://www.ynet.co.il/news/article/rk9o7gsyme",
   "https://www.ynet.co.il/news/article/s1t7hxskme",
   "https://www.ynet.co.il/news/article/rjb3ugsk7e",
   "https://www.ynet.co.il/news/article/rjwbjgsyqe",
@@ -2999,7 +2997,9 @@
   "https://www.ynet.co.il/news/article/ryyhh11ufxx",
   "https://www.ynet.co.il/news/article/sjxvawugxl",
   "https://www.ynet.co.il/news/article/skxwkwufme",
-  "https://www.ynet.co.il/news/article/skrrawlmmg"
+  "https://www.ynet.co.il/news/article/skrrawlmmg",
+  "https://www.ynet.co.il/news/article/bjxvyfugmg",
+  "https://www.ynet.co.il/news/article/sybk1muz7e"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -23337,7 +23337,9 @@
   "https://www.sadanews.ps/news/366894.html",
   "https://www.sadanews.ps/news/366895.html",
   "https://www.sadanews.ps/news/366896.html",
-  "https://www.sadanews.ps/news/366906.html"
+  "https://www.sadanews.ps/news/366906.html",
+  "https://www.sadanews.ps/news/366910.html",
+  "https://www.sadanews.ps/news/366914.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -25688,7 +25690,8 @@
   "https://www.wattan.net/ar/news/505767.html",
   "https://www.wattan.net/ar/news/505768.html",
   "https://www.wattan.net/ar/news/505769.html",
-  "https://www.wattan.net/ar/news/505770.html"
+  "https://www.wattan.net/ar/news/505770.html",
+  "https://www.wattan.net/ar/news/505771.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/530944",
@@ -32776,7 +32779,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
