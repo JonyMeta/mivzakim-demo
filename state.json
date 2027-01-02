@@ -1,7 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/r1dzfrhkxl",
-  "https://www.ynet.co.il/news/article/rjejgbnkxx",
   "https://www.ynet.co.il/news/article/sjnl7s2yml",
   "https://www.ynet.co.il/news/article/bkm6lr3yxg",
   "https://www.ynet.co.il/news/article/rk5twrhkmg",
@@ -2999,7 +2997,9 @@
   "https://www.ynet.co.il/news/article/ryfqdo8gxg",
   "https://www.ynet.co.il/news/article/r1rzydlzqg",
   "https://www.ynet.co.il/news/article/ryqdsulg7e",
-  "https://www.ynet.co.il/news/article/r1cshuuzqg"
+  "https://www.ynet.co.il/news/article/r1cshuuzqg",
+  "https://www.ynet.co.il/news/article/r1uecuuf7x",
+  "https://www.ynet.co.il/news/article/sjomjy8fqe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5470,7 +5470,9 @@
   "https://www.timesofisrael.com/liveblog_entry/outlining-iran-war-goals-hagari-says-too-early-to-determine-khameneis-fate/",
   "https://www.timesofisrael.com/liveblog_entry/iran-says-us-israeli-strikes-hit-car-factory-killing-27/",
   "https://www.timesofisrael.com/liveblog_entry/israeli-strikes-on-natanz-intended-to-bury-irans-enriched-uranium-stored-there-military-official-says/",
-  "https://www.timesofisrael.com/liveblog_entry/iaf-has-conducted-joint-strikes-directly-alongside-us-in-current-iran-conflict-israel-also-struck-targets-in-iraq/"
+  "https://www.timesofisrael.com/liveblog_entry/iaf-has-conducted-joint-strikes-directly-alongside-us-in-current-iran-conflict-israel-also-struck-targets-in-iraq/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-detects-new-ballistic-missile-salvo-from-iran-sirens-expected-in-central-israel/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-says-several-terror-operatives-targeted-in-gaza-strikes-amid-iran-conflict/"
  ],
  "maariv": [
   "1393456",
@@ -8026,7 +8028,8 @@
   "1404940",
   "1404942",
   "1404943",
-  "1404950"
+  "1404950",
+  "1404952"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -22089,7 +22092,9 @@
   "2027-01-02 14:49 בחיזבאללה הביעו סולידריות עם איראן וגינו את ישראל וארה״ב - ללא התחייבות להצטרף למערכה",
   "2027-01-02 14:50 הדובר הלאומי הגרי בהצהרה: \"פעולות המשטר האיראני הקצינו במרוץ ליכולות גרעיניות, זו סכנה\"",
   "2027-01-02 15:18 גורם צבאי בכיר מעריך: התקיפה בנתנז גרמה לקריסת המתחם התת-קרקעי",
-  "2027-01-02 15:32 נעים קאסם: חיסולו של רמטכ\"ל חיזבאללה מוחמד שרף לא ייוותר ללא תגובה"
+  "2027-01-02 15:32 נעים קאסם: חיסולו של רמטכ\"ל חיזבאללה מוחמד שרף לא ייוותר ללא תגובה",
+  "2027-01-02 15:36 איזנקוט: אנחנו אחרי שעות מוצלחות מאוד, המערכה ממוקדת - אך היא יכולה להתפתח",
+  "2027-01-02 15:42 איזנקוט: \"המערכה באיראן ממוקדת, אך יכולה להתפתח\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -26007,7 +26012,8 @@
   "https://www.wattan.net/ar/news/505808.html",
   "https://www.wattan.net/ar/news/505809.html",
   "https://www.wattan.net/ar/news/505810.html",
-  "https://www.wattan.net/ar/news/505811.html"
+  "https://www.wattan.net/ar/news/505811.html",
+  "https://www.wattan.net/ar/news/505812.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/531089",
@@ -32369,7 +32375,8 @@
   "https://www.iranintl.com/en/202701025301",
   "https://www.iranintl.com/en/202701028928",
   "https://www.iranintl.com/en/202701021584",
-  "https://www.iranintl.com/en/202701020730"
+  "https://www.iranintl.com/en/202701020730",
+  "https://www.iranintl.com/en/202701025316"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -33095,7 +33102,8 @@
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/macron-calls-for-halt-to-attacks-against-iran-urges-tehran-to-negotiate-sxI33iRZx1Pu2KnVmSyI",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/revolutionary-guard-chief-speaks-to-state-tv-after-trump-says-he-was-likely-killed-UgpKQCOnS4cuhRbS0OjI",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iraq-bans-oil-transhipments-omani-and-emirati-ports-ask-tankers-to-leave-hormuz-area-c24fsjpJHNjvCT5u7zvi",
-  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-embassies-in-bahrain-kuwait-hit-in-aerial-attack-HKgCObexdDipj0pT9adp"
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-embassies-in-bahrain-kuwait-hit-in-aerial-attack-HKgCObexdDipj0pT9adp",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/israel-says-no-immediate-chemical-threat-from-iran-252zA7gJAG0XLrWLzaic"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
@@ -33167,7 +33175,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/",
   "https://www.washingtonpost.com/world/2027/01/02/only-22-days-office-israels-eisenkot-takes-risk-renewed-war-iran/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
