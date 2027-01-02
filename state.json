@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/sypqyock7g",
   "https://www.ynet.co.il/news/article/b1ptjj5j7x",
   "https://www.ynet.co.il/news/article/syxgj2qyxe",
   "https://www.ynet.co.il/news/article/h1limn517x",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/ry9lxxlgxg",
   "https://www.ynet.co.il/news/article/hyxixeumxl",
   "https://www.ynet.co.il/news/article/sjb8oy8fmx",
-  "https://www.ynet.co.il/news/article/hkofmg8zql"
+  "https://www.ynet.co.il/news/article/hkofmg8zql",
+  "https://www.ynet.co.il/news/article/rjkzql8f7l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5356,7 +5356,8 @@
   "https://www.timesofisrael.com/liveblog_entry/new-iranian-missile-fire-headed-to-central-israel/",
   "https://www.timesofisrael.com/liveblog_entry/iran-says-its-fordow-nuclear-facility-attacked-in-strike/",
   "https://www.timesofisrael.com/liveblog_entry/ap-us-suggests-iran-was-weeks-from-having-material-to-arm-a-chemical-weapon/",
-  "https://www.timesofisrael.com/liveblog_entry/vance-reportedly-opposed-to-iran-war-backs-troops-in-first-comment-on-new-strikes/"
+  "https://www.timesofisrael.com/liveblog_entry/vance-reportedly-opposed-to-iran-war-backs-troops-in-first-comment-on-new-strikes/",
+  "https://www.timesofisrael.com/liveblog_entry/irans-ghalibaf-vows-tehran-will-bury-its-enemies-in-region-and-beyond-after-joint-us-israeli-strikes/"
  ],
  "maariv": [
   "1393456",
@@ -25631,7 +25632,6 @@
   "https://www.wattan.net/ar/news/505763.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530914",
   "https://alquds.com/ar/posts/530915",
   "https://alquds.com/ar/posts/530917",
   "https://alquds.com/ar/posts/530919",
@@ -28630,12 +28630,10 @@
   "https://alquds.com/ar/posts/535425",
   "https://alquds.com/ar/posts/535426",
   "https://alquds.com/ar/posts/535427",
-  "https://alquds.com/ar/community/5794"
+  "https://alquds.com/ar/community/5794",
+  "https://alquds.com/ar/posts/535430"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797424925",
-  "https://www.aljazeera.net/?t=1797425135",
-  "https://www.aljazeera.net/?t=1797429184",
   "https://www.aljazeera.net/?t=1797414405",
   "https://www.aljazeera.net/?t=1797428100",
   "https://www.aljazeera.net/?t=1797419996",
@@ -31632,7 +31630,10 @@
   "https://www.aljazeera.net/?t=1798852986",
   "https://www.aljazeera.net/?t=1798848909",
   "https://www.aljazeera.net/?t=1798849088",
-  "https://www.aljazeera.net/?t=1798847122"
+  "https://www.aljazeera.net/?t=1798847122",
+  "https://www.aljazeera.net/?t=1798851005",
+  "https://www.aljazeera.net/?t=1798849226",
+  "https://www.aljazeera.net/?t=1798841579"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -32242,7 +32243,8 @@
   "https://www.axios.com/2027/01/01/trump-iran-strikes-congress-reaction-war-powers",
   "https://www.axios.com/2027/01/02/us-iran-strikes-moab-c130",
   "https://www.axios.com/2027/01/02/trump-iran-strikes-gulf-allies-retaliation",
-  "https://www.axios.com/2027/01/02/us-iran-island-moab-c130"
+  "https://www.axios.com/2027/01/02/us-iran-island-moab-c130",
+  "https://www.axios.com/2027/01/02/house-democrats-2027-congress-legislative-agenda"
  ],
  "cnn": [
   "https://www.cnn.com/2026/11/30/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk",
@@ -32632,7 +32634,8 @@
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/analyst-says-u-s-is-facing-prolonged-conflict-vFkUUizSPygfAK7ULRGd",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/new-offensive-is-resumption-of-operation-epic-fury-u-s-says-Eq2H0Tv1YykdkHptcSvQ",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-says-fordow-nuclear-site-attacked-VnXXdyPqyUzkpOPqmByP",
-  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-releases-footage-of-mother-of-all-bombs-being-dropped-on-farsi-island-rxYMABO1EyXnPxgHkiUc"
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-releases-footage-of-mother-of-all-bombs-being-dropped-on-farsi-island-rxYMABO1EyXnPxgHkiUc",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-s-foreign-minister-says-u-s-main-danger-to-peace-I5176mqSmtBemdqa1PXY"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
