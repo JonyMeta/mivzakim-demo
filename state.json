@@ -1,8 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/byinxg9jqg",
-  "https://www.ynet.co.il/news/article/ryb6fgcyqx",
-  "https://www.ynet.co.il/news/article/s1ijbz5kxl",
   "https://www.ynet.co.il/news/article/rkk00qz91mg",
   "https://www.ynet.co.il/news/article/b1x3x75jxx",
   "https://www.ynet.co.il/news/article/b1rk7qckme",
@@ -2999,7 +2996,10 @@
   "https://www.ynet.co.il/news/article/hjs00trhgxe",
   "https://www.ynet.co.il/news/article/bkkziarzmg",
   "https://www.ynet.co.il/news/article/byfv2rsmxx",
-  "https://www.ynet.co.il/news/article/rjqr2crf7l"
+  "https://www.ynet.co.il/news/article/rjqr2crf7l",
+  "https://www.ynet.co.il/news/article/rj7z7asmxe",
+  "https://www.ynet.co.il/news/article/rjqjcrbmqx",
+  "https://www.ynet.co.il/news/article/bkvj0asfmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7800,7 +7800,9 @@
   "1404778",
   "1404780",
   "1404781",
-  "1404782"
+  "1404782",
+  "1404784",
+  "1404785"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -12236,7 +12238,6 @@
   "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/000001a2-d3dc-d295-a7ef-dfdd512d0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/horoscopes/leo/article/22039938",
   "https://www.israelhayom.co.il/horoscopes/virgo/article/22039939",
   "https://www.israelhayom.co.il/horoscopes/libra/article/22039940",
   "https://www.israelhayom.co.il/horoscopes/scorpio/article/22039941",
@@ -15235,7 +15236,8 @@
   "https://www.israelhayom.co.il/travel/tourism-news/article/22192646",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22192625",
   "https://www.israelhayom.co.il/news/politics/article/22192700",
-  "https://www.israelhayom.co.il/news/defense/article/22192704"
+  "https://www.israelhayom.co.il/news/defense/article/22192704",
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22192752"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -25599,7 +25601,6 @@
   "https://www.wattan.net/ar/news/505763.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530896",
   "https://alquds.com/ar/posts/530893",
   "https://alquds.com/ar/posts/530897",
   "https://alquds.com/ar/posts/530898",
@@ -28598,7 +28599,8 @@
   "https://alquds.com/ar/posts/535407",
   "https://alquds.com/ar/posts/535408",
   "https://alquds.com/ar/posts/535409",
-  "https://alquds.com/ar/posts/535410"
+  "https://alquds.com/ar/posts/535410",
+  "https://alquds.com/ar/posts/535411"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797419515",
@@ -32575,7 +32577,8 @@
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-s-supreme-national-security-council-vows-to-retaliate-against-u-s-israel-LGlMrQntlPkIU9yLyHDO",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/diplomats-race-to-stop-fresh-waves-of-attacks-on-iran-oMjML4wNyItlUNymh3o2",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-increased-plots-on-u-s-allies-since-the-war-started-u-s-intelligence-says-NpfF0ylnduvkGftPAh3b",
-  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-faces-renewed-war-with-its-economy-buckling-f6TNR25dH7cKrMzWp4pi"
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-faces-renewed-war-with-its-economy-buckling-f6TNR25dH7cKrMzWp4pi",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/israel-warns-of-incoming-missile-threat-NChMSf0izR4LVgvrASDp"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
@@ -32646,7 +32649,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
