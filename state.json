@@ -12415,11 +12415,6 @@
   "https://www.haaretz.co.il/opinions/2027-01-02/ty-article-opinion/.premium/000001a2-d5f4-de77-a7e7-f7f5b9770000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/food/recipes/article/21821925",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22099973",
-  "https://www.israelhayom.co.il/news/world-news/other/article/22099976",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22100002",
-  "https://www.israelhayom.co.il/sport/article/22100059",
   "https://www.israelhayom.co.il/news/local/article/22100020",
   "https://www.israelhayom.co.il/culture/tv/article/22100115",
   "https://www.israelhayom.co.il/news/politics/article/22100155",
@@ -15414,7 +15409,12 @@
   "https://www.israelhayom.co.il/culture/music/article/22193832",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22193994",
   "https://www.israelhayom.co.il/news/world-news/other/article/22193857",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22193920"
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22193920",
+  "https://www.israelhayom.co.il/business/article/22193854",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22194112",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22194154",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22194151",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22194148"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -23516,7 +23516,8 @@
   "https://www.sadanews.ps/quick-video/366998.html",
   "https://www.sadanews.ps/quick-video/366999.html",
   "https://www.sadanews.ps/articles/367000.html",
-  "https://www.sadanews.ps/news/367004.html"
+  "https://www.sadanews.ps/news/367004.html",
+  "https://www.sadanews.ps/news/367008.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -25898,8 +25899,6 @@
   "https://www.wattan.net/ar/news/505799.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/531044",
-  "https://alquds.com/ar/posts/531045",
   "https://alquds.com/ar/posts/531046",
   "https://alquds.com/ar/posts/531047",
   "https://alquds.com/ar/posts/531048",
@@ -28897,12 +28896,11 @@
   "https://alquds.com/ar/posts/535546",
   "https://alquds.com/ar/community/5800",
   "https://alquds.com/ar/posts/535547",
-  "https://alquds.com/ar/posts/535548"
+  "https://alquds.com/ar/posts/535548",
+  "https://alquds.com/ar/posts/535549",
+  "https://alquds.com/ar/posts/535550"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797436385",
-  "https://www.aljazeera.net/?t=1797416175",
-  "https://www.aljazeera.net/?t=1797440394",
   "https://www.aljazeera.net/?t=1797438105",
   "https://www.aljazeera.net/?t=1797417721",
   "https://www.aljazeera.net/?t=1797426181",
@@ -31899,7 +31897,10 @@
   "https://www.aljazeera.net/?t=1798884164",
   "https://www.aljazeera.net/?t=1798884498",
   "https://www.aljazeera.net/?t=1798885193",
-  "https://www.aljazeera.net/?t=1798886862"
+  "https://www.aljazeera.net/?t=1798886862",
+  "https://www.aljazeera.net/?t=1798878235",
+  "https://www.aljazeera.net/?t=1798880547",
+  "https://www.aljazeera.net/?t=1798875385"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -32479,7 +32480,8 @@
   "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/heres-the-latest",
   "https://www.nytimes.com/2027/01/02/world/middleeast/what-we-know-us-israeli-strikes-iran-retaliation.html",
   "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
-  "https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html"
+  "https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html",
+  "https://www.nytimes.com/2027/01/02/world/middleeast/gulf-states-are-under-fire-again-despite-efforts-to-win-over-trump.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -33020,5 +33022,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
