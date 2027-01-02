@@ -12492,11 +12492,10 @@
   "https://www.haaretz.co.il/riddles/10questions/2027-01-02/ty-article/000001a2-d648-d295-a7ef-dec9cf950000",
   "https://www.haaretz.co.il/digital/podcast/weekly/2027-01-02/ty-article-podcast/000001a2-d656-d607-a7ff-fe5fd20c0000",
   "https://www.haaretz.co.il/news/world/middle-east/2027-01-02/ty-article/000001a2-d65a-dc56-a5ef-d77b45140000",
-  "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/.premium/000001a2-d668-de77-a7e7-f6f9b2b90000"
+  "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/.premium/000001a2-d668-de77-a7e7-f6f9b2b90000",
+  "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/.premium/000001a2-d669-d295-a7ef-dee97e420000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22100638",
-  "https://www.israelhayom.co.il/sport/offside/article/22100725",
   "https://www.israelhayom.co.il/tech/tech-news/article/22100606",
   "https://www.israelhayom.co.il/culture/tv/article/22100509",
   "https://www.israelhayom.co.il/news/local/article/22100745",
@@ -15494,7 +15493,9 @@
   "https://www.israelhayom.co.il/news/local/article/22194003",
   "https://www.israelhayom.co.il/culture/tv/article/22194785",
   "https://www.israelhayom.co.il/business/article/22194875",
-  "https://www.israelhayom.co.il/tech/tech-news/article/22194890"
+  "https://www.israelhayom.co.il/tech/tech-news/article/22194890",
+  "https://www.israelhayom.co.il/news/crime/article/22195010",
+  "https://www.israelhayom.co.il/news/defense/article/22195056"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -22105,7 +22106,9 @@
   "2027-01-02 15:32 נעים קאסם: חיסולו של רמטכ\"ל חיזבאללה מוחמד שרף לא ייוותר ללא תגובה",
   "2027-01-02 15:36 איזנקוט: אנחנו אחרי שעות מוצלחות מאוד, המערכה ממוקדת - אך היא יכולה להתפתח",
   "2027-01-02 15:42 איזנקוט: \"המערכה באיראן ממוקדת, אך יכולה להתפתח\"",
-  "2027-01-02 16:11 דיווח באיראן: פרופסור לטכנולוגיה חוסל בתקיפות במדינה"
+  "2027-01-02 16:11 דיווח באיראן: פרופסור לטכנולוגיה חוסל בתקיפות במדינה",
+  "2027-01-02 12:03 מזכירו הצבאי של ראש הממשלה עדכן את ראש האופוזיציה נתניהו כמה שעות לפני התקיפה",
+  "2027-01-02 16:17 דיווח: קנצלר גרמניה שוחח עם איזנקוט וקרא לסיים את הלחימה בהקדם האפשרי"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -26033,8 +26036,6 @@
   "https://www.wattan.net/ar/news/505815.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/531108",
-  "https://alquds.com/ar/posts/531115",
   "https://alquds.com/ar/posts/531116",
   "https://alquds.com/ar/posts/531118",
   "https://alquds.com/ar/posts/531119",
@@ -29032,11 +29033,11 @@
   "https://alquds.com/ar/posts/535609",
   "https://alquds.com/ar/posts/535610",
   "https://alquds.com/ar/posts/535611",
-  "https://alquds.com/ar/posts/535612"
+  "https://alquds.com/ar/posts/535612",
+  "https://alquds.com/ar/posts/535614",
+  "https://alquds.com/ar/posts/535615"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797451832",
-  "https://www.aljazeera.net/?t=1797443864",
   "https://www.aljazeera.net/?p=10267768",
   "https://www.aljazeera.net/?t=1797441047",
   "https://www.aljazeera.net/?t=1797441215",
@@ -32034,7 +32035,9 @@
   "https://www.aljazeera.net/?t=1798895153",
   "https://www.aljazeera.net/?t=1798895559",
   "https://www.aljazeera.net/?t=1798895462",
-  "https://www.aljazeera.net/?t=1798711024"
+  "https://www.aljazeera.net/?t=1798711024",
+  "https://www.aljazeera.net/?t=1798892744",
+  "https://www.aljazeera.net/?t=1798895965"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -33123,7 +33126,8 @@
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-embassies-in-bahrain-kuwait-hit-in-aerial-attack-HKgCObexdDipj0pT9adp",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/israel-says-no-immediate-chemical-threat-from-iran-252zA7gJAG0XLrWLzaic",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/traffic-in-strait-of-hormuz-grinds-to-a-halt-snnDyndTivVe7UXoktH7",
-  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/watch-why-the-u-s-and-israel-are-reigniting-war-with-iran-HmB7LXvQO9F5t8TE0Bc1"
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/watch-why-the-u-s-and-israel-are-reigniting-war-with-iran-HmB7LXvQO9F5t8TE0Bc1",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/lebanon-s-hezbollah-condemns-attacks-on-iran-but-stops-short-of-threatening-action-VU7y0LDoO6zhFLt0S9c9"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
