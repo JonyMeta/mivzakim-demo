@@ -1,7 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/H1kfFW2k7e",
-  "https://www.ynet.co.il/news/article/hk2oobhj7g",
   "https://www.ynet.co.il/news/article/hka4h113kqg",
   "https://www.ynet.co.il/news/article/s1f7twn1xe",
   "https://www.ynet.co.il/news/article/rjwp11g2kml",
@@ -2999,7 +2997,9 @@
   "https://www.ynet.co.il/news/article/rjpn5iif7x",
   "https://www.ynet.co.il/news/article/sjm11s8lg7l",
   "https://www.ynet.co.il/news/article/sjk00pu8mqg",
-  "https://www.ynet.co.il/news/article/rjzkriuzml"
+  "https://www.ynet.co.il/news/article/rjzkriuzml",
+  "https://www.ynet.co.il/news/article/syrvyvum7g",
+  "https://www.ynet.co.il/news/article/hytigpim7e"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5444,7 +5444,10 @@
   "https://www.timesofisrael.com/liveblog_entry/three-killed-in-iranian-attacks-in-kuwait-defense-ministry-says/",
   "https://www.timesofisrael.com/liveblog_entry/us-israeli-strikes-hit-major-oil-refinery-in-irans-southwest-iranian-media-reports/",
   "https://www.timesofisrael.com/liveblog_entry/three-irgc-members-killed-in-us-israel-strikes-in-northwest-iran-state-media-reports/",
-  "https://www.timesofisrael.com/liveblog_entry/italys-meloni-calls-for-emergency-eu-summit-on-iran-and-cuba/"
+  "https://www.timesofisrael.com/liveblog_entry/italys-meloni-calls-for-emergency-eu-summit-on-iran-and-cuba/",
+  "https://www.timesofisrael.com/liveblog_entry/germanys-security-cabinet-holds-45-minute-meeting-on-iran-situation/",
+  "https://www.timesofisrael.com/liveblog_entry/iran-says-its-isfahan-nuclear-complex-targeted-much-of-irans-stockpile-of-60-enriched-uranium-believed-buried-there/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-shin-bet-say-palestinian-planning-imminent-terror-attack-arrested-in-west-bank/"
  ],
  "maariv": [
   "1393456",
@@ -7976,7 +7979,8 @@
   "1404901",
   "1404903",
   "1404904",
-  "1404908"
+  "1404908",
+  "1404911"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -12424,11 +12428,10 @@
   "https://www.haaretz.co.il/news/world/middle-east/2027-01-02/ty-article/.highlight/000001a2-d5ac-d79d-a9ab-f7acf7c30004",
   "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/.premium/000001a2-d5ca-d295-a7ef-dfcb633c0000",
   "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/000001a2-d602-d295-a7ef-decb05160000",
-  "https://www.haaretz.co.il/opinions/2027-01-02/ty-article-opinion/.premium/000001a2-d5f4-de77-a7e7-f7f5b9770000"
+  "https://www.haaretz.co.il/opinions/2027-01-02/ty-article-opinion/.premium/000001a2-d5f4-de77-a7e7-f7f5b9770000",
+  "https://www.haaretz.co.il/news/world/middle-east/2027-01-02/ty-article/.premium/000001a2-d5f7-d134-abb3-ffffe5340000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/culture/tv/article/22100115",
-  "https://www.israelhayom.co.il/news/politics/article/22100155",
   "https://www.israelhayom.co.il/news/crime/article/22100169",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22100117",
   "https://www.israelhayom.co.il/culture/films/article/22100230",
@@ -15426,7 +15429,9 @@
   "https://www.israelhayom.co.il/tech/tech-news/article/22194154",
   "https://www.israelhayom.co.il/sport/world-soccer/article/22194151",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22194148",
-  "https://www.israelhayom.co.il/sport/article/22194277"
+  "https://www.israelhayom.co.il/sport/article/22194277",
+  "https://www.israelhayom.co.il/news/education/article/22194275",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22194335"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -22017,7 +22022,8 @@
   "2027-01-02 11:38 דיווחים בעיראק: ישראל וארה״ב תוקפות מיליציות פרו-איראניות ברחבי המדינה",
   "2027-01-02 12:03 מזכירו הצבאי של ראש הממשלה עדכן את ראש האופיזיציה נתניהו כמה שעות לפני התקיפה",
   "2027-01-02 12:55 שר החוץ של איראן טוען: \"מוג'תבא חמינאי שרד את ניסיון החיסול\"",
-  "2027-01-02 13:11 צה\"ל הודיע: פתחנו בתקיפה נרחבת באתר העשרת האורניום הגדול ביותר באיראן - בנתנז"
+  "2027-01-02 13:11 צה\"ל הודיע: פתחנו בתקיפה נרחבת באתר העשרת האורניום הגדול ביותר באיראן - בנתנז",
+  "2027-01-02 13:33 אזעקות הופעלו במרכז הארץ"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23534,7 +23540,9 @@
   "https://www.sadanews.ps/articles/367000.html",
   "https://www.sadanews.ps/news/367004.html",
   "https://www.sadanews.ps/news/367008.html",
-  "https://www.sadanews.ps/news/367012.html"
+  "https://www.sadanews.ps/news/367012.html",
+  "https://www.sadanews.ps/news/367016.html",
+  "https://www.sadanews.ps/news/367020.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -25919,7 +25927,6 @@
   "https://www.wattan.net/ar/news/505802.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/531053",
   "https://alquds.com/ar/posts/531054",
   "https://alquds.com/ar/posts/531055",
   "https://alquds.com/ar/posts/531059",
@@ -28918,16 +28925,10 @@
   "https://alquds.com/ar/posts/535556",
   "https://alquds.com/ar/posts/535557",
   "https://alquds.com/ar/posts/535558",
-  "https://alquds.com/ar/posts/535559"
+  "https://alquds.com/ar/posts/535559",
+  "https://alquds.com/ar/posts/535560"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797438105",
-  "https://www.aljazeera.net/?t=1797417721",
-  "https://www.aljazeera.net/?t=1797426181",
-  "https://www.aljazeera.net/?t=1797399800",
-  "https://www.aljazeera.net/?t=1797429486",
-  "https://www.aljazeera.net/?t=1797436496",
-  "https://www.aljazeera.net/?t=1797443921",
   "https://www.aljazeera.net/?t=1797266169",
   "https://www.aljazeera.net/?t=1797442912",
   "https://www.aljazeera.net/?t=1797403278",
@@ -31920,7 +31921,14 @@
   "https://www.aljazeera.net/?t=1798886862",
   "https://www.aljazeera.net/?t=1798878235",
   "https://www.aljazeera.net/?t=1798880547",
-  "https://www.aljazeera.net/?t=1798875385"
+  "https://www.aljazeera.net/?t=1798875385",
+  "https://www.aljazeera.net/?t=1798881341",
+  "https://www.aljazeera.net/?t=1798877749",
+  "https://www.aljazeera.net/?t=1798800944",
+  "https://www.aljazeera.net/?t=1798787170",
+  "https://www.aljazeera.net/?t=1798878009",
+  "https://www.aljazeera.net/?t=1798873024",
+  "https://www.aljazeera.net/?t=1798882119"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -32275,7 +32283,8 @@
   "https://www.iranintl.com/en/202701026091",
   "https://www.iranintl.com/en/202701026539",
   "https://www.iranintl.com/en/202701025167",
-  "https://www.iranintl.com/en/202701025301"
+  "https://www.iranintl.com/en/202701025301",
+  "https://www.iranintl.com/en/202701028928"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -32979,7 +32988,8 @@
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/houthi-leader-condemns-attacks-on-iran-stops-short-of-joining-response-L3boEkxB4gU9w6zYlLSR",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iraq-says-28-killed-in-attacks-throughout-country-4RKerlAVfsisxw0RyJAh",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/israel-says-it-is-striking-iran-s-largest-nuclear-site-kclj0daG3xw9CzXWoCuA",
-  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/kuwait-says-iranian-attacks-kill-three-egyptians-jMibLFVSDNDm14q66ZVo"
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/kuwait-says-iranian-attacks-kill-three-egyptians-jMibLFVSDNDm14q66ZVo",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/strikes-kill-hardline-iranian-negotiator-involved-in-failed-u-s-talks-cvlXhVdgmlIAp4bOOIhC"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
