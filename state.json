@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/bkfbrmikql",
   "https://www.ynet.co.il/news/article/b1r6wfijmx",
   "https://www.ynet.co.il/news/article/rko11tmjyxx",
   "https://www.ynet.co.il/news/article/h1w8azsymg",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/byriqgizmx",
   "https://www.ynet.co.il/news/article/skj91qim7g",
   "https://www.ynet.co.il/news/article/byfae7izxg",
-  "https://www.ynet.co.il/news/article/hkz1111xufqg"
+  "https://www.ynet.co.il/news/article/hkz1111xufqg",
+  "https://www.ynet.co.il/news/article/byyezqlgqx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -17917,7 +17917,8 @@
   "1001569992",
   "1001569993",
   "1001569994",
-  "1001569995"
+  "1001569995",
+  "1001569996"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -32318,7 +32319,8 @@
   "https://www.nytimes.com/2027/01/01/world/middleeast/trump-in-interview-says-he-wants-victory-over-iran-not-a-deal.html",
   "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html",
   "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html",
-  "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html"
+  "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
+  "https://www.nytimes.com/2027/01/02/world/middleeast/iran-khamenei-regime-change-leadership.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -32771,7 +32773,8 @@
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-a-e-says-1-killed-by-interception-debris-P8QyixpOQV1R0AweqC52",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-threatens-mideast-oil-terminals-CwfkhyMJk99CujMQryd7",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/oman-comes-under-attack-NEuqGnktxZkNfiGxYGoW",
-  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/jordan-downs-iranian-ballistic-missiles-lneSSUzFymswn4fNhBk1"
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/jordan-downs-iranian-ballistic-missiles-lneSSUzFymswn4fNhBk1",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/white-house-says-iran-has-stepped-up-plots-against-trump-administration-officials-XfGwYboHfhnLPqQVSv7g"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
@@ -32842,5 +32845,8 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
