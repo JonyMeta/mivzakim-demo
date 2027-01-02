@@ -1,8 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/r1gkghokme",
-  "https://www.ynet.co.il/news/article/hjhfbbi1mx",
-  "https://www.ynet.co.il/news/article/hk4pfbi1xx",
   "https://www.ynet.co.il/news/article/r1lpchsjqe",
   "https://www.ynet.co.il/news/article/r1shv8syxl",
   "https://www.ynet.co.il/news/article/by95bdikxg",
@@ -2999,7 +2996,10 @@
   "https://www.ynet.co.il/news/article/b1tnlmuf7l",
   "https://www.ynet.co.il/news/article/sk8md78z7l",
   "https://www.ynet.co.il/news/article/sjnmtqumml",
-  "https://www.ynet.co.il/news/article/hyjy5xig7g"
+  "https://www.ynet.co.il/news/article/hyjy5xig7g",
+  "https://www.ynet.co.il/news/article/hyctjx8fqx",
+  "https://www.ynet.co.il/news/article/r1axax8gxl",
+  "https://www.ynet.co.il/news/article/ryijpqugmx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5396,7 +5396,8 @@
   "https://www.timesofisrael.com/liveblog_entry/in-apparent-warning-to-hezbollah-aoun-urges-lebanon-be-kept-out-of-iran-war/",
   "https://www.timesofisrael.com/liveblog_entry/idf-says-dozens-of-fighter-jets-struck-iranian-missile-launch-sites-air-defenses/",
   "https://www.timesofisrael.com/liveblog_entry/iraq-syria-close-airspace-for-24-hours-amid-regional-escalation/",
-  "https://www.timesofisrael.com/liveblog_entry/man-seriously-injured-in-east-jerusalem-after-iranian-missile-attack/"
+  "https://www.timesofisrael.com/liveblog_entry/man-seriously-injured-in-east-jerusalem-after-iranian-missile-attack/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-to-meet-with-security-chiefs-convene-security-cabinet-amid-escalation-with-iran/"
  ],
  "maariv": [
   "1393456",
@@ -12343,7 +12344,6 @@
   "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/000001a2-d51e-d304-a5e7-fdfff3be0000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/opinions/article/22099680",
   "https://www.israelhayom.co.il/news/politics/article/22099689",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22099726",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22099778",
@@ -15342,7 +15342,8 @@
   "https://www.israelhayom.co.il/news/world-news/europe/article/22193086",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22193255",
   "https://www.israelhayom.co.il/health/article/22193274",
-  "https://www.israelhayom.co.il/travel/tourism-news/article/22182615"
+  "https://www.israelhayom.co.il/travel/tourism-news/article/22182615",
+  "https://www.israelhayom.co.il/news/local/article/22193403"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16516,7 +16517,8 @@
   "https://www.jpost.com/israel-news/defense-news/article-920076",
   "https://www.jpost.com/israel-news/article-920079",
   "https://www.jpost.com/israel-news/article-920081",
-  "https://www.jpost.com/israel-news/article-920089"
+  "https://www.jpost.com/israel-news/article-920089",
+  "https://www.jpost.com/israel-news/defense-news/article-920096"
  ],
  "globes": [
   "1001565252",
@@ -17930,7 +17932,8 @@
   "1001569993",
   "1001569994",
   "1001569995",
-  "1001569996"
+  "1001569996",
+  "1001569997"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -25773,7 +25776,6 @@
   "https://www.wattan.net/ar/news/505781.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530959",
   "https://alquds.com/ar/posts/530961",
   "https://alquds.com/ar/posts/530962",
   "https://alquds.com/ar/posts/530963",
@@ -28772,10 +28774,10 @@
   "https://alquds.com/ar/community/5798",
   "https://alquds.com/ar/posts/535475",
   "https://alquds.com/ar/posts/535476",
-  "https://alquds.com/ar/posts/535479"
+  "https://alquds.com/ar/posts/535479",
+  "https://alquds.com/ar/posts/535480"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797431482",
   "https://www.aljazeera.net/?t=1797426138",
   "https://www.aljazeera.net/?t=1797426211",
   "https://www.aljazeera.net/?t=1797403941",
@@ -31774,7 +31776,8 @@
   "https://www.aljazeera.net/?t=1798872681",
   "https://www.aljazeera.net/?t=1798868181",
   "https://www.aljazeera.net/?t=1798873740",
-  "https://www.aljazeera.net/?t=1798871985"
+  "https://www.aljazeera.net/?t=1798871985",
+  "https://www.aljazeera.net/?t=1798868957"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -32873,5 +32876,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
