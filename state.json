@@ -1,7 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/skblij3jml",
-  "https://www.ynet.co.il/news/article/bkvl2j2jmg",
   "https://www.ynet.co.il/news/article/s1jo0131mx",
   "https://www.ynet.co.il/news/article/rjsuug2jxx",
   "https://www.ynet.co.il/news/article/rjz6og217g",
@@ -2999,7 +2997,9 @@
   "https://www.ynet.co.il/news/article/bkyfdsufqg",
   "https://www.ynet.co.il/news/article/hkwmyslz7x",
   "https://www.ynet.co.il/news/article/syzuhr8mmx",
-  "https://www.ynet.co.il/news/article/hjh00nrlzxx"
+  "https://www.ynet.co.il/news/article/hjh00nrlzxx",
+  "https://www.ynet.co.il/news/article/bycyyiifxx",
+  "https://www.ynet.co.il/news/article/bjawxlufqg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5429,7 +5429,8 @@
   "https://www.timesofisrael.com/liveblog_entry/belgium-voices-concern-over-renewed-us-israel-iran-hostilities-urges-diplomacy/",
   "https://www.timesofisrael.com/liveblog_entry/report-netanyahu-was-briefed-on-iran-offensive-hours-before-launch-at-eisenkots-request/",
   "https://www.timesofisrael.com/liveblog_entry/uae-condemns-unprovoked-iranian-aggression-after-missile-debris-kills-one/",
-  "https://www.timesofisrael.com/liveblog_entry/irgc-threatens-years-of-trade-disruption-as-war-resumes/"
+  "https://www.timesofisrael.com/liveblog_entry/irgc-threatens-years-of-trade-disruption-as-war-resumes/",
+  "https://www.timesofisrael.com/liveblog_entry/iraqi-tv-channel-says-cameraman-killed-in-attack-on-karbala/"
  ],
  "maariv": [
   "1393456",
@@ -25873,7 +25874,8 @@
   "https://www.wattan.net/ar/news/505792.html",
   "https://www.wattan.net/ar/news/505793.html",
   "https://www.wattan.net/ar/news/505794.html",
-  "https://www.wattan.net/ar/news/505795.html"
+  "https://www.wattan.net/ar/news/505795.html",
+  "https://www.wattan.net/ar/news/505796.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/531002",
@@ -28878,10 +28880,6 @@
   "https://alquds.com/ar/posts/535518"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797433300",
-  "https://www.aljazeera.net/?t=1797436082",
-  "https://www.aljazeera.net/?t=1797439174",
-  "https://www.aljazeera.net/?t=1797420834",
   "https://www.aljazeera.net/?t=1796827286",
   "https://www.aljazeera.net/?t=1797413410",
   "https://www.aljazeera.net/?t=1797434302",
@@ -31877,7 +31875,11 @@
   "https://www.aljazeera.net/?t=1798875203",
   "https://www.aljazeera.net/?t=1798877016",
   "https://www.aljazeera.net/?t=1798707383",
-  "https://www.aljazeera.net/?t=1798880669"
+  "https://www.aljazeera.net/?t=1798880669",
+  "https://www.aljazeera.net/?t=1798813227",
+  "https://www.aljazeera.net/?t=1798883775",
+  "https://www.aljazeera.net/?t=1798883103",
+  "https://www.aljazeera.net/?t=1798884164"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -32455,7 +32457,8 @@
   "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
   "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/heres-the-latest",
   "https://www.nytimes.com/2027/01/02/world/middleeast/what-we-know-us-israeli-strikes-iran-retaliation.html",
-  "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html"
+  "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html",
+  "https://www.nytimes.com/2027/01/02/world/middleeast/eisenkot-netanyahu-iran-israel-trump.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
