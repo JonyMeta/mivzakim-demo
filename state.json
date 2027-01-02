@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/r1shv8syxl",
   "https://www.ynet.co.il/news/article/by95bdikxg",
   "https://www.ynet.co.il/news/article/h1dw8wijqe",
   "https://www.ynet.co.il/news/article/rysufwjj7x",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/hyctjx8fqx",
   "https://www.ynet.co.il/news/article/r1axax8gxl",
   "https://www.ynet.co.il/news/article/ryijpqugmx",
-  "https://www.ynet.co.il/news/article/hyo9cx8gmg"
+  "https://www.ynet.co.il/news/article/hyo9cx8gmg",
+  "https://www.ynet.co.il/news/article/rji9jvlmmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7901,7 +7901,8 @@
   "1404843",
   "1404844",
   "1404845",
-  "1404848"
+  "1404848",
+  "1404851"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -23414,7 +23415,9 @@
   "https://www.sadanews.ps/news/366963.html",
   "https://www.sadanews.ps/news/366962.html",
   "https://www.sadanews.ps/news/366970.html",
-  "https://www.sadanews.ps/news/366974.html"
+  "https://www.sadanews.ps/news/366974.html",
+  "https://www.sadanews.ps/news/366978.html",
+  "https://www.sadanews.ps/news/366982.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -25776,7 +25779,12 @@
   "https://www.wattan.net/ar/news/505778.html",
   "https://www.wattan.net/ar/news/505779.html",
   "https://www.wattan.net/ar/news/505780.html",
-  "https://www.wattan.net/ar/news/505781.html"
+  "https://www.wattan.net/ar/news/505781.html",
+  "https://www.wattan.net/ar/news/505782.html",
+  "https://www.wattan.net/ar/news/505783.html",
+  "https://www.wattan.net/ar/news/505784.html",
+  "https://www.wattan.net/ar/news/505785.html",
+  "https://www.wattan.net/ar/news/505786.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/530961",
@@ -32880,7 +32888,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2
- }
+ "_racha": {}
 }
