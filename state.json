@@ -1,7 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/ryWvZWc1Xl",
-  "https://www.ynet.co.il/news/article/sj3xzzqjql",
   "https://www.ynet.co.il/news/article/r1y0r11qyxe",
   "https://www.ynet.co.il/news/article/syvgfbq1me",
   "https://www.ynet.co.il/news/article/rjbppzcy7e",
@@ -2999,7 +2997,9 @@
   "https://www.ynet.co.il/news/article/skf2wcrmxx",
   "https://www.ynet.co.il/news/article/sjwzx0hz7l",
   "https://www.ynet.co.il/news/article/bj9l4crz7e",
-  "https://www.ynet.co.il/news/article/hkv11sasm7l"
+  "https://www.ynet.co.il/news/article/hkv11sasm7l",
+  "https://www.ynet.co.il/news/article/by3u8chgme",
+  "https://www.ynet.co.il/news/article/r1lhiarf7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7793,7 +7793,8 @@
   "1404775",
   "1404776",
   "1404777",
-  "1404778"
+  "1404778",
+  "1404780"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -16399,7 +16400,8 @@
   "https://www.jpost.com/israel-news/defense-news/article-920057",
   "https://www.jpost.com/israel-news/article-920068",
   "https://www.jpost.com/israel-news/politics-and-diplomacy/article-920073",
-  "https://www.jpost.com/israel-news/defense-news/article-920076"
+  "https://www.jpost.com/israel-news/defense-news/article-920076",
+  "https://www.jpost.com/israel-news/article-920079"
  ],
  "globes": [
   "1001565252",
@@ -21759,7 +21761,8 @@
   "2027-01-02 02:58 דיווח: ארה\"ב השתמשה ב\"אם כל הפצצות\" בתקיפה באיראן",
   "2027-01-02 03:07 לפיד: ישראל לא מעוניינת להרחיב את העימות לזירות נוספות - אבל נגיב בחריפות לכל פרובוקציה",
   "2027-01-02 03:16 ישראל ניסתה להתנקש בחייו של מוג'תבא חמינאי במשהד במכת הפתיחה",
-  "2027-01-02 03:29 דיווח: ארצות הברית תקפה את הר המכוש באיראן"
+  "2027-01-02 03:29 דיווח: ארצות הברית תקפה את הר המכוש באיראן",
+  "2027-01-02 03:45 מערכת הבריאות עברה למתכונת חירום: בתי החולים מעבירים מטופלים לתת-הקרקע"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -32358,7 +32361,8 @@
   "https://www.cnn.com/2027/01/01/world/video/us-strikes-iran-israel-treene-intl",
   "https://www.cnn.com/2027/01/01/world/video/israel-tel-aviv-sirens-iran-latam-intl",
   "https://www.cnn.com/2027/01/01/world/video/israel-us-iran-strike-tel-aviv-air-raid-siren-robertson",
-  "https://www.cnn.com/2027/01/01/world/video/supreme-leader-role-sadjadpour-cnni-fast"
+  "https://www.cnn.com/2027/01/01/world/video/supreme-leader-role-sadjadpour-cnni-fast",
+  "https://www.cnn.com/2027/01/01/politics/democrats-congress-iran-war-trump"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
@@ -32548,7 +32552,8 @@
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/israeli-official-says-regime-change-not-the-goal-in-iran-x98kU8b8kda1aNhAOvG0",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-drops-mother-of-all-bombs-on-iran-f6Uq8UvmwOu44WoLO3Io",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/new-israeli-foreign-minister-says-strikes-aimed-at-nuclear-weapons-capability-BZR04bnpeLwpkTBMtyEa",
-  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-central-command-warns-iranians-to-remain-indoors-JVjji7kHgoVdE32OzMug"
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-central-command-warns-iranians-to-remain-indoors-JVjji7kHgoVdE32OzMug",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/trump-to-hold-news-conference-at-9-a-m-et-saturday-xACXAyz52JQUHmdRmoWF"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
