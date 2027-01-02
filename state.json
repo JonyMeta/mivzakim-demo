@@ -1,8 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/hkxhnjkyxl",
-  "https://www.ynet.co.il/news/article/r1qnz2t1ql",
-  "https://www.ynet.co.il/news/article/sy5rf3ky7e",
   "https://www.ynet.co.il/news/article/ryzeuhk1mg",
   "https://www.ynet.co.il/news/article/ryhidnfkxg",
   "https://www.ynet.co.il/news/article/byrwentyme",
@@ -2999,7 +2996,10 @@
   "https://www.ynet.co.il/news/article/rkpwxpsz7e",
   "https://www.ynet.co.il/news/article/hkduqtrfxg",
   "https://www.ynet.co.il/news/article/bynz4abz7g",
-  "https://www.ynet.co.il/news/article/hy3unasfqx"
+  "https://www.ynet.co.il/news/article/hy3unasfqx",
+  "https://www.ynet.co.il/news/article/rjtre6hfxl",
+  "https://www.ynet.co.il/news/article/rk9uqtszxg",
+  "https://www.ynet.co.il/news/article/s1ws8arzxl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -20016,7 +20016,8 @@
   "https://www.calcalist.co.il/world_news/article/skbkctbgxg",
   "https://www.calcalist.co.il/world_news/article/sjivajbgxg",
   "https://www.calcalist.co.il/local_news/article/hyltu3rfme",
-  "https://www.calcalist.co.il/local_news/article/rk2i7pbgme"
+  "https://www.calcalist.co.il/local_news/article/rk2i7pbgme",
+  "https://www.calcalist.co.il/local_news/article/b1feutrgxx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -25539,7 +25540,6 @@
   "https://www.wattan.net/ar/news/505763.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530871",
   "https://alquds.com/ar/community/5485",
   "https://alquds.com/ar/posts/530873",
   "https://alquds.com/ar/posts/530874",
@@ -28538,7 +28538,8 @@
   "https://alquds.com/ar/posts/535385",
   "https://alquds.com/ar/posts/535387",
   "https://alquds.com/ar/posts/535389",
-  "https://alquds.com/ar/posts/535390"
+  "https://alquds.com/ar/posts/535390",
+  "https://alquds.com/ar/posts/535392"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797357730",
@@ -32072,7 +32073,8 @@
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/schumer-says-he-told-rubio-the-war-needs-to-end-immediately",
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-is-under-a-nearly-total-internet-blackout",
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/airstrikes-on-tehran-targeted-irans-senior-leadership",
-  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-reported-in-dubai"
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-reported-in-dubai",
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khanna-calls-for-impeachment-articles-against-trump"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -32455,7 +32457,10 @@
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/gulf-energy-infrastructure-faces-fresh-threat-from-iranian-strikes-kqZGFW5RzwEyxBEcwinb",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/who-is-actually-running-iran--TTfIxkAeXjlOvHic5ay7",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-strikes-agreed-to-during-trump-eisenkot-meeting-PXOFVPXEJiremJkXcsdi",
-  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/saudi-crown-prince-tried-to-convince-trump-not-to-strike-iran-hsfDlhozQ7dUvZiuo4hO"
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/saudi-crown-prince-tried-to-convince-trump-not-to-strike-iran-hsfDlhozQ7dUvZiuo4hO",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-a-e-warns-of-missile-threats-as-explosions-heard-fGchv6udNbBIBK7YHovt",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/saudi-arabia-calls-for-de-escalation-between-the-u-s-and-iran-OuGEFvWS6np5TcSD85E8",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-says-it-has-launched-a-decisive-response-to-u-s-and-israeli-attacks-Qa1jId5pVoe9MhBgY2k7"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
@@ -32526,5 +32531,8 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1,
+  "Israel Hayom: no pude leer la fuente": 1
+ }
 }
