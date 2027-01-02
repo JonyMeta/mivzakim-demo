@@ -1,8 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/r1jxan5k7g",
-  "https://www.ynet.co.il/news/article/rjuyp891ql",
-  "https://www.ynet.co.il/news/article/hyozswqyxg",
   "https://www.ynet.co.il/news/article/hjwxavqjql",
   "https://www.ynet.co.il/news/article/r1opeoqyxl",
   "https://www.ynet.co.il/news/article/bkj7no9kme",
@@ -2999,7 +2996,10 @@
   "https://www.ynet.co.il/news/article/sjly11jum7g",
   "https://www.ynet.co.il/news/article/hklmfyumxl",
   "https://www.ynet.co.il/news/article/r1ydmjummx",
-  "https://www.ynet.co.il/news/article/skwlbkizqe"
+  "https://www.ynet.co.il/news/article/skwlbkizqe",
+  "https://www.ynet.co.il/news/article/hyoejj8fml",
+  "https://www.ynet.co.il/news/article/bjdfskif7g",
+  "https://www.ynet.co.il/news/article/bjvjljlm7g"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5349,7 +5349,8 @@
   "https://www.timesofisrael.com/liveblog_entry/iran-fires-ballistic-missiles-at-northern-israel/",
   "https://www.timesofisrael.com/liveblog_entry/idf-warns-iranians-to-stay-away-from-military-industry-factories-nuclear-sites/",
   "https://www.timesofisrael.com/liveblog_entry/us-confirms-it-used-mother-of-all-bombs-to-target-iran-guards-site-in-hormuz/",
-  "https://www.timesofisrael.com/liveblog_entry/top-hardliner-jalili-killed-with-family-in-strike-on-tehran-iranian-media-says/"
+  "https://www.timesofisrael.com/liveblog_entry/top-hardliner-jalili-killed-with-family-in-strike-on-tehran-iranian-media-says/",
+  "https://www.timesofisrael.com/liveblog_entry/in-first-comment-on-strikes-liberman-says-iran-was-accelerating-nuclear-program-efforts-development-of-wmds/"
  ],
  "maariv": [
   "1393456",
@@ -7808,7 +7809,8 @@
   "1404785",
   "1404787",
   "1404788",
-  "1404789"
+  "1404789",
+  "1404790"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -32597,7 +32599,8 @@
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-intel-cited-iran-s-ability-to-put-chemical-weapons-on-missiles-l3W2b4R3hGmbpFcOJZ7U",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-a-e-warns-missiles-incoming-for-a-second-time-3gd4Qg65az557Q2cVuI4",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/fresh-fighting-threatens-economic-recovery-in-the-gulf-3axcAKEWYVCfWKqz8G2f",
-  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/strikes-give-gulf-states-leverage-for-hormuz-deal-analyst-says-YABmGVKXAqtpzrHIDzZj"
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/strikes-give-gulf-states-leverage-for-hormuz-deal-analyst-says-YABmGVKXAqtpzrHIDzZj",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/bahrain-warns-of-potential-incoming-threat-pQYjvIR8ICJyd0c0n0HU"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
