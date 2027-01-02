@@ -1,7 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/skrovjsyqg",
-  "https://www.ynet.co.il/news/article/hjyit1ij7x",
   "https://www.ynet.co.il/news/article/byorqjiyqx",
   "https://www.ynet.co.il/news/article/bjs901jjqe",
   "https://www.ynet.co.il/news/article/rjbabgojxg",
@@ -2999,7 +2997,9 @@
   "https://www.ynet.co.il/news/article/sy0d00118zmg",
   "https://www.ynet.co.il/news/article/sy00m8buzxl",
   "https://www.ynet.co.il/news/article/ry6zhwlmme",
-  "https://www.ynet.co.il/news/article/rk1p2wigqx"
+  "https://www.ynet.co.il/news/article/rk1p2wigqx",
+  "https://www.ynet.co.il/news/article/ryyhh11ufxx",
+  "https://www.ynet.co.il/news/article/sjxvawugxl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5372,7 +5372,8 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-announces-strikes-targeting-irans-ballistic-missile-and-air-defense-capabilities/",
   "https://www.timesofisrael.com/liveblog_entry/irgc-bans-oil-tankers-from-docking-at-persian-gulf-and-gulf-of-oman-terminals/",
   "https://www.timesofisrael.com/liveblog_entry/at-least-10-killed-in-strikes-on-iraqs-iran-backed-militia/",
-  "https://www.timesofisrael.com/liveblog_entry/sirens-set-to-sound-in-central-israel-as-iran-fires-more-missiles-2/"
+  "https://www.timesofisrael.com/liveblog_entry/sirens-set-to-sound-in-central-israel-as-iran-fires-more-missiles-2/",
+  "https://www.timesofisrael.com/liveblog_entry/sirens-set-to-sound-in-southern-israel-for-1st-time-since-us-israeli-strikes-on-iran/"
  ],
  "maariv": [
   "1393456",
@@ -32769,6 +32770,6 @@
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 1
+  "Maariv: no pude leer la fuente": 2
  }
 }
