@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/h1vagaqyxe",
   "https://www.ynet.co.il/news/article/b1t9xt9j7l",
   "https://www.ynet.co.il/news/article/r1rqiaq1ql",
   "https://www.ynet.co.il/news/article/hjscvp91xl",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/bkryulumqg",
   "https://www.ynet.co.il/news/article/ryrqwelm7e",
   "https://www.ynet.co.il/news/article/bykwkglgxg",
-  "https://www.ynet.co.il/news/article/bkqzcligqe"
+  "https://www.ynet.co.il/news/article/bkqzcligqe",
+  "https://www.ynet.co.il/news/article/skgjselzqe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -32723,5 +32723,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
