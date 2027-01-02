@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/hkh0benyxx",
   "https://www.ynet.co.il/news/article/rkp98nhkqg",
   "https://www.ynet.co.il/news/article/bjdbyen1mx",
   "https://www.ynet.co.il/news/article/S1J11CEhkQe",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/hjribolgqg",
   "https://www.ynet.co.il/news/article/hyeogu8gql",
   "https://www.ynet.co.il/news/article/s1wqiq8g7x",
-  "https://www.ynet.co.il/news/article/bkacxolmme"
+  "https://www.ynet.co.il/news/article/bkacxolmme",
+  "https://www.ynet.co.il/news/article/rjm6voig7l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5464,7 +5464,8 @@
   "https://www.timesofisrael.com/liveblog_entry/macron-says-us-israeli-strikes-on-iran-must-swiftly-cease/",
   "https://www.timesofisrael.com/liveblog_entry/hezbollah-condemns-us-israeli-strikes-on-iran-but-stops-short-of-threatening-action/",
   "https://www.timesofisrael.com/liveblog_entry/saudi-civil-defense-says-iranian-attacks-kill-12-wound-13-in-riyadh/",
-  "https://www.timesofisrael.com/liveblog_entry/irgc-chief-said-to-speak-to-iranian-outlet-say-mojtaba-khameini-also-alive-hours-after-israeli-sources-said-both-were-killed/"
+  "https://www.timesofisrael.com/liveblog_entry/irgc-chief-said-to-speak-to-iranian-outlet-say-mojtaba-khameini-also-alive-hours-after-israeli-sources-said-both-were-killed/",
+  "https://www.timesofisrael.com/liveblog_entry/hagari-outlines-wartime-measures-for-home-front-warns-of-challenging-days-ahead/"
  ],
  "maariv": [
   "1393456",
@@ -12470,12 +12471,11 @@
   "https://www.haaretz.co.il/opinions/2027-01-02/ty-article-opinion/.premium/000001a2-d5f4-de77-a7e7-f7f5b9770000",
   "https://www.haaretz.co.il/news/world/middle-east/2027-01-02/ty-article/.premium/000001a2-d5f7-d134-abb3-ffffe5340000",
   "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/.highlight/000001a2-d5f5-d304-a5e7-fdf778590000",
-  "https://www.haaretz.co.il/riddles/10questions/2027-01-02/ty-article/000001a2-d648-d295-a7ef-dec9cf950000"
+  "https://www.haaretz.co.il/riddles/10questions/2027-01-02/ty-article/000001a2-d648-d295-a7ef-dec9cf950000",
+  "https://www.haaretz.co.il/digital/podcast/weekly/2027-01-02/ty-article-podcast/000001a2-d656-d607-a7ff-fe5fd20c0000",
+  "https://www.haaretz.co.il/news/world/middle-east/2027-01-02/ty-article/000001a2-d65a-dc56-a5ef-d77b45140000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22092643",
-  "https://www.israelhayom.co.il/travel/travel-abroad/article/22100266",
-  "https://www.israelhayom.co.il/culture/tv/article/22100320",
   "https://www.israelhayom.co.il/forreal/localy/article/22100277",
   "https://www.israelhayom.co.il/lifestyle/fashion/article/22100492",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22100518",
@@ -15472,7 +15472,10 @@
   "https://www.israelhayom.co.il/lifestyle/the-british-family/article/22194418",
   "https://www.israelhayom.co.il/news/local/article/22194459",
   "https://www.israelhayom.co.il/news/defense/article/22194520",
-  "https://www.israelhayom.co.il/culture/internet-culture/article/22194535"
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22194535",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22194604",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22194657",
+  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22194585"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16650,7 +16653,8 @@
   "https://www.jpost.com/israel-news/defense-news/article-920096",
   "https://www.jpost.com/israel-news/defense-news/article-920097",
   "https://www.jpost.com/israel-news/article-920098",
-  "https://www.jpost.com/israel-news/defense-news/article-920101"
+  "https://www.jpost.com/israel-news/defense-news/article-920101",
+  "https://www.jpost.com/israel-news/defense-news/article-920112"
  ],
  "globes": [
   "1001565252",
@@ -20335,7 +20339,8 @@
   "https://www.calcalist.co.il/calcalistech/article/bjlkorizxg",
   "https://www.calcalist.co.il/shopping/article/hjbhorummx",
   "https://www.calcalist.co.il/world_news/article/r1lvnuifxl",
-  "https://www.calcalist.co.il/local_news/article/ryrv8wiz7l"
+  "https://www.calcalist.co.il/local_news/article/ryrv8wiz7l",
+  "https://www.calcalist.co.il/local_news/article/ryo7qdigqx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
