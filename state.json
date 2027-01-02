@@ -1,7 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/byorqjiyqx",
-  "https://www.ynet.co.il/news/article/bjs901jjqe",
   "https://www.ynet.co.il/news/article/rjbabgojxg",
   "https://www.ynet.co.il/news/article/rk9o7gsyme",
   "https://www.ynet.co.il/news/article/s1t7hxskme",
@@ -2999,7 +2997,9 @@
   "https://www.ynet.co.il/news/article/ry6zhwlmme",
   "https://www.ynet.co.il/news/article/rk1p2wigqx",
   "https://www.ynet.co.il/news/article/ryyhh11ufxx",
-  "https://www.ynet.co.il/news/article/sjxvawugxl"
+  "https://www.ynet.co.il/news/article/sjxvawugxl",
+  "https://www.ynet.co.il/news/article/skxwkwufme",
+  "https://www.ynet.co.il/news/article/skrrawlmmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5373,7 +5373,8 @@
   "https://www.timesofisrael.com/liveblog_entry/irgc-bans-oil-tankers-from-docking-at-persian-gulf-and-gulf-of-oman-terminals/",
   "https://www.timesofisrael.com/liveblog_entry/at-least-10-killed-in-strikes-on-iraqs-iran-backed-militia/",
   "https://www.timesofisrael.com/liveblog_entry/sirens-set-to-sound-in-central-israel-as-iran-fires-more-missiles-2/",
-  "https://www.timesofisrael.com/liveblog_entry/sirens-set-to-sound-in-southern-israel-for-1st-time-since-us-israeli-strikes-on-iran/"
+  "https://www.timesofisrael.com/liveblog_entry/sirens-set-to-sound-in-southern-israel-for-1st-time-since-us-israeli-strikes-on-iran/",
+  "https://www.timesofisrael.com/liveblog_entry/sirens-in-southern-israel-for-1st-time-amid-iran-conflict/"
  ],
  "maariv": [
   "1393456",
@@ -7855,7 +7856,12 @@
   "1404815",
   "1404816",
   "1404817",
-  "1404818"
+  "1404818",
+  "1404819",
+  "1404820",
+  "1404821",
+  "1404822",
+  "1404823"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -12291,7 +12297,8 @@
   "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/000001a2-d3dc-d295-a7ef-dfdd512d0000",
   "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/000001a2-d452-de77-a7e7-f6f3b8670000",
   "https://www.haaretz.co.il/news/world/america/2027-01-02/ty-article/.premium/000001a2-d489-d79d-a9ab-f6a975690000",
-  "https://www.haaretz.co.il/sport/nba/2027-01-02/ty-article/000001a2-d47d-d295-a7ef-defd1d000000"
+  "https://www.haaretz.co.il/sport/nba/2027-01-02/ty-article/000001a2-d47d-d295-a7ef-defd1d000000",
+  "https://www.haaretz.co.il/gallery/2027-01-02/ty-article/.premium/000001a2-d44c-dd6f-a7ae-f76ff9c40000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/sport/offside/article/22099459",
@@ -25684,10 +25691,6 @@
   "https://www.wattan.net/ar/news/505770.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530935",
-  "https://alquds.com/ar/posts/530938",
-  "https://alquds.com/ar/posts/530939",
-  "https://alquds.com/ar/posts/530943",
   "https://alquds.com/ar/posts/530944",
   "https://alquds.com/ar/posts/530945",
   "https://alquds.com/ar/posts/530946",
@@ -28683,7 +28686,11 @@
   "https://alquds.com/ar/community/5796",
   "https://alquds.com/ar/posts/535437",
   "https://alquds.com/ar/posts/535438",
-  "https://alquds.com/ar/posts/535440"
+  "https://alquds.com/ar/posts/535440",
+  "https://alquds.com/ar/posts/535442",
+  "https://alquds.com/ar/posts/535441",
+  "https://alquds.com/ar/posts/535444",
+  "https://alquds.com/ar/posts/535445"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797420355",
@@ -32770,6 +32777,6 @@
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 2
+  "Calcalist: no pude leer la fuente": 1
  }
 }
