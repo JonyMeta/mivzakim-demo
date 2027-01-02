@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/bjxpa43kqg",
   "https://www.ynet.co.il/news/article/bk1res3j7e",
   "https://www.ynet.co.il/news/article/r1dzfrhkxl",
   "https://www.ynet.co.il/news/article/rjejgbnkxx",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/rjm6voig7l",
   "https://www.ynet.co.il/news/article/rjnveolzxl",
   "https://www.ynet.co.il/news/article/ryfqdo8gxg",
-  "https://www.ynet.co.il/news/article/r1rzydlzqg"
+  "https://www.ynet.co.il/news/article/r1rzydlzqg",
+  "https://www.ynet.co.il/news/article/ryqdsulg7e"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5468,7 +5468,8 @@
   "https://www.timesofisrael.com/liveblog_entry/hagari-outlines-wartime-measures-for-home-front-warns-of-challenging-days-ahead/",
   "https://www.timesofisrael.com/liveblog_entry/israel-suspends-gas-exports-to-egypt-report/",
   "https://www.timesofisrael.com/liveblog_entry/outlining-iran-war-goals-hagari-says-too-early-to-determine-khameneis-fate/",
-  "https://www.timesofisrael.com/liveblog_entry/iran-says-us-israeli-strikes-hit-car-factory-killing-27/"
+  "https://www.timesofisrael.com/liveblog_entry/iran-says-us-israeli-strikes-hit-car-factory-killing-27/",
+  "https://www.timesofisrael.com/liveblog_entry/israeli-strikes-on-natanz-intended-to-bury-irans-enriched-uranium-stored-there-military-official-says/"
  ],
  "maariv": [
   "1393456",
@@ -8023,7 +8024,8 @@
   "1404938",
   "1404940",
   "1404942",
-  "1404943"
+  "1404943",
+  "1404950"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -12479,7 +12481,6 @@
   "https://www.haaretz.co.il/news/world/middle-east/2027-01-02/ty-article/000001a2-d65a-dc56-a5ef-d77b45140000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/22100492",
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22100518",
   "https://www.israelhayom.co.il/lifestyle/fashion/article/22100567",
   "https://www.israelhayom.co.il/sport/israeli-basketball/article/22100345",
@@ -15478,7 +15479,8 @@
   "https://www.israelhayom.co.il/tech/tech-news/article/22194604",
   "https://www.israelhayom.co.il/tech/tech-news/article/22194657",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22194585",
-  "https://www.israelhayom.co.il/tech/tech-news/article/22194745"
+  "https://www.israelhayom.co.il/tech/tech-news/article/22194745",
+  "https://www.israelhayom.co.il/news/defense/article/22194743"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -22084,7 +22086,8 @@
   "2027-01-02 14:08 במרכז הארץ ניתן לצאת מהמרחבים המוגנים",
   "2027-01-02 14:49 בחיזבאללה הביעו סולידריות עם איראן וגינו את ישראל וארה״ב - ללא התחייבות להצטרף למערכה",
   "2027-01-02 14:50 הדובר הלאומי הגרי בהצהרה: \"פעולות המשטר האיראני הקצינו במרוץ ליכולות גרעיניות, זו סכנה\"",
-  "2027-01-02 15:18 גורם צבאי בכיר מעריך: התקיפה בנתנז גרמה לקריסת המתחם התת-קרקעי"
+  "2027-01-02 15:18 גורם צבאי בכיר מעריך: התקיפה בנתנז גרמה לקריסת המתחם התת-קרקעי",
+  "2027-01-02 15:32 נעים קאסם: חיסולו של רמטכ\"ל חיזבאללה מוחמד שרף לא ייוותר ללא תגובה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -26004,9 +26007,6 @@
   "https://www.wattan.net/ar/news/505811.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/531082",
-  "https://alquds.com/ar/posts/531085",
-  "https://alquds.com/ar/posts/531086",
   "https://alquds.com/ar/posts/531087",
   "https://alquds.com/ar/posts/531089",
   "https://alquds.com/ar/posts/531090",
@@ -29003,13 +29003,12 @@
   "https://alquds.com/ar/posts/535588",
   "https://alquds.com/ar/posts/535591",
   "https://alquds.com/ar/posts/535592",
-  "https://alquds.com/ar/posts/535593"
+  "https://alquds.com/ar/posts/535593",
+  "https://alquds.com/ar/posts/535595",
+  "https://alquds.com/ar/posts/535596",
+  "https://alquds.com/ar/posts/535597"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796572482",
-  "https://www.aljazeera.net/?t=1797444604",
-  "https://www.aljazeera.net/?t=1797442956",
-  "https://www.aljazeera.net/?t=1797445497",
   "https://www.aljazeera.net/?t=1797443184",
   "https://www.aljazeera.net/?t=1797444574",
   "https://www.aljazeera.net/?t=1797449905",
@@ -32005,7 +32004,11 @@
   "https://www.aljazeera.net/?t=1798886606",
   "https://www.aljazeera.net/?t=1798893579",
   "https://www.aljazeera.net/?t=1798891137",
-  "https://www.aljazeera.net/?t=1798805410"
+  "https://www.aljazeera.net/?t=1798805410",
+  "https://www.aljazeera.net/?t=1798894746",
+  "https://www.aljazeera.net/?t=1798886463",
+  "https://www.aljazeera.net/?t=1798893898",
+  "https://www.aljazeera.net/?t=1798895153"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -32593,7 +32596,8 @@
   "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-trump-persian-gulf-allies.html",
   "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
   "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/iran-nuclear-sites-natanz-fordo-isfahan",
-  "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/attacked-again-iran-is-likely-to-escalate-not-back-down-experts-say"
+  "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/attacked-again-iran-is-likely-to-escalate-not-back-down-experts-say",
+  "https://www.nytimes.com/2027/01/02/business/oil-prices-iran-war-hormuz.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -33160,7 +33164,5 @@
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/",
   "https://www.washingtonpost.com/world/2027/01/02/only-22-days-office-israels-eisenkot-takes-risk-renewed-war-iran/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 2
- }
+ "_racha": {}
 }
