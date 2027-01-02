@@ -5487,7 +5487,10 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-detects-new-ballistic-missile-salvo-from-iran-sirens-again-expected-in-central-israel/",
   "https://www.timesofisrael.com/liveblog_entry/trump-the-us-has-been-irans-number-one-target-it-has-killed-thousands-of-americans/",
   "https://www.timesofisrael.com/liveblog_entry/trump-democrats-opposition-to-war-gives-iran-its-single-greatest-weapon-hope/",
-  "https://www.timesofisrael.com/liveblog_entry/iranian-health-official-says-161-killed-765-injured-in-strikes-so-far/"
+  "https://www.timesofisrael.com/liveblog_entry/iranian-health-official-says-161-killed-765-injured-in-strikes-so-far/",
+  "https://www.timesofisrael.com/liveblog_entry/lebanons-president-pm-say-country-must-not-be-dragged-into-war-in-message-meant-for-hezbollah/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-detects-more-missiles-targeting-central-israel-sirens-expected-soon/",
+  "https://www.timesofisrael.com/liveblog_entry/trump-iran-designated-my-assassination-as-a-major-regime-objective/"
  ],
  "maariv": [
   "1393456",
@@ -8053,7 +8056,10 @@
   "1404970",
   "1404972",
   "1404973",
-  "1404975"
+  "1404975",
+  "1404979",
+  "1404980",
+  "1404981"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -26063,11 +26069,12 @@
   "https://www.wattan.net/ar/news/505815.html",
   "https://www.wattan.net/ar/news/505816.html",
   "https://www.wattan.net/ar/news/505817.html",
-  "https://www.wattan.net/ar/news/505818.html"
+  "https://www.wattan.net/ar/news/505818.html",
+  "https://www.wattan.net/ar/news/505819.html",
+  "https://www.wattan.net/ar/news/505820.html",
+  "https://www.wattan.net/ar/news/505821.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/531124",
-  "https://alquds.com/ar/posts/531125",
   "https://alquds.com/ar/posts/531127",
   "https://alquds.com/ar/posts/531129",
   "https://alquds.com/ar/posts/531133",
@@ -29065,10 +29072,11 @@
   "https://alquds.com/ar/posts/535618",
   "https://alquds.com/ar/posts/535624",
   "https://alquds.com/ar/posts/535627",
-  "https://alquds.com/ar/posts/535628"
+  "https://alquds.com/ar/posts/535628",
+  "https://alquds.com/ar/posts/535629",
+  "https://alquds.com/ar/posts/535630"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797452253",
   "https://www.aljazeera.net/?t=1797421215",
   "https://www.aljazeera.net/?t=1797443713",
   "https://www.aljazeera.net/?t=1797447826",
@@ -32067,7 +32075,8 @@
   "https://www.aljazeera.net/?t=1798878050",
   "https://www.aljazeera.net/?t=1798900312",
   "https://www.aljazeera.net/?t=1798886187",
-  "https://www.aljazeera.net/?t=1798005122"
+  "https://www.aljazeera.net/?t=1798005122",
+  "https://www.aljazeera.net/?t=1798889932"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -32713,7 +32722,8 @@
   "https://www.axios.com/2027/01/02/house-democrats-2027-congress-legislative-agenda",
   "https://www.axios.com/2027/01/02/trump-eisenkot-decision-strike-iran-war",
   "https://www.axios.com/2027/01/02/iran-nuclear-us-israel",
-  "https://www.axios.com/2027/01/02/democrats-fetterman-moskowitz-israel-iran-congress"
+  "https://www.axios.com/2027/01/02/democrats-fetterman-moskowitz-israel-iran-congress",
+  "https://www.axios.com/2027/01/02/trump-press-conference-iran-war"
  ],
  "cnn": [
   "https://www.cnn.com/2026/11/30/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk",
@@ -32886,7 +32896,8 @@
   "https://www.cnn.com/2027/01/02/world/video/trump-decision-to-attack-iran-closing-act-hnk-digvid",
   "https://www.cnn.com/2027/01/02/world/video/damage-seen-across-iran-after-renewed-us-israeli-strikes-hnk-digvid",
   "https://www.cnn.com/2027/01/02/middleeast/trump-iran-strikes-quagmire-analysis-intl",
-  "https://www.cnn.com/2027/01/02/politics/video/trump-iran-war-assassination-attempts-us-officials-threats-digvid"
+  "https://www.cnn.com/2027/01/02/politics/video/trump-iran-war-assassination-attempts-us-officials-threats-digvid",
+  "https://www.cnn.com/2027/01/02/middleeast/iran-strikes-us-israel-what-we-know"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
@@ -33245,5 +33256,7 @@
   "https://www.washingtonpost.com/world/2027/01/02/only-22-days-office-israels-eisenkot-takes-risk-renewed-war-iran/",
   "https://www.washingtonpost.com/national-security/2027/01/02/large-scale-strikes-meant-appear-decisive-former-mossad-official-says/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
