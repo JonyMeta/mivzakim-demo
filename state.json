@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/hy4837ijxx",
   "https://www.ynet.co.il/news/article/h1ou74iymx",
   "https://www.ynet.co.il/news/article/hjsx4nsj7g",
   "https://www.ynet.co.il/news/article/b1rarnskml",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/r1dpzmuzqe",
   "https://www.ynet.co.il/news/article/rk5dvxig7x",
   "https://www.ynet.co.il/news/article/bjq0nxizqx",
-  "https://www.ynet.co.il/news/article/s1wwrquz7e"
+  "https://www.ynet.co.il/news/article/s1wwrquz7e",
+  "https://www.ynet.co.il/news/article/bjybuximxl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7891,7 +7891,9 @@
   "1404837",
   "1404838",
   "1404840",
-  "1404841"
+  "1404841",
+  "1404842",
+  "1404843"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -32326,7 +32328,8 @@
   "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html",
   "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html",
   "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
-  "https://www.nytimes.com/2027/01/02/world/middleeast/iran-khamenei-regime-change-leadership.html"
+  "https://www.nytimes.com/2027/01/02/world/middleeast/iran-khamenei-regime-change-leadership.html",
+  "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-moab-mother-of-all-bombs.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -32851,5 +32854,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
