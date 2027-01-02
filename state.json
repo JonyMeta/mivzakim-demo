@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/bjnvoi2kxg",
   "https://www.ynet.co.il/news/article/BycXmw21Xg",
   "https://www.ynet.co.il/news/article/rjtnxw2kml",
   "https://www.ynet.co.il/news/article/sjes4d31qe",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/skw1hf8zxg",
   "https://www.ynet.co.il/news/article/rjqciyizxe",
   "https://www.ynet.co.il/news/article/hy77tkum7l",
-  "https://www.ynet.co.il/news/article/ry6mqk8mxe"
+  "https://www.ynet.co.il/news/article/ry6mqk8mxe",
+  "https://www.ynet.co.il/news/article/rj00zoflfmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5480,7 +5480,11 @@
   "https://www.timesofisrael.com/liveblog_entry/two-projectiles-said-intercepted-over-uk-base-in-cyprus-us-embassy-warns-staff-to-shelter-in-place/",
   "https://www.timesofisrael.com/liveblog_entry/transportation-minister-meets-with-aviation-chiefs-airline-execs-to-discuss-iran-war/",
   "https://www.timesofisrael.com/liveblog_entry/home-front-command-estimates-some-100000-israelis-seeking-to-return-home-from-abroad-60000-looking-to-leave-israel/",
-  "https://www.timesofisrael.com/liveblog_entry/watch-president-donald-trump-is-holding-a-press-conference-on-the-iran-war/"
+  "https://www.timesofisrael.com/liveblog_entry/watch-president-donald-trump-is-holding-a-press-conference-on-the-iran-war/",
+  "https://www.timesofisrael.com/liveblog_entry/lapid-presses-iran-case-with-eu-german-austrian-counterparts-as-western-leaders-urge-end-to-strikes/",
+  "https://www.timesofisrael.com/liveblog_entry/trump-iran-strikes-aimed-at-dismantling-and-demolishing-threat-posed-by-this-fanatical-terrorist-regime/",
+  "https://www.timesofisrael.com/liveblog_entry/defense-officials-tell-nyt-that-israel-assesses-mojtaba-khamenei-killed-in-overnight-strike/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-detects-new-ballistic-missile-salvo-from-iran-sirens-again-expected-in-central-israel/"
  ],
  "maariv": [
   "1393456",
@@ -8041,7 +8045,9 @@
   "1404954",
   "1404958",
   "1404965",
-  "1404968"
+  "1404968",
+  "1404969",
+  "1404970"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -20367,7 +20373,9 @@
   "https://www.calcalist.co.il/world_news/article/r1lvnuifxl",
   "https://www.calcalist.co.il/local_news/article/ryrv8wiz7l",
   "https://www.calcalist.co.il/local_news/article/ryo7qdigqx",
-  "https://www.calcalist.co.il/world_news/article/rybleolmmg"
+  "https://www.calcalist.co.il/world_news/article/rybleolmmg",
+  "https://www.calcalist.co.il/local_news/article/skygutuzml",
+  "https://www.calcalist.co.il/world_news/article/b1hyctlzxg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -23643,7 +23651,8 @@
   "https://www.sadanews.ps/news/367063.html",
   "https://www.sadanews.ps/news/367067.html",
   "https://www.sadanews.ps/news/367071.html",
-  "https://www.sadanews.ps/business/367075.html"
+  "https://www.sadanews.ps/business/367075.html",
+  "https://www.sadanews.ps/business/367079.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -26038,7 +26047,8 @@
   "https://www.wattan.net/ar/news/505813.html",
   "https://www.wattan.net/ar/news/505814.html",
   "https://www.wattan.net/ar/news/505815.html",
-  "https://www.wattan.net/ar/news/505816.html"
+  "https://www.wattan.net/ar/news/505816.html",
+  "https://www.wattan.net/ar/news/505817.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/531120",
@@ -32632,7 +32642,8 @@
   "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-mood-iranians.html",
   "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/iran-nuclear-sites-natanz-fordo-isfahan",
   "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/attacked-again-iran-is-likely-to-escalate-not-back-down-experts-say",
-  "https://www.nytimes.com/2027/01/02/business/oil-prices-iran-war-hormuz.html"
+  "https://www.nytimes.com/2027/01/02/business/oil-prices-iran-war-hormuz.html",
+  "https://www.nytimes.com/2027/01/02/world/middleeast/attacked-again-iran-is-likely-to-escalate-not-back-down-experts-say.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
