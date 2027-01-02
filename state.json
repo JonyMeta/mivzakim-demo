@@ -1,7 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/bjxrjxn17x",
-  "https://www.ynet.co.il/news/article/hy00tln3jxg",
   "https://www.ynet.co.il/news/article/skpkrmny7l",
   "https://www.ynet.co.il/news/article/hkh0benyxx",
   "https://www.ynet.co.il/news/article/rkp98nhkqg",
@@ -2999,7 +2997,9 @@
   "https://www.ynet.co.il/news/article/bjkw0digxe",
   "https://www.ynet.co.il/news/article/b1sxjuufql",
   "https://www.ynet.co.il/news/article/s1jmg00ifxl",
-  "https://www.ynet.co.il/news/article/hjribolgqg"
+  "https://www.ynet.co.il/news/article/hjribolgqg",
+  "https://www.ynet.co.il/news/article/hyeogu8gql",
+  "https://www.ynet.co.il/news/article/s1wqiq8g7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -8017,7 +8017,8 @@
   "1404936",
   "1404937",
   "1404938",
-  "1404940"
+  "1404940",
+  "1404942"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -22068,7 +22069,8 @@
   "2027-01-02 13:35 ליברמן הורה להפעיל את מנהלת אלון להחזרת ישראלים מחו\"ל, ארקיע נערכת לטיסות חילוץ",
   "2027-01-02 13:54 אזעקות נוספות הופעלו במרכז ובשומרון",
   "2027-01-02 14:08 במרכז הארץ ניתן לצאת מהמרחבים המוגנים",
-  "2027-01-02 14:49 בחיזבאללה הביעו סולידריות עם איראן וגינו את ישראל וארה״ב - ללא התחייבות להצטרף למערכה"
+  "2027-01-02 14:49 בחיזבאללה הביעו סולידריות עם איראן וגינו את ישראל וארה״ב - ללא התחייבות להצטרף למערכה",
+  "2027-01-02 14:50 הדובר הלאומי הגרי בהצהרה: \"פעולות המשטר האיראני הקצינו במרוץ ליכולות גרעיניות, זו סכנה\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23591,7 +23593,8 @@
   "https://www.sadanews.ps/news/367024.html",
   "https://www.sadanews.ps/news/367028.html",
   "https://www.sadanews.ps/news/367032.html",
-  "https://www.sadanews.ps/news/367036.html"
+  "https://www.sadanews.ps/news/367036.html",
+  "https://www.sadanews.ps/news/367040.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -25979,7 +25982,8 @@
   "https://www.wattan.net/ar/news/505806.html",
   "https://www.wattan.net/ar/news/505807.html",
   "https://www.wattan.net/ar/news/505808.html",
-  "https://www.wattan.net/ar/news/505809.html"
+  "https://www.wattan.net/ar/news/505809.html",
+  "https://www.wattan.net/ar/news/505810.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/531074",
@@ -33132,7 +33136,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
