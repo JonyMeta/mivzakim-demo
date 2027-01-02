@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/b1grmciymg",
   "https://www.ynet.co.il/news/article/h1ou4cikxx",
   "https://www.ynet.co.il/news/article/r1xlposjmg",
   "https://www.ynet.co.il/news/article/rjdz7nj1qg",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/hj9xrv8gxe",
   "https://www.ynet.co.il/news/article/ryoywvigql",
   "https://www.ynet.co.il/news/article/sy2konlgmx",
-  "https://www.ynet.co.il/news/article/hjwrk4umme"
+  "https://www.ynet.co.il/news/article/hjwrk4umme",
+  "https://www.ynet.co.il/news/article/b1ydkvugxx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5407,7 +5407,9 @@
   "https://www.timesofisrael.com/liveblog_entry/in-unusual-move-cabinet-to-hold-weekly-meeting-on-saturday-focusing-on-iran-war/",
   "https://www.timesofisrael.com/liveblog_entry/british-airways-cancels-flights-to-several-middle-eastern-cities/",
   "https://www.timesofisrael.com/liveblog_entry/idf-says-it-targeted-iranian-chemical-weapons-experts-no-immediate-threat-to-israel/",
-  "https://www.timesofisrael.com/liveblog_entry/liberman-convenes-ministers-government-officials-for-home-front-situational-assessment/"
+  "https://www.timesofisrael.com/liveblog_entry/liberman-convenes-ministers-government-officials-for-home-front-situational-assessment/",
+  "https://www.timesofisrael.com/liveblog_entry/israir-prepares-repatriation-flights-via-egypt-jordan-amid-israeli-airspace-closure/",
+  "https://www.timesofisrael.com/liveblog_entry/omans-sohar-port-tells-ships-to-move-to-international-waters-after-iran-threatens-tankers-sources-say/"
  ],
  "maariv": [
   "1393456",
@@ -7917,7 +7919,9 @@
   "1404854",
   "1404855",
   "1404856",
-  "1404857"
+  "1404857",
+  "1404861",
+  "1404864"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -17954,7 +17958,8 @@
   "1001569994",
   "1001569995",
   "1001569996",
-  "1001569997"
+  "1001569997",
+  "1001569998"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -28817,7 +28822,6 @@
   "https://alquds.com/ar/posts/535494"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797435648",
   "https://www.aljazeera.net/?t=1797432145",
   "https://www.aljazeera.net/?t=1797427420",
   "https://www.aljazeera.net/?t=1797426287",
@@ -31816,7 +31820,8 @@
   "https://www.aljazeera.net/?t=1798725479",
   "https://www.aljazeera.net/?t=1798874535",
   "https://www.aljazeera.net/?t=1798788151",
-  "https://www.aljazeera.net/?t=1798824117"
+  "https://www.aljazeera.net/?t=1798824117",
+  "https://www.aljazeera.net/?t=1798874177"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -32920,7 +32925,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
