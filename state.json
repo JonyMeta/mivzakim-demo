@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/hjsx4nsj7g",
   "https://www.ynet.co.il/news/article/b1rarnskml",
   "https://www.ynet.co.il/news/article/b1qetnsyqg",
   "https://www.ynet.co.il/news/article/r1gkghokme",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/bjq0nxizqx",
   "https://www.ynet.co.il/news/article/s1wwrquz7e",
   "https://www.ynet.co.il/news/article/bjybuximxl",
-  "https://www.ynet.co.il/news/article/b1tnlmuf7l"
+  "https://www.ynet.co.il/news/article/b1tnlmuf7l",
+  "https://www.ynet.co.il/news/article/sk8md78z7l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5392,7 +5392,9 @@
   "https://www.timesofisrael.com/liveblog_entry/irgc-says-it-destroyed-us-fifth-fleet-infrastructure-in-bahrain-no-confirmation/",
   "https://www.timesofisrael.com/liveblog_entry/iran-president-says-us-israel-want-to-subjugate-country/",
   "https://www.timesofisrael.com/liveblog_entry/iran-reportedly-launches-missiles-toward-cyprus-triggering-alerts-at-british-airbase/",
-  "https://www.timesofisrael.com/liveblog_entry/fresh-explosions-heard-in-dubai-bahrain/"
+  "https://www.timesofisrael.com/liveblog_entry/fresh-explosions-heard-in-dubai-bahrain/",
+  "https://www.timesofisrael.com/liveblog_entry/in-apparent-warning-to-hezbollah-aoun-urges-lebanon-be-kept-out-of-iran-war/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-says-dozens-of-fighter-jets-struck-iranian-missile-launch-sites-air-defenses/"
  ],
  "maariv": [
   "1393456",
@@ -7894,7 +7896,8 @@
   "1404841",
   "1404842",
   "1404843",
-  "1404844"
+  "1404844",
+  "1404845"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -25758,10 +25761,10 @@
   "https://www.wattan.net/ar/news/505776.html",
   "https://www.wattan.net/ar/news/505777.html",
   "https://www.wattan.net/ar/news/505778.html",
-  "https://www.wattan.net/ar/news/505779.html"
+  "https://www.wattan.net/ar/news/505779.html",
+  "https://www.wattan.net/ar/news/505780.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530957",
   "https://alquds.com/ar/posts/530958",
   "https://alquds.com/ar/posts/530959",
   "https://alquds.com/ar/posts/530961",
@@ -28760,11 +28763,10 @@
   "https://alquds.com/ar/posts/535473",
   "https://alquds.com/ar/posts/535474",
   "https://alquds.com/ar/community/5798",
-  "https://alquds.com/ar/posts/535475"
+  "https://alquds.com/ar/posts/535475",
+  "https://alquds.com/ar/posts/535476"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797426296",
-  "https://www.aljazeera.net/?t=1797435915",
   "https://www.aljazeera.net/?t=1797431482",
   "https://www.aljazeera.net/?t=1797426138",
   "https://www.aljazeera.net/?t=1797426211",
@@ -31762,7 +31764,9 @@
   "https://www.aljazeera.net/?t=1798870789",
   "https://www.aljazeera.net/?t=1798871082",
   "https://www.aljazeera.net/?t=1798872681",
-  "https://www.aljazeera.net/?t=1798868181"
+  "https://www.aljazeera.net/?t=1798868181",
+  "https://www.aljazeera.net/?t=1798873740",
+  "https://www.aljazeera.net/?t=1798871985"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -32787,7 +32791,8 @@
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/oman-comes-under-attack-NEuqGnktxZkNfiGxYGoW",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/jordan-downs-iranian-ballistic-missiles-lneSSUzFymswn4fNhBk1",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/white-house-says-iran-has-stepped-up-plots-against-trump-administration-officials-XfGwYboHfhnLPqQVSv7g",
-  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iraq-closes-airspace-as-flight-disruptions-spread-9hbbxcCR3F9BLRP5GylT"
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iraq-closes-airspace-as-flight-disruptions-spread-9hbbxcCR3F9BLRP5GylT",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iranian-president-vows-crushing-response-g66J9Vh9MRTRMG5m7Ujq"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
