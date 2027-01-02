@@ -1,7 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/sjnl7s2yml",
-  "https://www.ynet.co.il/news/article/bkm6lr3yxg",
   "https://www.ynet.co.il/news/article/rk5twrhkmg",
   "https://www.ynet.co.il/news/article/b1mnginkxe",
   "https://www.ynet.co.il/news/article/sydkpr2jxx",
@@ -2999,7 +2997,9 @@
   "https://www.ynet.co.il/news/article/ryqdsulg7e",
   "https://www.ynet.co.il/news/article/r1cshuuzqg",
   "https://www.ynet.co.il/news/article/r1uecuuf7x",
-  "https://www.ynet.co.il/news/article/sjomjy8fqe"
+  "https://www.ynet.co.il/news/article/sjomjy8fqe",
+  "https://www.ynet.co.il/news/article/syzkyfifml",
+  "https://www.ynet.co.il/news/article/rjacr008z7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -8029,7 +8029,8 @@
   "1404942",
   "1404943",
   "1404950",
-  "1404952"
+  "1404952",
+  "1404954"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -23622,7 +23623,8 @@
   "https://www.sadanews.ps/news/367044.html",
   "https://www.sadanews.ps/news/367055.html",
   "https://www.sadanews.ps/news/367059.html",
-  "https://www.sadanews.ps/news/367063.html"
+  "https://www.sadanews.ps/news/367063.html",
+  "https://www.sadanews.ps/news/367067.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -26013,10 +26015,10 @@
   "https://www.wattan.net/ar/news/505809.html",
   "https://www.wattan.net/ar/news/505810.html",
   "https://www.wattan.net/ar/news/505811.html",
-  "https://www.wattan.net/ar/news/505812.html"
+  "https://www.wattan.net/ar/news/505812.html",
+  "https://www.wattan.net/ar/news/505813.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/531089",
   "https://alquds.com/ar/posts/531090",
   "https://alquds.com/ar/posts/531091",
   "https://alquds.com/ar/posts/531092",
@@ -29015,7 +29017,8 @@
   "https://alquds.com/ar/posts/535595",
   "https://alquds.com/ar/posts/535596",
   "https://alquds.com/ar/posts/535597",
-  "https://alquds.com/ar/posts/535601"
+  "https://alquds.com/ar/posts/535601",
+  "https://alquds.com/ar/community/5804"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797443184",
@@ -33173,7 +33176,8 @@
   "https://www.washingtonpost.com/world/2026/12/31/irans-foreign-minister-says-country-is-primed-more-war-2027/",
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/",
-  "https://www.washingtonpost.com/world/2027/01/02/only-22-days-office-israels-eisenkot-takes-risk-renewed-war-iran/"
+  "https://www.washingtonpost.com/world/2027/01/02/only-22-days-office-israels-eisenkot-takes-risk-renewed-war-iran/",
+  "https://www.washingtonpost.com/national-security/2027/01/02/large-scale-strikes-meant-appear-decisive-former-mossad-official-says/"
  ],
  "_racha": {}
 }
