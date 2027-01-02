@@ -1,7 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/byim011j1xl",
-  "https://www.ynet.co.il/news/article/skvuezjkqe",
   "https://www.ynet.co.il/news/article/skj6lzoyqx",
   "https://www.ynet.co.il/news/article/r1kwzfsyme",
   "https://www.ynet.co.il/news/article/ryd8xmsjxl",
@@ -2999,7 +2997,9 @@
   "https://www.ynet.co.il/news/article/hjblpfimxx",
   "https://www.ynet.co.il/news/article/bkhcpflz7l",
   "https://www.ynet.co.il/news/article/h1jsoglgme",
-  "https://www.ynet.co.il/news/article/bjewkgumqx"
+  "https://www.ynet.co.il/news/article/bjewkgumqx",
+  "https://www.ynet.co.il/news/article/rjpvfg8gqx",
+  "https://www.ynet.co.il/news/article/rjv85f8gqe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5381,7 +5381,9 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-says-most-iranian-missiles-fired-at-israel-have-been-intercepted/",
   "https://www.timesofisrael.com/liveblog_entry/debris-projectiles-fall-on-several-sites-in-oman-state-tv-reports/",
   "https://www.timesofisrael.com/liveblog_entry/un-watchdog-iaea-seeks-nuclear-safety-information-from-iran/",
-  "https://www.timesofisrael.com/liveblog_entry/us-israeli-strikes-kill-13-injure-20-in-southern-iran-state-media-reports/"
+  "https://www.timesofisrael.com/liveblog_entry/us-israeli-strikes-kill-13-injure-20-in-southern-iran-state-media-reports/",
+  "https://www.timesofisrael.com/liveblog_entry/golan-holds-situational-assessment-with-security-rescue-agencies-amid-renewed-iran-fighting/",
+  "https://www.timesofisrael.com/liveblog_entry/us-intelligence-chiefs-say-iran-accelerating-chemical-weapons-development/"
  ],
  "maariv": [
   "1393456",
@@ -23361,7 +23363,9 @@
   "https://www.sadanews.ps/news/366922.html",
   "https://www.sadanews.ps/articles/366926.html",
   "https://www.sadanews.ps/news/366930.html",
-  "https://www.sadanews.ps/news/366934.html"
+  "https://www.sadanews.ps/news/366934.html",
+  "https://www.sadanews.ps/news/366938.html",
+  "https://www.sadanews.ps/news/366942.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -25715,7 +25719,8 @@
   "https://www.wattan.net/ar/news/505770.html",
   "https://www.wattan.net/ar/news/505771.html",
   "https://www.wattan.net/ar/news/505772.html",
-  "https://www.wattan.net/ar/news/505773.html"
+  "https://www.wattan.net/ar/news/505773.html",
+  "https://www.wattan.net/ar/news/505774.html"
  ],
  "alquds": [
   "https://alquds.com/ar/posts/530946",
@@ -32735,7 +32740,8 @@
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/israel-says-it-launches-new-wave-of-attacks-targeting-iran-HBRTPcPiKzSn0mUgQzhK",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/top-iranian-security-official-vows-to-strike-back-at-u-s--vtbzZAJ0pQAqUqZHXaa9",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-a-e-says-1-killed-by-interception-debris-P8QyixpOQV1R0AweqC52",
-  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-threatens-mideast-oil-terminals-CwfkhyMJk99CujMQryd7"
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-threatens-mideast-oil-terminals-CwfkhyMJk99CujMQryd7",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/oman-comes-under-attack-NEuqGnktxZkNfiGxYGoW"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
