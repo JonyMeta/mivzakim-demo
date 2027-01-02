@@ -1,7 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/sksj7ctyxg",
-  "https://www.ynet.co.il/news/article/bks8irtkxl",
   "https://www.ynet.co.il/news/article/bkdd9akyml",
   "https://www.ynet.co.il/news/article/rjhz000ykql",
   "https://www.ynet.co.il/news/article/hjck3jq1me",
@@ -2999,7 +2997,9 @@
   "https://www.ynet.co.il/news/article/h12uoabgxx",
   "https://www.ynet.co.il/news/article/hkgy9aszql",
   "https://www.ynet.co.il/news/article/rkbyjasmmg",
-  "https://www.ynet.co.il/news/article/bksj2arg7x"
+  "https://www.ynet.co.il/news/article/bksj2arg7x",
+  "https://www.ynet.co.il/news/article/b1y76pbzml",
+  "https://www.ynet.co.il/news/article/ry0itpbfxe"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5331,7 +5331,9 @@
   "https://www.timesofisrael.com/liveblog_entry/hegseth-irans-finding-out-what-happens-when-you-kill-our-people-and-threaten-our-homeland/",
   "https://www.timesofisrael.com/liveblog_entry/home-front-command-issues-all-clear-after-iranian-missile-volleys-dozens-treated-for-minor-injuries-amid-attacks/",
   "https://www.timesofisrael.com/liveblog_entry/white-house-says-it-declassified-intel-demonstrating-why-iran-attack-was-necessary/",
-  "https://www.timesofisrael.com/liveblog_entry/explosions-heard-in-uae-iraq-after-us-israeli-strikes-on-iran/"
+  "https://www.timesofisrael.com/liveblog_entry/explosions-heard-in-uae-iraq-after-us-israeli-strikes-on-iran/",
+  "https://www.timesofisrael.com/liveblog_entry/sirens-set-to-sound-in-central-israel-as-iran-fires-more-missiles/",
+  "https://www.timesofisrael.com/liveblog_entry/fm-lapid-diplomacy-with-iran-failed-due-to-regimes-intransigence-goal-of-operation-is-focused-and-defined/"
  ],
  "maariv": [
   "1393456",
@@ -17784,7 +17786,9 @@
   "1001569986",
   "1001569987",
   "1001569988",
-  "1001569989"
+  "1001569989",
+  "1001569990",
+  "1001569991"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -32095,7 +32099,10 @@
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/hours-ago-the-de-facto-saudi-leader-tried-to-stop-trump-from-resuming-major-strikes",
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/flights-are-suspended-at-tehrans-main-international-airport",
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/police-and-bomb-disposal-teams-scour-sites-in-israel",
-  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/coons-calls-strikes-reckless-escalation"
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/coons-calls-strikes-reckless-escalation",
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/us-central-command-says-strikes-against-irans-islamic-revolutionary-guard-corps-are-ongoing",
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/hegseth-says-intelligence-shows-irans-insatiable-appetite-for-terror",
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/lebanons-prime-minister-calls-for-reason-to-prevail"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -32487,7 +32494,9 @@
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/israeli-military-official-says-no-sign-of-hezbollah-joining-fight-icxpqGVR9AzWdKhjgmJb",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-accuses-iran-of-seeking-to-place-chemical-weapons-on-missiles-DJ52IQpw3AhEiN3Ygb5k",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/israeli-prime-minister-warns-of-challenging-days-ahead-CBCxdIpDfZ8wDYnQNFA8",
-  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/jordan-says-it-intercepted-missiles-in-its-airspace-7O2XHMrsIlTYha549Jo5"
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/jordan-says-it-intercepted-missiles-in-its-airspace-7O2XHMrsIlTYha549Jo5",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/video-shows-aftermath-of-strikes-in-mashhad-iran-70lzBEb3m12F7qsino7D",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/what-is-aerosolized-fentanyl--qpGk2vn81VcCvphiDuOs"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
@@ -32559,6 +32568,6 @@
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
  "_racha": {
-  "Maariv: no pude leer la fuente": 2
+  "Maariv: no pude leer la fuente": 3
  }
 }
