@@ -1,7 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/rjdz7nj1qg",
-  "https://www.ynet.co.il/news/article/b1cnq3s1qe",
   "https://www.ynet.co.il/news/article/rykrp2jkmx",
   "https://www.ynet.co.il/news/article/rkbx02jymx",
   "https://www.ynet.co.il/news/article/hyrmpajj7l",
@@ -2999,7 +2997,9 @@
   "https://www.ynet.co.il/news/article/hjwrk4umme",
   "https://www.ynet.co.il/news/article/b1ydkvugxx",
   "https://www.ynet.co.il/news/article/hym11j4ummg",
-  "https://www.ynet.co.il/news/article/hj5l3eufxl"
+  "https://www.ynet.co.il/news/article/hj5l3eufxl",
+  "https://www.ynet.co.il/news/article/hyd7a4ufml",
+  "https://www.ynet.co.il/news/article/hkey0vlgxx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5410,7 +5410,8 @@
   "https://www.timesofisrael.com/liveblog_entry/liberman-convenes-ministers-government-officials-for-home-front-situational-assessment/",
   "https://www.timesofisrael.com/liveblog_entry/israir-prepares-repatriation-flights-via-egypt-jordan-amid-israeli-airspace-closure/",
   "https://www.timesofisrael.com/liveblog_entry/omans-sohar-port-tells-ships-to-move-to-international-waters-after-iran-threatens-tankers-sources-say/",
-  "https://www.timesofisrael.com/liveblog_entry/us-israeli-strikes-hit-petrochemical-complex-in-western-iran-report/"
+  "https://www.timesofisrael.com/liveblog_entry/us-israeli-strikes-hit-petrochemical-complex-in-western-iran-report/",
+  "https://www.timesofisrael.com/liveblog_entry/tel-aviv-sees-most-siren-heavy-night-since-oct-7-with-21-alerts-in-eight-hours/"
  ],
  "maariv": [
   "1393456",
@@ -7925,7 +7926,8 @@
   "1404864",
   "1404865",
   "1404866",
-  "1404868"
+  "1404868",
+  "1404870"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -17964,7 +17966,8 @@
   "1001569995",
   "1001569996",
   "1001569997",
-  "1001569998"
+  "1001569998",
+  "1001570000"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -20216,7 +20219,9 @@
   "https://www.calcalist.co.il/local_news/article/sjnt3mlzxe",
   "https://www.calcalist.co.il/world_news/article/rjrbg4lgqx",
   "https://www.calcalist.co.il/world_news/article/bkaqm48gxe",
-  "https://www.calcalist.co.il/world_news/article/ry00gs4ifml"
+  "https://www.calcalist.co.il/world_news/article/ry00gs4ifml",
+  "https://www.calcalist.co.il/local_news/article/rjmn54umqe",
+  "https://www.calcalist.co.il/world_news/article/rksuhvigxl"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -25828,7 +25833,6 @@
   "https://www.wattan.net/ar/news/505792.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530987",
   "https://alquds.com/ar/posts/530988",
   "https://alquds.com/ar/posts/530989",
   "https://alquds.com/ar/posts/530992",
@@ -28827,7 +28831,8 @@
   "https://alquds.com/ar/posts/535493",
   "https://alquds.com/ar/posts/535494",
   "https://alquds.com/ar/posts/535499",
-  "https://alquds.com/ar/posts/535501"
+  "https://alquds.com/ar/posts/535501",
+  "https://alquds.com/ar/posts/535502"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797432145",
