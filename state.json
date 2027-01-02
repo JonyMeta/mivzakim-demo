@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/b1rarnskml",
   "https://www.ynet.co.il/news/article/b1qetnsyqg",
   "https://www.ynet.co.il/news/article/r1gkghokme",
   "https://www.ynet.co.il/news/article/hjhfbbi1mx",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/s1wwrquz7e",
   "https://www.ynet.co.il/news/article/bjybuximxl",
   "https://www.ynet.co.il/news/article/b1tnlmuf7l",
-  "https://www.ynet.co.il/news/article/sk8md78z7l"
+  "https://www.ynet.co.il/news/article/sk8md78z7l",
+  "https://www.ynet.co.il/news/article/sjnmtqumml"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5394,7 +5394,8 @@
   "https://www.timesofisrael.com/liveblog_entry/iran-reportedly-launches-missiles-toward-cyprus-triggering-alerts-at-british-airbase/",
   "https://www.timesofisrael.com/liveblog_entry/fresh-explosions-heard-in-dubai-bahrain/",
   "https://www.timesofisrael.com/liveblog_entry/in-apparent-warning-to-hezbollah-aoun-urges-lebanon-be-kept-out-of-iran-war/",
-  "https://www.timesofisrael.com/liveblog_entry/idf-says-dozens-of-fighter-jets-struck-iranian-missile-launch-sites-air-defenses/"
+  "https://www.timesofisrael.com/liveblog_entry/idf-says-dozens-of-fighter-jets-struck-iranian-missile-launch-sites-air-defenses/",
+  "https://www.timesofisrael.com/liveblog_entry/iraq-syria-close-airspace-for-24-hours-amid-regional-escalation/"
  ],
  "maariv": [
   "1393456",
@@ -20174,7 +20175,8 @@
   "https://www.calcalist.co.il/world_news/article/bkckcphfxl",
   "https://www.calcalist.co.il/local_news/article/r1d2y0bf7x",
   "https://www.calcalist.co.il/world_news/article/byx8kmumxe",
-  "https://www.calcalist.co.il/world_news/article/bklxbqizxx"
+  "https://www.calcalist.co.il/world_news/article/bklxbqizxx",
+  "https://www.calcalist.co.il/local_news/article/rjui00x8m7l"
  ],
  "_model": "gemini-3.5-flash-lite",
  "kan": [
@@ -32117,7 +32119,8 @@
   "https://www.iranintl.com/en/202701029819",
   "https://www.iranintl.com/en/202701026769",
   "https://www.iranintl.com/en/202701025928",
-  "https://www.iranintl.com/en/202701027759"
+  "https://www.iranintl.com/en/202701027759",
+  "https://www.iranintl.com/en/202701026091"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -32863,5 +32866,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
