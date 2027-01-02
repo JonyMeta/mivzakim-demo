@@ -1,7 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/s19whviyxl",
-  "https://www.ynet.co.il/news/article/bk3xi00i17e",
   "https://www.ynet.co.il/news/article/rjvpekj1xx",
   "https://www.ynet.co.il/news/article/r1xmxqjjqg",
   "https://www.ynet.co.il/news/article/b1grmciymg",
@@ -2999,7 +2997,9 @@
   "https://www.ynet.co.il/news/article/rji9jvlmmg",
   "https://www.ynet.co.il/news/article/sjz5kxummg",
   "https://www.ynet.co.il/news/article/rk0sq4ugmx",
-  "https://www.ynet.co.il/news/article/s1ekx4lm7e"
+  "https://www.ynet.co.il/news/article/s1ekx4lm7e",
+  "https://www.ynet.co.il/news/article/hj9xrv8gxe",
+  "https://www.ynet.co.il/news/article/ryoywvigql"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5403,7 +5403,9 @@
   "https://www.timesofisrael.com/liveblog_entry/rocket-sirens-sound-in-gaza-border-community-of-nahal-oz/",
   "https://www.timesofisrael.com/liveblog_entry/idf-says-siren-in-nahal-oz-was-false-alarm/",
   "https://www.timesofisrael.com/liveblog_entry/iran-claims-it-arrested-members-of-armed-cells-affiliated-with-us-and-israel/",
-  "https://www.timesofisrael.com/liveblog_entry/idf-confirms-it-targeted-khamenei-in-overnight-strike-fate-remains-unclear/"
+  "https://www.timesofisrael.com/liveblog_entry/idf-confirms-it-targeted-khamenei-in-overnight-strike-fate-remains-unclear/",
+  "https://www.timesofisrael.com/liveblog_entry/in-unusual-move-cabinet-to-hold-weekly-meeting-on-saturday-focusing-on-iran-war/",
+  "https://www.timesofisrael.com/liveblog_entry/british-airways-cancels-flights-to-several-middle-eastern-cities/"
  ],
  "maariv": [
   "1393456",
@@ -16534,7 +16536,8 @@
   "https://www.jpost.com/israel-news/article-920089",
   "https://www.jpost.com/israel-news/defense-news/article-920096",
   "https://www.jpost.com/israel-news/defense-news/article-920097",
-  "https://www.jpost.com/israel-news/article-920098"
+  "https://www.jpost.com/israel-news/article-920098",
+  "https://www.jpost.com/israel-news/defense-news/article-920101"
  ],
  "globes": [
   "1001565252",
@@ -20199,7 +20202,8 @@
   "https://www.calcalist.co.il/world_news/article/bklxbqizxx",
   "https://www.calcalist.co.il/local_news/article/rjui00x8m7l",
   "https://www.calcalist.co.il/local_news/article/sjnt3mlzxe",
-  "https://www.calcalist.co.il/world_news/article/rjrbg4lgqx"
+  "https://www.calcalist.co.il/world_news/article/rjrbg4lgqx",
+  "https://www.calcalist.co.il/world_news/article/bkaqm48gxe"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -25808,7 +25812,6 @@
   "https://www.wattan.net/ar/news/505789.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530970",
   "https://alquds.com/ar/posts/530984",
   "https://alquds.com/ar/posts/530985",
   "https://alquds.com/ar/posts/530986",
@@ -28807,7 +28810,8 @@
   "https://alquds.com/ar/posts/535488",
   "https://alquds.com/ar/posts/535489",
   "https://alquds.com/ar/posts/535490",
-  "https://alquds.com/ar/posts/535491"
+  "https://alquds.com/ar/posts/535491",
+  "https://alquds.com/ar/posts/535493"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797417870",
