@@ -1,7 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/rkpytdnkqe",
-  "https://www.ynet.co.il/news/article/r1j1ovhyqe",
   "https://www.ynet.co.il/news/article/sytgnp3kxx",
   "https://www.ynet.co.il/news/article/syyd6v2jmg",
   "https://www.ynet.co.il/news/article/skvkap2jql",
@@ -2999,7 +2997,9 @@
   "https://www.ynet.co.il/news/article/hkhojt8f7e",
   "https://www.ynet.co.il/news/article/r1uxnylfqe",
   "https://www.ynet.co.il/news/article/r17qpyizmx",
-  "https://www.ynet.co.il/news/article/sy3z0figme"
+  "https://www.ynet.co.il/news/article/sy3z0figme",
+  "https://www.ynet.co.il/news/article/syj4ycifxg",
+  "https://www.ynet.co.il/news/article/rkeyeq8zxg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5486,7 +5486,8 @@
   "https://www.timesofisrael.com/liveblog_entry/defense-officials-tell-nyt-that-israel-assesses-mojtaba-khamenei-killed-in-overnight-strike/",
   "https://www.timesofisrael.com/liveblog_entry/idf-detects-new-ballistic-missile-salvo-from-iran-sirens-again-expected-in-central-israel/",
   "https://www.timesofisrael.com/liveblog_entry/trump-the-us-has-been-irans-number-one-target-it-has-killed-thousands-of-americans/",
-  "https://www.timesofisrael.com/liveblog_entry/trump-democrats-opposition-to-war-gives-iran-its-single-greatest-weapon-hope/"
+  "https://www.timesofisrael.com/liveblog_entry/trump-democrats-opposition-to-war-gives-iran-its-single-greatest-weapon-hope/",
+  "https://www.timesofisrael.com/liveblog_entry/iranian-health-official-says-161-killed-765-injured-in-strikes-so-far/"
  ],
  "maariv": [
   "1393456",
@@ -23660,7 +23661,9 @@
   "https://www.sadanews.ps/news/367067.html",
   "https://www.sadanews.ps/news/367071.html",
   "https://www.sadanews.ps/business/367075.html",
-  "https://www.sadanews.ps/business/367079.html"
+  "https://www.sadanews.ps/business/367079.html",
+  "https://www.sadanews.ps/quick-video/367083.html",
+  "https://www.sadanews.ps/quick-video/367084.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -32879,7 +32882,8 @@
   "https://www.cnn.com/2027/01/01/politics/us-intel-iran-chemical-weapons",
   "https://www.cnn.com/2027/01/02/world/video/trump-decision-to-attack-iran-closing-act-hnk-digvid",
   "https://www.cnn.com/2027/01/02/world/video/damage-seen-across-iran-after-renewed-us-israeli-strikes-hnk-digvid",
-  "https://www.cnn.com/2027/01/02/middleeast/trump-iran-strikes-quagmire-analysis-intl"
+  "https://www.cnn.com/2027/01/02/middleeast/trump-iran-strikes-quagmire-analysis-intl",
+  "https://www.cnn.com/2027/01/02/politics/video/trump-iran-war-assassination-attempts-us-officials-threats-digvid"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
@@ -33162,7 +33166,9 @@
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/trump-discusses-iran-strikes-in-presser-with-rubio-and-hegseth-gaDzvWeDNTIl7c4QvaPX",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/trump-says-patience-with-iran-is-running-out-lI5TVdcqIrswiPqItXy9",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/trump-says-iran-s-retaliation-has-been-weak-so-far-KoYwsSXqCeAbvoSdlr0S",
-  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/president-trump-reiterates-claims-of-aerosolized-fentanyl-threat-H9ZG5meAjBfxJT00zvvi"
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/president-trump-reiterates-claims-of-aerosolized-fentanyl-threat-H9ZG5meAjBfxJT00zvvi",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/trump-says-iran-strikes-could-last-for-days-H7QEGzFDsOIqQt0bLm2v",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/trump-puts-pressure-on-democrats-over-iran-war-rlCNx0Eykv5k8vaIOdmc"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
