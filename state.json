@@ -1,7 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/sjy5daqkxe",
-  "https://www.ynet.co.il/news/article/sk5dia5ymx",
   "https://www.ynet.co.il/news/article/r1ea3a9yme",
   "https://www.ynet.co.il/news/article/rk6t60qkxe",
   "https://www.ynet.co.il/news/article/skurxkokql",
@@ -2999,7 +2997,9 @@
   "https://www.ynet.co.il/news/article/bjowe11ufml",
   "https://www.ynet.co.il/news/article/bkilfw8m7g",
   "https://www.ynet.co.il/news/article/s1rysgufmx",
-  "https://www.ynet.co.il/news/article/rk5qsblm7e"
+  "https://www.ynet.co.il/news/article/rk5qsblm7e",
+  "https://www.ynet.co.il/news/article/r1nbrbufmx",
+  "https://www.ynet.co.il/news/article/hkcuzbimxl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -21827,7 +21827,8 @@
   "2027-01-02 04:46 טראמפ: סיכוי של 50-50, אולי 70-30, שמוג'תבא חמינאי חוסל",
   "2027-01-02 05:13 איראן: מתקן הגרעין בפורדו הותקף בידי ישראל וארה\"ב",
   "2027-01-02 05:55 יו\"ר הפרלמנט האיראני, שדווח כי היה יעד למתקפה: \"ננקום את דם אחינו\"",
-  "2027-01-02 07:03 צה״ל: פתחנו בגל תקיפות נגד מערך הטילים הבליסטיים וההגנה של איראן"
+  "2027-01-02 07:03 צה״ל: פתחנו בגל תקיפות נגד מערך הטילים הבליסטיים וההגנה של איראן",
+  "2027-01-02 07:14 משמרות המהפכה מאיימים: כל מסוף נפט במפרץ שיאפשר עגינת מכליות מ-15:30 יהפוך למטרה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23311,7 +23312,9 @@
   "https://www.sadanews.ps/news/366867.html",
   "https://www.sadanews.ps/business/366871.html",
   "https://www.sadanews.ps/news/366875.html",
-  "https://www.sadanews.ps/business/366879.html"
+  "https://www.sadanews.ps/business/366879.html",
+  "https://www.sadanews.ps/news/366890.html",
+  "https://www.sadanews.ps/news/366894.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -25658,10 +25661,11 @@
   "https://www.wattan.net/ar/news/505763.html",
   "https://www.wattan.net/ar/news/505764.html",
   "https://www.wattan.net/ar/news/505765.html",
-  "https://www.wattan.net/ar/news/505766.html"
+  "https://www.wattan.net/ar/news/505766.html",
+  "https://www.wattan.net/ar/news/505767.html",
+  "https://www.wattan.net/ar/news/505768.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530923",
   "https://alquds.com/ar/posts/530925",
   "https://alquds.com/ar/posts/530926",
   "https://alquds.com/ar/posts/530934",
@@ -28660,11 +28664,10 @@
   "https://alquds.com/ar/posts/535432",
   "https://alquds.com/ar/community/5795",
   "https://alquds.com/ar/posts/535433",
-  "https://alquds.com/ar/posts/535434"
+  "https://alquds.com/ar/posts/535434",
+  "https://alquds.com/ar/community/5796"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797431955",
-  "https://www.aljazeera.net/?t=1797408879",
   "https://www.aljazeera.net/?t=1797420355",
   "https://www.aljazeera.net/?t=1797431976",
   "https://www.aljazeera.net/?t=1797426995",
@@ -31662,7 +31665,9 @@
   "https://www.aljazeera.net/?t=1798857634",
   "https://www.aljazeera.net/?t=1798841722",
   "https://www.aljazeera.net/?t=1798854469",
-  "https://www.aljazeera.net/?t=1798859291"
+  "https://www.aljazeera.net/?t=1798859291",
+  "https://www.aljazeera.net/?t=1798861940",
+  "https://www.aljazeera.net/?t=1798866300"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -32743,8 +32748,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
