@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/r1ea3a9yme",
   "https://www.ynet.co.il/news/article/rk6t60qkxe",
   "https://www.ynet.co.il/news/article/skurxkokql",
   "https://www.ynet.co.il/news/article/b1oefkiyqe",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/s1rysgufmx",
   "https://www.ynet.co.il/news/article/rk5qsblm7e",
   "https://www.ynet.co.il/news/article/r1nbrbufmx",
-  "https://www.ynet.co.il/news/article/hkcuzbimxl"
+  "https://www.ynet.co.il/news/article/hkcuzbimxl",
+  "https://www.ynet.co.il/news/article/sy6wvblfmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5368,7 +5368,8 @@
   "https://www.timesofisrael.com/liveblog_entry/us-military-posts-footage-showing-aggressive-strikes-on-iran-this-morning/",
   "https://www.timesofisrael.com/liveblog_entry/iranian-red-crescent-21-out-of-37-provinces-hit-in-us-israeli-strikes/",
   "https://www.timesofisrael.com/liveblog_entry/idf-posts-footage-showing-initial-strikes-on-iran-says-hundreds-of-military-targets-hit/",
-  "https://www.timesofisrael.com/liveblog_entry/one-killed-two-others-hurt-from-interception-debris-in-dubai-amid-iranian-attacks/"
+  "https://www.timesofisrael.com/liveblog_entry/one-killed-two-others-hurt-from-interception-debris-in-dubai-amid-iranian-attacks/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-announces-strikes-targeting-irans-ballistic-missile-and-air-defense-capabilities/"
  ],
  "maariv": [
   "1393456",
@@ -20113,7 +20114,7 @@
   "https://www.calcalist.co.il/world_news/article/bkckcphfxl",
   "https://www.calcalist.co.il/local_news/article/r1d2y0bf7x"
  ],
- "_model": "gemini-3.1-flash-lite",
+ "_model": "gemini-3.5-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -23314,7 +23315,9 @@
   "https://www.sadanews.ps/news/366875.html",
   "https://www.sadanews.ps/business/366879.html",
   "https://www.sadanews.ps/news/366890.html",
-  "https://www.sadanews.ps/news/366894.html"
+  "https://www.sadanews.ps/news/366894.html",
+  "https://www.sadanews.ps/news/366895.html",
+  "https://www.sadanews.ps/news/366896.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -25666,8 +25669,6 @@
   "https://www.wattan.net/ar/news/505768.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530925",
-  "https://alquds.com/ar/posts/530926",
   "https://alquds.com/ar/posts/530934",
   "https://alquds.com/ar/posts/530935",
   "https://alquds.com/ar/posts/530938",
@@ -28665,7 +28666,9 @@
   "https://alquds.com/ar/community/5795",
   "https://alquds.com/ar/posts/535433",
   "https://alquds.com/ar/posts/535434",
-  "https://alquds.com/ar/community/5796"
+  "https://alquds.com/ar/community/5796",
+  "https://alquds.com/ar/posts/535437",
+  "https://alquds.com/ar/posts/535438"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797420355",
@@ -32452,7 +32455,8 @@
   "https://www.cnn.com/2027/01/01/world/video/israel-us-iran-strike-tel-aviv-air-raid-siren-robertson",
   "https://www.cnn.com/2027/01/01/world/video/supreme-leader-role-sadjadpour-cnni-fast",
   "https://www.cnn.com/2027/01/01/politics/democrats-congress-iran-war-trump",
-  "https://www.cnn.com/2027/01/01/politics/us-intel-iran-chemical-weapons"
+  "https://www.cnn.com/2027/01/01/politics/us-intel-iran-chemical-weapons",
+  "https://www.cnn.com/2027/01/02/world/video/trump-decision-to-attack-iran-closing-act-hnk-digvid"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
@@ -32677,7 +32681,8 @@
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-s-foreign-minister-says-u-s-main-danger-to-peace-I5176mqSmtBemdqa1PXY",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-israel-strikes-cut-off-key-iranian-transport-connections-xJVhU3vkyJGa6AVeXmA0",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/dubai-flights-impacted-due-to-partial-closure-of-u-a-e-airspace-UruelqoXZ0rggV6HUw0v",
-  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/-island-targeted-with-huge-u-s-bomb-has-featured-in-past-u-s-disputes-BJGtny9Lk3DjSSFPKFqf"
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/-island-targeted-with-huge-u-s-bomb-has-featured-in-past-u-s-disputes-BJGtny9Lk3DjSSFPKFqf",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/israel-says-it-launches-new-wave-of-attacks-targeting-iran-HBRTPcPiKzSn0mUgQzhK"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
@@ -32748,5 +32753,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
