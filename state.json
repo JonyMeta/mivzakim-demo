@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/r1y0r11qyxe",
   "https://www.ynet.co.il/news/article/syvgfbq1me",
   "https://www.ynet.co.il/news/article/rjbppzcy7e",
   "https://www.ynet.co.il/news/article/r1plab9yqg",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/bj9l4crz7e",
   "https://www.ynet.co.il/news/article/hkv11sasm7l",
   "https://www.ynet.co.il/news/article/by3u8chgme",
-  "https://www.ynet.co.il/news/article/r1lhiarf7x"
+  "https://www.ynet.co.il/news/article/r1lhiarf7x",
+  "https://www.ynet.co.il/news/article/bjevu0szmx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7795,7 +7795,8 @@
   "1404777",
   "1404778",
   "1404780",
-  "1404781"
+  "1404781",
+  "1404782"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -21765,7 +21766,9 @@
   "2027-01-02 03:29 דיווח: ארצות הברית תקפה את הר המכוש באיראן",
   "2027-01-02 03:45 מערכת הבריאות עברה למתכונת חירום: בתי החולים מעבירים מטופלים לתת-הקרקע",
   "2027-01-02 03:49 המל\"ל: איראן תנסה לפגע בישראלים בעולם ולשגר כטב\"מים ליעדים יהודיים במדינות עוטף איראן",
-  "2027-01-02 03:51 התרעות מקדימות הופעלו גם באמירויות; סעודיה יירטה 5 טילים בליסטיים מאיראן ששוגרו לעברה"
+  "2027-01-02 03:51 התרעות מקדימות הופעלו גם באמירויות; סעודיה יירטה 5 טילים בליסטיים מאיראן ששוגרו לעברה",
+  "2027-01-02 03:56 הרמטכ\"ל זמיר: יצאנו למערכה כדי לפגוע בתוכנית הגרעין ובפיתוח נשק איראני להשמדה המונית",
+  "2027-01-02 03:59 הרמטכ\"ל: יצאנו למערכה כדי לפגוע בתוכנית הגרעין ובניסיונות איראן לפתח נשק להשמדה המונית"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -28594,8 +28597,6 @@
   "https://alquds.com/ar/posts/535402"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797420159",
-  "https://www.aljazeera.net/?t=1797417767",
   "https://www.aljazeera.net/?t=1797419515",
   "https://www.aljazeera.net/?t=1797425739",
   "https://www.aljazeera.net/?t=1797423372",
@@ -31593,7 +31594,9 @@
   "https://www.aljazeera.net/?t=1798837190",
   "https://www.aljazeera.net/?t=1798846943",
   "https://www.aljazeera.net/?t=1798851377",
-  "https://www.aljazeera.net/?t=1798848609"
+  "https://www.aljazeera.net/?t=1798848609",
+  "https://www.aljazeera.net/?t=1798851287",
+  "https://www.aljazeera.net/?t=1798846891"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -32559,7 +32562,8 @@
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-central-command-warns-iranians-to-remain-indoors-JVjji7kHgoVdE32OzMug",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/trump-to-hold-news-conference-at-9-a-m-et-saturday-xACXAyz52JQUHmdRmoWF",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/strikes-targeting-iranian-nuclear-sites-not-previously-hit-israeli-official-says-Fy4K9nFuZZIe9z8mdHvw",
-  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-declares-missile-and-drone-campaign-against-u-s-and-israel-2TClJ9RVzaXcNkAWgNeG"
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-declares-missile-and-drone-campaign-against-u-s-and-israel-2TClJ9RVzaXcNkAWgNeG",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iraq-says-attacks-hit-baghdad-three-other-provinces-1OKNSs4UNmnt1s5ZiXUe"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
