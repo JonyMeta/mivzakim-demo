@@ -5425,7 +5425,8 @@
   "https://www.timesofisrael.com/liveblog_entry/lufthansa-suspends-flights-to-several-middle-eastern-destinations/",
   "https://www.timesofisrael.com/liveblog_entry/arkia-cancels-flights-through-tomorrow-afternoon-prepares-for-repatriation-flights/",
   "https://www.timesofisrael.com/liveblog_entry/home-front-command-chief-urges-public-to-follow-safety-guidelines-amid-iran-war/",
-  "https://www.timesofisrael.com/liveblog_entry/irgc-rejects-us-claim-of-assassination-plots-developing-chemical-weapons/"
+  "https://www.timesofisrael.com/liveblog_entry/irgc-rejects-us-claim-of-assassination-plots-developing-chemical-weapons/",
+  "https://www.timesofisrael.com/liveblog_entry/belgium-voices-concern-over-renewed-us-israel-iran-hostilities-urges-diplomacy/"
  ],
  "maariv": [
   "1393456",
@@ -12397,8 +12398,6 @@
   "https://www.haaretz.co.il/news/world/middle-east/2027-01-02/ty-article/.highlight/000001a2-d5ac-d79d-a9ab-f7acf7c30004"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/defense/article/22099443",
-  "https://www.israelhayom.co.il/health/article/22099364",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22098780",
   "https://www.israelhayom.co.il/business/article/22099280",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22099911",
@@ -15396,7 +15395,9 @@
   "https://www.israelhayom.co.il/culture/internet-culture/article/22193685",
   "https://www.israelhayom.co.il/news/local/article/22193665",
   "https://www.israelhayom.co.il/culture/internet-culture/article/22193763",
-  "https://www.israelhayom.co.il/travel/aviation/article/22193812"
+  "https://www.israelhayom.co.il/travel/aviation/article/22193812",
+  "https://www.israelhayom.co.il/travel/aviation/article/22193808",
+  "https://www.israelhayom.co.il/business/article/22193782"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -21977,7 +21978,8 @@
   "2027-01-02 10:29 דובר צה״ל מאשר: ישראל תקפה את המנהיג העליון של איראן מוג׳תבא חמינאי",
   "2027-01-02 10:32 דובר צה״ל במענה לשאלת כאן חדשות: נערכנו למלחמה רב-זירתית, עיבינו את ההגנה בצפון",
   "2027-01-02 11:30 יו\"ר הרשימה המשותפת גינה: אייזנקוט מביא איתו מלחמה כבר בחודש הראשון לכהונתו",
-  "2027-01-02 11:38 דיווחים בעיראק: ישראל וארה״ב תוקפות מיליציות פרו-איראניות ברחבי המדינה"
+  "2027-01-02 11:38 דיווחים בעיראק: ישראל וארה״ב תוקפות מיליציות פרו-איראניות ברחבי המדינה",
+  "2027-01-02 12:03 מזכירו הצבאי של ראש הממשלה עדכן את ראש האופיזיציה נתניהו כמה שעות לפני התקיפה"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -25868,8 +25870,6 @@
   "https://www.wattan.net/ar/news/505795.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530999",
-  "https://alquds.com/ar/posts/531000",
   "https://alquds.com/ar/posts/531002",
   "https://alquds.com/ar/posts/531003",
   "https://alquds.com/ar/posts/531005",
@@ -28867,10 +28867,11 @@
   "https://alquds.com/ar/posts/535509",
   "https://alquds.com/ar/posts/535510",
   "https://alquds.com/ar/posts/535511",
-  "https://alquds.com/ar/posts/535512"
+  "https://alquds.com/ar/posts/535512",
+  "https://alquds.com/ar/posts/535517",
+  "https://alquds.com/ar/posts/535518"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797427763",
   "https://www.aljazeera.net/?t=1797433300",
   "https://www.aljazeera.net/?t=1797436082",
   "https://www.aljazeera.net/?t=1797439174",
@@ -31869,7 +31870,8 @@
   "https://www.aljazeera.net/?t=1798880392",
   "https://www.aljazeera.net/?t=1798875203",
   "https://www.aljazeera.net/?t=1798877016",
-  "https://www.aljazeera.net/?t=1798707383"
+  "https://www.aljazeera.net/?t=1798707383",
+  "https://www.aljazeera.net/?t=1798880669"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
