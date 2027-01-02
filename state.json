@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/s1jo0131mx",
   "https://www.ynet.co.il/news/article/rjsuug2jxx",
   "https://www.ynet.co.il/news/article/rjz6og217g",
   "https://www.ynet.co.il/news/article/h1dpienkqx",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/syzuhr8mmx",
   "https://www.ynet.co.il/news/article/hjh00nrlzxx",
   "https://www.ynet.co.il/news/article/bycyyiifxx",
-  "https://www.ynet.co.il/news/article/bjawxlufqg"
+  "https://www.ynet.co.il/news/article/bjawxlufqg",
+  "https://www.ynet.co.il/news/article/by9zwilz7x"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7955,7 +7955,8 @@
   "1404878",
   "1404879",
   "1404881",
-  "1404886"
+  "1404886",
+  "1404889"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -20257,7 +20258,8 @@
   "https://www.calcalist.co.il/local_news/article/rjmn54umqe",
   "https://www.calcalist.co.il/world_news/article/rksuhvigxl",
   "https://www.calcalist.co.il/local_news/article/s1dhavlmmg",
-  "https://www.calcalist.co.il/calcalistech/article/bjlkorizxg"
+  "https://www.calcalist.co.il/calcalistech/article/bjlkorizxg",
+  "https://www.calcalist.co.il/shopping/article/hjbhorummx"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -23499,7 +23501,8 @@
   "https://www.sadanews.ps/news/366990.html",
   "https://www.sadanews.ps/news/366994.html",
   "https://www.sadanews.ps/quick-video/366998.html",
-  "https://www.sadanews.ps/quick-video/366999.html"
+  "https://www.sadanews.ps/quick-video/366999.html",
+  "https://www.sadanews.ps/articles/367000.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -25878,8 +25881,6 @@
   "https://www.wattan.net/ar/news/505796.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/531002",
-  "https://alquds.com/ar/posts/531003",
   "https://alquds.com/ar/posts/531005",
   "https://alquds.com/ar/posts/531006",
   "https://alquds.com/ar/posts/531007",
@@ -28877,7 +28878,9 @@
   "https://alquds.com/ar/posts/535511",
   "https://alquds.com/ar/posts/535512",
   "https://alquds.com/ar/posts/535517",
-  "https://alquds.com/ar/posts/535518"
+  "https://alquds.com/ar/posts/535518",
+  "https://alquds.com/ar/posts/535523",
+  "https://alquds.com/ar/posts/535524"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1796827286",
