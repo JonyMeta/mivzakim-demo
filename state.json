@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/rysufwjj7x",
   "https://www.ynet.co.il/news/article/s19whviyxl",
   "https://www.ynet.co.il/news/article/bk3xi00i17e",
   "https://www.ynet.co.il/news/article/rjvpekj1xx",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/hyo9cx8gmg",
   "https://www.ynet.co.il/news/article/rji9jvlmmg",
   "https://www.ynet.co.il/news/article/sjz5kxummg",
-  "https://www.ynet.co.il/news/article/rk0sq4ugmx"
+  "https://www.ynet.co.il/news/article/rk0sq4ugmx",
+  "https://www.ynet.co.il/news/article/s1ekx4lm7e"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5400,7 +5400,8 @@
   "https://www.timesofisrael.com/liveblog_entry/eisenkot-to-meet-with-security-chiefs-convene-security-cabinet-amid-escalation-with-iran/",
   "https://www.timesofisrael.com/liveblog_entry/us-embassy-in-riyadh-hit-by-drones-sources-say/",
   "https://www.timesofisrael.com/liveblog_entry/un-watchdog-iaea-says-iran-confirms-attacks-on-fordo-nuclear-facility-no-radiation-reported/",
-  "https://www.timesofisrael.com/liveblog_entry/rocket-sirens-sound-in-gaza-border-community-of-nahal-oz/"
+  "https://www.timesofisrael.com/liveblog_entry/rocket-sirens-sound-in-gaza-border-community-of-nahal-oz/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-says-siren-in-nahal-oz-was-false-alarm/"
  ],
  "maariv": [
   "1393456",
@@ -7909,7 +7910,8 @@
   "1404853",
   "1404854",
   "1404855",
-  "1404856"
+  "1404856",
+  "1404857"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -21918,7 +21920,8 @@
   "2027-01-02 08:48 טראמפ הסיר חיסיון ממידע מודיעיני: איראן תכננה להתנקש בי ובבכירים ופיתחה נשק כימי",
   "2027-01-02 09:29 מד\"א: גבר כבן 70 נכווה ונפצע בינוני במזרח ירושלים, ככל הנראה כתוצאה מרסיסים",
   "2027-01-02 09:29 מד\"א: גבר בן 64 נכווה ונפצע קשה במזרח ירושלים, ככל הנראה כתוצאה משברי יירוט",
-  "2027-01-02 09:52 נשיא לבנון עאון: \"לא לפתוח חזיתות שאינן משרתות את האינטרסים של המדינה\""
+  "2027-01-02 09:52 נשיא לבנון עאון: \"לא לפתוח חזיתות שאינן משרתות את האינטרסים של המדינה\"",
+  "2027-01-02 10:29 דובר צה״ל מאשר: ישראל תקפה את המנהיג העליון של איראן מוג׳תבא חמינאי"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -23427,7 +23430,8 @@
   "https://www.sadanews.ps/news/366974.html",
   "https://www.sadanews.ps/news/366978.html",
   "https://www.sadanews.ps/news/366982.html",
-  "https://www.sadanews.ps/news/366986.html"
+  "https://www.sadanews.ps/news/366986.html",
+  "https://www.sadanews.ps/news/366990.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -25800,10 +25804,6 @@
   "https://www.wattan.net/ar/news/505789.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530962",
-  "https://alquds.com/ar/posts/530963",
-  "https://alquds.com/ar/posts/530964",
-  "https://alquds.com/ar/posts/530966",
   "https://alquds.com/ar/posts/530969",
   "https://alquds.com/ar/posts/530970",
   "https://alquds.com/ar/posts/530984",
@@ -28799,7 +28799,11 @@
   "https://alquds.com/ar/posts/535476",
   "https://alquds.com/ar/posts/535479",
   "https://alquds.com/ar/posts/535480",
-  "https://alquds.com/ar/posts/535483"
+  "https://alquds.com/ar/posts/535483",
+  "https://alquds.com/ar/posts/535487",
+  "https://alquds.com/ar/posts/535488",
+  "https://alquds.com/ar/posts/535489",
+  "https://alquds.com/ar/posts/535490"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797417870",
