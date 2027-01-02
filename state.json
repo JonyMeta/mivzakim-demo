@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/hkrwhznj7x",
   "https://www.ynet.co.il/news/article/rylzamh1xg",
   "https://www.ynet.co.il/news/article/b1r0gm31xe",
   "https://www.ynet.co.il/news/article/b1pz7m3ymx",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/sy8endimml",
   "https://www.ynet.co.il/news/article/syyyhdlzmg",
   "https://www.ynet.co.il/news/article/ryto8d8zql",
-  "https://www.ynet.co.il/news/article/h1q3bp8z7l"
+  "https://www.ynet.co.il/news/article/h1q3bp8z7l",
+  "https://www.ynet.co.il/news/article/syl2pwumxl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5455,7 +5455,10 @@
   "https://www.timesofisrael.com/liveblog_entry/irans-health-ministry-says-us-israeli-strikes-killed-97-wounded-hundreds/",
   "https://www.timesofisrael.com/liveblog_entry/iranian-missile-debris-falls-at-18-sites-across-west-bank-pa-says/",
   "https://www.timesofisrael.com/liveblog_entry/golan-says-security-rescue-forces-mobilized-pledges-regular-public-updates-on-iran-war/",
-  "https://www.timesofisrael.com/liveblog_entry/drone-strikes-us-embassy-in-qatar-causing-damage-but-no-injuries/"
+  "https://www.timesofisrael.com/liveblog_entry/drone-strikes-us-embassy-in-qatar-causing-damage-but-no-injuries/",
+  "https://www.timesofisrael.com/liveblog_entry/government-approves-up-to-14-8-million-in-aid-for-residents-whose-homes-were-damaged-in-iran-war/",
+  "https://www.timesofisrael.com/liveblog_entry/coalition-of-iraqi-political-parties-blames-us-israel-for-deadly-strikes/",
+  "https://www.timesofisrael.com/liveblog_entry/turkey-tells-iran-it-is-ready-to-support-restart-of-diplomacy-sources-say/"
  ],
  "maariv": [
   "1393456",
@@ -18051,7 +18054,8 @@
   "1001570004",
   "1001570005",
   "1001570006",
-  "1001570007"
+  "1001570007",
+  "1001570008"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -20309,7 +20313,8 @@
   "https://www.calcalist.co.il/local_news/article/s1dhavlmmg",
   "https://www.calcalist.co.il/calcalistech/article/bjlkorizxg",
   "https://www.calcalist.co.il/shopping/article/hjbhorummx",
-  "https://www.calcalist.co.il/world_news/article/r1lvnuifxl"
+  "https://www.calcalist.co.il/world_news/article/r1lvnuifxl",
+  "https://www.calcalist.co.il/local_news/article/ryrv8wiz7l"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -22043,7 +22048,8 @@
   "2027-01-02 13:11 צה\"ל הודיע: פתחנו בתקיפה נרחבת באתר העשרת האורניום הגדול ביותר באיראן - בנתנז",
   "2027-01-02 13:33 אזעקות הופעלו במרכז הארץ",
   "2027-01-02 13:35 ליברמן הורה להפעיל את מנהלת אלון להחזרת ישראלים מחו\"ל, ארקיע נערכת לטיסות חילוץ",
-  "2027-01-02 13:54 אזעקות נוספות הופעלו במרכז ובשומרון"
+  "2027-01-02 13:54 אזעקות נוספות הופעלו במרכז ובשומרון",
+  "2027-01-02 14:08 במרכז הארץ ניתן לצאת מהמרחבים המוגנים"
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -25953,7 +25959,6 @@
   "https://www.wattan.net/ar/news/505806.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/531066",
   "https://alquds.com/ar/posts/531067",
   "https://alquds.com/ar/posts/531068",
   "https://alquds.com/ar/posts/531070",
@@ -28952,11 +28957,10 @@
   "https://alquds.com/ar/posts/535568",
   "https://alquds.com/ar/posts/535570",
   "https://alquds.com/ar/posts/535571",
-  "https://alquds.com/ar/posts/535572"
+  "https://alquds.com/ar/posts/535572",
+  "https://alquds.com/ar/posts/535573"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797341098",
-  "https://www.aljazeera.net/?t=1797439342",
   "https://www.aljazeera.net/?t=1797443154",
   "https://www.aljazeera.net/?t=1797446258",
   "https://www.aljazeera.net/?t=1797428500",
@@ -31954,7 +31958,9 @@
   "https://www.aljazeera.net/?t=1798878553",
   "https://www.aljazeera.net/?t=1798886652",
   "https://www.aljazeera.net/?t=1798883553",
-  "https://www.aljazeera.net/?t=1798875560"
+  "https://www.aljazeera.net/?t=1798875560",
+  "https://www.aljazeera.net/?t=1798887025",
+  "https://www.aljazeera.net/?t=1798885818"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
