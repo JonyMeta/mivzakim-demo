@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/rykrp2jkmx",
   "https://www.ynet.co.il/news/article/rkbx02jymx",
   "https://www.ynet.co.il/news/article/hyrmpajj7l",
   "https://www.ynet.co.il/news/article/b1te3ajkme",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/hym11j4ummg",
   "https://www.ynet.co.il/news/article/hj5l3eufxl",
   "https://www.ynet.co.il/news/article/hyd7a4ufml",
-  "https://www.ynet.co.il/news/article/hkey0vlgxx"
+  "https://www.ynet.co.il/news/article/hkey0vlgxx",
+  "https://www.ynet.co.il/news/article/byy7rnig7g"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5411,7 +5411,8 @@
   "https://www.timesofisrael.com/liveblog_entry/israir-prepares-repatriation-flights-via-egypt-jordan-amid-israeli-airspace-closure/",
   "https://www.timesofisrael.com/liveblog_entry/omans-sohar-port-tells-ships-to-move-to-international-waters-after-iran-threatens-tankers-sources-say/",
   "https://www.timesofisrael.com/liveblog_entry/us-israeli-strikes-hit-petrochemical-complex-in-western-iran-report/",
-  "https://www.timesofisrael.com/liveblog_entry/tel-aviv-sees-most-siren-heavy-night-since-oct-7-with-21-alerts-in-eight-hours/"
+  "https://www.timesofisrael.com/liveblog_entry/tel-aviv-sees-most-siren-heavy-night-since-oct-7-with-21-alerts-in-eight-hours/",
+  "https://www.timesofisrael.com/liveblog_entry/lapid-to-israelis-abroad-we-will-make-every-effort-to-help/"
  ],
  "maariv": [
   "1393456",
@@ -7927,7 +7928,10 @@
   "1404865",
   "1404866",
   "1404868",
-  "1404870"
+  "1404870",
+  "1404871",
+  "1404872",
+  "1404873"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -12373,9 +12377,6 @@
   "https://www.haaretz.co.il/news/education/2027-01-02/ty-article/000001a2-d584-d295-a7ef-dfcdf4850000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/europe/article/22099836",
-  "https://www.israelhayom.co.il/culture/tv/article/22088560",
-  "https://www.israelhayom.co.il/sport/world-basketball/article/22099853",
   "https://www.israelhayom.co.il/weather/article/22099417",
   "https://www.israelhayom.co.il/news/defense/article/22099443",
   "https://www.israelhayom.co.il/health/article/22099364",
@@ -15372,7 +15373,10 @@
   "https://www.israelhayom.co.il/business/article/22193413",
   "https://www.israelhayom.co.il/news/defense/article/22193589",
   "https://www.israelhayom.co.il/travel/aviation/article/22193547",
-  "https://www.israelhayom.co.il/news/politics/article/22193308"
+  "https://www.israelhayom.co.il/news/politics/article/22193308",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22193685",
+  "https://www.israelhayom.co.il/news/local/article/22193665",
+  "https://www.israelhayom.co.il/culture/internet-culture/article/22193763"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -17967,7 +17971,8 @@
   "1001569996",
   "1001569997",
   "1001569998",
-  "1001570000"
+  "1001570000",
+  "1001570001"
  ],
  "calcalist": [
   "https://www.calcalist.co.il/local_news/article/bk45odfyql",
@@ -32187,7 +32192,8 @@
   "https://www.iranintl.com/en/202701025928",
   "https://www.iranintl.com/en/202701027759",
   "https://www.iranintl.com/en/202701026091",
-  "https://www.iranintl.com/en/202701026539"
+  "https://www.iranintl.com/en/202701026539",
+  "https://www.iranintl.com/en/202701025167"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
