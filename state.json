@@ -1,8 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/rko11tmjyxx",
-  "https://www.ynet.co.il/news/article/h1w8azsymg",
-  "https://www.ynet.co.il/news/article/rktnwmsjqg",
   "https://www.ynet.co.il/news/article/hy4837ijxx",
   "https://www.ynet.co.il/news/article/h1ou74iymx",
   "https://www.ynet.co.il/news/article/hjsx4nsj7g",
@@ -2999,7 +2996,10 @@
   "https://www.ynet.co.il/news/article/byfae7izxg",
   "https://www.ynet.co.il/news/article/hkz1111xufqg",
   "https://www.ynet.co.il/news/article/byyezqlgqx",
-  "https://www.ynet.co.il/news/article/r1dpzmuzqe"
+  "https://www.ynet.co.il/news/article/r1dpzmuzqe",
+  "https://www.ynet.co.il/news/article/rk5dvxig7x",
+  "https://www.ynet.co.il/news/article/bjq0nxizqx",
+  "https://www.ynet.co.il/news/article/s1wwrquz7e"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5390,7 +5390,9 @@
   "https://www.timesofisrael.com/liveblog_entry/sirens-set-to-sound-in-central-southern-israel-as-iran-fires-more-missiles/",
   "https://www.timesofisrael.com/liveblog_entry/indias-modi-urges-restraint-in-the-middle-east-warns-of-risks-to-energy-security-trade/",
   "https://www.timesofisrael.com/liveblog_entry/irgc-says-it-destroyed-us-fifth-fleet-infrastructure-in-bahrain-no-confirmation/",
-  "https://www.timesofisrael.com/liveblog_entry/iran-president-says-us-israel-want-to-subjugate-country/"
+  "https://www.timesofisrael.com/liveblog_entry/iran-president-says-us-israel-want-to-subjugate-country/",
+  "https://www.timesofisrael.com/liveblog_entry/iran-reportedly-launches-missiles-toward-cyprus-triggering-alerts-at-british-airbase/",
+  "https://www.timesofisrael.com/liveblog_entry/fresh-explosions-heard-in-dubai-bahrain/"
  ],
  "maariv": [
   "1393456",
@@ -25750,10 +25752,10 @@
   "https://www.wattan.net/ar/news/505775.html",
   "https://www.wattan.net/ar/news/505776.html",
   "https://www.wattan.net/ar/news/505777.html",
-  "https://www.wattan.net/ar/news/505778.html"
+  "https://www.wattan.net/ar/news/505778.html",
+  "https://www.wattan.net/ar/news/505779.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530952",
   "https://alquds.com/ar/posts/530953",
   "https://alquds.com/ar/community/5487",
   "https://alquds.com/ar/posts/530957",
@@ -28752,10 +28754,10 @@
   "https://alquds.com/ar/posts/535468",
   "https://alquds.com/ar/posts/535469",
   "https://alquds.com/ar/posts/535470",
-  "https://alquds.com/ar/posts/535473"
+  "https://alquds.com/ar/posts/535473",
+  "https://alquds.com/ar/posts/535474"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797432723",
   "https://www.aljazeera.net/?t=1797426296",
   "https://www.aljazeera.net/?t=1797435915",
   "https://www.aljazeera.net/?t=1797431482",
@@ -31754,7 +31756,8 @@
   "https://www.aljazeera.net/?t=1798868601",
   "https://www.aljazeera.net/?t=1798870789",
   "https://www.aljazeera.net/?t=1798871082",
-  "https://www.aljazeera.net/?t=1798872681"
+  "https://www.aljazeera.net/?t=1798872681",
+  "https://www.aljazeera.net/?t=1798868181"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
