@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/hjhmcg9yqx",
   "https://www.ynet.co.il/news/article/hju7ox51ql",
   "https://www.ynet.co.il/news/article/bjc8gzckmg",
   "https://www.ynet.co.il/news/article/ryWvZWc1Xl",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/by1wkarfqe",
   "https://www.ynet.co.il/news/article/hk6caabgqx",
   "https://www.ynet.co.il/news/article/rkbelrbfqg",
-  "https://www.ynet.co.il/news/article/skf2wcrmxx"
+  "https://www.ynet.co.il/news/article/skf2wcrmxx",
+  "https://www.ynet.co.il/news/article/sjwzx0hz7l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5339,7 +5339,8 @@
   "https://www.timesofisrael.com/liveblog_entry/iraq-says-three-sites-belonging-to-iran-backed-militia-hit-in-attacks/",
   "https://www.timesofisrael.com/liveblog_entry/us-has-used-mother-of-all-bombs-on-iranian-sites-us-official-tells-cnn/",
   "https://www.timesofisrael.com/liveblog_entry/trump-to-hold-press-conference-with-defense-chiefs-later-today-on-iran-war/",
-  "https://www.timesofisrael.com/liveblog_entry/report-us-has-attacked-irans-pickaxe-mountain-heavily-fortified-site-linked-to-nuclear-program/"
+  "https://www.timesofisrael.com/liveblog_entry/report-us-has-attacked-irans-pickaxe-mountain-heavily-fortified-site-linked-to-nuclear-program/",
+  "https://www.timesofisrael.com/liveblog_entry/iran-launches-fresh-ballistic-missile-attack-targeting-northern-israel/"
  ],
  "maariv": [
   "1393456",
@@ -12224,8 +12225,6 @@
   "https://www.haaretz.co.il/sport/magazine/sport/2027-01-02/ty-article/000001a2-d3d7-d295-a7ef-dfdf9e890000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/22099255",
-  "https://www.israelhayom.co.il/forreal/localy/article/22099333",
   "https://www.israelhayom.co.il/news/geopolitics/article/22099362",
   "https://www.israelhayom.co.il/horoscopes/aries/article/22039933",
   "https://www.israelhayom.co.il/horoscopes/taurus/article/22039934",
@@ -15223,7 +15222,9 @@
   "https://www.israelhayom.co.il/news/geopolitics/article/22192396",
   "https://www.israelhayom.co.il/travel/aviation/article/22192428",
   "https://www.israelhayom.co.il/news/world-news/usa/article/22192458",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22192508"
+  "https://www.israelhayom.co.il/news/world-news/usa/article/22192508",
+  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22192517",
+  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22192561"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -32133,7 +32134,8 @@
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-incoming-chair-of-the-senate-armed-forces-committee-criticizes-the-strikes",
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jordan-says-it-is-facing-a-missile-attack",
   "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/reports-of-deaths-and-injuries-begin-to-surface-in-iranian-media",
-  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/democrats-threaten-to-withhold-funding-over-war"
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/democrats-threaten-to-withhold-funding-over-war",
+  "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/state-department-raises-uae-travel-advisory-to-level-4-do-not-travel"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
@@ -32346,7 +32348,8 @@
   "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
   "https://www.cnn.com/2027/01/01/world/video/us-strikes-iran-israel-treene-intl",
   "https://www.cnn.com/2027/01/01/world/video/israel-tel-aviv-sirens-iran-latam-intl",
-  "https://www.cnn.com/2027/01/01/world/video/israel-us-iran-strike-tel-aviv-air-raid-siren-robertson"
+  "https://www.cnn.com/2027/01/01/world/video/israel-us-iran-strike-tel-aviv-air-raid-siren-robertson",
+  "https://www.cnn.com/2027/01/01/world/video/supreme-leader-role-sadjadpour-cnni-fast"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
@@ -32532,7 +32535,9 @@
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-central-command-declares-major-combat-operations-against-iran-8CLOy2O5zOKERo4JIHVn",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-warns-citizens-not-to-travel-to-gulf-countries-z5oAFsOlNOQU5uaVImN7",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/democrats-vow-action-to-rein-in-trump-after-iran-strike-Fu2Q2CCCNoOVMEVYi4Ku",
-  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/map-of-explosions-in-iran-iQ0fngoQyKx1e5XRVvn6"
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/map-of-explosions-in-iran-iQ0fngoQyKx1e5XRVvn6",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/israeli-official-says-regime-change-not-the-goal-in-iran-x98kU8b8kda1aNhAOvG0",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-drops-mother-of-all-bombs-on-iran-f6Uq8UvmwOu44WoLO3Io"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
