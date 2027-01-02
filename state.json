@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/h1dpienkqx",
   "https://www.ynet.co.il/news/article/h1xtrx2jqe",
   "https://www.ynet.co.il/news/article/byq3bb3yqx",
   "https://www.ynet.co.il/news/article/b1aux112jqg",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/bjawxlufqg",
   "https://www.ynet.co.il/news/article/by9zwilz7x",
   "https://www.ynet.co.il/news/article/sk00azuum7l",
-  "https://www.ynet.co.il/news/article/syg48l8mql"
+  "https://www.ynet.co.il/news/article/syg48l8mql",
+  "https://www.ynet.co.il/news/article/bytfpuigmg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -12411,7 +12411,8 @@
   "https://www.haaretz.co.il/sport/uzi-dan/2027-01-02/ty-article-magazine/.premium/000001a2-d2fa-dc56-a5ef-d7fbdd4c0000",
   "https://www.haaretz.co.il/news/world/middle-east/2027-01-02/ty-article/.highlight/000001a2-d5ac-d79d-a9ab-f7acf7c30004",
   "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/.premium/000001a2-d5ca-d295-a7ef-dfcb633c0000",
-  "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/000001a2-d602-d295-a7ef-decb05160000"
+  "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/000001a2-d602-d295-a7ef-decb05160000",
+  "https://www.haaretz.co.il/opinions/2027-01-02/ty-article-opinion/.premium/000001a2-d5f4-de77-a7e7-f7f5b9770000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/food/recipes/article/21821925",
@@ -21999,7 +22000,8 @@
   "2027-01-02 10:32 דובר צה״ל במענה לשאלת כאן חדשות: נערכנו למלחמה רב-זירתית, עיבינו את ההגנה בצפון",
   "2027-01-02 11:30 יו\"ר הרשימה המשותפת גינה: אייזנקוט מביא איתו מלחמה כבר בחודש הראשון לכהונתו",
   "2027-01-02 11:38 דיווחים בעיראק: ישראל וארה״ב תוקפות מיליציות פרו-איראניות ברחבי המדינה",
-  "2027-01-02 12:03 מזכירו הצבאי של ראש הממשלה עדכן את ראש האופיזיציה נתניהו כמה שעות לפני התקיפה"
+  "2027-01-02 12:03 מזכירו הצבאי של ראש הממשלה עדכן את ראש האופיזיציה נתניהו כמה שעות לפני התקיפה",
+  "2027-01-02 12:55 שר החוץ של איראן טוען: \"מוג'תבא חמינאי שרד את ניסיון החיסול\""
  ],
  "sada": [
   "https://www.sadanews.ps/business/358076.html",
@@ -25896,8 +25898,6 @@
   "https://www.wattan.net/ar/news/505799.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/531039",
-  "https://alquds.com/ar/posts/531041",
   "https://alquds.com/ar/posts/531044",
   "https://alquds.com/ar/posts/531045",
   "https://alquds.com/ar/posts/531046",
@@ -28895,7 +28895,9 @@
   "https://alquds.com/ar/posts/535543",
   "https://alquds.com/ar/posts/535545",
   "https://alquds.com/ar/posts/535546",
-  "https://alquds.com/ar/community/5800"
+  "https://alquds.com/ar/community/5800",
+  "https://alquds.com/ar/posts/535547",
+  "https://alquds.com/ar/posts/535548"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797436385",
