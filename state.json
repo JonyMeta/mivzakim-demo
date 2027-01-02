@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/sydkpr2jxx",
   "https://www.ynet.co.il/news/article/ry4v00e3kmx",
   "https://www.ynet.co.il/news/article/b12uzu31xg",
   "https://www.ynet.co.il/news/article/ryu17l21qe",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/syzkyfifml",
   "https://www.ynet.co.il/news/article/rjacr008z7x",
   "https://www.ynet.co.il/news/article/s1njey8mqe",
-  "https://www.ynet.co.il/news/article/rjcvzylgqe"
+  "https://www.ynet.co.il/news/article/rjcvzylgqe",
+  "https://www.ynet.co.il/news/article/hjuoxf8g7l"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5473,7 +5473,10 @@
   "https://www.timesofisrael.com/liveblog_entry/iaf-has-conducted-joint-strikes-directly-alongside-us-in-current-iran-conflict-israel-also-struck-targets-in-iraq/",
   "https://www.timesofisrael.com/liveblog_entry/idf-detects-new-ballistic-missile-salvo-from-iran-sirens-expected-in-central-israel/",
   "https://www.timesofisrael.com/liveblog_entry/idf-says-several-terror-operatives-targeted-in-gaza-strikes-amid-iran-conflict/",
-  "https://www.timesofisrael.com/liveblog_entry/burnham-says-uk-not-involved-in-strikes-on-iran-does-not-support-them/"
+  "https://www.timesofisrael.com/liveblog_entry/burnham-says-uk-not-involved-in-strikes-on-iran-does-not-support-them/",
+  "https://www.timesofisrael.com/liveblog_entry/no-reports-of-injuries-following-latest-iranian-attack-on-central-israel/",
+  "https://www.timesofisrael.com/liveblog_entry/eisenkot-says-iran-campaign-limited-in-scope-but-could-evolve/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-publishes-footage-of-strikes-on-iran-says-over-200-fighter-jets-were-involved/"
  ],
  "maariv": [
   "1393456",
@@ -12489,12 +12492,6 @@
   "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/.premium/000001a2-d668-de77-a7e7-f6f9b2b90000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22100518",
-  "https://www.israelhayom.co.il/lifestyle/fashion/article/22100567",
-  "https://www.israelhayom.co.il/sport/israeli-basketball/article/22100345",
-  "https://www.israelhayom.co.il/sport/israeli-soccer/article/22100652",
-  "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22100690",
-  "https://www.israelhayom.co.il/culture/tv/article/22100529",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22100638",
   "https://www.israelhayom.co.il/sport/offside/article/22100725",
   "https://www.israelhayom.co.il/tech/tech-news/article/22100606",
@@ -15488,7 +15485,13 @@
   "https://www.israelhayom.co.il/tech/tech-news/article/22194657",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22194585",
   "https://www.israelhayom.co.il/tech/tech-news/article/22194745",
-  "https://www.israelhayom.co.il/news/defense/article/22194743"
+  "https://www.israelhayom.co.il/news/defense/article/22194743",
+  "https://www.israelhayom.co.il/sport/world-basketball/article/22194832",
+  "https://www.israelhayom.co.il/sport/world-soccer/article/22194825",
+  "https://www.israelhayom.co.il/news/local/article/22194003",
+  "https://www.israelhayom.co.il/culture/tv/article/22194785",
+  "https://www.israelhayom.co.il/business/article/22194875",
+  "https://www.israelhayom.co.il/tech/tech-news/article/22194890"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -16668,7 +16671,8 @@
   "https://www.jpost.com/israel-news/article-920098",
   "https://www.jpost.com/israel-news/defense-news/article-920101",
   "https://www.jpost.com/israel-news/defense-news/article-920112",
-  "https://www.jpost.com/israel-news/defense-news/article-920111"
+  "https://www.jpost.com/israel-news/defense-news/article-920111",
+  "https://www.jpost.com/israel-news/politics-and-diplomacy/article-920114"
  ],
  "globes": [
   "1001565252",
@@ -26021,13 +26025,10 @@
   "https://www.wattan.net/ar/news/505811.html",
   "https://www.wattan.net/ar/news/505812.html",
   "https://www.wattan.net/ar/news/505813.html",
-  "https://www.wattan.net/ar/news/505814.html"
+  "https://www.wattan.net/ar/news/505814.html",
+  "https://www.wattan.net/ar/news/505815.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/531091",
-  "https://alquds.com/ar/posts/531092",
-  "https://alquds.com/ar/community/5488",
-  "https://alquds.com/ar/posts/531096",
   "https://alquds.com/ar/posts/531099",
   "https://alquds.com/ar/posts/531100",
   "https://alquds.com/ar/posts/531102",
@@ -29023,7 +29024,11 @@
   "https://alquds.com/ar/posts/535597",
   "https://alquds.com/ar/posts/535601",
   "https://alquds.com/ar/community/5804",
-  "https://alquds.com/ar/community/5805"
+  "https://alquds.com/ar/community/5805",
+  "https://alquds.com/ar/posts/535605",
+  "https://alquds.com/ar/posts/535606",
+  "https://alquds.com/ar/posts/535607",
+  "https://alquds.com/ar/posts/535608"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797451832",
@@ -32840,7 +32845,8 @@
   "https://www.cnn.com/2027/01/01/politics/democrats-congress-iran-war-trump",
   "https://www.cnn.com/2027/01/01/politics/us-intel-iran-chemical-weapons",
   "https://www.cnn.com/2027/01/02/world/video/trump-decision-to-attack-iran-closing-act-hnk-digvid",
-  "https://www.cnn.com/2027/01/02/world/video/damage-seen-across-iran-after-renewed-us-israeli-strikes-hnk-digvid"
+  "https://www.cnn.com/2027/01/02/world/video/damage-seen-across-iran-after-renewed-us-israeli-strikes-hnk-digvid",
+  "https://www.cnn.com/2027/01/02/middleeast/trump-iran-strikes-quagmire-analysis-intl"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
@@ -33112,7 +33118,8 @@
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iraq-bans-oil-transhipments-omani-and-emirati-ports-ask-tankers-to-leave-hormuz-area-c24fsjpJHNjvCT5u7zvi",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-embassies-in-bahrain-kuwait-hit-in-aerial-attack-HKgCObexdDipj0pT9adp",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/israel-says-no-immediate-chemical-threat-from-iran-252zA7gJAG0XLrWLzaic",
-  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/traffic-in-strait-of-hormuz-grinds-to-a-halt-snnDyndTivVe7UXoktH7"
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/traffic-in-strait-of-hormuz-grinds-to-a-halt-snnDyndTivVe7UXoktH7",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/watch-why-the-u-s-and-israel-are-reigniting-war-with-iran-HmB7LXvQO9F5t8TE0Bc1"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
