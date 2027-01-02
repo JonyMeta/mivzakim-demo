@@ -1,10 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/syyd6v2jmg",
-  "https://www.ynet.co.il/news/article/skvkap2jql",
-  "https://www.ynet.co.il/news/article/s1ollon1ml",
-  "https://www.ynet.co.il/news/article/rjv1qohyqx",
-  "https://www.ynet.co.il/news/article/byq58d3kqe",
   "https://www.ynet.co.il/news/article/bkj9dunymg",
   "https://www.ynet.co.il/news/article/bj4u1t21me",
   "https://www.ynet.co.il/news/article/skkj7t2k7e",
@@ -2999,7 +2994,12 @@
   "https://www.ynet.co.il/news/article/sy3z0figme",
   "https://www.ynet.co.il/news/article/syj4ycifxg",
   "https://www.ynet.co.il/news/article/rkeyeq8zxg",
-  "https://www.ynet.co.il/news/article/hjr2g5imqe"
+  "https://www.ynet.co.il/news/article/hjr2g5imqe",
+  "https://www.ynet.co.il/news/article/ryavb9imqe",
+  "https://www.ynet.co.il/news/article/sjhpkqlzqe",
+  "https://www.ynet.co.il/news/article/bke4gqufxe",
+  "https://www.ynet.co.il/news/article/ryZ8Qc8MXe",
+  "https://www.ynet.co.il/news/article/b1lwmcuzql"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5490,7 +5490,9 @@
   "https://www.timesofisrael.com/liveblog_entry/iranian-health-official-says-161-killed-765-injured-in-strikes-so-far/",
   "https://www.timesofisrael.com/liveblog_entry/lebanons-president-pm-say-country-must-not-be-dragged-into-war-in-message-meant-for-hezbollah/",
   "https://www.timesofisrael.com/liveblog_entry/idf-detects-more-missiles-targeting-central-israel-sirens-expected-soon/",
-  "https://www.timesofisrael.com/liveblog_entry/trump-iran-designated-my-assassination-as-a-major-regime-objective/"
+  "https://www.timesofisrael.com/liveblog_entry/trump-iran-designated-my-assassination-as-a-major-regime-objective/",
+  "https://www.timesofisrael.com/liveblog_entry/trump-were-operating-jointly-with-israel-against-iran-im-in-close-touch-with-eisenkot/",
+  "https://www.timesofisrael.com/liveblog_entry/trump-i-realized-during-last-years-mou-talks-that-iran-wasnt-honest-when-it-agreed-not-to-pursue-nuke/"
  ],
  "maariv": [
   "1393456",
@@ -26075,9 +26077,6 @@
   "https://www.wattan.net/ar/news/505821.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/531127",
-  "https://alquds.com/ar/posts/531129",
-  "https://alquds.com/ar/posts/531133",
   "https://alquds.com/ar/posts/531134",
   "https://alquds.com/ar/posts/531135",
   "https://alquds.com/ar/posts/531136",
@@ -29074,14 +29073,12 @@
   "https://alquds.com/ar/posts/535627",
   "https://alquds.com/ar/posts/535628",
   "https://alquds.com/ar/posts/535629",
-  "https://alquds.com/ar/posts/535630"
+  "https://alquds.com/ar/posts/535630",
+  "https://alquds.com/ar/posts/535631",
+  "https://alquds.com/ar/posts/535632",
+  "https://alquds.com/ar/posts/535633"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797421215",
-  "https://www.aljazeera.net/?t=1797443713",
-  "https://www.aljazeera.net/?t=1797447826",
-  "https://www.aljazeera.net/?t=1797448858",
-  "https://www.aljazeera.net/?t=1797451266",
   "https://www.aljazeera.net/?t=1797449288",
   "https://www.aljazeera.net/?t=1797291625",
   "https://www.aljazeera.net/?t=1797454026",
@@ -32076,7 +32073,12 @@
   "https://www.aljazeera.net/?t=1798900312",
   "https://www.aljazeera.net/?t=1798886187",
   "https://www.aljazeera.net/?t=1798005122",
-  "https://www.aljazeera.net/?t=1798889932"
+  "https://www.aljazeera.net/?t=1798889932",
+  "https://www.aljazeera.net/?t=1798900363",
+  "https://www.aljazeera.net/?t=1798891051",
+  "https://www.aljazeera.net/?t=1798875478",
+  "https://www.aljazeera.net/?t=1798900916",
+  "https://www.aljazeera.net/?t=1798896110"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -32897,7 +32899,8 @@
   "https://www.cnn.com/2027/01/02/world/video/damage-seen-across-iran-after-renewed-us-israeli-strikes-hnk-digvid",
   "https://www.cnn.com/2027/01/02/middleeast/trump-iran-strikes-quagmire-analysis-intl",
   "https://www.cnn.com/2027/01/02/politics/video/trump-iran-war-assassination-attempts-us-officials-threats-digvid",
-  "https://www.cnn.com/2027/01/02/middleeast/iran-strikes-us-israel-what-we-know"
+  "https://www.cnn.com/2027/01/02/middleeast/iran-strikes-us-israel-what-we-know",
+  "https://www.cnn.com/2027/01/02/politics/video/cnn-marco-rubio-iran-strikes-growing-threat"
  ],
  "wsj": [
   "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97",
@@ -33183,7 +33186,8 @@
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/president-trump-reiterates-claims-of-aerosolized-fentanyl-threat-H9ZG5meAjBfxJT00zvvi",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/trump-says-iran-strikes-could-last-for-days-H7QEGzFDsOIqQt0bLm2v",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/trump-puts-pressure-on-democrats-over-iran-war-rlCNx0Eykv5k8vaIOdmc",
-  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/rubio-defends-iran-action-saying-regime-is-hyperfueling-threats-8WHWLNVJiqbJ54PkhcJY"
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/rubio-defends-iran-action-saying-regime-is-hyperfueling-threats-8WHWLNVJiqbJ54PkhcJY",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/hegseth-says-u-s-is-ending-this-war-by-finishing-the-enemy-9RqnohMsaDCBi6R0w2w0"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
@@ -33256,7 +33260,5 @@
   "https://www.washingtonpost.com/world/2027/01/02/only-22-days-office-israels-eisenkot-takes-risk-renewed-war-iran/",
   "https://www.washingtonpost.com/national-security/2027/01/02/large-scale-strikes-meant-appear-decisive-former-mossad-official-says/"
  ],
- "_racha": {
-  "Calcalist: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
