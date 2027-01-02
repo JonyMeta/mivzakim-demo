@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/h1ou4cikxx",
   "https://www.ynet.co.il/news/article/r1xlposjmg",
   "https://www.ynet.co.il/news/article/rjdz7nj1qg",
   "https://www.ynet.co.il/news/article/b1cnq3s1qe",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/ryoywvigql",
   "https://www.ynet.co.il/news/article/sy2konlgmx",
   "https://www.ynet.co.il/news/article/hjwrk4umme",
-  "https://www.ynet.co.il/news/article/b1ydkvugxx"
+  "https://www.ynet.co.il/news/article/b1ydkvugxx",
+  "https://www.ynet.co.il/news/article/hym11j4ummg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5409,7 +5409,8 @@
   "https://www.timesofisrael.com/liveblog_entry/idf-says-it-targeted-iranian-chemical-weapons-experts-no-immediate-threat-to-israel/",
   "https://www.timesofisrael.com/liveblog_entry/liberman-convenes-ministers-government-officials-for-home-front-situational-assessment/",
   "https://www.timesofisrael.com/liveblog_entry/israir-prepares-repatriation-flights-via-egypt-jordan-amid-israeli-airspace-closure/",
-  "https://www.timesofisrael.com/liveblog_entry/omans-sohar-port-tells-ships-to-move-to-international-waters-after-iran-threatens-tankers-sources-say/"
+  "https://www.timesofisrael.com/liveblog_entry/omans-sohar-port-tells-ships-to-move-to-international-waters-after-iran-threatens-tankers-sources-say/",
+  "https://www.timesofisrael.com/liveblog_entry/us-israeli-strikes-hit-petrochemical-complex-in-western-iran-report/"
  ],
  "maariv": [
   "1393456",
@@ -7921,7 +7922,9 @@
   "1404856",
   "1404857",
   "1404861",
-  "1404864"
+  "1404864",
+  "1404865",
+  "1404866"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -12363,12 +12366,10 @@
   "https://www.haaretz.co.il/gallery/art/2027-01-02/ty-article/000001a2-d51d-d27a-aff3-f51fd5ea0000",
   "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/000001a2-d51e-d304-a5e7-fdfff3be0000",
   "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/000001a2-d55d-d607-a7ff-ff5d95b40000",
-  "https://www.haaretz.co.il/news/world/middle-east/2027-01-02/ty-article/000001a2-d546-d607-a7ff-ff5fc98a0000"
+  "https://www.haaretz.co.il/news/world/middle-east/2027-01-02/ty-article/000001a2-d546-d607-a7ff-ff5fc98a0000",
+  "https://www.haaretz.co.il/news/education/2027-01-02/ty-article/000001a2-d584-d295-a7ef-dfcdf4850000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/world-news/middle-east/article/22099778",
-  "https://www.israelhayom.co.il/news/world-news/usa/article/22099793",
-  "https://www.israelhayom.co.il/health/article/22099829",
   "https://www.israelhayom.co.il/news/world-news/europe/article/22099836",
   "https://www.israelhayom.co.il/culture/tv/article/22088560",
   "https://www.israelhayom.co.il/sport/world-basketball/article/22099853",
@@ -15365,7 +15366,10 @@
   "https://www.israelhayom.co.il/travel/tourism-news/article/22182615",
   "https://www.israelhayom.co.il/news/local/article/22193403",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22193437",
-  "https://www.israelhayom.co.il/business/article/22193413"
+  "https://www.israelhayom.co.il/business/article/22193413",
+  "https://www.israelhayom.co.il/news/defense/article/22193589",
+  "https://www.israelhayom.co.il/travel/aviation/article/22193547",
+  "https://www.israelhayom.co.il/news/politics/article/22193308"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -20213,7 +20217,7 @@
   "https://www.calcalist.co.il/world_news/article/bkaqm48gxe",
   "https://www.calcalist.co.il/world_news/article/ry00gs4ifml"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
@@ -23447,7 +23451,8 @@
   "https://www.sadanews.ps/news/366978.html",
   "https://www.sadanews.ps/news/366982.html",
   "https://www.sadanews.ps/news/366986.html",
-  "https://www.sadanews.ps/news/366990.html"
+  "https://www.sadanews.ps/news/366990.html",
+  "https://www.sadanews.ps/news/366994.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -25817,11 +25822,11 @@
   "https://www.wattan.net/ar/news/505786.html",
   "https://www.wattan.net/ar/news/505787.html",
   "https://www.wattan.net/ar/news/505788.html",
-  "https://www.wattan.net/ar/news/505789.html"
+  "https://www.wattan.net/ar/news/505789.html",
+  "https://www.wattan.net/ar/news/505791.html",
+  "https://www.wattan.net/ar/news/505792.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530985",
-  "https://alquds.com/ar/posts/530986",
   "https://alquds.com/ar/posts/530987",
   "https://alquds.com/ar/posts/530988",
   "https://alquds.com/ar/posts/530989",
@@ -28819,7 +28824,9 @@
   "https://alquds.com/ar/posts/535490",
   "https://alquds.com/ar/posts/535491",
   "https://alquds.com/ar/posts/535493",
-  "https://alquds.com/ar/posts/535494"
+  "https://alquds.com/ar/posts/535494",
+  "https://alquds.com/ar/posts/535499",
+  "https://alquds.com/ar/posts/535501"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797432145",
@@ -32854,7 +32861,8 @@
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-s-fordow-nuclear-site-came-under-attack-u-n-watchdog-says-zHBegHkHrD9aQjdZqJOk",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/qatar-says-iranian-attack-hits-industrial-area-59LJLGBuuZDSCh73BSfU",
   "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/white-house-issues-intelligence-document-on-alleged-iranian-plots-NPAw7BPWeqjRtWNCRXje",
-  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-embassy-in-riyadh-is-hit-sxM8WBGNDThKx2aDoOKK"
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-embassy-in-riyadh-is-hit-sxM8WBGNDThKx2aDoOKK",
+  "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-navy-suspends-guidance-for-tankers-crossing-hormuz-XKtFk8H7x6XE9nAPQaqQ"
  ],
  "wapo": [
   "https://www.washingtonpost.com/world/2026/11/30/israel-approves-limited-deployment-international-force-gaza/",
