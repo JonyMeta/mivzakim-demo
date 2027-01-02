@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/bk1res3j7e",
   "https://www.ynet.co.il/news/article/r1dzfrhkxl",
   "https://www.ynet.co.il/news/article/rjejgbnkxx",
   "https://www.ynet.co.il/news/article/sjnl7s2yml",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/rjnveolzxl",
   "https://www.ynet.co.il/news/article/ryfqdo8gxg",
   "https://www.ynet.co.il/news/article/r1rzydlzqg",
-  "https://www.ynet.co.il/news/article/ryqdsulg7e"
+  "https://www.ynet.co.il/news/article/ryqdsulg7e",
+  "https://www.ynet.co.il/news/article/r1cshuuzqg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5469,7 +5469,8 @@
   "https://www.timesofisrael.com/liveblog_entry/israel-suspends-gas-exports-to-egypt-report/",
   "https://www.timesofisrael.com/liveblog_entry/outlining-iran-war-goals-hagari-says-too-early-to-determine-khameneis-fate/",
   "https://www.timesofisrael.com/liveblog_entry/iran-says-us-israeli-strikes-hit-car-factory-killing-27/",
-  "https://www.timesofisrael.com/liveblog_entry/israeli-strikes-on-natanz-intended-to-bury-irans-enriched-uranium-stored-there-military-official-says/"
+  "https://www.timesofisrael.com/liveblog_entry/israeli-strikes-on-natanz-intended-to-bury-irans-enriched-uranium-stored-there-military-official-says/",
+  "https://www.timesofisrael.com/liveblog_entry/iaf-has-conducted-joint-strikes-directly-alongside-us-in-current-iran-conflict-israel-also-struck-targets-in-iraq/"
  ],
  "maariv": [
   "1393456",
@@ -12478,7 +12479,8 @@
   "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/.highlight/000001a2-d5f5-d304-a5e7-fdf778590000",
   "https://www.haaretz.co.il/riddles/10questions/2027-01-02/ty-article/000001a2-d648-d295-a7ef-dec9cf950000",
   "https://www.haaretz.co.il/digital/podcast/weekly/2027-01-02/ty-article-podcast/000001a2-d656-d607-a7ff-fe5fd20c0000",
-  "https://www.haaretz.co.il/news/world/middle-east/2027-01-02/ty-article/000001a2-d65a-dc56-a5ef-d77b45140000"
+  "https://www.haaretz.co.il/news/world/middle-east/2027-01-02/ty-article/000001a2-d65a-dc56-a5ef-d77b45140000",
+  "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/.premium/000001a2-d668-de77-a7e7-f6f9b2b90000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/sport/israeli-soccer/article/22100518",
@@ -23614,7 +23616,8 @@
   "https://www.sadanews.ps/news/367040.html",
   "https://www.sadanews.ps/news/367044.html",
   "https://www.sadanews.ps/news/367055.html",
-  "https://www.sadanews.ps/news/367059.html"
+  "https://www.sadanews.ps/news/367059.html",
+  "https://www.sadanews.ps/news/367063.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -26007,7 +26010,6 @@
   "https://www.wattan.net/ar/news/505811.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/531087",
   "https://alquds.com/ar/posts/531089",
   "https://alquds.com/ar/posts/531090",
   "https://alquds.com/ar/posts/531091",
@@ -29006,7 +29008,8 @@
   "https://alquds.com/ar/posts/535593",
   "https://alquds.com/ar/posts/535595",
   "https://alquds.com/ar/posts/535596",
-  "https://alquds.com/ar/posts/535597"
+  "https://alquds.com/ar/posts/535597",
+  "https://alquds.com/ar/posts/535601"
  ],
  "aljazeera": [
   "https://www.aljazeera.net/?t=1797443184",
@@ -33164,5 +33167,7 @@
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/",
   "https://www.washingtonpost.com/world/2027/01/02/only-22-days-office-israels-eisenkot-takes-risk-renewed-war-iran/"
  ],
- "_racha": {}
+ "_racha": {
+  "Maariv: no pude leer la fuente": 1
+ }
 }
