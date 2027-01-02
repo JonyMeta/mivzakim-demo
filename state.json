@@ -1,7 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/sj2nj59j7e",
-  "https://www.ynet.co.il/news/article/b1mokscj7e",
   "https://www.ynet.co.il/news/article/rjtnli9jmx",
   "https://www.ynet.co.il/news/article/ry4e4i9yxg",
   "https://www.ynet.co.il/news/article/hk8muicyqe",
@@ -2999,7 +2997,9 @@
   "https://www.ynet.co.il/news/article/rku091imml",
   "https://www.ynet.co.il/news/article/s1sfhjufmx",
   "https://www.ynet.co.il/news/article/bjfbtkifmx",
-  "https://www.ynet.co.il/news/article/b1zg0ylzqg"
+  "https://www.ynet.co.il/news/article/b1zg0ylzqg",
+  "https://www.ynet.co.il/news/article/hyj7kglzxl",
+  "https://www.ynet.co.il/news/article/ry9lxxlgxg"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -12260,7 +12260,6 @@
   "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/000001a2-d452-de77-a7e7-f6f3b8670000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/horoscopes/sagittarius/article/22039942",
   "https://www.israelhayom.co.il/horoscopes/capricorn/article/22039943",
   "https://www.israelhayom.co.il/horoscopes/aquarius/article/22039944",
   "https://www.israelhayom.co.il/horoscopes/pisces/article/22039945",
@@ -15259,7 +15258,8 @@
   "https://www.israelhayom.co.il/news/world-news/usa/article/22192752",
   "https://www.israelhayom.co.il/travel/tourism-news/article/22192787",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22192750",
-  "https://www.israelhayom.co.il/travel/aviation/article/22192833"
+  "https://www.israelhayom.co.il/travel/aviation/article/22192833",
+  "https://www.israelhayom.co.il/weather/article/22192136"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -32700,8 +32700,5 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {
-  "Maariv: no pude leer la fuente": 1,
-  "Israel Hayom: no pude leer la fuente": 1
- }
+ "_racha": {}
 }
