@@ -1,8 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/hy904y3jmx",
-  "https://www.ynet.co.il/news/article/hyhxdkhkme",
-  "https://www.ynet.co.il/news/article/by6800j21mx",
   "https://www.ynet.co.il/news/article/skblij3jml",
   "https://www.ynet.co.il/news/article/bkvl2j2jmg",
   "https://www.ynet.co.il/news/article/s1jo0131mx",
@@ -2999,7 +2996,10 @@
   "https://www.ynet.co.il/news/article/hyvzehlfql",
   "https://www.ynet.co.il/news/article/hkpxsbif7x",
   "https://www.ynet.co.il/news/article/hjfmpbimmg",
-  "https://www.ynet.co.il/news/article/bkyfdsufqg"
+  "https://www.ynet.co.il/news/article/bkyfdsufqg",
+  "https://www.ynet.co.il/news/article/hkwmyslz7x",
+  "https://www.ynet.co.il/news/article/syzuhr8mmx",
+  "https://www.ynet.co.il/news/article/hjh00nrlzxx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5426,7 +5426,9 @@
   "https://www.timesofisrael.com/liveblog_entry/arkia-cancels-flights-through-tomorrow-afternoon-prepares-for-repatriation-flights/",
   "https://www.timesofisrael.com/liveblog_entry/home-front-command-chief-urges-public-to-follow-safety-guidelines-amid-iran-war/",
   "https://www.timesofisrael.com/liveblog_entry/irgc-rejects-us-claim-of-assassination-plots-developing-chemical-weapons/",
-  "https://www.timesofisrael.com/liveblog_entry/belgium-voices-concern-over-renewed-us-israel-iran-hostilities-urges-diplomacy/"
+  "https://www.timesofisrael.com/liveblog_entry/belgium-voices-concern-over-renewed-us-israel-iran-hostilities-urges-diplomacy/",
+  "https://www.timesofisrael.com/liveblog_entry/report-netanyahu-was-briefed-on-iran-offensive-hours-before-launch-at-eisenkots-request/",
+  "https://www.timesofisrael.com/liveblog_entry/uae-condemns-unprovoked-iranian-aggression-after-missile-debris-kills-one/"
  ],
  "maariv": [
   "1393456",
@@ -20250,7 +20252,8 @@
   "https://www.calcalist.co.il/world_news/article/ry00gs4ifml",
   "https://www.calcalist.co.il/local_news/article/rjmn54umqe",
   "https://www.calcalist.co.il/world_news/article/rksuhvigxl",
-  "https://www.calcalist.co.il/local_news/article/s1dhavlmmg"
+  "https://www.calcalist.co.il/local_news/article/s1dhavlmmg",
+  "https://www.calcalist.co.il/calcalistech/article/bjlkorizxg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -32448,7 +32451,8 @@
   "https://www.nytimes.com/2027/01/02/business/iran-war-flights-grounded-qatar-uae.html",
   "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
   "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/heres-the-latest",
-  "https://www.nytimes.com/2027/01/02/world/middleeast/what-we-know-us-israeli-strikes-iran-retaliation.html"
+  "https://www.nytimes.com/2027/01/02/world/middleeast/what-we-know-us-israeli-strikes-iran-retaliation.html",
+  "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-strikes-israel-targets.html"
  ],
  "axios": [
   "https://www.axios.com/2026/11/19/government-shutdown-funding-iran-democrat",
