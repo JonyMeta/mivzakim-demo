@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/b1oefkiyqe",
   "https://www.ynet.co.il/news/article/ry00eq1jjxe",
   "https://www.ynet.co.il/news/article/bypvs1jk7x",
   "https://www.ynet.co.il/news/article/skrovjsyqg",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/hkcuzbimxl",
   "https://www.ynet.co.il/news/article/sy6wvblfmg",
   "https://www.ynet.co.il/news/article/hyz0pw8gxg",
-  "https://www.ynet.co.il/news/article/sy0d00118zmg"
+  "https://www.ynet.co.il/news/article/sy0d00118zmg",
+  "https://www.ynet.co.il/news/article/sy00m8buzxl"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5371,7 +5371,8 @@
   "https://www.timesofisrael.com/liveblog_entry/one-killed-two-others-hurt-from-interception-debris-in-dubai-amid-iranian-attacks/",
   "https://www.timesofisrael.com/liveblog_entry/idf-announces-strikes-targeting-irans-ballistic-missile-and-air-defense-capabilities/",
   "https://www.timesofisrael.com/liveblog_entry/irgc-bans-oil-tankers-from-docking-at-persian-gulf-and-gulf-of-oman-terminals/",
-  "https://www.timesofisrael.com/liveblog_entry/at-least-10-killed-in-strikes-on-iraqs-iran-backed-militia/"
+  "https://www.timesofisrael.com/liveblog_entry/at-least-10-killed-in-strikes-on-iraqs-iran-backed-militia/",
+  "https://www.timesofisrael.com/liveblog_entry/sirens-set-to-sound-in-central-israel-as-iran-fires-more-missiles-2/"
  ],
  "maariv": [
   "1393456",
@@ -7850,7 +7851,10 @@
   "1404809",
   "1404812",
   "1404814",
-  "1404815"
+  "1404815",
+  "1404816",
+  "1404817",
+  "1404818"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -12289,7 +12293,6 @@
   "https://www.haaretz.co.il/sport/nba/2027-01-02/ty-article/000001a2-d47d-d295-a7ef-defd1d000000"
  ],
  "israelhayom": [
-  "https://www.israelhayom.co.il/news/politics/article/22099445",
   "https://www.israelhayom.co.il/sport/offside/article/22099459",
   "https://www.israelhayom.co.il/opinions/article/22099534",
   "https://www.israelhayom.co.il/forreal/localy/article/22099552",
@@ -15288,7 +15291,8 @@
   "https://www.israelhayom.co.il/weather/article/22192136",
   "https://www.israelhayom.co.il/health/article/22192900",
   "https://www.israelhayom.co.il/news/world-news/middle-east/article/22192969",
-  "https://www.israelhayom.co.il/news/education/article/22193012"
+  "https://www.israelhayom.co.il/news/education/article/22193012",
+  "https://www.israelhayom.co.il/forreal/global/article/22193071"
  ],
  "jpost": [
   "https://www.jpost.com/israel-news/article-916413",
@@ -20120,7 +20124,7 @@
   "https://www.calcalist.co.il/world_news/article/bkckcphfxl",
   "https://www.calcalist.co.il/local_news/article/r1d2y0bf7x"
  ],
- "_model": "gemini-3.5-flash-lite",
+ "_model": "gemini-3.1-flash-lite",
  "kan": [
   "2026-11-28 22:14 הליכוד: לא נוותר על המפלגות החרדיות בממשלת אחדות",
   "2026-11-28 22:25 בן גביר נגד יציאת המפכ\"ל לביקור בכנס האינטרפול בהונג קונג: \"לא אישרתי לו לצאת\"",
