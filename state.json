@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/rylzamh1xg",
   "https://www.ynet.co.il/news/article/b1r0gm31xe",
   "https://www.ynet.co.il/news/article/b1pz7m3ymx",
   "https://www.ynet.co.il/news/article/s1a9r7njqg",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/syyyhdlzmg",
   "https://www.ynet.co.il/news/article/ryto8d8zql",
   "https://www.ynet.co.il/news/article/h1q3bp8z7l",
-  "https://www.ynet.co.il/news/article/syl2pwumxl"
+  "https://www.ynet.co.il/news/article/syl2pwumxl",
+  "https://www.ynet.co.il/news/article/hju09wumql"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -8006,7 +8006,9 @@
   "1404926",
   "1404927",
   "1404929",
-  "1404930"
+  "1404930",
+  "1404931",
+  "1404932"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -25965,8 +25967,6 @@
   "https://www.wattan.net/ar/news/505806.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/531067",
-  "https://alquds.com/ar/posts/531068",
   "https://alquds.com/ar/posts/531070",
   "https://alquds.com/ar/posts/531071",
   "https://alquds.com/ar/posts/531072",
@@ -28964,12 +28964,11 @@
   "https://alquds.com/ar/posts/535570",
   "https://alquds.com/ar/posts/535571",
   "https://alquds.com/ar/posts/535572",
-  "https://alquds.com/ar/posts/535573"
+  "https://alquds.com/ar/posts/535573",
+  "https://alquds.com/ar/posts/535574",
+  "https://alquds.com/ar/posts/535575"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797443154",
-  "https://www.aljazeera.net/?t=1797446258",
-  "https://www.aljazeera.net/?t=1797428500",
   "https://www.aljazeera.net/?t=1797445814",
   "https://www.aljazeera.net/?t=1797439324",
   "https://www.aljazeera.net/?t=1797447404",
@@ -31966,7 +31965,10 @@
   "https://www.aljazeera.net/?t=1798883553",
   "https://www.aljazeera.net/?t=1798875560",
   "https://www.aljazeera.net/?t=1798887025",
-  "https://www.aljazeera.net/?t=1798885818"
+  "https://www.aljazeera.net/?t=1798885818",
+  "https://www.aljazeera.net/?t=1798884417",
+  "https://www.aljazeera.net/?t=1798890069",
+  "https://www.aljazeera.net/?t=1798891859"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
@@ -32323,7 +32325,8 @@
   "https://www.iranintl.com/en/202701025167",
   "https://www.iranintl.com/en/202701025301",
   "https://www.iranintl.com/en/202701028928",
-  "https://www.iranintl.com/en/202701021584"
+  "https://www.iranintl.com/en/202701021584",
+  "https://www.iranintl.com/en/202701020730"
  ],
  "nyt": [
   "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
@@ -33109,5 +33112,7 @@
   "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/",
   "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/"
  ],
- "_racha": {}
+ "_racha": {
+  "Calcalist: no pude leer la fuente": 1
+ }
 }
