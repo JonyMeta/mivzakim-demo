@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/rjz6og217g",
   "https://www.ynet.co.il/news/article/h1dpienkqx",
   "https://www.ynet.co.il/news/article/h1xtrx2jqe",
   "https://www.ynet.co.il/news/article/byq3bb3yqx",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/bycyyiifxx",
   "https://www.ynet.co.il/news/article/bjawxlufqg",
   "https://www.ynet.co.il/news/article/by9zwilz7x",
-  "https://www.ynet.co.il/news/article/sk00azuum7l"
+  "https://www.ynet.co.il/news/article/sk00azuum7l",
+  "https://www.ynet.co.il/news/article/syg48l8mql"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -7963,7 +7963,8 @@
   "1404881",
   "1404886",
   "1404889",
-  "1404893"
+  "1404893",
+  "1404895"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -12409,7 +12410,8 @@
   "https://www.haaretz.co.il/news/education/2027-01-02/ty-article/000001a2-d584-d295-a7ef-dfcdf4850000",
   "https://www.haaretz.co.il/sport/uzi-dan/2027-01-02/ty-article-magazine/.premium/000001a2-d2fa-dc56-a5ef-d7fbdd4c0000",
   "https://www.haaretz.co.il/news/world/middle-east/2027-01-02/ty-article/.highlight/000001a2-d5ac-d79d-a9ab-f7acf7c30004",
-  "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/.premium/000001a2-d5ca-d295-a7ef-dfcb633c0000"
+  "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/.premium/000001a2-d5ca-d295-a7ef-dfcb633c0000",
+  "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/000001a2-d602-d295-a7ef-decb05160000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/food/recipes/article/21821925",
@@ -23511,7 +23513,8 @@
   "https://www.sadanews.ps/news/366994.html",
   "https://www.sadanews.ps/quick-video/366998.html",
   "https://www.sadanews.ps/quick-video/366999.html",
-  "https://www.sadanews.ps/articles/367000.html"
+  "https://www.sadanews.ps/articles/367000.html",
+  "https://www.sadanews.ps/news/367004.html"
  ],
  "wattan": [
   "https://www.wattan.net/ar/news/503080.html",
@@ -25888,14 +25891,11 @@
   "https://www.wattan.net/ar/news/505794.html",
   "https://www.wattan.net/ar/news/505795.html",
   "https://www.wattan.net/ar/news/505796.html",
-  "https://www.wattan.net/ar/news/505797.html"
+  "https://www.wattan.net/ar/news/505797.html",
+  "https://www.wattan.net/ar/news/505798.html",
+  "https://www.wattan.net/ar/news/505799.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/531024",
-  "https://alquds.com/ar/posts/531027",
-  "https://alquds.com/ar/posts/531030",
-  "https://alquds.com/ar/posts/531037",
-  "https://alquds.com/ar/posts/531038",
   "https://alquds.com/ar/posts/531039",
   "https://alquds.com/ar/posts/531041",
   "https://alquds.com/ar/posts/531044",
@@ -28890,12 +28890,14 @@
   "https://alquds.com/ar/posts/535535",
   "https://alquds.com/ar/posts/535536",
   "https://alquds.com/ar/posts/535540",
-  "https://alquds.com/ar/posts/535541"
+  "https://alquds.com/ar/posts/535541",
+  "https://alquds.com/ar/posts/535544",
+  "https://alquds.com/ar/posts/535543",
+  "https://alquds.com/ar/posts/535545",
+  "https://alquds.com/ar/posts/535546",
+  "https://alquds.com/ar/community/5800"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1796827286",
-  "https://www.aljazeera.net/?t=1797413410",
-  "https://www.aljazeera.net/?t=1797434302",
   "https://www.aljazeera.net/?t=1797436385",
   "https://www.aljazeera.net/?t=1797416175",
   "https://www.aljazeera.net/?t=1797440394",
@@ -31892,7 +31894,10 @@
   "https://www.aljazeera.net/?t=1798813227",
   "https://www.aljazeera.net/?t=1798883775",
   "https://www.aljazeera.net/?t=1798883103",
-  "https://www.aljazeera.net/?t=1798884164"
+  "https://www.aljazeera.net/?t=1798884164",
+  "https://www.aljazeera.net/?t=1798884498",
+  "https://www.aljazeera.net/?t=1798885193",
+  "https://www.aljazeera.net/?t=1798886862"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
