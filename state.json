@@ -1,6 +1,5 @@
 {
  "ynet": [
-  "https://www.ynet.co.il/news/article/b1te3ajkme",
   "https://www.ynet.co.il/news/article/rjcd0asjqe",
   "https://www.ynet.co.il/news/article/bja00srojme",
   "https://www.ynet.co.il/news/article/hjms20o1qe",
@@ -2999,7 +2998,8 @@
   "https://www.ynet.co.il/news/article/hkey0vlgxx",
   "https://www.ynet.co.il/news/article/byy7rnig7g",
   "https://www.ynet.co.il/news/article/bkmsjh8gml",
-  "https://www.ynet.co.il/news/article/s17yebufml"
+  "https://www.ynet.co.il/news/article/s17yebufml",
+  "https://www.ynet.co.il/news/article/h11wbr8gxx"
  ],
  "toi": [
   "https://www.timesofisrael.com/liveblog_entry/iranian-woman-on-death-row-over-protests-is-hospitalized-after-fall-ngos-family-say/",
@@ -5413,7 +5413,10 @@
   "https://www.timesofisrael.com/liveblog_entry/us-israeli-strikes-hit-petrochemical-complex-in-western-iran-report/",
   "https://www.timesofisrael.com/liveblog_entry/tel-aviv-sees-most-siren-heavy-night-since-oct-7-with-21-alerts-in-eight-hours/",
   "https://www.timesofisrael.com/liveblog_entry/lapid-to-israelis-abroad-we-will-make-every-effort-to-help/",
-  "https://www.timesofisrael.com/liveblog_entry/between-air-raid-sirens-woman-gives-birth-to-baby-girl-at-home-in-lod/"
+  "https://www.timesofisrael.com/liveblog_entry/between-air-raid-sirens-woman-gives-birth-to-baby-girl-at-home-in-lod/",
+  "https://www.timesofisrael.com/liveblog_entry/khameneis-media-outlet-publishes-verses-from-quran-following-us-israeli-attacks/",
+  "https://www.timesofisrael.com/liveblog_entry/idf-detects-fresh-iranian-missile-attack-targeting-central-israel/",
+  "https://www.timesofisrael.com/liveblog_entry/china-condemns-us-and-israeli-strikes-calls-for-a-halt-to-military-operations/"
  ],
  "maariv": [
   "1393456",
@@ -7932,7 +7935,8 @@
   "1404870",
   "1404871",
   "1404872",
-  "1404873"
+  "1404873",
+  "1404876"
  ],
  "n12": [
   "d516bec000822a10VgnVCM200000650a10acRCRD",
@@ -12375,7 +12379,8 @@
   "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/000001a2-d51e-d304-a5e7-fdfff3be0000",
   "https://www.haaretz.co.il/news/politics/2027-01-02/ty-article/000001a2-d55d-d607-a7ff-ff5d95b40000",
   "https://www.haaretz.co.il/news/world/middle-east/2027-01-02/ty-article/000001a2-d546-d607-a7ff-ff5fc98a0000",
-  "https://www.haaretz.co.il/news/education/2027-01-02/ty-article/000001a2-d584-d295-a7ef-dfcdf4850000"
+  "https://www.haaretz.co.il/news/education/2027-01-02/ty-article/000001a2-d584-d295-a7ef-dfcdf4850000",
+  "https://www.haaretz.co.il/sport/uzi-dan/2027-01-02/ty-article-magazine/.premium/000001a2-d2fa-dc56-a5ef-d7fbdd4c0000"
  ],
  "israelhayom": [
   "https://www.israelhayom.co.il/weather/article/22099417",
@@ -20227,7 +20232,8 @@
   "https://www.calcalist.co.il/world_news/article/bkaqm48gxe",
   "https://www.calcalist.co.il/world_news/article/ry00gs4ifml",
   "https://www.calcalist.co.il/local_news/article/rjmn54umqe",
-  "https://www.calcalist.co.il/world_news/article/rksuhvigxl"
+  "https://www.calcalist.co.il/world_news/article/rksuhvigxl",
+  "https://www.calcalist.co.il/local_news/article/s1dhavlmmg"
  ],
  "_model": "gemini-3.1-flash-lite",
  "kan": [
@@ -25839,7 +25845,6 @@
   "https://www.wattan.net/ar/news/505792.html"
  ],
  "alquds": [
-  "https://alquds.com/ar/posts/530988",
   "https://alquds.com/ar/posts/530989",
   "https://alquds.com/ar/posts/530992",
   "https://alquds.com/ar/posts/530993",
@@ -28838,11 +28843,10 @@
   "https://alquds.com/ar/posts/535494",
   "https://alquds.com/ar/posts/535499",
   "https://alquds.com/ar/posts/535501",
-  "https://alquds.com/ar/posts/535502"
+  "https://alquds.com/ar/posts/535502",
+  "https://alquds.com/ar/posts/535503"
  ],
  "aljazeera": [
-  "https://www.aljazeera.net/?t=1797426287",
-  "https://www.aljazeera.net/?t=1797420649",
   "https://www.aljazeera.net/?t=1797433433",
   "https://www.aljazeera.net/?t=1797427763",
   "https://www.aljazeera.net/?t=1797433300",
@@ -31840,7 +31844,9 @@
   "https://www.aljazeera.net/?t=1798824117",
   "https://www.aljazeera.net/?t=1798874177",
   "https://www.aljazeera.net/?t=1798722501",
-  "https://www.aljazeera.net/?t=1798880392"
+  "https://www.aljazeera.net/?t=1798880392",
+  "https://www.aljazeera.net/?t=1798875203",
+  "https://www.aljazeera.net/?t=1798877016"
  ],
  "iranintl": [
   "https://www.iranintl.com/en/202611273195",
